@@ -1,0 +1,149 @@
+from __future__ import annotations
+
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from loc_core import capture
+
+
+class CaptureGateTests(unittest.TestCase):
+    def write_seed_and_manifest(self, root: Path) -> None:
+        (root / "schemas").mkdir(parents=True)
+        (root / "schemas/loose_capture.seed.yaml").write_text(
+            "artifact: loose_capture_seed\n"
+            "status: provisional_not_schema\n"
+            "warning: Do not force chapters into these fields. Use only as capture scaffolding.\n"
+            "fields:\n"
+            "  chapter:\n"
+            "  source_observations:\n"
+            "  concrete_examples:\n"
+            "  transformations_noticed:\n"
+            "  symbolic_fields_noticed:\n"
+            "  new_primitives_noticed:\n"
+            "  agent_perceptual_shift:\n"
+            "  open_questions:\n"
+            "  anti_overreach_notes:\n"
+            "  next_chapter_dependencies:\n",
+            encoding="utf-8",
+        )
+        (root / "corpus/manifests").mkdir(parents=True)
+        (root / "corpus/manifests/pageau_manifest.json").write_text(
+            json.dumps(
+                {
+                    "artifact": "pageau_manifest",
+                    "chapters": [
+                        {
+                            "chapter_number": 1,
+                            "chapter_slug": "ch001",
+                            "title": "Chapter One",
+                            "start_page": 9,
+                            "end_page": 13,
+                            "page_count": 5,
+                            "char_count": 100,
+                            "text_sha256": "abc",
+                        }
+                    ],
+                }
+            ),
+            encoding="utf-8",
+        )
+
+    def write_pipeline_json(self, root: Path, *, status: str = "passed", equivalence: str = "passed") -> Path:
+        pipeline_json = root / ".omx/ultragoal/pipeline.json"
+        pipeline_json.parent.mkdir(parents=True, exist_ok=True)
+        pipeline_json.write_text(
+            json.dumps(
+                {
+                    "artifact": "phase1_pipeline",
+                    "status": status,
+                    "validation": {"status": "passed"},
+                    "equivalence": {"status": equivalence, "before_count": 451, "after_count": 451},
+                }
+            ),
+            encoding="utf-8",
+        )
+        return pipeline_json
+
+    def test_capture_requires_explicit_successful_equivalence_gate(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.write_seed_and_manifest(root)
+
+            with self.assertRaisesRegex(capture.CaptureGateError, "capture gate missing"):
+                capture.scaffold_capture(1, root)
+
+            failing = self.write_pipeline_json(root, equivalence="skipped")
+            with self.assertRaisesRegex(capture.CaptureGateError, "equivalence status is not passed"):
+                capture.create_gate_from_pipeline_result(failing, root)
+
+            passing = self.write_pipeline_json(root)
+            gate = capture.create_gate_from_pipeline_result(passing, root)
+            self.assertEqual(gate["status"], "passed")
+            self.assertEqual(capture.require_gate(root)["equivalence_status"], "passed")
+
+    def test_scaffold_writes_empty_provisional_capture_fields_only_after_gate(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.write_seed_and_manifest(root)
+            capture.create_gate_from_pipeline_result(self.write_pipeline_json(root), root)
+
+            result = capture.scaffold_capture(1, root)
+
+            self.assertEqual(result["status"], "written")
+            path = root / result["path"]
+            payload = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(payload["artifact"], "loose_capture")
+            self.assertEqual(payload["status"], "empty_scaffold")
+            self.assertEqual(payload["chapter"], 1)
+            self.assertEqual(payload["chapter_slug"], "ch001")
+            self.assertEqual(payload["source_observations"], [])
+            self.assertEqual(payload["symbolic_fields_noticed"], [])
+            validation = capture.validate_capture_file(result["path"], root)
+            self.assertEqual(validation["status"], "passed")
+
+    def test_validate_rejects_prior_schema_keys_without_hardening_extra_fields(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.write_seed_and_manifest(root)
+            payload = {
+                "artifact": "loose_capture",
+                "seed_status": "provisional_not_schema",
+                "chapter": 1,
+                "source_observations": [],
+                "concrete_examples": [],
+                "transformations_noticed": [],
+                "symbolic_fields_noticed": [],
+                "new_primitives_noticed": [],
+                "agent_perceptual_shift": "",
+                "open_questions": [],
+                "anti_overreach_notes": [],
+                "next_chapter_dependencies": [],
+                "extra_loose_note": "allowed",
+                "polarity": "forbidden",
+            }
+
+            errors = capture.validate_capture_payload(payload, root)
+
+            self.assertIn("capture contains forbidden prior-schema key: polarity", errors)
+            self.assertNotIn("extra_loose_note", "\n".join(errors))
+
+    def test_normal_pipeline_and_extractors_do_not_import_capture(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        normal_paths = [
+            root / "loc_core/pipeline.py",
+            root / "loc_core/scripture_extraction.py",
+            root / "loc_core/pageau_extraction.py",
+            root / "tools/run_phase1.py",
+            root / "tools/extract_scripture.py",
+            root / "tools/extract_pageau.py",
+        ]
+        for path in normal_paths:
+            text = path.read_text(encoding="utf-8")
+            self.assertNotIn("loc_core.capture", text, path)
+            self.assertNotIn("tools/capture", text, path)
+
+
+if __name__ == "__main__":
+    unittest.main()

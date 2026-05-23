@@ -49,6 +49,29 @@ pageau_format: pdf_plus_multimodal_chapter_packages
 first_build: scaffold_plus_clean_extraction_only
 first_reading: strict_sequential_from_chapter_1
 first_checkpoint: after_chapters_1_to_4
+
+phase1_agent_execution:
+  regenerate_and_validate:
+    command: python3 tools/run_phase1.py
+    module: loc_core.pipeline
+    verifies: [source_custody, extraction_order, validation, output_equivalence]
+  extract_scripture:
+    command: python3 tools/extract_scripture.py
+    module: loc_core.scripture_extraction
+  extract_pageau:
+    command: python3 tools/extract_pageau.py --render-pages --dpi 120
+    module: loc_core.pageau_extraction
+  validate:
+    command: python3 tools/validate_phase1.py
+  loose_capture_gate:
+    command: python3 tools/capture.py gate --pipeline-json .omx/ultragoal/g004-pipeline-postcommit.json
+    sentinel: .omx/gates/phase1_equivalence_passed.json
+    note: Capture scaffold/list/validate is unavailable until this explicit equivalence gate exists.
+  loose_capture_scaffold:
+    command: python3 tools/capture.py scaffold --chapter 1 --dry-run
+    module: loc_core.capture
+    output_root: captures/pageau/loose/
+    status: gated_empty_scaffold_only
 ```
 
 ## Phase 1 preflight/regression harness
