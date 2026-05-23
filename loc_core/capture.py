@@ -139,6 +139,32 @@ def _chapter_summary(root: Path, chapter_number: int) -> JsonObject:
     raise ValueError(f"unknown Pageau chapter number: {chapter_number}")
 
 
+def enforce_sequential_capture_order(
+    chapter_number: int,
+    root: Path = PROJECT_ROOT,
+    capture_root: str | Path = CAPTURE_ROOT,
+) -> None:
+    """Enforce strict sequential loose-capture scaffolding from Pageau Chapter 1."""
+    root = Path(root).resolve()
+    if int(chapter_number) < 1:
+        raise CaptureGateError("loose capture starts at Pageau chapter 1; intro/chapter 0 is not scaffolded")
+    if int(chapter_number) == 1:
+        return
+
+    previous = _chapter_summary(root, int(chapter_number) - 1)
+    previous_slug = str(previous["chapter_slug"])
+    previous_path = capture_path_for(previous_slug, root, capture_root)
+    if not previous_path.exists():
+        raise CaptureGateError(
+            f"strict sequential capture order requires chapter {int(chapter_number) - 1} before chapter {int(chapter_number)}"
+        )
+    validation = validate_capture_file(previous_path, root)
+    if validation["status"] != "passed":
+        raise CaptureGateError(
+            f"previous capture must validate before scaffolding chapter {int(chapter_number)}: {previous_path.relative_to(root).as_posix()}"
+        )
+
+
 def scaffold_capture(
     chapter_number: int,
     root: Path = PROJECT_ROOT,
@@ -150,6 +176,7 @@ def scaffold_capture(
     root = Path(root).resolve()
     gate = require_gate(root)
     seed = load_seed(root)
+    enforce_sequential_capture_order(chapter_number, root, capture_root)
     chapter = _chapter_summary(root, chapter_number)
     chapter_slug = str(chapter["chapter_slug"])
     output_path = capture_path_for(chapter_slug, root, capture_root)
@@ -217,6 +244,7 @@ def validate_capture_payload(payload: JsonObject, root: Path = PROJECT_ROOT) -> 
 def validate_capture_file(path: str | Path, root: Path = PROJECT_ROOT) -> JsonObject:
     """Validate one capture JSON file."""
     root = Path(root).resolve()
+    require_gate(root)
     capture_file = resolve_inside_root(root, path)
     payload = json.loads(capture_file.read_text(encoding="utf-8"))
     errors = validate_capture_payload(payload, root)

@@ -35,7 +35,9 @@ Loose capture is useful for sequential reading, but only after extraction and
 validation equivalence is proven. It therefore requires an explicit
 `.omx/gates/phase1_equivalence_passed.json` sentinel created from a passed
 pipeline JSON, writes only under ignored `captures/`, and scaffolds empty
-provisional fields from `schemas/loose_capture.seed.yaml`.
+provisional fields from `schemas/loose_capture.seed.yaml`. Scaffolding follows
+the strict reading order: Pageau Chapter 1 first, then only the next chapter
+after the prior capture exists and validates.
 
 ## Consequences
 

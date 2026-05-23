@@ -43,6 +43,16 @@ class CaptureGateTests(unittest.TestCase):
                             "page_count": 5,
                             "char_count": 100,
                             "text_sha256": "abc",
+                        },
+                        {
+                            "chapter_number": 2,
+                            "chapter_slug": "ch002",
+                            "title": "Chapter Two",
+                            "start_page": 14,
+                            "end_page": 18,
+                            "page_count": 5,
+                            "char_count": 100,
+                            "text_sha256": "def",
                         }
                     ],
                 }
@@ -128,6 +138,56 @@ class CaptureGateTests(unittest.TestCase):
 
             self.assertIn("capture contains forbidden prior-schema key: polarity", errors)
             self.assertNotIn("extra_loose_note", "\n".join(errors))
+
+    def test_scaffold_enforces_strict_sequential_reading_from_chapter_one(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.write_seed_and_manifest(root)
+            capture.create_gate_from_pipeline_result(self.write_pipeline_json(root), root)
+
+            with self.assertRaisesRegex(capture.CaptureGateError, "starts at Pageau chapter 1"):
+                capture.scaffold_capture(0, root, dry_run=True)
+
+            with self.assertRaisesRegex(capture.CaptureGateError, "requires chapter 1 before chapter 2"):
+                capture.scaffold_capture(2, root, dry_run=True)
+
+            capture.scaffold_capture(1, root)
+            result = capture.scaffold_capture(2, root, dry_run=True)
+            self.assertEqual(result["status"], "dry_run")
+            self.assertEqual(result["capture"]["chapter"], 2)
+
+    def test_validate_file_requires_gate_like_other_capture_commands(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.write_seed_and_manifest(root)
+            capture_file = root / "captures/pageau/loose/ch001.json"
+            capture_file.parent.mkdir(parents=True)
+            capture_file.write_text(
+                json.dumps(
+                    {
+                        "artifact": "loose_capture",
+                        "seed_status": "provisional_not_schema",
+                        "chapter": 1,
+                        "source_observations": [],
+                        "concrete_examples": [],
+                        "transformations_noticed": [],
+                        "symbolic_fields_noticed": [],
+                        "new_primitives_noticed": [],
+                        "agent_perceptual_shift": "",
+                        "open_questions": [],
+                        "anti_overreach_notes": [],
+                        "next_chapter_dependencies": [],
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            with self.assertRaisesRegex(capture.CaptureGateError, "capture gate missing"):
+                capture.validate_capture_file(capture_file.relative_to(root), root)
+
+            capture.create_gate_from_pipeline_result(self.write_pipeline_json(root), root)
+            result = capture.validate_capture_file(capture_file.relative_to(root), root)
+            self.assertEqual(result["status"], "passed")
 
     def test_normal_pipeline_and_extractors_do_not_import_capture(self) -> None:
         root = Path(__file__).resolve().parents[1]
