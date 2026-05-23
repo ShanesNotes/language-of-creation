@@ -53,9 +53,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "scaffold":
             return _print(scaffold_capture(args.chapter, PROJECT_ROOT, dry_run=args.dry_run))
         if args.command == "list":
-            payload = list_capture_status(PROJECT_ROOT)
-            print(json.dumps(payload, indent=2, ensure_ascii=False))
-            return 0
+            return _print(list_capture_status(PROJECT_ROOT))
         if args.command == "validate":
             return _print(validate_capture_file(args.path, PROJECT_ROOT))
     except (CaptureGateError, FileNotFoundError, ValueError, json.JSONDecodeError) as exc:

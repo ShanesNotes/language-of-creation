@@ -17,6 +17,16 @@ CAPTURE_ROOT = "captures/pageau/loose"
 CAPTURE_GATE = ".omx/gates/phase1_equivalence_passed.json"
 LOOSE_CAPTURE_SEED = "schemas/loose_capture.seed.yaml"
 CAPTURE_STATUS_EMPTY = "empty_scaffold"
+LIST_FIELD_DEFAULTS = {
+    "anti_overreach_notes",
+    "concrete_examples",
+    "new_primitives_noticed",
+    "next_chapter_dependencies",
+    "open_questions",
+    "source_observations",
+    "symbolic_fields_noticed",
+    "transformations_noticed",
+}
 FORBIDDEN_CAPTURE_KEYS = {
     "embedding",
     "graph",
@@ -160,7 +170,7 @@ def scaffold_capture(
     for field in fields:
         if field == "chapter":
             payload[field] = int(chapter_number)
-        elif field in {"source_observations", "concrete_examples", "transformations_noticed", "symbolic_fields_noticed", "new_primitives_noticed", "open_questions", "anti_overreach_notes", "next_chapter_dependencies"}:
+        elif field in LIST_FIELD_DEFAULTS:
             payload[field] = []
         else:
             payload[field] = ""
@@ -238,6 +248,7 @@ def list_capture_status(root: Path = PROJECT_ROOT, capture_root: str | Path = CA
         chapters.append(status)
     return {
         "artifact": "loose_capture_status",
+        "status": "passed",
         "capture_root": Path(capture_root).as_posix(),
         "chapter_count": len(chapters),
         "existing_count": sum(1 for chapter in chapters if chapter["exists"]),
