@@ -3,55 +3,58 @@
 from __future__ import annotations
 
 import json
+import sys
 import subprocess
 from collections.abc import Callable, Iterable
 from pathlib import Path
-from typing import Any
 
-ROOT = Path(__file__).resolve().parents[1]
+if __package__ in {None, ""}:  # Keep direct `python tools/*.py` entrypoints import-safe.
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-EXPECTED_SCRIPTURE_BOOKS = 76
-EXPECTED_PAGEAU_PACKAGES = 85
+from loc_core.adapters import GitAdapter
+from loc_core.contracts import (
+    EXPECTED_PAGEAU_PACKAGES,
+    EXPECTED_SCRIPTURE_BOOKS,
+    FORBIDDEN_OLD_ARTIFACT_NAMES,
+    REQUIRED_IGNORED_PATHS,
+    forbidden_artifact_errors,
+    validate_agent_contract_file,
+    validate_gitignore_file,
+)
+from loc_core.manifests import (
+    JsonObject,
+    ManifestValidationError,
+    count_lines,
+    load_manifest,
+    validate_pageau_manifest_shape,
+    validate_scripture_manifest_shape,
+)
+from loc_core.paths import PROJECT_ROOT
 
-REQUIRED_IGNORED_PATHS = [
-    "sources/pageau/language-of-creation.pdf",
-    "sources/scripture/osb_markdown/OT/01_GEN.md",
-    "corpus/scripture/verses.jsonl",
-    "corpus/pageau/chapters/ch001/text.md",
-    "corpus/pageau/chapters/ch001/pages/page-009.png",
-]
+ROOT = PROJECT_ROOT
 
-FORBIDDEN_OLD_ARTIFACT_NAMES = [
-    "pageau_symbolic_map.json",
-    "pageau_verse_index.json",
-    "chapters.jsonl",
-    "phronema_graph.duckdb",
-]
-
-JsonObject = dict[str, Any]
 GitIgnoredFn = Callable[[str], bool]
 GitListFilesFn = Callable[..., Iterable[str]]
 
 
 def json_load(root: Path, path: str) -> JsonObject:
-    """Load a JSON artifact relative to ``root``."""
-    return json.loads((root / path).read_text(encoding="utf-8"))
+    """Load a JSON artifact relative to ``root`` through the manifest seam."""
+    return load_manifest(root, path)
 
 
-def count_lines(root: Path, path: str) -> int:
+def count_text_lines(root: Path, path: str) -> int:
     """Count UTF-8 text lines in a source-private artifact."""
-    with (root / path).open(encoding="utf-8") as f:
-        return sum(1 for _ in f)
+    return count_lines(Path(root) / path)
 
 
 def git_ignored(path: str, root: Path = ROOT) -> bool:
     """Return whether git ignore rules protect ``path``."""
-    return subprocess.run(["git", "check-ignore", "-q", path], cwd=root).returncode == 0
+    return GitAdapter(root).check_ignored(path)
 
 
 def git_list_files(root: Path = ROOT, *args: str) -> list[str]:
     """Return tracked or untracked git paths from ``git ls-files``."""
-    return subprocess.check_output(["git", "ls-files", *args], cwd=root, text=True).splitlines()
+    return GitAdapter(root).list_files(*args)
 
 
 def _add_json_error(errors: list[str], root: Path, path: str) -> JsonObject:
@@ -61,16 +64,13 @@ def _add_json_error(errors: list[str], root: Path, path: str) -> JsonObject:
         errors.append(f"missing required JSON artifact: {path}")
     except json.JSONDecodeError as exc:
         errors.append(f"invalid JSON artifact {path}: {exc}")
+    except ManifestValidationError as exc:
+        errors.append(str(exc))
     return {}
 
 
 def _forbidden_artifact_errors(paths: Iterable[str], label: str) -> list[str]:
-    errors: list[str] = []
-    forbidden = set(FORBIDDEN_OLD_ARTIFACT_NAMES)
-    for rel in paths:
-        if Path(rel).name in forbidden:
-            errors.append(f"forbidden old generated artifact is {label}: {rel}")
-    return errors
+    return forbidden_artifact_errors(paths, label)
 
 
 def validate_phase1(
@@ -85,14 +85,22 @@ def validate_phase1(
     git_ignored_fn = git_ignored_fn or (lambda path: git_ignored(path, root=root))
     git_list_files_fn = git_list_files_fn or (lambda *args: git_list_files(root, *args))
 
+    errors.extend(validate_agent_contract_file(root))
+    errors.extend(validate_gitignore_file(root))
+
     scripture = _add_json_error(errors, root, "corpus/manifests/scripture_manifest.json")
     pageau = _add_json_error(errors, root, "corpus/manifests/pageau_manifest.json")
+
+    if scripture:
+        errors.extend(validate_scripture_manifest_shape(scripture))
+    if pageau:
+        errors.extend(validate_pageau_manifest_shape(pageau))
 
     if scripture and scripture.get("book_count") != EXPECTED_SCRIPTURE_BOOKS:
         errors.append(f"expected {EXPECTED_SCRIPTURE_BOOKS} scripture books, got {scripture.get('book_count')}")
     if scripture:
         try:
-            verse_lines = count_lines(root, "corpus/scripture/verses.jsonl")
+            verse_lines = count_text_lines(root, "corpus/scripture/verses.jsonl")
         except FileNotFoundError:
             errors.append("missing scripture JSONL: corpus/scripture/verses.jsonl")
         else:

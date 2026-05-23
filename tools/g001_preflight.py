@@ -3,47 +3,45 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
-import shutil
-import subprocess
+import sys
 from pathlib import Path
+
+if __package__ in {None, ""}:  # Keep direct `python tools/*.py` entrypoints import-safe.
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from typing import Any
 
-ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_OUTPUT = ROOT / "tests" / "fixtures" / "g001" / "preflight_evidence.json"
+from loc_core.adapters import CommandExecutionError, CommandRunner, GitAdapter
+from loc_core.contracts import FORBIDDEN_OLD_ARTIFACT_NAMES, REQUIRED_IGNORED_PATHS
+from loc_core.manifests import load_manifest, sha256_file, write_json
+from loc_core.paths import PROJECT_ROOT
 
-try:  # Support both `python -m tools.g001_preflight` and `python tools/g001_preflight.py`.
-    from tools.validate_phase1 import FORBIDDEN_OLD_ARTIFACT_NAMES, REQUIRED_IGNORED_PATHS
-except ModuleNotFoundError:  # pragma: no cover - exercised by script entrypoint.
-    from validate_phase1 import FORBIDDEN_OLD_ARTIFACT_NAMES, REQUIRED_IGNORED_PATHS
+ROOT = PROJECT_ROOT
+DEFAULT_OUTPUT = ROOT / "tests" / "fixtures" / "g001" / "preflight_evidence.json"
 
 
 def sha256(path: Path) -> str:
-    h = hashlib.sha256()
-    with path.open("rb") as f:
-        for chunk in iter(lambda: f.read(1024 * 1024), b""):
-            h.update(chunk)
-    return h.hexdigest()
+    return sha256_file(path)
 
 
 def json_load(root: Path, rel_path: str) -> dict[str, Any]:
-    return json.loads((root / rel_path).read_text(encoding="utf-8"))
+    return load_manifest(root, rel_path)
 
 
 def git_ignored(root: Path, path: str) -> bool:
-    return subprocess.run(["git", "check-ignore", "-q", path], cwd=root).returncode == 0
+    return GitAdapter(root).check_ignored(path)
 
 
 def git_paths(root: Path, *args: str) -> list[str]:
-    return subprocess.check_output(["git", "ls-files", *args], cwd=root, text=True).splitlines()
+    return GitAdapter(root).list_files(*args)
 
 
 def poppler_probe(command: str) -> dict[str, Any]:
-    binary = shutil.which(command)
-    if not binary:
+    runner = CommandRunner(ROOT)
+    try:
+        probe = runner.run((command, "-v"), check=False)
+    except CommandExecutionError:
         return {"command": command, "available": False, "version_probe_exit_code": None}
-    probe = subprocess.run([command, "-v"], text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     return {
         "command": command,
         "available": True,
@@ -97,6 +95,7 @@ def collect_evidence(root: Path = ROOT) -> dict[str, Any]:
         for rel in [*tracked, *untracked]
         if Path(rel).name in set(FORBIDDEN_OLD_ARTIFACT_NAMES)
     )
+    pyproject_text = (root / "pyproject.toml").read_text(encoding="utf-8")
     evidence = {
         "artifact": "g001_preflight_evidence",
         "scope": "pre-refactor evidence and regression harness only",
@@ -154,14 +153,14 @@ def collect_evidence(root: Path = ROOT) -> dict[str, Any]:
             "required_ignored_paths": [
                 {"path": path, "ignored": git_ignored(root, path)} for path in REQUIRED_IGNORED_PATHS
             ],
-            "forbidden_old_artifact_names": FORBIDDEN_OLD_ARTIFACT_NAMES,
+            "forbidden_old_artifact_names": list(FORBIDDEN_OLD_ARTIFACT_NAMES),
             "forbidden_old_artifact_paths_seen": forbidden,
         },
         "dependency_policy": {
             "pyproject_path": "pyproject.toml",
-            "dependencies_empty": 'dependencies = []' in (root / "pyproject.toml").read_text(encoding="utf-8"),
+            "dependencies_empty": "dependencies = []" in pyproject_text,
             "no_pytest_or_pyyaml_declared": all(
-                token not in (root / "pyproject.toml").read_text(encoding="utf-8").lower()
+                token not in pyproject_text.lower()
                 for token in ("pytest", "pyyaml")
             ),
         },
@@ -174,8 +173,7 @@ def main() -> int:
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     args = parser.parse_args()
     evidence = collect_evidence(ROOT)
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(evidence, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    write_json(args.output, evidence)
     try:
         output = str(args.output.relative_to(ROOT))
     except ValueError:

@@ -9,6 +9,7 @@ import warnings
 from pathlib import Path
 from unittest import mock
 
+from loc_core import contracts
 from tools import validate_phase1
 
 
@@ -16,6 +17,15 @@ class ValidatePhase1Tests(unittest.TestCase):
     def make_valid_corpus(self) -> tuple[tempfile.TemporaryDirectory[str], Path]:
         tmp = tempfile.TemporaryDirectory()
         root = Path(tmp.name)
+        (root / "docs").mkdir(parents=True)
+        (root / "docs/agent_contract.yaml").write_text(
+            (Path(__file__).resolve().parents[1] / "docs/agent_contract.yaml").read_text(encoding="utf-8"),
+            encoding="utf-8",
+        )
+        (root / ".gitignore").write_text(
+            (Path(__file__).resolve().parents[1] / ".gitignore").read_text(encoding="utf-8"),
+            encoding="utf-8",
+        )
         (root / "corpus/manifests").mkdir(parents=True)
         (root / "corpus/scripture").mkdir(parents=True)
         (root / "corpus/scripture/verses.jsonl").write_text(
@@ -124,6 +134,12 @@ class ValidatePhase1Tests(unittest.TestCase):
             "forbidden old generated artifact is trackable: tmp/phronema_graph.duckdb",
             result["errors"],
         )
+
+    def test_validator_uses_shared_contract_seam_values(self) -> None:
+        self.assertEqual(validate_phase1.EXPECTED_SCRIPTURE_BOOKS, contracts.EXPECTED_SCRIPTURE_BOOKS)
+        self.assertEqual(validate_phase1.EXPECTED_PAGEAU_PACKAGES, contracts.EXPECTED_PAGEAU_PACKAGES)
+        self.assertEqual(validate_phase1.REQUIRED_IGNORED_PATHS, contracts.REQUIRED_IGNORED_PATHS)
+        self.assertEqual(validate_phase1.FORBIDDEN_OLD_ARTIFACT_NAMES, contracts.FORBIDDEN_OLD_ARTIFACT_NAMES)
 
 
 if __name__ == "__main__":
