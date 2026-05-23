@@ -1,0 +1,31 @@
+artifact: agent_contract
+status: active
+phase: 1
+mission: clean_room_orthodox_symbolic_intelligence
+source_policy:
+  include_phase_1:
+    - scripture_markdown_mirror
+    - scripture_generated_jsonl
+    - pageau_pdf_local
+    - pageau_neutral_chapter_extraction_local
+  exclude_phase_1:
+    - prior_pageau_symbolic_maps
+    - prior_pageau_verse_index
+    - prior_symbolic_embeddings
+    - prior_symbolic_graph_annotations
+    - prior_chapter_analyses
+    - orthodox_witness_layer
+custody:
+  full_text_sources: local_only_gitignored
+  generated_full_text_extractions: local_only_gitignored
+  commit_worthy:
+    - tools
+    - schemas
+    - manifests_without_full_verbatim_text
+    - checksums
+    - decisions
+reading_protocol:
+  order: strict_sequential
+  start: pageau_chapter_1
+  checkpoint_1: after_chapter_4
+  early_capture: loose_not_fixed_schema

@@ -1,0 +1,10 @@
+[project]
+name = "language-of-creation"
+version = "0.1.0"
+description = "Clean-room agent-native Orthodox symbolic intelligence laboratory"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.loc]
+phase = 1
+source_policy = "source-private-artifact-versioned"
