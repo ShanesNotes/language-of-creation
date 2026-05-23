@@ -50,3 +50,15 @@ first_build: scaffold_plus_clean_extraction_only
 first_reading: strict_sequential_from_chapter_1
 first_checkpoint: after_chapters_1_to_4
 ```
+
+## Phase 1 preflight/regression harness
+
+G001 locks the current clean-room extraction baseline before extractor migration. The runbook is `docs/g001-preflight-regression-harness.md`.
+
+```yaml
+g001_preflight:
+  scope: documentation_evidence_tests_only
+  forbids: [extractor_movement, new_dependencies, ultragoal_mutation, pageau_interpretation]
+  worker_source_private_absence: not_project_failure
+  full_source_private_validation: leader_workspace_only
+```

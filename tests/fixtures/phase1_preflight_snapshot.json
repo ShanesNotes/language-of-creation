@@ -1,0 +1,126 @@
+{
+  "artifact": "phase1_preflight_snapshot",
+  "captured_for": "G001-preflight-evidence-and-regression-ha",
+  "captured_on": "2026-05-23",
+  "source_private_content_included": false,
+  "manifests": {
+    "scripture": {
+      "path": "corpus/manifests/scripture_manifest.json",
+      "file_sha256": "dbd765b8781ec3be4ce16825a45b6d3dc6073dd592fd01a292dad1e86838665f",
+      "artifact": "scripture_manifest",
+      "book_count": 76,
+      "verse_count": 35996,
+      "output": "corpus/scripture/verses.jsonl",
+      "output_sha256": "e3469de79043126da88688a92c9f234a4341bb60a00940da3cfe7ba54ca5900e"
+    },
+    "pageau": {
+      "path": "corpus/manifests/pageau_manifest.json",
+      "file_sha256": "e486be7e16d7bce7b4bb2995194465f8d99fd32f46bc83d41fff4d1a6f32c069",
+      "artifact": "pageau_manifest",
+      "source_pdf": "sources/pageau/language-of-creation.pdf",
+      "source_pdf_sha256": "7b5bf19b2b9f893562c65647b8585b274ce25bda2d027405ff8dc1c43525a5a8",
+      "package_count": 85,
+      "total_page_images": 278,
+      "rendered_pages": true,
+      "dpi": 120
+    }
+  },
+  "chapter_boundary_summary": {
+    "path": "sources/pageau/chapter_boundaries.json",
+    "file_sha256": "71e3319126dd4be673d36b0901399fa333518b9d42df3c245ca45cde54c0d3b8",
+    "chapter_count": 85,
+    "total_pages": 285,
+    "pdfinfo_pages": 285,
+    "total_pages_prior_manifest": 288,
+    "first_chapter": {
+      "ch": 0,
+      "title": "Introduction",
+      "start_page": 7,
+      "end_page": 8
+    },
+    "last_chapter": {
+      "ch": 84,
+      "title": "Interpreting the Bible with the Language of Creation",
+      "start_page": 284,
+      "end_page": 285,
+      "prior_end_page": 288
+    }
+  },
+  "chapter_manifest_samples": {
+    "intro": {
+      "path": "corpus/pageau/chapters/intro/manifest.json",
+      "file_sha256": "92f968c91dd3b60eaf7c7c08a89b043839d37a998dcf01c680c3f077d4436815",
+      "chapter_number": 0,
+      "chapter_slug": "intro",
+      "title": "Introduction",
+      "start_page": 7,
+      "end_page": 8,
+      "page_count": 2,
+      "text_sha256": "fe66dd5c9ea20c90bcca874aafbb4a740c39805a4f211e8c8e2c6e4178a81b69",
+      "char_count": 1352,
+      "interpretation_status": "not_started_neutral_extraction_only"
+    },
+    "ch001": {
+      "path": "corpus/pageau/chapters/ch001/manifest.json",
+      "file_sha256": "bddbe25f7eb50e81b60c49022a25c5ae5b5f0cae5838ee63113528196f259222",
+      "chapter_number": 1,
+      "chapter_slug": "ch001",
+      "title": "Spiritual and Material Perspectives",
+      "start_page": 9,
+      "end_page": 10,
+      "page_count": 2,
+      "text_sha256": "dab51cad1674490db9ea8bc8d965c4b65d2f862f4cd87db337ca9247e9fd3cb3",
+      "char_count": 2116,
+      "page_image_basenames": [
+        "page-009.png",
+        "page-010.png"
+      ],
+      "interpretation_status": "not_started_neutral_extraction_only"
+    },
+    "ch084": {
+      "path": "corpus/pageau/chapters/ch084/manifest.json",
+      "file_sha256": "e0a8d8e3c0e830067b158646ad191085973f704ffd818892c19763757b80e21e",
+      "chapter_number": 84,
+      "chapter_slug": "ch084",
+      "title": "Interpreting the Bible with the Language of Creation",
+      "start_page": 284,
+      "end_page": 285,
+      "page_count": 2,
+      "text_sha256": "451ea5ae6c6300eede840edf5ad443b24c7d49af2499b505b3e4dde2ebde71d3",
+      "char_count": 2899,
+      "interpretation_status": "not_started_neutral_extraction_only"
+    }
+  },
+  "page_image_manifest_pattern": {
+    "regex": "^page-\\d{3}\\.png$",
+    "sample_chapter": "ch001",
+    "sample_basenames": [
+      "page-009.png",
+      "page-010.png"
+    ]
+  },
+  "source_private_gitignore_probe_paths": [
+    "sources/pageau/language-of-creation.pdf",
+    "sources/scripture/osb_markdown/OT/01_GEN.md",
+    "corpus/scripture/verses.jsonl",
+    "corpus/pageau/chapters/ch001/text.md",
+    "corpus/pageau/chapters/ch001/pages/page-009.png",
+    "corpus/pageau/chapters/ch001/pages/page-9.png"
+  ],
+  "forbidden_old_artifact_names": [
+    "pageau_symbolic_map.json",
+    "pageau_verse_index.json",
+    "chapters.jsonl",
+    "phronema_graph.duckdb"
+  ],
+  "render_tool_preflight_commands": [
+    "pdftotext",
+    "pdftoppm"
+  ],
+  "equivalence_contract": {
+    "compare_manifest_file_sha256": true,
+    "compare_generated_output_sha256": true,
+    "compare_representative_chapter_manifest_sha256": true,
+    "allow_private_source_absence_in_unit_tests": true
+  }
+}

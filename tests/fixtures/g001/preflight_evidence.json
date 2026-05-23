@@ -1,0 +1,210 @@
+{
+  "artifact": "g001_preflight_evidence",
+  "scope": "pre-refactor evidence and regression harness only",
+  "clean_room_note": "No source text, PDF bytes, image bytes, symbolic captures, or interpretive Pageau content are included.",
+  "top_manifests": {
+    "scripture": {
+      "path": "corpus/manifests/scripture_manifest.json",
+      "file_sha256": "dbd765b8781ec3be4ce16825a45b6d3dc6073dd592fd01a292dad1e86838665f",
+      "artifact": "scripture_manifest",
+      "source": "sources/scripture/osb_markdown",
+      "output": "corpus/scripture/verses.jsonl",
+      "book_count": 76,
+      "verse_count": 35996,
+      "output_sha256": "e3469de79043126da88688a92c9f234a4341bb60a00940da3cfe7ba54ca5900e"
+    },
+    "pageau": {
+      "path": "corpus/manifests/pageau_manifest.json",
+      "file_sha256": "e486be7e16d7bce7b4bb2995194465f8d99fd32f46bc83d41fff4d1a6f32c069",
+      "artifact": "pageau_manifest",
+      "source_pdf": "sources/pageau/language-of-creation.pdf",
+      "source_pdf_sha256": "7b5bf19b2b9f893562c65647b8585b274ce25bda2d027405ff8dc1c43525a5a8",
+      "chapter_boundaries": "sources/pageau/chapter_boundaries.json",
+      "package_count": 85,
+      "rendered_pages": true,
+      "dpi": 120
+    },
+    "chapter_boundaries": {
+      "path": "sources/pageau/chapter_boundaries.json",
+      "file_sha256": "71e3319126dd4be673d36b0901399fa333518b9d42df3c245ca45cde54c0d3b8",
+      "artifact": "pageau_chapter_boundaries",
+      "status": "neutral_source_location_metadata",
+      "total_pages": 285,
+      "pdfinfo_pages": 285
+    }
+  },
+  "representative_chapter_packages": {
+    "intro": {
+      "path": "corpus/pageau/chapters/intro/manifest.json",
+      "file_sha256": "92f968c91dd3b60eaf7c7c08a89b043839d37a998dcf01c680c3f077d4436815",
+      "metadata": {
+        "artifact": "pageau_chapter_package",
+        "chapter_number": 0,
+        "chapter_slug": "intro",
+        "title": "Introduction",
+        "start_page": 7,
+        "end_page": 8,
+        "page_count": 2,
+        "text_path": "corpus/pageau/chapters/intro/text.md",
+        "text_sha256": "fe66dd5c9ea20c90bcca874aafbb4a740c39805a4f211e8c8e2c6e4178a81b69",
+        "char_count": 1352,
+        "page_images": [
+          "corpus/pageau/chapters/intro/pages/page-007.png",
+          "corpus/pageau/chapters/intro/pages/page-008.png"
+        ],
+        "interpretation_status": "not_started_neutral_extraction_only"
+      }
+    },
+    "ch001": {
+      "path": "corpus/pageau/chapters/ch001/manifest.json",
+      "file_sha256": "bddbe25f7eb50e81b60c49022a25c5ae5b5f0cae5838ee63113528196f259222",
+      "metadata": {
+        "artifact": "pageau_chapter_package",
+        "chapter_number": 1,
+        "chapter_slug": "ch001",
+        "title": "Spiritual and Material Perspectives",
+        "start_page": 9,
+        "end_page": 10,
+        "page_count": 2,
+        "text_path": "corpus/pageau/chapters/ch001/text.md",
+        "text_sha256": "dab51cad1674490db9ea8bc8d965c4b65d2f862f4cd87db337ca9247e9fd3cb3",
+        "char_count": 2116,
+        "page_images": [
+          "corpus/pageau/chapters/ch001/pages/page-009.png",
+          "corpus/pageau/chapters/ch001/pages/page-010.png"
+        ],
+        "interpretation_status": "not_started_neutral_extraction_only"
+      }
+    },
+    "ch004": {
+      "path": "corpus/pageau/chapters/ch004/manifest.json",
+      "file_sha256": "2edc25dfb698e618e6dfc622d1c38ea21d0e6456640be68630ef640b9c869fb0",
+      "metadata": {
+        "artifact": "pageau_chapter_package",
+        "chapter_number": 4,
+        "chapter_slug": "ch004",
+        "title": "Reconstructing the Language of Creation",
+        "start_page": 16,
+        "end_page": 20,
+        "page_count": 5,
+        "text_path": "corpus/pageau/chapters/ch004/text.md",
+        "text_sha256": "da17e36e7ae6df297da60d4bbf2c919b3bf5ea0a518cd639874e81c44ee863d2",
+        "char_count": 5258,
+        "page_images": [
+          "corpus/pageau/chapters/ch004/pages/page-016.png",
+          "corpus/pageau/chapters/ch004/pages/page-017.png",
+          "corpus/pageau/chapters/ch004/pages/page-018.png",
+          "corpus/pageau/chapters/ch004/pages/page-019.png",
+          "corpus/pageau/chapters/ch004/pages/page-020.png"
+        ],
+        "interpretation_status": "not_started_neutral_extraction_only"
+      }
+    },
+    "ch084": {
+      "path": "corpus/pageau/chapters/ch084/manifest.json",
+      "file_sha256": "e0a8d8e3c0e830067b158646ad191085973f704ffd818892c19763757b80e21e",
+      "metadata": {
+        "artifact": "pageau_chapter_package",
+        "chapter_number": 84,
+        "chapter_slug": "ch084",
+        "title": "Interpreting the Bible with the Language of Creation",
+        "start_page": 284,
+        "end_page": 285,
+        "page_count": 2,
+        "text_path": "corpus/pageau/chapters/ch084/text.md",
+        "text_sha256": "451ea5ae6c6300eede840edf5ad443b24c7d49af2499b505b3e4dde2ebde71d3",
+        "char_count": 2899,
+        "page_images": [
+          "corpus/pageau/chapters/ch084/pages/page-284.png",
+          "corpus/pageau/chapters/ch084/pages/page-285.png"
+        ],
+        "interpretation_status": "not_started_neutral_extraction_only"
+      }
+    }
+  },
+  "page_image_filename_pattern": {
+    "source": "representative package manifest page_images",
+    "observed_names": [
+      "page-007.png",
+      "page-008.png",
+      "page-009.png",
+      "page-010.png",
+      "page-016.png",
+      "page-017.png",
+      "page-018.png",
+      "page-019.png",
+      "page-020.png",
+      "page-284.png",
+      "page-285.png"
+    ],
+    "zero_padded_pattern": "page-###.png"
+  },
+  "chapter_boundary_coverage": {
+    "boundary_count": 85,
+    "manifest_chapter_count": 85,
+    "boundary_total_pages": 278,
+    "manifest_total_pages": 278,
+    "first_boundary": {
+      "ch": 0,
+      "title": "Introduction",
+      "start_page": 7,
+      "end_page": 8
+    },
+    "last_boundary": {
+      "ch": 84,
+      "title": "Interpreting the Bible with the Language of Creation",
+      "start_page": 284,
+      "end_page": 285,
+      "prior_end_page": 288
+    },
+    "boundary_manifest_mismatches": []
+  },
+  "poppler_probe": {
+    "pdftotext": {
+      "command": "pdftotext",
+      "available": true,
+      "version_probe_exit_code": 0
+    },
+    "pdftoppm": {
+      "command": "pdftoppm",
+      "available": true,
+      "version_probe_exit_code": 0
+    }
+  },
+  "gitignore_custody": {
+    "required_ignored_paths": [
+      {
+        "path": "sources/pageau/language-of-creation.pdf",
+        "ignored": true
+      },
+      {
+        "path": "sources/scripture/osb_markdown/OT/01_GEN.md",
+        "ignored": true
+      },
+      {
+        "path": "corpus/scripture/verses.jsonl",
+        "ignored": true
+      },
+      {
+        "path": "corpus/pageau/chapters/ch001/text.md",
+        "ignored": true
+      },
+      {
+        "path": "corpus/pageau/chapters/ch001/pages/page-009.png",
+        "ignored": true
+      }
+    ],
+    "forbidden_old_artifact_names": [
+      "pageau_symbolic_map.json",
+      "pageau_verse_index.json",
+      "chapters.jsonl",
+      "phronema_graph.duckdb"
+    ],
+    "forbidden_old_artifact_paths_seen": []
+  },
+  "dependency_policy": {
+    "pyproject_path": "pyproject.toml",
+    "dependencies_empty": true,
+    "no_pytest_or_pyyaml_declared": true
+  }
+}
