@@ -11,6 +11,7 @@ from typing import Iterable
 
 # Manifest evidence locked by G001 preflight fixtures.
 EXPECTED_SCRIPTURE_BOOKS = 76
+EXPECTED_SCRIPTURE_VERSES = 35_996
 EXPECTED_PAGEAU_PACKAGES = 85
 
 # `.gitignore` custody probes required by ADR-0001 and docs/agent_contract.yaml.

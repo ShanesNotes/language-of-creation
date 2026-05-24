@@ -4,8 +4,6 @@ from __future__ import annotations
 import importlib
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any
-
 from loc_core.adapters import GitAdapter
 from loc_core.contracts import (
     FORBIDDEN_OLD_ARTIFACT_NAMES,
@@ -18,6 +16,7 @@ from loc_core.manifests import JsonObject, sha256_file
 from loc_core.pageau_extraction import extract_pageau
 from loc_core.paths import PROJECT_ROOT
 from loc_core.scripture_extraction import extract_scripture
+from loc_core.validation import validate_phase1
 
 GENERATED_ARTIFACT_PATTERNS = (
     "corpus/scripture/verses.jsonl",
@@ -31,9 +30,7 @@ GENERATED_ARTIFACT_PATTERNS = (
 IMPORT_CHECK_MODULES = (
     "loc_core.scripture_extraction",
     "loc_core.pageau_extraction",
-    "tools.extract_scripture",
-    "tools.extract_pageau",
-    "tools.validate_phase1",
+    "loc_core.validation",
 )
 
 
@@ -88,7 +85,7 @@ def compare_snapshots(before: dict[str, str], after: dict[str, str]) -> JsonObje
 
 
 def check_import_model() -> JsonObject:
-    """Import CLI wrappers and package modules without executing extraction."""
+    """Import core package modules without executing extraction."""
     imported = []
     for module_name in IMPORT_CHECK_MODULES:
         importlib.import_module(module_name)
@@ -114,9 +111,7 @@ def run_custody_gate(root: Path = PROJECT_ROOT) -> list[str]:
 
 
 def run_validation(root: Path = PROJECT_ROOT) -> JsonObject:
-    """Run the current Phase 1 validator through its public function."""
-    from tools.validate_phase1 import validate_phase1
-
+    """Run Phase 1 validation through the loc_core validation seam."""
     return validate_phase1(Path(root).resolve())
 
 
@@ -155,7 +150,7 @@ def run_phase1(
             StepResult(
                 "import_model",
                 "passed",
-                "CLI wrappers and package modules imported without executing extraction",
+                "Core package modules imported without executing extraction",
                 details=import_details,
             )
         )

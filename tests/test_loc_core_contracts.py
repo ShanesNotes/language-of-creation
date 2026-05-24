@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 class LocCoreContractsTests(unittest.TestCase):
     def test_contract_constants_match_phase1_evidence(self) -> None:
         self.assertEqual(contracts.EXPECTED_SCRIPTURE_BOOKS, 76)
+        self.assertEqual(contracts.EXPECTED_SCRIPTURE_VERSES, 35_996)
         self.assertEqual(contracts.EXPECTED_PAGEAU_PACKAGES, 85)
         self.assertEqual(
             tuple(contracts.REQUIRED_IGNORED_PATHS),

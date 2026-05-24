@@ -94,6 +94,14 @@ class PipelineRunTests(unittest.TestCase):
             "output_equivalence",
         ])
 
+
+    def test_loc_core_pipeline_does_not_import_tool_wrapper_modules(self) -> None:
+        source = Path(pipeline.__file__).read_text(encoding="utf-8")
+
+        self.assertNotIn("from tools", source)
+        self.assertNotIn("tools.validate_phase1", source)
+        self.assertEqual(pipeline.validate_phase1.__module__, "loc_core.validation")
+
     def test_run_phase1_reports_structured_custody_failure_hint(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

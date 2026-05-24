@@ -16,14 +16,27 @@ from loc_core.pipeline import run_phase1
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--no-render-pages", action="store_true", help="Skip Pageau page rendering; validation may fail on a fresh corpus.")
+    render_group = parser.add_mutually_exclusive_group()
+    render_group.add_argument(
+        "--render-pages",
+        dest="render_pages",
+        action="store_true",
+        default=True,
+        help="Render Pageau page images (default; explicit alias for the Phase 1 spec command).",
+    )
+    render_group.add_argument(
+        "--no-render-pages",
+        dest="render_pages",
+        action="store_false",
+        help="Skip Pageau page rendering; validation may fail on a fresh corpus.",
+    )
     parser.add_argument("--dpi", type=int, default=120)
     parser.add_argument("--no-equivalence-check", action="store_true", help="Skip generated-artifact hash comparison against the pre-run snapshot.")
     args = parser.parse_args(argv)
 
     result = run_phase1(
         PROJECT_ROOT,
-        render_pages=not args.no_render_pages,
+        render_pages=args.render_pages,
         dpi=args.dpi,
         check_equivalence=not args.no_equivalence_check,
     )

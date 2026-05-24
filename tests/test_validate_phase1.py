@@ -28,11 +28,12 @@ class ValidatePhase1Tests(unittest.TestCase):
         )
         (root / "corpus/manifests").mkdir(parents=True)
         (root / "corpus/scripture").mkdir(parents=True)
+        verse_count = contracts.EXPECTED_SCRIPTURE_VERSES
         (root / "corpus/scripture/verses.jsonl").write_text(
-            '{"anchor":"GEN.1:1"}\n{"anchor":"GEN.1:2"}\n', encoding="utf-8"
+            ''.join(f'{{"anchor":"TST.{index}"}}\n' for index in range(verse_count)), encoding="utf-8"
         )
         (root / "corpus/manifests/scripture_manifest.json").write_text(
-            json.dumps({"artifact": "scripture_manifest", "book_count": 76, "verse_count": 2}),
+            json.dumps({"artifact": "scripture_manifest", "book_count": 76, "verse_count": verse_count}),
             encoding="utf-8",
         )
         chapters = []
@@ -83,14 +84,14 @@ class ValidatePhase1Tests(unittest.TestCase):
             code = validate_phase1.main()
         return code, json.loads(stdout.getvalue())
 
-    def test_valid_minimal_corpus_passes_with_structured_summary(self) -> None:
+    def test_valid_corpus_passes_with_structured_summary(self) -> None:
         tmp, root = self.make_valid_corpus()
         with tmp:
             code, result = self.run_validator(root)
         self.assertEqual(code, 0)
         self.assertEqual(result["status"], "passed")
         self.assertEqual(result["scripture_books"], 76)
-        self.assertEqual(result["scripture_verses"], 2)
+        self.assertEqual(result["scripture_verses"], contracts.EXPECTED_SCRIPTURE_VERSES)
         self.assertEqual(result["pageau_packages"], 85)
         self.assertEqual(result["pageau_page_images"], 85)
         self.assertEqual(result["errors"], [])
@@ -113,6 +114,24 @@ class ValidatePhase1Tests(unittest.TestCase):
         errors = result["errors"]
         self.assertIn("expected 85 Pageau packages, got 84", errors)
         self.assertIn("source-private path not gitignored: corpus/pageau/chapters/ch001/pages/page-009.png", errors)
+
+    def test_validator_enforces_expected_scripture_verse_count(self) -> None:
+        tmp, root = self.make_valid_corpus()
+        with tmp:
+            verse_count = contracts.EXPECTED_SCRIPTURE_VERSES - 1
+            (root / "corpus/scripture/verses.jsonl").write_text(
+                "".join(f'{{"anchor":"TST.{index}"}}\n' for index in range(verse_count)), encoding="utf-8"
+            )
+            (root / "corpus/manifests/scripture_manifest.json").write_text(
+                json.dumps({"artifact": "scripture_manifest", "book_count": 76, "verse_count": verse_count}),
+                encoding="utf-8",
+            )
+            code, result = self.run_validator(root)
+        self.assertEqual(code, 1)
+        self.assertIn(
+            f"expected {contracts.EXPECTED_SCRIPTURE_VERSES} scripture verses, got {verse_count}",
+            result["errors"],
+        )
 
     def test_forbidden_old_untracked_artifact_names_fail_validation(self) -> None:
         tmp, root = self.make_valid_corpus()
@@ -137,6 +156,7 @@ class ValidatePhase1Tests(unittest.TestCase):
 
     def test_validator_uses_shared_contract_seam_values(self) -> None:
         self.assertEqual(validate_phase1.EXPECTED_SCRIPTURE_BOOKS, contracts.EXPECTED_SCRIPTURE_BOOKS)
+        self.assertEqual(validate_phase1.EXPECTED_SCRIPTURE_VERSES, contracts.EXPECTED_SCRIPTURE_VERSES)
         self.assertEqual(validate_phase1.EXPECTED_PAGEAU_PACKAGES, contracts.EXPECTED_PAGEAU_PACKAGES)
         self.assertEqual(validate_phase1.REQUIRED_IGNORED_PATHS, contracts.REQUIRED_IGNORED_PATHS)
         self.assertEqual(validate_phase1.FORBIDDEN_OLD_ARTIFACT_NAMES, contracts.FORBIDDEN_OLD_ARTIFACT_NAMES)
