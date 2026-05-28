@@ -154,6 +154,7 @@ class RunOptions:
     poll_seconds: float = 5.0
     timeout_minutes: float = 0.0
     allow_pending_reader: bool = False
+    auto_commit: bool = True
 
 
 class TmuxAdapter:
@@ -476,11 +477,13 @@ class CouncilOrchestrator:
         if scribe_result.get("status") != "passed":
             return scribe_result
 
+        commit = self.commit_chapter_artifacts(chapter, options.agents) if options.auto_commit else {"status": "skipped", "reason": "auto_commit_disabled"}
+
         compaction = self.run_compaction_hooks(chapter, options) if options.compact_between_chapters else {"status": "skipped"}
         if compaction.get("status") == "blocked":
             return self.blocked(chapter, "compaction_hook_failed", compaction)
 
-        result = {"chapter": chapter, "chapter_slug": chapter_slug, "status": "completed", "phase": "completed", "synthesis_gate": scribe_result.get("synthesis_gate"), "compaction": compaction}
+        result = {"chapter": chapter, "chapter_slug": chapter_slug, "status": "completed", "phase": "completed", "synthesis_gate": scribe_result.get("synthesis_gate"), "auto_commit": commit, "compaction": compaction}
         self.write_state(chapter=chapter, phase="completed", pending_agents=[], prompts=prompt_paths, scribe_strategy=self.config.scribe.mode, last_error=None, dry_run=False)
         self.append_event("chapter_completed", result)
         return result
@@ -512,6 +515,41 @@ class CouncilOrchestrator:
     def synthesis_gate(self, chapter: int) -> JsonObject:
         rel = Path("wiki") / "sources" / f"council-synthesis-{slug(chapter)}.md"
         return validate_council_synthesis_file(rel, self.root)
+
+    def commit_chapter_artifacts(self, chapter: int, agents: Iterable[str]) -> JsonObject:
+        """Commit the chapter's council synthesis and first-pass journals once the gate passes.
+
+        Keeps the git record in lockstep with the study record so an autonomous
+        run cannot leave chapter gates uncommitted. A git failure is reported but
+        does not block chapter completion; the synthesis files are already on disk.
+        """
+        chapter_slug = slug(chapter)
+        candidates = [(Path("wiki") / "sources" / f"council-synthesis-{chapter_slug}.md").as_posix()]
+        candidates.extend(f"agent_wikis/{agent}/{chapter_slug}-first-pass.md" for agent in parse_agents(agents))
+        existing = [rel for rel in candidates if (self.root / rel).exists()]
+        if not existing:
+            return self._auto_commit_event(chapter, {"status": "skipped", "reason": "no_artifacts", "paths": []})
+
+        add = self.runner.run(["git", "add", "--", *existing], cwd=self.root)
+        if add.returncode != 0:
+            return self._auto_commit_event(chapter, {"status": "failed", "reason": "git_add_failed", "paths": existing, **command_output_sizes(add)})
+
+        staged = self.runner.run(["git", "diff", "--cached", "--quiet", "--", *existing], cwd=self.root)
+        if staged.returncode == 0:
+            return self._auto_commit_event(chapter, {"status": "skipped", "reason": "no_changes", "paths": existing})
+
+        message = (
+            f"Council synthesis: Pageau Chapter {chapter}\n\n"
+            "Auto-committed by the council orchestrator after the synthesis gate passed.\n"
+        )
+        commit = self.runner.run(["git", "commit", "-m", message, "--", *existing], cwd=self.root)
+        if commit.returncode != 0:
+            return self._auto_commit_event(chapter, {"status": "failed", "reason": "git_commit_failed", "paths": existing, **command_output_sizes(commit)})
+        return self._auto_commit_event(chapter, {"status": "committed", "paths": existing})
+
+    def _auto_commit_event(self, chapter: int, payload: JsonObject) -> JsonObject:
+        self.append_event("auto_commit", {"chapter": chapter, **payload})
+        return payload
 
     def wait_for_journal_gate(self, chapter: int, agents: Iterable[str], options: RunOptions) -> JsonObject:
         return self._wait(lambda: self.journal_gate(chapter, agents), options)

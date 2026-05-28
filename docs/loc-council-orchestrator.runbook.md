@@ -128,6 +128,27 @@ python3 tools/run_council_loop.py --config .omx/council-orchestrator.json --comp
 
 Each agent with `compact_text` receives that text via tmux buffer paste. Default failure policy is `block`, so stale/unknown terminal state stops before the next chapter.
 
+## Auto-commit guardrail
+
+Auto-commit is **on by default**. After a chapter's synthesis gate passes, the
+orchestrator commits exactly that chapter's `wiki/sources/council-synthesis-chNNN.md`
+and the three `agent_wikis/{agent}/chNNN-first-pass.md` journals, so an
+autonomous run cannot leave chapter gates uncommitted (the failure mode that
+stranded chapters 14-38 in the working tree before 2026-05-28).
+
+- Only those pathspecs are committed (`git commit -- <paths>`); unrelated staged
+  changes are left alone.
+- If nothing changed for those paths, the commit is skipped.
+- A `git` failure is recorded in the result and `events.jsonl` (`auto_commit`)
+  but does **not** block chapter completion — the synthesis files are already on
+  disk. Surface and resolve git failures from the event log.
+- Disable with `--no-auto-commit` (e.g. when piloting or committing by hand).
+
+```bash
+python3 tools/run_council_loop.py --start 31 --end 31 --timeout-minutes 20   # auto-commit on
+python3 tools/run_council_loop.py --start 31 --end 31 --no-auto-commit       # opt out
+```
+
 ## State and recovery
 
 State/logs live under:

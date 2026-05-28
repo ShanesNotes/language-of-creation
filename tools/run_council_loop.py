@@ -40,6 +40,7 @@ def add_run_args(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--poll-seconds", type=float, default=5.0, help="Seconds between gate polls when timeout is nonzero.")
     parser.add_argument("--timeout-minutes", type=float, default=0.0, help="Minutes to poll journal/synthesis gates. Default 0 checks once and returns waiting state.")
     parser.add_argument("--allow-pending-reader", action="store_true", help="Allow launch prompts when reader visual transcripts are still pending.")
+    parser.add_argument("--no-auto-commit", action="store_true", help="Skip auto-committing the synthesis and journals after a chapter's gate passes.")
     parser.add_argument("--json", action="store_true", dest="json_output", help="Print JSON only.")
 
 
@@ -95,6 +96,7 @@ def main(argv: list[str] | None = None) -> int:
                     poll_seconds=float(args.poll_seconds),
                     timeout_minutes=float(args.timeout_minutes),
                     allow_pending_reader=bool(args.allow_pending_reader),
+                    auto_commit=not bool(args.no_auto_commit),
                 )
             )
     except OrchestratorError as exc:

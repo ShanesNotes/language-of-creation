@@ -147,6 +147,35 @@ class FakeRunner(SubprocessRunner):
         return [command for command in self.commands if command[: len(prefix)] == list(prefix)]
 
 
+class GitFakeRunner(FakeRunner):
+    """FakeRunner that answers git plumbing and lets a scribe pane "write" synthesis.
+
+    When ``synthesis_on_scribe`` is set, pasting the scribe prompt into ``%scribe``
+    creates a valid synthesis for that chapter, modelling the absent->present
+    transition the real scribe produces mid-run (which is what triggers the
+    auto-commit guardrail).
+    """
+
+    def __init__(self, root: Path, *, panes: set[str] | None = None, synthesis_on_scribe: int | None = None) -> None:
+        super().__init__(root, panes=panes)
+        self.synthesis_on_scribe = synthesis_on_scribe
+
+    def run(self, argv: Sequence[str], *, cwd: Path) -> CommandResult:
+        command = [str(part) for part in argv]
+        if command[:1] == ["git"]:
+            self.commands.append(command)
+            if command[1] == "diff":
+                return CommandResult(1)  # report differences so a commit happens
+            return CommandResult(0)
+        if (
+            self.synthesis_on_scribe is not None
+            and command[:2] == ["tmux", "paste-buffer"]
+            and command[command.index("-t") + 1] == "%scribe"
+        ):
+            write_valid_synthesis(self.root, self.synthesis_on_scribe)
+        return super().run(argv, cwd=cwd)
+
+
 def write_base(root: Path) -> None:
     (root / "AGENTS.md").write_text("# test agent contract\n", encoding="utf-8")
     (root / "CONTEXT.md").write_text("# test context\n", encoding="utf-8")
@@ -468,6 +497,51 @@ class CouncilOrchestratorTests(unittest.TestCase):
             self.assertIn("%configured", runner.panes)
             kill_commands = [command for command in runner.commands if command[:2] == ["tmux", "kill-pane"]]
             self.assertEqual(kill_commands, [["tmux", "kill-pane", "-t", "%spawn1"]])
+
+    def test_completed_chapter_auto_commits_synthesis_and_journals(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_base(root)
+            for agent in ("codex", "claude", "grok"):
+                write_journal(root, agent, 31)
+            runner = GitFakeRunner(root, panes={"%scribe"}, synthesis_on_scribe=31)
+            config = OrchestratorConfig(scribe=ScribeConfig(mode="scribe_pane", pane="%scribe"))
+            orchestrator = CouncilOrchestrator(root, config=config, runner=runner, tmux=TmuxAdapter(runner))
+
+            result = orchestrator.run(RunOptions(start="31", end=31, allow_pending_reader=True))
+
+            self.assertEqual(result["status"], "complete")
+            chapter = result["results"][0]
+            self.assertEqual(chapter["status"], "completed")
+            self.assertEqual(chapter["auto_commit"]["status"], "committed")
+            self.assertIn("wiki/sources/council-synthesis-ch031.md", chapter["auto_commit"]["paths"])
+            self.assertIn("agent_wikis/grok/ch031-first-pass.md", chapter["auto_commit"]["paths"])
+
+            commit_commands = runner.commands_starting("git", "commit")
+            self.assertEqual(len(commit_commands), 1)
+            self.assertIn("wiki/sources/council-synthesis-ch031.md", commit_commands[0])
+            self.assertIn("agent_wikis/codex/ch031-first-pass.md", commit_commands[0])
+
+            events = (root / ".omx/artifacts/loc-council-orchestrator/events.jsonl").read_text(encoding="utf-8")
+            self.assertIn("auto_commit", events)
+            self.assertIn("committed", events)
+
+    def test_no_auto_commit_option_skips_git(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_base(root)
+            for agent in ("codex", "claude", "grok"):
+                write_journal(root, agent, 31)
+            runner = GitFakeRunner(root, panes={"%scribe"}, synthesis_on_scribe=31)
+            config = OrchestratorConfig(scribe=ScribeConfig(mode="scribe_pane", pane="%scribe"))
+            orchestrator = CouncilOrchestrator(root, config=config, runner=runner, tmux=TmuxAdapter(runner))
+
+            result = orchestrator.run(RunOptions(start="31", end=31, allow_pending_reader=True, auto_commit=False))
+
+            chapter = result["results"][0]
+            self.assertEqual(chapter["status"], "completed")
+            self.assertEqual(chapter["auto_commit"]["reason"], "auto_commit_disabled")
+            self.assertEqual(runner.commands_starting("git"), [])
 
 
 if __name__ == "__main__":
