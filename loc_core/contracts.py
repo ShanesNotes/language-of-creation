@@ -20,6 +20,7 @@ REQUIRED_IGNORED_PATHS = (
     "sources/scripture/osb_markdown/OT/01_GEN.md",
     "corpus/scripture/verses.jsonl",
     "corpus/pageau/chapters/ch001/text.md",
+    "corpus/pageau/chapters/ch001/reader.md",
     "corpus/pageau/chapters/ch001/pages/page-009.png",
 )
 
@@ -74,6 +75,7 @@ GITIGNORE_REQUIRED_PATTERNS = (
     "sources/pageau/*.pdf",
     "corpus/scripture/verses.jsonl",
     "corpus/pageau/chapters/**/text.md",
+    "corpus/pageau/chapters/**/reader.md",
     "corpus/pageau/chapters/**/pages/",
 )
 

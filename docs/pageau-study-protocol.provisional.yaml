@@ -1,0 +1,100 @@
+artifact: pageau_study_protocol
+status: provisional_pre_reading
+phase: 1
+updated: 2026-05-25
+purpose: >
+  Orient agents before Pageau study without fixing the emergent symbolic
+  worldview-language in advance.
+pageau_count:
+  numbered_chapters: 84
+  corpus_packages: 85
+  note: Introduction is package/chapter_number 0; normal study sessions start at Chapter 1.
+study_surfaces:
+  study_wiki: wiki/
+  project_dev_wiki: omx_wiki/
+  first_pass_journals: agent_wikis/{agent_id}/
+  optional_scribe_capture: captures/pageau/loose/
+posture:
+  - Study like a highly intelligent student.
+  - Give dense attention to the Pageau chapter progression.
+  - Let the language evolve through reading.
+  - Use local Scripture as a broad curiosity-led resonance field.
+  - Prefer adaptive learning over rigid citation or premature taxonomy.
+  - In council mode, preserve each agent's independent first encounter before synthesis.
+hard_boundaries:
+  - Do not import old symbolic schemas, maps, graphs, embeddings, or chapter analyses.
+  - Do not create a fixed symbolic vocabulary from early impressions.
+  - Do not force early chapters into extraction or into non-extraction; let connections emerge from the reading and mark their maturity honestly.
+  - Do not publish source-private full text or long verbatim excerpts.
+modular_flow:
+  prepare:
+    intent: Load current chapter context and prior learning state.
+    actions:
+      - Read relevant chapter manifest and first-pass journal status.
+      - Review current wiki/ learning pages for posture and unresolved questions.
+      - Use omx_wiki/ only for project workflow/development records.
+      - Keep source-private text local-only.
+  read_pageau:
+    intent: Follow the chapter's own movement with high context density.
+    actions:
+      - Prefer the source-private `corpus/pageau/chapters/chNNN/reader.md` when present so the chapter is encountered as text plus page images plus neutral visual transcripts in one surface.
+      - If `reader.md` is missing, fall back to `text.md` plus direct inspection of `pages/*.png` as needed.
+      - Read the chapter sequentially.
+      - Track orienting moves, surprises, tensions, and emerging attention patterns.
+      - Avoid forcing a vocabulary before the text warrants it.
+  explore_scripture:
+    intent: Let local Scripture deepen curiosity without replacing Pageau sequence.
+    posture: broad_curiosity_branch_not_fixed_verse_quota
+    actions:
+      - Branch into local Scripture when Pageau raises a resonance, explicit reference, image, contrast, or question.
+      - Prefer actual local ingestion over pretrained biblical recall.
+      - Use cited references first when Pageau provides them; otherwise use targeted local search in corpus/scripture/verses.jsonl or contiguous reading in sources/scripture/osb_markdown/.
+      - Expand only while the branch sharpens the current Pageau question; stop when it becomes a separate study or begins to displace the chapter thread.
+      - Record exact references, the reason the branch opened, and what should be revisited; avoid long quotation or source dumps.
+      - Return to the Pageau chapter after the exploration branch.
+  agent_journal:
+    intent: Preserve independent chapter-local observations without hardening them.
+    actions:
+      - Write the agent-specific first-pass journal under agent_wikis/{agent_id}/chNNN-first-pass.md.
+      - Do not write captures/pageau/loose/chNNN.json during independent first-pass study.
+      - Keep observations provisional and close to the reading event.
+      - Mark strong but under-read patterns as not ready to name.
+      - Include a brief resistance check: where did the reading strain, or was no resistance found?
+      - Preserve philology / translation tensions by recording Pageau wording alongside local OSB/LXX wording when terms matter.
+      - Note diagram status when diagrams carry interpretive weight: prose claim, visible diagram evidence, transcript pending, or transcript complete.
+  journal:
+    intent: Preserve first-pass agent learning and cross-session posture shifts.
+    actions:
+      - Write independent first-pass chapter journals under agent_wikis/{agent_id}/ before council synthesis.
+      - Add shared study wiki entries under wiki/ for evolving understanding, questions, tensions, and method improvements only when they should guide future reading.
+      - Link related wiki pages when patterns recur.
+      - Distinguish learning synthesis from final symbolic language.
+      - In council mode, write an agent-specific journal before reading other agents' notes.
+  council_dialogue:
+    intent: Let Codex, Claude, Grok, or other agents compare encounters after independent study.
+    actions:
+      - Keep first-pass agent journals separate.
+      - Use user dialogue to compare convergences, disagreements, and blind spots.
+      - Create a council synthesis source page under wiki/sources/council-synthesis-chNNN.md only after first-pass notes exist.
+      - Use one user-designated scribe agent or loc-council-synthesis to read the files; avoid terminal copy-paste.
+      - Agents do not self-designate as scribe; the user may choose any agent per chapter and may rotate informally.
+      - Record candidate recurring threads in the source page without forcing vocabulary.
+      - Create or update wiki/concepts/<thread>.md when tracking the connection would help future reading; maturity starts as emerging and must preserve evidence, tensions, and uncertainty.
+      - Let the council scribe own the single loose capture file after synthesis if structured capture is useful.
+      - Treat the council synthesis as provisional learning, not final symbolic language.
+  mature_artifacts:
+    intent: Turn recurrence into reusable agent-native tools later.
+    actions:
+      - After repeated encounters, propose prompts, reading protocols, eval cases, symbolic cases, or schema candidates.
+      - Do not shortcut from first impression to fixed language.
+      - Before stabilizing a tracker, require an evidence ledger: Pageau wording, chapter sources, local Scripture refs, evidence type, translation tensions, diagram status, overreach risk, and next test.
+revision_triggers:
+  - after_each_pageau_chapter
+  - when_early_reading_recalibrates_the_method
+  - when_scripture_exploration_changes_the_learning_posture
+  - when_a_recurring_pattern_becomes_stable_enough_to_test
+open_questions:
+  - What concrete capture rhythm best supports agent learning?
+  - What signs show a Scripture branch has sharpened Pageau enough for first-pass purposes?
+  - What signs show that a recurring observation is mature enough to become a usable artifact?
+  - How should council disagreement be preserved without prematurely adjudicating the language?

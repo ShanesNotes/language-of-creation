@@ -22,6 +22,7 @@ class LocCoreContractsTests(unittest.TestCase):
                 "sources/scripture/osb_markdown/OT/01_GEN.md",
                 "corpus/scripture/verses.jsonl",
                 "corpus/pageau/chapters/ch001/text.md",
+                "corpus/pageau/chapters/ch001/reader.md",
                 "corpus/pageau/chapters/ch001/pages/page-009.png",
             ),
         )

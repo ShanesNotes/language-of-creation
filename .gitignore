@@ -3,12 +3,26 @@ sources/scripture/osb_markdown/
 sources/pageau/*.pdf
 corpus/scripture/verses.jsonl
 corpus/pageau/chapters/**/text.md
+corpus/pageau/chapters/**/reader.md
 corpus/pageau/chapters/**/pages/
 corpus/pageau/chapters/**/images/
 
-# Local provisional loose captures may contain reading notes; keep them private
-# until explicitly reviewed after the Chapter 1-4 checkpoint.
-captures/
+# Local provisional loose captures are scribe-owned reading notes; keep them
+# private. Capture scaffolding is gated behind the Phase 1 equivalence gate and
+# prior-chapter council synthesis (see ADR-0003), not a fixed chapter checkpoint.
+/captures/
+
+# Karpathy-style study wiki for Pageau/Scripture learning.
+# Commit council source pages because they are chapter gates and user/agent
+# intellectual history; keep concept/entity/question/index/log workshop local.
+/wiki/*
+!/wiki/sources/
+!/wiki/sources/**
+
+# agent_wikis/ is committed (unlike captures/). It holds the historical record
+# of independent first-pass agent encounters for council study. These are
+# core project artifacts, not private notes. See agent_wikis/README.md.
+# agent_wikis/ subdirs are created per agent (codex, claude, grok, ...)
 
 # Local/runtime state
 .omx/

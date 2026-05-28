@@ -42,7 +42,7 @@ Prefer agent-native artifacts over human prose:
 
 ## Sequential reading rule
 
-Symbolic extraction starts at Chapter 1 and proceeds in order. Do not jump ahead for representative examples until the Chapter 1-4 checkpoint has crystallized what, if anything, should become schema.
+Symbolic extraction starts at Chapter 1 and proceeds in order. Do not jump ahead for representative examples. Track connections when they emerge naturally from the current sequential reading, with explicit provenance and provisional status; do not force a symbolic vocabulary or import old schema.
 
 ## Agent skills
 
@@ -57,3 +57,47 @@ Use the default five-label local vocabulary: `needs-triage`, `needs-info`, `read
 ### Domain docs
 
 Single-context repo: read `CONTEXT.md` and relevant `docs/adr/` records before architecture, diagnosis, TDD, PRD, issue, or zoom-out work. See `docs/agents/domain.md`.
+
+## Phase 1 study session reference
+
+Primary study workflow: use project-local skill `loc-chapter-study-session` for "initiate Phase 1", "start chapter study", "study Pageau chapter N", "encounter chapter N", or council study with Codex/Claude/Grok.
+
+Study posture:
+
+- Start chapter-by-chapter with Pageau Chapter 1 unless prior first-pass journals already exist and the user is asking for synthesis.
+- Pageau has 84 numbered chapters; the extracted corpus has 85 packages because it includes the Introduction as `chapter_number: 0`.
+- Treat Pageau as dense sequential focus and Scripture as curiosity-led local exploration. Scripture branches should be anchored in actual local text, opened by a Pageau trigger, expanded only while they sharpen the live question, recorded with exact local references, and then returned to Pageau; do not use a fixed verse quota or rely on pretrained recall.
+- Use `wiki/` as the Karpathy-style study wiki, `omx_wiki/` as project-development memory, `agent_wikis/{agent_id}/` as isolated first-pass agent journals, and `captures/pageau/loose/` as scribe-owned structured distillation after council synthesis. Within `wiki/`, council source pages under `wiki/sources/` are committed because they are chapter gates; concept/entity/question/index/log workshop files stay local.
+- In council mode, each agent writes an agent-specific first-pass journal before reading other agents' notes or creating cross-agent synthesis.
+- Current focus is encountering Pageau and the Language of Creation; MCP/product design is deferred.
+- After independent first-pass journals exist, the user designates the scribe for that chapter; use `loc-council-synthesis` to write shared study synthesis to `wiki/sources/council-synthesis-chNNN.md`; preserve first-pass journals. Agents must not self-designate as the council voice.
+- Independent agents must not write `captures/pageau/loose/chNNN.json`; the council scribe owns that single file after synthesis to prevent last-writer-wins.
+- Chapter progression is user-initiated. The prior chapter council synthesis source page in `wiki/sources/` is the normal completion signal; a valid prior capture is accepted only for backward compatibility.
+
+First-pass study readiness command:
+
+```bash
+python3 tools/validate_phase1.py
+```
+
+Council synthesis commands:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --check-only
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --write
+```
+
+Optional scribe-owned capture commands:
+
+```bash
+python3 tools/capture.py check-gate
+python3 tools/capture.py scaffold --chapter N --dry-run   # council scribe only
+python3 tools/capture.py scaffold --chapter N             # council scribe only
+python3 tools/capture.py validate --path captures/pageau/loose/chNNN.json
+```
+
+Hard boundaries:
+
+- Do not import old symbolic schemas, maps, verse indexes, embeddings, graphs, or old chapter analyses.
+- Do not force a symbolic vocabulary from early impressions.
+- Do not publish raw source dumps, long quotations, or source-private full text.
