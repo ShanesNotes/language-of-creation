@@ -1,0 +1,138 @@
+---
+type: source
+created: 2026-05-25
+updated: 2026-05-25
+sources: []
+tags: [loc, pageau, council, chapter-14]
+confidence: medium
+---
+
+# Council Synthesis — Chapter 14
+
+**Kind:** council-synthesis
+**Chapter:** 14
+**Chapter slug:** `ch014`
+**Raw agent journals:** `agent_wikis/codex/ch014-first-pass.md`, `agent_wikis/claude/ch014-first-pass.md`, `agent_wikis/grok/ch014-first-pass.md`
+
+Status: provisional_council_synthesis
+
+## Source journals
+
+- Codex: `agent_wikis/codex/ch014-first-pass.md`
+- Claude: `agent_wikis/claude/ch014-first-pass.md`
+- Grok: `agent_wikis/grok/ch014-first-pass.md`
+
+Missing journals:
+
+- None
+
+## Key movement
+
+Chapter 14 opens Section III by making explicit the watch carried from the Section II calibration: humanity/image is not merely another example inside the heaven-earth framework. Pageau now names the human function as mediation between heaven and earth for the knowledge of God within creation.
+
+The chapter is still a doorway rather than a full proof. It gives a thesis, two diagrams, and an explicit promise that Adam's mediating role will be developed throughout the section. The council should therefore treat the humanity/image reading as Pageau's own stated category, but not yet as a completed anthropology, body-as-cosmos schema, or universal master key.
+
+The most important terminological correction is Claude's: Pageau's primary word here is **mediator**. "Center," "junction," and "pivot" remain useful because the diagrams and earlier chapters support them visually and structurally, but they should be subordinate to Pageau's own wording.
+
+The chapter also distinguishes ordinary created knowledge from a higher reflexive layer. Chapters 5-13 defined knowledge through spirit/matter, abstract/concrete, wisdom/understanding, and heaven/earth union. Chapter 14 says Adam/image concerns knowledge of God within creation, and it names this higher layer as metacognition.
+
+## Agent perspectives
+
+### Codex
+
+Codex read the chapter as an explicit confirmation of the Section II watch while keeping the chapter's brevity in view. Humanity is now named as mediator, symbol of the Creator, and embodiment of divine knowledge, but the chapter does not yet supply enough detail to stabilize a full anthropology.
+
+Codex's main restraint was scope control. Genesis 1, Genesis 2, Sirach, and New Testament image/Adam passages all opened strong branches, but the journal held most of them as watch fields until Pageau's section invites them.
+
+### Claude
+
+Claude emphasized the strongest discipline for the council: say "mediator" before saying "center." The human role is active and relational, not merely a spatial midpoint.
+
+Claude also offered the most generative prediction: Genesis 2:7 should become the concrete test of the framework if Pageau reads dust plus divine breath as the human made from what he mediates. This is powerful, but it remains a prediction because Chapter 14 itself cites Genesis 1:27 rather than Genesis 2:7.
+
+Claude noticed a two-level structure: prior heaven-earth knowledge remains within creation, while Chapter 14 adds a God-Adam-creation relation above it. That may be the sense in which this is the "ultimate pattern," but it needs recurrence before it becomes a stable diagram grammar.
+
+### Grok
+
+Grok treated the chapter as the strongest visual and textual engagement yet with the `humanity-image-mediation` question. It foregrounded Pageau's own wording around mediator, image, symbol, divine knowledge, metacognition, and the higher-level pattern, while recording the local Genesis wording that Pageau does not yet engage.
+
+Grok kept the Scripture branch narrow: Genesis 1:26-28, Genesis 1:31, and the later Genesis image echoes. This gave the clearest philology / presentation caution: local Scripture immediately includes likeness, male/female, dominion, subduing, fruitfulness, and "very good" material that Chapter 14 does not yet interpret.
+
+## Convergences
+
+- All three agents saw Chapter 14 as a section doorway: direct thesis plus diagrams, with full development deferred.
+- All three saw the Section II humanity/image watch substantially confirmed by Pageau's own terms.
+- All three distinguished ordinary knowledge from the higher image-related knowledge of God in creation.
+- All three treated the diagrams as primary evidence, not decoration.
+- All three preserved local Genesis tensions rather than smoothing them into the mediator claim.
+- All three judged Chapter 15 / the rest of Section III as the next real test, especially around Adam's body, breath, image, and mediation.
+
+## Productive disagreements
+
+- **How far to advance the claim:** Grok gave Ch14 the strongest evidence-weight because prose, diagrams, and the live open question converge. Codex and Claude were more insistent that the chapter is promissory rather than demonstrated.
+- **How to use Genesis 2:7:** Claude saw dust and breath as a strong prediction generated by the framework. Codex also flagged it as a likely next test. Grok deliberately did not open that branch because Pageau does not cite it here.
+- **How technical "symbol" is here:** The ch8 definition fits the Ch14 image claim very well, but Claude rightly warned that Pageau may be using "symbol" in a broader sense unless the section explicitly links back to the technical template.
+- **Diagram precision:** Direct inspection corrects one uncertainty in the journals. Page 46 is a three-circle sequence: Creator, then heaven/earth, then heaven/earth with Adam centered across the boundary. It is not best described as a triangular diagram.
+
+## Blind spots and asymmetries
+
+- The council has not yet worked through likeness, male/female, dominion, subduing, fruitfulness, or "very good" as local Genesis facts. They are recorded as tensions, not interpreted.
+- The Fall remains mostly deferred. Ch14 raises knowledge and metacognition, but does not yet explain knowledge of good and evil.
+- Daniel's statue/image remains parked. The human-shaped image and Nebuchadnezzar-at-head problem are not resolved by Ch14.
+- Christ-as-image and new-Adam passages are obvious canonical resonances, but they should remain deferred unless Pageau's sequence opens them.
+- Neutral visual transcripts remain pending or partial. The council has direct visual observations of pages 46-47, but not a formal transcript layer.
+
+## Live intuitions worth preserving
+
+- Humanity may be the living place where the heaven-earth knowledge grammar becomes personal and reflexive.
+- The human is not merely between heaven and earth from outside; the next chapter may show that Adam is made from what he mediates.
+- Page 47 may add a new geometry: God above Adam, Adam mediating toward heaven and earth within creation. This could nest the prior vertical hierarchy inside a higher Creator-Adam-creation relation.
+- Metacognition may become the category that connects Pageau's earlier meta-cognitive reading posture to anthropology.
+- The image of God may become the paradigm case of symbol rather than only another symbol among others.
+
+## Candidate recurring threads
+
+- [[humanity-as-mediator]] — created as an emerging tracker because Chapter 14 states this category directly.
+- [[knowledge-as-heaven-earth-union]] — updated because Ch14 distinguishes regular created knowledge from knowledge of God in creation.
+- [[symbol-as-fact-embodying-higher-truth]] — updated because Ch14 applies symbol language to humanity/image.
+- [[meta-cognitive-reading]] — updated because Pageau now uses metacognition as an anthropological/cosmological category.
+- [[diagram-as-visual-grammar]] — updated with pages 46-47 as priority visual evidence.
+- [[heaven-earth-cosmological-categories]] — updated because the human mediator now sits inside the heaven-earth relation.
+
+## Resistance / tension audit
+
+- **Resistance:** Ch14 is short and declarative. It confirms the humanity/image direction but does not yet show the detailed reading. Treating it as a completed doctrine would overrun the text.
+- **Terminology:** Pageau says mediator. Agent language about center, junction, pivot, and microcosm should remain secondary and tested.
+- **Philology / presentation:** Pageau's Genesis epigraph foregrounds image. Local OSB Genesis places image beside likeness, male/female, dominion, subduing, fruitfulness, and the goodness of creation. The local text does not itself use the later terms mediator, symbol of the Creator, embodiment of divine knowledge, or metacognition.
+- **Diagram status:** Page 46 visibly presents a sequence from Creator to heaven/earth to Adam centered within the heaven-earth field. Page 47 visibly places Meta-Knowledge/God above Adam, with Adam related by arrows to Earth and Heaven below. These are direct visual observations; neutral transcripts remain pending.
+- **Overreach risk:** The new tracker could too quickly absorb body, temple, political image, Christology, male/female, Daniel's image, and every human artifact. Keep those as tests, not conclusions.
+
+## Scripture curiosities to revisit
+
+- `GEN.1:26-31`: primary branch because Pageau quotes the image verse. Watch image/likeness, male/female, dominion over the creature order, fruitfulness, subduing, and "very good."
+- `GEN.5:1-3` and `GEN.9:5-6`: Genesis image echoes. These may test whether image language is consistently tied to mediation, generation, blood, violence, or covenant.
+- `GEN.2:7`: not cited by Pageau in Ch14, but the strongest next prediction. Dust, breath, face, and living soul may provide the concrete heaven-earth mediation proof.
+- `GEN.2:15-20`: garden placement and naming remain deferred tests for what the mediator does.
+- `SIR.17:1-12`: Codex flagged this as a future test because image appears near cognitive faculties, authority, law, covenant, and divine glory.
+- `COL.1:15-17`, `COL.3:9-11`, `2CO.4:1-7`, and `1CO.15:45-49`: strong Christ/image/new-Adam resonances, but deferred until Pageau opens that canonical layer.
+
+## Questions for user dialogue
+
+- Should the wiki treat Ch14 as the arrival of Pageau's humanity-as-mediator category while still keeping the broader "human as cosmological center" language as a high-priority hypothesis?
+- Do you want the agents in Chapter 15 to open Genesis 2:7 proactively as the predicted test, or only if Pageau himself triggers it?
+- Should "metacognition" become its own tracker later, or should it stay inside `meta-cognitive-reading` and `humanity-as-mediator` until repeated?
+
+## What to watch in Chapter 15
+
+- Whether Pageau develops Adam's body and breath as the concrete mechanism of mediation.
+- Whether image is defined through symbol, likeness, dominion, naming, creation, rule, or another category.
+- Whether metacognition recurs as a controlled term or only names the Ch14 transition.
+- Whether the p46-p47 diagram pattern repeats, changes, or gets explained.
+- Whether the Fall re-enters as failed mediation or distorted knowledge.
+- Whether Daniel's statue/image remains parked or receives pressure from the new humanity/image framework.
+
+## Artifact consequences
+
+- Scribe-owned loose capture updates needed: none yet.
+- Protocol/wiki updates needed: created `wiki/concepts/humanity-as-mediator.md`; updated adjacent concept/question trackers and index/log.
+- Do not crystallize yet: body-as-cosmos, human-as-master-microcosm, male/female as symbol pair, dominion as the primary image function, Daniel image integration, Christ-as-image fulfillment, and metacognition as a universal key.

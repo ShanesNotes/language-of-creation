@@ -15,6 +15,7 @@ from loc_core.paths import PROJECT_ROOT, resolve_inside_root
 
 CAPTURE_ROOT = "captures/pageau/loose"
 CAPTURE_GATE = ".omx/gates/phase1_equivalence_passed.json"
+COUNCIL_SYNTHESIS_ROOT = "wiki/sources"
 LOOSE_CAPTURE_SEED = "schemas/loose_capture.seed.yaml"
 CAPTURE_STATUS_EMPTY = "empty_scaffold"
 LIST_FIELD_DEFAULTS = {
@@ -85,6 +86,65 @@ def capture_path_for(chapter_slug: str, root: Path = PROJECT_ROOT, capture_root:
     return resolve_inside_root(Path(root).resolve(), capture_root) / f"{chapter_slug}.json"
 
 
+def council_synthesis_path_for(
+    chapter_slug: str,
+    root: Path = PROJECT_ROOT,
+    synthesis_root: str | Path = COUNCIL_SYNTHESIS_ROOT,
+) -> Path:
+    """Return the shared council synthesis path for a Pageau chapter slug."""
+    return resolve_inside_root(Path(root).resolve(), synthesis_root) / f"council-synthesis-{chapter_slug}.md"
+
+
+def council_synthesis_exists_for(
+    chapter_slug: str,
+    root: Path = PROJECT_ROOT,
+    synthesis_root: str | Path = COUNCIL_SYNTHESIS_ROOT,
+) -> bool:
+    """Return whether council synthesis can serve as a prior-chapter completion signal."""
+    path = council_synthesis_path_for(chapter_slug, root, synthesis_root)
+    return validate_council_synthesis_file(path, root)["status"] == "passed"
+
+
+def validate_council_synthesis_file(path: str | Path, root: Path = PROJECT_ROOT) -> JsonObject:
+    """Validate a council synthesis page enough to use it as a chapter gate."""
+    root = Path(root).resolve()
+    synthesis_file = resolve_inside_root(root, path)
+    errors: list[str] = []
+    if not synthesis_file.exists():
+        errors.append("missing council synthesis")
+        text = ""
+    else:
+        text = synthesis_file.read_text(encoding="utf-8")
+    if not text.strip():
+        errors.append("council synthesis is empty")
+    if not text.startswith("---\n") or "\n---" not in text[4:]:
+        errors.append("council synthesis missing frontmatter")
+    if "type: source" not in text:
+        errors.append("council synthesis frontmatter must include type: source")
+    if "# Council Synthesis" not in text:
+        errors.append("council synthesis missing title")
+    if "**Kind:** council-synthesis" not in text:
+        errors.append("council synthesis missing kind marker")
+    if not any(
+        marker in text
+        for marker in (
+            "Status: provisional_council_synthesis",
+            "Status: partial_provisional_council_synthesis",
+        )
+    ):
+        errors.append("council synthesis missing provisional status")
+    if "agent_wikis/" not in text:
+        errors.append("council synthesis must link source agent journals")
+    if "[Scribe:" in text or "[User-designated scribe:" in text:
+        errors.append("council synthesis still contains scaffold placeholders")
+    return {
+        "artifact": "council_synthesis_validation",
+        "path": synthesis_file.relative_to(root).as_posix(),
+        "status": "failed" if errors else "passed",
+        "errors": errors,
+    }
+
+
 def create_gate_from_pipeline_result(
     pipeline_json: str | Path,
     root: Path = PROJECT_ROOT,
@@ -144,7 +204,12 @@ def enforce_sequential_capture_order(
     root: Path = PROJECT_ROOT,
     capture_root: str | Path = CAPTURE_ROOT,
 ) -> None:
-    """Enforce strict sequential loose-capture scaffolding from Pageau Chapter 1."""
+    """Enforce strict chapter order before scribe-owned loose-capture scaffolding.
+
+    Progression is gated by the prior chapter's council synthesis page first.
+    A valid prior loose capture is accepted as a backward-compatible completion
+    signal, but first-pass agents no longer own captures.
+    """
     root = Path(root).resolve()
     if int(chapter_number) < 1:
         raise CaptureGateError("loose capture starts at Pageau chapter 1; intro/chapter 0 is not scaffolded")
@@ -154,14 +219,22 @@ def enforce_sequential_capture_order(
     previous = _chapter_summary(root, int(chapter_number) - 1)
     previous_slug = str(previous["chapter_slug"])
     previous_path = capture_path_for(previous_slug, root, capture_root)
+    if previous_path.exists():
+        validation = validate_capture_file(previous_path, root)
+        if validation["status"] != "passed":
+            raise CaptureGateError(
+                f"previous capture must validate before scaffolding chapter {int(chapter_number)}: {previous_path.relative_to(root).as_posix()}"
+            )
+
+    previous_synthesis = council_synthesis_path_for(previous_slug, root)
+    synthesis_validation = validate_council_synthesis_file(previous_synthesis, root)
+    if synthesis_validation["status"] == "passed":
+        return
+
     if not previous_path.exists():
         raise CaptureGateError(
-            f"strict sequential capture order requires chapter {int(chapter_number) - 1} before chapter {int(chapter_number)}"
-        )
-    validation = validate_capture_file(previous_path, root)
-    if validation["status"] != "passed":
-        raise CaptureGateError(
-            f"previous capture must validate before scaffolding chapter {int(chapter_number)}: {previous_path.relative_to(root).as_posix()}"
+            "strict sequential chapter order requires "
+            f"chapter {int(chapter_number) - 1} council synthesis or valid capture before chapter {int(chapter_number)}"
         )
 
 
@@ -269,8 +342,12 @@ def list_capture_status(root: Path = PROJECT_ROOT, capture_root: str | Path = CA
             "chapter_number": chapter["chapter_number"],
             "chapter_slug": slug,
             "capture_path": path.relative_to(root).as_posix(),
+            "council_synthesis_path": council_synthesis_path_for(slug, root).relative_to(root).as_posix(),
             "exists": path.exists(),
         }
+        synthesis_validation = validate_council_synthesis_file(council_synthesis_path_for(slug, root), root)
+        status["council_synthesis_exists"] = synthesis_validation["status"] == "passed"
+        status["council_synthesis_validation"] = synthesis_validation
         if path.exists():
             status["validation"] = validate_capture_file(path, root)
         chapters.append(status)

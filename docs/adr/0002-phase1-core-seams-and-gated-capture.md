@@ -51,5 +51,5 @@ after the prior capture exists and validates.
 - Capture commands are not imported by the pipeline or extractors.
 - No new dependency, PyYAML parser, pytest requirement, prior symbolic schema,
   graph, embedding, polarity, operation, or scale model is introduced.
-- Schema crystallization remains deferred until after the Chapter 1-4
-  checkpoint.
+- Schema crystallization is no longer deferred by a fixed Chapter 1-4
+  checkpoint; see ADR-0003 for the emergent-connection policy.

@@ -76,6 +76,30 @@ class CaptureGateTests(unittest.TestCase):
         )
         return pipeline_json
 
+    def write_council_synthesis(self, root: Path, chapter_slug: str = "ch001") -> Path:
+        path = root / "wiki" / "sources" / f"council-synthesis-{chapter_slug}.md"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        chapter = int(chapter_slug.removeprefix("ch"))
+        path.write_text(
+            "---\n"
+            "type: source\n"
+            "sources: []\n"
+            "---\n\n"
+            f"# Council Synthesis — Chapter {chapter}\n\n"
+            "**Kind:** council-synthesis\n"
+            f"**Chapter:** {chapter}\n"
+            f"**Chapter slug:** `{chapter_slug}`\n\n"
+            "Status: provisional_council_synthesis\n\n"
+            "## Source journals\n\n"
+            f"- Codex: `agent_wikis/codex/{chapter_slug}-first-pass.md`\n\n"
+            "## Key movement\n\n"
+            "- Scribe completed synthesis.\n\n"
+            "## Convergences\n\n"
+            "- Scribe completed synthesis.\n",
+            encoding="utf-8",
+        )
+        return path
+
     def test_capture_requires_explicit_successful_equivalence_gate(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -148,13 +172,75 @@ class CaptureGateTests(unittest.TestCase):
             with self.assertRaisesRegex(capture.CaptureGateError, "starts at Pageau chapter 1"):
                 capture.scaffold_capture(0, root, dry_run=True)
 
-            with self.assertRaisesRegex(capture.CaptureGateError, "requires chapter 1 before chapter 2"):
+            with self.assertRaisesRegex(capture.CaptureGateError, "requires chapter 1 council synthesis or valid capture before chapter 2"):
                 capture.scaffold_capture(2, root, dry_run=True)
 
             capture.scaffold_capture(1, root)
             result = capture.scaffold_capture(2, root, dry_run=True)
             self.assertEqual(result["status"], "dry_run")
             self.assertEqual(result["capture"]["chapter"], 2)
+
+    def test_prior_council_synthesis_unblocks_next_chapter_capture_scaffold(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.write_seed_and_manifest(root)
+            capture.create_gate_from_pipeline_result(self.write_pipeline_json(root), root)
+            self.write_council_synthesis(root, "ch001")
+
+            result = capture.scaffold_capture(2, root, dry_run=True)
+
+            self.assertEqual(result["status"], "dry_run")
+            self.assertEqual(result["capture"]["chapter"], 2)
+            self.assertEqual(
+                capture.council_synthesis_path_for("ch001", root).relative_to(root).as_posix(),
+                "wiki/sources/council-synthesis-ch001.md",
+            )
+
+    def test_empty_or_scaffold_council_synthesis_does_not_unlock_progression(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.write_seed_and_manifest(root)
+            capture.create_gate_from_pipeline_result(self.write_pipeline_json(root), root)
+            path = capture.council_synthesis_path_for("ch001", root)
+            path.parent.mkdir(parents=True)
+            path.write_text("", encoding="utf-8")
+
+            self.assertFalse(capture.council_synthesis_exists_for("ch001", root))
+            with self.assertRaisesRegex(capture.CaptureGateError, "requires chapter 1 council synthesis or valid capture"):
+                capture.scaffold_capture(2, root, dry_run=True)
+
+            path.write_text(
+                "---\n"
+                "type: source\n"
+                "---\n\n"
+                "# Council Synthesis — Chapter 1\n\n"
+                "**Kind:** council-synthesis\n\n"
+                "Status: provisional_council_synthesis\n\n"
+                "## Source journals\n\n"
+                "- Codex: `agent_wikis/codex/ch001-first-pass.md`\n\n"
+                "## Key movement\n\n"
+                "- [User-designated scribe: summarize later.]\n",
+                encoding="utf-8",
+            )
+
+            validation = capture.validate_council_synthesis_file(path, root)
+            self.assertEqual(validation["status"], "failed")
+            self.assertIn("scaffold placeholders", "\n".join(validation["errors"]))
+            with self.assertRaisesRegex(capture.CaptureGateError, "requires chapter 1 council synthesis or valid capture"):
+                capture.scaffold_capture(2, root, dry_run=True)
+
+    def test_valid_synthesis_does_not_hide_corrupt_prior_capture(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.write_seed_and_manifest(root)
+            capture.create_gate_from_pipeline_result(self.write_pipeline_json(root), root)
+            self.write_council_synthesis(root, "ch001")
+            corrupt_capture = root / "captures/pageau/loose/ch001.json"
+            corrupt_capture.parent.mkdir(parents=True)
+            corrupt_capture.write_text(json.dumps({"artifact": "loose_capture"}), encoding="utf-8")
+
+            with self.assertRaisesRegex(capture.CaptureGateError, "previous capture must validate"):
+                capture.scaffold_capture(2, root, dry_run=True)
 
     def test_validate_file_requires_gate_like_other_capture_commands(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
