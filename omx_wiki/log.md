@@ -396,3 +396,27 @@
 - **Pages:** chapter-progression-gate.md, council-chapter-study-workflow.md, council-synthesis-workflow.md, council-synthesis-skill.md, study-workflow-index.md
 - **Summary:** Query "chapter study workflow first pass journal council synthesis progression gate" → 5 results (of 25 total)
 
+## [2026-05-29T00:38:33.811Z] session-end
+- **Pages:** session-log-2026-05-29-2-hyc4nq.md
+- **Summary:** Auto-captured session log for omx-1779847481772-hyc4nq
+
+## [2026-05-29T00:40:18.662Z] session-end
+- **Pages:** session-log-2026-05-29-6-86qcd3.md
+- **Summary:** Auto-captured session log for omx-1779937407956-86qcd3
+
+## [2026-05-29T02:38:21.290Z] session-end
+- **Pages:** session-log-2026-05-29-3-oepy7w.md
+- **Summary:** Auto-captured session log for omx-1780015232743-oepy7w
+
+## [2026-05-29T02:39:58.545Z] session-end
+- **Pages:** session-log-2026-05-29-7-bi5d8q.md
+- **Summary:** Auto-captured session log for omx-1780022277687-bi5d8q
+
+## [2026-06-01T21:26:12.242Z] session-end
+- **Pages:** session-log-2026-06-01-8-u6v0x4.md
+- **Summary:** Auto-captured session log for omx-1780022954708-u6v0x4
+
+## [2026-06-01T21:26:12.252Z] session-end
+- **Pages:** session-log-2026-06-01-5-5jcgwl.md
+- **Summary:** Auto-captured session log for omx-1780022406795-5jcgwl
+
