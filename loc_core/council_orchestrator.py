@@ -20,6 +20,7 @@ from typing import Any, Iterable, Mapping, Sequence
 from loc_core.capture import validate_council_synthesis_file
 
 DEFAULT_AGENTS = ("codex", "claude", "grok")
+DEFAULT_END_CHAPTER = 84
 DEFAULT_STATE_ROOT = Path(".omx/artifacts/loc-council-orchestrator")
 DEFAULT_LAUNCH_SCRIPT = Path(".codex/skills/loc-council-study-launch/scripts/build_study_invocations.py")
 DEFAULT_SYNTHESIS_SCRIPT = Path(".codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py")
@@ -146,7 +147,7 @@ class RunOptions:
     """Execution options for one orchestrator invocation."""
 
     start: str = "auto"
-    end: int = 52
+    end: int = DEFAULT_END_CHAPTER
     agents: tuple[str, ...] = DEFAULT_AGENTS
     dry_run: bool = False
     spawn_missing: bool = False
@@ -316,7 +317,7 @@ class CouncilOrchestrator:
         self.state_path = self.state_root / "state.json"
         self.events_path = self.state_root / "events.jsonl"
 
-    def status(self, *, end: int = 52, agents: Iterable[str] = DEFAULT_AGENTS) -> JsonObject:
+    def status(self, *, end: int = DEFAULT_END_CHAPTER, agents: Iterable[str] = DEFAULT_AGENTS) -> JsonObject:
         agent_tuple = parse_agents(tuple(agents))
         chapters: list[JsonObject] = []
         first_incomplete: int | None = None

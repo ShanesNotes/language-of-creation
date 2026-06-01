@@ -13,6 +13,7 @@ if str(ROOT) not in sys.path:
 
 from loc_core.council_orchestrator import (
     DEFAULT_AGENTS,
+    DEFAULT_END_CHAPTER,
     CouncilOrchestrator,
     OrchestratorConfig,
     OrchestratorError,
@@ -22,7 +23,12 @@ from loc_core.council_orchestrator import (
 
 
 def add_common(parser: argparse.ArgumentParser) -> None:
-    parser.add_argument("--end", type=int, default=52, help="Inclusive ending chapter (default: 52).")
+    parser.add_argument(
+        "--end",
+        type=int,
+        default=DEFAULT_END_CHAPTER,
+        help=f"Inclusive ending chapter (default: {DEFAULT_END_CHAPTER}).",
+    )
     parser.add_argument("--agents", default=",".join(DEFAULT_AGENTS), help="Comma-separated agent ids.")
     parser.add_argument("--config", help="Optional local JSON config for panes, spawn commands, scribe, and hooks.")
     parser.add_argument("--json", action="store_true", dest="json_output", help="Print JSON only.")
@@ -30,7 +36,12 @@ def add_common(parser: argparse.ArgumentParser) -> None:
 
 def add_run_args(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--start", default="auto", help="auto or an explicit chapter number.")
-    parser.add_argument("--end", type=int, default=52, help="Inclusive ending chapter (default: 52).")
+    parser.add_argument(
+        "--end",
+        type=int,
+        default=DEFAULT_END_CHAPTER,
+        help=f"Inclusive ending chapter (default: {DEFAULT_END_CHAPTER}).",
+    )
     parser.add_argument("--agents", default=",".join(DEFAULT_AGENTS), help="Comma-separated agent ids.")
     parser.add_argument("--config", help="Optional local JSON config for panes, spawn commands, scribe, and hooks.")
     parser.add_argument("--dry-run", action="store_true", help="Generate launch intent/prompts without tmux input or final synthesis writes.")

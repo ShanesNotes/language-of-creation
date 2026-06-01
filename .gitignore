@@ -27,6 +27,7 @@ corpus/pageau/chapters/**/images/
 # Local/runtime state
 .omx/
 .omx-config.local.json
+.claude/scheduled_tasks.lock
 __pycache__/
 *.pyc
 .DS_Store

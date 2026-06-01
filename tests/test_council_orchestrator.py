@@ -10,6 +10,7 @@ from loc_core.council_orchestrator import (
     AgentSessionConfig,
     CommandResult,
     CouncilOrchestrator,
+    DEFAULT_END_CHAPTER,
     OrchestratorConfig,
     OrchestratorError,
     RunOptions,
@@ -263,6 +264,20 @@ class CouncilOrchestratorTests(unittest.TestCase):
             self.assertEqual(status["next_chapter"], 31)
             self.assertEqual(status["chapters"][30]["phase"], "pending")
             self.assertIn("scaffold placeholders", "\n".join(status["chapters"][30]["synthesis"]["errors"]))
+
+    def test_default_status_covers_full_numbered_pageau_range(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_base(root)
+            for chapter in range(1, DEFAULT_END_CHAPTER + 1):
+                write_valid_synthesis(root, chapter)
+
+            status = CouncilOrchestrator(root).status()
+
+            self.assertEqual(status["end"], 84)
+            self.assertEqual(status["completed_through"], 84)
+            self.assertEqual(status["next_chapter"], 85)
+            self.assertEqual(status["status"], "complete")
 
     def test_status_marks_dry_run_or_conflicting_runtime_state_stale(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
