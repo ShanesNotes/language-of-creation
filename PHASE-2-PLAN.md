@@ -74,7 +74,7 @@ discipline), not a dictionary of symbols.
 
 ---
 
-## 2. What Phase 2 produces — the Language
+## 2. What Phase 2 produces — the grammar
 
 ### 2.1 Architecture: use Pageau's own written-language spine
 
@@ -82,17 +82,33 @@ The study found that Pageau models creation as a *written language* (marks →
 vocabulary → grammar → sentence) and left open the question *"What are the cosmic
 laws that correspond to alphabet, vocabulary, and grammar?"* (see
 `wiki/concepts/creation-as-language.md`). Phase 2 answers that question by
-composing the language in those same four layers:
+composing a grammar for reading that language across those same four layers:
 
 | Layer | What it holds | Examples from the study |
 |---|---|---|
 | **Alphabet** | irreducible polarities/elements | heaven/earth, meaning/matter, light/darkness |
 | **Vocabulary** | recurring operations & relations (the "words") | mediation, microcosm, lowering-meaning / raising-matter, generalization/specialization, symbol-as-fact |
 | **Grammar** | composition & constraint rules (the "syntax") | vertical/horizontal space, scale framework, quality↔quantity trade-off, the restraint controls |
-| **Sentences** | attested readings (the corpus the language is tested against) | Genesis, Exodus, Daniel, temple; then myth, story, and systems |
+| **Sentences** | where the language is spoken — Scripture as primary revelation; other narratives & systems by participation | Genesis, Exodus, Daniel, temple (primary); then myth, story, systems (participatory) |
 
-This is faithful (it is Pageau's own model) and it makes breadth structural: the
-**vocabulary is the language; the sentences are just where it has been tested.**
+This spine is faithful — it is Pageau's own model. But the hierarchy inside it is
+non-negotiable, because getting it backwards is the subtle way this work could
+betray itself:
+
+> **The Language of Creation is the generative order of reality itself, and
+> Scripture is its sacred, authoritative encoding.** What makes Scripture
+> Scripture — rather than old stories or a moral anthology — is that it bears these
+> generative patterns: the very nature of how reality unfolds. What *we* compose is
+> downstream and fallible — a grammar for *reading* that order, an instrument,
+> never the order itself, and always answerable to the source. Scripture is not a
+> test corpus the vocabulary is proven against; it is the wellspring. Other
+> narratives and built systems carry the same patterns **by participation**,
+> because reality is so ordered — finding them there confirms the patterns are
+> real, with Scripture as the standard that lets us recognize them at all.
+
+This is also why the evidence-ledger discipline (below) is not only about
+robustness: it is an act of subordination, keeping the instrument accountable to
+what it reads.
 
 ### 2.2 The unit: a primitive with an evidence ledger
 
@@ -105,7 +121,8 @@ Each vocabulary/grammar element becomes one file (a "primitive") carrying:
   `evidence_type`, `translation_tensions`, `diagram_status`, `overreach_risk`,
   `next_test`.
 - **Portability notes** — how the operation reads in (a) other narratives/myth,
-  (b) built systems/code. This is what makes it a *language*, not a commentary.
+  (b) built systems/code. This is what keeps the instrument portable — a grammar
+  for reading, not a commentary bound to one passage.
 - **Controls** — over-application boundary + a falsifier ("this reading is wrong if…").
 - **Maturity** — `emerging | stable | promoted`. The study left everything
   `emerging` by rule; Phase 2 is where promotion actually happens, gated by
@@ -146,20 +163,31 @@ from — not a fixed final set.
   `dentrocentric-perspective`
 
 > Tier D is the lesson in miniature: `law-as-materialized-identity` is not a word
-> in the language — it is an *attestation* of the `generalization/specialization`
-> operation. Instances attest operations; operations are the language.
+> in the vocabulary — it is an *attestation* of the `generalization/specialization`
+> operation. Instances attest operations; the operations are the portable
+> vocabulary, and the instances are where the source attests them.
 
-### 2.4 Breadth is a validation requirement, not an aspiration
+### 2.4 Breadth confirms the patterns are real — it does not make Scripture a corpus
 
-The language must read **Scripture + other narratives + systems**. The only way to
-know it generalizes (rather than re-describing Genesis) is to **test transfer**:
+The patterns are the generative order of reality; **Scripture is their sacred,
+primary revelation**, and other narratives and built systems carry them *by
+participation* because reality is structured this way. So breadth is not Scripture
+proving our schema on more data — it is the expected consequence of the patterns
+being real, with Scripture as the standard that lets us recognize them elsewhere
+at all.
+
+Transfer-testing therefore guards one specific failure: that the instrument has
+merely *re-described* its scriptural source instead of perceiving a real pattern
+of reality.
 
 - The eval set must include **non-biblical narratives** (myth, folktale, a film or
   novel) and at least one **structured system** (a small codebase / architecture).
-- A primitive earns `stable` only when it reads cleanly *outside* its origin
-  corpus without collapsing into (a) vague analogy or (b) biblical paraphrase.
-- This is the falsification discipline applied to breadth: **a language that only
-  works on the verses it came from is a description, not a language.**
+- A primitive earns `stable` only when it recognizes the pattern in those
+  participatory instances without collapsing into (a) vague analogy or (b) mere
+  paraphrase of its scriptural attestation.
+- The discipline cuts both ways: an instrument that "works" only by paraphrasing
+  the passages it was drawn from has perceived nothing — it has produced a
+  description, not learned to read the language.
 
 ### 2.5 Components of the composed language
 
@@ -279,5 +307,6 @@ diagram-transcript backlog (pages 282–284), the Orthodox/Christological apertu
 ## 6. One-line summary
 
 Phase 1 learned to perceive. Phase 2 composes what was perceived into a usable,
-evidence-disciplined, cross-narrative **language** — vocabulary of operations over
-a written-language grammar — that the dev-lens and MCP then consume.
+evidence-disciplined instrument — a grammar for *reading* the Language of Creation,
+subordinate to Scripture as its sacred source — broad enough to recognize that same
+order in other narratives and built systems, and consumable by the dev-lens and MCP.
