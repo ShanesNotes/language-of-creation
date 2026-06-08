@@ -1,0 +1,57 @@
+== chapter 82: prior gate ch081 ==
+{'artifact': 'council_synthesis_validation', 'path': 'wiki/sources/council-synthesis-ch081.md', 'status': 'passed', 'errors': []}
+== chapter 82: build prompts ==
+{'status': 'ready_with_warnings', 'chapter': 82, 'chapter_slug': 'ch082', 'warnings': ["warning_allowed_pending_reader: reader strict readiness failed: {'artifact': 'pageau_reader_validation', 'require_complete': True, 'status': 'failed', 'failed': 1, 'pending_visual_transcripts': 7, 'readers': [{'chapter_slug': 'ch082', 'chapter_number': 82, 'path': 'corpus/pageau/chapters/ch082/reader.md', 'status': 'failed', 'pending_visual_transcripts': 7, 'errors': ['reader has pending visual transcripts: 7']}]}"]}
+== chapter 82: run study agents ==
+== chapter 82: journal gate ==
+{
+  "artifact": "loc_council_synthesis_check",
+  "chapter": 82,
+  "chapter_slug": "ch082",
+  "agents": [
+    "codex",
+    "claude",
+    "grok"
+  ],
+  "status": "passed",
+  "missing": [],
+  "invalid": [],
+  "output": "wiki/sources/council-synthesis-ch082.md",
+  "allow_missing": false
+}
+== chapter 82: scribe prompt ==
+== chapter 82: run scribe ==
+== chapter 82: validate synthesis ==
+{
+  "artifact": "loc_council_synthesis_check",
+  "chapter": 82,
+  "chapter_slug": "ch082",
+  "agents": [
+    "codex",
+    "claude",
+    "grok"
+  ],
+  "status": "passed",
+  "missing": [],
+  "invalid": [],
+  "output": "wiki/sources/council-synthesis-ch082.md",
+  "allow_missing": false
+}
+{'artifact': 'council_synthesis_validation', 'path': 'wiki/sources/council-synthesis-ch082.md', 'status': 'passed', 'errors': []}
+LOC study wiki lint passed
+{
+  "artifact": "loc_council_orchestrator_run",
+  "status": "complete",
+  "start": 82,
+  "end": 82,
+  "dry_run": false,
+  "results": [
+    {
+      "chapter": 82,
+      "chapter_slug": "ch082",
+      "status": "skipped",
+      "phase": "completed"
+    }
+  ]
+}
+== chapter 82: complete ==

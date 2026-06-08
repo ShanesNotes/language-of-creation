@@ -1,0 +1,334 @@
+{
+  "plan": {
+    "version": 1,
+    "createdAt": "2026-05-31T01:32:46.291Z",
+    "updatedAt": "2026-05-31T01:32:46.291Z",
+    "briefPath": ".omx/ultragoal/brief.md",
+    "goalsPath": ".omx/ultragoal/goals.json",
+    "ledgerPath": ".omx/ultragoal/ledger.jsonl",
+    "codexGoalMode": "aggregate",
+    "goals": [
+      {
+        "id": "G001-chapter-53-council-study-loop",
+        "title": "Chapter 53 council study loop",
+        "objective": "Complete Pageau Chapter 53 council study loop only: Humanity and the Garden of Eden. Confirm `wiki/sources/council-synthesis-ch052.md` validates and the Part IV transition page `wiki/sources/council-synthesis-parts-i-iv.md` exists before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 53` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 53 --end 53 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch053-first-pass.md`, `agent_wikis/claude/ch053-first-pass.md`, and `agent_wikis/grok/ch053-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch053.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 53 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 53 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates. Preserve the Parts I-IV zoom-out watches as open calibration only: Eden/Adam/tree/Sabbath/image/fall questions may be watched, but Pageau Chapter 53 must set its own terms.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G002-chapter-54-council-study-loop",
+        "title": "Chapter 54 council study loop",
+        "objective": "Complete Pageau Chapter 54 council study loop only: Adam As Microcosm: The Blood and the Bones. Confirm prior gate `wiki/sources/council-synthesis-ch053.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 54` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 54 --end 54 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch054-first-pass.md`, `agent_wikis/claude/ch054-first-pass.md`, and `agent_wikis/grok/ch054-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch054.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 54 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 54 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G003-chapter-55-council-study-loop",
+        "title": "Chapter 55 council study loop",
+        "objective": "Complete Pageau Chapter 55 council study loop only: The Tree(s) of the Garden As Mediator(s) of Knowledge. Confirm prior gate `wiki/sources/council-synthesis-ch054.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 55` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 55 --end 55 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch055-first-pass.md`, `agent_wikis/claude/ch055-first-pass.md`, and `agent_wikis/grok/ch055-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch055.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 55 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 55 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G004-chapter-56-council-study-loop",
+        "title": "Chapter 56 council study loop",
+        "objective": "Complete Pageau Chapter 56 council study loop only: Adam As Microcosm: The Left and the Right. Confirm prior gate `wiki/sources/council-synthesis-ch055.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 56` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 56 --end 56 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch056-first-pass.md`, `agent_wikis/claude/ch056-first-pass.md`, and `agent_wikis/grok/ch056-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch056.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 56 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 56 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G005-chapter-57-council-study-loop",
+        "title": "Chapter 57 council study loop",
+        "objective": "Complete Pageau Chapter 57 council study loop only: The Definition of Sin. Confirm prior gate `wiki/sources/council-synthesis-ch056.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 57` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 57 --end 57 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch057-first-pass.md`, `agent_wikis/claude/ch057-first-pass.md`, and `agent_wikis/grok/ch057-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch057.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 57 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 57 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G006-chapter-58-council-study-loop",
+        "title": "Chapter 58 council study loop",
+        "objective": "Complete Pageau Chapter 58 council study loop only: Eating Forbidden Fruit. Confirm prior gate `wiki/sources/council-synthesis-ch057.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 58` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 58 --end 58 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch058-first-pass.md`, `agent_wikis/claude/ch058-first-pass.md`, and `agent_wikis/grok/ch058-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch058.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 58 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 58 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G007-chapter-59-council-study-loop",
+        "title": "Chapter 59 council study loop",
+        "objective": "Complete Pageau Chapter 59 council study loop only: Adam As Microcosm: Naked or Dressed. Confirm prior gate `wiki/sources/council-synthesis-ch058.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 59` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 59 --end 59 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch059-first-pass.md`, `agent_wikis/claude/ch059-first-pass.md`, and `agent_wikis/grok/ch059-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch059.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 59 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 59 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G008-chapter-60-council-study-loop",
+        "title": "Chapter 60 council study loop",
+        "objective": "Complete Pageau Chapter 60 council study loop only: Adam As Microcosm: Sleeping or Working. Confirm prior gate `wiki/sources/council-synthesis-ch059.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 60` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 60 --end 60 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch060-first-pass.md`, `agent_wikis/claude/ch060-first-pass.md`, and `agent_wikis/grok/ch060-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch060.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 60 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 60 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G009-chapter-61-council-study-loop",
+        "title": "Chapter 61 council study loop",
+        "objective": "Complete Pageau Chapter 61 council study loop only: The Symbolism of Work and Rectification. Confirm prior gate `wiki/sources/council-synthesis-ch060.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 61` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 61 --end 61 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch061-first-pass.md`, `agent_wikis/claude/ch061-first-pass.md`, and `agent_wikis/grok/ch061-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch061.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 61 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 61 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G010-chapter-62-council-study-loop",
+        "title": "Chapter 62 council study loop",
+        "objective": "Complete Pageau Chapter 62 council study loop only: The Symbolism of Dreaming and Wandering. Confirm prior gate `wiki/sources/council-synthesis-ch061.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 62` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 62 --end 62 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch062-first-pass.md`, `agent_wikis/claude/ch062-first-pass.md`, and `agent_wikis/grok/ch062-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch062.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 62 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 62 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G011-chapter-63-council-study-loop",
+        "title": "Chapter 63 council study loop",
+        "objective": "Complete Pageau Chapter 63 council study loop only: Trees and Snakes As Mediators of Knowledge. Confirm prior gate `wiki/sources/council-synthesis-ch062.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 63` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 63 --end 63 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch063-first-pass.md`, `agent_wikis/claude/ch063-first-pass.md`, and `agent_wikis/grok/ch063-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch063.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 63 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 63 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G012-chapter-64-council-study-loop",
+        "title": "Chapter 64 council study loop",
+        "objective": "Complete Pageau Chapter 64 council study loop only: Example: The Miracles of Moses I. Confirm prior gate `wiki/sources/council-synthesis-ch063.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 64` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 64 --end 64 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch064-first-pass.md`, `agent_wikis/claude/ch064-first-pass.md`, and `agent_wikis/grok/ch064-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch064.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 64 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 64 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G013-chapter-65-council-study-loop",
+        "title": "Chapter 65 council study loop",
+        "objective": "Complete Pageau Chapter 65 council study loop only: Example: The Miracles of Moses II. Confirm prior gate `wiki/sources/council-synthesis-ch064.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 65` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 65 --end 65 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch065-first-pass.md`, `agent_wikis/claude/ch065-first-pass.md`, and `agent_wikis/grok/ch065-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch065.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 65 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 65 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G014-chapter-66-council-study-loop",
+        "title": "Chapter 66 council study loop",
+        "objective": "Complete Pageau Chapter 66 council study loop only: The Symbolism of Clothing and Costumes. Confirm prior gate `wiki/sources/council-synthesis-ch065.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 66` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 66 --end 66 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch066-first-pass.md`, `agent_wikis/claude/ch066-first-pass.md`, and `agent_wikis/grok/ch066-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch066.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 66 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 66 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G015-chapter-67-council-study-loop",
+        "title": "Chapter 67 council study loop",
+        "objective": "Complete Pageau Chapter 67 council study loop only: The Symbolism of the Eyes. Confirm prior gate `wiki/sources/council-synthesis-ch066.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 67` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 67 --end 67 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch067-first-pass.md`, `agent_wikis/claude/ch067-first-pass.md`, and `agent_wikis/grok/ch067-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch067.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 67 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 67 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G016-chapter-68-council-study-loop",
+        "title": "Chapter 68 council study loop",
+        "objective": "Complete Pageau Chapter 68 council study loop only: Example: Grace in the Eyes of God. Confirm prior gate `wiki/sources/council-synthesis-ch067.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 68` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 68 --end 68 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch068-first-pass.md`, `agent_wikis/claude/ch068-first-pass.md`, and `agent_wikis/grok/ch068-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch068.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 68 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 68 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G017-chapter-69-council-study-loop",
+        "title": "Chapter 69 council study loop",
+        "objective": "Complete Pageau Chapter 69 council study loop only: The Symbolism of Cooking and Blood. Confirm prior gate `wiki/sources/council-synthesis-ch068.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 69` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 69 --end 69 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch069-first-pass.md`, `agent_wikis/claude/ch069-first-pass.md`, and `agent_wikis/grok/ch069-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch069.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 69 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 69 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G018-chapter-70-council-study-loop",
+        "title": "Chapter 70 council study loop",
+        "objective": "Complete Pageau Chapter 70 council study loop only: Adam's Descendants in Relation to Space and Time. Confirm prior gate `wiki/sources/council-synthesis-ch069.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 70` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 70 --end 70 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch070-first-pass.md`, `agent_wikis/claude/ch070-first-pass.md`, and `agent_wikis/grok/ch070-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch070.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 70 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 70 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G019-chapter-71-council-study-loop",
+        "title": "Chapter 71 council study loop",
+        "objective": "Complete Pageau Chapter 71 council study loop only: Sexuality As Microcosm: Male and Female Dominance. Confirm prior gate `wiki/sources/council-synthesis-ch070.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 71` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 71 --end 71 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch071-first-pass.md`, `agent_wikis/claude/ch071-first-pass.md`, and `agent_wikis/grok/ch071-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch071.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 71 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 71 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G020-chapter-72-council-study-loop",
+        "title": "Chapter 72 council study loop",
+        "objective": "Complete Pageau Chapter 72 council study loop only: Sexuality As Microcosm: Reproduction and Recreation. Confirm prior gate `wiki/sources/council-synthesis-ch071.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 72` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 72 --end 72 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch072-first-pass.md`, `agent_wikis/claude/ch072-first-pass.md`, and `agent_wikis/grok/ch072-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch072.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 72 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 72 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G021-chapter-73-council-study-loop",
+        "title": "Chapter 73 council study loop",
+        "objective": "Complete Pageau Chapter 73 council study loop only: Cain's Descendants in Relation to Space and Time. Confirm prior gate `wiki/sources/council-synthesis-ch072.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 73` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 73 --end 73 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch073-first-pass.md`, `agent_wikis/claude/ch073-first-pass.md`, and `agent_wikis/grok/ch073-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch073.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 73 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 73 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G022-chapter-74-council-study-loop",
+        "title": "Chapter 74 council study loop",
+        "objective": "Complete Pageau Chapter 74 council study loop only: Example: Nebuchadnezzar's Dream V. Confirm prior gate `wiki/sources/council-synthesis-ch073.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 74` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 74 --end 74 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch074-first-pass.md`, `agent_wikis/claude/ch074-first-pass.md`, and `agent_wikis/grok/ch074-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch074.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 74 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 74 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G023-chapter-75-council-study-loop",
+        "title": "Chapter 75 council study loop",
+        "objective": "Complete Pageau Chapter 75 council study loop only: Sexuality As Microcosm: Taboos and Cyclical Time. Confirm prior gate `wiki/sources/council-synthesis-ch074.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 75` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 75 --end 75 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch075-first-pass.md`, `agent_wikis/claude/ch075-first-pass.md`, and `agent_wikis/grok/ch075-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch075.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 75 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 75 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G024-chapter-76-council-study-loop",
+        "title": "Chapter 76 council study loop",
+        "objective": "Complete Pageau Chapter 76 council study loop only: Example: Jubilee and the Walls of Jericho II. Confirm prior gate `wiki/sources/council-synthesis-ch075.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 76` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 76 --end 76 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch076-first-pass.md`, `agent_wikis/claude/ch076-first-pass.md`, and `agent_wikis/grok/ch076-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch076.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 76 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 76 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G025-chapter-77-council-study-loop",
+        "title": "Chapter 77 council study loop",
+        "objective": "Complete Pageau Chapter 77 council study loop only: Example: Giants and Fallen Angels. Confirm prior gate `wiki/sources/council-synthesis-ch076.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 77` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 77 --end 77 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch077-first-pass.md`, `agent_wikis/claude/ch077-first-pass.md`, and `agent_wikis/grok/ch077-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch077.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 77 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 77 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G026-chapter-78-council-study-loop",
+        "title": "Chapter 78 council study loop",
+        "objective": "Complete Pageau Chapter 78 council study loop only: Example: Abraham Mediator II. Confirm prior gate `wiki/sources/council-synthesis-ch077.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 78` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 78 --end 78 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch078-first-pass.md`, `agent_wikis/claude/ch078-first-pass.md`, and `agent_wikis/grok/ch078-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch078.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 78 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 78 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G027-chapter-79-council-study-loop",
+        "title": "Chapter 79 council study loop",
+        "objective": "Complete Pageau Chapter 79 council study loop only: The Rainbow and Other Covenants. Confirm prior gate `wiki/sources/council-synthesis-ch078.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 79` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 79 --end 79 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch079-first-pass.md`, `agent_wikis/claude/ch079-first-pass.md`, and `agent_wikis/grok/ch079-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch079.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 79 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 79 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G028-chapter-80-council-study-loop",
+        "title": "Chapter 80 council study loop",
+        "objective": "Complete Pageau Chapter 80 council study loop only: The Symbolism of Wine and Fermentation. Confirm prior gate `wiki/sources/council-synthesis-ch079.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 80` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 80 --end 80 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch080-first-pass.md`, `agent_wikis/claude/ch080-first-pass.md`, and `agent_wikis/grok/ch080-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch080.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 80 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 80 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G029-chapter-81-council-study-loop",
+        "title": "Chapter 81 council study loop",
+        "objective": "Complete Pageau Chapter 81 council study loop only: Noah's Descendants in Relation to Space and Time. Confirm prior gate `wiki/sources/council-synthesis-ch080.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 81` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 81 --end 81 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch081-first-pass.md`, `agent_wikis/claude/ch081-first-pass.md`, and `agent_wikis/grok/ch081-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch081.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 81 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 81 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G030-chapter-82-council-study-loop",
+        "title": "Chapter 82 council study loop",
+        "objective": "Complete Pageau Chapter 82 council study loop only: Example: Building the Temple III. Confirm prior gate `wiki/sources/council-synthesis-ch081.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 82` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 82 --end 82 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch082-first-pass.md`, `agent_wikis/claude/ch082-first-pass.md`, and `agent_wikis/grok/ch082-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch082.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 82 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 82 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates. After Chapter 82 validates, do not start Chapter 83 until the Part V zoom-out story completes.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G031-part-v-zoom-out-after-chapter-82",
+        "title": "Part V zoom-out after Chapter 82",
+        "objective": "After `wiki/sources/council-synthesis-ch082.md` validates, run the same transition zoom-out method used after prior parts before starting Chapter 83. Create equal, peer-excluding prompts for codex/claude/grok under `.omx/artifacts/loc-council-study-launch/parts-i-v-zoom-out-after-ch082/`; each agent writes only its own `agent_wikis/{agent}/parts-i-v-zoom-out-after-ch082.md` before reading peers. Use allowed sources: `wiki/sources/council-synthesis-parts-i-iv.md`, chapter syntheses ch053-ch082, and each agent's own prior journals/zoom-outs; no external commentary or old schemas. As scribe, after all three zoom-outs exist, synthesize convergences, disagreements, resistances, candidate threads, and Part VI watches into `wiki/sources/council-synthesis-parts-i-v.md`; update local wiki index/log when useful; run wiki lint and `python3 tools/validate_phase1.py`. Do not start Chapter 83 until this shared Part V zoom-out source page exists and passes local review for no placeholders/long source quotes.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G032-chapter-83-council-study-loop",
+        "title": "Chapter 83 council study loop",
+        "objective": "Complete Pageau Chapter 83 council study loop only: A Metacognitive Model of the Universe. Confirm `wiki/sources/council-synthesis-ch082.md` validates and the Part V transition page `wiki/sources/council-synthesis-parts-i-v.md` exists before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 83` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 83 --end 83 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch083-first-pass.md`, `agent_wikis/claude/ch083-first-pass.md`, and `agent_wikis/grok/ch083-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch083.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 83 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 83 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates. This opens Part VI; do not begin until the Part V zoom-out has been synthesized.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G033-chapter-84-council-study-loop",
+        "title": "Chapter 84 council study loop",
+        "objective": "Complete Pageau Chapter 84 council study loop only: Interpreting the Bible with the Language of Creation. Confirm prior gate `wiki/sources/council-synthesis-ch083.md` validates before launch. Run or resume `.omx/artifacts/run_loc_chapter_once.sh 84` when local headless Codex/Claude/Grok CLIs are available; otherwise use `python3 tools/run_council_loop.py --start 84 --end 84 --config .omx/council-orchestrator.json --timeout-minutes 20 --allow-pending-reader` and the skill scripts manually. Require independent first-pass journals at `agent_wikis/codex/ch084-first-pass.md`, `agent_wikis/claude/ch084-first-pass.md`, and `agent_wikis/grok/ch084-first-pass.md`. Require the scribe-owned shared synthesis `wiki/sources/council-synthesis-ch084.md`. Validate with `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 84 --agents codex,claude,grok --check-only --json`, `loc_core.capture.validate_council_synthesis_file`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, and `python3 tools/run_council_loop.py status --end 84 --json`. Do not complete while waiting for journals/scribe/synthesis; do not write mechanical placeholder synthesis; preserve first-pass independence, source-private boundaries, and Phase 1 clean-room exclusions; do not start the next chapter until this chapter synthesis validates. This closes the numbered chapters; after Chapter 84 validates, do not claim the study finished until the final Parts I-VI zoom-out story completes.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      },
+      {
+        "id": "G034-final-parts-i-vi-whole-study-zoom-ou",
+        "title": "Final Parts I-VI whole-study zoom-out",
+        "objective": "After `wiki/sources/council-synthesis-ch084.md` validates and `python3 tools/run_council_loop.py status --end 84 --json` reports completed_through 84, run the final same-method zoom-out for the completed Pageau study. Create equal, peer-excluding prompts for codex/claude/grok under `.omx/artifacts/loc-council-study-launch/parts-i-vi-final-zoom-out-after-ch084/`; each agent writes only its own `agent_wikis/{agent}/parts-i-vi-final-zoom-out-after-ch084.md` before reading peers. As scribe, synthesize the completed-study arc into `wiki/sources/council-synthesis-parts-i-vi.md`, preserving disagreements, clean-room boundaries, provisional status, diagram/transcript gaps, Scripture-anchor audit, and artifact consequences. Final verification must include: all ch053-ch084 synthesis validations, `python3 tools/run_council_loop.py status --end 84 --json`, `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`, `python3 tools/validate_phase1.py`, and the mandatory Ultragoal final quality gate (ai-slop-cleaner no-op/changed-files pass, rerun verification, independent code-reviewer APPROVE plus architect CLEAR) before calling `update_goal({status: \"complete\"})`.",
+        "status": "pending",
+        "attempt": 0,
+        "createdAt": "2026-05-31T01:32:46.291Z",
+        "updatedAt": "2026-05-31T01:32:46.291Z"
+      }
+    ],
+    "codexObjective": "Complete the durable ultragoal plan in .omx/ultragoal/goals.json, including later accepted/appended stories, under the original brief constraints; use .omx/ultragoal/ledger.jsonl as the audit trail."
+  },
+  "summary": {
+    "total": 34,
+    "pending": 34,
+    "inProgress": 0,
+    "complete": 0,
+    "failed": 0,
+    "reviewBlocked": 0,
+    "needsUserDecision": 0,
+    "superseded": 0,
+    "steeringBlocked": 0,
+    "aggregateComplete": false,
+    "artifactComplete": false
+  },
+  "reconciliation": null
+}

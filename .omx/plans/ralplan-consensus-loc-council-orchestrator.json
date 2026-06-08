@@ -1,0 +1,40 @@
+{
+  "artifact": "ralplan_consensus_handoff",
+  "slug": "loc-council-orchestrator",
+  "status": "approved",
+  "created_utc": "2026-05-28T03:50:00Z",
+  "planning_artifacts": {
+    "context": ".omx/context/loc-council-orchestrator-20260528T031423Z.md",
+    "prd": ".omx/plans/prd-loc-council-orchestrator.md",
+    "test_spec": ".omx/plans/test-spec-loc-council-orchestrator.md"
+  },
+  "ralplan_architect_review": {
+    "order": 1,
+    "agent_id": "019e6ca3-7444-7be3-acf6-61c0a46b563a",
+    "path": ".omx/plans/ralplan-review-loc-council-orchestrator-architect.md",
+    "verdict": "APPROVE",
+    "summary": "Revised plan separates orchestrator-owned aids under .omx/artifacts from final scribe-owned wiki/sources synthesis files; no blocking changes remain."
+  },
+  "ralplan_critic_review": {
+    "order": 2,
+    "agent_id": "019e6ca4-b4f5-7e80-9983-3559996392da",
+    "path": ".omx/plans/ralplan-review-loc-council-orchestrator-critic.md",
+    "verdict": "APPROVE",
+    "summary": "Plan is actionable, testable, clean-room compliant, and ready for implementation handoff with nonblocking conditions."
+  },
+  "ralplan_consensus_gate": {
+    "complete": true,
+    "required_order": ["architect", "critic"],
+    "approved": true
+  },
+  "chosen_option": "File-gated tmux orchestrator with configurable persistent panes and explicit scribe strategy seam.",
+  "handoff_conditions": [
+    "Keep manual_gate as default; no unattended final synthesis writes.",
+    "Do not create placeholder syntheses under wiki/sources from orchestrator-owned code.",
+    "Record prompt paths, not prompt bodies, in event logs/state.",
+    "Delete tmux buffers after paste.",
+    "Make --spawn-missing explicit opt-in.",
+    "Run dry-run/status/tests before any Chapter 31 live pilot; pilot Chapter 31 before Chapter 31-52 batch."
+  ],
+  "default_execution_recommendation": "$ultragoal for durable sequential implementation tracking; use $team if splitting implementation/test/docs lanes in parallel; $ralph only as explicit single-owner fallback."
+}

@@ -1,0 +1,313 @@
+{
+  "version": 1,
+  "team_name": "execute-ultragoal-g001-preflig",
+  "generated_at": "2026-05-23T22:58:51.582Z",
+  "lore_commit_protocol_required": true,
+  "runtime_commits_are_scaffolding": true,
+  "vocabulary": {
+    "operational_commit_kinds": [
+      {
+        "value": "auto_checkpoint",
+        "label": "auto-checkpoint",
+        "description": "A worker-local checkpoint commit created by the team runtime to preserve dirty worktree changes."
+      },
+      {
+        "value": "integration_merge",
+        "label": "integration merge",
+        "description": "A leader-side runtime merge commit that integrates a worker branch or checkpoint into the team branch."
+      },
+      {
+        "value": "integration_cherry_pick",
+        "label": "integration cherry-pick",
+        "description": "A leader-side runtime cherry-pick used when the normal worker merge path cannot be used cleanly."
+      },
+      {
+        "value": "cross_rebase",
+        "label": "cross-rebase",
+        "description": "A runtime rebase operation that moves worker work across the current leader branch baseline."
+      },
+      {
+        "value": "worker_clean_rebase",
+        "label": "worker clean rebase",
+        "description": "A runtime rebase that refreshes a clean worker branch onto the current leader branch baseline."
+      },
+      {
+        "value": "leader_integration_attempt",
+        "label": "leader integration attempt",
+        "description": "A leader-side integration attempt recorded for auditability even when it does not create a final semantic commit."
+      },
+      {
+        "value": "shutdown_checkpoint",
+        "label": "shutdown checkpoint",
+        "description": "A shutdown-time checkpoint commit that preserves remaining worker worktree changes before cleanup."
+      },
+      {
+        "value": "shutdown_merge",
+        "label": "shutdown merge",
+        "description": "A shutdown-time runtime merge that preserves worker changes on the leader branch before teardown."
+      }
+    ],
+    "operational_commit_statuses": [
+      {
+        "value": "applied",
+        "label": "applied",
+        "description": "The runtime operation changed repository history or preserved worker changes as intended."
+      },
+      {
+        "value": "noop",
+        "label": "no-op",
+        "description": "The runtime operation was unnecessary because there was no relevant change to preserve or integrate."
+      },
+      {
+        "value": "conflict",
+        "label": "conflict",
+        "description": "The runtime operation encountered conflicts that require human or leader-side reconciliation."
+      },
+      {
+        "value": "skipped",
+        "label": "skipped",
+        "description": "The runtime intentionally skipped the operation because prerequisites or safety checks were not met."
+      }
+    ]
+  },
+  "task_summary": [
+    {
+      "id": "1",
+      "subject": "Implement: Execute Ultragoal G001 preflight/regression harness only. Read .omx/p",
+      "owner": "worker-1",
+      "status": "completed",
+      "description": "Implement the core functionality for: Execute Ultragoal G001 preflight/regression harness only. Read .omx/plans/team-g001-preflight.md and .omx/plans/architecture-refactor-consensus-20260523.md. Follow the lane split in team-g001-preflight.md. Do not move extractor code. Do not mutate .omx/ultragoal. Report evidence and commit changes.",
+      "result_excerpt": "Task 1 completed. Commit: 156848f26dbda2ef353be8799a71d50064bcb8ca.\nChanged files: tools/validate_phase1.py; tools/g001_preflight.py; tests/test_validate_phase1.py; tests/fixtures/g001/preflight_evidence.json; tests/__init__.py.\nPreflight …"
+    },
+    {
+      "id": "2",
+      "subject": "Test: Execute Ultragoal G001 preflight/regression harness only. Read .omx/plans/",
+      "owner": "worker-2",
+      "status": "completed",
+      "description": "Write tests and verify: Execute Ultragoal G001 preflight/regression harness only. Read .omx/plans/team-g001-preflight.md and .omx/plans/architecture-refactor-consensus-20260523.md. Follow the lane split in team-g001-preflight.md. Do not move extractor code. Do not mutate .omx/ultragoal. Report evidence and commit changes.",
+      "result_excerpt": "Changed files:\n- tests/fixtures/phase1_preflight_snapshot.json — committed-safe pre-refactor snapshot fixture for top manifest hashes, representative chapter manifests, page image naming, chapter-boundary metadata, gitignore probes, forbid…"
+    },
+    {
+      "id": "3",
+      "subject": "Review and document: Execute Ultragoal G001 preflight/regression harness only. R",
+      "owner": "worker-3",
+      "status": "completed",
+      "description": "Review code quality and update documentation for: Execute Ultragoal G001 preflight/regression harness only. Read .omx/plans/team-g001-preflight.md and .omx/plans/architecture-refactor-consensus-20260523.md. Follow the lane split in team-g001-preflight.md. Do not move extractor code. Do not mutate .omx/ultragoal. Report evidence and commit changes.",
+      "result_excerpt": "Task 3 completed and committed.\nChanged files:\n- CONTEXT.md — added G001 preflight/runbook pointer and boundary summary.\n- docs/g001-preflight-regression-harness.md — added source-private-safe G001 runbook, evidence checklist, worker-safe …"
+    }
+  ],
+  "operational_entries": [
+    {
+      "recorded_at": "2026-05-23T22:52:01.419Z",
+      "operation": "auto_checkpoint",
+      "worker_name": "worker-1",
+      "task_id": "1",
+      "status": "applied",
+      "operational_commit": "d64b923995a66cf8a43bd42350b4037cdcf22a41",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-1",
+      "detail": "Dirty worker worktree checkpointed before runtime integration."
+    },
+    {
+      "recorded_at": "2026-05-23T22:52:03.967Z",
+      "operation": "integration_merge",
+      "worker_name": "worker-1",
+      "task_id": "1",
+      "status": "applied",
+      "operational_commit": "3be51d8cfbe848395dfc5575a18d6d77fa6f7c13",
+      "source_commit": "d64b923995a66cf8a43bd42350b4037cdcf22a41",
+      "leader_head_before": "5a43a398678f68d0db34bc28dfdae5ea44754c21",
+      "leader_head_after": "3be51d8cfbe848395dfc5575a18d6d77fa6f7c13",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-1",
+      "detail": "Leader created a runtime merge commit to integrate worker history."
+    },
+    {
+      "recorded_at": "2026-05-23T22:53:07.950Z",
+      "operation": "auto_checkpoint",
+      "worker_name": "worker-1",
+      "task_id": "1",
+      "status": "applied",
+      "operational_commit": "8d35cebfc9820f92856ae9abde395cf373528b27",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-1",
+      "detail": "Dirty worker worktree checkpointed before runtime integration."
+    },
+    {
+      "recorded_at": "2026-05-23T22:53:07.983Z",
+      "operation": "auto_checkpoint",
+      "worker_name": "worker-2",
+      "task_id": "2",
+      "status": "applied",
+      "operational_commit": "380bb9755aaa066c9825ec8bebaea0763fe8a31a",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-2",
+      "detail": "Dirty worker worktree checkpointed before runtime integration."
+    },
+    {
+      "recorded_at": "2026-05-23T22:53:08.016Z",
+      "operation": "auto_checkpoint",
+      "worker_name": "worker-3",
+      "task_id": "3",
+      "status": "applied",
+      "operational_commit": "c440d39341831d119342eee04cfbbf5bdd8f734e",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-3",
+      "detail": "Dirty worker worktree checkpointed before runtime integration."
+    },
+    {
+      "recorded_at": "2026-05-23T22:53:10.406Z",
+      "operation": "integration_cherry_pick",
+      "worker_name": "worker-1",
+      "task_id": "1",
+      "status": "applied",
+      "operational_commit": "7ee10af5e038cfc48251d61ecd2516f30d377de1",
+      "source_commit": "8d35cebfc9820f92856ae9abde395cf373528b27",
+      "leader_head_before": "3be51d8cfbe848395dfc5575a18d6d77fa6f7c13",
+      "leader_head_after": "7ee10af5e038cfc48251d61ecd2516f30d377de1",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-1",
+      "detail": "Leader created a runtime cherry-pick commit while integrating diverged worker history."
+    },
+    {
+      "recorded_at": "2026-05-23T22:53:12.785Z",
+      "operation": "integration_cherry_pick",
+      "worker_name": "worker-2",
+      "task_id": "2",
+      "status": "applied",
+      "operational_commit": "5597df0ae43f53a30161059b417c7966350e9fac",
+      "source_commit": "380bb9755aaa066c9825ec8bebaea0763fe8a31a",
+      "leader_head_before": "7ee10af5e038cfc48251d61ecd2516f30d377de1",
+      "leader_head_after": "5597df0ae43f53a30161059b417c7966350e9fac",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-2",
+      "detail": "Leader created a runtime cherry-pick commit while integrating diverged worker history."
+    },
+    {
+      "recorded_at": "2026-05-23T22:53:15.285Z",
+      "operation": "integration_cherry_pick",
+      "worker_name": "worker-3",
+      "task_id": "3",
+      "status": "applied",
+      "operational_commit": "b4273b3076c52246e2f07cd768eb4a742248f8c4",
+      "source_commit": "c440d39341831d119342eee04cfbbf5bdd8f734e",
+      "leader_head_before": "5597df0ae43f53a30161059b417c7966350e9fac",
+      "leader_head_after": "b4273b3076c52246e2f07cd768eb4a742248f8c4",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-3",
+      "detail": "Leader created a runtime cherry-pick commit while integrating diverged worker history."
+    },
+    {
+      "recorded_at": "2026-05-23T22:53:54.919Z",
+      "operation": "auto_checkpoint",
+      "worker_name": "worker-2",
+      "task_id": "2",
+      "status": "applied",
+      "operational_commit": "f130057987f53fa178d4597d557e5e91acc658bd",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-2",
+      "detail": "Dirty worker worktree checkpointed before runtime integration."
+    },
+    {
+      "recorded_at": "2026-05-23T22:53:54.957Z",
+      "operation": "auto_checkpoint",
+      "worker_name": "worker-3",
+      "task_id": "3",
+      "status": "applied",
+      "operational_commit": "abed6e567b20efe2445ce4bed64f133ee894a353",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-3",
+      "detail": "Dirty worker worktree checkpointed before runtime integration."
+    },
+    {
+      "recorded_at": "2026-05-23T22:53:57.359Z",
+      "operation": "integration_cherry_pick",
+      "worker_name": "worker-2",
+      "task_id": "2",
+      "status": "applied",
+      "operational_commit": "2da34e6ebe66332a2b923fdf5c1d7dd1ad0ad96f",
+      "source_commit": "f130057987f53fa178d4597d557e5e91acc658bd",
+      "leader_head_before": "b4273b3076c52246e2f07cd768eb4a742248f8c4",
+      "leader_head_after": "2da34e6ebe66332a2b923fdf5c1d7dd1ad0ad96f",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-2",
+      "detail": "Leader created a runtime cherry-pick commit while integrating diverged worker history."
+    },
+    {
+      "recorded_at": "2026-05-23T22:53:59.753Z",
+      "operation": "integration_cherry_pick",
+      "worker_name": "worker-3",
+      "task_id": "3",
+      "status": "applied",
+      "operational_commit": "941db2844e1500b524347d228e4bd6fa941c41f5",
+      "source_commit": "abed6e567b20efe2445ce4bed64f133ee894a353",
+      "leader_head_before": "2da34e6ebe66332a2b923fdf5c1d7dd1ad0ad96f",
+      "leader_head_after": "941db2844e1500b524347d228e4bd6fa941c41f5",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-3",
+      "detail": "Leader created a runtime cherry-pick commit while integrating diverged worker history."
+    },
+    {
+      "recorded_at": "2026-05-23T22:55:12.990Z",
+      "operation": "integration_cherry_pick",
+      "worker_name": "worker-1",
+      "task_id": "1",
+      "status": "applied",
+      "operational_commit": "6bbfeb5fcb07b09d09fc9dedc6f283ba6bd1f6b0",
+      "source_commit": "156848f26dbda2ef353be8799a71d50064bcb8ca",
+      "leader_head_before": "941db2844e1500b524347d228e4bd6fa941c41f5",
+      "leader_head_after": "6bbfeb5fcb07b09d09fc9dedc6f283ba6bd1f6b0",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-1",
+      "detail": "Leader created a runtime cherry-pick commit while integrating diverged worker history."
+    },
+    {
+      "recorded_at": "2026-05-23T22:55:15.384Z",
+      "operation": "integration_cherry_pick",
+      "worker_name": "worker-2",
+      "task_id": "2",
+      "status": "applied",
+      "operational_commit": "721659889322298dbbe060caf3a4a3c5b2d8c030",
+      "source_commit": "7a4a75d87284272d9f251ad991c736331c008b6c",
+      "leader_head_before": "6bbfeb5fcb07b09d09fc9dedc6f283ba6bd1f6b0",
+      "leader_head_after": "721659889322298dbbe060caf3a4a3c5b2d8c030",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-2",
+      "detail": "Leader created a runtime cherry-pick commit while integrating diverged worker history."
+    },
+    {
+      "recorded_at": "2026-05-23T22:58:51.579Z",
+      "operation": "shutdown_merge",
+      "worker_name": "worker-1",
+      "task_id": "1",
+      "status": "conflict",
+      "operational_commit": null,
+      "source_commit": "156848f26dbda2ef353be8799a71d50064bcb8ca",
+      "leader_head_before": "2b301ef3873bebc1ae8d8f83fec443ea7c69c10f",
+      "leader_head_after": "2b301ef3873bebc1ae8d8f83fec443ea7c69c10f",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-1",
+      "report_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-1/.omx/diff.md",
+      "detail": "Auto-merging tests/test_validate_phase1.py\nCONFLICT (add/add): Merge conflict in tests/test_validate_phase1.py\nAutomatic merge failed; fix conflicts and then commit the result."
+    },
+    {
+      "recorded_at": "2026-05-23T22:58:51.579Z",
+      "operation": "shutdown_merge",
+      "worker_name": "worker-2",
+      "task_id": "2",
+      "status": "conflict",
+      "operational_commit": null,
+      "source_commit": "7a4a75d87284272d9f251ad991c736331c008b6c",
+      "leader_head_before": "2b301ef3873bebc1ae8d8f83fec443ea7c69c10f",
+      "leader_head_after": "2b301ef3873bebc1ae8d8f83fec443ea7c69c10f",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-2",
+      "report_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-2/.omx/diff.md",
+      "detail": "Auto-merging tests/test_validate_phase1.py\nCONFLICT (add/add): Merge conflict in tests/test_validate_phase1.py\nAutomatic merge failed; fix conflicts and then commit the result."
+    },
+    {
+      "recorded_at": "2026-05-23T22:58:51.579Z",
+      "operation": "shutdown_merge",
+      "worker_name": "worker-3",
+      "task_id": "3",
+      "status": "conflict",
+      "operational_commit": null,
+      "source_commit": "b9ee188ff454d59ed2d7d103ec43267fd6eea322",
+      "leader_head_before": "2b301ef3873bebc1ae8d8f83fec443ea7c69c10f",
+      "leader_head_after": "2b301ef3873bebc1ae8d8f83fec443ea7c69c10f",
+      "worktree_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-3",
+      "report_path": "/home/ark/language-of-creation/.omx/team/execute-ultragoal-g00-d8080ea0/worktrees/worker-3/.omx/diff.md",
+      "detail": "Auto-merging CONTEXT.md\nCONFLICT (content): Merge conflict in CONTEXT.md\nAuto-merging docs/g001-preflight-regression-harness.md\nCONFLICT (add/add): Merge conflict in docs/g001-preflight-regression-harness.md\nAutomatic merge failed; fix conflicts and then commit the result."
+    }
+  ],
+  "recommended_next_steps": [
+    "Inspect the current branch diff/log and identify which runtime-originated commits should be squashed or rewritten.",
+    "Derive semantic commit boundaries from completed task subjects, code diffs, and shutdown reports rather than from omx(team) operational commit subjects.",
+    "Create final commit messages in Lore format with intent-first subjects and only the trailers that add decision context."
+  ],
+  "leader_finalization_prompt": "Team \"execute-ultragoal-g001-preflig\" is ready for commit finalization. Treat runtime-originated commits (auto-checkpoints, merge/cherry-picks, cross-rebases, worker clean rebase scaffolds, leader integration signals, shutdown checkpoints) as temporary scaffolding rather than final history. Do not reuse operational commit subjects verbatim. Completed task subjects: Implement: Execute Ultragoal G001 preflight/regression harness only. Read .omx/p | Test: Execute Ultragoal G001 preflight/regression harness only. Read .omx/plans/ | Review and document: Execute Ultragoal G001 preflight/regression harness only. R. Rewrite or squash the operational history into clean Lore-format final commit(s) with intent-first subjects and relevant trailers. Use task subjects/results and shutdown diff reports to choose semantic commit boundaries and rationale."
+}

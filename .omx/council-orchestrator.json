@@ -1,0 +1,22 @@
+{
+  "agents": {
+    "codex": {
+      "pane": "%20",
+      "compact_text": "/compact"
+    },
+    "claude": {
+      "pane": "%15",
+      "compact_text": "/compact"
+    },
+    "grok": {
+      "pane": "%23",
+      "compact_text": "/compact"
+    }
+  },
+  "scribe": {
+    "mode": "manual_gate",
+    "agent_id": "codex",
+    "pane": null
+  },
+  "compaction_failure_policy": "block"
+}

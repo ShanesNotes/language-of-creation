@@ -1,0 +1,197 @@
+{
+  "artifact": "team_evidence",
+  "team": "execute-ultragoal-g00-d8080ea0",
+  "ultragoal_story": "G001-preflight-evidence-and-regression-ha",
+  "ultragoal_paths": [
+    ".omx/ultragoal/goals.json",
+    ".omx/ultragoal/ledger.jsonl"
+  ],
+  "captured_utc": "2026-05-23T22:58:46Z",
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Implement: Execute Ultragoal G001 preflight/regression harness only. Read .omx/p",
+      "status": "completed",
+      "owner": "worker-1",
+      "result": "Task 1 completed. Commit: 156848f26dbda2ef353be8799a71d50064bcb8ca.\nChanged files: tools/validate_phase1.py; tools/g001_preflight.py; tests/test_validate_phase1.py; tests/fixtures/g001/preflight_evidence.json; tests/__init__.py.\nPreflight evidence artifact: tests/fixtures/g001/preflight_evidence.json (committed-safe; no PDF bytes, source text, rendered image bytes, symbolic captures, or interpretive Pageau content).\nNo extractor migration happened: git diff-tree for HEAD contains no tools/extract_* paths and no .omx/ultragoal paths.\nNo new deps/PyYAML/pytest: pyproject.toml unchanged; dependency check passed.\nSource-private custody remains enforced: required git-check-ignore probes pass; copied source-private validation artifacts were removed after leader clarification, leaving worktree source-private files absent.\nLeader source-private validation command after integration: cd /home/ark/language-of-creation && python3 tools/validate_phase1.py\nSubagent spawn evidence: 2, Debug/root-cause probe 019e5705-a8e3-76d1-b186-4f99f962a2be and Change-slice probe 019e5705-a91e-71f3-9c05-ec41ae32c7ae; integrated findings: add tests because unittest had no coverage, lock zero-padded Pageau page names, strengthen forbidden artifact checks for tracked and untracked paths, keep scope to validator/preflight/tests only.\nVerification:\nPASS python3 -m compileall -q tools tests -> compileall ok.\nPASS python3 -m unittest -v -> 8 tests ran OK.\nPASS python3 tools/g001_preflight.py -> regenerated tests/fixtures/g001/preflight_evidence.json.\nPASS python3 tools/validate_phase1.py with temporary local source-private artifact sync before cleanup -> status passed, 76 books, 35996 verses, 85 packages, 278 page images, errors [].\nPASS git check-ignore custody probes -> required source-private paths ignored.\nPASS forbidden old artifact probe -> no pageau_symbolic_map/pageau_verse_index/chapters.jsonl/phronema_graph.duckdb in visible untracked files.\nPASS dependency policy -> dependencies = [], no pytest, no PyYAML.",
+      "error": null
+    },
+    {
+      "id": "2",
+      "subject": "Test: Execute Ultragoal G001 preflight/regression harness only. Read .omx/plans/",
+      "status": "completed",
+      "owner": "worker-2",
+      "result": "Changed files:\n- tests/fixtures/phase1_preflight_snapshot.json \u2014 committed-safe pre-refactor snapshot fixture for top manifest hashes, representative chapter manifests, page image naming, chapter-boundary metadata, gitignore probes, forbidden artifact names, render-tool probe names, and future equivalence contract shape.\n- tests/test_phase1_preflight_snapshot.py \u2014 dependency-free unittest coverage for manifest hash stability, Pageau chapter/package shape, boundary coverage, source-custody gitignore rules, forbidden artifact names, and empty dependency boundary.\n- tests/test_validate_phase1.py \u2014 dependency-free unittest coverage for validator structured pass/fail behavior, count/source-custody errors, and forbidden untracked old-artifact detection using temp fixtures only.\n\nCommit: 7a4a75d87284272d9f251ad991c736331c008b6c\nPreflight evidence artifact path: tests/fixtures/phase1_preflight_snapshot.json\nSubagent spawn evidence: 3, debug/root-cause probe 019e5705-c85a-7221-9d2d-a5b4c5dd0c73 (integrated drift/hash/forbidden-artifact risks), test coverage probe 019e5705-c896-7573-a685-a8dfa2a10e55 (integrated zero-test baseline and missing manifest/validator coverage), safe change-slice probe 019e5705-c8e7-7132-9f45-d4e3e7eeaabf (integrated tests-only scope and avoid extractor/.omx/ultragoal/capture/governance edits).\n\nVerification:\nPASS python3 -m unittest discover -s tests -v -> Ran 8 tests in 0.211s, OK.\nPASS python3 -m compileall -q tools tests -> compileall-ok.\nPASS python3 tools/validate_phase1.py from /home/ark/language-of-creation -> status passed; 76 scripture books; 35,996 scripture verses; 85 Pageau packages; 278 page images; errors [].\nPASS git diff --check HEAD~1 HEAD -> commit-diff-check-ok.\nPASS dependency probe -> pyproject dependencies-empty; no PyYAML/pytest strings in checked project/test scope.\nPASS custody/forbidden probes -> pdftotext and pdftoppm found; source PDF/text/page paths gitignored including page-009 and page-9 probes; no tracked or untracked forbidden old artifact names.\nPASS linter check -> ruff-not-installed; no project linter configured, so syntax diagnostics and unittest coverage were used for modified Python files.\n\nConfirmations:\n- No extractor migration happened; commit modifies tests/ only.\n- No .omx/ultragoal mutation; commit modifies tests/ only.\n- No new dependencies added; tests use stdlib unittest/tempfile/mock/json/hashlib/subprocess/tomllib only.\n- Source-private custody remains enforced; unit tests avoid source-private reads per leader clarification; full validator execution used leader cwd where local private artifacts are present.\n\nKnown gap:\n- Full extractor regeneration was not run; outside G001 test-harness lane and source-private artifacts are intentionally absent from worker worktree.\n",
+      "error": null
+    },
+    {
+      "id": "3",
+      "subject": "Review and document: Execute Ultragoal G001 preflight/regression harness only. R",
+      "status": "completed",
+      "owner": "worker-3",
+      "result": "Task 3 completed and committed.\nChanged files:\n- CONTEXT.md \u2014 added G001 preflight/runbook pointer and boundary summary.\n- docs/g001-preflight-regression-harness.md \u2014 added source-private-safe G001 runbook, evidence checklist, worker-safe checks, strict validator expectations, and leader-only source-private extraction/validation command.\nCommit: b9ee188 task: preserve G001 preflight evidence before refactor\nSubagent spawn evidence: 3, Debug/root-cause probe 019e5708-0b8a-7f52-bd49-734d63878107, Review probe 019e5708-2710-7740-86d0-2159a624fa46, Change-slice probe 019e5708-3f97-7e51-8449-ae2f397cbfab; integrated findings: validator strict/missing generated corpus FileNotFoundError, no current unittest coverage, source-private absence is not a worker failure, canonical page image names are zero-padded, and full source-private validation must be leader-only.\nSubagents spawned: 3 (debug/root-cause, review, change-slice)\nSubagent model: gpt-5.4-mini\nFindings integrated:\n- Documented worker worktrees may omit ignored PDF, verses.jsonl, Pageau text, and page images without project failure.\n- Documented current strict validator gap and exact leader command for full source-private validation in /home/ark/language-of-creation.\n- Documented page image naming convention and custody probes.\n- Kept edits docs-only; no extractor/corpus/source/dependency/.omx/ultragoal changes.\nSerial searches before spawn: 0 repo search/read commands.\nVerification:\nPASS git diff --check -> rc=0\nPASS python3 -m py_compile tools/extract_scripture.py tools/extract_pageau.py tools/validate_phase1.py -> rc=0\nFAIL/EXPECTED-GAP python3 -m unittest discover -v -> rc=5, Ran 0 tests; documented as harness/test-lane gap rather than docs failure.\nFAIL/EXPECTED-GAP python3 tools/validate_phase1.py -> rc=1 FileNotFoundError for corpus/scripture/verses.jsonl because ignored generated source-private corpus files are intentionally absent in worker worktree; leader-only command documented.\nPASS git check-ignore source-private probes -> rc=0 for PDF, OSB mirror sample, verses.jsonl, Pageau text, zero-padded page image, and sample nonzero-padded alias.\nPASS forbidden legacy artifact probe -> no untracked nonignored pageau_symbolic_map/pageau_verse_index/chapters.jsonl/phronema_graph.duckdb matches.\nPASS dependency check -> pyproject.toml dependencies=[].\nPASS manifest/runbook consistency script -> counts, hashes, boundaries, and leader command match committed manifests/boundaries.\nPASS extractor movement check -> only CONTEXT.md and docs/g001-preflight-regression-harness.md changed.\nLeader-only source-private command documented: cd /home/ark/language-of-creation && python3 tools/extract_scripture.py && python3 tools/extract_pageau.py --render-pages --dpi 120 && python3 tools/validate_phase1.py\nConfirmations: no extractor migration happened; no new deps/PyYAML/pytest; source-private custody remains enforced; .omx/ultragoal was not mutated.",
+      "error": null
+    }
+  ],
+  "recent_mailbox": [
+    {
+      "message_id": "1867be6f-7b37-4f25-bf1f-6c4515a45973",
+      "from_worker": "system",
+      "to_worker": "leader-fixed",
+      "body": "Read /home/ark/.omx-runs/run-20260523220821-baa5/.omx/state/team/execute-ultragoal-g00-d8080ea0/mailbox/leader-fixed.json; new msg from worker-2. Review it; decide next step.",
+      "created_at": "2026-05-23T22:53:12.770Z",
+      "delivered_at": "2026-05-23T22:55:17.735Z"
+    },
+    {
+      "message_id": "b78f7437-12a5-4f66-855e-9e1759e3b1e1",
+      "from_worker": "worker-3",
+      "to_worker": "leader-fixed",
+      "body": "INTEGRATED: cherry-picked c440d3934183 from worker-3 into leader HEAD b4273b3076c5 (-X theirs).",
+      "created_at": "2026-05-23T22:53:12.836Z",
+      "notified_at": "2026-05-23T22:53:15.277Z"
+    },
+    {
+      "message_id": "0f691512-b271-4b7d-a5fb-6ac5737fa0ce",
+      "from_worker": "system",
+      "to_worker": "leader-fixed",
+      "body": "Read /home/ark/.omx-runs/run-20260523220821-baa5/.omx/state/team/execute-ultragoal-g00-d8080ea0/mailbox/leader-fixed.json; new msg from worker-3. Review it; decide next step.",
+      "created_at": "2026-05-23T22:53:15.273Z",
+      "delivered_at": "2026-05-23T22:55:17.740Z"
+    },
+    {
+      "message_id": "d9ff37ed-3fe0-4660-8fea-04b659e34ebc",
+      "from_worker": "worker-2",
+      "to_worker": "leader-fixed",
+      "body": "INTEGRATED: cherry-picked f130057987f5 from worker-2 into leader HEAD 2da34e6ebe66 (-X theirs).",
+      "created_at": "2026-05-23T22:53:55.046Z",
+      "notified_at": "2026-05-23T22:53:57.350Z"
+    },
+    {
+      "message_id": "7663dae4-d7ce-4dfb-a1db-c108d8e5a50e",
+      "from_worker": "worker-3",
+      "to_worker": "leader-fixed",
+      "body": "INTEGRATED: cherry-picked abed6e567b20 from worker-3 into leader HEAD 941db2844e15 (-X theirs).",
+      "created_at": "2026-05-23T22:53:57.423Z",
+      "notified_at": "2026-05-23T22:53:59.746Z"
+    },
+    {
+      "message_id": "da1dde8a-905e-4872-a269-e6c976378bf0",
+      "from_worker": "worker-1",
+      "to_worker": "leader-fixed",
+      "body": "INTEGRATED: cherry-picked 156848f26dbd from worker-1 into leader HEAD 6bbfeb5fcb07 (-X theirs).",
+      "created_at": "2026-05-23T22:55:10.555Z",
+      "notified_at": "2026-05-23T22:55:12.983Z"
+    },
+    {
+      "message_id": "7931ce72-8f36-48fb-b681-d27bdf4be741",
+      "from_worker": "system",
+      "to_worker": "leader-fixed",
+      "body": "Read /home/ark/.omx-runs/run-20260523220821-baa5/.omx/state/team/execute-ultragoal-g00-d8080ea0/mailbox/leader-fixed.json; new msg from worker-1. Review it; decide next step.",
+      "created_at": "2026-05-23T22:55:12.979Z",
+      "delivered_at": "2026-05-23T22:56:30.814Z"
+    },
+    {
+      "message_id": "1126f6b8-dabb-407e-b4a4-e6dae8c27489",
+      "from_worker": "worker-2",
+      "to_worker": "leader-fixed",
+      "body": "INTEGRATED: cherry-picked 7a4a75d87284 from worker-2 into leader HEAD 721659889322 (-X theirs).",
+      "created_at": "2026-05-23T22:55:13.044Z",
+      "notified_at": "2026-05-23T22:55:15.378Z"
+    },
+    {
+      "message_id": "50ea341b-f5bb-43ee-9ddf-814414aafca6",
+      "from_worker": "worker-3",
+      "to_worker": "leader-fixed",
+      "body": "CONFLICT AUTO-RESOLVED FAILED: worker-3's cherry-pick b9ee188ff454 with -X theirs failed on files: unknown. Consider steering worker-3 to review these areas.",
+      "created_at": "2026-05-23T22:55:15.456Z",
+      "notified_at": "2026-05-23T22:55:17.715Z"
+    },
+    {
+      "message_id": "2824e625-b59d-4da3-b9f7-878339375ee7",
+      "from_worker": "worker-1",
+      "to_worker": "leader-fixed",
+      "body": "DONE: task 1 completed; commit 156848f26dbda2ef353be8799a71d50064bcb8ca; evidence in task result",
+      "created_at": "2026-05-23T22:55:34.606Z",
+      "notified_at": "2026-05-23T22:55:36.949Z"
+    },
+    {
+      "message_id": "35060d50-dc0f-4c56-afa2-7db640507309",
+      "from_worker": "worker-1",
+      "to_worker": "leader-fixed",
+      "body": "ACK: finalize request already satisfied; task 1 is completed with evidence; final no-source-private tests pass; no further expansion",
+      "created_at": "2026-05-23T22:56:08.165Z",
+      "notified_at": "2026-05-23T22:56:10.454Z"
+    },
+    {
+      "message_id": "1d9d4eaf-fe77-47b1-81bb-80b54a8607b6",
+      "from_worker": "worker-3",
+      "to_worker": "leader-fixed",
+      "body": "COMPLETE task 3: committed b9ee188 docs-only G001 preflight runbook/context; task transitioned completed with verification and subagent evidence. Known gaps documented: no tests yet and worker strict validator lacks ignored source-private corpus.",
+      "created_at": "2026-05-23T22:56:37.773Z",
+      "notified_at": "2026-05-23T22:56:40.089Z"
+    },
+    {
+      "message_id": "8bb595ee-5c71-437b-bce0-6f5b6eb6b20a",
+      "from_worker": "system",
+      "to_worker": "leader-fixed",
+      "body": "Read /home/ark/.omx-runs/run-20260523220821-baa5/.omx/state/team/execute-ultragoal-g00-d8080ea0/mailbox/leader-fixed.json; new msg from worker-3. Review it; decide next step.",
+      "created_at": "2026-05-23T22:56:40.082Z"
+    },
+    {
+      "message_id": "d68e9693-1ed4-4861-877d-88db4b0da44c",
+      "from_worker": "worker-1",
+      "to_worker": "leader-fixed",
+      "body": "ACK: mailbox checked; no undelivered messages; task 1 remains completed; worker idle",
+      "created_at": "2026-05-23T22:56:42.358Z",
+      "notified_at": "2026-05-23T22:56:44.744Z"
+    },
+    {
+      "message_id": "4dee032e-b8f5-43f2-9f04-2ec53b64c640",
+      "from_worker": "system",
+      "to_worker": "leader-fixed",
+      "body": "Read /home/ark/.omx-runs/run-20260523220821-baa5/.omx/state/team/execute-ultragoal-g00-d8080ea0/mailbox/leader-fixed.json; new msg from worker-1. Review it; decide next step.",
+      "created_at": "2026-05-23T22:56:44.738Z"
+    },
+    {
+      "message_id": "f0a80f7a-da50-4f14-95d1-42c217e1db17",
+      "from_worker": "worker-2",
+      "to_worker": "leader-fixed",
+      "body": "DONE: task 2 completed; commit 7a4a75d; 8 unittest tests pass; validator passed in leader cwd; no extractor/.omx/ultragoal/dependency changes.",
+      "created_at": "2026-05-23T22:57:00.403Z",
+      "notified_at": "2026-05-23T22:57:02.803Z"
+    },
+    {
+      "message_id": "0c9111ec-ffd3-4bcc-b75f-8cd87b3a3d0a",
+      "from_worker": "system",
+      "to_worker": "leader-fixed",
+      "body": "Read /home/ark/.omx-runs/run-20260523220821-baa5/.omx/state/team/execute-ultragoal-g00-d8080ea0/mailbox/leader-fixed.json; new msg from worker-2. Review it; decide next step.",
+      "created_at": "2026-05-23T22:57:02.798Z"
+    },
+    {
+      "message_id": "fc9b87fb-2307-43cb-b17f-8bc16d691161",
+      "from_worker": "worker-3",
+      "to_worker": "leader-fixed",
+      "body": "ACK finalize request: already complied. Task 3 is completed with structured verification/subagent evidence; commit b9ee188. No further expansion; worker idle.",
+      "created_at": "2026-05-23T22:57:25.291Z",
+      "notified_at": "2026-05-23T22:57:27.806Z"
+    },
+    {
+      "message_id": "eb4e57af-a810-4d4a-a283-337a1d272bc3",
+      "from_worker": "worker-2",
+      "to_worker": "leader-fixed",
+      "body": "ACK: worker-2 rechecked inbox/mailbox; no undelivered messages; tasks 1-3 completed; worker idle.",
+      "created_at": "2026-05-23T22:57:59.414Z",
+      "notified_at": "2026-05-23T22:58:01.814Z"
+    },
+    {
+      "message_id": "275c57f8-a65f-4cb2-a04f-004c838c6633",
+      "from_worker": "worker-2",
+      "to_worker": "leader-fixed",
+      "body": "ACK: worker-2 checked mailbox; no undelivered messages found; tasks 1-3 remain completed; worker idle.",
+      "created_at": "2026-05-23T22:58:35.234Z",
+      "notified_at": "2026-05-23T22:58:37.682Z"
+    }
+  ],
+  "leader_head": "2b301ef3873bebc1ae8d8f83fec443ea7c69c10f",
+  "leader_status": []
+}

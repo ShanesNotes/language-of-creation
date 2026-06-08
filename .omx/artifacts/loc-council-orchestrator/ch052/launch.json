@@ -1,0 +1,34 @@
+{
+  "artifact": "loc_council_study_launch",
+  "status": "ready_with_warnings",
+  "chapter": 52,
+  "chapter_slug": "ch052",
+  "agents": [
+    "codex",
+    "claude",
+    "grok"
+  ],
+  "warnings": [
+    "warning_allowed_pending_reader: reader strict readiness failed: {'artifact': 'pageau_reader_validation', 'require_complete': True, 'status': 'failed', 'failed': 1, 'pending_visual_transcripts': 4, 'readers': [{'chapter_slug': 'ch052', 'chapter_number': 52, 'path': 'corpus/pageau/chapters/ch052/reader.md', 'status': 'failed', 'pending_visual_transcripts': 4, 'errors': ['reader has pending visual transcripts: 4']}]}"
+  ],
+  "invocations": [
+    {
+      "agent": "codex",
+      "prompt_path": ".omx/artifacts/loc-council-study-launch/ch052/prompt-codex.md",
+      "journal_path": "agent_wikis/codex/ch052-first-pass.md",
+      "existing_journal": false
+    },
+    {
+      "agent": "claude",
+      "prompt_path": ".omx/artifacts/loc-council-study-launch/ch052/prompt-claude.md",
+      "journal_path": "agent_wikis/claude/ch052-first-pass.md",
+      "existing_journal": false
+    },
+    {
+      "agent": "grok",
+      "prompt_path": ".omx/artifacts/loc-council-study-launch/ch052/prompt-grok.md",
+      "journal_path": "agent_wikis/grok/ch052-first-pass.md",
+      "existing_journal": false
+    }
+  ]
+}

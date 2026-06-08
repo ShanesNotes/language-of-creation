@@ -1,0 +1,13 @@
+{
+  "artifact": "ultragoal_g021_repeated_stop_hook_reconciliation",
+  "goal_id": "G021-chapter-73-council-study-loop",
+  "codex_goal_json": ".omx/ultragoal/codex-goal-g021-blocked-repeat.json",
+  "checkpoint_complete": "not_attempted",
+  "reason": "G021 is not complete and prior blocked checkpoint was rejected by OMX strict mismatch protection; repeating either mutation would be false or duplicative.",
+  "required_missing_artifacts": [
+    "agent_wikis/claude/ch073-first-pass.md",
+    "wiki/sources/council-synthesis-ch073.md"
+  ],
+  "prior_rejection_artifact": ".omx/ultragoal/g021-reconciliation-attempt-blocked.json",
+  "resume": "After Claude reset, run PYTHONDONTWRITEBYTECODE=1 python3 tools/run_council_agent_headless.py --chapter 73 --agent claude --allow-pending-reader; then synthesize Chapter 73 and checkpoint G021 complete with a fresh get_goal snapshot."
+}

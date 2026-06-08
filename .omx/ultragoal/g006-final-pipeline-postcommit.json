@@ -1,0 +1,111 @@
+{
+  "artifact": "phase1_pipeline",
+  "status": "passed",
+  "render_pages": true,
+  "dpi": 120,
+  "steps": [
+    {
+      "name": "import_model",
+      "status": "passed",
+      "summary": "CLI wrappers and package modules imported without executing extraction",
+      "details": {
+        "imported": [
+          "loc_core.scripture_extraction",
+          "loc_core.pageau_extraction",
+          "tools.extract_scripture",
+          "tools.extract_pageau",
+          "tools.validate_phase1"
+        ]
+      }
+    },
+    {
+      "name": "custody_gate",
+      "status": "passed",
+      "summary": "source-private custody and forbidden-artifact checks passed",
+      "details": {
+        "required_ignored_paths": [
+          "sources/pageau/language-of-creation.pdf",
+          "sources/scripture/osb_markdown/OT/01_GEN.md",
+          "corpus/scripture/verses.jsonl",
+          "corpus/pageau/chapters/ch001/text.md",
+          "corpus/pageau/chapters/ch001/pages/page-009.png"
+        ],
+        "forbidden_names": [
+          "pageau_symbolic_map.json",
+          "pageau_verse_index.json",
+          "chapters.jsonl",
+          "phronema_graph.duckdb"
+        ]
+      }
+    },
+    {
+      "name": "extract_scripture",
+      "status": "passed",
+      "summary": "Scripture JSONL and manifest regenerated",
+      "details": {
+        "book_count": 76,
+        "verse_count": 35996,
+        "sha256": "e3469de79043126da88688a92c9f234a4341bb60a00940da3cfe7ba54ca5900e"
+      }
+    },
+    {
+      "name": "extract_pageau",
+      "status": "passed",
+      "summary": "Pageau chapter packages and manifest regenerated",
+      "details": {
+        "package_count": 85,
+        "rendered_pages": true,
+        "dpi": 120
+      }
+    },
+    {
+      "name": "validate_phase1",
+      "status": "passed",
+      "summary": "Phase 1 validation passed",
+      "details": {
+        "validation": {
+          "artifact": "phase1_validation",
+          "status": "passed",
+          "scripture_books": 76,
+          "scripture_verses": 35996,
+          "pageau_packages": 85,
+          "pageau_page_images": 278,
+          "errors": []
+        }
+      }
+    },
+    {
+      "name": "output_equivalence",
+      "status": "passed",
+      "summary": "Generated artifact hashes match baseline",
+      "details": {
+        "equivalence": {
+          "status": "passed",
+          "before_count": 451,
+          "after_count": 451,
+          "changed": [],
+          "missing": [],
+          "extra": []
+        }
+      }
+    }
+  ],
+  "validation": {
+    "artifact": "phase1_validation",
+    "status": "passed",
+    "scripture_books": 76,
+    "scripture_verses": 35996,
+    "pageau_packages": 85,
+    "pageau_page_images": 278,
+    "errors": []
+  },
+  "equivalence": {
+    "status": "passed",
+    "before_count": 451,
+    "after_count": 451,
+    "changed": [],
+    "missing": [],
+    "extra": []
+  },
+  "errors": []
+}

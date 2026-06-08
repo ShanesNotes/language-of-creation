@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "createdAt": "2026-05-23T22:45:34.375Z",
+  "updatedAt": "2026-05-23T23:49:30.862Z",
+  "briefPath": ".omx/ultragoal/brief.md",
+  "goalsPath": ".omx/ultragoal/goals.json",
+  "ledgerPath": ".omx/ultragoal/ledger.jsonl",
+  "codexGoalMode": "aggregate",
+  "goals": [
+    {
+      "id": "G001-preflight-evidence-and-regression-ha",
+      "title": "Preflight evidence and regression harness",
+      "objective": "Save pre-refactor fixtures for manifests, hashes, sample chapter packages, page image lists, chapter-boundary coverage, Poppler/page-name probes, git-ignore coverage, and add dependency-free unittest fixtures before code movement.",
+      "status": "complete",
+      "attempt": 1,
+      "createdAt": "2026-05-23T22:45:34.375Z",
+      "updatedAt": "2026-05-23T22:59:20.165Z",
+      "startedAt": "2026-05-23T22:45:40.011Z",
+      "completedAt": "2026-05-23T22:59:20.165Z",
+      "evidence": "G001-preflight-evidence-and-regression-ha complete via Team execute-ultragoal-g00-d8080ea0; Team terminal evidence saved at .omx/ultragoal/g001-team-evidence.json; .omx/ultragoal/goals.json and .omx/ultragoal/ledger.jsonl remain leader-owned. Verification passed: python3 -m unittest discover -s tests -v (8 OK), python3 tools/validate_phase1.py (passed 76/35996/85/278), git status clean, no new deps, source-private custody enforced."
+    },
+    {
+      "id": "G002-contracts-manifests-adapters-seams",
+      "title": "Contracts manifests adapters seams",
+      "objective": "Implement only justified core seams for paths/contracts/manifests/adapters with stdlib-only code, ROOT-confined list commands, source-mapped docstrings, drift tests, malformed-input tests, and no placeholder modules.",
+      "status": "complete",
+      "attempt": 1,
+      "createdAt": "2026-05-23T22:45:34.375Z",
+      "updatedAt": "2026-05-23T23:14:37.826Z",
+      "startedAt": "2026-05-23T22:59:59.579Z",
+      "completedAt": "2026-05-23T23:14:37.826Z",
+      "evidence": "G002-contracts-manifests-adapters-seams complete. Team runtime execute-ultragoal-g00-d8080ea0 reached 3/3 completed, 0 failed; evidence captured at .omx/ultragoal/g002-team-evidence.json. Final clean Lore commit d24ddd3 centralizes loc_core paths/contracts/manifests/adapters and wires validate_phase1/g001_preflight without moving extractors or mutating capture. Verification passed after history cleanup: python3 -m compileall -q loc_core tools tests; python3 -m unittest discover -s tests -v (38 OK); python3 tools/g001_preflight.py --output /tmp/g002-leader-preflight-after-history-clean.json; python3 tools/validate_phase1.py (76 books, 35996 verses, 85 Pageau packages, 278 page images, errors []); git diff --check; git check-ignore source-private probes; no forbidden tracked artifacts; pyproject dependencies []; no yaml imports. Fresh Codex goal snapshot stored at .omx/ultragoal/codex-goal-g002-active.json. .omx/ultragoal/goals.json and .omx/ultragoal/ledger.jsonl remain leader-owned audit trail."
+    },
+    {
+      "id": "G003-extractor-migration-equivalence",
+      "title": "Extractor migration equivalence",
+      "objective": "Move Scripture and Pageau extraction implementation behind package Modules while keeping tools/extract_scripture.py and tools/extract_pageau.py working, comparing saved outputs after each move.",
+      "status": "complete",
+      "attempt": 1,
+      "createdAt": "2026-05-23T22:45:34.375Z",
+      "updatedAt": "2026-05-23T23:21:32.545Z",
+      "startedAt": "2026-05-23T23:14:46.757Z",
+      "completedAt": "2026-05-23T23:21:32.545Z",
+      "evidence": "G003-extractor-migration-equivalence complete at Lore commit f55ccdb. Moved tools/extract_scripture.py and tools/extract_pageau.py behind loc_core.scripture_extraction and loc_core.pageau_extraction while keeping CLI wrappers import-safe. Evidence saved at .omx/ultragoal/g003-equivalence-summary.json. Scripture equivalence: python3 tools/extract_scripture.py preserved SHA for corpus/scripture/verses.jsonl and corpus/manifests/scripture_manifest.json. Pageau equivalence: python3 tools/extract_pageau.py --render-pages --dpi 120 preserved all 449 Pageau generated artifact hashes. Final full snapshot preserved all 451 generated artifact hashes. Verification passed: compileall; unittest 42 OK; validate_phase1 passed 76 books, 35996 verses, 85 packages, 278 page images, errors []; git diff --check; no new deps/yaml imports; no forbidden tracked artifacts; git status clean. Fresh Codex goal snapshot stored at .omx/ultragoal/codex-goal-g003-active.json; .omx/ultragoal/goals.json and ledger remain audit trail."
+    },
+    {
+      "id": "G004-pipeline-orchestration-custody-gate",
+      "title": "Pipeline orchestration custody gate",
+      "objective": "Add ordered pipeline command, import-model checkpoint, structured hint errors, source-private custody checks, forbidden-artifact checks, and output equivalence beyond top-level counts.",
+      "status": "complete",
+      "attempt": 1,
+      "createdAt": "2026-05-23T22:45:34.375Z",
+      "updatedAt": "2026-05-23T23:27:43.196Z",
+      "startedAt": "2026-05-23T23:21:42.652Z",
+      "completedAt": "2026-05-23T23:27:43.196Z",
+      "evidence": "G004-pipeline-orchestration-custody-gate complete at Lore commit 856eab3. Added loc_core.pipeline and executable tools/run_phase1.py. Pipeline order: import_model, custody_gate, extract_scripture, extract_pageau, validate_phase1, output_equivalence. Evidence saved at .omx/ultragoal/g004-pipeline-postcommit.json. Real pipeline passed with validation 76 books, 35996 verses, 85 Pageau packages, 278 page images; output equivalence passed with 451 before/after generated artifact hashes, changed [], missing [], extra []. Tests passed: python3 -m unittest discover -s tests -q (46 OK) and pipeline post-commit smoke. Pipeline includes structured step status/hints, source-private gitignore custody checks, forbidden-artifact checks, and generated artifact hash equivalence beyond aggregate counts. Fresh Codex goal snapshot stored at .omx/ultragoal/codex-goal-g004-active.json; .omx/ultragoal/goals.json and ledger remain audit trail."
+    },
+    {
+      "id": "G005-optional-gated-capture-and-agent-nav",
+      "title": "Optional gated capture and agent navigation",
+      "objective": "Only after successful equivalence, add scaffold/list/validate capture mechanics if justified, enforce explicit sentinel gate, prove no normal pipeline path writes interpretive capture files, and add compact Phase 1 Agent Execution pointer.",
+      "status": "complete",
+      "attempt": 1,
+      "createdAt": "2026-05-23T22:45:34.375Z",
+      "updatedAt": "2026-05-23T23:31:33.920Z",
+      "startedAt": "2026-05-23T23:27:56.768Z",
+      "completedAt": "2026-05-23T23:31:33.920Z",
+      "evidence": "G005-optional-gated-capture-and-agent-nav complete at Lore commit 8b6de59. Added loc_core.capture and tools/capture.py with explicit .omx/gates/phase1_equivalence_passed.json sentinel from a passed pipeline JSON, ignored captures/ output root, empty scaffold/list/validate mechanics from schemas/loose_capture.seed.yaml, and CONTEXT.md phase1_agent_execution command map. Evidence saved at .omx/ultragoal/g005-capture-gate.json, g005-capture-list.json, and g005-capture-scaffold-dry-run.json. Verification passed: python3 -m unittest discover -s tests -v (50 OK); git check-ignore captures/pageau/loose/ch001.json before project write; capture gate/check-gate/list/scaffold --chapter 1 --dry-run; static grep confirmed loc_core.pipeline, extractor modules, and normal tool wrappers do not import loc_core.capture or tools/capture. No project capture file was written; scaffold remained dry-run and empty/provisional. Fresh Codex goal snapshot stored at .omx/ultragoal/codex-goal-g005-active.json."
+    },
+    {
+      "id": "G006-final-verification-adr-and-quality-g",
+      "title": "Final verification ADR and quality gate",
+      "objective": "Run unittest, individual tools, pipeline, validate_phase1, git-ignore/custody checks, no-new-deps check, output diff checks, add ADR after implementation, run cleanup/review gate, and prepare final evidence.",
+      "status": "complete",
+      "attempt": 1,
+      "createdAt": "2026-05-23T22:45:34.375Z",
+      "updatedAt": "2026-05-23T23:49:30.862Z",
+      "startedAt": "2026-05-23T23:31:47.962Z",
+      "evidence": "G006-final-verification-adr-and-quality-g complete at HEAD 639b92c. Final quality gate passed: .omx/ultragoal/g006-quality-gate.json. Added ADR-0002, ran mandatory ai-slop-cleaner report at .omx/ultragoal/g006-ai-slop-cleaner-report.md, resolved final review blockers, and obtained code-review APPROVE plus architecture CLEAR. Verification passed: compileall; unittest 52 OK; tools/extract_scripture.py; tools/extract_pageau.py --render-pages --dpi 120; tools/validate_phase1.py passed 76/35996/85/278 errors []; tools/run_phase1.py passed all six steps with output_equivalence 451 hashes changed 0 missing 0 extra 0; generated snapshot 451 changed 0 missing 0 extra 0; source-private and captures paths ignored; pyproject dependencies []; no yaml imports; no forbidden tracked artifacts; git diff --check; git status clean. Aggregate Codex goal marked complete and fresh complete snapshot stored at .omx/ultragoal/codex-goal-g006-complete.json.",
+      "completedAt": "2026-05-23T23:49:30.862Z"
+    }
+  ],
+  "codexObjective": "Complete the durable ultragoal plan in .omx/ultragoal/goals.json, including later accepted/appended stories, under the original brief constraints; use .omx/ultragoal/ledger.jsonl as the audit trail."
+}

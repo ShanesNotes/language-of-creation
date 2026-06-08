@@ -1,0 +1,2535 @@
+Reading additional input from stdin...
+OpenAI Codex v0.136.0
+--------
+workdir: /home/ark/language-of-creation
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: medium
+reasoning summaries: none
+session id: 019e853b-67cf-71f3-aea3-bf046162537d
+--------
+user
+In `/home/ark/language-of-creation`, run the LOC chapter study session as `agent_id=codex` for Pageau Chapter 66.
+
+Use the same study contract as the other council agents. The only agent-specific values in this invocation are:
+
+```yaml
+chapter: 66
+chapter_slug: ch066
+agent_id: codex
+primary_source: corpus/pageau/chapters/ch066/reader.md
+journal_output: agent_wikis/codex/ch066-first-pass.md
+```
+
+## Required orientation
+
+Read shared orientation before chapter encounter:
+
+1. `AGENTS.md`
+2. `CONTEXT.md`
+3. `docs/pageau-study-protocol.provisional.yaml`
+4. `.codex/skills/loc-chapter-study-session/SKILL.md`
+5. `.codex/skills/loc-agent-study-journal/SKILL.md`
+6. `wiki/SCHEMA.md`, `wiki/index.md`, and recent `wiki/log.md` when present
+7. Your own agent directory README if present: `agent_wikis/codex/README.md`
+
+## Source encounter
+
+- Read `corpus/pageau/chapters/ch066/manifest.json`.
+- Read `corpus/pageau/chapters/ch066/reader.md` as the primary source-private chapter encounter surface.
+- If `reader.md` is unavailable, fall back to `text.md` plus direct inspection of `pages/*.png` as needed.
+- Keep Pageau's chapter progression central.
+- Branch into local Scripture only when curiosity fires; use actual local text and record exact references plus branch reason.
+
+## Independence rule
+
+Before writing `agent_wikis/codex/ch066-first-pass.md`, do **not** read or list these peer same-chapter journals:
+
+- `agent_wikis/claude/ch066-first-pass.md`
+- `agent_wikis/grok/ch066-first-pass.md`
+
+Do not write `captures/pageau/loose/ch066.json`. Do not create `wiki/concepts/` pages during first pass.
+
+## Output
+
+Write `agent_wikis/codex/ch066-first-pass.md` using `.codex/skills/loc-agent-study-journal/references/agent-journal-template.md`.
+
+End with:
+
+- journal path written;
+- confirmation no peer same-chapter journals were read before writing;
+- highest-value live intuition, marked as intuition;
+- questions for user dialogue;
+- questions/prompts for council;
+- what to watch in the next chapter.
+
+Keep output non-substitutive: no long Pageau/Scripture quotations, no source dumps, no fixed symbolic vocabulary from first impressions.
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+codex
+Target: write Codex first-pass Chapter 66 journal, using the LOC study contract, without reading peer same-chapter journals or writing shared capture/wiki concept files. I’ll load the required orientation and skill instructions first, then read the chapter source and only branch to local Scripture if the text itself prompts it.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,220p' CONTEXT.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: domain_context
+status: seed
+phase: 1
+updated: 2026-05-24
+---
+
+# Context
+
+## Project identity
+
+`language-of-creation` is a clean-room symbolic intelligence lab. It teaches agents to read Orthodox Scripture through symbolic perception seeded by Pageau's *Language of Creation*.
+
+## Phase 1 source scope
+
+```yaml
+included:
+  scripture: Orthodox canon mirror from prior archive canonical substrate
+  pageau: source-private PDF plus neutral text/page extraction
+excluded_until_later:
+  orthodox_witness_layer: [study_notes, footnotes, Fathers, liturgy, iconography]
+  old_symbolic_artifacts: [maps, verse_index, embeddings, graph, old chapter analyses]
+```
+
+## Core terms
+
+```yaml
+clean_room:
+  meaning: New workspace that may copy approved source custody files but must not inherit old symbolic schemas.
+source_private:
+  meaning: Local full-text/source material present for agent work but excluded from git publication.
+neutral_extraction:
+  meaning: Text/page/image preservation without symbolic interpretation.
+loose_capture:
+  meaning: Scribe-owned chapter-local structured distillation written after independent first-pass journals, not a concurrent multi-agent scratchpad.
+schema_crystallization:
+  meaning: Emergent process where repeated or especially useful primitives may become provisional schema candidates when evidence, disagreement tracking, and user/council judgment warrant it; there is no fixed chapter-count moratorium.
+agent_native:
+  meaning: Docs/data optimized for agent retrieval, validation, and tool use more than human narrative reading.
+emergent_symbolic_language:
+  meaning: A language learned through sequential discovery of Pageau and Scripture, not a predesigned taxonomy or imported symbolic schema.
+curated_scripture_ingestion:
+  meaning: Agents should spend tokens reading the local Scripture substrate as the primary learning surface, using curiosity-led exploration instead of relying on pretrained biblical recall or rigid citation rules.
+pageau_progression_focus:
+  meaning: Pageau chapters are studied with high context density in sequence so the agent's attention follows the text's own progression.
+scripture_resonance_field:
+  meaning: Scripture is a large local field where patterns noticed through Pageau-guided attention may branch, recur, and deepen organically.
+scripture_curiosity_branch:
+  meaning: A bounded-by-attention, not bounded-by-verse-count, local Scripture exploration opened by a Pageau trigger; the agent reads actual local text, records exact references and the reason for the branch, stops when the branch yields a useful resonance/question or begins to displace Pageau, and returns to the chapter.
+language_evolves_through_reading:
+  meaning: The symbolic worldview-language should change shape as the agent studies the text rather than being named or fixed in advance.
+high_intelligence_student_posture:
+  meaning: Agents should study like unusually capable students: attentive, curious, synthetic, self-correcting, and willing to spend context on learning before output.
+dialogic_chapter_walkthrough:
+  meaning: Pageau study proceeds chapter by chapter with user dialogue and discussion rather than unattended bulk reading.
+council_chapter_study:
+  meaning: Multiple agents may independently encounter the same Pageau chapter, produce agent-specific journals, and then enter user-guided council dialogue.
+agent_specific_wiki_journal:
+  meaning: A first-pass journal page under agent_wikis/{agent_id}/ written from one agent's encounter before cross-agent synthesis.
+shared_canonical_wiki:
+  meaning: wiki/ is the Karpathy-style study wiki for Pageau/Scripture synthesis; omx_wiki remains project-development memory.
+wiki_learning_journal:
+  meaning: The Karpathy-style wiki/ is the study layer where committed council source pages and local recurring concepts, entities, questions, index, and log compound across chapters.
+dual_study_record:
+  meaning: Agent journals hold independent first-pass observations, loose captures hold scribe-owned structured chapter distillation, and the wiki holds shared synthesis.
+usable_learning_artifacts:
+  meaning: Study learnings should eventually become reusable agent-native artifacts, not remain only private impressions or one-off notes.
+artifact_maturation_ladder:
+  meaning: Learning should mature from first-pass journals, to study wiki source/concept pages, to reusable agent-native artifacts only after recurrence.
+pageau_study_protocol:
+  meaning: The first target reusable artifact: an agent procedure for dense Pageau reading, local Scripture exploration, capture, wiki synthesis, and uncertainty handling.
+pageau_chapter_reader:
+  meaning: Source-private per-chapter reader that interleaves Pageau page text, rendered page image references, and neutral diagram transcripts so agents encounter the chapter as text-plus-image without pre-interpretation.
+pageau_reader_preparation:
+  meaning: Separate source-prep workflow that prepares Pageau chapter readers before study agents encounter chapters; it is corpus preparation, not part of independent first-pass or council study.
+neutral_visual_transcript:
+  meaning: Verifiable description of what is visibly present in a Pageau diagram, functioning like source-private accessibility text rather than symbolic interpretation.
+provisional_orienting_protocol:
+  meaning: A rough, modular, adaptable study framework created before reading to orient agents without pretending the method is mature.
+local_exploration_lab:
+  meaning: Current work is private/local learning and discovery using source-private texts, not a published substitute for those sources.
+future_pattern_mcp:
+  meaning: Deferred possible product direction where matured symbolic patterns become an MCP-like agent interface after sufficient study recurrence; not a current Phase 1 focus.
+agent_perception_tool:
+  meaning: Future tooling should help agents notice, test, compare, and apply symbolic patterns rather than serve as a Pageau fact database or verse annotation store.
+council_scribe_workflow:
+  meaning: After independent first-pass journals exist, the user designates one scribe for that chapter; that scribe reads the journals and writes a shared provisional source page to wiki/sources. Agents do not self-designate as council voice.
+scribe_owned_loose_capture:
+  meaning: The single captures/pageau/loose/chNNN.json file is owned by the council scribe after synthesis to avoid last-writer-wins across agents.
+user_initiated_chapter_progression:
+  meaning: The user normally starts each chapter study session; tooling provides completion signals but does not autonomously march through chapters.
+```
+
+## Current accepted decisions
+
+```yaml
+workspace: /home/ark/language-of-creation
+phase_1_seed: [scripture, pageau_pdf]
+scripture_format: markdown_mirror_plus_generated_jsonl
+pageau_format: pdf_plus_multimodal_chapter_packages
+pageau_llm_formatting:
+  neutral_layer: preserve_unmodified_text_manifests_and_page_images
+  derived_layer: pageau_chapter_reader
+  scope: source_private_single_chapter_encounter_surface_interleaving_page_text_image_refs_and_neutral_visual_transcripts
+  generation: separate_reader_preparation_workflow
+  stage_1: bulk_idempotent_script_generates_reader_skeletons_for_all_packages_with_page_text_image_refs_and_pending_visual_transcript_placeholders
+  stage_1_clobber_policy: do_not_overwrite_existing_reader_transcripts_without_explicit_force
+  stage_2: just_in_time_source_prep_fills_neutral_visual_transcripts_for_the_next_chapter_before_study_when_possible
+  checkpoint_calibration: reassess_reader_transcript_detail_after_chapters_1_to_4
+  normal_study_path: agents_read_completed_reader_md_as_the_single_chapter_encounter_surface
+  fallback: if_transcript_pending_at_study_time_agent_inspects_rendered_image_directly
+  excludes: [reading_prompts, scripture_triggers, agent_observations, interpretive_synthesis]
+  neutrality_test: visual transcript claims must be directly confirmable_or_denied_by_looking_at_the_rendered_page_image
+  rationale: restore Pageau text-image encounter for agents without multi-file routing or pre-interpreting diagrams
+pageau_count:
+  numbered_chapters: 84
+  corpus_packages: 85
+  note: package 0 is the Introduction; study sessions normally start at Chapter 1.
+first_build: scaffold_plus_clean_extraction_only
+first_reading: strict_sequential_from_chapter_1
+first_checkpoint: removed_fixed_chapter_count_moratorium
+scripture_use: curated_local_ingestion_for_discovery
+scripture_navigation:
+  posture: curiosity_branch_not_cross_reference_exhaustion
+  local_sources: [sources/scripture/osb_markdown, corpus/scripture/verses.jsonl]
+  mechanics: cited_reference_first_then_targeted_local_search_when_needed
+  depth_rule: expand_until_the_live_pageau_question_is_sharpened_or_distraction_begins_not_fixed_verse_count
+  journal_rule: record_exact_references_branch_reason_and_return_point
+pageau_scripture_balance:
+  pageau: dense_sequential_focus
+  scripture: broad_curiosity_led_local_exploration
+terminology_posture: terms_are_provisional_handles_until_the_language_emerges_from_reading
+early_pageau_posture:
+  chapters_1_to_3: may_orient_or_generate_connections_without_forced_extraction_or_forced_suppression
+  language_exposure: expected_to_deepen_later_in_the_text
+  agent_posture: high_intelligence_student
+learning_journal:
+  primary_surface: wiki
+  posture: adaptive_learning_record_not_final_schema
+study_record_split:
+  captures: scribe_owned_structured_chapter_distillation_after_council
+  wiki: karpathy_style_study_synthesis_with_committed_sources_and_local_recurrence_workshop
+  omx_wiki: project_development_memory
+  agent_wikis: isolated_agent_first_pass_journals
+learning_artifact_direction:
+  raw_learning: provisional_and_adaptive
+  mature_learning: reusable_agent_native_artifacts
+artifact_maturation:
+  stage_1: independent_agent_first_pass_journals
+  stage_2: council_synthesis_plus_scribe_owned_loose_capture
+  stage_3: reusable_artifacts_after_recurrence
+  rule: no_first_impression_to_fixed_language_shortcut
+first_reusable_artifact_target: pageau_study_protocol_before_symbolic_vocabulary
+pageau_study_protocol_status: provisional_pre_reading_modular_adaptable
+publication_boundary:
+  committed_artifacts: distilled_method_questions_and_non_substitutive_learning
+  source_private_artifacts: raw_excerpts_long_quotations_full_text_and_dense_text_dumps
+future_product_direction: mcp_like_interface_for_matured_patterns_after_learning
+future_mcp_goal: agent_perception_tool_not_content_database
+current_focus: studying_and_encountering_pageau_and_the_language_of_creation
+mcp_focus: deferred_not_current_work
+study_mode: dialogic_chapter_by_chapter_walkthrough_with_user
+council_study_mode:
+  agents: [codex, claude, grok]
+  first_pass: independent_agent_specific_chapter_encounter
+  artifact: agent_wikis/{agent_id}/chNNN-first-pass.md
+  synthesis: user_guided_dialogue_after_independent_notes
+council_synthesis:
+  path_pattern: wiki/sources/council-synthesis-chNNN.md
+  sources: agent_wikis/{agent_id}/chNNN-first-pass.md
+  scribe: user_designated_per_chapter_after_independent_first_passes
+  self_designation: forbidden
+  rotation: optional_user_choice_not_protocol_rule
+  preserves_first_pass_journals: true
+  posture: provisional_comparison_not_final_consensus
+  capture_owner: council_scribe_only
+chapter_progression_gate:
+  normal_signal: prior_chapter_study_wiki_council_synthesis_exists
+  backward_compatible_signal: prior_chapter_capture_validates
+  initiation: user_starts_each_chapter_until_workflow_changes
+
+phase1_agent_execution:
+  regenerate_and_validate:
+    command: python3 tools/run_phase1.py
+    module: loc_core.pipeline
+    verifies: [source_custody, extraction_order, validation, output_equivalence]
+  extract_scripture:
+    command: python3 tools/extract_scripture.py
+    module: loc_core.scripture_extraction
+  extract_pageau:
+    command: python3 tools/extract_pageau.py --render-pages --dpi 120
+    module: loc_core.pageau_extraction
+  validate:
+    command: python3 tools/validate_phase1.py
+  prepare_pageau_readers:
+    command: python3 tools/prepare_pageau_readers.py
+    module: loc_core.pageau_readers
+    output_root: corpus/pageau/chapters/*/reader.md
+    status: source_private_idempotent_bulk_skeleton_generation_no_clobber_without_force
+  validate_pageau_readers:
+    command: python3 tools/prepare_pageau_readers.py --validate-readers
+    module: loc_core.pageau_readers
+    note: Use --chapter N --require-complete before chapter study to check just-in-time neutral visual transcript prep.
+  loose_capture_gate:
+    command: python3 tools/capture.py gate --pipeline-json .omx/ultragoal/g004-pipeline-postcommit.json
+    sentinel: .omx/gates/phase1_equivalence_passed.json
+    note: Capture scaffold/list/validate is unavailable until this explicit equivalence gate exists.
+  loose_capture_scaffold:
+    command: python3 tools/capture.py scaffold --chapter 1 --dry-run
+    module: loc_core.capture
+    output_root: captures/pageau/loose/
+    status: gated_empty_scaffold_only
+```
+
+## Phase 1 preflight/regression harness
+
+G001 locks the current clean-room extraction baseline before extractor migration. The runbook is `docs/g001-preflight-regression-harness.md`.
+
+```yaml
+g001_preflight:
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' .codex/skills/loc-chapter-study-session/SKILL.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+name: loc-chapter-study-session
+description: Start a Language of Creation / Pageau chapter-N study session for LOC Phase 1; use for "initiate Phase 1", "start chapter study", "study Pageau chapter N", "encounter chapter N", "LOC chapter N", "Language of Creation chapter N", "council study", "Codex Claude Grok council", "agent-specific wiki", "loose capture", or dialogic chapter walkthrough.
+---
+
+# LOC Chapter Study Session
+
+Use this skill to begin or continue a **chapter-by-chapter, dialogic encounter** with Pageau's *The Language of Creation*. It replaces broad "initiate Phase 1" framing with a simple chapter-N session that can be run independently by Codex, Claude, Grok, or another agent before council discussion.
+
+## Core posture
+
+- Study like a highly intelligent student: attentive, curious, synthetic, self-correcting.
+- Keep Pageau chapter progression dense and sequential.
+- Let the symbolic worldview-language evolve through reading; do not force terminology.
+- Use local Scripture ingestion as a curiosity-led resonance field, not pretrained recall.
+- Keep Scripture exploration broad and judgment-led: no fixed verse quota, no automatic cross-reference chains.
+- Treat Chapters 1-3 as possibly orienting; do not force symbolic extraction.
+- Current focus is Pageau encounter and dialogue, not MCP design.
+
+## Start workflow
+
+1. **Identify the chapter and agent.**
+   - Chapter must be a Pageau chapter number `N`; start at `1` unless the user explicitly initiates a later chapter.
+   - Pageau has 84 numbered chapters; the corpus has 85 packages because `chapter_number: 0` is the Introduction.
+   - Normal progression signal is the prior chapter council synthesis source page in `wiki/sources/`; a valid prior capture remains a backward-compatible signal.
+   - Set `agent_id` from the current agent/runtime when obvious, or use `codex`, `claude`, `grok`, or another user-provided label.
+
+2. **Load orientation, not old symbolic schema.**
+   - Read `CONTEXT.md`.
+   - Read `docs/pageau-study-protocol.provisional.yaml`.
+   - Query/read `wiki/` study pages for current study synthesis and unresolved questions when they exist; use `omx_wiki/` only for project workflow/development records.
+   - Do not import old symbolic maps, verse indexes, embeddings, graphs, or old chapter analyses.
+
+3. **Check local readiness.**
+   - Run `python3 tools/validate_phase1.py`.
+   - Do not require `tools/capture.py check-gate` for independent first-pass study; capture gate is only needed by a later scribe who writes structured capture.
+   - Do not create or update `captures/pageau/loose/chNNN.json` during independent first-pass study. That single file is council-scribe owned after synthesis.
+
+4. **Encounter the chapter.**
+   - Read `corpus/pageau/chapters/chNNN/manifest.json`.
+   - If `corpus/pageau/chapters/chNNN/reader.md` exists, read it as the primary source-private chapter encounter surface.
+   - If `reader.md` is missing, fall back to `text.md` plus direct inspection of `pages/*.png` as needed to preserve Pageau's text-image context.
+   - Preserve dense attention to Pageau's progression before branching.
+   - Branch into local Scripture only when curiosity fires; return to the chapter.
+   - Scripture branch mechanics:
+     - start with Pageau's explicit reference when present;
+     - otherwise use targeted local search in `corpus/scripture/verses.jsonl` or contiguous reading in `sources/scripture/osb_markdown/`;
+     - read enough local context to sharpen the live Pageau question, not a fixed number of verses;
+     - stop when the branch becomes a separate study or starts displacing the chapter thread;
+     - record exact references, why the branch opened, and what to revisit later.
+
+5. **Produce agent-specific study artifacts.**
+   - Add an isolated agent-specific journal under `agent_wikis/{agent_id}/chNNN-first-pass.md`.
+   - Use project-local skill `loc-agent-study-journal` for journal format and independence rules when available.
+   - Use the session packet shape in `references/council-session-packet.md`.
+   - Do not create `wiki/concepts/` pages during first-pass study; recurrence is tracked after council synthesis.
+   - For Grok runtime: also consult `docs/agent-prompts/grok-loc-journal-instructions.md` and `agent_wikis/README.md`.
+
+6. **Prepare for dialogue/council.**
+   - Surface live intuitions as live intuitions, not conclusions.
+   - Include questions for the user and council.
+   - If multiple agents are studying, do not read other agents' notes before producing the first-pass agent-specific journal unless the user explicitly requests synthesis.
+
+## Output rule
+
+End each session with:
+
+- agent journal path created or updated;
+- highest-value live intuition;
+- questions for dialogue;
+- what should be revisited after the next chapter.
+
+Keep outputs non-substitutive: no long quotations, no source-text dumps, no final symbolic vocabulary from first impressions.
+
+exec
+/bin/bash -lc "sed -n '1,220p' AGENTS.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+# Language of Creation — Agent Contract
+
+## Mission
+
+Build a clean-room, agent-native Orthodox symbolic intelligence laboratory.
+Phase 1 uses only:
+
+- Orthodox Scripture mirror copied from the prior archive canonical substrate.
+- Matthieu Pageau, *The Language of Creation*, as source-private PDF plus neutral extraction.
+
+The aim is not a verse annotation database. The aim is to train agents in symbolic perception: how Scripture presents nested, recurring, transformation-rich symbolic fields.
+
+## Clean-room boundary
+
+Hard exclusions for Phase 1:
+
+- Do not import old Pageau symbolic maps, verse indexes, embeddings, graph annotations, per-chapter analyses, or polarity/operation/scale schemas.
+- Do not use prior symbolic categories as governing schema unless they re-emerge from fresh sequential reading.
+- Do not add Orthodox witness/commentary yet. That layer begins after the initial Pageau+Scripture method stabilizes.
+
+Allowed Phase 1 sources:
+
+- `sources/scripture/osb_markdown/` local-only Scripture mirror.
+- `sources/pageau/language-of-creation.pdf` local-only PDF.
+- `sources/pageau/chapter_boundaries.json` neutral source-location metadata only.
+
+## Documentation style
+
+Prefer agent-native artifacts over human prose:
+
+- YAML/JSON/JSONL for contracts, manifests, schemas, cases, evals.
+- Markdown only when it improves agent retrieval or local issue workflows.
+- Keep source provenance explicit.
+- Keep claims reversible and status-tagged.
+
+## Extraction principles
+
+- First preserve source material neutrally; interpret later.
+- Pageau diagrams/pages are evidence, not pre-interpreted during extraction.
+- Full verbatim source text and page images are source-private/local-only and ignored by git.
+- Commit-worthy artifacts should be tools, schemas, checksums, manifests, decisions, and generated symbolic cases when they are non-verbatim or appropriately excerpted.
+
+## Sequential reading rule
+
+Symbolic extraction starts at Chapter 1 and proceeds in order. Do not jump ahead for representative examples. Track connections when they emerge naturally from the current sequential reading, with explicit provenance and provisional status; do not force a symbolic vocabulary or import old schema.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and PRDs are tracked as local markdown under `.scratch/<feature-slug>/`. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Use the default five-label local vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context repo: read `CONTEXT.md` and relevant `docs/adr/` records before architecture, diagnosis, TDD, PRD, issue, or zoom-out work. See `docs/agents/domain.md`.
+
+## Phase 1 study session reference
+
+Primary study workflow: use project-local skill `loc-chapter-study-session` for "initiate Phase 1", "start chapter study", "study Pageau chapter N", "encounter chapter N", or council study with Codex/Claude/Grok.
+
+Study posture:
+
+- Start chapter-by-chapter with Pageau Chapter 1 unless prior first-pass journals already exist and the user is asking for synthesis.
+- Pageau has 84 numbered chapters; the extracted corpus has 85 packages because it includes the Introduction as `chapter_number: 0`.
+- Treat Pageau as dense sequential focus and Scripture as curiosity-led local exploration. Scripture branches should be anchored in actual local text, opened by a Pageau trigger, expanded only while they sharpen the live question, recorded with exact local references, and then returned to Pageau; do not use a fixed verse quota or rely on pretrained recall.
+- Use `wiki/` as the Karpathy-style study wiki, `omx_wiki/` as project-development memory, `agent_wikis/{agent_id}/` as isolated first-pass agent journals, and `captures/pageau/loose/` as scribe-owned structured distillation after council synthesis. Within `wiki/`, council source pages under `wiki/sources/` are committed because they are chapter gates; concept/entity/question/index/log workshop files stay local.
+- In council mode, each agent writes an agent-specific first-pass journal before reading other agents' notes or creating cross-agent synthesis.
+- Current focus is encountering Pageau and the Language of Creation; MCP/product design is deferred.
+- After independent first-pass journals exist, the user designates the scribe for that chapter; use `loc-council-synthesis` to write shared study synthesis to `wiki/sources/council-synthesis-chNNN.md`; preserve first-pass journals. Agents must not self-designate as the council voice.
+- Independent agents must not write `captures/pageau/loose/chNNN.json`; the council scribe owns that single file after synthesis to prevent last-writer-wins.
+- Chapter progression is user-initiated. The prior chapter council synthesis source page in `wiki/sources/` is the normal completion signal; a valid prior capture is accepted only for backward compatibility.
+
+First-pass study readiness command:
+
+```bash
+python3 tools/validate_phase1.py
+```
+
+Council synthesis commands:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --check-only
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --write
+```
+
+Optional scribe-owned capture commands:
+
+```bash
+python3 tools/capture.py check-gate
+python3 tools/capture.py scaffold --chapter N --dry-run   # council scribe only
+python3 tools/capture.py scaffold --chapter N             # council scribe only
+python3 tools/capture.py validate --path captures/pageau/loose/chNNN.json
+```
+
+Hard boundaries:
+
+- Do not import old symbolic schemas, maps, verse indexes, embeddings, graphs, or old chapter analyses.
+- Do not force a symbolic vocabulary from early impressions.
+- Do not publish raw source dumps, long quotations, or source-private full text.
+
+hook: PostToolUse
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' .codex/skills/loc-agent-study-journal/SKILL.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+name: loc-agent-study-journal
+description: Create or update isolated LOC agent-specific study journals for Pageau / Language of Creation chapter study; use for "agent wiki", "agent-specific wiki", "Claude journal", "Grok journal", "Codex journal", "first-pass notes", "council journal", "study journal", or "write my chapter journal".
+---
+
+# LOC Agent Study Journal
+
+Use this skill when an agent needs its own first-pass study journal before council synthesis. This is a project-specific wrapper around local markdown journaling. It is separate from the Karpathy-style study `wiki/` and the project-development `omx_wiki/`.
+
+## Directory roles
+
+- `wiki/` — Karpathy-style study wiki for Pageau/Scripture sources, recurring concepts, entities, and questions. Council synthesis source pages live here after independent first passes.
+- `omx_wiki/` — committed project-development wiki: coding decisions, workflow decisions, skill inventory, and runbooks.
+- `agent_wikis/{agent_id}/` — independent first-pass chapter journals for Codex, Claude, Grok, or another agent.
+- `captures/pageau/loose/` — scribe-owned structured chapter distillation after council synthesis, not an independent-agent scratchpad.
+
+Use the project-local `loc-study-wiki` / Claude `wiki` override for study-wiki operations. Do not route LOC study synthesis into `omx_wiki/`.
+
+## First-pass independence rule
+
+Before writing `agent_wikis/{agent_id}/chNNN-first-pass.md`:
+
+1. Read shared orientation:
+   - `AGENTS.md`
+   - `CONTEXT.md`
+   - `docs/pageau-study-protocol.provisional.yaml`
+   - `.codex/skills/loc-chapter-study-session/SKILL.md`
+   - `wiki/SCHEMA.md`, `wiki/index.md`, and recent `wiki/log.md` when they exist
+   - relevant workflow pages in `omx_wiki/`
+2. Do **not** read other agents' first-pass notes for the same chapter.
+3. Read local Pageau and Scripture sources as needed. For Pageau, prefer `corpus/pageau/chapters/chNNN/reader.md` when present; otherwise fall back to `text.md` plus direct inspection of `pages/*.png` as needed. Scripture branches should be anchored in actual local text (`sources/scripture/osb_markdown/` or `corpus/scripture/verses.jsonl`), expanded by usefulness rather than quota, and recorded with exact references plus branch reason.
+4. Write the agent journal.
+5. Only after first-pass notes exist may a council synthesis compare agents.
+
+## Journal path
+
+Use:
+
+```text
+agent_wikis/{agent_id}/chNNN-first-pass.md
+```
+
+Examples:
+
+```text
+agent_wikis/codex/ch001-first-pass.md
+agent_wikis/claude/ch001-first-pass.md
+agent_wikis/grok/ch001-first-pass.md
+```
+
+## Journal format
+
+Use `references/agent-journal-template.md`.
+
+Minimum fields:
+
+- `artifact: loc_agent_chapter_journal`
+- `agent_id`
+- `chapter`
+- `chapter_slug`
+- `status: provisional_first_pass`
+- `visibility: independent_before_council`
+- `source_policy: no_raw_source_dumps`
+
+## Boundaries
+
+- No long source quotations or source-text dumps.
+- No fixed symbolic vocabulary from first impressions.
+- No old symbolic schemas, maps, embeddings, graphs, or chapter analyses.
+- Keep live intuitions marked as live intuitions.
+- The goal is intelligent encounter, not product/MCP design.
+- Do not write `captures/pageau/loose/chNNN.json` during independent first-pass study; the council scribe owns the single capture file after synthesis.
+
+## Output
+
+Report:
+
+- journal path written;
+- whether other-agent notes were avoided before writing;
+- top live intuition;
+- top question for user dialogue;
+- whether a later council synthesis is now ready.
+
+## Runtime notes for tool-using agents (Grok, Claude Code, etc.)
+
+- Use your native file tools (write, search_replace, run_terminal_command with cat/echo) to emit the journal at the exact path using the template.
+- After writing, you may run `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py` when the study wiki exists.
+- The independence rule is enforced by **you** reading only the listed shared surfaces before writing your own `agent_wikis/{your-agent_id}/chNNN-first-pass.md`.
+- See `agent_wikis/README.md`, the per-agent guard files (`agent_wikis/{id}/README.md`), and `docs/agent-prompts/grok-loc-journal-instructions.md` (when acting as grok) for the expanded harness view.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' docs/pageau-study-protocol.provisional.yaml" in /home/ark/language-of-creation
+ succeeded in 0ms:
+artifact: pageau_study_protocol
+status: provisional_pre_reading
+phase: 1
+updated: 2026-05-25
+purpose: >
+  Orient agents before Pageau study without fixing the emergent symbolic
+  worldview-language in advance.
+pageau_count:
+  numbered_chapters: 84
+  corpus_packages: 85
+  note: Introduction is package/chapter_number 0; normal study sessions start at Chapter 1.
+study_surfaces:
+  study_wiki: wiki/
+  project_dev_wiki: omx_wiki/
+  first_pass_journals: agent_wikis/{agent_id}/
+  optional_scribe_capture: captures/pageau/loose/
+posture:
+  - Study like a highly intelligent student.
+  - Give dense attention to the Pageau chapter progression.
+  - Let the language evolve through reading.
+  - Use local Scripture as a broad curiosity-led resonance field.
+  - Prefer adaptive learning over rigid citation or premature taxonomy.
+  - In council mode, preserve each agent's independent first encounter before synthesis.
+hard_boundaries:
+  - Do not import old symbolic schemas, maps, graphs, embeddings, or chapter analyses.
+  - Do not create a fixed symbolic vocabulary from early impressions.
+  - Do not force early chapters into extraction or into non-extraction; let connections emerge from the reading and mark their maturity honestly.
+  - Do not publish source-private full text or long verbatim excerpts.
+modular_flow:
+  prepare:
+    intent: Load current chapter context and prior learning state.
+    actions:
+      - Read relevant chapter manifest and first-pass journal status.
+      - Review current wiki/ learning pages for posture and unresolved questions.
+      - Use omx_wiki/ only for project workflow/development records.
+      - Keep source-private text local-only.
+  read_pageau:
+    intent: Follow the chapter's own movement with high context density.
+    actions:
+      - Prefer the source-private `corpus/pageau/chapters/chNNN/reader.md` when present so the chapter is encountered as text plus page images plus neutral visual transcripts in one surface.
+      - If `reader.md` is missing, fall back to `text.md` plus direct inspection of `pages/*.png` as needed.
+      - Read the chapter sequentially.
+      - Track orienting moves, surprises, tensions, and emerging attention patterns.
+      - Avoid forcing a vocabulary before the text warrants it.
+  explore_scripture:
+    intent: Let local Scripture deepen curiosity without replacing Pageau sequence.
+    posture: broad_curiosity_branch_not_fixed_verse_quota
+    actions:
+      - Branch into local Scripture when Pageau raises a resonance, explicit reference, image, contrast, or question.
+      - Prefer actual local ingestion over pretrained biblical recall.
+      - Use cited references first when Pageau provides them; otherwise use targeted local search in corpus/scripture/verses.jsonl or contiguous reading in sources/scripture/osb_markdown/.
+      - Expand only while the branch sharpens the current Pageau question; stop when it becomes a separate study or begins to displace the chapter thread.
+      - Record exact references, the reason the branch opened, and what should be revisited; avoid long quotation or source dumps.
+      - Return to the Pageau chapter after the exploration branch.
+  agent_journal:
+    intent: Preserve independent chapter-local observations without hardening them.
+    actions:
+      - Write the agent-specific first-pass journal under agent_wikis/{agent_id}/chNNN-first-pass.md.
+      - Do not write captures/pageau/loose/chNNN.json during independent first-pass study.
+      - Keep observations provisional and close to the reading event.
+      - Mark strong but under-read patterns as not ready to name.
+      - Include a brief resistance check: where did the reading strain, or was no resistance found?
+      - Preserve philology / translation tensions by recording Pageau wording alongside local OSB/LXX wording when terms matter.
+      - Note diagram status when diagrams carry interpretive weight: prose claim, visible diagram evidence, transcript pending, or transcript complete.
+  journal:
+    intent: Preserve first-pass agent learning and cross-session posture shifts.
+    actions:
+      - Write independent first-pass chapter journals under agent_wikis/{agent_id}/ before council synthesis.
+      - Add shared study wiki entries under wiki/ for evolving understanding, questions, tensions, and method improvements only when they should guide future reading.
+      - Link related wiki pages when patterns recur.
+      - Distinguish learning synthesis from final symbolic language.
+      - In council mode, write an agent-specific journal before reading other agents' notes.
+  council_dialogue:
+    intent: Let Codex, Claude, Grok, or other agents compare encounters after independent study.
+    actions:
+      - Keep first-pass agent journals separate.
+      - Use user dialogue to compare convergences, disagreements, and blind spots.
+      - Create a council synthesis source page under wiki/sources/council-synthesis-chNNN.md only after first-pass notes exist.
+      - Use one user-designated scribe agent or loc-council-synthesis to read the files; avoid terminal copy-paste.
+      - Agents do not self-designate as scribe; the user may choose any agent per chapter and may rotate informally.
+      - Record candidate recurring threads in the source page without forcing vocabulary.
+      - Create or update wiki/concepts/<thread>.md when tracking the connection would help future reading; maturity starts as emerging and must preserve evidence, tensions, and uncertainty.
+      - Let the council scribe own the single loose capture file after synthesis if structured capture is useful.
+      - Treat the council synthesis as provisional learning, not final symbolic language.
+  mature_artifacts:
+    intent: Turn recurrence into reusable agent-native tools later.
+    actions:
+      - After repeated encounters, propose prompts, reading protocols, eval cases, symbolic cases, or schema candidates.
+      - Do not shortcut from first impression to fixed language.
+      - Before stabilizing a tracker, require an evidence ledger: Pageau wording, chapter sources, local Scripture refs, evidence type, translation tensions, diagram status, overreach risk, and next test.
+revision_triggers:
+  - after_each_pageau_chapter
+  - when_early_reading_recalibrates_the_method
+  - when_scripture_exploration_changes_the_learning_posture
+  - when_a_recurring_pattern_becomes_stable_enough_to_test
+open_questions:
+  - What concrete capture rhythm best supports agent learning?
+  - What signs show a Scripture branch has sharpened Pageau enough for first-pass purposes?
+  - What signs show that a recurring observation is mature enough to become a usable artifact?
+  - How should council disagreement be preserved without prematurely adjudicating the language?
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+Using skills: `loc-chapter-study-session` for the encounter workflow and `loc-agent-study-journal` for the isolated journal contract. Orientation confirms first-pass independence, source-private boundaries, and no shared capture writes.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,220p' wiki/index.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+# LOC Study Wiki Index
+
+> Karpathy-style study wiki for Pageau + Scripture learning. Last updated: 2026-05-29.
+> Read `SCHEMA.md` first.
+
+## Sources
+
+- [[council-synthesis-ch065]] — Council synthesis for Pageau Chapter 65.
+
+- [[council-synthesis-ch064]] — Council synthesis for Pageau Chapter 64.
+
+- [[council-synthesis-ch063]] — Council synthesis for Pageau Chapter 63.
+
+- [[council-synthesis-ch062]] — Council synthesis for Pageau Chapter 62.
+
+- [[council-synthesis-ch061]] — Council synthesis for Pageau Chapter 61.
+
+- [[council-synthesis-ch060]] — Council synthesis for Pageau Chapter 60.
+
+- [[council-synthesis-ch059]] — Council synthesis for Pageau Chapter 59.
+
+- [[council-synthesis-ch058]] — Council synthesis for Pageau Chapter 58.
+
+- [[council-synthesis-ch057]] — Council synthesis for Pageau Chapter 57.
+
+- [[council-synthesis-ch056]] — Council synthesis for Pageau Chapter 56.
+
+- [[council-synthesis-ch055]] — Council synthesis for Pageau Chapter 55.
+
+- [[council-synthesis-ch054]] — Council synthesis for Pageau Chapter 54.
+
+- [[council-synthesis-ch053]] — Council synthesis for Pageau Chapter 53.
+
+- [[council-synthesis-parts-i-iv]] — Council zoom-out calibration across Pageau Parts I-IV before Chapter 53.
+
+- [[council-synthesis-ch052]] — Council synthesis for Pageau Chapter 52.
+
+- [[council-synthesis-ch051]] — Council synthesis for Pageau Chapter 51.
+
+- [[council-synthesis-ch050]] — Council synthesis for Pageau Chapter 50.
+
+- [[council-synthesis-ch049]] — Council synthesis for Pageau Chapter 49.
+
+- [[council-synthesis-ch048]] — Council synthesis for Pageau Chapter 48.
+
+- [[council-synthesis-ch047]] — Council synthesis for Pageau Chapter 47.
+
+- [[council-synthesis-ch046]] — Council synthesis for Pageau Chapter 46.
+
+- [[council-synthesis-ch045]] — Council synthesis for Pageau Chapter 45.
+
+- [[council-synthesis-ch044]] — Council synthesis for Pageau Chapter 44.
+
+- [[council-synthesis-ch043]] — Council synthesis for Pageau Chapter 43.
+
+- [[council-synthesis-ch042]] — Council synthesis for Pageau Chapter 42.
+
+- [[council-synthesis-ch041]] — Council synthesis for Pageau Chapter 41.
+
+- [[council-synthesis-ch040]] — Council synthesis for Pageau Chapter 40.
+
+- [[council-synthesis-ch039]] — Council synthesis for Pageau Chapter 39.
+
+- [[council-synthesis-ch038]] — Council synthesis for Pageau Chapter 38.
+
+- [[council-synthesis-ch037]] — Council synthesis for Pageau Chapter 37.
+
+- [[council-synthesis-ch036]] — Council synthesis for Pageau Chapter 36.
+
+- [[council-synthesis-ch035]] — Council synthesis for Pageau Chapter 35.
+
+- [[council-synthesis-ch034]] — Council synthesis for Pageau Chapter 34.
+
+- [[council-synthesis-ch033]] — Council synthesis for Pageau Chapter 33.
+
+- [[council-synthesis-ch032]] — Council synthesis for Pageau Chapter 32.
+
+- [[council-synthesis-ch031]] — Council synthesis for Pageau Chapter 31.
+
+- [[council-synthesis-parts-i-iii]] — Council zoom-out calibration across Pageau Parts I-III before Chapter 31.
+
+- [[council-synthesis-part-iii]] — Council calibration after Pageau Part III / human-scale arc through Chapter 30.
+
+- [[council-synthesis-ch030]] — Council synthesis for Pageau Chapter 30.
+
+- [[council-synthesis-ch029]] — Council synthesis for Pageau Chapter 29.
+
+- [[council-synthesis-ch028]] — Council synthesis for Pageau Chapter 28.
+
+- [[council-synthesis-ch027]] — Council synthesis for Pageau Chapter 27.
+
+- [[council-synthesis-ch026]] — Council synthesis for Pageau Chapter 26.
+
+- [[council-synthesis-ch025]] — Council synthesis for Pageau Chapter 25.
+
+- [[council-synthesis-ch024]] — Council synthesis for Pageau Chapter 24.
+
+- [[council-synthesis-ch023]] — Council synthesis for Pageau Chapter 23.
+
+- [[council-synthesis-ch022]] — Council synthesis for Pageau Chapter 22.
+
+- [[council-synthesis-ch021]] — Council synthesis for Pageau Chapter 21.
+
+- [[council-synthesis-ch020]] — Council synthesis for Pageau Chapter 20.
+
+- [[council-synthesis-ch019]] — Council synthesis for Pageau Chapter 19.
+
+- [[council-synthesis-ch018]] — Council synthesis for Pageau Chapter 18.
+
+- [[council-synthesis-ch017]] — Council synthesis for Pageau Chapter 17.
+
+- [[council-synthesis-ch016]] — Council synthesis for Pageau Chapter 16.
+
+- [[council-synthesis-ch015]] — Council synthesis for Pageau Chapter 15.
+
+- [[council-synthesis-ch014]] — Council synthesis for Pageau Chapter 14.
+
+- [[council-synthesis-part-ii]] — Council calibration after Pageau Part II.
+
+- [[council-synthesis-ch013]] — Council synthesis for Pageau Chapter 13.
+
+- [[council-synthesis-ch012]] — Council synthesis for Pageau Chapter 12.
+
+- [[council-synthesis-ch011]] — Council synthesis for Pageau Chapter 11.
+
+- [[council-synthesis-ch010]] — Council synthesis for Pageau Chapter 10.
+
+- [[council-synthesis-ch009]] — Council synthesis for Pageau Chapter 9.
+
+- [[council-synthesis-ch008]] — Council synthesis for Pageau Chapter 8.
+
+- [[council-synthesis-ch007]] — Council synthesis for Pageau Chapter 7.
+
+- [[council-synthesis-ch006]] — Council synthesis for Pageau Chapter 6.
+
+- [[council-synthesis-ch005]] — Council synthesis for Pageau Chapter 5.
+
+- [[council-synthesis-part-i]] — Council calibration after Pageau Part I.
+
+- [[council-synthesis-ch004]] — Council synthesis for Pageau Chapter 4.
+
+- [[council-synthesis-ch003]] — Council synthesis for Pageau Chapter 3.
+
+- [[council-synthesis-ch002]] — Council synthesis for Pageau Chapter 2.
+
+- [[council-synthesis-ch001]] — Council synthesis for Pageau Chapter 1.
+
+## Concepts
+
+- [[authority-power-exchange]] — Emerging tracker for authority descending into distributed communal power.
+- [[cherubim-as-knowledge-throne]] — Emerging tracker for cherubim as supports, guardians, throne/mounts, and tetramorphic image of divine knowledge.
+- [[dentrocentric-perspective]] — Emerging tracker for Pageau's tree/garden-centered recovery stance.
+- [[diagram-as-visual-grammar]] — Emerging tracker for Pageau's diagrams as visual argument.
+- [[four-scales-of-humanity]] — Emerging tracker for Pageau's cosmic/individual/communal/intercommunal scale framework.
+- [[feeding-the-spiritual]] — Emerging tracker for material support making spiritual reality tangible.
+- [[genealogy-as-embedded-microcosm]] — Emerging tracker for Adamic genealogy as nested microcosm.
+- [[heaven-earth-cosmological-categories]] — Emerging tracker for heaven/earth as upper/lower cosmic categories.
+- [[humanity-as-mediator]] — Emerging tracker for humanity/Adam as mediator between heaven and earth for knowledge of God in creation.
+- [[knowledge-as-heaven-earth-union]] — Emerging tracker for knowledge as the joining of heaven and earth.
+- [[ladder-pillar-axis-of-space]] — Emerging tracker for Jacob's ladder/pillar as the axis of space.
+- [[law-as-materialized-identity]] — Emerging tracker for Mosaic Law as materialized divine identity through legal branching and deeds.
+- [[language-of-creation-reconstruction]] — Emerging tracker for Pageau's reconstructed biblical language method.
+- [[light-darkness-process-of-knowledge]] — Emerging tracker for ancient light/darkness as roles in the process of knowledge.
+- [[lowering-meaning-raising-matter]] — Emerging tracker for materialization of meaning from above and refinement of matter from below.
+- [[linguistic-rules-of-symbolism]] — Emerging tracker for generalization/specialization as Pageau's rules of symbol formation.
+- [[microcosm-re-presentation]] — Emerging tracker for embedded re-presentations of cosmic principles.
+- [[meta-cognitive-reading]] — Emerging tracker for Scripture as account of knowing/perception.
+- [[naming-animals-hosting-angels]] — Emerging tracker for Pageau's summary of humanity's cosmic mediator role.
+- [[quality-quantity-trade-off]] — Emerging tracker for Pageau's vertical trade-off between quality and quantity.
+- [[spiritual-material-dimensions]] — Emerging tracker for Pageau's vertical-space account of spiritual/material dimensions.
+- [[spatial-syntax-horizontal-geography]] — Emerging tracker for north/south/center geography as horizontal heaven-earth syntax.
+- [[symbol-as-fact-embodying-higher-truth]] — Emerging tracker for symbol as fact and higher truth held together.
+- [[temple-as-body-hosting-breath]] — Emerging tracker for sanctuary/temple as body hosting divine breath and voice.
+- [[sexuality-as-microcosm]] — Emerging tracker for Pageau's reproduction-only male/female microcosm claim.
+- [[wisdom-understanding-knowledge]] — Emerging tracker for Pageau's wisdom/understanding/knowledge articulation of heaven-earth union.
+- [[creation-as-language]] — Emerging tracker for creation as divine language ordered into meaning.
+
+## Entities
+
+## Questions
+
+- [[evidence-threshold-for-reconstructed-language]] — Working guardrail for testing reconstructed terms in Part II.
+- [[humanity-image-mediation]] — Open question for how far Chapter 14's humanity/image mediator claim should extend.
+- [[cosmic-tree-space]] — Open question for Pageau's deferred cosmic tree / space claim.
+- [[daniel-stone-mountain]] — Open question for omitted Daniel 2 sequel material after the statue.
+- [[lion-bull-opposition]] — Substantially answered-with-controls question for Pageau's deferred cherubim dichotomy.
+- [[opposites-support-knowledge]] — Open question for Pageau's claim that opposites best support knowledge.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' wiki/SCHEMA.md" in /home/ark/language-of-creation
+exec
+/bin/bash -lc 'if [ -f wiki/log.md ]; then tail -n 160 wiki/log.md; else true; fi' in /home/ark/language-of-creation
+ succeeded in 0ms:
+# LOC Study Wiki Schema
+
+## Domain
+
+Language of Creation study: Pageau chapter-by-chapter encounter, local Scripture resonance, symbolic worldview-language emergence, and recurrence tracking.
+
+## Directory layout
+
+```text
+wiki/
+├── SCHEMA.md          # local workshop guidance
+├── index.md           # local workshop navigation
+├── log.md             # local workshop chronology
+├── sources/           # committed council source pages
+├── concepts/          # local recurrence workshop
+├── entities/          # local workshop
+└── questions/         # local workshop
+```
+
+## Source policy
+
+- Do not copy full Pageau text, Scripture dumps, or long quotations into this wiki.
+- Source-private text remains in `sources/pageau/`, `corpus/pageau/**/text.md`, `sources/scripture/osb_markdown/`, and `corpus/scripture/verses.jsonl`.
+- Wiki pages may point to local paths and short non-substitutive observations.
+- Old symbolic maps, embeddings, graphs, verse indexes, and old chapter analyses are forbidden.
+
+## Chapter count
+
+Pageau has 84 numbered chapters. The extracted corpus has 85 packages because it includes Introduction as `chapter_number: 0` plus chapters `1..84`.
+
+## Frontmatter
+
+```yaml
+---
+type: source | concept | entity | question
+created: YYYY-MM-DD
+updated: YYYY-MM-DD
+sources: [source-page-slug]
+tags: [loc, pageau]
+maturity: emerging | stable | promoted  # concepts only
+confidence: low | medium | high
+---
+```
+
+## Persistence policy
+
+- Commit `wiki/sources/` council synthesis pages. They are chapter gates and non-rebuildable scribe/user/council history.
+- Keep concepts, entities, questions, index, log, and SCHEMA local until promoted.
+
+## Page thresholds
+
+- Source page: every council synthesis becomes `sources/council-synthesis-chNNN.md`.
+- Concept page: create when tracking a connection would help future reading, even on first appearance if the thread is live and evidence-linked.
+- Entity page: create only for recurring named figures/texts/places that matter to interpretation.
+- Question page: create when an unresolved question recurs or guides a later reading.
+
+## Concept maturity
+
+- `emerging`: tracked recurrence, not final language.
+- `stable`: repeated across chapters and useful in Scripture exploration, with disagreements noted.
+- `promoted`: lifted into a committed reusable artifact, protocol, eval, or later schema candidate.
+
+## Required page sections
+
+### Source pages
+
+- Key movement
+- Agent perspectives
+- Candidate recurring threads
+- Resistance / tension audit when a reconstructed term guides interpretation
+- Scripture curiosities
+- Questions carried forward
+- Links to agent journals / council synthesis source
+
+### Concept pages
+
+- Working description
+- Evidence by chapter/source
+- Evidence ledger notes when useful
+- Contradictions / tensions
+- Related concepts
+- Questions before stabilization
+
+### Question pages
+
+- Question
+- Raised by
+- Why it matters
+- What would reduce uncertainty
+
+## Rigor checks
+
+Use these checks lightly but consistently after Section II:
+
+- Resistance check: name where a reading strained, or explicitly say no resistance was found.
+- Philology / translation tension: record Pageau wording alongside local OSB/LXX wording and citation differences when they matter.
+- Diagram status: distinguish Pageau's prose claims, visible diagram evidence, and pending neutral visual transcript work.
+- Next test: state what later passage, chapter, or diagram could confirm, qualify, or overturn the reading.
+
+## Evidence ledger fields
+
+When a reconstructed term or tracker begins guiding future reading, capture the following in prose bullets or a small structured block:
+
+- `pageau_category_wording`
+- `chapter_sources`
+- `local_scripture_refs`
+- `evidence_type`: local coherence | cross-text recurrence | diagram/text convergence | explanatory fruitfulness | preserved tension | resistance | deferred question
+- `translation_tensions`
+- `diagram_status`
+- `overreach_risk`
+- `next_test`
+
+## Hard rules
+
+1. Orient first: read `SCHEMA.md`, `index.md`, and recent `log.md`.
+2. Search before creating pages.
+3. Preserve disagreements; do not flatten council tension.
+4. Concept pages are recurrence trackers, not final ontology.
+5. Name and define concept trackers from Pageau's category-defining wording where possible, not from a chapter title or agent paraphrase when those differ.
+6. Preserve resistance and philology tensions; do not turn repeated fit into automatic stability.
+7. Update `index.md` and append to `log.md` whenever the wiki changes.
+
+ succeeded in 0ms:
+- Updated: `wiki/concepts/language-of-creation-reconstruction.md`
+- Updated: `wiki/concepts/diagram-as-visual-grammar.md`
+- Updated: `wiki/concepts/heaven-earth-cosmological-categories.md`
+- Updated: `wiki/concepts/microcosm-re-presentation.md`
+- Updated: `wiki/concepts/humanity-as-mediator.md`
+- Updated: `wiki/concepts/lowering-meaning-raising-matter.md`
+- Updated: `wiki/concepts/spatial-syntax-horizontal-geography.md`
+- Updated: `wiki/concepts/ladder-pillar-axis-of-space.md`
+- Updated: `wiki/questions/evidence-threshold-for-reconstructed-language.md`
+- Updated: `wiki/questions/cosmic-tree-space.md`
+- Updated: `wiki/questions/daniel-stone-mountain.md`
+- Updated: `wiki/index.md`
+- Source agents: codex, claude, grok
+- Reason: Cross-part zoom-out distinguishes stable study procedure from emerging concepts, maps method/grammar/applied/deferred-control layers, and sets Chapter 31 watches around space, time, axis, resistance, and abstraction risk.
+
+## [2026-05-28] ingest | council synthesis chapter 31
+- Created/updated: `wiki/sources/council-synthesis-ch031.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 32
+- Created/updated: `wiki/sources/council-synthesis-ch032.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 33
+- Created/updated: `wiki/sources/council-synthesis-ch033.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 34
+- Created/updated: `wiki/sources/council-synthesis-ch034.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 35
+- Created/updated: `wiki/sources/council-synthesis-ch035.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 36
+- Created/updated: `wiki/sources/council-synthesis-ch036.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 37
+- Created/updated: `wiki/sources/council-synthesis-ch037.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 38
+- Created/updated: `wiki/sources/council-synthesis-ch038.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 39
+- Created/updated: `wiki/sources/council-synthesis-ch039.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 40
+- Created/updated: `wiki/sources/council-synthesis-ch040.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 41
+- Created/updated: `wiki/sources/council-synthesis-ch041.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 42
+- Created/updated: `wiki/sources/council-synthesis-ch042.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 43
+- Created/updated: `wiki/sources/council-synthesis-ch043.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 44
+- Created/updated: `wiki/sources/council-synthesis-ch044.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 45
+- Created/updated: `wiki/sources/council-synthesis-ch045.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 46
+- Created/updated: `wiki/sources/council-synthesis-ch046.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 47
+- Created/updated: `wiki/sources/council-synthesis-ch047.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 48
+- Created/updated: `wiki/sources/council-synthesis-ch048.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 49
+- Created/updated: `wiki/sources/council-synthesis-ch049.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 50
+- Created/updated: `wiki/sources/council-synthesis-ch050.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 51
+- Created/updated: `wiki/sources/council-synthesis-ch051.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 52
+- Created/updated: `wiki/sources/council-synthesis-ch052.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-29] track | Parts I-IV zoom-out before chapter 53
+- Created/updated: `wiki/sources/council-synthesis-parts-i-iv.md`
+- Updated: `wiki/index.md`
+- Source agents: codex, claude, grok
+- Reason: Cross-part zoom-out after Chapter 52 records Part IV's time/space grammar, preserves meta-space/remainder/diagram/philology/theodicy controls, and sets Chapter 53 watches around Eden, Adam, Fall, tree, Sabbath, image, and human-scale mediation.
+
+## [2026-05-30] ingest | council synthesis chapter 53
+- Created/updated: `wiki/sources/council-synthesis-ch053.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-30] ingest | council synthesis chapter 54
+- Created/updated: `wiki/sources/council-synthesis-ch054.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-30] ingest | council synthesis chapter 55
+- Created/updated: `wiki/sources/council-synthesis-ch055.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-30] ingest | council synthesis chapter 56
+- Created/updated: `wiki/sources/council-synthesis-ch056.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-30] ingest | council synthesis chapter 57
+- Created/updated: `wiki/sources/council-synthesis-ch057.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-30] ingest | council synthesis chapter 58
+- Created/updated: `wiki/sources/council-synthesis-ch058.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-30] ingest | council synthesis chapter 59
+- Created/updated: `wiki/sources/council-synthesis-ch059.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-30] ingest | council synthesis chapter 60
+- Created/updated: `wiki/sources/council-synthesis-ch060.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-31] ingest | council synthesis chapter 61
+- Created/updated: `wiki/sources/council-synthesis-ch061.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-31] ingest | council synthesis chapter 62
+- Created/updated: `wiki/sources/council-synthesis-ch062.md`
+- Source agents: codex, claude, grok
+
+## [2026-06-01] ingest | council synthesis chapter 63
+- Created/updated: `wiki/sources/council-synthesis-ch063.md`
+- Source agents: codex, claude, grok
+
+## [2026-06-01] ingest | council synthesis chapter 64
+- Created/updated: `wiki/sources/council-synthesis-ch064.md`
+- Source agents: codex, claude, grok
+
+## [2026-06-01] ingest | council synthesis chapter 65
+- Created/updated: `wiki/sources/council-synthesis-ch065.md`
+- Source agents: codex, claude, grok
+
+hook: PostToolUse
+hook: PostToolUse
+exec
+/bin/bash -lc "if [ -f agent_wikis/codex/README.md ]; then sed -n '1,220p' agent_wikis/codex/README.md; else true; fi" in /home/ark/language-of-creation
+ succeeded in 0ms:
+# codex/ first-pass journals (LOC)
+
+This directory holds ONLY Codex's independent first-pass chapter journals.
+
+**Independence rule (absolute):** When Codex is studying chapter N, it must write `chNNN-first-pass.md` here using the project template **before** listing or reading any content in `../claude/` or `../grok/` (or other agent dirs) for the same chapter.
+
+See parent `../README.md` and `omx_wiki/agent-wiki-isolation.md` for the full contract.
+
+All files here use frontmatter `agent_id: codex`, `visibility: independent_before_council`.
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' .codex/skills/loc-agent-study-journal/references/agent-journal-template.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+# LOC Agent Chapter Journal Template
+
+```markdown
+---
+artifact: loc_agent_chapter_journal
+agent_id: codex
+chapter: 1
+chapter_slug: ch001
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: YYYY-MM-DD
+---
+
+# Chapter 1 First-Pass Journal — Codex
+
+## Encounter posture
+
+- Dense attention to Pageau's chapter progression.
+- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
+- No forced terminology.
+- Live intuitions, not conclusions.
+
+## What the chapter seemed to be doing
+
+- 
+
+## Attention shifts
+
+- 
+
+## Live intuitions
+
+- 
+
+## Scripture curiosities
+
+- Branch trigger from Pageau:
+- Local Scripture references read:
+- What the branch sharpened / why it stopped:
+- Follow-up if this becomes a deeper study:
+
+## Questions for the user
+
+- 
+
+## Questions for council
+
+- 
+
+## What to watch in the next chapter
+
+- 
+```
+
+Use the agent's real id in `agent_id` and title: `codex`, `claude`, `grok`, or another explicit label.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+Readiness evidence next: run Phase 1 validator, then inspect Chapter 66 manifest and reader size before full encounter. I will not list or open `agent_wikis/claude/ch066-first-pass.md` or `agent_wikis/grok/ch066-first-pass.md`.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc 'ls corpus/pageau/chapters/ch066' in /home/ark/language-of-creation
+ succeeded in 0ms:
+manifest.json
+pages
+reader.md
+text.md
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'wc -l corpus/pageau/chapters/ch066/reader.md corpus/pageau/chapters/ch066/text.md 2>/dev/null || true' in /home/ark/language-of-creation
+ succeeded in 0ms:
+ 151 corpus/pageau/chapters/ch066/reader.md
+  88 corpus/pageau/chapters/ch066/text.md
+ 239 total
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' corpus/pageau/chapters/ch066/manifest.json" in /home/ark/language-of-creation
+ succeeded in 0ms:
+{
+  "artifact": "pageau_chapter_package",
+  "chapter_number": 66,
+  "chapter_slug": "ch066",
+  "title": "The Symbolism of Clothing and Costumes",
+  "start_page": 218,
+  "end_page": 220,
+  "page_count": 3,
+  "text_path": "corpus/pageau/chapters/ch066/text.md",
+  "text_sha256": "e3b3313aab6ffb699c5bde14b01630dc125303ef91bc0fdda1ee0fac95aca6bf",
+  "char_count": 4029,
+  "page_images": [
+    "corpus/pageau/chapters/ch066/pages/page-218.png",
+    "corpus/pageau/chapters/ch066/pages/page-219.png",
+    "corpus/pageau/chapters/ch066/pages/page-220.png"
+  ],
+  "interpretation_status": "not_started_neutral_extraction_only"
+}
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'python3 tools/validate_phase1.py' in /home/ark/language-of-creation
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+ succeeded in 113ms:
+hook: PostToolUse Completed
+codex
+Validation passed: 76 Scripture books, 35,996 verses, 85 Pageau packages, 278 page images, zero errors. Chapter 66 reader exists and is compact, so I’m reading it directly as the primary encounter surface.
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,220p' corpus/pageau/chapters/ch066/reader.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: pageau_chapter_reader
+chapter_number: 66
+chapter_slug: ch066
+title: "The Symbolism of Clothing and Costumes"
+source_private: true
+interpretation_status: neutral_reader_only
+visual_transcript_status: pending_or_partial
+source_policy: local_only_no_publication_no_long_quotes
+generated_from:
+  manifest: corpus/pageau/chapters/ch066/manifest.json
+  text: corpus/pageau/chapters/ch066/text.md
+---
+
+# Chapter 66 — The Symbolism of Clothing and Costumes
+
+> Source-private reader. Do not commit this file, copy full text into journals/wiki, or treat neutral visual transcripts as interpretation.
+
+> Neutral visual transcript rule: include only claims directly confirmable or deniable by looking at the rendered page image.
+
+## Page 218
+
+Source text lines: `1-25`
+
+Image: `pages/page-218.png`
+
+![Page 218](pages/page-218.png)
+
+```pageau-text
+Chapter 66
+
+        The Symbolism of Clothing and Costumes
+
+
+
+God made garments of skin for Adam and his wife, and then he
+clothed them.
+
+       At its core, clothing symbolizes the artificial rectification of the
+natural world, making it a miniature version of ‘space.’ However, as will
+be discovered in this chapter, the basic concept of clothing can also be
+transcended to encompass the reality of ‘time,’ making it a complete
+microcosm of creation.
+
+
+
+
+       The purpose of regular clothing is to “cover nakedness” in order
+to clearly express the intentions of the head. This is fully realized in the
+uniform, which is a type of clothing that reveals the definite purpose of
+an individual, like a label on the side of a box. Thus, we may recognize
+the judge, soldier, priest, king, or anyone who has been appointed. In
+this sense, the uniform may be called “square” because it outwardly
+reveals the “point” of the person wearing it.
+```
+
+```neutral-visual-transcript
+status: pending_visual_review
+visible_structure: []
+```
+
+## Page 219
+
+Source text lines: `29-65`
+
+Image: `pages/page-219.png`
+
+![Page 219](pages/page-219.png)
+
+```pageau-text
+       Like anything else, regular clothing can be subverted with the
+opposite intention. Hence, the disguise is a type of clothing meant to
+fool and deceive others. It does so by first “hiding the point” and then
+“exposing nakedness.” This usually happens in the playful context of
+the carnival for trickery, distraction, and recreation. In that case, the
+mask is a significant part of the disguise because it encapsulates the
+idea of hiding the identity.1
+       The disguise also exists in the workaday world for the purpose
+of treachery, subversion, and revolution. For instance, this is the way
+of the spy who “exposes the nakedness of the land” (Genesis 42:12).
+Along with the turncoat, the status of the spy is eternally ambiguous,
+on all sides, because spies easily become double-agents by the nature
+of their occupation.
+
+God made garments of skin for Adam and his wife, and then he
+clothed them.
+
+        In the story of the fall, the double symbolism of clothing can be
+found in the animal skins that God gave to Adam and Eve. Wearing such
+garments can be interpreted on either side of the equation: 1) the arti-
+ficial dominion over the animal, and 2) succumbing to animal instincts.
+Thus, humanity rectifies material reality with reason but also renews
+itself with primitive nature.
+
+You shall make fringes on the four corners of the garments with which
+you clothe yourself (Deuteronomy 22:12).
+
+       As illustrated in the following diagram, the traditional garment,
+prescribed by Mosaic Law, included fringes called tzitzit at its edges.
+This type of clothing represents the sacred covenant between artificial
+space and the primitive flow of time. In accordance with the symbolism
+
+
+1     In the context of Halloween, dressing in risqué or ironic versions of uniforms
+or disguising oneself as a monster, revenant, or zombie are all examples of hiding
+the identity to expose nakedness (see chapter 62). This notion is also found in the
+masquerade ball to indulge in decadence without social repercussions.
+```
+
+```neutral-visual-transcript
+status: pending_visual_review
+visible_structure: []
+```
+
+## Page 220
+
+Source text lines: `68-89`
+
+Image: `pages/page-220.png`
+
+![Page 220](pages/page-220.png)
+
+```pageau-text
+of the Sabbath, the fringes of the garment keep the textile from unrav-
+eling by allowing loose threads at the margins.2
+
+
+
+
+       The law that prescribes the fringes in the book of Deuteronomy
+comes right after a verse which forbids the mixture of fabrics called
+shatnez in regular garments: You shall not wear a mixture of wool and
+linen together (Deuteronomy 22:12). Importantly, the law that pre-
+scribes fringes is often interpreted as an exception to the previous rule,
+which means mixing is permitted and perhaps even encouraged at the
+margins of the textile. In general, such garments are representations of
+the Garden of Eden because they harmonize the artificial consistency
+of ‘space’ with the natural completeness of ‘time.’
+
+
+
+
+2     In other ancient cultures, similar fringes were included on leather clothing to
+channel the waters away from the garment, very much like the gutters/gargoyles of
+a building (see chapter 51).
+```
+
+```neutral-visual-transcript
+status: pending_visual_review
+visible_structure: []
+```
+
+hook: PostToolUse
+hook: PostToolUse Completed
+codex
+Chapter movement is clothing as rectified artificial space, disguise as anti-clothing, skins as doubled, then fringed garment as a space-time covenant image. The reader marks visual transcripts pending and mentions a diagram, so I’m inspecting the local page images for diagram evidence before journaling.
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PostToolUse
+hook: PreToolUse Completed
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+The images add two diagram facts missing from the reader transcript: page 218 contrasts disguise and uniform under clothing, and page 220 labels a “Meta-Garment” with textile/consistency and fringes/completeness. Scripture branch is warranted because Pageau explicitly cites Genesis 42 and Deuteronomy 22, and opens with Genesis 3.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "rg -n 'garments of skin|clothed them|expose the nakedness|mixture of wool and linen|fringes|four corners' corpus/scripture/verses.jsonl sources/scripture/osb_markdown | head -100" in /home/ark/language-of-creation
+ succeeded in 0ms:
+sources/scripture/osb_markdown/NT/54_ACT.md:483:[[ACT.10:11]] and saw heaven opened and an object like great sheet bound at the four corners, descending to him and let down to the earth.
+sources/scripture/osb_markdown/NT/54_ACT.md:536:[[ACT.11:5]] 'I was in the city of Joppa praying; and in a trance I saw a vision, an object descending like great sheet, let down from heaven by four corners; and it came to me.
+sources/scripture/osb_markdown/OT/48_EZK.md:161:[[EZK.7:2]] 'You, son of man, speak and say, 'Thus says the Lord to the land of Israel: 'An end has come; the end has come upon the four corners of the land.
+sources/scripture/osb_markdown/OT/48_EZK.md:412:[[EZK.16:18]] You took your embroidered garments and clothed them. Then you set before them My oil and incense,
+sources/scripture/osb_markdown/OT/48_EZK.md:1457:[[EZK.43:20]] 'They shall take some of its blood and put it on the four horns of the altar, on the four corners of the mercy seat, and on the step around it; and they shall make atonement for it.
+sources/scripture/osb_markdown/OT/48_EZK.md:1533:[[EZK.45:19]] The priest shall take some of the blood of the atonement and put it on the doorposts of the house, on the four corners of the temple, on the altar, and on the gateposts of the gate of the inner court.
+sources/scripture/osb_markdown/OT/11_1KI.md:340:[[1KI.7:22]] There were four supports at the four corners of each base; its supports were part of the base itself.
+sources/scripture/osb_markdown/OT/24_PSA.md:1367:[[PSA.72:6]] For this reason arrogance mastered them; They clothed themselves with their wrongdoing and ungodliness;
+sources/scripture/osb_markdown/NT/76_REV.md:193:[[REV.7:1]] After these things I saw four angels standing at the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, on the sea, or on any tree.
+sources/scripture/osb_markdown/NT/76_REV.md:574:[[REV.20:8]] and will go out to deceive the nations which are in the four corners of the earth, Gog and Magog, to gather them together to battle, whose number is as the sand of the sea.
+sources/scripture/osb_markdown/OT/28_JOB.md:41:[[JOB.1:19]] and suddenly a great wind came from the desert and struck the four corners of the house; and it fell on your children, and they died; and I alone have escaped to tell you!'
+sources/scripture/osb_markdown/OT/12_2KI.md:645:[[2KI.17:9]] so many sons of Israel clothed themselves with customs contrary to the Lord their God, and built for themselves high places in all their cities, by use of the watchtowers guarding the fortified city.
+sources/scripture/osb_markdown/OT/01_GEN.md:103:[[GEN.3:21]] Also for Adam and his wife the Lord God made garments of skin, and clothed them.
+sources/scripture/osb_markdown/OT/02_EXO.md:889:[[EXO.25:12]] You shall cast four golden rings for it and put them on its four corners; two rings on one side and two rings on the other.
+sources/scripture/osb_markdown/OT/02_EXO.md:906:[[EXO.25:26]] You shall make four golden rings for it and put the rings on the four corners of its four legs under the crown.
+sources/scripture/osb_markdown/OT/02_EXO.md:972:[[EXO.27:2]] You shall make horns on its four corners; its horns shall be of one piece with it, and you shall overlay it with bronze.
+sources/scripture/osb_markdown/OT/02_EXO.md:974:[[EXO.27:4]] You shall make a grate for it, a network of bronze; and on the network you shall make four bronze rings at its four corners.
+sources/scripture/osb_markdown/OT/02_EXO.md:1019:[[EXO.28:14]] and you shall make two fringes of pure gold intermixed with flowers, a braided work, and fasten the braided fringes to the bosses on the shoulder bands in front.
+sources/scripture/osb_markdown/OT/02_EXO.md:1029:[[EXO.28:24]] You shall put fringes upon the oracle of judgment, and wreaths on both sides of the oracle. You shall put the two bosses on both shoulders of the ephod in the front.
+sources/scripture/osb_markdown/OT/02_EXO.md:1371:[[EXO.36:22]] Then they made on the oracle chains, plaited fringes of gold, a work of pure gold.
+sources/scripture/osb_markdown/OT/43_ISA.md:280:[[ISA.11:12]] He shall set up a sign for the Gentiles and will assemble the lost ones of Israel. He shall gather together the dispersed of Judah, from the four corners of the earth.
+sources/scripture/osb_markdown/OT/30_SIR.md:891:[[SIR.17:3]] He clothed them in strength like His own And made them in His image.
+corpus/scripture/verses.jsonl:4127:{"anchor": "ACT.10:11", "book_code": "ACT", "book_name": "Acts", "canon_position": 54, "chapter": 10, "source_file": "sources/scripture/osb_markdown/NT/54_ACT.md", "source_line": 470, "testament": "NT", "text": "and saw heaven opened and an object like great sheet bound at the four corners, descending to him and let down to the earth.", "verse": "11"}
+corpus/scripture/verses.jsonl:4169:{"anchor": "ACT.11:5", "book_code": "ACT", "book_name": "Acts", "canon_position": 54, "chapter": 11, "source_file": "sources/scripture/osb_markdown/NT/54_ACT.md", "source_line": 523, "testament": "NT", "text": "'I was in the city of Joppa praying; and in a trance I saw a vision, an object descending like great sheet, let down from heaven by four corners; and it came to me.", "verse": "5"}
+corpus/scripture/verses.jsonl:7670:{"anchor": "REV.7:1", "book_code": "REV", "book_name": "Revelation", "canon_position": 76, "chapter": 7, "source_file": "sources/scripture/osb_markdown/NT/76_REV.md", "source_line": 180, "testament": "NT", "text": "After these things I saw four angels standing at the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, on the sea, or on any tree.", "verse": "1"}
+corpus/scripture/verses.jsonl:7905:{"anchor": "REV.20:8", "book_code": "REV", "book_name": "Revelation", "canon_position": 76, "chapter": 20, "source_file": "sources/scripture/osb_markdown/NT/76_REV.md", "source_line": 561, "testament": "NT", "text": "and will go out to deceive the nations which are in the four corners of the earth, Gog and Magog, to gather them together to battle, whose number is as the sand of the sea.", "verse": "8"}
+corpus/scripture/verses.jsonl:8037:{"anchor": "GEN.3:21", "book_code": "GEN", "book_name": "Genesis", "canon_position": 1, "chapter": 3, "source_file": "sources/scripture/osb_markdown/OT/01_GEN.md", "source_line": 90, "testament": "OT", "text": "Also for Adam and his wife the Lord God made garments of skin, and clothed them.", "verse": "21"}
+corpus/scripture/verses.jsonl:10166:{"anchor": "EXO.25:12", "book_code": "EXO", "book_name": "Exodus", "canon_position": 2, "chapter": 25, "source_file": "sources/scripture/osb_markdown/OT/02_EXO.md", "source_line": 876, "testament": "OT", "text": "You shall cast four golden rings for it and put them on its four corners; two rings on one side and two rings on the other.", "verse": "12"}
+corpus/scripture/verses.jsonl:10180:{"anchor": "EXO.25:26", "book_code": "EXO", "book_name": "Exodus", "canon_position": 2, "chapter": 25, "source_file": "sources/scripture/osb_markdown/OT/02_EXO.md", "source_line": 893, "testament": "OT", "text": "You shall make four golden rings for it and put the rings on the four corners of its four legs under the crown.", "verse": "26"}
+corpus/scripture/verses.jsonl:10233:{"anchor": "EXO.27:2", "book_code": "EXO", "book_name": "Exodus", "canon_position": 2, "chapter": 27, "source_file": "sources/scripture/osb_markdown/OT/02_EXO.md", "source_line": 959, "testament": "OT", "text": "You shall make horns on its four corners; its horns shall be of one piece with it, and you shall overlay it with bronze.", "verse": "2"}
+corpus/scripture/verses.jsonl:10235:{"anchor": "EXO.27:4", "book_code": "EXO", "book_name": "Exodus", "canon_position": 2, "chapter": 27, "source_file": "sources/scripture/osb_markdown/OT/02_EXO.md", "source_line": 961, "testament": "OT", "text": "You shall make a grate for it, a network of bronze; and on the network you shall make four bronze rings at its four corners.", "verse": "4"}
+corpus/scripture/verses.jsonl:10266:{"anchor": "EXO.28:14", "book_code": "EXO", "book_name": "Exodus", "canon_position": 2, "chapter": 28, "source_file": "sources/scripture/osb_markdown/OT/02_EXO.md", "source_line": 1006, "testament": "OT", "text": "and you shall make two fringes of pure gold intermixed with flowers, a braided work, and fasten the braided fringes to the bosses on the shoulder bands in front.", "verse": "14"}
+corpus/scripture/verses.jsonl:10276:{"anchor": "EXO.28:24", "book_code": "EXO", "book_name": "Exodus", "canon_position": 2, "chapter": 28, "source_file": "sources/scripture/osb_markdown/OT/02_EXO.md", "source_line": 1016, "testament": "OT", "text": "You shall put fringes upon the oracle of judgment, and wreaths on both sides of the oracle. You shall put the two bosses on both shoulders of the ephod in the front.", "verse": "24"}
+corpus/scripture/verses.jsonl:10542:{"anchor": "EXO.36:22", "book_code": "EXO", "book_name": "Exodus", "canon_position": 2, "chapter": 36, "source_file": "sources/scripture/osb_markdown/OT/02_EXO.md", "source_line": 1358, "testament": "OT", "text": "Then they made on the oracle chains, plaited fringes of gold, a work of pure gold.", "verse": "22"}
+corpus/scripture/verses.jsonl:16865:{"anchor": "1KI.7:22", "book_code": "1KI", "book_name": "1 Kings", "canon_position": 11, "chapter": 7, "source_file": "sources/scripture/osb_markdown/OT/11_1KI.md", "source_line": 327, "testament": "OT", "text": "There were four supports at the four corners of each base; its supports were part of the base itself.", "verse": "22"}
+corpus/scripture/verses.jsonl:17896:{"anchor": "2KI.17:9", "book_code": "2KI", "book_name": "2 Kings", "canon_position": 12, "chapter": 17, "source_file": "sources/scripture/osb_markdown/OT/12_2KI.md", "source_line": 632, "testament": "OT", "text": "so many sons of Israel clothed themselves with customs contrary to the Lord their God, and built for themselves high places in all their cities, by use of the watchtowers guarding the fortified city.", "verse": "9"}
+corpus/scripture/verses.jsonl:24651:{"anchor": "PSA.72:6", "book_code": "PSA", "book_name": "Psalms", "canon_position": 24, "chapter": 72, "source_file": "sources/scripture/osb_markdown/OT/24_PSA.md", "source_line": 1354, "testament": "OT", "text": "For this reason arrogance mastered them; They clothed themselves with their wrongdoing and ungodliness;", "verse": "6"}
+corpus/scripture/verses.jsonl:27318:{"anchor": "JOB.1:19", "book_code": "JOB", "book_name": "Job", "canon_position": 28, "chapter": 1, "source_file": "sources/scripture/osb_markdown/OT/28_JOB.md", "source_line": 28, "testament": "OT", "text": "and suddenly a great wind came from the desert and struck the four corners of the house; and it fell on your children, and they died; and I alone have escaped to tell you!'", "verse": "19"}
+corpus/scripture/verses.jsonl:29239:{"anchor": "SIR.17:3", "book_code": "SIR", "book_name": "Sirach", "canon_position": 30, "chapter": 17, "source_file": "sources/scripture/osb_markdown/OT/30_SIR.md", "source_line": 878, "testament": "OT", "text": "He clothed them in strength like His own And made them in His image.", "verse": "3"}
+corpus/scripture/verses.jsonl:31486:{"anchor": "ISA.11:12", "book_code": "ISA", "book_name": "Isaiah", "canon_position": 43, "chapter": 11, "source_file": "sources/scripture/osb_markdown/OT/43_ISA.md", "source_line": 267, "testament": "OT", "text": "He shall set up a sign for the Gentiles and will assemble the lost ones of Israel. He shall gather together the dispersed of Judah, from the four corners of the earth.", "verse": "12"}
+corpus/scripture/verses.jsonl:34313:{"anchor": "EZK.7:2", "book_code": "EZK", "book_name": "Ezekiel", "canon_position": 48, "chapter": 7, "source_file": "sources/scripture/osb_markdown/OT/48_EZK.md", "source_line": 148, "testament": "OT", "text": "'You, son of man, speak and say, 'Thus says the Lord to the land of Israel: 'An end has come; the end has come upon the four corners of the land.", "verse": "2"}
+corpus/scripture/verses.jsonl:34513:{"anchor": "EZK.16:18", "book_code": "EZK", "book_name": "Ezekiel", "canon_position": 48, "chapter": 16, "source_file": "sources/scripture/osb_markdown/OT/48_EZK.md", "source_line": 399, "testament": "OT", "text": "You took your embroidered garments and clothed them. Then you set before them My oil and incense,", "verse": "18"}
+corpus/scripture/verses.jsonl:35321:{"anchor": "EZK.43:20", "book_code": "EZK", "book_name": "Ezekiel", "canon_position": 48, "chapter": 43, "source_file": "sources/scripture/osb_markdown/OT/48_EZK.md", "source_line": 1444, "testament": "OT", "text": "'They shall take some of its blood and put it on the four horns of the altar, on the four corners of the mercy seat, and on the step around it; and they shall make atonement for it.", "verse": "20"}
+corpus/scripture/verses.jsonl:35378:{"anchor": "EZK.45:19", "book_code": "EZK", "book_name": "Ezekiel", "canon_position": 48, "chapter": 45, "source_file": "sources/scripture/osb_markdown/OT/48_EZK.md", "source_line": 1520, "testament": "OT", "text": "The priest shall take some of the blood of the atonement and put it on the doorposts of the house, on the four corners of the temple, on the altar, and on the gateposts of the gate of the inner court.", "verse": "19"}
+
+hook: PostToolUse
+exec
+/bin/bash -lc "rg -n 'Genesis 3:(21|7)|Genesis 42:(9|12)|Deuteronomy 22:(11|12)|Deuteronomy 22' corpus/scripture/verses.jsonl sources/scripture/osb_markdown | head -80" in /home/ark/language-of-creation
+ succeeded in 0ms:
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+Local search confirmed the quoted Genesis 3:21 wording and exposed related “four corners” uses, including Acts 10/11 and Revelation, but I’ll keep branch bounded to Pageau’s explicit anchors plus only the most relevant resonance note.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1290,1335p' sources/scripture/osb_markdown/OT/01_GEN.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+[[GEN.35:25]] the sons of Bilhah, Rachel's maidservant, were Dan and Naphtali;
+
+### The Death of Isaac
+
+[[GEN.35:26]] and the sons of Zilpah, Leah's maidservant, were Gad and Asher. These were the sons of Jacob who were born to him in Mesopotamia of Syria.
+[[GEN.35:27]] Then Jacob came to his father Isaac at Mamre, or Kirjath Arba (that is, Hebron), where Abraham and Isaac sojourned.
+[[GEN.35:28]] Now the days of Isaac were one hundred and eighty years.
+
+### The Genealogy of Esau
+
+[[GEN.35:29]] So Isaac breathed his last and died, and was gathered to his people, being old and full of days. Thus his sons Esau and Jacob buried him.
+## Chapter 36
+
+[[GEN.36:1]] Now this is the genealogy of Esau, who is Edom.
+[[GEN.36:2]] Esau took his wives from the daughters of the Canaanites: Adah the daughter of Elon the Hittite; Aholibamah the daughter of Anah, the daughter of Zibeon the Hivite;
+[[GEN.36:3]] and Basemath, Ishmael's daughter, sister of Nebajoth.
+[[GEN.36:4]] Now Adah bore Eliphaz to Esau, and Basemath bore Reuel,
+[[GEN.36:5]] and Aholibamah bore Jeush, Jaalam, and Korah. These were the sons of Esau who were born to him in the land of Canaan.
+[[GEN.36:6]] Then Esau took his wives, his sons, his daughters, and all the persons of his household, his cattle and all his animals, and all his goods he gained in the land of Canaan, and went to a country away from the presence of his brother Jacob.
+[[GEN.36:7]] For their possessions were too great for them to dwell together, and the land of their sojourning could not support them because of their abundance.
+[[GEN.36:8]] So Esau dwelt in Mount Seir. Esau is Edom.
+[[GEN.36:9]] Now this is the genealogy of Esau the father of the Edomites in Mount Seir.
+[[GEN.36:10]] These were the names of Esau's sons: Eliphaz the son of Adah the wife of Esau, and Reuel the son of Basemath the wife of Esau.
+[[GEN.36:11]] The sons of Eliphaz were Teman, Omar, Zepho, Gatam, and Kenaz.
+[[GEN.36:12]] Now Timna was the concubine of Eliphaz, Esau's son, and she bore Amalek to Eliphaz. These were the sons of Adah, Esau's wife.
+[[GEN.36:13]] These were the sons of Reuel: Nahath, Zerah, Shammah, and Mizzah. These were the sons of Basemath, Esau's wife.
+[[GEN.36:14]] These were the sons of Aholibamah, Esau's wife, the daughter of Anah, the daughter of Zibeon. She bore to Esau: Jeush, Jaalam, and Korah.
+[[GEN.36:15]] These were the chiefs of the sons of Esau. The sons of Eliphaz, the firstborn of Esau, were Chief Teman, Chief Omar, Chief Zepho, Chief Kenaz,
+[[GEN.36:16]] Chief Korah, Chief Gatam, and Chief Amalek. These were the chiefs of Eliphaz in the land of Edom. They were the sons of Adah.
+[[GEN.36:17]] These were the sons of Reuel, Esau's son: Chief Nahath, Chief Zerah, Chief Shammah, and Chief Mizzah. These were the chiefs of Reuel in the land of Edom. These were the sons of Basemath, Esau's wife.
+[[GEN.36:18]] These were the sons of Aholibamah, Esau's wife: Chief Jeush, Chief Jaalam, and Chief Korah. These were the chiefs from Aholibamah.
+[[GEN.36:19]] These were the sons of Esau, and these were their chiefs, the sons of Edom.
+[[GEN.36:20]] These were the sons of Seir the Horite who inhabited the land: Lotan, Shobal, Zibeon, Anah,
+[[GEN.36:21]] Dishon, Ezer, and Dishan. These were the chiefs of the Horites, the sons of Seir, in the land of Edom.
+[[GEN.36:22]] And the sons of Lotan were Hori and Hemam. Lotan's sister was Timna.
+[[GEN.36:23]] These were the sons of Shobal: Alvan, Manahath, Ebal, Shepho, and Onam.
+[[GEN.36:24]] These were the sons of Zibeon: Ajah and Anah. This was the Anah who found the hot springs in the desert, as he pastured the donkeys of his father Zibeon.
+[[GEN.36:25]] These were the children of Anah: Dishon and Aholibamah the daughter of Anah.
+[[GEN.36:26]] These were the sons of Di-shon: Hemdan, Eshban, Ithran, and Cheran.
+[[GEN.36:27]] These were the sons of Ezer: Balaam, Zucam, Jucam and Ucam.
+[[GEN.36:28]] These were the sons of Dishan: Uz and Aran.
+[[GEN.36:29]] These were the chiefs of the Horites: Chief Lotan, Chief Shobal, Chief Zibeon, Chief Anah,
+[[GEN.36:30]] Chief Dishon, Chief Ezer, and Chief Dishan. These were the chiefs of the Horites, according to their chiefdoms in the land of Seir.
+[[GEN.36:31]] Now these were the kings who reigned in the land of Edom before any king reigned over the children of Israel:
+[[GEN.36:32]] Balak the son of Beor reigned in Edom, and the name of his city was Dinhabah.
+[[GEN.36:33]] So when Balak died, Jobab the son of Zerah of Bozrah reigned in his place.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "rg -n 'wool and linen|fringes.*garments|garments.*four corners|DEU.22:12' sources/scripture/osb_markdown/OT corpus/scripture/verses.jsonl" in /home/ark/language-of-creation
+ succeeded in 0ms:
+sources/scripture/osb_markdown/OT/05_DEU.md:786:[[DEU.22:11]] You shall not wear a garment of different sorts, such as wool and linen mixed together.
+sources/scripture/osb_markdown/OT/05_DEU.md:790:[[DEU.22:12]] 'You shall make tassels on the corners of the clothing with which you cover yourself.
+sources/scripture/osb_markdown/OT/25_PRO.md:988:[[PRO.31:12]] She weaves wool and linen cloth And is productive with her hands.
+corpus/scripture/verses.jsonl:13398:{"anchor": "DEU.22:11", "book_code": "DEU", "book_name": "Deuteronomy", "canon_position": 5, "chapter": 22, "source_file": "sources/scripture/osb_markdown/OT/05_DEU.md", "source_line": 773, "testament": "OT", "text": "You shall not wear a garment of different sorts, such as wool and linen mixed together.", "verse": "11"}
+corpus/scripture/verses.jsonl:13399:{"anchor": "DEU.22:12", "book_code": "DEU", "book_name": "Deuteronomy", "canon_position": 5, "chapter": 22, "source_file": "sources/scripture/osb_markdown/OT/05_DEU.md", "source_line": 777, "testament": "OT", "text": "'You shall make tassels on the corners of the clothing with which you cover yourself.", "verse": "12"}
+corpus/scripture/verses.jsonl:26942:{"anchor": "PRO.31:12", "book_code": "PRO", "book_name": "Proverbs", "canon_position": 25, "chapter": 31, "source_file": "sources/scripture/osb_markdown/OT/25_PRO.md", "source_line": 975, "testament": "OT", "text": "She weaves wool and linen cloth And is productive with her hands.", "verse": "12"}
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '82,108p' sources/scripture/osb_markdown/OT/01_GEN.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+
+[[GEN.3:1]] Now the serpent was more cunning than all the wild animals the Lord God made on the earth. And he said to the woman, 'Has God indeed said, 'You shall not eat from every tree of the garden'?'
+[[GEN.3:2]] And the woman said to the serpent, 'We may eat the fruit from the trees of the garden;
+[[GEN.3:3]] but from the fruit of the tree in the middle of the garden, God said, 'You shall not eat from it, nor shall you touch it, lest you die.' '
+[[GEN.3:4]] Then the serpent said to the woman, 'You shall not die by death.
+[[GEN.3:5]] For God knows in the day you eat from it your eyes will be opened, and you will be like gods, knowing good and evil.'
+[[GEN.3:6]] So when the woman saw the tree was good for food, was pleasant to the eyes, and a tree beautiful to contemplate, she took its fruit and ate. She also gave it to her husband with her, and he ate.
+[[GEN.3:7]] Then the eyes of the two were opened, and they knew they were naked. So they sewed fig leaves together and made themselves coverings.
+[[GEN.3:8]] Then they heard the voice of the Lord God walking in the garden that afternoon, and Adam and his wife hid themselves within the tree in the middle of the garden from the presence of the Lord God.
+[[GEN.3:9]] So the Lord God called Adam and said to him, 'Adam, where are you?'
+[[GEN.3:10]] He replied, 'I heard Your voice as You were walking in the garden, and I was afraid because I was naked; so I hid myself.'
+[[GEN.3:11]] Thus He said, 'Who said you were naked? Have you eaten from the one tree from which I commanded you not to eat?'
+[[GEN.3:12]] Then Adam said, 'The woman You gave me, gave me of the tree, and I ate.'
+[[GEN.3:13]] So the Lord God said to the woman, 'What is this you have done?' The woman said, 'The serpent deceived me, and I ate.'
+[[GEN.3:14]] Thus the Lord God said to the serpent, 'Because you have done this, you are cursed more than all cattle, and more than all the wild animals of the earth. On your breast and belly you shall go, and you shall eat dust all the days of your life.
+[[GEN.3:15]] I will put enmity between you and the woman, and between your seed and her seed. He shall bruise your head, and you shall be on guard for His heel.'
+[[GEN.3:16]] To the woman He said, 'I will greatly multiply your pain and your groaning, and in pain you shall bring forth children. Your recourse will be to your husband, and he shall rule over you.'
+[[GEN.3:17]] Then to Adam He said, 'Because you heeded the voice of your wife, and ate from the one tree of which I commanded you, saying, 'You shall not eat from it,' cursed is the ground in your labors. In toil you shall eat from it all the days of your life.
+[[GEN.3:18]] Both thorns and thistles it shall bring forth for you, and you shall eat the herb of the field.
+[[GEN.3:19]] In the sweat of your face you shall eat bread till you return to the ground from which you were taken. Earth you are, and to earth you shall return.'
+[[GEN.3:20]] So Adam called his wife's name Life, because she was the mother of all living.
+[[GEN.3:21]] Also for Adam and his wife the Lord God made garments of skin, and clothed them.
+[[GEN.3:22]] Then the Lord God said, 'Behold, the man has become like one of Us, to know good and evil. Now, lest he put out his hand and take also of the tree of life, and eat, and live forever-'
+[[GEN.3:23]] therefore the Lord God sent him out of the garden of pleasure to cultivate the ground from which he was taken.
+
+### Cain Kills Abel
+
+
+hook: PostToolUse
+exec
+/bin/bash -lc "rg -n '\\[\\[DEU\\.22:(10|11|12|13)\\]\\]' sources/scripture/osb_markdown/OT corpus/scripture/verses.jsonl" in /home/ark/language-of-creation
+ succeeded in 0ms:
+sources/scripture/osb_markdown/OT/05_DEU.md:785:[[DEU.22:10]] You shall not plow with a young bull and a donkey together.
+sources/scripture/osb_markdown/OT/05_DEU.md:786:[[DEU.22:11]] You shall not wear a garment of different sorts, such as wool and linen mixed together.
+sources/scripture/osb_markdown/OT/05_DEU.md:790:[[DEU.22:12]] 'You shall make tassels on the corners of the clothing with which you cover yourself.
+sources/scripture/osb_markdown/OT/05_DEU.md:791:[[DEU.22:13]] 'If any man takes a wife and dwells with her, and hates her,
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+The Deuteronomy wording differs from Pageau’s quote: local OSB has “tassels” and “corners,” not “fringes” and “four corners.” That translation tension matters because Pageau’s argument leans on edge/margin logic, not just a generic garment rule.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '770,793p' sources/scripture/osb_markdown/OT/05_DEU.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+[[DEU.21:20]] So they shall say to the men of his city, 'This son of ours is disobedient and rebellious; he will not obey our voice; he is a glutton and a drunkard.'
+[[DEU.21:21]] Then all the men of his city shall stone him to death with stones, and he shall die; so you shall put away the evil from among you, and the rest shall hear and be afraid.
+[[DEU.21:22]] Now if a man committed a crime under the sentence of death, and he is put to death, and you hang him on a tree
+[[DEU.21:23]] his body shall not remain overnight on the tree, but you shall surely bury him that day; for he who is hanged on a tree is accursed of God; that you do not defile the land the Lord your God gives you as an inheritance.
+## Chapter 22
+
+[[DEU.22:1]] 'When you see your brother's young bull or his sheep wandering on the road, you should not ignore them; you shall certainly return them to your brother and restore them to him.
+[[DEU.22:2]] But if your brother is not near you, or if you do not know him, then you shall bring them to your own house, and they shall remain with you until your brother seeks them; then you shall restore them to him.
+[[DEU.22:3]] You shall do the same with his donkey, or with his garment, or with any lost thing of your brother's which he lost and you found; you should not ignore them.
+[[DEU.22:4]] You shall not see your brother's donkey or his young bull fall down on the road, and ignore them; you shall surely help him lift them up again.
+[[DEU.22:5]] 'A woman shall not wear a man's clothing, nor shall a man put on a woman's garment, for all who do so are an abomination to the Lord your God.
+[[DEU.22:6]] 'If a bird's nest happens to be before you along the way, in any tree or on the ground, with young ones or eggs, with the mother sitting on the young or on the eggs, you shall not take the mother with the young;
+[[DEU.22:7]] you shall surely let the mother go and take the young for yourself, that it may be well with you and you prolong your days.
+[[DEU.22:8]] 'If you should build a new house, then you shall make a railing for your house, that you may not be guilty of manslaughter in your own house, if anyone happen to fall from it.
+[[DEU.22:9]] 'You shall not sow your vineyard with different kinds of seed, lest the yield and the seed you sow and the fruit of your vineyard become unholy.
+[[DEU.22:10]] You shall not plow with a young bull and a donkey together.
+[[DEU.22:11]] You shall not wear a garment of different sorts, such as wool and linen mixed together.
+
+### Maintaining Sexual Purity
+
+[[DEU.22:12]] 'You shall make tassels on the corners of the clothing with which you cover yourself.
+[[DEU.22:13]] 'If any man takes a wife and dwells with her, and hates her,
+[[DEU.22:14]] and lays reproachful words upon her, and brings a bad name on her, and says, 'I took this woman, and when I came to her, I found she was not a virgin,'
+[[DEU.22:15]] then the father and mother of the young woman shall take and bring out the evidence of the young woman's virginity to the elders at the gate.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1528,1565p' sources/scripture/osb_markdown/OT/01_GEN.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+[[GEN.41:40]] You shall be over my house, and all my people shall be ruled according to your word; only in regard to the throne will I be greater than you.'
+[[GEN.41:41]] So Pharaoh said to Joseph, 'See, I have set you over all the land of Egypt.'
+[[GEN.41:42]] Then Pharaoh took the signet ring off his hand and put it on Joseph's hand; and he clothed him in garments of fine linen and put a gold chain around his neck.
+[[GEN.41:43]] Then he had him ride in the second of his chariots; and they cried out before him, 'Bow the knee!' So he set him over all the land of Egypt.
+[[GEN.41:44]] Pharaoh also said to Joseph, 'I am Pharaoh, and without your consent no man may lift his hand or foot in all the land of Egypt.'
+[[GEN.41:45]] Then Pharaoh called Joseph's name Zaphnath-Paaneah, and he gave him as a wife Asenath, the daughter of Poti-Pherah, priest of On.
+[[GEN.41:46]] Now Joseph was thirty years old when he stood before Pharaoh king of Egypt. Then Joseph went out from the presence of Pharaoh, and went throughout all the land of Egypt.
+[[GEN.41:47]] Now in the seven plentiful years the ground brought forth abundantly.
+[[GEN.41:48]] So he gathered up all the food of the seven years of prosperity in the land of Egypt, and stored the food in the cities; he laid up in every city the food of the fields that surrounded them.
+[[GEN.41:49]] Joseph gathered very much grain, as the sand of the sea, until he stopped counting, for it was immeasurable.
+[[GEN.41:50]] Now two sons were born to Joseph before the years of famine came, whom Asenath, the daughter of Poti-Pherah, priest of On, bore to him.
+[[GEN.41:51]] Joseph called the name of his firstborn Manasseh: 'For God has made me forget all my troubles and all my father's house.'
+[[GEN.41:52]] And the name of the second he called Ephraim: 'For God has caused me to be fruitful in the land of my humiliation.'
+[[GEN.41:53]] Then the seven years of plenty in the land of Egypt ended,
+[[GEN.41:54]] and the seven years of famine began to come, as Joseph said. The famine was in all lands, but in all the land of Egypt there was bread.
+[[GEN.41:55]] So when all the land of Egypt was famished, the people cried to Pharaoh for bread. Then Pharaoh said to all the Egyptians, 'Go to Joseph; whatever he says to you, do.'
+[[GEN.41:56]] The famine was over all the face of the earth, and Joseph opened all the storehouses and sold to the Egyptians.
+
+### Joseph's Brothers Come to Egypt
+
+[[GEN.41:57]] Then all countries also came to Joseph in Egypt to buy grain, because the famine was severe in all the earth.
+## Chapter 42
+
+[[GEN.42:1]] When Jacob found out there was grain for sale in Egypt, he said to his sons, 'Why are you standing idle?'
+[[GEN.42:2]] Then he said, 'Indeed, I heard there is grain in Egypt; go down there and buy for us there, that we may live and not die.'
+[[GEN.42:3]] So Joseph's ten brothers went down to buy grain in Egypt.
+[[GEN.42:4]] But Jacob did not send Joseph's brother Benjamin with his brothers, for he said, 'Lest some calamity befall him.'
+[[GEN.42:5]] Thus the sons of Israel went to buy grain with those who were going there, for the famine was in the land of Canaan.
+[[GEN.42:6]] Now Joseph was governor over the land; and it was he who sold to all the people of the land. So Joseph's brothers came and bowed down before him with their faces to the ground.
+[[GEN.42:7]] Joseph saw his brothers and recognized them, but he acted as a stranger to them and spoke roughly to them. Then he said to them, 'Where do you come from?' And they said, 'From the land of Canaan to buy food.'
+[[GEN.42:8]] So Joseph recognized his brothers, but they did not recognize him.
+[[GEN.42:9]] Then Joseph remembered the dreams he dreamed about them, and said to them, 'You are spies. You have come to map out the roads of the country.'
+[[GEN.42:10]] But they said to him, 'No, my lord, your servants have come to buy food.
+[[GEN.42:11]] We are all one man's sons; we are men of peace; your servants are not spies.'
+[[GEN.42:12]] But he said to them, 'No, but you have come to map out the roads of the land.'
+[[GEN.42:13]] Then they said, 'Your servants are twelve brothers, the sons of one man in the land of Canaan; and in fact, the youngest is with our father today, and one is no more.'
+[[GEN.42:14]] But Joseph said to them, 'It is as I spoke to you, namely, 'You are spies!'
+[[GEN.42:15]] In this manner you shall be manifested: By the life of Pharaoh, you shall not leave this place unless your youngest brother comes here.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "rg -n '\\[\\[GEN\\.42:(9|10|11|12|13|14)\\]\\]' sources/scripture/osb_markdown/OT/01_GEN.md corpus/scripture/verses.jsonl" in /home/ark/language-of-creation
+ succeeded in 0ms:
+sources/scripture/osb_markdown/OT/01_GEN.md:1559:[[GEN.42:9]] Then Joseph remembered the dreams he dreamed about them, and said to them, 'You are spies. You have come to map out the roads of the country.'
+sources/scripture/osb_markdown/OT/01_GEN.md:1560:[[GEN.42:10]] But they said to him, 'No, my lord, your servants have come to buy food.
+sources/scripture/osb_markdown/OT/01_GEN.md:1561:[[GEN.42:11]] We are all one man's sons; we are men of peace; your servants are not spies.'
+sources/scripture/osb_markdown/OT/01_GEN.md:1562:[[GEN.42:12]] But he said to them, 'No, but you have come to map out the roads of the land.'
+sources/scripture/osb_markdown/OT/01_GEN.md:1563:[[GEN.42:13]] Then they said, 'Your servants are twelve brothers, the sons of one man in the land of Canaan; and in fact, the youngest is with our father today, and one is no more.'
+sources/scripture/osb_markdown/OT/01_GEN.md:1564:[[GEN.42:14]] But Joseph said to them, 'It is as I spoke to you, namely, 'You are spies!'
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '462,476p' sources/scripture/osb_markdown/NT/54_ACT.md && sed -n '174,184p' sources/scripture/osb_markdown/NT/76_REV.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+[[ACT.9:41]] Then he gave her his hand and lifted her up; and when he had called the saints and widows, he presented her alive.
+[[ACT.9:42]] And it became known throughout all Joppa, and many believed on the Lord.
+
+### Cornelius's Vision
+
+[[ACT.9:43]] So it was that he stayed many days in Joppa with Simon, a tanner.
+## Chapter 10
+
+[[ACT.10:1]] There was a certain man in Caesarea called Cornelius, a centurion of what was called the Italian Regiment,
+[[ACT.10:2]] a devout man and one who feared God with all his household, who gave alms generously to the people, and prayed to God always.
+[[ACT.10:3]] About the ninth hour of the day he saw clearly in a vision an angel of God coming in and saying to him, 'Cornelius!'
+[[ACT.10:4]] And when he observed him, he was afraid, and said, 'What is it, lord?'
+[[ACT.10:5]] So he said to him, 'Your prayers and your alms have come up for a memorial before God. Now send men to Joppa, and send for Simon whose surname is Peter.
+[[ACT.10:6]] He is lodging with Simon, a tanner, whose house is by the sea. He will tell you what you must do.'
+[[ACT.10:7]] And when the angel who spoke to him had departed, Cornelius called two of his household servants and a devout soldier from among those who waited on him continually.
+
+[[REV.6:8]] So I looked, and behold, a pale horse. And the name of him who sat on it was Death, and Hades followed with him. And power was given to them over a fourth of the earth, to kill with sword, with hunger, with death, and by the beasts of the earth.
+[[REV.6:9]] When He opened the fifth seal, I saw under the altar the souls of those who had been slain for the word of God and for the testimony which they held.
+[[REV.6:10]] And they cried with a loud voice, saying, 'How long, O Lord, holy and true, until You judge and avenge our blood on those who dwell on the earth?'
+
+### Seal Six: Cosmic Disturbances
+
+[[REV.6:11]] Then a white robe was given to each of them; and it was said to them that they should rest little while longer, until both the number of their fellow servants and their brethren, who would be killed as they were, was completed.
+[[REV.6:12]] I looked when He opened the sixth seal, and behold, a there was great earthquake; and the sun became black as sackcloth of hair, and the moon became like blood.
+[[REV.6:13]] And the stars of heaven fell to the earth, as a fig tree drops its late figs when it is shaken by a mighty wind.
+[[REV.6:14]] Then the sky receded as a scroll when it is rolled up, and every mountain and island was moved out of its place.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+The Genesis 42 local text has another translation tension: Pageau’s “exposes the nakedness of the land” appears in OSB as “map out the roads.” I’m checking the prior council synthesis now because it is shared orientation and may define the Chapter 66 watch carried forward.
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,260p' wiki/sources/council-synthesis-ch065.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+type: source
+created: 2026-06-01
+updated: 2026-06-01
+sources:
+  - agent_wikis/codex/ch065-first-pass.md
+  - agent_wikis/claude/ch065-first-pass.md
+  - agent_wikis/grok/ch065-first-pass.md
+tags: [loc, pageau, council, chapter-65]
+confidence: medium
+---
+
+# Council Synthesis — Chapter 65
+
+**Kind:** council-synthesis
+**Chapter:** 65
+**Chapter slug:** `ch065`
+
+Status: provisional_council_synthesis
+
+## Source journals
+
+- Codex: `agent_wikis/codex/ch065-first-pass.md`
+- Claude: `agent_wikis/claude/ch065-first-pass.md`
+- Grok: `agent_wikis/grok/ch065-first-pass.md`
+
+## Key movement
+
+Chapter 65 continues the Moses example block by reading the second sign, Moses' hand made leprous and restored, as a parallel manifestation of the same space/time grammar seen in Chapter 64's staff-serpent sign. The sign is not treated as a raw wonder. It is a meaningful mark whose "message" or "voice" communicates a metaphysical pattern: identity can lose hold of form and then be restored under divine command.
+
+The chapter moves the prior exterior images of staff, serpent, water, pillar, and camp into the body. Disease becomes Pageau's human-scale image for time, flooding, and transformation: flesh loses structural integrity and tends back toward primitive fluidity or nakedness. Leviticus broadens this beyond the medical body by showing tzaraath in flesh, garment, and house. Numbers 12 then gives the communal form: Miriam's challenge to Moses' unique mediation results in exposed disease, exile outside the camp, and return after a seven-day cycle.
+
+The council should carry forward the chapter's strong convergence without hardening vocabulary too quickly. "Disease as time" is Pageau-explicit, but local Scripture supports it through spread, depth, quarantine, cleansing, burning, demolition, exile, and return rather than through Pageau's abstract terms directly.
+
+## Agent perspectives
+
+### Codex
+
+Codex emphasized Chapter 65 as an inward turn from Chapter 64. The staff-serpent release and seizure pattern now appears in the body's integrity: the hand goes inward, emerges disintegrated, returns inward, and is restored. Codex's strongest contribution is the cross-scale boundary reading. Flesh, garment, house, and camp all have forms of enclosure; tzaraath names a loosening of bounded form that requires priestly or divine discernment.
+
+Codex also kept the Miriam episode tied to mediation rather than illness alone. The dispute concerns who may mediate the Lord's speech, and Miriam becomes the exposed diseased member of the communal body. Codex warned that Pageau's divination synthesis is larger than Numbers 12 by itself, even though the direct revelation versus dreams and obscure sayings contrast is locally strong.
+
+### Claude
+
+Claude emphasized that Chapter 65 makes explicit what Chapter 64 left as a live bridge. The hand sign joins the staff sign as a reversible transformation under divine command, and Pageau openly links time, disease, and divination. Claude's sharpest new observation is the possible coupling of pillar and disease in Numbers 12: the Lord descends in the pillar of cloud, and Miriam's leprosy appears when the cloud departs. This suggests a live structure of order-present versus order-withdrawn.
+
+Claude also pressed the authorized mediation thread. Moses receives clearly and directly; dream, riddle, and other indirect media are subordinate when they complete direct revelation, but dangerous when they rival it. Claude flagged the moral and narrative strain that Miriam alone is afflicted while Aaron also speaks and confesses shared guilt.
+
+### Grok
+
+Grok emphasized the chapter's sign-language and visual grammar. The paired signs speak as two messages: staff-serpent leans toward exterior ordering and axis control, while hand-tzaraath leans toward affliction, cycle, and restoration. Grok gave the most detailed attention to the diagrams: disease filling or deforming a triangular structure, and primitive nature contrasted with artificial space marked by skin, textile, and walls.
+
+Grok also sharpened wording tensions in the local OSB substrate: "bosom" versus Pageau's chest language, "message" versus "voice" of the sign, and OSB's "face to face," "visible form," and "Lord's glory" versus Pageau's "mouth to mouth" and "image of the Lord." These are useful controls. They do not overturn Pageau's reading, but they require the council to distinguish local wording from Pageau's interpretive rendering.
+
+## Convergences
+
+- All three agents read Chapter 65 as "Miracles of Moses II," directly continuing Chapter 64 rather than beginning a separate purity-law topic.
+- All three saw the hand-tzaraath sign as parallel to the staff-serpent sign: a transformation that can be reversed under divine command.
+- All three agreed that disease/tzaraath is being used symbolically as time, flooding, transformation, or loss of structural integrity.
+- All three saw Leviticus 13-14 as crucial because tzaraath crosses scales: body, textile, and house.
+- All three treated Numbers 12 as the communal translation of the hand sign, with Miriam as diseased flesh of the social body.
+- All three tied the chapter to mediation: Moses' direct relation to divine speech is contrasted with dreams, riddles, divination, or rival claims to speech.
+- All three noticed the seven-day exclusion and return as a cycle of cleansing or restoration, not simply a punitive detail.
+- All three kept diagram evidence provisional where neutral transcripts remain pending or partial, though Grok directly inspected the page images.
+
+## Productive disagreements
+
+Claude gives the strongest formulation to a "reversible-sign-under-command" grammar. Codex and Grok also see the paired signs as communicative transformations, but Codex keeps the emphasis on enclosure and boundary failure, while Grok keeps the emphasis on sign voice and visual structure. The council should preserve the broader pattern without turning it into a final schema yet.
+
+Codex is most cautious about Pageau's divination claim. Numbers 12 clearly contrasts Moses' directness with dreams and obscure sayings, but the wider claim that forbidden divination belongs with flooding, exile, disease, and death draws on a larger synthesis. Claude treats that synthesis as Pageau-explicit in this chapter and grounds it with Deuteronomy 18. Grok agrees the mediation distinction materially advances, while still marking local translation differences.
+
+The agents vary on how to read Miriam's affliction. Codex holds punishment, cleansing cycle, and camp-boundary repair together. Claude stresses the unresolved asymmetry that Miriam alone bears the disease although Aaron also participates. Grok stresses the narrative's translation of personal sign into communal scale. These are compatible emphases, but the asymmetry should not be smoothed away.
+
+## Blind spots and asymmetries
+
+Grok alone inspected the Chapter 65 page images directly and reported visual details from the disease and primitive/artificial space diagrams. The shared synthesis can use those as first-pass visual observations, not stabilized neutral visual transcripts.
+
+Claude alone foregrounded the pillar-departs / disease-appears sequence in Numbers 12 as a possible bridge between Chapter 64's portable axis and Chapter 65's disease imagery. This is high-value and should be watched in later chapters.
+
+Codex alone gave the cleanest boundary/enclosure formulation across flesh, garment, house, and camp. That may become a better tracker than a purely medical or moral term for disease.
+
+All agents saw translation tensions, but Claude and Grok pressed them hardest. Pageau's "image of the Lord" rendering should be treated as Pageau-interpretive relative to the OSB local wording unless future study deliberately opens the Hebrew/LXX question.
+
+All agents may be leaning toward coherence because Chapter 65 closely follows Chapter 64. Future chapters should test whether disease/time/divination remains an active thread or whether it is local to this Moses-sign example.
+
+## Live intuitions worth preserving
+
+- Disease/tzaraath may be a cross-scale loss of form: body, garment, house, camp, and community all become vulnerable where enclosure or hierarchy fails.
+- The paired signs may form a governed transformation grammar: staff-serpent, healthy-diseased hand, and dry-fluid states are reversible only under divine command.
+- The "voice" or "message" of the sign may be a key formulation for miracles as readable marks in creation's language.
+- Disease may be the inverse of hosting: where ordered form can bear breath, voice, or meaning, disease de-hosts identity from flesh or space.
+- Authorized mediation may depend on direction of agency: revelation descends through the mediator, while divination seeks to interrogate unstable media from below.
+- Miriam's seven-day exclusion may be punishment, cleansing cycle, and boundary repair at once; the reading should keep all three dimensions available.
+- Pillar presence and disease appearance in Numbers 12 may be a precise local test case for order-present versus order-withdrawn.
+
+## Candidate recurring threads
+
+- `disease-as-time`: Pageau-explicit in Chapter 65; local evidence appears through spread, quarantine, cleansing, exile, and restoration. Status: emerging.
+- `cross-scale-tzaraath`: flesh, garment, house, and communal body as scales of one disordering influence. Status: emerging.
+- `reversible-sign-under-command`: staff-serpent and hand-tzaraath as paired signs whose transformations are governed by divine command. Status: emerging; avoid overgeneralizing.
+- `authorized-mediation`: Moses' direct mediation contrasted with dreams, riddles, and divination. Status: now stronger than in Chapter 64, but still provisional in naming.
+- `voice-of-the-sign`: miracle as meaningful mark, not raw power display. Status: live method thread.
+- `camp-boundary-cleansing-cycle`: outside-the-camp exile and seven-day return as social restoration. Status: emerging.
+- `order-present-order-withdrawn`: pillar/cloud presence and disease manifestation as a possible coupled structure. Status: high-value intuition, needs recurrence.
+
+## Scripture curiosities to revisit
+
+- `EXO.4:1-9`: first and second signs, with the local wording of the "message" of the signs. Branch reason: grounds the staff-serpent and hand-tzaraath pairing.
+- `EXO.4:10-17`: Moses' weak speech, Aaron as mouth, and the rod used for signs. Branch reason: keeps signs tied to speech, mediation, and delegated agency.
+- `LEV.13:2-3`, `LEV.13:10-17`, `LEV.13:21-23`, `LEV.13:35-37`: priestly inspection of skin conditions. Branch reason: supports disease as diagnosed depth, spread, standing still, quarantine, or cleansing.
+- `LEV.13:47-52`: infection in wool, linen, leather, warp, and woof. Branch reason: supports textile-scale disorder and possible burning when spread persists.
+- `LEV.14:34-45`: infection in a house, emptying, quarantine, stone removal, scraping, replastering, and demolition. Branch reason: supports house-scale disorder.
+- `NUM.12:1-16`: Miriam and Aaron's challenge, Moses' unique relation to divine speech, Miriam's leprosy, intercession, seven days outside the camp, and the people's delayed movement. Branch reason: central communal-scale translation of the second sign.
+- `DEU.18:9-22`: forbidden divination and the promised prophet with God's word in his mouth. Branch reason: Claude used this to ground Pageau's claim that divination is forbidden by Mosaic Law and to contrast true prophetic speech with divinatory practice.
+- `NUM.21`: bronze serpent. Branch reason: possible later test of serpent, disease, and healing under command; do not import until Pageau opens it or the user requests a controlled branch.
+
+## Questions for user dialogue
+
+- Should the study track `disease-as-time` / `cross-scale-tzaraath` as a provisional thread now, or keep it folded into broader flooding/time notes until another chapter repeats it?
+- How should we hold Pageau's "image of the Lord" rendering of Numbers 12 against the local OSB wording of visible form and glory during Phase 1?
+- Does Miriam's seven-day exclusion read primarily as punishment, cleansing cycle, camp-boundary repair, or a deliberately combined pattern?
+- Should the pillar-departs / disease-appears observation become a watchpoint for Chapter 66, or stay as a Claude-specific intuition until repeated?
+
+## What to watch in Chapter 66
+
+- Whether the Moses example block continues into the water-to-blood sign, plagues, Aaron's rod, bronze serpent, or another controlled sign.
+- Whether disease/time/flooding stabilizes as a recurring pole opposite ordered space and axis, or remains local to Chapter 65.
+- Whether direct mediation versus divination is repeated, narrowed, or corrected.
+- Whether the "voice" or "message" of a sign recurs as a method for reading miracles.
+- Whether camp, outside-the-camp exile, seven-day cycles, or priestly diagnosis return as social forms of restoration.
+- Whether future diagrams confirm the primitive/artificial space contrast or the triangle disease/exile grammar.
+
+## Artifact consequences
+
+- Scribe-owned loose capture updates needed: none written in this step; optional `captures/pageau/loose/ch065.json` remains separate if requested later.
+- Study wiki concept/question updates needed: consider provisional trackers for `disease-as-time`, `cross-scale-tzaraath`, `reversible-sign-under-command`, `voice-of-the-sign`, and `authorized-mediation` if future chapters repeat them.
+- Do not crystallize yet: exact relation between disease and time, Pageau's "image" rendering of Numbers 12, Miriam-only affliction asymmetry, diagram-derived structures, and the full scope of authorized versus unauthorized mediation.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+codex
+Prior Chapter 65 expected a possible continuation of Moses signs, but Chapter 66 instead pivots to garments and costumes while carrying forward enclosure, textile, and exposed nakedness from disease/tzaraath. I have enough evidence now and will write only the Codex journal file.
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "test -f agent_wikis/codex/ch066-first-pass.md && sed -n '1,80p' agent_wikis/codex/ch066-first-pass.md || true" in /home/ark/language-of-creation
+ succeeded in 0ms:
+hook: PostToolUse
+hook: PostToolUse Completed
+codex
+Edit scope: add `agent_wikis/codex/ch066-first-pass.md` from the local template, with Chapter 66 observations, bounded Scripture branch notes, diagram status, and dialogue prompts.
+hook: PreToolUse
+hook: PreToolUse Completed
+apply patch
+patch: completed
+/home/ark/language-of-creation/agent_wikis/codex/ch066-first-pass.md
+diff --git a/agent_wikis/codex/ch066-first-pass.md b/agent_wikis/codex/ch066-first-pass.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..fba1a995757d40ddc5aeb927f4029f4f1df51f14
+--- /dev/null
++++ b/agent_wikis/codex/ch066-first-pass.md
+@@ -0,0 +1,93 @@
++---
++artifact: loc_agent_chapter_journal
++agent_id: codex
++chapter: 66
++chapter_slug: ch066
++status: provisional_first_pass
++visibility: independent_before_council
++source_policy: no_raw_source_dumps
++created: 2026-06-01
++---
++
++# Chapter 66 First-Pass Journal — Codex
++
++## Encounter posture
++
++- Dense attention to Pageau's chapter progression.
++- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
++- No forced terminology.
++- Live intuitions, not conclusions.
++
++## What the chapter seemed to be doing
++
++- Pageau shifts from the Moses-sign block into clothing, but the move is not a hard reset. Chapter 65's disease/tzaraath crossed body, garment, house, and camp as scales where form can loosen. Chapter 66 now asks what a garment is positively: an artificial rectification of nature that can express the intention of the head.
++- The first movement sets a basic opposition inside clothing itself. Uniform is clothing at its clearest: it covers nakedness by outwardly revealing identity, role, and purpose. Disguise is the inverse use of the same medium: it hides identity and exposes nakedness.
++- The Adam and Eve skins carry a double reading. They can signify rational dominion over animality, but also humanity's renewal by or vulnerability to primitive nature. This keeps clothing from becoming a purely civilizational symbol; it mediates an unstable relation between reason and animal life.
++- The chapter culminates in the fringed/tasseled garment. Clothing begins as miniature space, but the garment's edges become the place where time is included rather than eliminated. The textile has artificial consistency; the margins can allow looseness without total unraveling.
++- The final claim is Edenic: the rightly ordered garment images a harmony between formed space and natural completeness. I hear this as a small but important refinement after Chapter 65: primitive flow is not only disease, flood, or disintegration; when governed at the margin it can complete the garment.
++
++## Attention shifts
++
++- The chapter made "covering nakedness" less moralistic and more communicative. Covering is not merely hiding; in the uniform it allows the head's intention to become publicly legible.
++- Disguise sharpened the identity problem. The same garment medium can clarify a person or falsify a person. The question is not clothing versus nakedness only, but whether outer form is truthful to inner point/head.
++- The spy example strained against local Scripture wording. Pageau cites the brothers as spies who expose the land's nakedness; the local OSB wording in `GEN.42:9-12` says they came to "map out the roads" of the country/land. The local wording still supports penetration/reconnaissance of land structure, but not the explicit nakedness phrase Pageau uses.
++- The Deuteronomy branch introduced a second wording tension. Pageau uses fringes/four corners; local OSB has "tassels" and "corners" in `DEU.22:12`. The edge logic remains, but "four" is not present in the local verse text.
++- The page images mattered. Page 218 visually contrasts a circular disguise with an unknown center against a square uniform with an exclamation point and outward arrows. Page 220 labels the "Meta-Garment" with textile/consistency and fringes/completeness. These diagrams are visual argument, not just decoration.
++
++## Live intuitions
++
++- Intuition: clothing may be Pageau's most compact human-scale bridge between space and time so far. It is built space worn by a living body, and its edges decide whether time is excluded, leaks destructively, or is ritually included.
++- Intuition: the uniform/disguise pair may be a moral-epistemic test of symbolism itself. A symbol can reveal the point by giving it form, or it can exploit form to conceal the point.
++- Intuition: margins are becoming a key place of lawful exception. The garment should not be mixed in its main fabric, but mixing or looseness at the edge may be permitted because the edge is where ordered space can touch flow without losing itself.
++- Intuition: Chapter 66 softens Chapter 65's "disease as time" danger. Primitive/time/natural flow is not only threat; it becomes covenantal when bounded at the garment's limits.
++
++## Scripture curiosities
++
++- Branch trigger from Pageau: explicit use of Adam and Eve's garments, Joseph's spy accusation, and Deuteronomy's garment/tassel law.
++- Local Scripture references read:
++  - `GEN.3:1-23`, especially `GEN.3:7`, `GEN.3:10-11`, and `GEN.3:21`: nakedness is recognized after the opened-eyes event; fig-leaf coverings precede divine clothing with skin.
++  - `GEN.41:42-44`: Joseph's Egyptian office is marked by garments, chain, chariot, public acclamation, and delegated rule. This was a side resonance because Chapter 66 mentions appointed public identities; it also sits immediately before the spy accusation narrative.
++  - `GEN.42:1-15`, especially `GEN.42:9-12`: the spy charge appears locally as mapping roads of the land, not as exposing nakedness.
++  - `DEU.22:1-13`, especially `DEU.22:5`, `DEU.22:9-12`: garment order appears near sexed clothing distinction, forbidden mixtures, and tassels on garment corners.
++  - `ACT.10:11` / `ACT.11:5` and `REV.7:1` were noticed only as search resonances for "four corners"; I did not open a full branch because that would displace Pageau's chapter.
++- What the branch sharpened / why it stopped:
++  - Genesis 3 sharpened clothing as response to opened perception, fear, hiding, exile, and the move from self-made covering to divine clothing.
++  - Genesis 42 sharpened the translation-control issue: Pageau's interpretive phrase may be drawing from a different textual tradition or idiom than the local OSB.
++  - Deuteronomy 22 sharpened the margin logic and showed the garment law embedded among neighbor restoration, sexed clothing, mixtures, and household/sexual purity boundaries.
++  - I stopped before Acts/Revelation because "four corners" could open a large sheet/earth-corners study that is not needed for this first pass.
++- Follow-up if this becomes a deeper study:
++  - Check whether Pageau consistently treats garment edges/corners as Sabbath-like controlled looseness in later chapters.
++  - Track whether local OSB wording around clothing uses "tassels," "fringes," "corners," or "borders" in ways that support or complicate Pageau's margin argument.
++  - Revisit Joseph's clothing and concealed identity as a possible later test case for uniform/disguise: he is clothed with office and also unrecognized by his brothers.
++
++## Diagram / visual evidence notes
++
++- `corpus/pageau/chapters/ch066/pages/page-218.png`: visible central "Clothing" node branches toward "The Disguise" on the left and "The Uniform" on the right. Disguise is circular with an unknown center and text about hiding identity/exposing nakedness. Uniform is square with a marked center and arrows, with text about expressing identity/covering nakedness.
++- `corpus/pageau/chapters/ch066/pages/page-220.png`: visible diagram titled "The Meta-Garment." A square textile is bordered by wavy/fringed edges; labels distinguish textile/consistency from fringes/completeness. Interior arrows radiate from the center.
++- Diagram status: direct local image inspection by Codex; neutral reader transcript remains pending/partial.
++
++## Resistance check
++
++- The largest resistance is philological rather than structural. Pageau's Genesis 42 nakedness wording and Deuteronomy 22 four-corner/fringe wording are stronger for his argument than the local OSB wording. The argument may still hold through land-penetration and garment-edge logic, but the journal should not pretend the local text says exactly what Pageau's quotations say.
++- A second resistance is the jump from garment tassels to Eden. The diagram and Sabbath/margin logic make the claim intelligible, but this first pass needs council help testing whether "Edenic garment" is earned locally or carried by Pageau's broader symbolic language.
++
++## Questions for the user
++
++- Should Chapter 66's garment margins be read as a deliberate correction to Chapter 65's disease/time danger: time can be included lawfully at the edge rather than only quarantined?
++- Do you want the council to preserve the Genesis 42 and Deuteronomy 22 wording tensions as active controls, or treat them as acceptable translation variation unless the pattern depends on the exact words?
++- Is Joseph's own clothing/office/concealed identity a useful local Scripture branch for dialogue, or too much of a side road at this stage?
++
++## Questions for council
++
++- Did other agents see uniform/disguise as a general symbol-truth test, or only as a clothing-specific contrast?
++- How should we relate "covering nakedness" to expression of the head's intention without flattening clothing into role-labeling?
++- Does the Meta-Garment diagram continue the space/time grammar cleanly, or does it add a new margin/exception logic that needs its own tracker later?
++- Does the Eden claim rest mainly on Pageau's accumulated language, or can Chapter 66 itself support it through Adam/Eve skins plus Deuteronomy garment law?
++
++## What to watch in the next chapter
++
++- Whether Chapter 67 continues clothing into liturgy, priesthood, glory, or identity, or returns to Moses/signs.
++- Whether margins, edges, fringes, tassels, borders, or lawful exceptions recur as a stable way for space to host time.
++- Whether Pageau keeps distinguishing truthful symbolic display from deceptive symbolic display.
++- Whether primitive nature appears as a threat, a renewal source, or both.
++- Whether diagrams continue to carry the main argument and require direct page-image inspection before journaling.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+diff --git a/agent_wikis/codex/ch066-first-pass.md b/agent_wikis/codex/ch066-first-pass.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..fba1a995757d40ddc5aeb927f4029f4f1df51f14
+--- /dev/null
++++ b/agent_wikis/codex/ch066-first-pass.md
+@@ -0,0 +1,93 @@
++---
++artifact: loc_agent_chapter_journal
++agent_id: codex
++chapter: 66
++chapter_slug: ch066
++status: provisional_first_pass
++visibility: independent_before_council
++source_policy: no_raw_source_dumps
++created: 2026-06-01
++---
++
++# Chapter 66 First-Pass Journal — Codex
++
++## Encounter posture
++
++- Dense attention to Pageau's chapter progression.
++- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
++- No forced terminology.
++- Live intuitions, not conclusions.
++
++## What the chapter seemed to be doing
++
++- Pageau shifts from the Moses-sign block into clothing, but the move is not a hard reset. Chapter 65's disease/tzaraath crossed body, garment, house, and camp as scales where form can loosen. Chapter 66 now asks what a garment is positively: an artificial rectification of nature that can express the intention of the head.
++- The first movement sets a basic opposition inside clothing itself. Uniform is clothing at its clearest: it covers nakedness by outwardly revealing identity, role, and purpose. Disguise is the inverse use of the same medium: it hides identity and exposes nakedness.
++- The Adam and Eve skins carry a double reading. They can signify rational dominion over animality, but also humanity's renewal by or vulnerability to primitive nature. This keeps clothing from becoming a purely civilizational symbol; it mediates an unstable relation between reason and animal life.
++- The chapter culminates in the fringed/tasseled garment. Clothing begins as miniature space, but the garment's edges become the place where time is included rather than eliminated. The textile has artificial consistency; the margins can allow looseness without total unraveling.
++- The final claim is Edenic: the rightly ordered garment images a harmony between formed space and natural completeness. I hear this as a small but important refinement after Chapter 65: primitive flow is not only disease, flood, or disintegration; when governed at the margin it can complete the garment.
++
++## Attention shifts
++
++- The chapter made "covering nakedness" less moralistic and more communicative. Covering is not merely hiding; in the uniform it allows the head's intention to become publicly legible.
++- Disguise sharpened the identity problem. The same garment medium can clarify a person or falsify a person. The question is not clothing versus nakedness only, but whether outer form is truthful to inner point/head.
++- The spy example strained against local Scripture wording. Pageau cites the brothers as spies who expose the land's nakedness; the local OSB wording in `GEN.42:9-12` says they came to "map out the roads" of the country/land. The local wording still supports penetration/reconnaissance of land structure, but not the explicit nakedness phrase Pageau uses.
++- The Deuteronomy branch introduced a second wording tension. Pageau uses fringes/four corners; local OSB has "tassels" and "corners" in `DEU.22:12`. The edge logic remains, but "four" is not present in the local verse text.
++- The page images mattered. Page 218 visually contrasts a circular disguise with an unknown center against a square uniform with an exclamation point and outward arrows. Page 220 labels the "Meta-Garment" with textile/consistency and fringes/completeness. These diagrams are visual argument, not just decoration.
++
++## Live intuitions
++
++- Intuition: clothing may be Pageau's most compact human-scale bridge between space and time so far. It is built space worn by a living body, and its edges decide whether time is excluded, leaks destructively, or is ritually included.
++- Intuition: the uniform/disguise pair may be a moral-epistemic test of symbolism itself. A symbol can reveal the point by giving it form, or it can exploit form to conceal the point.
++- Intuition: margins are becoming a key place of lawful exception. The garment should not be mixed in its main fabric, but mixing or looseness at the edge may be permitted because the edge is where ordered space can touch flow without losing itself.
++- Intuition: Chapter 66 softens Chapter 65's "disease as time" danger. Primitive/time/natural flow is not only threat; it becomes covenantal when bounded at the garment's limits.
++
++## Scripture curiosities
++
++- Branch trigger from Pageau: explicit use of Adam and Eve's garments, Joseph's spy accusation, and Deuteronomy's garment/tassel law.
++- Local Scripture references read:
++  - `GEN.3:1-23`, especially `GEN.3:7`, `GEN.3:10-11`, and `GEN.3:21`: nakedness is recognized after the opened-eyes event; fig-leaf coverings precede divine clothing with skin.
++  - `GEN.41:42-44`: Joseph's Egyptian office is marked by garments, chain, chariot, public acclamation, and delegated rule. This was a side resonance because Chapter 66 mentions appointed public identities; it also sits immediately before the spy accusation narrative.
++  - `GEN.42:1-15`, especially `GEN.42:9-12`: the spy charge appears locally as mapping roads of the land, not as exposing nakedness.
++  - `DEU.22:1-13`, especially `DEU.22:5`, `DEU.22:9-12`: garment order appears near sexed clothing distinction, forbidden mixtures, and tassels on garment corners.
++  - `ACT.10:11` / `ACT.11:5` and `REV.7:1` were noticed only as search resonances for "four corners"; I did not open a full branch because that would displace Pageau's chapter.
++- What the branch sharpened / why it stopped:
++  - Genesis 3 sharpened clothing as response to opened perception, fear, hiding, exile, and the move from self-made covering to divine clothing.
++  - Genesis 42 sharpened the translation-control issue: Pageau's interpretive phrase may be drawing from a different textual tradition or idiom than the local OSB.
++  - Deuteronomy 22 sharpened the margin logic and showed the garment law embedded among neighbor restoration, sexed clothing, mixtures, and household/sexual purity boundaries.
++  - I stopped before Acts/Revelation because "four corners" could open a large sheet/earth-corners study that is not needed for this first pass.
++- Follow-up if this becomes a deeper study:
++  - Check whether Pageau consistently treats garment edges/corners as Sabbath-like controlled looseness in later chapters.
++  - Track whether local OSB wording around clothing uses "tassels," "fringes," "corners," or "borders" in ways that support or complicate Pageau's margin argument.
++  - Revisit Joseph's clothing and concealed identity as a possible later test case for uniform/disguise: he is clothed with office and also unrecognized by his brothers.
++
++## Diagram / visual evidence notes
++
++- `corpus/pageau/chapters/ch066/pages/page-218.png`: visible central "Clothing" node branches toward "The Disguise" on the left and "The Uniform" on the right. Disguise is circular with an unknown center and text about hiding identity/exposing nakedness. Uniform is square with a marked center and arrows, with text about expressing identity/covering nakedness.
++- `corpus/pageau/chapters/ch066/pages/page-220.png`: visible diagram titled "The Meta-Garment." A square textile is bordered by wavy/fringed edges; labels distinguish textile/consistency from fringes/completeness. Interior arrows radiate from the center.
++- Diagram status: direct local image inspection by Codex; neutral reader transcript remains pending/partial.
++
++## Resistance check
++
++- The largest resistance is philological rather than structural. Pageau's Genesis 42 nakedness wording and Deuteronomy 22 four-corner/fringe wording are stronger for his argument than the local OSB wording. The argument may still hold through land-penetration and garment-edge logic, but the journal should not pretend the local text says exactly what Pageau's quotations say.
++- A second resistance is the jump from garment tassels to Eden. The diagram and Sabbath/margin logic make the claim intelligible, but this first pass needs council help testing whether "Edenic garment" is earned locally or carried by Pageau's broader symbolic language.
++
++## Questions for the user
++
++- Should Chapter 66's garment margins be read as a deliberate correction to Chapter 65's disease/time danger: time can be included lawfully at the edge rather than only quarantined?
++- Do you want the council to preserve the Genesis 42 and Deuteronomy 22 wording tensions as active controls, or treat them as acceptable translation variation unless the pattern depends on the exact words?
++- Is Joseph's own clothing/office/concealed identity a useful local Scripture branch for dialogue, or too much of a side road at this stage?
++
++## Questions for council
++
++- Did other agents see uniform/disguise as a general symbol-truth test, or only as a clothing-specific contrast?
++- How should we relate "covering nakedness" to expression of the head's intention without flattening clothing into role-labeling?
++- Does the Meta-Garment diagram continue the space/time grammar cleanly, or does it add a new margin/exception logic that needs its own tracker later?
++- Does the Eden claim rest mainly on Pageau's accumulated language, or can Chapter 66 itself support it through Adam/Eve skins plus Deuteronomy garment law?
++
++## What to watch in the next chapter
++
++- Whether Chapter 67 continues clothing into liturgy, priesthood, glory, or identity, or returns to Moses/signs.
++- Whether margins, edges, fringes, tassels, borders, or lawful exceptions recur as a stable way for space to host time.
++- Whether Pageau keeps distinguishing truthful symbolic display from deceptive symbolic display.
++- Whether primitive nature appears as a threat, a renewal source, or both.
++- Whether diagrams continue to carry the main argument and require direct page-image inspection before journaling.
+
+codex
+Journal written. I’m doing a narrow verification now: confirm frontmatter/path content, check no forbidden shared capture or wiki concept file was created, and summarize validation evidence.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc 'git status --short -- agent_wikis/codex/ch066-first-pass.md captures/pageau/loose/ch066.json wiki/concepts' in /home/ark/language-of-creation
+ succeeded in 0ms:
+?? agent_wikis/codex/ch066-first-pass.md
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'test ! -e captures/pageau/loose/ch066.json && echo '"'no ch066 loose capture written'" in /home/ark/language-of-creation
+ succeeded in 0ms:
+no ch066 loose capture written
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,260p' agent_wikis/codex/ch066-first-pass.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: loc_agent_chapter_journal
+agent_id: codex
+chapter: 66
+chapter_slug: ch066
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: 2026-06-01
+---
+
+# Chapter 66 First-Pass Journal — Codex
+
+## Encounter posture
+
+- Dense attention to Pageau's chapter progression.
+- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
+- No forced terminology.
+- Live intuitions, not conclusions.
+
+## What the chapter seemed to be doing
+
+- Pageau shifts from the Moses-sign block into clothing, but the move is not a hard reset. Chapter 65's disease/tzaraath crossed body, garment, house, and camp as scales where form can loosen. Chapter 66 now asks what a garment is positively: an artificial rectification of nature that can express the intention of the head.
+- The first movement sets a basic opposition inside clothing itself. Uniform is clothing at its clearest: it covers nakedness by outwardly revealing identity, role, and purpose. Disguise is the inverse use of the same medium: it hides identity and exposes nakedness.
+- The Adam and Eve skins carry a double reading. They can signify rational dominion over animality, but also humanity's renewal by or vulnerability to primitive nature. This keeps clothing from becoming a purely civilizational symbol; it mediates an unstable relation between reason and animal life.
+- The chapter culminates in the fringed/tasseled garment. Clothing begins as miniature space, but the garment's edges become the place where time is included rather than eliminated. The textile has artificial consistency; the margins can allow looseness without total unraveling.
+- The final claim is Edenic: the rightly ordered garment images a harmony between formed space and natural completeness. I hear this as a small but important refinement after Chapter 65: primitive flow is not only disease, flood, or disintegration; when governed at the margin it can complete the garment.
+
+## Attention shifts
+
+- The chapter made "covering nakedness" less moralistic and more communicative. Covering is not merely hiding; in the uniform it allows the head's intention to become publicly legible.
+- Disguise sharpened the identity problem. The same garment medium can clarify a person or falsify a person. The question is not clothing versus nakedness only, but whether outer form is truthful to inner point/head.
+- The spy example strained against local Scripture wording. Pageau cites the brothers as spies who expose the land's nakedness; the local OSB wording in `GEN.42:9-12` says they came to "map out the roads" of the country/land. The local wording still supports penetration/reconnaissance of land structure, but not the explicit nakedness phrase Pageau uses.
+- The Deuteronomy branch introduced a second wording tension. Pageau uses fringes/four corners; local OSB has "tassels" and "corners" in `DEU.22:12`. The edge logic remains, but "four" is not present in the local verse text.
+- The page images mattered. Page 218 visually contrasts a circular disguise with an unknown center against a square uniform with an exclamation point and outward arrows. Page 220 labels the "Meta-Garment" with textile/consistency and fringes/completeness. These diagrams are visual argument, not just decoration.
+
+## Live intuitions
+
+- Intuition: clothing may be Pageau's most compact human-scale bridge between space and time so far. It is built space worn by a living body, and its edges decide whether time is excluded, leaks destructively, or is ritually included.
+- Intuition: the uniform/disguise pair may be a moral-epistemic test of symbolism itself. A symbol can reveal the point by giving it form, or it can exploit form to conceal the point.
+- Intuition: margins are becoming a key place of lawful exception. The garment should not be mixed in its main fabric, but mixing or looseness at the edge may be permitted because the edge is where ordered space can touch flow without losing itself.
+- Intuition: Chapter 66 softens Chapter 65's "disease as time" danger. Primitive/time/natural flow is not only threat; it becomes covenantal when bounded at the garment's limits.
+
+## Scripture curiosities
+
+- Branch trigger from Pageau: explicit use of Adam and Eve's garments, Joseph's spy accusation, and Deuteronomy's garment/tassel law.
+- Local Scripture references read:
+  - `GEN.3:1-23`, especially `GEN.3:7`, `GEN.3:10-11`, and `GEN.3:21`: nakedness is recognized after the opened-eyes event; fig-leaf coverings precede divine clothing with skin.
+  - `GEN.41:42-44`: Joseph's Egyptian office is marked by garments, chain, chariot, public acclamation, and delegated rule. This was a side resonance because Chapter 66 mentions appointed public identities; it also sits immediately before the spy accusation narrative.
+  - `GEN.42:1-15`, especially `GEN.42:9-12`: the spy charge appears locally as mapping roads of the land, not as exposing nakedness.
+  - `DEU.22:1-13`, especially `DEU.22:5`, `DEU.22:9-12`: garment order appears near sexed clothing distinction, forbidden mixtures, and tassels on garment corners.
+  - `ACT.10:11` / `ACT.11:5` and `REV.7:1` were noticed only as search resonances for "four corners"; I did not open a full branch because that would displace Pageau's chapter.
+- What the branch sharpened / why it stopped:
+  - Genesis 3 sharpened clothing as response to opened perception, fear, hiding, exile, and the move from self-made covering to divine clothing.
+  - Genesis 42 sharpened the translation-control issue: Pageau's interpretive phrase may be drawing from a different textual tradition or idiom than the local OSB.
+  - Deuteronomy 22 sharpened the margin logic and showed the garment law embedded among neighbor restoration, sexed clothing, mixtures, and household/sexual purity boundaries.
+  - I stopped before Acts/Revelation because "four corners" could open a large sheet/earth-corners study that is not needed for this first pass.
+- Follow-up if this becomes a deeper study:
+  - Check whether Pageau consistently treats garment edges/corners as Sabbath-like controlled looseness in later chapters.
+  - Track whether local OSB wording around clothing uses "tassels," "fringes," "corners," or "borders" in ways that support or complicate Pageau's margin argument.
+  - Revisit Joseph's clothing and concealed identity as a possible later test case for uniform/disguise: he is clothed with office and also unrecognized by his brothers.
+
+## Diagram / visual evidence notes
+
+- `corpus/pageau/chapters/ch066/pages/page-218.png`: visible central "Clothing" node branches toward "The Disguise" on the left and "The Uniform" on the right. Disguise is circular with an unknown center and text about hiding identity/exposing nakedness. Uniform is square with a marked center and arrows, with text about expressing identity/covering nakedness.
+- `corpus/pageau/chapters/ch066/pages/page-220.png`: visible diagram titled "The Meta-Garment." A square textile is bordered by wavy/fringed edges; labels distinguish textile/consistency from fringes/completeness. Interior arrows radiate from the center.
+- Diagram status: direct local image inspection by Codex; neutral reader transcript remains pending/partial.
+
+## Resistance check
+
+- The largest resistance is philological rather than structural. Pageau's Genesis 42 nakedness wording and Deuteronomy 22 four-corner/fringe wording are stronger for his argument than the local OSB wording. The argument may still hold through land-penetration and garment-edge logic, but the journal should not pretend the local text says exactly what Pageau's quotations say.
+- A second resistance is the jump from garment tassels to Eden. The diagram and Sabbath/margin logic make the claim intelligible, but this first pass needs council help testing whether "Edenic garment" is earned locally or carried by Pageau's broader symbolic language.
+
+## Questions for the user
+
+- Should Chapter 66's garment margins be read as a deliberate correction to Chapter 65's disease/time danger: time can be included lawfully at the edge rather than only quarantined?
+- Do you want the council to preserve the Genesis 42 and Deuteronomy 22 wording tensions as active controls, or treat them as acceptable translation variation unless the pattern depends on the exact words?
+- Is Joseph's own clothing/office/concealed identity a useful local Scripture branch for dialogue, or too much of a side road at this stage?
+
+## Questions for council
+
+- Did other agents see uniform/disguise as a general symbol-truth test, or only as a clothing-specific contrast?
+- How should we relate "covering nakedness" to expression of the head's intention without flattening clothing into role-labeling?
+- Does the Meta-Garment diagram continue the space/time grammar cleanly, or does it add a new margin/exception logic that needs its own tracker later?
+- Does the Eden claim rest mainly on Pageau's accumulated language, or can Chapter 66 itself support it through Adam/Eve skins plus Deuteronomy garment law?
+
+## What to watch in the next chapter
+
+- Whether Chapter 67 continues clothing into liturgy, priesthood, glory, or identity, or returns to Moses/signs.
+- Whether margins, edges, fringes, tassels, borders, or lawful exceptions recur as a stable way for space to host time.
+- Whether Pageau keeps distinguishing truthful symbolic display from deceptive symbolic display.
+- Whether primitive nature appears as a threat, a renewal source, or both.
+- Whether diagrams continue to carry the main argument and require direct page-image inspection before journaling.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+diff --git a/agent_wikis/codex/ch066-first-pass.md b/agent_wikis/codex/ch066-first-pass.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..fba1a995757d40ddc5aeb927f4029f4f1df51f14
+--- /dev/null
++++ b/agent_wikis/codex/ch066-first-pass.md
+@@ -0,0 +1,93 @@
++---
++artifact: loc_agent_chapter_journal
++agent_id: codex
++chapter: 66
++chapter_slug: ch066
++status: provisional_first_pass
++visibility: independent_before_council
++source_policy: no_raw_source_dumps
++created: 2026-06-01
++---
++
++# Chapter 66 First-Pass Journal — Codex
++
++## Encounter posture
++
++- Dense attention to Pageau's chapter progression.
++- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
++- No forced terminology.
++- Live intuitions, not conclusions.
++
++## What the chapter seemed to be doing
++
++- Pageau shifts from the Moses-sign block into clothing, but the move is not a hard reset. Chapter 65's disease/tzaraath crossed body, garment, house, and camp as scales where form can loosen. Chapter 66 now asks what a garment is positively: an artificial rectification of nature that can express the intention of the head.
++- The first movement sets a basic opposition inside clothing itself. Uniform is clothing at its clearest: it covers nakedness by outwardly revealing identity, role, and purpose. Disguise is the inverse use of the same medium: it hides identity and exposes nakedness.
++- The Adam and Eve skins carry a double reading. They can signify rational dominion over animality, but also humanity's renewal by or vulnerability to primitive nature. This keeps clothing from becoming a purely civilizational symbol; it mediates an unstable relation between reason and animal life.
++- The chapter culminates in the fringed/tasseled garment. Clothing begins as miniature space, but the garment's edges become the place where time is included rather than eliminated. The textile has artificial consistency; the margins can allow looseness without total unraveling.
++- The final claim is Edenic: the rightly ordered garment images a harmony between formed space and natural completeness. I hear this as a small but important refinement after Chapter 65: primitive flow is not only disease, flood, or disintegration; when governed at the margin it can complete the garment.
++
++## Attention shifts
++
++- The chapter made "covering nakedness" less moralistic and more communicative. Covering is not merely hiding; in the uniform it allows the head's intention to become publicly legible.
++- Disguise sharpened the identity problem. The same garment medium can clarify a person or falsify a person. The question is not clothing versus nakedness only, but whether outer form is truthful to inner point/head.
++- The spy example strained against local Scripture wording. Pageau cites the brothers as spies who expose the land's nakedness; the local OSB wording in `GEN.42:9-12` says they came to "map out the roads" of the country/land. The local wording still supports penetration/reconnaissance of land structure, but not the explicit nakedness phrase Pageau uses.
++- The Deuteronomy branch introduced a second wording tension. Pageau uses fringes/four corners; local OSB has "tassels" and "corners" in `DEU.22:12`. The edge logic remains, but "four" is not present in the local verse text.
++- The page images mattered. Page 218 visually contrasts a circular disguise with an unknown center against a square uniform with an exclamation point and outward arrows. Page 220 labels the "Meta-Garment" with textile/consistency and fringes/completeness. These diagrams are visual argument, not just decoration.
++
++## Live intuitions
++
++- Intuition: clothing may be Pageau's most compact human-scale bridge between space and time so far. It is built space worn by a living body, and its edges decide whether time is excluded, leaks destructively, or is ritually included.
++- Intuition: the uniform/disguise pair may be a moral-epistemic test of symbolism itself. A symbol can reveal the point by giving it form, or it can exploit form to conceal the point.
++- Intuition: margins are becoming a key place of lawful exception. The garment should not be mixed in its main fabric, but mixing or looseness at the edge may be permitted because the edge is where ordered space can touch flow without losing itself.
++- Intuition: Chapter 66 softens Chapter 65's "disease as time" danger. Primitive/time/natural flow is not only threat; it becomes covenantal when bounded at the garment's limits.
++
++## Scripture curiosities
++
++- Branch trigger from Pageau: explicit use of Adam and Eve's garments, Joseph's spy accusation, and Deuteronomy's garment/tassel law.
++- Local Scripture references read:
++  - `GEN.3:1-23`, especially `GEN.3:7`, `GEN.3:10-11`, and `GEN.3:21`: nakedness is recognized after the opened-eyes event; fig-leaf coverings precede divine clothing with skin.
++  - `GEN.41:42-44`: Joseph's Egyptian office is marked by garments, chain, chariot, public acclamation, and delegated rule. This was a side resonance because Chapter 66 mentions appointed public identities; it also sits immediately before the spy accusation narrative.
++  - `GEN.42:1-15`, especially `GEN.42:9-12`: the spy charge appears locally as mapping roads of the land, not as exposing nakedness.
++  - `DEU.22:1-13`, especially `DEU.22:5`, `DEU.22:9-12`: garment order appears near sexed clothing distinction, forbidden mixtures, and tassels on garment corners.
++  - `ACT.10:11` / `ACT.11:5` and `REV.7:1` were noticed only as search resonances for "four corners"; I did not open a full branch because that would displace Pageau's chapter.
++- What the branch sharpened / why it stopped:
++  - Genesis 3 sharpened clothing as response to opened perception, fear, hiding, exile, and the move from self-made covering to divine clothing.
++  - Genesis 42 sharpened the translation-control issue: Pageau's interpretive phrase may be drawing from a different textual tradition or idiom than the local OSB.
++  - Deuteronomy 22 sharpened the margin logic and showed the garment law embedded among neighbor restoration, sexed clothing, mixtures, and household/sexual purity boundaries.
++  - I stopped before Acts/Revelation because "four corners" could open a large sheet/earth-corners study that is not needed for this first pass.
++- Follow-up if this becomes a deeper study:
++  - Check whether Pageau consistently treats garment edges/corners as Sabbath-like controlled looseness in later chapters.
++  - Track whether local OSB wording around clothing uses "tassels," "fringes," "corners," or "borders" in ways that support or complicate Pageau's margin argument.
++  - Revisit Joseph's clothing and concealed identity as a possible later test case for uniform/disguise: he is clothed with office and also unrecognized by his brothers.
++
++## Diagram / visual evidence notes
++
++- `corpus/pageau/chapters/ch066/pages/page-218.png`: visible central "Clothing" node branches toward "The Disguise" on the left and "The Uniform" on the right. Disguise is circular with an unknown center and text about hiding identity/exposing nakedness. Uniform is square with a marked center and arrows, with text about expressing identity/covering nakedness.
++- `corpus/pageau/chapters/ch066/pages/page-220.png`: visible diagram titled "The Meta-Garment." A square textile is bordered by wavy/fringed edges; labels distinguish textile/consistency from fringes/completeness. Interior arrows radiate from the center.
++- Diagram status: direct local image inspection by Codex; neutral reader transcript remains pending/partial.
++
++## Resistance check
++
++- The largest resistance is philological rather than structural. Pageau's Genesis 42 nakedness wording and Deuteronomy 22 four-corner/fringe wording are stronger for his argument than the local OSB wording. The argument may still hold through land-penetration and garment-edge logic, but the journal should not pretend the local text says exactly what Pageau's quotations say.
++- A second resistance is the jump from garment tassels to Eden. The diagram and Sabbath/margin logic make the claim intelligible, but this first pass needs council help testing whether "Edenic garment" is earned locally or carried by Pageau's broader symbolic language.
++
++## Questions for the user
++
++- Should Chapter 66's garment margins be read as a deliberate correction to Chapter 65's disease/time danger: time can be included lawfully at the edge rather than only quarantined?
++- Do you want the council to preserve the Genesis 42 and Deuteronomy 22 wording tensions as active controls, or treat them as acceptable translation variation unless the pattern depends on the exact words?
++- Is Joseph's own clothing/office/concealed identity a useful local Scripture branch for dialogue, or too much of a side road at this stage?
++
++## Questions for council
++
++- Did other agents see uniform/disguise as a general symbol-truth test, or only as a clothing-specific contrast?
++- How should we relate "covering nakedness" to expression of the head's intention without flattening clothing into role-labeling?
++- Does the Meta-Garment diagram continue the space/time grammar cleanly, or does it add a new margin/exception logic that needs its own tracker later?
++- Does the Eden claim rest mainly on Pageau's accumulated language, or can Chapter 66 itself support it through Adam/Eve skins plus Deuteronomy garment law?
++
++## What to watch in the next chapter
++
++- Whether Chapter 67 continues clothing into liturgy, priesthood, glory, or identity, or returns to Moses/signs.
++- Whether margins, edges, fringes, tassels, borders, or lawful exceptions recur as a stable way for space to host time.
++- Whether Pageau keeps distinguishing truthful symbolic display from deceptive symbolic display.
++- Whether primitive nature appears as a threat, a renewal source, or both.
++- Whether diagrams continue to carry the main argument and require direct page-image inspection before journaling.
+
+codex
+Wrote [agent_wikis/codex/ch066-first-pass.md](/home/ark/language-of-creation/agent_wikis/codex/ch066-first-pass.md).
+
+Validation:
+- Ran `python3 tools/validate_phase1.py`: passed, zero errors.
+- Read required orientation and Chapter 66 manifest/reader.
+- Inspected page images for pending diagrams.
+- Did not read or list peer same-chapter journals before writing.
+- Did not write `captures/pageau/loose/ch066.json`.
+- Did not create `wiki/concepts/` pages.
+
+Highest-value live intuition: Chapter 66 may turn “time/primitive flow” from Chapter 65’s disease danger into something covenantally included at the garment’s edge: not erased, not allowed to unravel the textile, but bounded as completion.
+
+Main dialogue questions are in the journal: garment margins as correction to disease/time, Genesis 42 and Deuteronomy 22 wording tensions, and whether Joseph’s clothing/concealed identity is worth a later branch.
+
+Next-chapter watch: whether Chapter 67 continues clothing into priesthood/glory/identity, and whether margins, lawful exceptions, and truthful versus deceptive symbolic display recur.
+diff --git a/agent_wikis/codex/ch066-first-pass.md b/agent_wikis/codex/ch066-first-pass.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..fba1a995757d40ddc5aeb927f4029f4f1df51f14
+--- /dev/null
++++ b/agent_wikis/codex/ch066-first-pass.md
+@@ -0,0 +1,93 @@
++---
++artifact: loc_agent_chapter_journal
++agent_id: codex
++chapter: 66
++chapter_slug: ch066
++status: provisional_first_pass
++visibility: independent_before_council
++source_policy: no_raw_source_dumps
++created: 2026-06-01
++---
++
++# Chapter 66 First-Pass Journal — Codex
++
++## Encounter posture
++
++- Dense attention to Pageau's chapter progression.
++- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
++- No forced terminology.
++- Live intuitions, not conclusions.
++
++## What the chapter seemed to be doing
++
++- Pageau shifts from the Moses-sign block into clothing, but the move is not a hard reset. Chapter 65's disease/tzaraath crossed body, garment, house, and camp as scales where form can loosen. Chapter 66 now asks what a garment is positively: an artificial rectification of nature that can express the intention of the head.
++- The first movement sets a basic opposition inside clothing itself. Uniform is clothing at its clearest: it covers nakedness by outwardly revealing identity, role, and purpose. Disguise is the inverse use of the same medium: it hides identity and exposes nakedness.
++- The Adam and Eve skins carry a double reading. They can signify rational dominion over animality, but also humanity's renewal by or vulnerability to primitive nature. This keeps clothing from becoming a purely civilizational symbol; it mediates an unstable relation between reason and animal life.
++- The chapter culminates in the fringed/tasseled garment. Clothing begins as miniature space, but the garment's edges become the place where time is included rather than eliminated. The textile has artificial consistency; the margins can allow looseness without total unraveling.
++- The final claim is Edenic: the rightly ordered garment images a harmony between formed space and natural completeness. I hear this as a small but important refinement after Chapter 65: primitive flow is not only disease, flood, or disintegration; when governed at the margin it can complete the garment.
++
++## Attention shifts
++
++- The chapter made "covering nakedness" less moralistic and more communicative. Covering is not merely hiding; in the uniform it allows the head's intention to become publicly legible.
++- Disguise sharpened the identity problem. The same garment medium can clarify a person or falsify a person. The question is not clothing versus nakedness only, but whether outer form is truthful to inner point/head.
++- The spy example strained against local Scripture wording. Pageau cites the brothers as spies who expose the land's nakedness; the local OSB wording in `GEN.42:9-12` says they came to "map out the roads" of the country/land. The local wording still supports penetration/reconnaissance of land structure, but not the explicit nakedness phrase Pageau uses.
++- The Deuteronomy branch introduced a second wording tension. Pageau uses fringes/four corners; local OSB has "tassels" and "corners" in `DEU.22:12`. The edge logic remains, but "four" is not present in the local verse text.
++- The page images mattered. Page 218 visually contrasts a circular disguise with an unknown center against a square uniform with an exclamation point and outward arrows. Page 220 labels the "Meta-Garment" with textile/consistency and fringes/completeness. These diagrams are visual argument, not just decoration.
++
++## Live intuitions
++
++- Intuition: clothing may be Pageau's most compact human-scale bridge between space and time so far. It is built space worn by a living body, and its edges decide whether time is excluded, leaks destructively, or is ritually included.
++- Intuition: the uniform/disguise pair may be a moral-epistemic test of symbolism itself. A symbol can reveal the point by giving it form, or it can exploit form to conceal the point.
++- Intuition: margins are becoming a key place of lawful exception. The garment should not be mixed in its main fabric, but mixing or looseness at the edge may be permitted because the edge is where ordered space can touch flow without losing itself.
++- Intuition: Chapter 66 softens Chapter 65's "disease as time" danger. Primitive/time/natural flow is not only threat; it becomes covenantal when bounded at the garment's limits.
++
++## Scripture curiosities
++
++- Branch trigger from Pageau: explicit use of Adam and Eve's garments, Joseph's spy accusation, and Deuteronomy's garment/tassel law.
++- Local Scripture references read:
++  - `GEN.3:1-23`, especially `GEN.3:7`, `GEN.3:10-11`, and `GEN.3:21`: nakedness is recognized after the opened-eyes event; fig-leaf coverings precede divine clothing with skin.
++  - `GEN.41:42-44`: Joseph's Egyptian office is marked by garments, chain, chariot, public acclamation, and delegated rule. This was a side resonance because Chapter 66 mentions appointed public identities; it also sits immediately before the spy accusation narrative.
++  - `GEN.42:1-15`, especially `GEN.42:9-12`: the spy charge appears locally as mapping roads of the land, not as exposing nakedness.
++  - `DEU.22:1-13`, especially `DEU.22:5`, `DEU.22:9-12`: garment order appears near sexed clothing distinction, forbidden mixtures, and tassels on garment corners.
++  - `ACT.10:11` / `ACT.11:5` and `REV.7:1` were noticed only as search resonances for "four corners"; I did not open a full branch because that would displace Pageau's chapter.
++- What the branch sharpened / why it stopped:
++  - Genesis 3 sharpened clothing as response to opened perception, fear, hiding, exile, and the move from self-made covering to divine clothing.
++  - Genesis 42 sharpened the translation-control issue: Pageau's interpretive phrase may be drawing from a different textual tradition or idiom than the local OSB.
++  - Deuteronomy 22 sharpened the margin logic and showed the garment law embedded among neighbor restoration, sexed clothing, mixtures, and household/sexual purity boundaries.
++  - I stopped before Acts/Revelation because "four corners" could open a large sheet/earth-corners study that is not needed for this first pass.
++- Follow-up if this becomes a deeper study:
++  - Check whether Pageau consistently treats garment edges/corners as Sabbath-like controlled looseness in later chapters.
++  - Track whether local OSB wording around clothing uses "tassels," "fringes," "corners," or "borders" in ways that support or complicate Pageau's margin argument.
++  - Revisit Joseph's clothing and concealed identity as a possible later test case for uniform/disguise: he is clothed with office and also unrecognized by his brothers.
++
++## Diagram / visual evidence notes
++
++- `corpus/pageau/chapters/ch066/pages/page-218.png`: visible central "Clothing" node branches toward "The Disguise" on the left and "The Uniform" on the right. Disguise is circular with an unknown center and text about hiding identity/exposing nakedness. Uniform is square with a marked center and arrows, with text about expressing identity/covering nakedness.
++- `corpus/pageau/chapters/ch066/pages/page-220.png`: visible diagram titled "The Meta-Garment." A square textile is bordered by wavy/fringed edges; labels distinguish textile/consistency from fringes/completeness. Interior arrows radiate from the center.
++- Diagram status: direct local image inspection by Codex; neutral reader transcript remains pending/partial.
++
++## Resistance check
++
++- The largest resistance is philological rather than structural. Pageau's Genesis 42 nakedness wording and Deuteronomy 22 four-corner/fringe wording are stronger for his argument than the local OSB wording. The argument may still hold through land-penetration and garment-edge logic, but the journal should not pretend the local text says exactly what Pageau's quotations say.
++- A second resistance is the jump from garment tassels to Eden. The diagram and Sabbath/margin logic make the claim intelligible, but this first pass needs council help testing whether "Edenic garment" is earned locally or carried by Pageau's broader symbolic language.
++
++## Questions for the user
++
++- Should Chapter 66's garment margins be read as a deliberate correction to Chapter 65's disease/time danger: time can be included lawfully at the edge rather than only quarantined?
++- Do you want the council to preserve the Genesis 42 and Deuteronomy 22 wording tensions as active controls, or treat them as acceptable translation variation unless the pattern depends on the exact words?
++- Is Joseph's own clothing/office/concealed identity a useful local Scripture branch for dialogue, or too much of a side road at this stage?
++
++## Questions for council
++
++- Did other agents see uniform/disguise as a general symbol-truth test, or only as a clothing-specific contrast?
++- How should we relate "covering nakedness" to expression of the head's intention without flattening clothing into role-labeling?
++- Does the Meta-Garment diagram continue the space/time grammar cleanly, or does it add a new margin/exception logic that needs its own tracker later?
++- Does the Eden claim rest mainly on Pageau's accumulated language, or can Chapter 66 itself support it through Adam/Eve skins plus Deuteronomy garment law?
++
++## What to watch in the next chapter
++
++- Whether Chapter 67 continues clothing into liturgy, priesthood, glory, or identity, or returns to Moses/signs.
++- Whether margins, edges, fringes, tassels, borders, or lawful exceptions recur as a stable way for space to host time.
++- Whether Pageau keeps distinguishing truthful symbolic display from deceptive symbolic display.
++- Whether primitive nature appears as a threat, a renewal source, or both.
++- Whether diagrams continue to carry the main argument and require direct page-image inspection before journaling.
+
+hook: Stop
+hook: Stop Completed
+tokens used
+106,032
+Wrote [agent_wikis/codex/ch066-first-pass.md](/home/ark/language-of-creation/agent_wikis/codex/ch066-first-pass.md).
+
+Validation:
+- Ran `python3 tools/validate_phase1.py`: passed, zero errors.
+- Read required orientation and Chapter 66 manifest/reader.
+- Inspected page images for pending diagrams.
+- Did not read or list peer same-chapter journals before writing.
+- Did not write `captures/pageau/loose/ch066.json`.
+- Did not create `wiki/concepts/` pages.
+
+Highest-value live intuition: Chapter 66 may turn “time/primitive flow” from Chapter 65’s disease danger into something covenantally included at the garment’s edge: not erased, not allowed to unravel the textile, but bounded as completion.
+
+Main dialogue questions are in the journal: garment margins as correction to disease/time, Genesis 42 and Deuteronomy 22 wording tensions, and whether Joseph’s clothing/concealed identity is worth a later branch.
+
+Next-chapter watch: whether Chapter 67 continues clothing into priesthood/glory/identity, and whether margins, lawful exceptions, and truthful versus deceptive symbolic display recur.

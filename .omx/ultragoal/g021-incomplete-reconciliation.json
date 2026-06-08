@@ -1,0 +1,22 @@
+{
+  "artifact": "ultragoal_incomplete_reconciliation",
+  "goal_id": "G021-chapter-73-council-study-loop",
+  "codex_goal_json": ".omx/ultragoal/codex-goal-g021-incomplete.json",
+  "status": "not_checkpointed_complete",
+  "reason": "G021 Chapter 73 missing required Claude first-pass journal and validated council synthesis; hook requested completion reconciliation, but completion evidence is false.",
+  "evidence": {
+    "partial_commit": "854cb99",
+    "existing": [
+      "agent_wikis/codex/ch073-first-pass.md",
+      "agent_wikis/grok/ch073-first-pass.md"
+    ],
+    "missing": [
+      "agent_wikis/claude/ch073-first-pass.md"
+    ],
+    "status": {
+      "completed_through": 72,
+      "next_chapter": 73
+    },
+    "blocker": "Claude CLI session limit resets 9pm America/Detroit"
+  }
+}

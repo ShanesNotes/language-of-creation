@@ -1,0 +1,42 @@
+[2m2026-05-29T01:34:52.941377Z[0m [31mERROR[0m Skipping MCP tool: qualified name contains '__' more than once (server, tool, or their boundary collides with the reserved delimiter) [3mserver[0m[2m=[0mmcp-search [3mtool[0m[2m=[0m__IMPORTANT [3mqualified[0m[2m=[0mmcp-search____IMPORTANT
+**LOC chapter study session complete for Pageau Chapter 47 as `agent_id=grok`.**
+
+All required shared orientation + grok-specific harness reads were completed in order (AGENTS.md, CONTEXT.md, docs/pageau-study-protocol.provisional.yaml, the four .codex/skills/loc-* SKILL.md files, wiki/SCHEMA.md + index.md + recent log.md tail, agent_wikis/grok/README.md + parent README, omx_wiki/agent-wiki-isolation.md + study-workflow-index.md, docs/agent-prompts/grok-loc-journal-instructions.md, .grok/skills/* overrides, and the agent journal template + council-session-packet) **before** any chapter source encounter.
+
+**Source encounter**: 
+- `corpus/pageau/chapters/ch047/manifest.json` (title: "Example: Mount Gerizim and Mount Ebal"; 5 pages, p147-151; reader.md primary).
+- `corpus/pageau/chapters/ch047/reader.md` (full; neutral reader with pending visual transcripts, no diagrams, textual table on p149, explicit Deut 27-30 + Lev 26 footnote citations, cross-ref to ch38 wheel-hub/"secret things").
+
+One targeted Scripture curiosity branch (per protocol: fired by Pageau's concrete use of the ritual + consequence lists + "stranger" language + land-rest footnote; expanded only while sharpening the live time/space axes + identity question; used actual local OSB text via `sources/scripture/osb_markdown/OT/05_DEU.md` and `03_LEV.md` at precise line ranges for Deut 27:1-26, 28:1-68 key verses, 29:28, 30:19; Lev 26:27-45; recorded exact references + branch reason + return trigger; stopped before becoming separate covenant study).
+
+**Independence rule strictly observed**: No listing, reading, or ingestion of `agent_wikis/codex/ch047-first-pass.md`, `agent_wikis/claude/ch047-first-pass.md`, or any peer same-chapter journal occurred at any point before or during writing. (Only own grok/ dir README was read, as required by harness.) No `captures/pageau/loose/ch047.json` written. No `wiki/concepts/` pages created. Phase 1 validation (`python3 tools/validate_phase1.py`) passed immediately prior (85 packages, 0 errors, scripture present).
+
+**Journal written** (using exact template + grok harness minimal format + post-Section II rigor + council packet shape + non-substitutive contract):
+
+`agent_wikis/grok/ch047-first-pass.md` (102 lines; frontmatter exact; all sections populated from direct encounter; rigor notes included for resistance/philology/diagram/next-test; full session-close attestation block).
+
+**Highest-value live intuition (marked in journal)**: The "stranger/other" as the experiential flipside of revealed identity collapse (God's name/law as national spiritual identity/breath), plus the ritual geography literalizing time/space axes at the land's center with extreme self-swallowing images (cannibalism details, "no one will buy you") as precise markers of time's dominion when space/productivity fails. (Additional live intuitions on center-pillar literalization, land-Sabbath inversion, and Ebal-as-law-surface negation strategy also recorded as provisional.)
+
+**Questions for user dialogue** (excerpted; full in journal):
+- Ritual detail tension (stones/altar explicitly on Ebal per Deut 27:4 vs clean Gerizim=blessing/Ebal=curse pillar assignment)?
+- How much of the "law of space" (stability/productivity) vs "law of time" (instability/vanity) mapping is carried by the covenant text's own language vs Pageau reconstruction? What counts as confirmation/resistance later?
+- "Center of the land of Canaan" — link to dentrocentric/mediator/microcosm threads or local to this covenant moment?
+
+**Questions/prompts for council** (excerpted; full in journal):
+- Strength/strain of mapping the specific "cursed is he who..." taboos (landmark, incest, bestiality, pervert justice for alien/widow, etc.) onto "natural law of time" whose negation yields "law of space"? Did the "amen" stipulations feel like they carried the cosmology explicitly or require overlay?
+- "Stranger/other" as flipside of revealed identity — sharper/specific articulation of humanity-as-mediator or knowledge-as-heaven-earth-union than prior chapters?
+- "Lord rejoices to destroy" (Deut 28:63) as consistency key across blessing/curse, or land-Sabbath inversion (Lev 26) carrying restoration implications?
+- Blind spots on ch38 wheel-hub return via "secret things"?
+
+**What to watch in the next chapter** (full list in journal): Recurrence/qualification of Gerizim/Ebal dual-pillar or center-of-land geography as template (vs one-off); development of "name/identity" vs "stranger/unknown" thread in worship/kingship/exile contexts; return to mountains/pillars/ritual writing as stabilizers against time's cycle; reappearance/inversion of "land rests while people have no rest" and self-swallowing images in restoration/new-covenant material; tension in Ebal (time mountain) use for law-writing vs later valence on peripheral/"cursed" sites. (Also cross-watch against Part III/IV concepts like spatial syntax and ladder/pillar axis for "center-pillar" fit.)
+
+**Attestations** (verbatim from journal close):
+- Journal path written: `agent_wikis/grok/ch047-first-pass.md`.
+- No peer same-chapter journals read before writing; independence rule observed per all required contracts/harnesses.
+- No loose capture or wiki/concepts/ written during first-pass.
+- Non-substitutive: no long quotations, no source dumps, no fixed symbolic vocabulary from first impressions. All claims reversible/provisional with explicit provenance.
+- Ready for user dialogue and (after all agents report + user scribe designation) council synthesis via `.codex/skills/loc-council-synthesis`.
+
+The file is committed-ready, agent-native, and fully isolated. Highest-value observations and questions surfaced for dialogue. (Full content in the journal; this report distills per "distillation of output to reduce noise" directive.) 
+
+Ready when you are for next steps (user questions, council launch for ch047, or ch048).

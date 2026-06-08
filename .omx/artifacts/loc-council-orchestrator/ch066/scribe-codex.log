@@ -1,0 +1,1443 @@
+Reading additional input from stdin...
+OpenAI Codex v0.136.0
+--------
+workdir: /home/ark/language-of-creation
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: medium
+reasoning summaries: none
+session id: 019e8542-0443-7a33-9505-b25da4a48315
+--------
+user
+In `/home/ark/language-of-creation`, act as the user-designated council scribe for Pageau Chapter 66.
+
+First verify all independent journals are present and valid:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 66 --agents codex,claude,grok --check-only --json
+```
+
+Source first-pass journals:
+
+- `agent_wikis/codex/ch066-first-pass.md`
+- `agent_wikis/claude/ch066-first-pass.md`
+- `agent_wikis/grok/ch066-first-pass.md`
+
+Write the final council synthesis at:
+
+- `wiki/sources/council-synthesis-ch066.md`
+
+Use the project-local `loc-council-synthesis` workflow and preserve Phase 1 clean-room boundaries. Do not leave `[Scribe:` or `[User-designated scribe:` scaffold placeholders in the final page. Do not write `captures/pageau/loose/ch066.json` unless separately acting as the council scribe for the optional capture step.
+
+Validate the final page before reporting completion:
+
+```bash
+python3 - <<'PY'
+from pathlib import Path
+from loc_core.capture import validate_council_synthesis_file
+print(validate_council_synthesis_file(Path('wiki/sources/council-synthesis-ch066.md'), Path.cwd()))
+PY
+```
+
+End by reporting the synthesis path and whether validation passed.
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+codex
+Target: produce the Chapter 66 council synthesis, with valid source journals and clean-room boundaries. I will run the required check, load the synthesis workflow, write only the council page, then validate it.
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,220p' /home/ark/language-of-creation/.codex/skills/loc-council-synthesis/SKILL.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+name: loc-council-synthesis
+description: Collect independent LOC Pageau chapter journals and create or review a council synthesis; use for "council synthesis", "synthesize chapter N", "compare agent journals", "after Codex Claude Grok", "create council page", "reduce copy paste", or "chapter N council".
+---
+
+# LOC Council Synthesis
+
+Use this skill after independent first-pass agent journals exist for a Pageau chapter. It turns file-based agent journals into a shared Karpathy-style study wiki source page without manual copy/paste between terminal agents.
+
+## Core decision
+
+Council synthesis is a **scribe workflow**:
+
+- Agents write independent first-pass journals under `agent_wikis/{agent_id}/chNNN-first-pass.md`.
+- First-pass journals are preserved; never overwrite or delete them after synthesis.
+- One user-designated scribe agent reads all available first-pass journals and writes the shared synthesis page.
+- The synthesis source page lives in `wiki/sources/council-synthesis-chNNN.md`.
+- The synthesis page links back to each source journal.
+- The same scribe owns the single `captures/pageau/loose/chNNN.json` file after synthesis if structured capture is useful.
+
+## When to run
+
+Run only after the user designates the current agent as scribe for that chapter and the current agent has permission to read peer journals. Normal trigger: Codex, Claude, and Grok have each written their first-pass `chNNN-first-pass.md` files, or the user explicitly accepts a partial synthesis.
+
+## Commands
+
+Check readiness without writing:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --check-only
+```
+
+Create or update the shared synthesis draft:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --write
+```
+
+Allow partial synthesis when one agent has not finished:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --agents codex,claude,grok --allow-missing --write
+```
+
+## Scribe workflow
+
+1. Confirm user designation for this chapter. If not designated, run check-only/readiness but do not finalize the shared synthesis page.
+2. Run the check command.
+3. If all required journals exist, run `--write`.
+4. Open `wiki/sources/council-synthesis-chNNN.md`.
+5. Replace scaffold bullets with actual synthesis after reading the journals:
+   - convergences;
+   - productive disagreements;
+   - blind spots;
+   - live intuitions worth preserving;
+   - questions for user dialogue;
+   - what to watch in the next chapter.
+6. Update recurring threads:
+   - record first sightings in **Candidate recurring threads**;
+   - create or update `wiki/concepts/<thread>.md` when tracking the connection would help future reading, even on first appearance if the thread is live and evidence-linked;
+   - concept pages start as `maturity: emerging` and stay provisional;
+   - stable/promoted require repeated evidence and user/council agreement.
+7. Run `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`.
+
+## Boundaries
+
+- Do not read peer same-chapter journals before the current agent first-pass journal exists and the user has designated/authorized synthesis.
+- Do not include long source quotations or source-text dumps.
+- Do not collapse disagreement into premature consensus.
+- Do not promote one agent's reading into fixed symbolic language; explicitly check that the scribe is not privileging its own first-pass journal.
+- Do not store council synthesis in `captures/` or `agent_wikis/`; shared study synthesis belongs in `wiki/sources/`.
+- Do not let independent agents write the single loose capture file; avoid last-writer-wins by keeping it scribe-owned.
+
+## Output
+
+Report:
+
+- journals found/missing;
+- synthesis path;
+- whether synthesis is full or partial;
+- wiki lint status;
+- one next dialogue prompt for the user.
+
+Read `references/council-synthesis-template.md` for the intended page shape.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+codex
+Using `loc-council-synthesis`: user designated this agent as scribe, so synthesis can be finalized after readiness passes. Next I am checking source journal presence and loading the page template.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,220p' .codex/skills/loc-council-synthesis/references/council-synthesis-template.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+# Council Synthesis Source Page Shape
+
+Path:
+
+```text
+wiki/sources/council-synthesis-chNNN.md
+```
+
+Frontmatter:
+
+```yaml
+---
+type: source
+created: YYYY-MM-DD
+updated: YYYY-MM-DD
+sources: []
+tags: [loc, pageau, council, chapter-N]
+confidence: medium
+---
+```
+
+Body sections:
+
+```markdown
+# Council Synthesis — Chapter N
+
+**Kind:** council-synthesis
+**Chapter:** N
+**Chapter slug:** `chNNN`
+
+Status: provisional_council_synthesis
+
+## Source journals
+
+- Codex: `agent_wikis/codex/chNNN-first-pass.md`
+- Claude: `agent_wikis/claude/chNNN-first-pass.md`
+- Grok: `agent_wikis/grok/chNNN-first-pass.md`
+
+## Key movement
+
+## Agent perspectives
+
+## Convergences
+
+## Productive disagreements
+
+## Blind spots and asymmetries
+
+## Live intuitions worth preserving
+
+## Candidate recurring threads
+
+## Scripture curiosities to revisit
+
+Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+
+## Questions for user dialogue
+
+## What to watch in Chapter N+1
+
+## Artifact consequences
+
+- Scribe-owned loose capture updates needed:
+- Study wiki concept/question updates needed:
+- Do not crystallize yet:
+```
+
+Keep synthesis non-substitutive. It should compare encounters, not reproduce source text, flatten the agents into one voice, or privilege the scribe's own first-pass journal. Candidate recurring threads are breadcrumbs for `wiki/concepts/`, not final vocabulary.
+
+Concept pages may be created or updated whenever tracking a live, evidence-linked connection would help future reading, even on first appearance. Keep them explicitly provisional with `maturity: emerging` until repeated evidence plus user/council agreement warrants stabilization.
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 66 --agents codex,claude,grok --check-only --json' in /home/ark/language-of-creation
+ succeeded in 0ms:
+{
+  "artifact": "loc_council_synthesis_check",
+  "chapter": 66,
+  "chapter_slug": "ch066",
+  "agents": [
+    "codex",
+    "claude",
+    "grok"
+  ],
+  "status": "passed",
+  "missing": [],
+  "invalid": [],
+  "output": "wiki/sources/council-synthesis-ch066.md",
+  "allow_missing": false
+}
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+Readiness passed: all three journals are present and valid, with no missing or invalid entries. I am generating the scaffold, then I will replace it with an actual comparative synthesis from the three first-pass journals.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,260p' agent_wikis/codex/ch066-first-pass.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: loc_agent_chapter_journal
+agent_id: codex
+chapter: 66
+chapter_slug: ch066
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: 2026-06-01
+---
+
+# Chapter 66 First-Pass Journal — Codex
+
+## Encounter posture
+
+- Dense attention to Pageau's chapter progression.
+- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
+- No forced terminology.
+- Live intuitions, not conclusions.
+
+## What the chapter seemed to be doing
+
+- Pageau shifts from the Moses-sign block into clothing, but the move is not a hard reset. Chapter 65's disease/tzaraath crossed body, garment, house, and camp as scales where form can loosen. Chapter 66 now asks what a garment is positively: an artificial rectification of nature that can express the intention of the head.
+- The first movement sets a basic opposition inside clothing itself. Uniform is clothing at its clearest: it covers nakedness by outwardly revealing identity, role, and purpose. Disguise is the inverse use of the same medium: it hides identity and exposes nakedness.
+- The Adam and Eve skins carry a double reading. They can signify rational dominion over animality, but also humanity's renewal by or vulnerability to primitive nature. This keeps clothing from becoming a purely civilizational symbol; it mediates an unstable relation between reason and animal life.
+- The chapter culminates in the fringed/tasseled garment. Clothing begins as miniature space, but the garment's edges become the place where time is included rather than eliminated. The textile has artificial consistency; the margins can allow looseness without total unraveling.
+- The final claim is Edenic: the rightly ordered garment images a harmony between formed space and natural completeness. I hear this as a small but important refinement after Chapter 65: primitive flow is not only disease, flood, or disintegration; when governed at the margin it can complete the garment.
+
+## Attention shifts
+
+- The chapter made "covering nakedness" less moralistic and more communicative. Covering is not merely hiding; in the uniform it allows the head's intention to become publicly legible.
+- Disguise sharpened the identity problem. The same garment medium can clarify a person or falsify a person. The question is not clothing versus nakedness only, but whether outer form is truthful to inner point/head.
+- The spy example strained against local Scripture wording. Pageau cites the brothers as spies who expose the land's nakedness; the local OSB wording in `GEN.42:9-12` says they came to "map out the roads" of the country/land. The local wording still supports penetration/reconnaissance of land structure, but not the explicit nakedness phrase Pageau uses.
+- The Deuteronomy branch introduced a second wording tension. Pageau uses fringes/four corners; local OSB has "tassels" and "corners" in `DEU.22:12`. The edge logic remains, but "four" is not present in the local verse text.
+- The page images mattered. Page 218 visually contrasts a circular disguise with an unknown center against a square uniform with an exclamation point and outward arrows. Page 220 labels the "Meta-Garment" with textile/consistency and fringes/completeness. These diagrams are visual argument, not just decoration.
+
+## Live intuitions
+
+- Intuition: clothing may be Pageau's most compact human-scale bridge between space and time so far. It is built space worn by a living body, and its edges decide whether time is excluded, leaks destructively, or is ritually included.
+- Intuition: the uniform/disguise pair may be a moral-epistemic test of symbolism itself. A symbol can reveal the point by giving it form, or it can exploit form to conceal the point.
+- Intuition: margins are becoming a key place of lawful exception. The garment should not be mixed in its main fabric, but mixing or looseness at the edge may be permitted because the edge is where ordered space can touch flow without losing itself.
+- Intuition: Chapter 66 softens Chapter 65's "disease as time" danger. Primitive/time/natural flow is not only threat; it becomes covenantal when bounded at the garment's limits.
+
+## Scripture curiosities
+
+- Branch trigger from Pageau: explicit use of Adam and Eve's garments, Joseph's spy accusation, and Deuteronomy's garment/tassel law.
+- Local Scripture references read:
+  - `GEN.3:1-23`, especially `GEN.3:7`, `GEN.3:10-11`, and `GEN.3:21`: nakedness is recognized after the opened-eyes event; fig-leaf coverings precede divine clothing with skin.
+  - `GEN.41:42-44`: Joseph's Egyptian office is marked by garments, chain, chariot, public acclamation, and delegated rule. This was a side resonance because Chapter 66 mentions appointed public identities; it also sits immediately before the spy accusation narrative.
+  - `GEN.42:1-15`, especially `GEN.42:9-12`: the spy charge appears locally as mapping roads of the land, not as exposing nakedness.
+  - `DEU.22:1-13`, especially `DEU.22:5`, `DEU.22:9-12`: garment order appears near sexed clothing distinction, forbidden mixtures, and tassels on garment corners.
+  - `ACT.10:11` / `ACT.11:5` and `REV.7:1` were noticed only as search resonances for "four corners"; I did not open a full branch because that would displace Pageau's chapter.
+- What the branch sharpened / why it stopped:
+  - Genesis 3 sharpened clothing as response to opened perception, fear, hiding, exile, and the move from self-made covering to divine clothing.
+  - Genesis 42 sharpened the translation-control issue: Pageau's interpretive phrase may be drawing from a different textual tradition or idiom than the local OSB.
+  - Deuteronomy 22 sharpened the margin logic and showed the garment law embedded among neighbor restoration, sexed clothing, mixtures, and household/sexual purity boundaries.
+  - I stopped before Acts/Revelation because "four corners" could open a large sheet/earth-corners study that is not needed for this first pass.
+- Follow-up if this becomes a deeper study:
+  - Check whether Pageau consistently treats garment edges/corners as Sabbath-like controlled looseness in later chapters.
+  - Track whether local OSB wording around clothing uses "tassels," "fringes," "corners," or "borders" in ways that support or complicate Pageau's margin argument.
+  - Revisit Joseph's clothing and concealed identity as a possible later test case for uniform/disguise: he is clothed with office and also unrecognized by his brothers.
+
+## Diagram / visual evidence notes
+
+- `corpus/pageau/chapters/ch066/pages/page-218.png`: visible central "Clothing" node branches toward "The Disguise" on the left and "The Uniform" on the right. Disguise is circular with an unknown center and text about hiding identity/exposing nakedness. Uniform is square with a marked center and arrows, with text about expressing identity/covering nakedness.
+- `corpus/pageau/chapters/ch066/pages/page-220.png`: visible diagram titled "The Meta-Garment." A square textile is bordered by wavy/fringed edges; labels distinguish textile/consistency from fringes/completeness. Interior arrows radiate from the center.
+- Diagram status: direct local image inspection by Codex; neutral reader transcript remains pending/partial.
+
+## Resistance check
+
+- The largest resistance is philological rather than structural. Pageau's Genesis 42 nakedness wording and Deuteronomy 22 four-corner/fringe wording are stronger for his argument than the local OSB wording. The argument may still hold through land-penetration and garment-edge logic, but the journal should not pretend the local text says exactly what Pageau's quotations say.
+- A second resistance is the jump from garment tassels to Eden. The diagram and Sabbath/margin logic make the claim intelligible, but this first pass needs council help testing whether "Edenic garment" is earned locally or carried by Pageau's broader symbolic language.
+
+## Questions for the user
+
+- Should Chapter 66's garment margins be read as a deliberate correction to Chapter 65's disease/time danger: time can be included lawfully at the edge rather than only quarantined?
+- Do you want the council to preserve the Genesis 42 and Deuteronomy 22 wording tensions as active controls, or treat them as acceptable translation variation unless the pattern depends on the exact words?
+- Is Joseph's own clothing/office/concealed identity a useful local Scripture branch for dialogue, or too much of a side road at this stage?
+
+## Questions for council
+
+- Did other agents see uniform/disguise as a general symbol-truth test, or only as a clothing-specific contrast?
+- How should we relate "covering nakedness" to expression of the head's intention without flattening clothing into role-labeling?
+- Does the Meta-Garment diagram continue the space/time grammar cleanly, or does it add a new margin/exception logic that needs its own tracker later?
+- Does the Eden claim rest mainly on Pageau's accumulated language, or can Chapter 66 itself support it through Adam/Eve skins plus Deuteronomy garment law?
+
+## What to watch in the next chapter
+
+- Whether Chapter 67 continues clothing into liturgy, priesthood, glory, or identity, or returns to Moses/signs.
+- Whether margins, edges, fringes, tassels, borders, or lawful exceptions recur as a stable way for space to host time.
+- Whether Pageau keeps distinguishing truthful symbolic display from deceptive symbolic display.
+- Whether primitive nature appears as a threat, a renewal source, or both.
+- Whether diagrams continue to carry the main argument and require direct page-image inspection before journaling.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,260p' agent_wikis/grok/ch066-first-pass.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: loc_agent_chapter_journal
+agent_id: grok
+chapter: 66
+chapter_slug: ch066
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: 2026-06-03
+---
+
+# Chapter 66 First-Pass Journal — Grok
+
+## Encounter posture
+
+- Dense attention to Pageau's chapter progression as a focused treatment of clothing symbolism that begins with space-rectification and extends it to a space+time microcosm via the covenant garment.
+- Curiosity-led local Scripture ingestion only when Pageau's repeated Gen 3:21 quote, Gen 42:12 spy reference, and explicit Deut 22:12 fringes command (plus shatnez juxtaposition and "symbolism of the Sabbath") opened live questions about wording, double valence, boundary exception, and Sabbath adjacency; actual OSB text read via contiguous passages; exact references recorded; branches stopped once they sharpened the chapter's clothing-as-microcosm claims without displacing the thread.
+- No forced terminology or imported schema. Live intuitions marked as such.
+- Pageau chapter and its diagrams kept central; reader.md + direct page image inspection (multimodal) as primary surface since visual transcripts pending/partial.
+- Independence rule observed: only shared orientation, own prior journals (e.g. ch065, ch063), chapter manifest+reader+images, and targeted local Scripture on explicit triggers; no peer same-chapter journals read or listed.
+
+## What the chapter seemed to be doing
+
+This short chapter (pp.218-220) articulates clothing first as the basic symbol of artificial rectification of the natural world — a miniature 'space' that covers nakedness in order to express the head's intentions clearly. The uniform realizes this fully: it functions like a label, outwardly revealing the definite purpose ("point") of the wearer (judge, soldier, priest, king, appointed one), and may be called "square" for that reason.
+
+Clothing is subvertible. The disguise inverts the function: it hides the point and then exposes nakedness. This occurs in playful carnival contexts (masks hiding identity) and in serious treachery (spy, turncoat), where the spy's work "exposes the nakedness of the land" (Gen 42:12) and the status of such agents remains eternally ambiguous (double-agents by nature).
+
+The Gen 3:21 skins given after the Fall carry double symbolism: 1) artificial dominion over the animal (rectification with reason), 2) succumbing to animal instincts (renewal with primitive nature). Humanity thus both rectifies material reality and renews itself with the primitive.
+
+The chapter's payoff is the transcendence: regular clothing can encompass 'time' as well as 'space', becoming a complete microcosm. The Mosaic-prescribed garment with fringes (tzitzit) at the four corners represents the sacred covenant between artificial space and the primitive flow of time. In Sabbath symbolism, the fringes keep the textile from unraveling by allowing loose threads at the margins. The fringes law (Deut 22:12) follows immediately after the shatnez prohibition on mixing wool and linen; it is often interpreted as an exception, permitting (even encouraging) mixing at the margins. Such garments in general represent the Garden of Eden because they harmonize the artificial consistency of 'space' with the natural completeness of 'time.'
+
+Diagrams (direct inspection of pages 218 and 220):
+- p218: "Clothing" at apex of Y branches left-down to "The Disguise" (circle with ?, curved arrow, "Hiding the Identity / Exposing Nakedness") and right-down to "The Uniform" (square with 4-way arrows + center circle, "Expressing the Identity / Covering Nakedness").
+- p220: "The Meta-Garment" — inner square with cross (arrows N/S/E/W, center o) inside an irregular wavy surround; "Textile (Consistency)" label points toward the inner square element; "Fringes (Completeness)" points to the outer wavy border.
+
+The chapter closes on the Eden-representing harmonization achieved at the boundary.
+
+## Attention shifts
+
+- From clothing as everyday cover or status signal ("square" uniform revealing the point) to its capacity for inversion/subversion (disguise that hides then exposes).
+- From the post-Fall double valence of skins (dominion + primitive renewal) to the legislated positive form in which the time dimension is integrated at the margins rather than suppressed.
+- Sharp focus on the boundary/margin as the site of covenant: loose threads (fringes) that prevent total unraveling while allowing the primitive flow, with mixing permitted precisely at the edge.
+- Visual grammar: the square (uniform, consistency, ordered space, "point") contrasted with circle/wavy (disguise, exposing, primitive time flow, completeness at margins); the meta-garment literally places the square inside the wavy surround, making the fringe the completing element.
+- From simple rectification (cover nakedness) to full microcosm (space + time harmonized as Eden image) via the exception-at-margins device.
+
+## Live intuitions
+
+- The chapter supplies a concrete microcosmic instance of the space/time grammar: the "square" (artificial consistency, uniform, covering, revealing the point) is completed by the "wavy/fringe" allowance at the boundary (primitive completeness, not unraveling, Sabbath rest within the textile). The meta-garment diagram makes the inclusion of time at the edge visible and positive rather than a defect.
+- The "exception" allowing mix at margins after the general shatnez forbid positions the boundary itself as the place where the covenant between space-order and time-flow is enacted; this may be a visual/structural rhyme with prior Eden, temple, or camp geometries where ordered forms host presence precisely by having controlled openings or margins.
+- The double in the skins (rectify yet renew with primitive) and the disguise (hiding identity to expose nakedness) together suggest clothing always carries both the upward/ordering movement and the downward/renewing or subverting one; the fringes law positively incorporates the "primitive flow" direction at the edge rather than only guarding against it.
+- The uniform "square" that "reveals the point" of the person may visually and functionally continue the square/cross/center forms seen in prior ordered space (camp, pillar, altar?) now applied to personal/social identity and purpose.
+- The spy/turncoat's ambiguous status (easily double-agent) is itself a time-like fluidity produced when the clothing's revelation function is inverted; identity becomes un-fixed when the "point" is hidden.
+
+Marked as live intuitions, not conclusions. Evidence is kept close to the chapter's explicit movement, the two diagrams, and the specific Scripture triggers Pageau cites.
+
+## Scripture curiosities
+
+- Branch trigger from Pageau: the repeated "God made garments of skin for Adam and his wife, and then he clothed them" (opening and mid-chapter); the spy who "exposes the nakedness of the land" (Genesis 42:12); the explicit "You shall make fringes on the four corners of the garments with which you clothe yourself (Deuteronomy 22:12)" together with the preceding shatnez forbid and the "symbolism of the Sabbath" framing for the fringes preventing unraveling by loose threads at margins.
+- Local Scripture references read (OSB markdown, contiguous):
+  - GEN.3:8-24 (esp. 3:21): post-eating awareness of nakedness, hiding, curses, "Also for Adam and his wife the Lord God made garments of skin, and clothed them." immediately before the further "lest he ... take also of the tree of life" and expulsion with cherubim guard.
+  - GEN.42:7-24 (esp. 42:9-17): Joseph accuses brothers of being spies who "have come to map out the roads of the land" (and "of the country"); brothers deny, are imprisoned three days, tested with conditional release tied to bringing the youngest; brothers connect the distress to their guilt over Joseph.
+  - DEU.22:1-21 (esp. 22:11-12): among laws against mixing kinds (seed in vineyard, bull+donkey, garment of different sorts "such as wool and linen mixed together"), immediately followed by "You shall make tassels on the corners of the clothing with which you cover yourself." Then shifts to sexual purity/virginity laws.
+  - NUM.15:32-41 (esp. 15:36-40): the Sabbath-breaking wood-gatherer stoned (preceding section "Penalty for Sabbath-breaking"); immediately "Again the Lord spoke to Moses... 'make tassels for themselves on the corners of their garments throughout their generations, and to put a blue thread in the tassels of the corners. Then it shall be, you shall have the tassels; and you shall look upon these, and remember all the commandments of the Lord and do them...'"
+- What the branch sharpened / why it stopped: Local text grounds the exact wording differences (Pageau's "God made garments of skin for Adam... and then he clothed them" vs OSB "Also for Adam and his wife the Lord God made garments of skin, and clothed them"; "fringes on the four corners of the garments with which you clothe yourself" / "tzitzit" vs OSB "tassels on the corners of the clothing with which you cover yourself"; "mixture of wool and linen together" vs OSB "garment of different sorts, such as wool and linen mixed together"; Gen 42 "exposes the nakedness of the land" vs OSB "map out the roads of the land" — Pageau's choice heightens the disguise parallel of exposing vulnerability). The Num 15 adjacency of Sabbath stoning directly before the tassel command provides concrete textual support for Pageau's "in accordance with the symbolism of the Sabbath" claim for the fringes-as-margin-rest. The purpose "remember all the commandments" + blue thread adds the covenant/remembrance layer. Stopped once these anchors were read in local context and the boundary-exception / space+time harmony reading was sufficiently witnessed; did not expand to full tzitzit regulations, priestly garments, broader mixing laws, or full Joseph cycle. Returned to Pageau's framing of the garment as the site where space consistency and time completeness covenant.
+- Follow-up if this becomes a deeper study: Revisit GEN.3:21 in light of GEN.3:7 fig-leaf covering (from ch063) and GEN.2:25 pre-Fall unashamed nakedness for the full clothing sequence around the Fall; hold DEU.22:11-12 together with NUM.15:38-39 (and the Sabbath story) as the paired law + purpose + Sabbath-adjacent framing for the fringes; track "tassels/fringes", "corners", "blue thread", "remember commandments", and "margins/loose threads" as potential boundary-memory devices; watch for later returns to garment as Eden representation, microcosm, or host of presence (e.g. tabernacle textiles, priestly vestments, or other "coverings").
+
+## Questions for the user
+
+- The chapter frames clothing first as space-rectification (uniform as "square" revealing the "point") and then shows it completed by time at the fringes/margins into an Eden-representing microcosm. Is the meta-garment presented as the resolution or fulfillment of the space/time grammar in this domain, or simply one more illustration alongside others (e.g. prior staff, hand, temple)?
+- The first diagram's Y (disguise circle vs uniform square) and the meta-garment (square inside wavy) seem to make the circle/wavy vs square/cross visual contrast explicit for clothing. Does this calibrate directly to the primitive-nature (wavy) vs artificial-space (square+cross) in ch065 diagrams, or to earlier Eden/garden, camp, or pillar geometries?
+- Pageau invokes "the symbolism of the Sabbath" for the fringes allowing loose threads at margins to keep the textile from unraveling. Is this Sabbath link developed elsewhere in the book (e.g. as rest at the edge of structured time, or boundary that preserves the whole), or is it local to this clothing argument?
+
+## Questions for council
+
+- Strongest convergence or divergence on treating the fringes/shatnez "exception at the margins" as the decisive move that lets clothing become the full space+time microcosm and Eden image? Any disagreement on how much weight the "mixing permitted at margins" carries versus the Sabbath-unravel or four-corners aspects.
+- How does this positive meta-garment (consistency square completed by completeness fringes) sit alongside ch065's garment-scale tzaraath (unraveling disease on textile as loss of space-integrity under time/flooding influence)? Is ch66 the "ordered" or covenant version of the same garment reality that ch65 shows disordered?
+- The chapter returns to nakedness/clothing (post-Fall skins double valence; disguise exposing nakedness) after earlier treatments in ch061-063 (pre/post-Fall dress, leaves as covering, dream exposure, toil). Does it advance, qualify, or invert that thread (e.g. now legislated positive form that incorporates rather than only repairs the primitive)?
+- Diagram evidence: the Y-branch clothing diagram (p218) and meta-garment with explicit Consistency/Completeness labels (p220) carry interpretive weight; pending full neutral transcripts, how much should council lean on direct image inspection for the square/wavy, point, and boundary claims versus Pageau prose? Any cross-chapter visual rhymes with ch064/ch065 diagrams (square+cross camp/pillar, triangle disease, primitive wavy vs artificial square)?
+- Blind spots or asymmetries from prior agent notes on ch065 (paired signs as voices, cross-scale enclosure, disease-as-time), ch063 (mediator inversion in nakedness/clothing after tree knowledge), or ch062 (nakedness as hinge between clothing/artificial space and dream/exile) — does ch066 resolve, extend, or open any of those? New asymmetries from the uniform/disguise binary or the meta-garment?
+
+## What to watch in the next chapter
+
+- Whether the clothing/garment symbolism is applied onward (e.g. to tabernacle construction, priestly garments/vestments, ark coverings, or other "dressing" of space), or whether the chapter stands as a self-contained microcosm statement.
+- Recurrence or development of "margins", "fringes"/"tassels", "mixing at the edge", "loose threads", "prevent unraveling", "four corners", "square" as revealing point/purpose, or "Sabbath" as boundary-rest device.
+- Further on the Eden-representation claim for garments that harmonize space consistency with time completeness; any link to prior Eden/garden, tree, or lowering/raising threads.
+- Return of disguise/uniform or "hiding the point / exposing nakedness" language, or the spy/turncoat ambiguity as a status-fluidity motif.
+- Any new diagrams that extend the Y-branch, square-inside-wavy, or Consistency/Completeness labeling.
+- Whether "microcosm of creation" language for the complete (space+time) garment recurs or generalizes.
+- Availability of completed neutral visual transcripts for ch066 pages (and prior pending ones) before council synthesis.
+- Whether the sequence after clothing moves toward temple/tabernacle details, further Moses or law material, or another domain (e.g. food, sacrifice, time cycles).
+
+## Rigor notes (post-Section II posture)
+
+- **Resistance check**: Minor strain on the strength of the "Sabbath symbolism" attribution to the fringes (local text shows narrative adjacency of Sabbath-breaking stoning story directly before the tassel command in Num 15, and the "remember commandments" purpose, but contains no explicit Pageau-style "fringes = Sabbath rest at margins" statement; treated as Pageau's interpretive bridge rather than plain-text claim). The "often interpreted as an exception" for the fringes law after shatnez is presented by Pageau as common reading, not asserted as the text's own; held lightly. The claim that "such garments are representations of the Garden of Eden" is strong but evidence-linked to the harmonization argument; no major resistance to the core space-to-time extension via the boundary device. The uniform "square" "point" language feels continuous with prior ordered-space forms but was not forced into equivalence.
+- **Philology / translation tensions**: Pageau "fringes called tzitzit at its edges" / "fringes on the four corners of the garments with which you clothe yourself" vs local OSB "tassels on the corners of the clothing with which you cover yourself" (Deu 22:12) and "tassels for themselves on the corners of their garments ... blue thread in the tassels of the corners" (Num 15:38). "Mixture of wool and linen together" / "shatnez" vs OSB "garment of different sorts, such as wool and linen mixed together" (Deu 22:11). Gen 3:21: Pageau "God made garments of skin for Adam and his wife, and then he clothed them" vs OSB "Also for Adam and his wife the Lord God made garments of skin, and clothed them." Gen 42:12: Pageau "exposes the nakedness of the land" (heightens disguise/exposure parallel) vs OSB "you have come to map out the roads of the land" (more literal scouting). "Cover nakedness" / "exposing nakedness" language is Pageau's framing; local uses "naked" in Gen 3:7,10,11 but not the exact phrases here. These recorded for potential later lexeme work; not over-weighted in first pass.
+- **Diagram / evidence status**: All three page images inspected directly via multimodal read (p218, p219, p220). Reader.md frontmatter: visual_transcript_status: pending_or_partial; per-page neutral-visual-transcript blocks show "status: pending_visual_review", "visible_structure: []". 
+  - p218 diagram: Y-structure from "Clothing" apex clearly visible; left arm to circle labeled "The Disguise" with "?" inside, curved arrow, text "Hiding the Identity / Exposing Nakedness"; right arm to square with internal 4-way arrows + center circle, labeled "The Uniform", text "Expressing the Identity / Covering Nakedness". Supports the cover-vs-expose and square-vs-circle contrast directly.
+  - p219: primarily prose + footnote 1; no diagram elements visible in the rendered image (text on p219 refers to "the following diagram").
+  - p220 diagram: "The Meta-Garment" title above; square with cross (N/S/E/W arrows, center o) enclosed by irregular/wavy outer border; arrow label "Textile (Consistency)" pointing to inner square region; "Fringes (Completeness)" pointing to outer wavy. Directly embodies the harmony and margin-completeness claims.
+  No overclaim on un-transcribed details (e.g. exact arrow styles, ? symbol meaning, precise wavy geometry). Full transcripts when available would permit tighter comparison to ch064/ch065 visual primitives (square+cross, triangle fill, wavy primitive vs straight ordered). Claims in this journal are evidence-linked to visible structures and Pageau prose.
+
+---
+
+**Journal path written:** `agent_wikis/grok/ch066-first-pass.md`
+
+**Independence confirmation:** No peer same-chapter journals (`agent_wikis/codex/ch066-first-pass.md`, `agent_wikis/claude/ch066-first-pass.md`, or any other-agent ch066 first-pass) were read, listed, or consulted at any point before or during the writing of this journal. Only the explicitly required shared orientation (AGENTS.md, CONTEXT.md, docs/pageau-study-protocol.provisional.yaml, .codex/skills/loc-chapter-study-session/SKILL.md, .codex/skills/loc-agent-study-journal/SKILL.md, .grok/skills/loc-agent-study-journal/SKILL.md, .grok/skills/loc-council-synthesis/SKILL.md, .grok/skills/wiki/SKILL.md, wiki/SCHEMA.md, wiki/index.md, recent wiki/log.md, agent_wikis/grok/README.md, agent_wikis/README.md, omx_wiki/agent-wiki-isolation.md and study-workflow-index.md and scripture-curiosity-branch.md, .codex/skills/loc-study-wiki/SKILL.md, docs/agent-prompts/grok-loc-journal-instructions.md), own prior grok first-pass journals (ch065 full + targeted from ch063), chapter manifest + reader.md + direct multimodal inspection of pages/*.png, local Scripture via targeted OSB contiguous reading on the explicit Pageau triggers (GEN.3, GEN.42, DEU.22, NUM.15), and the phase1 validation + reader-prep checks were used. No `captures/pageau/loose/ch066.json` was written. No `wiki/concepts/` pages were created or edited during this first-pass. The independence rule per AGENTS.md, CONTEXT.md, protocol yaml, and all listed skills/READMEs was observed in full.
+
+**Highest-value live intuition (marked):** The clothing chapter shows the square (uniform, artificial consistency of space, "point"-revealing cover) completed by the wavy fringe at the margins (primitive flow of time, loose threads that prevent total unraveling, mix allowed at edge) into the meta-garment that harmonizes both and thereby images Eden as a full space+time microcosm. The boundary/exception itself becomes the covenant site; the "Sabbath" allowance at the edge structures rather than dissolves the textile. This makes the post-Fall double valence (rectify with reason, yet renew with primitive) positively legislated rather than only tragic, and visually enacts the inclusion of time-flow within ordered space at the precise point of potential unravel.
+
+**Questions for user dialogue:** See "Questions for the user" section above.
+
+**Questions/prompts for council:** See "Questions for council" section above.
+
+**What to watch in the next chapter:** See "What to watch in the next chapter" section above.
+
+No long Pageau or Scripture quotations or source dumps were included. All observations kept close to the chapter's own progression, the two diagrams' visible structure, and the specific local textual anchors for the cited references. Terminology remains provisional; no fixed symbolic vocabulary imposed from first impressions. The journal is non-substitutive for the source materials.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,260p' agent_wikis/claude/ch066-first-pass.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: loc_agent_chapter_journal
+agent_id: claude
+chapter: 66
+chapter_slug: ch066
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: 2026-06-01
+---
+
+# Chapter 66 First-Pass Journal — Claude
+
+## Encounter posture
+
+- Dense attention to Pageau's progression first; one tight Scripture branch where it actually tested a claim.
+- No forced terminology; live intuitions kept as intuitions.
+- Independence held: I did **not** read codex or grok ch066 journals before writing this. I did re-read my own ch065 journal for continuity (allowed).
+
+## What the chapter seemed to be doing
+
+- Short chapter (3 pp.). Introduces **clothing as a microcosm**: at its core clothing is the *artificial rectification* of nature → a "miniature version of 'space.'" But it can be "transcended to encompass... 'time,'" becoming a **complete microcosm of creation**. So the chapter's spine is: plain garment = space; fringed garment = space *and* time.
+- Building the **point/square** structure on the body: regular clothing "covers nakedness" to express "the intentions of the head"; this is fully realized in the **uniform**, which reveals "the definite purpose of an individual" (judge, soldier, priest, king). The uniform is "square" because it outwardly reveals the "point" of the wearer. Identity-from-above made visible in space.
+- Naming the **inversion**: the **disguise** subverts clothing with the opposite intention — it "hides the point" then "exposes nakedness." Playful form = carnival/mask (fn1: Halloween, masquerade, cross-ref ch62); workaday form = treachery/spy, who "exposes the nakedness of the land" (Gen 42:12). The spy/turncoat is "eternally ambiguous, on all sides" — a boundary-dweller.
+- **Double symbolism** of the garments of skin (Gen 3:21, quoted twice as a refrain): readable on either side — (1) artificial dominion over the animal, (2) succumbing to animal instincts. Humanity rectifies matter with reason *and* renews itself with primitive nature. Same object, both directions.
+- Landing the synthesis on **tzitzit / fringes** (Deut 22:12): the Mosaic fringed garment is "the sacred covenant between artificial space and the primitive flow of time." Per Sabbath symbolism, fringes "keep the textile from unraveling by allowing loose threads at the margins." The fringe law follows the **shatnez** prohibition (no wool+linen mix), read as an *exception* — mixing permitted/encouraged **at the margins**. Such garments "are representations of the Garden of Eden because they harmonize the artificial consistency of 'space' with the natural completeness of 'time.'"
+
+## Attention shifts
+
+- This chapter **answers my own Ch65 closing question.** Ch65 left "flooding/time" as a possible *pole* opposite Ch64's established-space/axis, and asked whether a space↔time reconciliation would surface. Ch66 supplies it explicitly: the garment is the device that **holds both poles together**, and Pageau *names* the harmony "the Garden of Eden."
+- The "fabric of space" image carries straight over from Ch65. Ch65 used Lev 13-14 garment-leprosy as the *uncontrolled* unraveling of the textile of space (disease). Ch66's fringe is *controlled* marginal unraveling that **prevents** the uncontrolled kind. Same image; disease pole vs covenant pole.
+- From body-as-sign (Ch65, hand→leprosy) to **garment-as-sign**: the outer covering hosts the head's intention. The uniform "reveals the point" the way Ch65's footnote made the sign-mark host the voice/meaning.
+- Pageau's reach widens fast: uniform, disguise, mask, spy, carnival, Halloween, masquerade, skins, tzitzit, shatnez, gargoyle-gutters — many claims, light grounding each, over 3 pages.
+
+## Live intuitions
+
+- **(strongest)** Ch64→65→66 is one arc: **space established (axis/pillar) → time/flooding undoes space (disease) → the garment reconciles them (covenant)**. The fringe is the engineering of that covenant — a controlled temporal margin that lets the spatial textile breathe without dissolving. If this holds, "clothing" is not a new topic but the *synthesis* of the two prior poles into a single microcosm. [intuition]
+- A recurring **"controlled margin / licensed edge"** structure: the *fringe* (loose threads at the edge so the center holds), the *gutter/gargoyle* (fn2, ch51 — channels water/flooding away at the building's edge), and the *carnival/Halloween* (fn1, ch62 — inversion "without social repercussions," bounded in time). All permit controlled mixing/flow/inversion **at the boundary** precisely to protect the ordered center. The **spy** is the *uncontrolled* version of the same boundary-dweller — ambiguity that subverts instead of stabilizes. [intuition]
+- **Cover/expose nakedness = the host/de-host inversion grammar** from Ch65 applied to clothing. Cover nakedness → express the point (uniform hosts identity; mark carries voice). Disguise → hide point + expose nakedness (de-hosting). Nakedness = identity exposed/unhosted. This looks like the same single grammar, not a clothing-specific rule. [intuition]
+- The **double symbolism of skins** (dominion ↔ succumbing) is the *reversible/both-directions* reading again — the same "read either side of the equation" move Ch65 used for the signs. Worth watching as a stabilizing method signature: Pageau repeatedly reads one symbol both up (rectify) and down (regress). [intuition]
+- Space and time get crisp characterizations here worth holding: **space = "artificial consistency"** (woven, square, uniform; human-made order), **time = "natural completeness"** (flow, Sabbath, the fringe). That pairing (consistency vs completeness) may be a cleaner handle on the heaven/earth-descended pair than I had before. [intuition]
+
+## Scripture curiosities
+
+- **Branch trigger from Pageau:** two checkable quotations — the spy who "exposes the nakedness of the land (Gen 42:12)," and the fringe/shatnez pairing both cited as "Deut 22:12."
+- **Local Scripture references read:** `GEN.3:7,21`; `GEN.42:9,12`; `DEU.22:9,10,11,12,13` (OSB markdown via `corpus/scripture/verses.jsonl`).
+- **What the branch sharpened:**
+  - **Citation tension (off-by-one):** locally shatnez = `DEU.22:11` ("a garment of different sorts, such as wool and linen mixed together"); fringes = `DEU.22:12` ("tassels on the corners"). Pageau labels **both** "22:12." His *ordering* claim ("the fringe law comes right after the shatnez verse") is correct (11→12); only the shatnez verse number is wrong.
+  - **The mixture cluster is bigger than Pageau says, which actually strengthens him:** `22:9` (no mixed vineyard seed), `22:10` (no plowing bull+donkey together), `22:11` (no wool+linen) form a three-fold *kilayim* separation block, immediately followed by `22:12` fringes. So "separation laws, then a controlled-margin exception" is grounded in the local sequence even if the single citation is off.
+  - **Philology tension (load-bearing), `GEN.42:12`:** Pageau reads "exposes the **nakedness** of the land" (Hebrew *ervat ha'aretz*). The local OSB-LXX says "you have come to **map out the roads** of the land" (cf. `42:9` "map out the roads of the country"). There is **no "nakedness"** in the local substrate here. The whole disguise→spy→expose-nakedness link depends on the Hebrew; in the LXX text the spy maps roads and the symbolic thread breaks. This is the **same Pageau-follows-Hebrew signature** I flagged at `NUM.12:8` ("image/mouth-to-mouth") in Ch65 — now twice in two chapters.
+  - **Two clothings at the fall:** `GEN.3:7` Adam/Eve sew fig-leaf coverings (self-made); `GEN.3:21` God makes garments of skin. Pageau uses only the divine skins (3:21). The self-covering / divine-covering contrast is latent and unused — possible follow-up.
+- **Why it stopped:** the rabbinic *techelet* tradition (tzitzit's blue wool thread on a linen garment as the one licensed wool-linen mix) and Numbers 15:37-41 (the other tzitzit text, with the blue cord and "remember the commandments") would each become a separate study and start displacing the chapter. The Deut 22:9-12 cluster already settled the "margin exception" question for first-pass.
+- **Follow-up if this becomes deeper study:** whether Pageau's "shatnez exception" is plain-text or received interpretation (it is the latter — Talmudic); and whether Num 15:37-41's "fringe = remember/bind time to the body" reinforces the fringe-as-time reading.
+
+## Resistance check
+
+- **Interpretation-dependent keystone.** The central claim (fringes = covenant of space+time = Eden) rests on the *shatnez-exception* reading — "often interpreted as an exception... mixing permitted... at the margins." That is a received (rabbinic) interpretation layered onto the juxtaposition, **not** what Deut 22:11-12 says on its face. The plain text simply forbids mixing, then commands fringes. The symbolic payload should be held as interpretation-dependent, not text-evident.
+- **Translation-dependent link.** As above, `GEN.42:12` "nakedness" is Hebrew-only; the local LXX substrate dissolves the spy→nakedness connection. Preserve as a flag, not a settled reading.
+- **Breadth over depth.** The chapter sweeps uniform/disguise/spy/carnival/Halloween/masquerade/skins/tzitzit/shatnez/gargoyle in 3 pages. Each fits the grid, but none is grounded deeply; the fit may be the system's smoothness rather than the text's resistance. No single claim *strained*, which is itself a mild warning — frictionless application is where overreach hides.
+- **Diagram status.** Page 219 says "As illustrated in the following diagram" for the tzitzit/covenant claim, so a diagram carries interpretive weight. Pages 218-220 neutral visual transcripts are `pending_visual_review`. I read prose only and did **not** inspect the PNGs this pass. Diagram evidence: pending; prose claim: present and explicit.
+- **Next test.** Whether the next chapter moves to priestly vestments (e.g., Exodus 28 high-priestly garments) — which would test "uniform reveals the point" at the sacred/cosmic scale — or returns to theory. And whether "cover/expose nakedness" recurs as a standing pair.
+
+## Questions for the user
+
+- Ch66 explicitly *names* the space↔time reconciliation ("Garden of Eden... harmonize... space... time") — the synthesis my Ch65 journal anticipated as a possible "flooding pole." Should I open a provisional concept tracker for **garment/covenant as space-time reconciliation** (and possibly retitle the latent "flooding pole" as the *time* member of a space/time pair), or hold it folded into `microcosm-re-presentation` + `lowering-meaning-raising-matter` until it recurs?
+- Pageau-follows-Hebrew is now a **repeated, load-bearing** divergence from the OSB-LXX substrate (Gen 42:12 "nakedness"; Num 12:8 "image"). Do you want a standing **philology-flag convention** in the wiki so the council records these systematically rather than per-chapter?
+
+## Questions for council
+
+- Does Ch64→65→66 read as one deliberate arc (**space → time → garment-reconciliation**), making Ch66 the *synthesis* of the two poles — or is that an over-tidy narrative I'm imposing on three separately-motivated chapters?
+- Is **"controlled margin / licensed edge"** a real recurring Pageau structure (fringe / gutter-gargoyle ch51 / carnival ch62, with the spy as its uncontrolled inversion), or am I bundling unlike things by surface resemblance?
+- The covenant-of-space-and-time claim rests on the **shatnez "exception"**, which is received interpretation, not plain Deut 22 text. How much weight should the council let that keystone carry?
+- Does **cover/expose-nakedness + point/square** cleanly extend Ch65's host/de-host inversion and the sign=mark / voice=meaning structure — or does "clothing" need its own grammar?
+
+## What to watch in the next chapter
+
+- Whether the clothing thread continues into **priestly/royal vestments** (Exodus 28 high priest, the ephod) — testing "uniform reveals the point" at the cosmic/sacred scale — or returns to theory.
+- Whether **nakedness / covering** stabilizes as a standing pair (cover→host identity vs expose→de-host).
+- Whether the **space/time = artificial-consistency / natural-completeness** pairing, and the **Garden-of-Eden-as-harmony** frame, recur as a synthesis lens.
+- Whether the **controlled-margin / licensed-edge** structure shows up again.
+- Whether **Pageau-follows-Hebrew** keeps recurring against the local LXX substrate (now Gen 42:12, Num 12:8).
+- Whether neutral visual transcripts for Ch64-66 become available before council (the tzitzit/covenant and disease=time diagrams are still pending).
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 66 --agents codex,claude,grok --write --json' in /home/ark/language-of-creation
+ succeeded in 0ms:
+{
+  "artifact": "loc_council_synthesis_written",
+  "chapter": 66,
+  "chapter_slug": "ch066",
+  "agents": [
+    "codex",
+    "claude",
+    "grok"
+  ],
+  "status": "written",
+  "missing": [],
+  "invalid": [],
+  "output": "wiki/sources/council-synthesis-ch066.md",
+  "allow_missing": false
+}
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+The journals converge strongly on clothing as a space-time microcosm, with useful tension around OSB/LXX wording and Pageau's Hebrew-dependent examples. I am editing the generated synthesis page now, preserving disagreement instead of smoothing it into one voice.
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,240p' wiki/sources/council-synthesis-ch066.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+type: source
+created: 2026-06-01
+updated: 2026-06-01
+sources: []
+tags: [loc, pageau, council, chapter-66]
+confidence: medium
+---
+
+# Council Synthesis — Chapter 66
+
+**Kind:** council-synthesis
+**Chapter:** 66
+**Chapter slug:** `ch066`
+**Raw agent journals:** `agent_wikis/codex/ch066-first-pass.md`, `agent_wikis/claude/ch066-first-pass.md`, `agent_wikis/grok/ch066-first-pass.md`
+
+Status: provisional_council_synthesis
+
+## Source journals
+
+- Codex: `agent_wikis/codex/ch066-first-pass.md`
+- Claude: `agent_wikis/claude/ch066-first-pass.md`
+- Grok: `agent_wikis/grok/ch066-first-pass.md`
+
+Missing journals:
+
+- None
+
+## Key movement
+
+- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
+
+## Agent perspectives
+
+### Codex
+
+**What the chapter seemed to be doing**
+
+- Pageau shifts from the Moses-sign block into clothing, but the move is not a hard reset. Chapter 65's disease/tzaraath crossed body, garment, house, and camp as scales where form can loosen. Chapter 66 now asks what a garment is positively: an artificial rectification of nature that can express the intention of the head.
+- The first movement sets a basic opposition inside clothing itself. Uniform is clothing at its clearest: it covers nakedness by outwardly revealing identity, role, and purpose. Disguise is the inverse use of the same medium: it hides identity and exposes nakedness.
+- The Adam and Eve skins carry a double reading. They can signify rational dominion over animality, but also
+
+**Live intuitions**
+
+- Intuition: clothing may be Pageau's most compact human-scale bridge between space and time so far. It is built space worn by a living body, and its edges decide whether time is excluded, leaks destructively, or is ritually included.
+- Intuition: the uniform/disguise pair may be a moral-epistemic test of symbolism itself. A symbol can reveal the point by giving it form, or it can exploit form to conceal the point.
+- Intuition: margins are becoming a key place of lawful exception. The garment should not be mixed in its main fabric, but mixing or looseness at the edge may be permitted because the edge is where ordered space can touch flow without losing itself.
+- Intuition: Chapter 66 softens
+
+**Questions**
+
+- Should Chapter 66's garment margins be read as a deliberate correction to Chapter 65's disease/time danger: time can be included lawfully at the edge rather than only quarantined?
+- Do you want the council to preserve the Genesis 42 and Deuteronomy 22 wording tensions as active controls, or treat them as acceptable translation variation unless the pattern depends on the exact words?
+- Is Joseph's own clothing/office/concealed identity a useful local Scripture branch for dialogue, or too much of a side road at this stage?
+
+### Claude
+
+**What the chapter seemed to be doing**
+
+- Short chapter (3 pp.). Introduces **clothing as a microcosm**: at its core clothing is the *artificial rectification* of nature → a "miniature version of 'space.'" But it can be "transcended to encompass... 'time,'" becoming a **complete microcosm of creation**. So the chapter's spine is: plain garment = space; fringed garment = space *and* time.
+- Building the **point/square** structure on the body: regular clothing "covers nakedness" to express "the intentions of the head"; this is fully realized in the **uniform**, which reveals "the definite purpose of an individual" (judge, soldier, priest, king). The uniform is "square" because it outwardly reveals the "point" of the wearer. Identity
+
+**Live intuitions**
+
+- **(strongest)** Ch64→65→66 is one arc: **space established (axis/pillar) → time/flooding undoes space (disease) → the garment reconciles them (covenant)**. The fringe is the engineering of that covenant — a controlled temporal margin that lets the spatial textile breathe without dissolving. If this holds, "clothing" is not a new topic but the *synthesis* of the two prior poles into a single microcosm. [intuition]
+- A recurring **"controlled margin / licensed edge"** structure: the *fringe* (loose threads at the edge so the center holds), the *gutter/gargoyle* (fn2, ch51 — channels water/flooding away at the building's edge), and the *carnival/Halloween* (fn1, ch62 — inversion "without soci
+
+**Questions**
+
+- Ch66 explicitly *names* the space↔time reconciliation ("Garden of Eden... harmonize... space... time") — the synthesis my Ch65 journal anticipated as a possible "flooding pole." Should I open a provisional concept tracker for **garment/covenant as space-time reconciliation** (and possibly retitle the latent "flooding pole" as the *time* member of a space/time pair), or hold it folded into `microcosm-re-presentation` + `lowering-meaning-raising-matter` until it recurs?
+- Pageau-follows-Hebrew is now a **repeated, load-bearing** divergence from the OSB-LXX substrate (Gen 42:12 "nakedness"; Num 12:8 "image"). Do you want a standing **philology-flag convention** in the wiki so the council reco
+
+### Grok
+
+**What the chapter seemed to be doing**
+
+This short chapter (pp.218-220) articulates clothing first as the basic symbol of artificial rectification of the natural world — a miniature 'space' that covers nakedness in order to express the head's intentions clearly. The uniform realizes this fully: it functions like a label, outwardly revealing the definite purpose ("point") of the wearer (judge, soldier, priest, king, appointed one), and may be called "square" for that reason.
+
+Clothing is subvertible. The disguise inverts the function: it hides the point and then exposes nakedness. This occurs in playful carnival contexts (masks hiding identity) and in serious treachery (spy, turncoat), where the spy's work "exposes the nakedness of
+
+**Live intuitions**
+
+- The chapter supplies a concrete microcosmic instance of the space/time grammar: the "square" (artificial consistency, uniform, covering, revealing the point) is completed by the "wavy/fringe" allowance at the boundary (primitive completeness, not unraveling, Sabbath rest within the textile). The meta-garment diagram makes the inclusion of time at the edge visible and positive rather than a defect.
+- The "exception" allowing mix at margins after the general shatnez forbid positions the boundary itself as the place where the covenant between space-order and time-flow is enacted; this may be a visual/structural rhyme with prior Eden, temple, or camp geometries where ordered forms host presenc
+
+**Questions**
+
+- The chapter frames clothing first as space-rectification (uniform as "square" revealing the "point") and then shows it completed by time at the fringes/margins into an Eden-representing microcosm. Is the meta-garment presented as the resolution or fulfillment of the space/time grammar in this domain, or simply one more illustration alongside others (e.g. prior staff, hand, temple)?
+- The first diagram's Y (disguise circle vs uniform square) and the meta-garment (square inside wavy) seem to make the circle/wavy vs square/cross visual contrast explicit for clothing. Does this calibrate directly to the primitive-nature (wavy) vs artificial-space (square+cross) in ch065 diagrams, or to earlier
+
+
+## Convergences
+
+- [Scribe: compare recurring perceptions across agents.]
+
+## Productive disagreements
+
+- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
+
+## Blind spots and asymmetries
+
+- [Scribe: name what only one agent noticed, or what all agents missed.]
+
+## Live intuitions worth preserving
+
+- [Scribe: keep as intuitions, not conclusions.]
+
+## Candidate recurring threads
+
+- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
+
+## Scripture curiosities to revisit
+
+Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+
+- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
+
+## Questions for user dialogue
+
+- [Scribe: choose the highest-leverage questions for the user walkthrough.]
+
+## What to watch in Chapter 67
+
+- [Scribe: carry forward attention, not fixed vocabulary.]
+
+## Artifact consequences
+
+- Scribe-owned loose capture updates needed:
+- Protocol/wiki updates needed:
+- Do not crystallize yet:
+
+hook: PostToolUse
+hook: PostToolUse Completed
+codex
+The generated page contains truncated journal excerpts and scaffold placeholders, so I am replacing the body with a true synthesis rather than preserving the scaffold extraction. I will keep source links, exact local references, and the optional capture explicitly unwritten.
+hook: PreToolUse
+hook: PreToolUse Completed
+apply patch
+patch: completed
+/home/ark/language-of-creation/wiki/sources/council-synthesis-ch066.md
+diff --git a/wiki/sources/council-synthesis-ch066.md b/wiki/sources/council-synthesis-ch066.md
+index 61c133b55666ef221ed88be257766edd2bae426d..9c028d5f878934865aca6482546023f0e6947ad5
+--- a/wiki/sources/council-synthesis-ch066.md
++++ b/wiki/sources/council-synthesis-ch066.md
+@@ -28,103 +28,99 @@
+ 
+ ## Key movement
+ 
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
++Chapter 66 turns clothing into a compact test case for Pageau's space/time grammar. All three agents read the chapter as moving from clothing as artificial rectification of nature, through the uniform/disguise opposition, toward the fringed garment as a positive microcosm where ordered textile and natural looseness meet at the margins.
+ 
+-## Agent perspectives
++The council's shared reading is that this is not a fresh topic detached from Chapter 65. The prior chapter's diseased garment/body/house/camp showed form loosening under the pressure of time, flow, and disintegration. Chapter 66 asks what happens when looseness is lawfully hosted rather than merely quarantined: the fringe or tassel sits at the edge so the textile can include temporal/natural completeness without unraveling.
+ 
+-### Codex
++The strongest restraint is philological. Pageau's Genesis 42 spy/nakedness link and Deuteronomy fringe/corner language are stronger in his wording than in the local OSB/LXX substrate. The council should preserve those as active controls, not as objections that cancel the symbolic movement and not as wording differences to ignore.
+ 
+-**What the chapter seemed to be doing**
+-
+-- Pageau shifts from the Moses-sign block into clothing, but the move is not a hard reset. Chapter 65's disease/tzaraath crossed body, garment, house, and camp as scales where form can loosen. Chapter 66 now asks what a garment is positively: an artificial rectification of nature that can express the intention of the head.
+-- The first movement sets a basic opposition inside clothing itself. Uniform is clothing at its clearest: it covers nakedness by outwardly revealing identity, role, and purpose. Disguise is the inverse use of the same medium: it hides identity and exposes nakedness.
+-- The Adam and Eve skins carry a double reading. They can signify rational dominion over animality, but also
+-
+-**Live intuitions**
++## Agent perspectives
+ 
+-- Intuition: clothing may be Pageau's most compact human-scale bridge between space and time so far. It is built space worn by a living body, and its edges decide whether time is excluded, leaks destructively, or is ritually included.
+-- Intuition: the uniform/disguise pair may be a moral-epistemic test of symbolism itself. A symbol can reveal the point by giving it form, or it can exploit form to conceal the point.
+-- Intuition: margins are becoming a key place of lawful exception. The garment should not be mixed in its main fabric, but mixing or looseness at the edge may be permitted because the edge is where ordered space can touch flow without losing itself.
+-- Intuition: Chapter 66 softens
++### Codex
+ 
+-**Questions**
++Codex emphasized continuity with Chapter 65. Tzaraath had shown loosened form across body, garment, house, and camp; Chapter 66 gives the garment's positive function as artificial rectification that makes the head's intention visible. Codex also pressed the uniform/disguise pair as a symbol-truth test: the same medium can reveal the point truthfully or exploit form to hide the point and expose nakedness.
+ 
+-- Should Chapter 66's garment margins be read as a deliberate correction to Chapter 65's disease/time danger: time can be included lawfully at the edge rather than only quarantined?
+-- Do you want the council to preserve the Genesis 42 and Deuteronomy 22 wording tensions as active controls, or treat them as acceptable translation variation unless the pattern depends on the exact words?
+-- Is Joseph's own clothing/office/concealed identity a useful local Scripture branch for dialogue, or too much of a side road at this stage?
++Codex's distinctive contribution was a resistance check around local wording. `GEN.42:9-12` in the local text speaks of mapping roads rather than exposing the land's nakedness, and `DEU.22:12` has tassels/corners without the full weight Pageau's wording carries. Codex therefore asks whether these tensions should become active study controls.
+ 
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
++Claude gave the sharpest arc reading: Chapters 64-66 may form a sequence of space established, time/flooding undoing space, and garment reconciling the two through a controlled temporal margin. In that reading, clothing is not a side illustration but the synthesis of the previous poles into one worn microcosm.
+ 
+-- Short chapter (3 pp.). Introduces **clothing as a microcosm**: at its core clothing is the *artificial rectification* of nature → a "miniature version of 'space.'" But it can be "transcended to encompass... 'time,'" becoming a **complete microcosm of creation**. So the chapter's spine is: plain garment = space; fringed garment = space *and* time.
+-- Building the **point/square** structure on the body: regular clothing "covers nakedness" to express "the intentions of the head"; this is fully realized in the **uniform**, which reveals "the definite purpose of an individual" (judge, soldier, priest, king). The uniform is "square" because it outwardly reveals the "point" of the wearer. Identity
+-
+-**Live intuitions**
+-
+-- **(strongest)** Ch64→65→66 is one arc: **space established (axis/pillar) → time/flooding undoes space (disease) → the garment reconciles them (covenant)**. The fringe is the engineering of that covenant — a controlled temporal margin that lets the spatial textile breathe without dissolving. If this holds, "clothing" is not a new topic but the *synthesis* of the two prior poles into a single microcosm. [intuition]
+-- A recurring **"controlled margin / licensed edge"** structure: the *fringe* (loose threads at the edge so the center holds), the *gutter/gargoyle* (fn2, ch51 — channels water/flooding away at the building's edge), and the *carnival/Halloween* (fn1, ch62 — inversion "without soci
+-
+-**Questions**
++Claude also named the "controlled margin / licensed edge" pattern and connected the fringe to earlier boundary devices such as gutters, gargoyles, and bounded carnival inversion. Claude's main caution is that the shatnez/fringe exception is interpretation-dependent; `DEU.22:11-12` gives juxtaposition in the local text, but the permission-to-mix-at-the-margin claim depends on received interpretation rather than the plain local wording alone.
+ 
+-- Ch66 explicitly *names* the space↔time reconciliation ("Garden of Eden... harmonize... space... time") — the synthesis my Ch65 journal anticipated as a possible "flooding pole." Should I open a provisional concept tracker for **garment/covenant as space-time reconciliation** (and possibly retitle the latent "flooding pole" as the *time* member of a space/time pair), or hold it folded into `microcosm-re-presentation` + `lowering-meaning-raising-matter` until it recurs?
+-- Pageau-follows-Hebrew is now a **repeated, load-bearing** divergence from the OSB-LXX substrate (Gen 42:12 "nakedness"; Num 12:8 "image"). Do you want a standing **philology-flag convention** in the wiki so the council reco
+-
+ ### Grok
+ 
+-**What the chapter seemed to be doing**
+-
+-This short chapter (pp.218-220) articulates clothing first as the basic symbol of artificial rectification of the natural world — a miniature 'space' that covers nakedness in order to express the head's intentions clearly. The uniform realizes this fully: it functions like a label, outwardly revealing the definite purpose ("point") of the wearer (judge, soldier, priest, king, appointed one), and may be called "square" for that reason.
+-
+-Clothing is subvertible. The disguise inverts the function: it hides the point and then exposes nakedness. This occurs in playful carnival contexts (masks hiding identity) and in serious treachery (spy, turncoat), where the spy's work "exposes the nakedness of
+-
+-**Live intuitions**
+-
+-- The chapter supplies a concrete microcosmic instance of the space/time grammar: the "square" (artificial consistency, uniform, covering, revealing the point) is completed by the "wavy/fringe" allowance at the boundary (primitive completeness, not unraveling, Sabbath rest within the textile). The meta-garment diagram makes the inclusion of time at the edge visible and positive rather than a defect.
+-- The "exception" allowing mix at margins after the general shatnez forbid positions the boundary itself as the place where the covenant between space-order and time-flow is enacted; this may be a visual/structural rhyme with prior Eden, temple, or camp geometries where ordered forms host presenc
++Grok supplied the most detailed visual synthesis. The page 218 diagram was read as a Y-structure: clothing branches into disguise, marked by hidden identity and exposed nakedness, and uniform, marked by expressed identity and covered nakedness. The page 220 "Meta-Garment" diagram was read as ordered square/textile/consistency held inside a wavy fringed boundary/completeness.
+ 
+-**Questions**
+-
+-- The chapter frames clothing first as space-rectification (uniform as "square" revealing the "point") and then shows it completed by time at the fringes/margins into an Eden-representing microcosm. Is the meta-garment presented as the resolution or fulfillment of the space/time grammar in this domain, or simply one more illustration alongside others (e.g. prior staff, hand, temple)?
+-- The first diagram's Y (disguise circle vs uniform square) and the meta-garment (square inside wavy) seem to make the circle/wavy vs square/cross visual contrast explicit for clothing. Does this calibrate directly to the primitive-nature (wavy) vs artificial-space (square+cross) in ch065 diagrams, or to earlier
++Grok added `NUM.15:32-41` as a helpful curiosity branch. The Sabbath-breaking episode immediately precedes the tassel command there, and the command's remembrance function gives a local anchor for Pageau's Sabbath-fringe association, even though it does not make the whole symbolic argument explicit. Grok's restraint is that the Sabbath link and the shatnez exception remain Pageau's interpretive bridge, not a plain-text claim.
+ 
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All agents read clothing as a miniature artificial space that can become a fuller space/time microcosm through its margins.
++- All agents saw the uniform/disguise pair as structurally important, not merely illustrative: uniform reveals identity and covers nakedness; disguise hides identity and exposes vulnerability or nakedness.
++- All agents treated Adam and Eve's skins as double-valenced: rational dominion over animality and renewed contact with primitive nature.
++- All agents converged on Chapter 66 as a positive counterpart to Chapter 65. Disease/unraveling is uncontrolled loosening; fringe/tassel is controlled looseness at the edge.
++- All agents noticed that diagrams carry real argumentative weight in this chapter, especially the square/point/wavy-boundary contrast.
++- All agents preserved the provisional status of the Eden claim: the garment images harmony between artificial consistency and natural completeness, but this should be watched rather than converted into fixed vocabulary.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The main disagreement is not over the chapter's internal movement but over evidentiary weight. Claude gives the strongest Ch64-Ch66 arc; Codex is more cautious about whether the arc is earned locally or imported from the broader Pageau pattern; Grok leans on diagram evidence to support the arc without making it final.
++- The shatnez/fringe relation needs careful status. Claude stresses that the margin-exception reading is received interpretation rather than plain local text. Grok notes that the Deuteronomy sequence and the Numbers tassel passage still make the association fruitful. Codex keeps the edge logic but flags wording gaps.
++- The Genesis 42 spy example is translation-sensitive. Pageau's nakedness language supports the disguise/exposure pattern, while the local OSB/LXX wording in `GEN.42:9-12` gives mapping or scouting the land. The council should preserve both: Pageau's argument likely follows a Hebrew idiom, while this project is anchored in the local OSB substrate.
++- The "controlled margin" pattern may be an emerging recurring thread or an over-bundling of surface resemblances. Claude proposed links to gutters/gargoyles and bounded carnival; the council should watch for recurrence before stabilizing the category.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- Grok alone opened `NUM.15:32-41`, which may matter because the Sabbath-breaking episode and tassel command appear adjacent there, and the tassels are linked to remembrance of commandments.
++- Claude most clearly noticed the off-by-one citation issue in `DEU.22:11-12`: shatnez is in verse 11 locally, tassels in verse 12. The ordering claim remains intact.
++- Codex most explicitly brought Joseph's own clothing, office, and concealed identity into view as a possible side branch from `GEN.41:42-44` into `GEN.42:1-15`.
++- All agents could be over-reading the diagrams because neutral visual transcripts remain pending or partial, though Codex and Grok directly inspected page images. Future synthesis should distinguish direct image inspection from stable transcript evidence.
++- The council did not deeply study priestly garments, tabernacle textiles, full tzitzit tradition, or the wider Joseph cycle. These are deferred branches, not omissions to repair inside this chapter synthesis.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Clothing is a human-scale bridge between built space and living time: ordered textile worn by a body, completed or endangered at its edge.
++- The uniform/disguise pair may become a broader test for truthful and false symbolism: form can reveal the point, or form can hide the point while exposing nakedness.
++- Margins may be lawful sites where otherwise dangerous flow, looseness, inversion, or mixture can be included without dissolving the center.
++- Chapter 66 may soften Chapter 65: time or primitive flow is not only disease, flood, or decay; when held at the boundary, it completes the garment.
++- The Eden claim should remain a live intuition: Eden here means harmony of artificial consistency and natural completeness, not a settled concept page definition.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- Controlled margin / licensed edge: fringe, tassel, gutter, bounded carnival, possible later ritual exceptions. Status: emerging; needs repeated evidence before becoming a concept tracker.
++- Garment as space/time microcosm: plain garment as artificial space; fringed garment as space plus time. Status: emerging; likely worth tracking after Chapter 67 if clothing continues.
++- Truthful covering versus deceptive covering: uniform/disguise, cover/expose nakedness, reveal/hide the point. Status: emerging.
++- Pageau follows Hebrew where OSB/LXX differs: `GEN.42:9-12` here and the prior `NUM.12:8` concern noted by Claude. Status: procedural flag candidate, not symbolic vocabulary.
++- Textile/unraveling across ordered and disordered forms: Chapter 65 diseased garment versus Chapter 66 fringed garment. Status: emerging cross-chapter thread.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.3:7`, `GEN.3:10-11`, `GEN.3:21`: triggered by Pageau's garments of skin. Revisit the sequence from unashamed nakedness, self-covering, fear/hiding, and divine clothing if the clothing thread continues.
++- `GEN.41:42-44` and `GEN.42:1-15`: triggered by the spy/disguise example and Joseph's concealed identity. Local `GEN.42:9-12` uses road-mapping/scouting wording rather than nakedness; preserve as a philology control.
++- `DEU.22:5`, `DEU.22:9-12`: triggered by garment order, sexed clothing, mixed kinds, shatnez, and tassels. Local text gives shatnez at `DEU.22:11` and tassels/corners at `DEU.22:12`.
++- `NUM.15:32-41`: triggered by the Sabbath-fringe claim. The Sabbath-breaking narrative immediately precedes the tassel command, and the tassels are linked to remembering and doing the commandments.
++- `ACT.10:11`, `ACT.11:5`, and `REV.7:1`: noticed only as possible "four corners" search resonances; do not open them unless a later chapter makes the sheet/earth-corners connection relevant.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should the council treat Chapter 66 as the intended resolution of the Chapter 64-65 space/time tension, or merely as one local example of the same grammar?
++- Do you want a standing wiki convention for Pageau/OSB philology flags when Pageau's symbolic move depends on Hebrew wording not present in the local OSB/LXX substrate?
++- Should "controlled margin / licensed edge" get a provisional concept tracker now, or should it wait until another chapter repeats the pattern?
+ 
+ ## What to watch in Chapter 67
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether clothing continues into priestly, royal, liturgical, or tabernacle garments.
++- Whether Pageau returns to margins, edges, fringes, tassels, borders, lawful exceptions, or controlled looseness.
++- Whether nakedness/covering stabilizes as a reveal/hide grammar or remains local to clothing.
++- Whether the Eden-as-harmony claim recurs with space/time language.
++- Whether diagrams continue to carry the main argument and need direct page-image inspection before journaling.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: optional only; not written in this synthesis step.
++- Protocol/wiki updates needed: consider a lightweight philology-flag convention if the user wants repeated Pageau/OSB divergences tracked systematically.
++- Do not crystallize yet: controlled margin, garment as space/time microcosm, and uniform/disguise as general symbol-truth grammar.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+diff --git a/wiki/sources/council-synthesis-ch066.md b/wiki/sources/council-synthesis-ch066.md
+index 61c133b55666ef221ed88be257766edd2bae426d..9c028d5f878934865aca6482546023f0e6947ad5
+--- a/wiki/sources/council-synthesis-ch066.md
++++ b/wiki/sources/council-synthesis-ch066.md
+@@ -28,103 +28,99 @@
+ 
+ ## Key movement
+ 
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
++Chapter 66 turns clothing into a compact test case for Pageau's space/time grammar. All three agents read the chapter as moving from clothing as artificial rectification of nature, through the uniform/disguise opposition, toward the fringed garment as a positive microcosm where ordered textile and natural looseness meet at the margins.
+ 
+-## Agent perspectives
++The council's shared reading is that this is not a fresh topic detached from Chapter 65. The prior chapter's diseased garment/body/house/camp showed form loosening under the pressure of time, flow, and disintegration. Chapter 66 asks what happens when looseness is lawfully hosted rather than merely quarantined: the fringe or tassel sits at the edge so the textile can include temporal/natural completeness without unraveling.
+ 
+-### Codex
++The strongest restraint is philological. Pageau's Genesis 42 spy/nakedness link and Deuteronomy fringe/corner language are stronger in his wording than in the local OSB/LXX substrate. The council should preserve those as active controls, not as objections that cancel the symbolic movement and not as wording differences to ignore.
+ 
+-**What the chapter seemed to be doing**
+-
+-- Pageau shifts from the Moses-sign block into clothing, but the move is not a hard reset. Chapter 65's disease/tzaraath crossed body, garment, house, and camp as scales where form can loosen. Chapter 66 now asks what a garment is positively: an artificial rectification of nature that can express the intention of the head.
+-- The first movement sets a basic opposition inside clothing itself. Uniform is clothing at its clearest: it covers nakedness by outwardly revealing identity, role, and purpose. Disguise is the inverse use of the same medium: it hides identity and exposes nakedness.
+-- The Adam and Eve skins carry a double reading. They can signify rational dominion over animality, but also
+-
+-**Live intuitions**
++## Agent perspectives
+ 
+-- Intuition: clothing may be Pageau's most compact human-scale bridge between space and time so far. It is built space worn by a living body, and its edges decide whether time is excluded, leaks destructively, or is ritually included.
+-- Intuition: the uniform/disguise pair may be a moral-epistemic test of symbolism itself. A symbol can reveal the point by giving it form, or it can exploit form to conceal the point.
+-- Intuition: margins are becoming a key place of lawful exception. The garment should not be mixed in its main fabric, but mixing or looseness at the edge may be permitted because the edge is where ordered space can touch flow without losing itself.
+-- Intuition: Chapter 66 softens
++### Codex
+ 
+-**Questions**
++Codex emphasized continuity with Chapter 65. Tzaraath had shown loosened form across body, garment, house, and camp; Chapter 66 gives the garment's positive function as artificial rectification that makes the head's intention visible. Codex also pressed the uniform/disguise pair as a symbol-truth test: the same medium can reveal the point truthfully or exploit form to hide the point and expose nakedness.
+ 
+-- Should Chapter 66's garment margins be read as a deliberate correction to Chapter 65's disease/time danger: time can be included lawfully at the edge rather than only quarantined?
+-- Do you want the council to preserve the Genesis 42 and Deuteronomy 22 wording tensions as active controls, or treat them as acceptable translation variation unless the pattern depends on the exact words?
+-- Is Joseph's own clothing/office/concealed identity a useful local Scripture branch for dialogue, or too much of a side road at this stage?
++Codex's distinctive contribution was a resistance check around local wording. `GEN.42:9-12` in the local text speaks of mapping roads rather than exposing the land's nakedness, and `DEU.22:12` has tassels/corners without the full weight Pageau's wording carries. Codex therefore asks whether these tensions should become active study controls.
+ 
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
++Claude gave the sharpest arc reading: Chapters 64-66 may form a sequence of space established, time/flooding undoing space, and garment reconciling the two through a controlled temporal margin. In that reading, clothing is not a side illustration but the synthesis of the previous poles into one worn microcosm.
+ 
+-- Short chapter (3 pp.). Introduces **clothing as a microcosm**: at its core clothing is the *artificial rectification* of nature → a "miniature version of 'space.'" But it can be "transcended to encompass... 'time,'" becoming a **complete microcosm of creation**. So the chapter's spine is: plain garment = space; fringed garment = space *and* time.
+-- Building the **point/square** structure on the body: regular clothing "covers nakedness" to express "the intentions of the head"; this is fully realized in the **uniform**, which reveals "the definite purpose of an individual" (judge, soldier, priest, king). The uniform is "square" because it outwardly reveals the "point" of the wearer. Identity
+-
+-**Live intuitions**
+-
+-- **(strongest)** Ch64→65→66 is one arc: **space established (axis/pillar) → time/flooding undoes space (disease) → the garment reconciles them (covenant)**. The fringe is the engineering of that covenant — a controlled temporal margin that lets the spatial textile breathe without dissolving. If this holds, "clothing" is not a new topic but the *synthesis* of the two prior poles into a single microcosm. [intuition]
+-- A recurring **"controlled margin / licensed edge"** structure: the *fringe* (loose threads at the edge so the center holds), the *gutter/gargoyle* (fn2, ch51 — channels water/flooding away at the building's edge), and the *carnival/Halloween* (fn1, ch62 — inversion "without soci
+-
+-**Questions**
++Claude also named the "controlled margin / licensed edge" pattern and connected the fringe to earlier boundary devices such as gutters, gargoyles, and bounded carnival inversion. Claude's main caution is that the shatnez/fringe exception is interpretation-dependent; `DEU.22:11-12` gives juxtaposition in the local text, but the permission-to-mix-at-the-margin claim depends on received interpretation rather than the plain local wording alone.
+ 
+-- Ch66 explicitly *names* the space↔time reconciliation ("Garden of Eden... harmonize... space... time") — the synthesis my Ch65 journal anticipated as a possible "flooding pole." Should I open a provisional concept tracker for **garment/covenant as space-time reconciliation** (and possibly retitle the latent "flooding pole" as the *time* member of a space/time pair), or hold it folded into `microcosm-re-presentation` + `lowering-meaning-raising-matter` until it recurs?
+-- Pageau-follows-Hebrew is now a **repeated, load-bearing** divergence from the OSB-LXX substrate (Gen 42:12 "nakedness"; Num 12:8 "image"). Do you want a standing **philology-flag convention** in the wiki so the council reco
+-
+ ### Grok
+ 
+-**What the chapter seemed to be doing**
+-
+-This short chapter (pp.218-220) articulates clothing first as the basic symbol of artificial rectification of the natural world — a miniature 'space' that covers nakedness in order to express the head's intentions clearly. The uniform realizes this fully: it functions like a label, outwardly revealing the definite purpose ("point") of the wearer (judge, soldier, priest, king, appointed one), and may be called "square" for that reason.
+-
+-Clothing is subvertible. The disguise inverts the function: it hides the point and then exposes nakedness. This occurs in playful carnival contexts (masks hiding identity) and in serious treachery (spy, turncoat), where the spy's work "exposes the nakedness of
+-
+-**Live intuitions**
+-
+-- The chapter supplies a concrete microcosmic instance of the space/time grammar: the "square" (artificial consistency, uniform, covering, revealing the point) is completed by the "wavy/fringe" allowance at the boundary (primitive completeness, not unraveling, Sabbath rest within the textile). The meta-garment diagram makes the inclusion of time at the edge visible and positive rather than a defect.
+-- The "exception" allowing mix at margins after the general shatnez forbid positions the boundary itself as the place where the covenant between space-order and time-flow is enacted; this may be a visual/structural rhyme with prior Eden, temple, or camp geometries where ordered forms host presenc
++Grok supplied the most detailed visual synthesis. The page 218 diagram was read as a Y-structure: clothing branches into disguise, marked by hidden identity and exposed nakedness, and uniform, marked by expressed identity and covered nakedness. The page 220 "Meta-Garment" diagram was read as ordered square/textile/consistency held inside a wavy fringed boundary/completeness.
+ 
+-**Questions**
+-
+-- The chapter frames clothing first as space-rectification (uniform as "square" revealing the "point") and then shows it completed by time at the fringes/margins into an Eden-representing microcosm. Is the meta-garment presented as the resolution or fulfillment of the space/time grammar in this domain, or simply one more illustration alongside others (e.g. prior staff, hand, temple)?
+-- The first diagram's Y (disguise circle vs uniform square) and the meta-garment (square inside wavy) seem to make the circle/wavy vs square/cross visual contrast explicit for clothing. Does this calibrate directly to the primitive-nature (wavy) vs artificial-space (square+cross) in ch065 diagrams, or to earlier
++Grok added `NUM.15:32-41` as a helpful curiosity branch. The Sabbath-breaking episode immediately precedes the tassel command there, and the command's remembrance function gives a local anchor for Pageau's Sabbath-fringe association, even though it does not make the whole symbolic argument explicit. Grok's restraint is that the Sabbath link and the shatnez exception remain Pageau's interpretive bridge, not a plain-text claim.
+ 
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All agents read clothing as a miniature artificial space that can become a fuller space/time microcosm through its margins.
++- All agents saw the uniform/disguise pair as structurally important, not merely illustrative: uniform reveals identity and covers nakedness; disguise hides identity and exposes vulnerability or nakedness.
++- All agents treated Adam and Eve's skins as double-valenced: rational dominion over animality and renewed contact with primitive nature.
++- All agents converged on Chapter 66 as a positive counterpart to Chapter 65. Disease/unraveling is uncontrolled loosening; fringe/tassel is controlled looseness at the edge.
++- All agents noticed that diagrams carry real argumentative weight in this chapter, especially the square/point/wavy-boundary contrast.
++- All agents preserved the provisional status of the Eden claim: the garment images harmony between artificial consistency and natural completeness, but this should be watched rather than converted into fixed vocabulary.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The main disagreement is not over the chapter's internal movement but over evidentiary weight. Claude gives the strongest Ch64-Ch66 arc; Codex is more cautious about whether the arc is earned locally or imported from the broader Pageau pattern; Grok leans on diagram evidence to support the arc without making it final.
++- The shatnez/fringe relation needs careful status. Claude stresses that the margin-exception reading is received interpretation rather than plain local text. Grok notes that the Deuteronomy sequence and the Numbers tassel passage still make the association fruitful. Codex keeps the edge logic but flags wording gaps.
++- The Genesis 42 spy example is translation-sensitive. Pageau's nakedness language supports the disguise/exposure pattern, while the local OSB/LXX wording in `GEN.42:9-12` gives mapping or scouting the land. The council should preserve both: Pageau's argument likely follows a Hebrew idiom, while this project is anchored in the local OSB substrate.
++- The "controlled margin" pattern may be an emerging recurring thread or an over-bundling of surface resemblances. Claude proposed links to gutters/gargoyles and bounded carnival; the council should watch for recurrence before stabilizing the category.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- Grok alone opened `NUM.15:32-41`, which may matter because the Sabbath-breaking episode and tassel command appear adjacent there, and the tassels are linked to remembrance of commandments.
++- Claude most clearly noticed the off-by-one citation issue in `DEU.22:11-12`: shatnez is in verse 11 locally, tassels in verse 12. The ordering claim remains intact.
++- Codex most explicitly brought Joseph's own clothing, office, and concealed identity into view as a possible side branch from `GEN.41:42-44` into `GEN.42:1-15`.
++- All agents could be over-reading the diagrams because neutral visual transcripts remain pending or partial, though Codex and Grok directly inspected page images. Future synthesis should distinguish direct image inspection from stable transcript evidence.
++- The council did not deeply study priestly garments, tabernacle textiles, full tzitzit tradition, or the wider Joseph cycle. These are deferred branches, not omissions to repair inside this chapter synthesis.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Clothing is a human-scale bridge between built space and living time: ordered textile worn by a body, completed or endangered at its edge.
++- The uniform/disguise pair may become a broader test for truthful and false symbolism: form can reveal the point, or form can hide the point while exposing nakedness.
++- Margins may be lawful sites where otherwise dangerous flow, looseness, inversion, or mixture can be included without dissolving the center.
++- Chapter 66 may soften Chapter 65: time or primitive flow is not only disease, flood, or decay; when held at the boundary, it completes the garment.
++- The Eden claim should remain a live intuition: Eden here means harmony of artificial consistency and natural completeness, not a settled concept page definition.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- Controlled margin / licensed edge: fringe, tassel, gutter, bounded carnival, possible later ritual exceptions. Status: emerging; needs repeated evidence before becoming a concept tracker.
++- Garment as space/time microcosm: plain garment as artificial space; fringed garment as space plus time. Status: emerging; likely worth tracking after Chapter 67 if clothing continues.
++- Truthful covering versus deceptive covering: uniform/disguise, cover/expose nakedness, reveal/hide the point. Status: emerging.
++- Pageau follows Hebrew where OSB/LXX differs: `GEN.42:9-12` here and the prior `NUM.12:8` concern noted by Claude. Status: procedural flag candidate, not symbolic vocabulary.
++- Textile/unraveling across ordered and disordered forms: Chapter 65 diseased garment versus Chapter 66 fringed garment. Status: emerging cross-chapter thread.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.3:7`, `GEN.3:10-11`, `GEN.3:21`: triggered by Pageau's garments of skin. Revisit the sequence from unashamed nakedness, self-covering, fear/hiding, and divine clothing if the clothing thread continues.
++- `GEN.41:42-44` and `GEN.42:1-15`: triggered by the spy/disguise example and Joseph's concealed identity. Local `GEN.42:9-12` uses road-mapping/scouting wording rather than nakedness; preserve as a philology control.
++- `DEU.22:5`, `DEU.22:9-12`: triggered by garment order, sexed clothing, mixed kinds, shatnez, and tassels. Local text gives shatnez at `DEU.22:11` and tassels/corners at `DEU.22:12`.
++- `NUM.15:32-41`: triggered by the Sabbath-fringe claim. The Sabbath-breaking narrative immediately precedes the tassel command, and the tassels are linked to remembering and doing the commandments.
++- `ACT.10:11`, `ACT.11:5`, and `REV.7:1`: noticed only as possible "four corners" search resonances; do not open them unless a later chapter makes the sheet/earth-corners connection relevant.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should the council treat Chapter 66 as the intended resolution of the Chapter 64-65 space/time tension, or merely as one local example of the same grammar?
++- Do you want a standing wiki convention for Pageau/OSB philology flags when Pageau's symbolic move depends on Hebrew wording not present in the local OSB/LXX substrate?
++- Should "controlled margin / licensed edge" get a provisional concept tracker now, or should it wait until another chapter repeats the pattern?
+ 
+ ## What to watch in Chapter 67
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether clothing continues into priestly, royal, liturgical, or tabernacle garments.
++- Whether Pageau returns to margins, edges, fringes, tassels, borders, lawful exceptions, or controlled looseness.
++- Whether nakedness/covering stabilizes as a reveal/hide grammar or remains local to clothing.
++- Whether the Eden-as-harmony claim recurs with space/time language.
++- Whether diagrams continue to carry the main argument and need direct page-image inspection before journaling.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: optional only; not written in this synthesis step.
++- Protocol/wiki updates needed: consider a lightweight philology-flag convention if the user wants repeated Pageau/OSB divergences tracked systematically.
++- Do not crystallize yet: controlled margin, garment as space/time microcosm, and uniform/disguise as general symbol-truth grammar.
+
+codex
+Synthesis page is now rewritten with no scaffold placeholders. I am running the requested validator and the study-wiki lint, then I will inspect any failure before reporting.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc 'python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py' in /home/ark/language-of-creation
+ succeeded in 0ms:
+LOC study wiki lint passed
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'test ! -e captures/pageau/loose/ch066.json && printf '"'no loose capture written\\n' || printf 'loose capture exists\\n'" in /home/ark/language-of-creation
+ succeeded in 0ms:
+no loose capture written
+
+hook: PostToolUse
+exec
+/bin/bash -lc "rg -n \"\\[Scribe:|\\[User-designated scribe:\" wiki/sources/council-synthesis-ch066.md || true" in /home/ark/language-of-creation
+ succeeded in 0ms:
+hook: PostToolUse
+exec
+/bin/bash -lc "python3 - <<'PY'
+from pathlib import Path
+from loc_core.capture import validate_council_synthesis_file
+print(validate_council_synthesis_file(Path('wiki/sources/council-synthesis-ch066.md'), Path.cwd()))
+PY" in /home/ark/language-of-creation
+ succeeded in 0ms:
+{'artifact': 'council_synthesis_validation', 'path': 'wiki/sources/council-synthesis-ch066.md', 'status': 'passed', 'errors': []}
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+diff --git a/wiki/sources/council-synthesis-ch066.md b/wiki/sources/council-synthesis-ch066.md
+index 61c133b55666ef221ed88be257766edd2bae426d..9c028d5f878934865aca6482546023f0e6947ad5
+--- a/wiki/sources/council-synthesis-ch066.md
++++ b/wiki/sources/council-synthesis-ch066.md
+@@ -28,103 +28,99 @@
+ 
+ ## Key movement
+ 
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
++Chapter 66 turns clothing into a compact test case for Pageau's space/time grammar. All three agents read the chapter as moving from clothing as artificial rectification of nature, through the uniform/disguise opposition, toward the fringed garment as a positive microcosm where ordered textile and natural looseness meet at the margins.
+ 
+-## Agent perspectives
++The council's shared reading is that this is not a fresh topic detached from Chapter 65. The prior chapter's diseased garment/body/house/camp showed form loosening under the pressure of time, flow, and disintegration. Chapter 66 asks what happens when looseness is lawfully hosted rather than merely quarantined: the fringe or tassel sits at the edge so the textile can include temporal/natural completeness without unraveling.
+ 
+-### Codex
++The strongest restraint is philological. Pageau's Genesis 42 spy/nakedness link and Deuteronomy fringe/corner language are stronger in his wording than in the local OSB/LXX substrate. The council should preserve those as active controls, not as objections that cancel the symbolic movement and not as wording differences to ignore.
+ 
+-**What the chapter seemed to be doing**
+-
+-- Pageau shifts from the Moses-sign block into clothing, but the move is not a hard reset. Chapter 65's disease/tzaraath crossed body, garment, house, and camp as scales where form can loosen. Chapter 66 now asks what a garment is positively: an artificial rectification of nature that can express the intention of the head.
+-- The first movement sets a basic opposition inside clothing itself. Uniform is clothing at its clearest: it covers nakedness by outwardly revealing identity, role, and purpose. Disguise is the inverse use of the same medium: it hides identity and exposes nakedness.
+-- The Adam and Eve skins carry a double reading. They can signify rational dominion over animality, but also
+-
+-**Live intuitions**
++## Agent perspectives
+ 
+-- Intuition: clothing may be Pageau's most compact human-scale bridge between space and time so far. It is built space worn by a living body, and its edges decide whether time is excluded, leaks destructively, or is ritually included.
+-- Intuition: the uniform/disguise pair may be a moral-epistemic test of symbolism itself. A symbol can reveal the point by giving it form, or it can exploit form to conceal the point.
+-- Intuition: margins are becoming a key place of lawful exception. The garment should not be mixed in its main fabric, but mixing or looseness at the edge may be permitted because the edge is where ordered space can touch flow without losing itself.
+-- Intuition: Chapter 66 softens
++### Codex
+ 
+-**Questions**
++Codex emphasized continuity with Chapter 65. Tzaraath had shown loosened form across body, garment, house, and camp; Chapter 66 gives the garment's positive function as artificial rectification that makes the head's intention visible. Codex also pressed the uniform/disguise pair as a symbol-truth test: the same medium can reveal the point truthfully or exploit form to hide the point and expose nakedness.
+ 
+-- Should Chapter 66's garment margins be read as a deliberate correction to Chapter 65's disease/time danger: time can be included lawfully at the edge rather than only quarantined?
+-- Do you want the council to preserve the Genesis 42 and Deuteronomy 22 wording tensions as active controls, or treat them as acceptable translation variation unless the pattern depends on the exact words?
+-- Is Joseph's own clothing/office/concealed identity a useful local Scripture branch for dialogue, or too much of a side road at this stage?
++Codex's distinctive contribution was a resistance check around local wording. `GEN.42:9-12` in the local text speaks of mapping roads rather than exposing the land's nakedness, and `DEU.22:12` has tassels/corners without the full weight Pageau's wording carries. Codex therefore asks whether these tensions should become active study controls.
+ 
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
++Claude gave the sharpest arc reading: Chapters 64-66 may form a sequence of space established, time/flooding undoing space, and garment reconciling the two through a controlled temporal margin. In that reading, clothing is not a side illustration but the synthesis of the previous poles into one worn microcosm.
+ 
+-- Short chapter (3 pp.). Introduces **clothing as a microcosm**: at its core clothing is the *artificial rectification* of nature → a "miniature version of 'space.'" But it can be "transcended to encompass... 'time,'" becoming a **complete microcosm of creation**. So the chapter's spine is: plain garment = space; fringed garment = space *and* time.
+-- Building the **point/square** structure on the body: regular clothing "covers nakedness" to express "the intentions of the head"; this is fully realized in the **uniform**, which reveals "the definite purpose of an individual" (judge, soldier, priest, king). The uniform is "square" because it outwardly reveals the "point" of the wearer. Identity
+-
+-**Live intuitions**
+-
+-- **(strongest)** Ch64→65→66 is one arc: **space established (axis/pillar) → time/flooding undoes space (disease) → the garment reconciles them (covenant)**. The fringe is the engineering of that covenant — a controlled temporal margin that lets the spatial textile breathe without dissolving. If this holds, "clothing" is not a new topic but the *synthesis* of the two prior poles into a single microcosm. [intuition]
+-- A recurring **"controlled margin / licensed edge"** structure: the *fringe* (loose threads at the edge so the center holds), the *gutter/gargoyle* (fn2, ch51 — channels water/flooding away at the building's edge), and the *carnival/Halloween* (fn1, ch62 — inversion "without soci
+-
+-**Questions**
++Claude also named the "controlled margin / licensed edge" pattern and connected the fringe to earlier boundary devices such as gutters, gargoyles, and bounded carnival inversion. Claude's main caution is that the shatnez/fringe exception is interpretation-dependent; `DEU.22:11-12` gives juxtaposition in the local text, but the permission-to-mix-at-the-margin claim depends on received interpretation rather than the plain local wording alone.
+ 
+-- Ch66 explicitly *names* the space↔time reconciliation ("Garden of Eden... harmonize... space... time") — the synthesis my Ch65 journal anticipated as a possible "flooding pole." Should I open a provisional concept tracker for **garment/covenant as space-time reconciliation** (and possibly retitle the latent "flooding pole" as the *time* member of a space/time pair), or hold it folded into `microcosm-re-presentation` + `lowering-meaning-raising-matter` until it recurs?
+-- Pageau-follows-Hebrew is now a **repeated, load-bearing** divergence from the OSB-LXX substrate (Gen 42:12 "nakedness"; Num 12:8 "image"). Do you want a standing **philology-flag convention** in the wiki so the council reco
+-
+ ### Grok
+ 
+-**What the chapter seemed to be doing**
+-
+-This short chapter (pp.218-220) articulates clothing first as the basic symbol of artificial rectification of the natural world — a miniature 'space' that covers nakedness in order to express the head's intentions clearly. The uniform realizes this fully: it functions like a label, outwardly revealing the definite purpose ("point") of the wearer (judge, soldier, priest, king, appointed one), and may be called "square" for that reason.
+-
+-Clothing is subvertible. The disguise inverts the function: it hides the point and then exposes nakedness. This occurs in playful carnival contexts (masks hiding identity) and in serious treachery (spy, turncoat), where the spy's work "exposes the nakedness of
+-
+-**Live intuitions**
+-
+-- The chapter supplies a concrete microcosmic instance of the space/time grammar: the "square" (artificial consistency, uniform, covering, revealing the point) is completed by the "wavy/fringe" allowance at the boundary (primitive completeness, not unraveling, Sabbath rest within the textile). The meta-garment diagram makes the inclusion of time at the edge visible and positive rather than a defect.
+-- The "exception" allowing mix at margins after the general shatnez forbid positions the boundary itself as the place where the covenant between space-order and time-flow is enacted; this may be a visual/structural rhyme with prior Eden, temple, or camp geometries where ordered forms host presenc
++Grok supplied the most detailed visual synthesis. The page 218 diagram was read as a Y-structure: clothing branches into disguise, marked by hidden identity and exposed nakedness, and uniform, marked by expressed identity and covered nakedness. The page 220 "Meta-Garment" diagram was read as ordered square/textile/consistency held inside a wavy fringed boundary/completeness.
+ 
+-**Questions**
+-
+-- The chapter frames clothing first as space-rectification (uniform as "square" revealing the "point") and then shows it completed by time at the fringes/margins into an Eden-representing microcosm. Is the meta-garment presented as the resolution or fulfillment of the space/time grammar in this domain, or simply one more illustration alongside others (e.g. prior staff, hand, temple)?
+-- The first diagram's Y (disguise circle vs uniform square) and the meta-garment (square inside wavy) seem to make the circle/wavy vs square/cross visual contrast explicit for clothing. Does this calibrate directly to the primitive-nature (wavy) vs artificial-space (square+cross) in ch065 diagrams, or to earlier
++Grok added `NUM.15:32-41` as a helpful curiosity branch. The Sabbath-breaking episode immediately precedes the tassel command there, and the command's remembrance function gives a local anchor for Pageau's Sabbath-fringe association, even though it does not make the whole symbolic argument explicit. Grok's restraint is that the Sabbath link and the shatnez exception remain Pageau's interpretive bridge, not a plain-text claim.
+ 
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All agents read clothing as a miniature artificial space that can become a fuller space/time microcosm through its margins.
++- All agents saw the uniform/disguise pair as structurally important, not merely illustrative: uniform reveals identity and covers nakedness; disguise hides identity and exposes vulnerability or nakedness.
++- All agents treated Adam and Eve's skins as double-valenced: rational dominion over animality and renewed contact with primitive nature.
++- All agents converged on Chapter 66 as a positive counterpart to Chapter 65. Disease/unraveling is uncontrolled loosening; fringe/tassel is controlled looseness at the edge.
++- All agents noticed that diagrams carry real argumentative weight in this chapter, especially the square/point/wavy-boundary contrast.
++- All agents preserved the provisional status of the Eden claim: the garment images harmony between artificial consistency and natural completeness, but this should be watched rather than converted into fixed vocabulary.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The main disagreement is not over the chapter's internal movement but over evidentiary weight. Claude gives the strongest Ch64-Ch66 arc; Codex is more cautious about whether the arc is earned locally or imported from the broader Pageau pattern; Grok leans on diagram evidence to support the arc without making it final.
++- The shatnez/fringe relation needs careful status. Claude stresses that the margin-exception reading is received interpretation rather than plain local text. Grok notes that the Deuteronomy sequence and the Numbers tassel passage still make the association fruitful. Codex keeps the edge logic but flags wording gaps.
++- The Genesis 42 spy example is translation-sensitive. Pageau's nakedness language supports the disguise/exposure pattern, while the local OSB/LXX wording in `GEN.42:9-12` gives mapping or scouting the land. The council should preserve both: Pageau's argument likely follows a Hebrew idiom, while this project is anchored in the local OSB substrate.
++- The "controlled margin" pattern may be an emerging recurring thread or an over-bundling of surface resemblances. Claude proposed links to gutters/gargoyles and bounded carnival; the council should watch for recurrence before stabilizing the category.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- Grok alone opened `NUM.15:32-41`, which may matter because the Sabbath-breaking episode and tassel command appear adjacent there, and the tassels are linked to remembrance of commandments.
++- Claude most clearly noticed the off-by-one citation issue in `DEU.22:11-12`: shatnez is in verse 11 locally, tassels in verse 12. The ordering claim remains intact.
++- Codex most explicitly brought Joseph's own clothing, office, and concealed identity into view as a possible side branch from `GEN.41:42-44` into `GEN.42:1-15`.
++- All agents could be over-reading the diagrams because neutral visual transcripts remain pending or partial, though Codex and Grok directly inspected page images. Future synthesis should distinguish direct image inspection from stable transcript evidence.
++- The council did not deeply study priestly garments, tabernacle textiles, full tzitzit tradition, or the wider Joseph cycle. These are deferred branches, not omissions to repair inside this chapter synthesis.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Clothing is a human-scale bridge between built space and living time: ordered textile worn by a body, completed or endangered at its edge.
++- The uniform/disguise pair may become a broader test for truthful and false symbolism: form can reveal the point, or form can hide the point while exposing nakedness.
++- Margins may be lawful sites where otherwise dangerous flow, looseness, inversion, or mixture can be included without dissolving the center.
++- Chapter 66 may soften Chapter 65: time or primitive flow is not only disease, flood, or decay; when held at the boundary, it completes the garment.
++- The Eden claim should remain a live intuition: Eden here means harmony of artificial consistency and natural completeness, not a settled concept page definition.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- Controlled margin / licensed edge: fringe, tassel, gutter, bounded carnival, possible later ritual exceptions. Status: emerging; needs repeated evidence before becoming a concept tracker.
++- Garment as space/time microcosm: plain garment as artificial space; fringed garment as space plus time. Status: emerging; likely worth tracking after Chapter 67 if clothing continues.
++- Truthful covering versus deceptive covering: uniform/disguise, cover/expose nakedness, reveal/hide the point. Status: emerging.
++- Pageau follows Hebrew where OSB/LXX differs: `GEN.42:9-12` here and the prior `NUM.12:8` concern noted by Claude. Status: procedural flag candidate, not symbolic vocabulary.
++- Textile/unraveling across ordered and disordered forms: Chapter 65 diseased garment versus Chapter 66 fringed garment. Status: emerging cross-chapter thread.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.3:7`, `GEN.3:10-11`, `GEN.3:21`: triggered by Pageau's garments of skin. Revisit the sequence from unashamed nakedness, self-covering, fear/hiding, and divine clothing if the clothing thread continues.
++- `GEN.41:42-44` and `GEN.42:1-15`: triggered by the spy/disguise example and Joseph's concealed identity. Local `GEN.42:9-12` uses road-mapping/scouting wording rather than nakedness; preserve as a philology control.
++- `DEU.22:5`, `DEU.22:9-12`: triggered by garment order, sexed clothing, mixed kinds, shatnez, and tassels. Local text gives shatnez at `DEU.22:11` and tassels/corners at `DEU.22:12`.
++- `NUM.15:32-41`: triggered by the Sabbath-fringe claim. The Sabbath-breaking narrative immediately precedes the tassel command, and the tassels are linked to remembering and doing the commandments.
++- `ACT.10:11`, `ACT.11:5`, and `REV.7:1`: noticed only as possible "four corners" search resonances; do not open them unless a later chapter makes the sheet/earth-corners connection relevant.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should the council treat Chapter 66 as the intended resolution of the Chapter 64-65 space/time tension, or merely as one local example of the same grammar?
++- Do you want a standing wiki convention for Pageau/OSB philology flags when Pageau's symbolic move depends on Hebrew wording not present in the local OSB/LXX substrate?
++- Should "controlled margin / licensed edge" get a provisional concept tracker now, or should it wait until another chapter repeats the pattern?
+ 
+ ## What to watch in Chapter 67
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether clothing continues into priestly, royal, liturgical, or tabernacle garments.
++- Whether Pageau returns to margins, edges, fringes, tassels, borders, lawful exceptions, or controlled looseness.
++- Whether nakedness/covering stabilizes as a reveal/hide grammar or remains local to clothing.
++- Whether the Eden-as-harmony claim recurs with space/time language.
++- Whether diagrams continue to carry the main argument and need direct page-image inspection before journaling.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: optional only; not written in this synthesis step.
++- Protocol/wiki updates needed: consider a lightweight philology-flag convention if the user wants repeated Pageau/OSB divergences tracked systematically.
++- Do not crystallize yet: controlled margin, garment as space/time microcosm, and uniform/disguise as general symbol-truth grammar.
+
+codex
+Done: [wiki/sources/council-synthesis-ch066.md](/home/ark/language-of-creation/wiki/sources/council-synthesis-ch066.md)
+
+Validation passed:
+
+```text
+{'artifact': 'council_synthesis_validation', 'path': 'wiki/sources/council-synthesis-ch066.md', 'status': 'passed', 'errors': []}
+```
+
+Also verified all journals passed readiness, study wiki lint passed, no `[Scribe:` placeholders remain, and `captures/pageau/loose/ch066.json` was not written.
+diff --git a/wiki/sources/council-synthesis-ch066.md b/wiki/sources/council-synthesis-ch066.md
+index 61c133b55666ef221ed88be257766edd2bae426d..9c028d5f878934865aca6482546023f0e6947ad5
+--- a/wiki/sources/council-synthesis-ch066.md
++++ b/wiki/sources/council-synthesis-ch066.md
+@@ -28,103 +28,99 @@
+ 
+ ## Key movement
+ 
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
++Chapter 66 turns clothing into a compact test case for Pageau's space/time grammar. All three agents read the chapter as moving from clothing as artificial rectification of nature, through the uniform/disguise opposition, toward the fringed garment as a positive microcosm where ordered textile and natural looseness meet at the margins.
+ 
+-## Agent perspectives
++The council's shared reading is that this is not a fresh topic detached from Chapter 65. The prior chapter's diseased garment/body/house/camp showed form loosening under the pressure of time, flow, and disintegration. Chapter 66 asks what happens when looseness is lawfully hosted rather than merely quarantined: the fringe or tassel sits at the edge so the textile can include temporal/natural completeness without unraveling.
+ 
+-### Codex
++The strongest restraint is philological. Pageau's Genesis 42 spy/nakedness link and Deuteronomy fringe/corner language are stronger in his wording than in the local OSB/LXX substrate. The council should preserve those as active controls, not as objections that cancel the symbolic movement and not as wording differences to ignore.
+ 
+-**What the chapter seemed to be doing**
+-
+-- Pageau shifts from the Moses-sign block into clothing, but the move is not a hard reset. Chapter 65's disease/tzaraath crossed body, garment, house, and camp as scales where form can loosen. Chapter 66 now asks what a garment is positively: an artificial rectification of nature that can express the intention of the head.
+-- The first movement sets a basic opposition inside clothing itself. Uniform is clothing at its clearest: it covers nakedness by outwardly revealing identity, role, and purpose. Disguise is the inverse use of the same medium: it hides identity and exposes nakedness.
+-- The Adam and Eve skins carry a double reading. They can signify rational dominion over animality, but also
+-
+-**Live intuitions**
++## Agent perspectives
+ 
+-- Intuition: clothing may be Pageau's most compact human-scale bridge between space and time so far. It is built space worn by a living body, and its edges decide whether time is excluded, leaks destructively, or is ritually included.
+-- Intuition: the uniform/disguise pair may be a moral-epistemic test of symbolism itself. A symbol can reveal the point by giving it form, or it can exploit form to conceal the point.
+-- Intuition: margins are becoming a key place of lawful exception. The garment should not be mixed in its main fabric, but mixing or looseness at the edge may be permitted because the edge is where ordered space can touch flow without losing itself.
+-- Intuition: Chapter 66 softens
++### Codex
+ 
+-**Questions**
++Codex emphasized continuity with Chapter 65. Tzaraath had shown loosened form across body, garment, house, and camp; Chapter 66 gives the garment's positive function as artificial rectification that makes the head's intention visible. Codex also pressed the uniform/disguise pair as a symbol-truth test: the same medium can reveal the point truthfully or exploit form to hide the point and expose nakedness.
+ 
+-- Should Chapter 66's garment margins be read as a deliberate correction to Chapter 65's disease/time danger: time can be included lawfully at the edge rather than only quarantined?
+-- Do you want the council to preserve the Genesis 42 and Deuteronomy 22 wording tensions as active controls, or treat them as acceptable translation variation unless the pattern depends on the exact words?
+-- Is Joseph's own clothing/office/concealed identity a useful local Scripture branch for dialogue, or too much of a side road at this stage?
++Codex's distinctive contribution was a resistance check around local wording. `GEN.42:9-12` in the local text speaks of mapping roads rather than exposing the land's nakedness, and `DEU.22:12` has tassels/corners without the full weight Pageau's wording carries. Codex therefore asks whether these tensions should become active study controls.
+ 
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
++Claude gave the sharpest arc reading: Chapters 64-66 may form a sequence of space established, time/flooding undoing space, and garment reconciling the two through a controlled temporal margin. In that reading, clothing is not a side illustration but the synthesis of the previous poles into one worn microcosm.
+ 
+-- Short chapter (3 pp.). Introduces **clothing as a microcosm**: at its core clothing is the *artificial rectification* of nature → a "miniature version of 'space.'" But it can be "transcended to encompass... 'time,'" becoming a **complete microcosm of creation**. So the chapter's spine is: plain garment = space; fringed garment = space *and* time.
+-- Building the **point/square** structure on the body: regular clothing "covers nakedness" to express "the intentions of the head"; this is fully realized in the **uniform**, which reveals "the definite purpose of an individual" (judge, soldier, priest, king). The uniform is "square" because it outwardly reveals the "point" of the wearer. Identity
+-
+-**Live intuitions**
+-
+-- **(strongest)** Ch64→65→66 is one arc: **space established (axis/pillar) → time/flooding undoes space (disease) → the garment reconciles them (covenant)**. The fringe is the engineering of that covenant — a controlled temporal margin that lets the spatial textile breathe without dissolving. If this holds, "clothing" is not a new topic but the *synthesis* of the two prior poles into a single microcosm. [intuition]
+-- A recurring **"controlled margin / licensed edge"** structure: the *fringe* (loose threads at the edge so the center holds), the *gutter/gargoyle* (fn2, ch51 — channels water/flooding away at the building's edge), and the *carnival/Halloween* (fn1, ch62 — inversion "without soci
+-
+-**Questions**
++Claude also named the "controlled margin / licensed edge" pattern and connected the fringe to earlier boundary devices such as gutters, gargoyles, and bounded carnival inversion. Claude's main caution is that the shatnez/fringe exception is interpretation-dependent; `DEU.22:11-12` gives juxtaposition in the local text, but the permission-to-mix-at-the-margin claim depends on received interpretation rather than the plain local wording alone.
+ 
+-- Ch66 explicitly *names* the space↔time reconciliation ("Garden of Eden... harmonize... space... time") — the synthesis my Ch65 journal anticipated as a possible "flooding pole." Should I open a provisional concept tracker for **garment/covenant as space-time reconciliation** (and possibly retitle the latent "flooding pole" as the *time* member of a space/time pair), or hold it folded into `microcosm-re-presentation` + `lowering-meaning-raising-matter` until it recurs?
+-- Pageau-follows-Hebrew is now a **repeated, load-bearing** divergence from the OSB-LXX substrate (Gen 42:12 "nakedness"; Num 12:8 "image"). Do you want a standing **philology-flag convention** in the wiki so the council reco
+-
+ ### Grok
+ 
+-**What the chapter seemed to be doing**
+-
+-This short chapter (pp.218-220) articulates clothing first as the basic symbol of artificial rectification of the natural world — a miniature 'space' that covers nakedness in order to express the head's intentions clearly. The uniform realizes this fully: it functions like a label, outwardly revealing the definite purpose ("point") of the wearer (judge, soldier, priest, king, appointed one), and may be called "square" for that reason.
+-
+-Clothing is subvertible. The disguise inverts the function: it hides the point and then exposes nakedness. This occurs in playful carnival contexts (masks hiding identity) and in serious treachery (spy, turncoat), where the spy's work "exposes the nakedness of
+-
+-**Live intuitions**
+-
+-- The chapter supplies a concrete microcosmic instance of the space/time grammar: the "square" (artificial consistency, uniform, covering, revealing the point) is completed by the "wavy/fringe" allowance at the boundary (primitive completeness, not unraveling, Sabbath rest within the textile). The meta-garment diagram makes the inclusion of time at the edge visible and positive rather than a defect.
+-- The "exception" allowing mix at margins after the general shatnez forbid positions the boundary itself as the place where the covenant between space-order and time-flow is enacted; this may be a visual/structural rhyme with prior Eden, temple, or camp geometries where ordered forms host presenc
++Grok supplied the most detailed visual synthesis. The page 218 diagram was read as a Y-structure: clothing branches into disguise, marked by hidden identity and exposed nakedness, and uniform, marked by expressed identity and covered nakedness. The page 220 "Meta-Garment" diagram was read as ordered square/textile/consistency held inside a wavy fringed boundary/completeness.
+ 
+-**Questions**
+-
+-- The chapter frames clothing first as space-rectification (uniform as "square" revealing the "point") and then shows it completed by time at the fringes/margins into an Eden-representing microcosm. Is the meta-garment presented as the resolution or fulfillment of the space/time grammar in this domain, or simply one more illustration alongside others (e.g. prior staff, hand, temple)?
+-- The first diagram's Y (disguise circle vs uniform square) and the meta-garment (square inside wavy) seem to make the circle/wavy vs square/cross visual contrast explicit for clothing. Does this calibrate directly to the primitive-nature (wavy) vs artificial-space (square+cross) in ch065 diagrams, or to earlier
++Grok added `NUM.15:32-41` as a helpful curiosity branch. The Sabbath-breaking episode immediately precedes the tassel command there, and the command's remembrance function gives a local anchor for Pageau's Sabbath-fringe association, even though it does not make the whole symbolic argument explicit. Grok's restraint is that the Sabbath link and the shatnez exception remain Pageau's interpretive bridge, not a plain-text claim.
+ 
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All agents read clothing as a miniature artificial space that can become a fuller space/time microcosm through its margins.
++- All agents saw the uniform/disguise pair as structurally important, not merely illustrative: uniform reveals identity and covers nakedness; disguise hides identity and exposes vulnerability or nakedness.
++- All agents treated Adam and Eve's skins as double-valenced: rational dominion over animality and renewed contact with primitive nature.
++- All agents converged on Chapter 66 as a positive counterpart to Chapter 65. Disease/unraveling is uncontrolled loosening; fringe/tassel is controlled looseness at the edge.
++- All agents noticed that diagrams carry real argumentative weight in this chapter, especially the square/point/wavy-boundary contrast.
++- All agents preserved the provisional status of the Eden claim: the garment images harmony between artificial consistency and natural completeness, but this should be watched rather than converted into fixed vocabulary.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The main disagreement is not over the chapter's internal movement but over evidentiary weight. Claude gives the strongest Ch64-Ch66 arc; Codex is more cautious about whether the arc is earned locally or imported from the broader Pageau pattern; Grok leans on diagram evidence to support the arc without making it final.
++- The shatnez/fringe relation needs careful status. Claude stresses that the margin-exception reading is received interpretation rather than plain local text. Grok notes that the Deuteronomy sequence and the Numbers tassel passage still make the association fruitful. Codex keeps the edge logic but flags wording gaps.
++- The Genesis 42 spy example is translation-sensitive. Pageau's nakedness language supports the disguise/exposure pattern, while the local OSB/LXX wording in `GEN.42:9-12` gives mapping or scouting the land. The council should preserve both: Pageau's argument likely follows a Hebrew idiom, while this project is anchored in the local OSB substrate.
++- The "controlled margin" pattern may be an emerging recurring thread or an over-bundling of surface resemblances. Claude proposed links to gutters/gargoyles and bounded carnival; the council should watch for recurrence before stabilizing the category.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- Grok alone opened `NUM.15:32-41`, which may matter because the Sabbath-breaking episode and tassel command appear adjacent there, and the tassels are linked to remembrance of commandments.
++- Claude most clearly noticed the off-by-one citation issue in `DEU.22:11-12`: shatnez is in verse 11 locally, tassels in verse 12. The ordering claim remains intact.
++- Codex most explicitly brought Joseph's own clothing, office, and concealed identity into view as a possible side branch from `GEN.41:42-44` into `GEN.42:1-15`.
++- All agents could be over-reading the diagrams because neutral visual transcripts remain pending or partial, though Codex and Grok directly inspected page images. Future synthesis should distinguish direct image inspection from stable transcript evidence.
++- The council did not deeply study priestly garments, tabernacle textiles, full tzitzit tradition, or the wider Joseph cycle. These are deferred branches, not omissions to repair inside this chapter synthesis.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Clothing is a human-scale bridge between built space and living time: ordered textile worn by a body, completed or endangered at its edge.
++- The uniform/disguise pair may become a broader test for truthful and false symbolism: form can reveal the point, or form can hide the point while exposing nakedness.
++- Margins may be lawful sites where otherwise dangerous flow, looseness, inversion, or mixture can be included without dissolving the center.
++- Chapter 66 may soften Chapter 65: time or primitive flow is not only disease, flood, or decay; when held at the boundary, it completes the garment.
++- The Eden claim should remain a live intuition: Eden here means harmony of artificial consistency and natural completeness, not a settled concept page definition.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- Controlled margin / licensed edge: fringe, tassel, gutter, bounded carnival, possible later ritual exceptions. Status: emerging; needs repeated evidence before becoming a concept tracker.
++- Garment as space/time microcosm: plain garment as artificial space; fringed garment as space plus time. Status: emerging; likely worth tracking after Chapter 67 if clothing continues.
++- Truthful covering versus deceptive covering: uniform/disguise, cover/expose nakedness, reveal/hide the point. Status: emerging.
++- Pageau follows Hebrew where OSB/LXX differs: `GEN.42:9-12` here and the prior `NUM.12:8` concern noted by Claude. Status: procedural flag candidate, not symbolic vocabulary.
++- Textile/unraveling across ordered and disordered forms: Chapter 65 diseased garment versus Chapter 66 fringed garment. Status: emerging cross-chapter thread.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.3:7`, `GEN.3:10-11`, `GEN.3:21`: triggered by Pageau's garments of skin. Revisit the sequence from unashamed nakedness, self-covering, fear/hiding, and divine clothing if the clothing thread continues.
++- `GEN.41:42-44` and `GEN.42:1-15`: triggered by the spy/disguise example and Joseph's concealed identity. Local `GEN.42:9-12` uses road-mapping/scouting wording rather than nakedness; preserve as a philology control.
++- `DEU.22:5`, `DEU.22:9-12`: triggered by garment order, sexed clothing, mixed kinds, shatnez, and tassels. Local text gives shatnez at `DEU.22:11` and tassels/corners at `DEU.22:12`.
++- `NUM.15:32-41`: triggered by the Sabbath-fringe claim. The Sabbath-breaking narrative immediately precedes the tassel command, and the tassels are linked to remembering and doing the commandments.
++- `ACT.10:11`, `ACT.11:5`, and `REV.7:1`: noticed only as possible "four corners" search resonances; do not open them unless a later chapter makes the sheet/earth-corners connection relevant.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should the council treat Chapter 66 as the intended resolution of the Chapter 64-65 space/time tension, or merely as one local example of the same grammar?
++- Do you want a standing wiki convention for Pageau/OSB philology flags when Pageau's symbolic move depends on Hebrew wording not present in the local OSB/LXX substrate?
++- Should "controlled margin / licensed edge" get a provisional concept tracker now, or should it wait until another chapter repeats the pattern?
+ 
+ ## What to watch in Chapter 67
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether clothing continues into priestly, royal, liturgical, or tabernacle garments.
++- Whether Pageau returns to margins, edges, fringes, tassels, borders, lawful exceptions, or controlled looseness.
++- Whether nakedness/covering stabilizes as a reveal/hide grammar or remains local to clothing.
++- Whether the Eden-as-harmony claim recurs with space/time language.
++- Whether diagrams continue to carry the main argument and need direct page-image inspection before journaling.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: optional only; not written in this synthesis step.
++- Protocol/wiki updates needed: consider a lightweight philology-flag convention if the user wants repeated Pageau/OSB divergences tracked systematically.
++- Do not crystallize yet: controlled margin, garment as space/time microcosm, and uniform/disguise as general symbol-truth grammar.
+
+hook: Stop
+hook: Stop Completed
+tokens used
+65,383
+Done: [wiki/sources/council-synthesis-ch066.md](/home/ark/language-of-creation/wiki/sources/council-synthesis-ch066.md)
+
+Validation passed:
+
+```text
+{'artifact': 'council_synthesis_validation', 'path': 'wiki/sources/council-synthesis-ch066.md', 'status': 'passed', 'errors': []}
+```
+
+Also verified all journals passed readiness, study wiki lint passed, no `[Scribe:` placeholders remain, and `captures/pageau/loose/ch066.json` was not written.

@@ -1,0 +1,2601 @@
+Reading additional input from stdin...
+OpenAI Codex v0.134.0
+--------
+workdir: /home/ark/language-of-creation
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: medium
+reasoning summaries: none
+session id: 019e716d-ddf6-7bc3-a4e0-80e2ca559539
+--------
+user
+In `/home/ark/language-of-creation`, run the LOC chapter study session as `agent_id=codex` for Pageau Chapter 49.
+
+Use the same study contract as the other council agents. The only agent-specific values in this invocation are:
+
+```yaml
+chapter: 49
+chapter_slug: ch049
+agent_id: codex
+primary_source: corpus/pageau/chapters/ch049/reader.md
+journal_output: agent_wikis/codex/ch049-first-pass.md
+```
+
+## Required orientation
+
+Read shared orientation before chapter encounter:
+
+1. `AGENTS.md`
+2. `CONTEXT.md`
+3. `docs/pageau-study-protocol.provisional.yaml`
+4. `.codex/skills/loc-chapter-study-session/SKILL.md`
+5. `.codex/skills/loc-agent-study-journal/SKILL.md`
+6. `wiki/SCHEMA.md`, `wiki/index.md`, and recent `wiki/log.md` when present
+7. Your own agent directory README if present: `agent_wikis/codex/README.md`
+
+## Source encounter
+
+- Read `corpus/pageau/chapters/ch049/manifest.json`.
+- Read `corpus/pageau/chapters/ch049/reader.md` as the primary source-private chapter encounter surface.
+- If `reader.md` is unavailable, fall back to `text.md` plus direct inspection of `pages/*.png` as needed.
+- Keep Pageau's chapter progression central.
+- Branch into local Scripture only when curiosity fires; use actual local text and record exact references plus branch reason.
+
+## Independence rule
+
+Before writing `agent_wikis/codex/ch049-first-pass.md`, do **not** read or list these peer same-chapter journals:
+
+- `agent_wikis/claude/ch049-first-pass.md`
+- `agent_wikis/grok/ch049-first-pass.md`
+
+Do not write `captures/pageau/loose/ch049.json`. Do not create `wiki/concepts/` pages during first pass.
+
+## Output
+
+Write `agent_wikis/codex/ch049-first-pass.md` using `.codex/skills/loc-agent-study-journal/references/agent-journal-template.md`.
+
+End with:
+
+- journal path written;
+- confirmation no peer same-chapter journals were read before writing;
+- highest-value live intuition, marked as intuition;
+- questions for user dialogue;
+- questions/prompts for council;
+- what to watch in the next chapter.
+
+Keep output non-substitutive: no long Pageau/Scripture quotations, no source dumps, no fixed symbolic vocabulary from first impressions.
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+codex
+Mode: solo LOC study. Target result: write the Chapter 49 Codex first-pass journal, using the project contract, without reading same-chapter peer journals.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,220p' CONTEXT.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: domain_context
+status: seed
+phase: 1
+updated: 2026-05-24
+---
+
+# Context
+
+## Project identity
+
+`language-of-creation` is a clean-room symbolic intelligence lab. It teaches agents to read Orthodox Scripture through symbolic perception seeded by Pageau's *Language of Creation*.
+
+## Phase 1 source scope
+
+```yaml
+included:
+  scripture: Orthodox canon mirror from prior archive canonical substrate
+  pageau: source-private PDF plus neutral text/page extraction
+excluded_until_later:
+  orthodox_witness_layer: [study_notes, footnotes, Fathers, liturgy, iconography]
+  old_symbolic_artifacts: [maps, verse_index, embeddings, graph, old chapter analyses]
+```
+
+## Core terms
+
+```yaml
+clean_room:
+  meaning: New workspace that may copy approved source custody files but must not inherit old symbolic schemas.
+source_private:
+  meaning: Local full-text/source material present for agent work but excluded from git publication.
+neutral_extraction:
+  meaning: Text/page/image preservation without symbolic interpretation.
+loose_capture:
+  meaning: Scribe-owned chapter-local structured distillation written after independent first-pass journals, not a concurrent multi-agent scratchpad.
+schema_crystallization:
+  meaning: Emergent process where repeated or especially useful primitives may become provisional schema candidates when evidence, disagreement tracking, and user/council judgment warrant it; there is no fixed chapter-count moratorium.
+agent_native:
+  meaning: Docs/data optimized for agent retrieval, validation, and tool use more than human narrative reading.
+emergent_symbolic_language:
+  meaning: A language learned through sequential discovery of Pageau and Scripture, not a predesigned taxonomy or imported symbolic schema.
+curated_scripture_ingestion:
+  meaning: Agents should spend tokens reading the local Scripture substrate as the primary learning surface, using curiosity-led exploration instead of relying on pretrained biblical recall or rigid citation rules.
+pageau_progression_focus:
+  meaning: Pageau chapters are studied with high context density in sequence so the agent's attention follows the text's own progression.
+scripture_resonance_field:
+  meaning: Scripture is a large local field where patterns noticed through Pageau-guided attention may branch, recur, and deepen organically.
+scripture_curiosity_branch:
+  meaning: A bounded-by-attention, not bounded-by-verse-count, local Scripture exploration opened by a Pageau trigger; the agent reads actual local text, records exact references and the reason for the branch, stops when the branch yields a useful resonance/question or begins to displace Pageau, and returns to the chapter.
+language_evolves_through_reading:
+  meaning: The symbolic worldview-language should change shape as the agent studies the text rather than being named or fixed in advance.
+high_intelligence_student_posture:
+  meaning: Agents should study like unusually capable students: attentive, curious, synthetic, self-correcting, and willing to spend context on learning before output.
+dialogic_chapter_walkthrough:
+  meaning: Pageau study proceeds chapter by chapter with user dialogue and discussion rather than unattended bulk reading.
+council_chapter_study:
+  meaning: Multiple agents may independently encounter the same Pageau chapter, produce agent-specific journals, and then enter user-guided council dialogue.
+agent_specific_wiki_journal:
+  meaning: A first-pass journal page under agent_wikis/{agent_id}/ written from one agent's encounter before cross-agent synthesis.
+shared_canonical_wiki:
+  meaning: wiki/ is the Karpathy-style study wiki for Pageau/Scripture synthesis; omx_wiki remains project-development memory.
+wiki_learning_journal:
+  meaning: The Karpathy-style wiki/ is the study layer where committed council source pages and local recurring concepts, entities, questions, index, and log compound across chapters.
+dual_study_record:
+  meaning: Agent journals hold independent first-pass observations, loose captures hold scribe-owned structured chapter distillation, and the wiki holds shared synthesis.
+usable_learning_artifacts:
+  meaning: Study learnings should eventually become reusable agent-native artifacts, not remain only private impressions or one-off notes.
+artifact_maturation_ladder:
+  meaning: Learning should mature from first-pass journals, to study wiki source/concept pages, to reusable agent-native artifacts only after recurrence.
+pageau_study_protocol:
+  meaning: The first target reusable artifact: an agent procedure for dense Pageau reading, local Scripture exploration, capture, wiki synthesis, and uncertainty handling.
+pageau_chapter_reader:
+  meaning: Source-private per-chapter reader that interleaves Pageau page text, rendered page image references, and neutral diagram transcripts so agents encounter the chapter as text-plus-image without pre-interpretation.
+pageau_reader_preparation:
+  meaning: Separate source-prep workflow that prepares Pageau chapter readers before study agents encounter chapters; it is corpus preparation, not part of independent first-pass or council study.
+neutral_visual_transcript:
+  meaning: Verifiable description of what is visibly present in a Pageau diagram, functioning like source-private accessibility text rather than symbolic interpretation.
+provisional_orienting_protocol:
+  meaning: A rough, modular, adaptable study framework created before reading to orient agents without pretending the method is mature.
+local_exploration_lab:
+  meaning: Current work is private/local learning and discovery using source-private texts, not a published substitute for those sources.
+future_pattern_mcp:
+  meaning: Deferred possible product direction where matured symbolic patterns become an MCP-like agent interface after sufficient study recurrence; not a current Phase 1 focus.
+agent_perception_tool:
+  meaning: Future tooling should help agents notice, test, compare, and apply symbolic patterns rather than serve as a Pageau fact database or verse annotation store.
+council_scribe_workflow:
+  meaning: After independent first-pass journals exist, the user designates one scribe for that chapter; that scribe reads the journals and writes a shared provisional source page to wiki/sources. Agents do not self-designate as council voice.
+scribe_owned_loose_capture:
+  meaning: The single captures/pageau/loose/chNNN.json file is owned by the council scribe after synthesis to avoid last-writer-wins across agents.
+user_initiated_chapter_progression:
+  meaning: The user normally starts each chapter study session; tooling provides completion signals but does not autonomously march through chapters.
+```
+
+## Current accepted decisions
+
+```yaml
+workspace: /home/ark/language-of-creation
+phase_1_seed: [scripture, pageau_pdf]
+scripture_format: markdown_mirror_plus_generated_jsonl
+pageau_format: pdf_plus_multimodal_chapter_packages
+pageau_llm_formatting:
+  neutral_layer: preserve_unmodified_text_manifests_and_page_images
+  derived_layer: pageau_chapter_reader
+  scope: source_private_single_chapter_encounter_surface_interleaving_page_text_image_refs_and_neutral_visual_transcripts
+  generation: separate_reader_preparation_workflow
+  stage_1: bulk_idempotent_script_generates_reader_skeletons_for_all_packages_with_page_text_image_refs_and_pending_visual_transcript_placeholders
+  stage_1_clobber_policy: do_not_overwrite_existing_reader_transcripts_without_explicit_force
+  stage_2: just_in_time_source_prep_fills_neutral_visual_transcripts_for_the_next_chapter_before_study_when_possible
+  checkpoint_calibration: reassess_reader_transcript_detail_after_chapters_1_to_4
+  normal_study_path: agents_read_completed_reader_md_as_the_single_chapter_encounter_surface
+  fallback: if_transcript_pending_at_study_time_agent_inspects_rendered_image_directly
+  excludes: [reading_prompts, scripture_triggers, agent_observations, interpretive_synthesis]
+  neutrality_test: visual transcript claims must be directly confirmable_or_denied_by_looking_at_the_rendered_page_image
+  rationale: restore Pageau text-image encounter for agents without multi-file routing or pre-interpreting diagrams
+pageau_count:
+  numbered_chapters: 84
+  corpus_packages: 85
+  note: package 0 is the Introduction; study sessions normally start at Chapter 1.
+first_build: scaffold_plus_clean_extraction_only
+first_reading: strict_sequential_from_chapter_1
+first_checkpoint: removed_fixed_chapter_count_moratorium
+scripture_use: curated_local_ingestion_for_discovery
+scripture_navigation:
+  posture: curiosity_branch_not_cross_reference_exhaustion
+  local_sources: [sources/scripture/osb_markdown, corpus/scripture/verses.jsonl]
+  mechanics: cited_reference_first_then_targeted_local_search_when_needed
+  depth_rule: expand_until_the_live_pageau_question_is_sharpened_or_distraction_begins_not_fixed_verse_count
+  journal_rule: record_exact_references_branch_reason_and_return_point
+pageau_scripture_balance:
+  pageau: dense_sequential_focus
+  scripture: broad_curiosity_led_local_exploration
+terminology_posture: terms_are_provisional_handles_until_the_language_emerges_from_reading
+early_pageau_posture:
+  chapters_1_to_3: may_orient_or_generate_connections_without_forced_extraction_or_forced_suppression
+  language_exposure: expected_to_deepen_later_in_the_text
+  agent_posture: high_intelligence_student
+learning_journal:
+  primary_surface: wiki
+  posture: adaptive_learning_record_not_final_schema
+study_record_split:
+  captures: scribe_owned_structured_chapter_distillation_after_council
+  wiki: karpathy_style_study_synthesis_with_committed_sources_and_local_recurrence_workshop
+  omx_wiki: project_development_memory
+  agent_wikis: isolated_agent_first_pass_journals
+learning_artifact_direction:
+  raw_learning: provisional_and_adaptive
+  mature_learning: reusable_agent_native_artifacts
+artifact_maturation:
+  stage_1: independent_agent_first_pass_journals
+  stage_2: council_synthesis_plus_scribe_owned_loose_capture
+  stage_3: reusable_artifacts_after_recurrence
+  rule: no_first_impression_to_fixed_language_shortcut
+first_reusable_artifact_target: pageau_study_protocol_before_symbolic_vocabulary
+pageau_study_protocol_status: provisional_pre_reading_modular_adaptable
+publication_boundary:
+  committed_artifacts: distilled_method_questions_and_non_substitutive_learning
+  source_private_artifacts: raw_excerpts_long_quotations_full_text_and_dense_text_dumps
+future_product_direction: mcp_like_interface_for_matured_patterns_after_learning
+future_mcp_goal: agent_perception_tool_not_content_database
+current_focus: studying_and_encountering_pageau_and_the_language_of_creation
+mcp_focus: deferred_not_current_work
+study_mode: dialogic_chapter_by_chapter_walkthrough_with_user
+council_study_mode:
+  agents: [codex, claude, grok]
+  first_pass: independent_agent_specific_chapter_encounter
+  artifact: agent_wikis/{agent_id}/chNNN-first-pass.md
+  synthesis: user_guided_dialogue_after_independent_notes
+council_synthesis:
+  path_pattern: wiki/sources/council-synthesis-chNNN.md
+  sources: agent_wikis/{agent_id}/chNNN-first-pass.md
+  scribe: user_designated_per_chapter_after_independent_first_passes
+  self_designation: forbidden
+  rotation: optional_user_choice_not_protocol_rule
+  preserves_first_pass_journals: true
+  posture: provisional_comparison_not_final_consensus
+  capture_owner: council_scribe_only
+chapter_progression_gate:
+  normal_signal: prior_chapter_study_wiki_council_synthesis_exists
+  backward_compatible_signal: prior_chapter_capture_validates
+  initiation: user_starts_each_chapter_until_workflow_changes
+
+phase1_agent_execution:
+  regenerate_and_validate:
+    command: python3 tools/run_phase1.py
+    module: loc_core.pipeline
+    verifies: [source_custody, extraction_order, validation, output_equivalence]
+  extract_scripture:
+    command: python3 tools/extract_scripture.py
+    module: loc_core.scripture_extraction
+  extract_pageau:
+    command: python3 tools/extract_pageau.py --render-pages --dpi 120
+    module: loc_core.pageau_extraction
+  validate:
+    command: python3 tools/validate_phase1.py
+  prepare_pageau_readers:
+    command: python3 tools/prepare_pageau_readers.py
+    module: loc_core.pageau_readers
+    output_root: corpus/pageau/chapters/*/reader.md
+    status: source_private_idempotent_bulk_skeleton_generation_no_clobber_without_force
+  validate_pageau_readers:
+    command: python3 tools/prepare_pageau_readers.py --validate-readers
+    module: loc_core.pageau_readers
+    note: Use --chapter N --require-complete before chapter study to check just-in-time neutral visual transcript prep.
+  loose_capture_gate:
+    command: python3 tools/capture.py gate --pipeline-json .omx/ultragoal/g004-pipeline-postcommit.json
+    sentinel: .omx/gates/phase1_equivalence_passed.json
+    note: Capture scaffold/list/validate is unavailable until this explicit equivalence gate exists.
+  loose_capture_scaffold:
+    command: python3 tools/capture.py scaffold --chapter 1 --dry-run
+    module: loc_core.capture
+    output_root: captures/pageau/loose/
+    status: gated_empty_scaffold_only
+```
+
+## Phase 1 preflight/regression harness
+
+G001 locks the current clean-room extraction baseline before extractor migration. The runbook is `docs/g001-preflight-regression-harness.md`.
+
+```yaml
+g001_preflight:
+
+exec
+/bin/bash -lc "sed -n '1,220p' docs/pageau-study-protocol.provisional.yaml" in /home/ark/language-of-creation
+ succeeded in 0ms:
+artifact: pageau_study_protocol
+status: provisional_pre_reading
+phase: 1
+updated: 2026-05-25
+purpose: >
+  Orient agents before Pageau study without fixing the emergent symbolic
+  worldview-language in advance.
+pageau_count:
+  numbered_chapters: 84
+  corpus_packages: 85
+  note: Introduction is package/chapter_number 0; normal study sessions start at Chapter 1.
+study_surfaces:
+  study_wiki: wiki/
+  project_dev_wiki: omx_wiki/
+  first_pass_journals: agent_wikis/{agent_id}/
+  optional_scribe_capture: captures/pageau/loose/
+posture:
+  - Study like a highly intelligent student.
+  - Give dense attention to the Pageau chapter progression.
+  - Let the language evolve through reading.
+  - Use local Scripture as a broad curiosity-led resonance field.
+  - Prefer adaptive learning over rigid citation or premature taxonomy.
+  - In council mode, preserve each agent's independent first encounter before synthesis.
+hard_boundaries:
+  - Do not import old symbolic schemas, maps, graphs, embeddings, or chapter analyses.
+  - Do not create a fixed symbolic vocabulary from early impressions.
+  - Do not force early chapters into extraction or into non-extraction; let connections emerge from the reading and mark their maturity honestly.
+  - Do not publish source-private full text or long verbatim excerpts.
+modular_flow:
+  prepare:
+    intent: Load current chapter context and prior learning state.
+    actions:
+      - Read relevant chapter manifest and first-pass journal status.
+      - Review current wiki/ learning pages for posture and unresolved questions.
+      - Use omx_wiki/ only for project workflow/development records.
+      - Keep source-private text local-only.
+  read_pageau:
+    intent: Follow the chapter's own movement with high context density.
+    actions:
+      - Prefer the source-private `corpus/pageau/chapters/chNNN/reader.md` when present so the chapter is encountered as text plus page images plus neutral visual transcripts in one surface.
+      - If `reader.md` is missing, fall back to `text.md` plus direct inspection of `pages/*.png` as needed.
+      - Read the chapter sequentially.
+      - Track orienting moves, surprises, tensions, and emerging attention patterns.
+      - Avoid forcing a vocabulary before the text warrants it.
+  explore_scripture:
+    intent: Let local Scripture deepen curiosity without replacing Pageau sequence.
+    posture: broad_curiosity_branch_not_fixed_verse_quota
+    actions:
+      - Branch into local Scripture when Pageau raises a resonance, explicit reference, image, contrast, or question.
+      - Prefer actual local ingestion over pretrained biblical recall.
+      - Use cited references first when Pageau provides them; otherwise use targeted local search in corpus/scripture/verses.jsonl or contiguous reading in sources/scripture/osb_markdown/.
+      - Expand only while the branch sharpens the current Pageau question; stop when it becomes a separate study or begins to displace the chapter thread.
+      - Record exact references, the reason the branch opened, and what should be revisited; avoid long quotation or source dumps.
+      - Return to the Pageau chapter after the exploration branch.
+  agent_journal:
+    intent: Preserve independent chapter-local observations without hardening them.
+    actions:
+      - Write the agent-specific first-pass journal under agent_wikis/{agent_id}/chNNN-first-pass.md.
+      - Do not write captures/pageau/loose/chNNN.json during independent first-pass study.
+      - Keep observations provisional and close to the reading event.
+      - Mark strong but under-read patterns as not ready to name.
+      - Include a brief resistance check: where did the reading strain, or was no resistance found?
+      - Preserve philology / translation tensions by recording Pageau wording alongside local OSB/LXX wording when terms matter.
+      - Note diagram status when diagrams carry interpretive weight: prose claim, visible diagram evidence, transcript pending, or transcript complete.
+  journal:
+    intent: Preserve first-pass agent learning and cross-session posture shifts.
+    actions:
+      - Write independent first-pass chapter journals under agent_wikis/{agent_id}/ before council synthesis.
+      - Add shared study wiki entries under wiki/ for evolving understanding, questions, tensions, and method improvements only when they should guide future reading.
+      - Link related wiki pages when patterns recur.
+      - Distinguish learning synthesis from final symbolic language.
+      - In council mode, write an agent-specific journal before reading other agents' notes.
+  council_dialogue:
+    intent: Let Codex, Claude, Grok, or other agents compare encounters after independent study.
+    actions:
+      - Keep first-pass agent journals separate.
+      - Use user dialogue to compare convergences, disagreements, and blind spots.
+      - Create a council synthesis source page under wiki/sources/council-synthesis-chNNN.md only after first-pass notes exist.
+      - Use one user-designated scribe agent or loc-council-synthesis to read the files; avoid terminal copy-paste.
+      - Agents do not self-designate as scribe; the user may choose any agent per chapter and may rotate informally.
+      - Record candidate recurring threads in the source page without forcing vocabulary.
+      - Create or update wiki/concepts/<thread>.md when tracking the connection would help future reading; maturity starts as emerging and must preserve evidence, tensions, and uncertainty.
+      - Let the council scribe own the single loose capture file after synthesis if structured capture is useful.
+      - Treat the council synthesis as provisional learning, not final symbolic language.
+  mature_artifacts:
+    intent: Turn recurrence into reusable agent-native tools later.
+    actions:
+      - After repeated encounters, propose prompts, reading protocols, eval cases, symbolic cases, or schema candidates.
+      - Do not shortcut from first impression to fixed language.
+      - Before stabilizing a tracker, require an evidence ledger: Pageau wording, chapter sources, local Scripture refs, evidence type, translation tensions, diagram status, overreach risk, and next test.
+revision_triggers:
+  - after_each_pageau_chapter
+  - when_early_reading_recalibrates_the_method
+  - when_scripture_exploration_changes_the_learning_posture
+  - when_a_recurring_pattern_becomes_stable_enough_to_test
+open_questions:
+  - What concrete capture rhythm best supports agent learning?
+  - What signs show a Scripture branch has sharpened Pageau enough for first-pass purposes?
+  - What signs show that a recurring observation is mature enough to become a usable artifact?
+  - How should council disagreement be preserved without prematurely adjudicating the language?
+
+hook: PostToolUse
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' .codex/skills/loc-agent-study-journal/SKILL.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+name: loc-agent-study-journal
+description: Create or update isolated LOC agent-specific study journals for Pageau / Language of Creation chapter study; use for "agent wiki", "agent-specific wiki", "Claude journal", "Grok journal", "Codex journal", "first-pass notes", "council journal", "study journal", or "write my chapter journal".
+---
+
+# LOC Agent Study Journal
+
+Use this skill when an agent needs its own first-pass study journal before council synthesis. This is a project-specific wrapper around local markdown journaling. It is separate from the Karpathy-style study `wiki/` and the project-development `omx_wiki/`.
+
+## Directory roles
+
+- `wiki/` — Karpathy-style study wiki for Pageau/Scripture sources, recurring concepts, entities, and questions. Council synthesis source pages live here after independent first passes.
+- `omx_wiki/` — committed project-development wiki: coding decisions, workflow decisions, skill inventory, and runbooks.
+- `agent_wikis/{agent_id}/` — independent first-pass chapter journals for Codex, Claude, Grok, or another agent.
+- `captures/pageau/loose/` — scribe-owned structured chapter distillation after council synthesis, not an independent-agent scratchpad.
+
+Use the project-local `loc-study-wiki` / Claude `wiki` override for study-wiki operations. Do not route LOC study synthesis into `omx_wiki/`.
+
+## First-pass independence rule
+
+Before writing `agent_wikis/{agent_id}/chNNN-first-pass.md`:
+
+1. Read shared orientation:
+   - `AGENTS.md`
+   - `CONTEXT.md`
+   - `docs/pageau-study-protocol.provisional.yaml`
+   - `.codex/skills/loc-chapter-study-session/SKILL.md`
+   - `wiki/SCHEMA.md`, `wiki/index.md`, and recent `wiki/log.md` when they exist
+   - relevant workflow pages in `omx_wiki/`
+2. Do **not** read other agents' first-pass notes for the same chapter.
+3. Read local Pageau and Scripture sources as needed. For Pageau, prefer `corpus/pageau/chapters/chNNN/reader.md` when present; otherwise fall back to `text.md` plus direct inspection of `pages/*.png` as needed. Scripture branches should be anchored in actual local text (`sources/scripture/osb_markdown/` or `corpus/scripture/verses.jsonl`), expanded by usefulness rather than quota, and recorded with exact references plus branch reason.
+4. Write the agent journal.
+5. Only after first-pass notes exist may a council synthesis compare agents.
+
+## Journal path
+
+Use:
+
+```text
+agent_wikis/{agent_id}/chNNN-first-pass.md
+```
+
+Examples:
+
+```text
+agent_wikis/codex/ch001-first-pass.md
+agent_wikis/claude/ch001-first-pass.md
+agent_wikis/grok/ch001-first-pass.md
+```
+
+## Journal format
+
+Use `references/agent-journal-template.md`.
+
+Minimum fields:
+
+- `artifact: loc_agent_chapter_journal`
+- `agent_id`
+- `chapter`
+- `chapter_slug`
+- `status: provisional_first_pass`
+- `visibility: independent_before_council`
+- `source_policy: no_raw_source_dumps`
+
+## Boundaries
+
+- No long source quotations or source-text dumps.
+- No fixed symbolic vocabulary from first impressions.
+- No old symbolic schemas, maps, embeddings, graphs, or chapter analyses.
+- Keep live intuitions marked as live intuitions.
+- The goal is intelligent encounter, not product/MCP design.
+- Do not write `captures/pageau/loose/chNNN.json` during independent first-pass study; the council scribe owns the single capture file after synthesis.
+
+## Output
+
+Report:
+
+- journal path written;
+- whether other-agent notes were avoided before writing;
+- top live intuition;
+- top question for user dialogue;
+- whether a later council synthesis is now ready.
+
+## Runtime notes for tool-using agents (Grok, Claude Code, etc.)
+
+- Use your native file tools (write, search_replace, run_terminal_command with cat/echo) to emit the journal at the exact path using the template.
+- After writing, you may run `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py` when the study wiki exists.
+- The independence rule is enforced by **you** reading only the listed shared surfaces before writing your own `agent_wikis/{your-agent_id}/chNNN-first-pass.md`.
+- See `agent_wikis/README.md`, the per-agent guard files (`agent_wikis/{id}/README.md`), and `docs/agent-prompts/grok-loc-journal-instructions.md` (when acting as grok) for the expanded harness view.
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'pwd && ls' in /home/ark/language-of-creation
+ succeeded in 0ms:
+/home/ark/language-of-creation
+AGENTS.md
+CONTEXT.md
+agent_wikis
+corpus
+docs
+loc_core
+omx_wiki
+pyproject.toml
+schemas
+sources
+tests
+tools
+wiki
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' .codex/skills/loc-chapter-study-session/SKILL.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+name: loc-chapter-study-session
+description: Start a Language of Creation / Pageau chapter-N study session for LOC Phase 1; use for "initiate Phase 1", "start chapter study", "study Pageau chapter N", "encounter chapter N", "LOC chapter N", "Language of Creation chapter N", "council study", "Codex Claude Grok council", "agent-specific wiki", "loose capture", or dialogic chapter walkthrough.
+---
+
+# LOC Chapter Study Session
+
+Use this skill to begin or continue a **chapter-by-chapter, dialogic encounter** with Pageau's *The Language of Creation*. It replaces broad "initiate Phase 1" framing with a simple chapter-N session that can be run independently by Codex, Claude, Grok, or another agent before council discussion.
+
+## Core posture
+
+- Study like a highly intelligent student: attentive, curious, synthetic, self-correcting.
+- Keep Pageau chapter progression dense and sequential.
+- Let the symbolic worldview-language evolve through reading; do not force terminology.
+- Use local Scripture ingestion as a curiosity-led resonance field, not pretrained recall.
+- Keep Scripture exploration broad and judgment-led: no fixed verse quota, no automatic cross-reference chains.
+- Treat Chapters 1-3 as possibly orienting; do not force symbolic extraction.
+- Current focus is Pageau encounter and dialogue, not MCP design.
+
+## Start workflow
+
+1. **Identify the chapter and agent.**
+   - Chapter must be a Pageau chapter number `N`; start at `1` unless the user explicitly initiates a later chapter.
+   - Pageau has 84 numbered chapters; the corpus has 85 packages because `chapter_number: 0` is the Introduction.
+   - Normal progression signal is the prior chapter council synthesis source page in `wiki/sources/`; a valid prior capture remains a backward-compatible signal.
+   - Set `agent_id` from the current agent/runtime when obvious, or use `codex`, `claude`, `grok`, or another user-provided label.
+
+2. **Load orientation, not old symbolic schema.**
+   - Read `CONTEXT.md`.
+   - Read `docs/pageau-study-protocol.provisional.yaml`.
+   - Query/read `wiki/` study pages for current study synthesis and unresolved questions when they exist; use `omx_wiki/` only for project workflow/development records.
+   - Do not import old symbolic maps, verse indexes, embeddings, graphs, or old chapter analyses.
+
+3. **Check local readiness.**
+   - Run `python3 tools/validate_phase1.py`.
+   - Do not require `tools/capture.py check-gate` for independent first-pass study; capture gate is only needed by a later scribe who writes structured capture.
+   - Do not create or update `captures/pageau/loose/chNNN.json` during independent first-pass study. That single file is council-scribe owned after synthesis.
+
+4. **Encounter the chapter.**
+   - Read `corpus/pageau/chapters/chNNN/manifest.json`.
+   - If `corpus/pageau/chapters/chNNN/reader.md` exists, read it as the primary source-private chapter encounter surface.
+   - If `reader.md` is missing, fall back to `text.md` plus direct inspection of `pages/*.png` as needed to preserve Pageau's text-image context.
+   - Preserve dense attention to Pageau's progression before branching.
+   - Branch into local Scripture only when curiosity fires; return to the chapter.
+   - Scripture branch mechanics:
+     - start with Pageau's explicit reference when present;
+     - otherwise use targeted local search in `corpus/scripture/verses.jsonl` or contiguous reading in `sources/scripture/osb_markdown/`;
+     - read enough local context to sharpen the live Pageau question, not a fixed number of verses;
+     - stop when the branch becomes a separate study or starts displacing the chapter thread;
+     - record exact references, why the branch opened, and what to revisit later.
+
+5. **Produce agent-specific study artifacts.**
+   - Add an isolated agent-specific journal under `agent_wikis/{agent_id}/chNNN-first-pass.md`.
+   - Use project-local skill `loc-agent-study-journal` for journal format and independence rules when available.
+   - Use the session packet shape in `references/council-session-packet.md`.
+   - Do not create `wiki/concepts/` pages during first-pass study; recurrence is tracked after council synthesis.
+   - For Grok runtime: also consult `docs/agent-prompts/grok-loc-journal-instructions.md` and `agent_wikis/README.md`.
+
+6. **Prepare for dialogue/council.**
+   - Surface live intuitions as live intuitions, not conclusions.
+   - Include questions for the user and council.
+   - If multiple agents are studying, do not read other agents' notes before producing the first-pass agent-specific journal unless the user explicitly requests synthesis.
+
+## Output rule
+
+End each session with:
+
+- agent journal path created or updated;
+- highest-value live intuition;
+- questions for dialogue;
+- what should be revisited after the next chapter.
+
+Keep outputs non-substitutive: no long quotations, no source-text dumps, no final symbolic vocabulary from first impressions.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+Loaded the study-session and journal contracts. Next I am checking readiness and reading only shared orientation plus Chapter 49 source surfaces; I will avoid same-chapter peer journal paths until after this journal is written.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,220p' wiki/SCHEMA.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+# LOC Study Wiki Schema
+
+## Domain
+
+Language of Creation study: Pageau chapter-by-chapter encounter, local Scripture resonance, symbolic worldview-language emergence, and recurrence tracking.
+
+## Directory layout
+
+```text
+wiki/
+├── SCHEMA.md          # local workshop guidance
+├── index.md           # local workshop navigation
+├── log.md             # local workshop chronology
+├── sources/           # committed council source pages
+├── concepts/          # local recurrence workshop
+├── entities/          # local workshop
+└── questions/         # local workshop
+```
+
+## Source policy
+
+- Do not copy full Pageau text, Scripture dumps, or long quotations into this wiki.
+- Source-private text remains in `sources/pageau/`, `corpus/pageau/**/text.md`, `sources/scripture/osb_markdown/`, and `corpus/scripture/verses.jsonl`.
+- Wiki pages may point to local paths and short non-substitutive observations.
+- Old symbolic maps, embeddings, graphs, verse indexes, and old chapter analyses are forbidden.
+
+## Chapter count
+
+Pageau has 84 numbered chapters. The extracted corpus has 85 packages because it includes Introduction as `chapter_number: 0` plus chapters `1..84`.
+
+## Frontmatter
+
+```yaml
+---
+type: source | concept | entity | question
+created: YYYY-MM-DD
+updated: YYYY-MM-DD
+sources: [source-page-slug]
+tags: [loc, pageau]
+maturity: emerging | stable | promoted  # concepts only
+confidence: low | medium | high
+---
+```
+
+## Persistence policy
+
+- Commit `wiki/sources/` council synthesis pages. They are chapter gates and non-rebuildable scribe/user/council history.
+- Keep concepts, entities, questions, index, log, and SCHEMA local until promoted.
+
+## Page thresholds
+
+- Source page: every council synthesis becomes `sources/council-synthesis-chNNN.md`.
+- Concept page: create when tracking a connection would help future reading, even on first appearance if the thread is live and evidence-linked.
+- Entity page: create only for recurring named figures/texts/places that matter to interpretation.
+- Question page: create when an unresolved question recurs or guides a later reading.
+
+## Concept maturity
+
+- `emerging`: tracked recurrence, not final language.
+- `stable`: repeated across chapters and useful in Scripture exploration, with disagreements noted.
+- `promoted`: lifted into a committed reusable artifact, protocol, eval, or later schema candidate.
+
+## Required page sections
+
+### Source pages
+
+- Key movement
+- Agent perspectives
+- Candidate recurring threads
+- Resistance / tension audit when a reconstructed term guides interpretation
+- Scripture curiosities
+- Questions carried forward
+- Links to agent journals / council synthesis source
+
+### Concept pages
+
+- Working description
+- Evidence by chapter/source
+- Evidence ledger notes when useful
+- Contradictions / tensions
+- Related concepts
+- Questions before stabilization
+
+### Question pages
+
+- Question
+- Raised by
+- Why it matters
+- What would reduce uncertainty
+
+## Rigor checks
+
+Use these checks lightly but consistently after Section II:
+
+- Resistance check: name where a reading strained, or explicitly say no resistance was found.
+- Philology / translation tension: record Pageau wording alongside local OSB/LXX wording and citation differences when they matter.
+- Diagram status: distinguish Pageau's prose claims, visible diagram evidence, and pending neutral visual transcript work.
+- Next test: state what later passage, chapter, or diagram could confirm, qualify, or overturn the reading.
+
+## Evidence ledger fields
+
+When a reconstructed term or tracker begins guiding future reading, capture the following in prose bullets or a small structured block:
+
+- `pageau_category_wording`
+- `chapter_sources`
+- `local_scripture_refs`
+- `evidence_type`: local coherence | cross-text recurrence | diagram/text convergence | explanatory fruitfulness | preserved tension | resistance | deferred question
+- `translation_tensions`
+- `diagram_status`
+- `overreach_risk`
+- `next_test`
+
+## Hard rules
+
+1. Orient first: read `SCHEMA.md`, `index.md`, and recent `log.md`.
+2. Search before creating pages.
+3. Preserve disagreements; do not flatten council tension.
+4. Concept pages are recurrence trackers, not final ontology.
+5. Name and define concept trackers from Pageau's category-defining wording where possible, not from a chapter title or agent paraphrase when those differ.
+6. Preserve resistance and philology tensions; do not turn repeated fit into automatic stability.
+7. Update `index.md` and append to `log.md` whenever the wiki changes.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' .codex/skills/loc-agent-study-journal/references/agent-journal-template.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+# LOC Agent Chapter Journal Template
+
+```markdown
+---
+artifact: loc_agent_chapter_journal
+agent_id: codex
+chapter: 1
+chapter_slug: ch001
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: YYYY-MM-DD
+---
+
+# Chapter 1 First-Pass Journal — Codex
+
+## Encounter posture
+
+- Dense attention to Pageau's chapter progression.
+- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
+- No forced terminology.
+- Live intuitions, not conclusions.
+
+## What the chapter seemed to be doing
+
+- 
+
+## Attention shifts
+
+- 
+
+## Live intuitions
+
+- 
+
+## Scripture curiosities
+
+- Branch trigger from Pageau:
+- Local Scripture references read:
+- What the branch sharpened / why it stopped:
+- Follow-up if this becomes a deeper study:
+
+## Questions for the user
+
+- 
+
+## Questions for council
+
+- 
+
+## What to watch in the next chapter
+
+- 
+```
+
+Use the agent's real id in `agent_id` and title: `codex`, `claude`, `grok`, or another explicit label.
+
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,180p' agent_wikis/codex/README.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+# codex/ first-pass journals (LOC)
+
+This directory holds ONLY Codex's independent first-pass chapter journals.
+
+**Independence rule (absolute):** When Codex is studying chapter N, it must write `chNNN-first-pass.md` here using the project template **before** listing or reading any content in `../claude/` or `../grok/` (or other agent dirs) for the same chapter.
+
+See parent `../README.md` and `omx_wiki/agent-wiki-isolation.md` for the full contract.
+
+All files here use frontmatter `agent_id: codex`, `visibility: independent_before_council`.
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' wiki/index.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+# LOC Study Wiki Index
+
+> Karpathy-style study wiki for Pageau + Scripture learning. Last updated: 2026-05-27.
+> Read `SCHEMA.md` first.
+
+## Sources
+
+- [[council-synthesis-ch048]] — Council synthesis for Pageau Chapter 48.
+
+- [[council-synthesis-ch047]] — Council synthesis for Pageau Chapter 47.
+
+- [[council-synthesis-ch046]] — Council synthesis for Pageau Chapter 46.
+
+- [[council-synthesis-ch045]] — Council synthesis for Pageau Chapter 45.
+
+- [[council-synthesis-ch044]] — Council synthesis for Pageau Chapter 44.
+
+- [[council-synthesis-ch043]] — Council synthesis for Pageau Chapter 43.
+
+- [[council-synthesis-ch042]] — Council synthesis for Pageau Chapter 42.
+
+- [[council-synthesis-ch041]] — Council synthesis for Pageau Chapter 41.
+
+- [[council-synthesis-ch040]] — Council synthesis for Pageau Chapter 40.
+
+- [[council-synthesis-ch039]] — Council synthesis for Pageau Chapter 39.
+
+- [[council-synthesis-ch038]] — Council synthesis for Pageau Chapter 38.
+
+- [[council-synthesis-ch037]] — Council synthesis for Pageau Chapter 37.
+
+- [[council-synthesis-ch036]] — Council synthesis for Pageau Chapter 36.
+
+- [[council-synthesis-ch035]] — Council synthesis for Pageau Chapter 35.
+
+- [[council-synthesis-ch034]] — Council synthesis for Pageau Chapter 34.
+
+- [[council-synthesis-ch033]] — Council synthesis for Pageau Chapter 33.
+
+- [[council-synthesis-ch032]] — Council synthesis for Pageau Chapter 32.
+
+- [[council-synthesis-ch031]] — Council synthesis for Pageau Chapter 31.
+
+- [[council-synthesis-parts-i-iii]] — Council zoom-out calibration across Pageau Parts I-III before Chapter 31.
+
+- [[council-synthesis-part-iii]] — Council calibration after Pageau Part III / human-scale arc through Chapter 30.
+
+- [[council-synthesis-ch030]] — Council synthesis for Pageau Chapter 30.
+
+- [[council-synthesis-ch029]] — Council synthesis for Pageau Chapter 29.
+
+- [[council-synthesis-ch028]] — Council synthesis for Pageau Chapter 28.
+
+- [[council-synthesis-ch027]] — Council synthesis for Pageau Chapter 27.
+
+- [[council-synthesis-ch026]] — Council synthesis for Pageau Chapter 26.
+
+- [[council-synthesis-ch025]] — Council synthesis for Pageau Chapter 25.
+
+- [[council-synthesis-ch024]] — Council synthesis for Pageau Chapter 24.
+
+- [[council-synthesis-ch023]] — Council synthesis for Pageau Chapter 23.
+
+- [[council-synthesis-ch022]] — Council synthesis for Pageau Chapter 22.
+
+- [[council-synthesis-ch021]] — Council synthesis for Pageau Chapter 21.
+
+- [[council-synthesis-ch020]] — Council synthesis for Pageau Chapter 20.
+
+- [[council-synthesis-ch019]] — Council synthesis for Pageau Chapter 19.
+
+- [[council-synthesis-ch018]] — Council synthesis for Pageau Chapter 18.
+
+- [[council-synthesis-ch017]] — Council synthesis for Pageau Chapter 17.
+
+- [[council-synthesis-ch016]] — Council synthesis for Pageau Chapter 16.
+
+- [[council-synthesis-ch015]] — Council synthesis for Pageau Chapter 15.
+
+- [[council-synthesis-ch014]] — Council synthesis for Pageau Chapter 14.
+
+- [[council-synthesis-part-ii]] — Council calibration after Pageau Part II.
+
+- [[council-synthesis-ch013]] — Council synthesis for Pageau Chapter 13.
+
+- [[council-synthesis-ch012]] — Council synthesis for Pageau Chapter 12.
+
+- [[council-synthesis-ch011]] — Council synthesis for Pageau Chapter 11.
+
+- [[council-synthesis-ch010]] — Council synthesis for Pageau Chapter 10.
+
+- [[council-synthesis-ch009]] — Council synthesis for Pageau Chapter 9.
+
+- [[council-synthesis-ch008]] — Council synthesis for Pageau Chapter 8.
+
+- [[council-synthesis-ch007]] — Council synthesis for Pageau Chapter 7.
+
+- [[council-synthesis-ch006]] — Council synthesis for Pageau Chapter 6.
+
+- [[council-synthesis-ch005]] — Council synthesis for Pageau Chapter 5.
+
+- [[council-synthesis-part-i]] — Council calibration after Pageau Part I.
+
+- [[council-synthesis-ch004]] — Council synthesis for Pageau Chapter 4.
+
+- [[council-synthesis-ch003]] — Council synthesis for Pageau Chapter 3.
+
+- [[council-synthesis-ch002]] — Council synthesis for Pageau Chapter 2.
+
+- [[council-synthesis-ch001]] — Council synthesis for Pageau Chapter 1.
+
+## Concepts
+
+- [[authority-power-exchange]] — Emerging tracker for authority descending into distributed communal power.
+- [[cherubim-as-knowledge-throne]] — Emerging tracker for cherubim as supports, guardians, throne/mounts, and tetramorphic image of divine knowledge.
+- [[dentrocentric-perspective]] — Emerging tracker for Pageau's tree/garden-centered recovery stance.
+- [[diagram-as-visual-grammar]] — Emerging tracker for Pageau's diagrams as visual argument.
+- [[four-scales-of-humanity]] — Emerging tracker for Pageau's cosmic/individual/communal/intercommunal scale framework.
+- [[feeding-the-spiritual]] — Emerging tracker for material support making spiritual reality tangible.
+- [[genealogy-as-embedded-microcosm]] — Emerging tracker for Adamic genealogy as nested microcosm.
+- [[heaven-earth-cosmological-categories]] — Emerging tracker for heaven/earth as upper/lower cosmic categories.
+- [[humanity-as-mediator]] — Emerging tracker for humanity/Adam as mediator between heaven and earth for knowledge of God in creation.
+- [[knowledge-as-heaven-earth-union]] — Emerging tracker for knowledge as the joining of heaven and earth.
+- [[ladder-pillar-axis-of-space]] — Emerging tracker for Jacob's ladder/pillar as the axis of space.
+- [[law-as-materialized-identity]] — Emerging tracker for Mosaic Law as materialized divine identity through legal branching and deeds.
+- [[language-of-creation-reconstruction]] — Emerging tracker for Pageau's reconstructed biblical language method.
+- [[light-darkness-process-of-knowledge]] — Emerging tracker for ancient light/darkness as roles in the process of knowledge.
+- [[lowering-meaning-raising-matter]] — Emerging tracker for materialization of meaning from above and refinement of matter from below.
+- [[linguistic-rules-of-symbolism]] — Emerging tracker for generalization/specialization as Pageau's rules of symbol formation.
+- [[microcosm-re-presentation]] — Emerging tracker for embedded re-presentations of cosmic principles.
+- [[meta-cognitive-reading]] — Emerging tracker for Scripture as account of knowing/perception.
+- [[naming-animals-hosting-angels]] — Emerging tracker for Pageau's summary of humanity's cosmic mediator role.
+- [[quality-quantity-trade-off]] — Emerging tracker for Pageau's vertical trade-off between quality and quantity.
+- [[spiritual-material-dimensions]] — Emerging tracker for Pageau's vertical-space account of spiritual/material dimensions.
+- [[spatial-syntax-horizontal-geography]] — Emerging tracker for north/south/center geography as horizontal heaven-earth syntax.
+- [[symbol-as-fact-embodying-higher-truth]] — Emerging tracker for symbol as fact and higher truth held together.
+- [[temple-as-body-hosting-breath]] — Emerging tracker for sanctuary/temple as body hosting divine breath and voice.
+- [[sexuality-as-microcosm]] — Emerging tracker for Pageau's reproduction-only male/female microcosm claim.
+- [[wisdom-understanding-knowledge]] — Emerging tracker for Pageau's wisdom/understanding/knowledge articulation of heaven-earth union.
+- [[creation-as-language]] — Emerging tracker for creation as divine language ordered into meaning.
+
+## Entities
+
+## Questions
+
+- [[evidence-threshold-for-reconstructed-language]] — Working guardrail for testing reconstructed terms in Part II.
+- [[humanity-image-mediation]] — Open question for how far Chapter 14's humanity/image mediator claim should extend.
+- [[cosmic-tree-space]] — Open question for Pageau's deferred cosmic tree / space claim.
+- [[daniel-stone-mountain]] — Open question for omitted Daniel 2 sequel material after the statue.
+- [[lion-bull-opposition]] — Substantially answered-with-controls question for Pageau's deferred cherubim dichotomy.
+- [[opposites-support-knowledge]] — Open question for Pageau's claim that opposites best support knowledge.
+
+exec
+/bin/bash -lc "sed -n '1,260p' AGENTS.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+# Language of Creation — Agent Contract
+
+## Mission
+
+Build a clean-room, agent-native Orthodox symbolic intelligence laboratory.
+Phase 1 uses only:
+
+- Orthodox Scripture mirror copied from the prior archive canonical substrate.
+- Matthieu Pageau, *The Language of Creation*, as source-private PDF plus neutral extraction.
+
+The aim is not a verse annotation database. The aim is to train agents in symbolic perception: how Scripture presents nested, recurring, transformation-rich symbolic fields.
+
+## Clean-room boundary
+
+Hard exclusions for Phase 1:
+
+- Do not import old Pageau symbolic maps, verse indexes, embeddings, graph annotations, per-chapter analyses, or polarity/operation/scale schemas.
+- Do not use prior symbolic categories as governing schema unless they re-emerge from fresh sequential reading.
+- Do not add Orthodox witness/commentary yet. That layer begins after the initial Pageau+Scripture method stabilizes.
+
+Allowed Phase 1 sources:
+
+- `sources/scripture/osb_markdown/` local-only Scripture mirror.
+- `sources/pageau/language-of-creation.pdf` local-only PDF.
+- `sources/pageau/chapter_boundaries.json` neutral source-location metadata only.
+
+## Documentation style
+
+Prefer agent-native artifacts over human prose:
+
+- YAML/JSON/JSONL for contracts, manifests, schemas, cases, evals.
+- Markdown only when it improves agent retrieval or local issue workflows.
+- Keep source provenance explicit.
+- Keep claims reversible and status-tagged.
+
+## Extraction principles
+
+- First preserve source material neutrally; interpret later.
+- Pageau diagrams/pages are evidence, not pre-interpreted during extraction.
+- Full verbatim source text and page images are source-private/local-only and ignored by git.
+- Commit-worthy artifacts should be tools, schemas, checksums, manifests, decisions, and generated symbolic cases when they are non-verbatim or appropriately excerpted.
+
+## Sequential reading rule
+
+Symbolic extraction starts at Chapter 1 and proceeds in order. Do not jump ahead for representative examples. Track connections when they emerge naturally from the current sequential reading, with explicit provenance and provisional status; do not force a symbolic vocabulary or import old schema.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and PRDs are tracked as local markdown under `.scratch/<feature-slug>/`. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Use the default five-label local vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context repo: read `CONTEXT.md` and relevant `docs/adr/` records before architecture, diagnosis, TDD, PRD, issue, or zoom-out work. See `docs/agents/domain.md`.
+
+## Phase 1 study session reference
+
+Primary study workflow: use project-local skill `loc-chapter-study-session` for "initiate Phase 1", "start chapter study", "study Pageau chapter N", "encounter chapter N", or council study with Codex/Claude/Grok.
+
+Study posture:
+
+- Start chapter-by-chapter with Pageau Chapter 1 unless prior first-pass journals already exist and the user is asking for synthesis.
+- Pageau has 84 numbered chapters; the extracted corpus has 85 packages because it includes the Introduction as `chapter_number: 0`.
+- Treat Pageau as dense sequential focus and Scripture as curiosity-led local exploration. Scripture branches should be anchored in actual local text, opened by a Pageau trigger, expanded only while they sharpen the live question, recorded with exact local references, and then returned to Pageau; do not use a fixed verse quota or rely on pretrained recall.
+- Use `wiki/` as the Karpathy-style study wiki, `omx_wiki/` as project-development memory, `agent_wikis/{agent_id}/` as isolated first-pass agent journals, and `captures/pageau/loose/` as scribe-owned structured distillation after council synthesis. Within `wiki/`, council source pages under `wiki/sources/` are committed because they are chapter gates; concept/entity/question/index/log workshop files stay local.
+- In council mode, each agent writes an agent-specific first-pass journal before reading other agents' notes or creating cross-agent synthesis.
+- Current focus is encountering Pageau and the Language of Creation; MCP/product design is deferred.
+- After independent first-pass journals exist, the user designates the scribe for that chapter; use `loc-council-synthesis` to write shared study synthesis to `wiki/sources/council-synthesis-chNNN.md`; preserve first-pass journals. Agents must not self-designate as the council voice.
+- Independent agents must not write `captures/pageau/loose/chNNN.json`; the council scribe owns that single file after synthesis to prevent last-writer-wins.
+- Chapter progression is user-initiated. The prior chapter council synthesis source page in `wiki/sources/` is the normal completion signal; a valid prior capture is accepted only for backward compatibility.
+
+First-pass study readiness command:
+
+```bash
+python3 tools/validate_phase1.py
+```
+
+Council synthesis commands:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --check-only
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --write
+```
+
+Optional scribe-owned capture commands:
+
+```bash
+python3 tools/capture.py check-gate
+python3 tools/capture.py scaffold --chapter N --dry-run   # council scribe only
+python3 tools/capture.py scaffold --chapter N             # council scribe only
+python3 tools/capture.py validate --path captures/pageau/loose/chNNN.json
+```
+
+Hard boundaries:
+
+- Do not import old symbolic schemas, maps, verse indexes, embeddings, graphs, or old chapter analyses.
+- Do not force a symbolic vocabulary from early impressions.
+- Do not publish raw source dumps, long quotations, or source-private full text.
+
+hook: PostToolUse
+hook: PostToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc 'tail -n 160 wiki/log.md' in /home/ark/language-of-creation
+ succeeded in 0ms:
+- Updated: `wiki/questions/lion-bull-opposition.md`
+- Updated: `wiki/questions/opposites-support-knowledge.md`
+- Updated: `wiki/concepts/diagram-as-visual-grammar.md`
+- Updated: `wiki/concepts/lowering-meaning-raising-matter.md`
+- Updated: `wiki/concepts/microcosm-re-presentation.md`
+- Updated: `wiki/concepts/temple-as-body-hosting-breath.md`
+- Updated: `wiki/concepts/feeding-the-spiritual.md`
+- Updated: `wiki/concepts/light-darkness-process-of-knowledge.md`
+- Updated: `wiki/concepts/meta-cognitive-reading.md`
+- Updated: `wiki/concepts/knowledge-as-heaven-earth-union.md`
+- Updated: `wiki/questions/evidence-threshold-for-reconstructed-language.md`
+- Updated: `wiki/index.md`
+- Source agents: codex, claude, grok
+- Reason: Chapter 28 returns to Ezekiel's cherubim, substantially answers the deferred lion/bull opposition through the altar/tent exchange, and joins ark cherubim, Eden guardians, and the tetramorph while preserving ox/bull, mercy-seat, ariel, Chebar, sphinx, and wider Ezekiel controls.
+
+## [2026-05-27] ingest | council synthesis chapter 29
+- Created/updated: `wiki/sources/council-synthesis-ch029.md`
+- Source agents: codex, claude, grok
+
+
+## [2026-05-27] track | chapter 29 spatial syntax and Noahic geography
+- Added: `wiki/concepts/spatial-syntax-horizontal-geography.md`
+- Updated: `wiki/concepts/genealogy-as-embedded-microcosm.md`
+- Updated: `wiki/concepts/microcosm-re-presentation.md`
+- Updated: `wiki/concepts/four-scales-of-humanity.md`
+- Updated: `wiki/concepts/spiritual-material-dimensions.md`
+- Updated: `wiki/concepts/heaven-earth-cosmological-categories.md`
+- Updated: `wiki/concepts/authority-power-exchange.md`
+- Updated: `wiki/concepts/diagram-as-visual-grammar.md`
+- Updated: `wiki/questions/cosmic-tree-space.md`
+- Updated: `wiki/questions/evidence-threshold-for-reconstructed-language.md`
+- Updated: `wiki/index.md`
+- Source agents: codex, claude, grok
+- Reason: Chapter 29 turns Noah's descendants into a horizontal heaven-earth map: north/heaven, south/earth, and Shem/Israel as mediating center, while preserving Table of Nations, Ham/Canaan, Babel, Egypt oppression, Nimrod giant/hunter, Edom/Israel, and royal-priest controls.
+
+## [2026-05-27] ingest | council synthesis chapter 30
+- Created/updated: `wiki/sources/council-synthesis-ch030.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-27] track | chapter 30 ladder and axis of space
+- Created/updated: `wiki/sources/council-synthesis-ch030.md`
+- Added: `wiki/concepts/ladder-pillar-axis-of-space.md`
+- Updated: `wiki/concepts/spatial-syntax-horizontal-geography.md`
+- Updated: `wiki/concepts/authority-power-exchange.md`
+- Updated: `wiki/concepts/temple-as-body-hosting-breath.md`
+- Updated: `wiki/concepts/lowering-meaning-raising-matter.md`
+- Updated: `wiki/concepts/genealogy-as-embedded-microcosm.md`
+- Updated: `wiki/concepts/microcosm-re-presentation.md`
+- Updated: `wiki/concepts/diagram-as-visual-grammar.md`
+- Updated: `wiki/questions/cosmic-tree-space.md`
+- Updated: `wiki/questions/evidence-threshold-for-reconstructed-language.md`
+- Updated: `wiki/index.md`
+- Source agents: codex, claude, grok
+- Reason: Chapter 30 tests Chapter 29's spatial syntax through Jacob's northward journey and Bethel ladder, creates a narrow ladder/pillar axis tracker, and joins brother-opposition, anointing/tithing, temple-like place, and four-direction seed promise while preserving deception, translation, diagram, and Part IV boundary controls.
+
+
+## [2026-05-27] track | Part III recap calibration after chapter 30
+- Created/updated: `wiki/sources/council-synthesis-part-iii.md`
+- Updated: `wiki/concepts/humanity-as-mediator.md`
+- Updated: `wiki/concepts/lowering-meaning-raising-matter.md`
+- Updated: `wiki/concepts/diagram-as-visual-grammar.md`
+- Updated: `wiki/concepts/temple-as-body-hosting-breath.md`
+- Updated: `wiki/concepts/spatial-syntax-horizontal-geography.md`
+- Updated: `wiki/concepts/ladder-pillar-axis-of-space.md`
+- Updated: `wiki/questions/humanity-image-mediation.md`
+- Updated: `wiki/questions/daniel-stone-mountain.md`
+- Updated: `wiki/questions/cosmic-tree-space.md`
+- Updated: `wiki/questions/evidence-threshold-for-reconstructed-language.md`
+- Updated: `wiki/index.md`
+- Source agents: codex, claude, grok
+- Reason: Part III recap converts Chapters 14-30 into a before-Part-IV calibration: humanity-as-mediator, lowering/raising, scale, temple, cherubim, spatial syntax, and ladder/pillar are strong carry-forward watches, while moral resistance, philology, diagram status, Fall, Daniel stone/mountain, mercy seat, and cosmic tree remain controls.
+
+## [2026-05-27] track | Parts I-III zoom-out before chapter 31
+- Created/updated: `wiki/sources/council-synthesis-parts-i-iii.md`
+- Updated: `wiki/concepts/language-of-creation-reconstruction.md`
+- Updated: `wiki/concepts/diagram-as-visual-grammar.md`
+- Updated: `wiki/concepts/heaven-earth-cosmological-categories.md`
+- Updated: `wiki/concepts/microcosm-re-presentation.md`
+- Updated: `wiki/concepts/humanity-as-mediator.md`
+- Updated: `wiki/concepts/lowering-meaning-raising-matter.md`
+- Updated: `wiki/concepts/spatial-syntax-horizontal-geography.md`
+- Updated: `wiki/concepts/ladder-pillar-axis-of-space.md`
+- Updated: `wiki/questions/evidence-threshold-for-reconstructed-language.md`
+- Updated: `wiki/questions/cosmic-tree-space.md`
+- Updated: `wiki/questions/daniel-stone-mountain.md`
+- Updated: `wiki/index.md`
+- Source agents: codex, claude, grok
+- Reason: Cross-part zoom-out distinguishes stable study procedure from emerging concepts, maps method/grammar/applied/deferred-control layers, and sets Chapter 31 watches around space, time, axis, resistance, and abstraction risk.
+
+## [2026-05-28] ingest | council synthesis chapter 31
+- Created/updated: `wiki/sources/council-synthesis-ch031.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 32
+- Created/updated: `wiki/sources/council-synthesis-ch032.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 33
+- Created/updated: `wiki/sources/council-synthesis-ch033.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 34
+- Created/updated: `wiki/sources/council-synthesis-ch034.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 35
+- Created/updated: `wiki/sources/council-synthesis-ch035.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 36
+- Created/updated: `wiki/sources/council-synthesis-ch036.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 37
+- Created/updated: `wiki/sources/council-synthesis-ch037.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 38
+- Created/updated: `wiki/sources/council-synthesis-ch038.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 39
+- Created/updated: `wiki/sources/council-synthesis-ch039.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 40
+- Created/updated: `wiki/sources/council-synthesis-ch040.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 41
+- Created/updated: `wiki/sources/council-synthesis-ch041.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 42
+- Created/updated: `wiki/sources/council-synthesis-ch042.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 43
+- Created/updated: `wiki/sources/council-synthesis-ch043.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 44
+- Created/updated: `wiki/sources/council-synthesis-ch044.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 45
+- Created/updated: `wiki/sources/council-synthesis-ch045.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 46
+- Created/updated: `wiki/sources/council-synthesis-ch046.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 47
+- Created/updated: `wiki/sources/council-synthesis-ch047.md`
+- Source agents: codex, claude, grok
+
+## [2026-05-28] ingest | council synthesis chapter 48
+- Created/updated: `wiki/sources/council-synthesis-ch048.md`
+- Source agents: codex, claude, grok
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'python3 tools/validate_phase1.py' in /home/ark/language-of-creation
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+ succeeded in 101ms:
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+Readiness passed: `phase1_validation` reports 76 Scripture books, 35,996 verses, 85 Pageau packages, 278 page images, zero errors. I am now reading the Chapter 49 manifest and primary reader surface, plus the prior chapter synthesis as progression context.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,240p' corpus/pageau/chapters/ch049/reader.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: pageau_chapter_reader
+chapter_number: 49
+chapter_slug: ch049
+title: "The Sabbath As Balance of Time and Space"
+source_private: true
+interpretation_status: neutral_reader_only
+visual_transcript_status: pending_or_partial
+source_policy: local_only_no_publication_no_long_quotes
+generated_from:
+  manifest: corpus/pageau/chapters/ch049/manifest.json
+  text: corpus/pageau/chapters/ch049/text.md
+---
+
+# Chapter 49 — The Sabbath As Balance of Time and Space
+
+> Source-private reader. Do not commit this file, copy full text into journals/wiki, or treat neutral visual transcripts as interpretation.
+
+> Neutral visual transcript rule: include only claims directly confirmable or deniable by looking at the rendered page image.
+
+## Page 155
+
+Source text lines: `1-28`
+
+Image: `pages/page-155.png`
+
+![Page 155](pages/page-155.png)
+
+```pageau-text
+Chapter 49
+
+        The Sabbath As Balance of Time and Space
+
+
+
+In six days God made heaven and earth, and the sea with everything
+in it, and he rested on the seventh day . . .
+
+       In biblical cosmology, the Sabbath is not just a period of rest
+and renewal, but a cosmic covenant between ‘space’ and ‘time.’ This
+covenant may also be interpreted as a deal between the ‘land’ and the
+‘sea’ to not overextend onto the other’s domain. This sacred peace is
+what allows space and time to coexist instead of destroying each other
+in a constant tug of war. Without it, countless worlds would have to be
+flooded and then rebuilt in endless succession.
+
+
+
+
+        As illustrated above, the sabbatical rest does not completely re-
+turn the land to its primitive state. Instead, celebrating the Sabbath
+requires the ability to balance the natural flow of cyclical time with the
+artificial stability of space. It makes natural rest and renewal possible
+without losing all the advantages of work.
+
+For six days you shall do all your work, but the seventh day is Sabbath
+. . . in which you shall not work (Deuteronomy 5:12-13).
+```
+
+```neutral-visual-transcript
+status: pending_visual_review
+visible_structure: []
+```
+
+## Page 156
+
+Source text lines: `32-59`
+
+Image: `pages/page-156.png`
+
+![Page 156](pages/page-156.png)
+
+```pageau-text
+       There are two sides to this cosmic agreement: 1) not to over-
+extend the influence of time into the domain of space, and 2) not to
+overextend the influence of space into the domain of time. The first
+guards against the destructive powers of the flood, and the second
+guards against any attempt to subsume nature into the square patterns
+of reason.
+       Beyond its defensive function, the Sabbath also plays a critical
+role for divine knowledge in creation. As illustrated below, the ultimate
+purpose of the Sabbath is to elevate spatial reality by the creation of a
+“meta-space.” This is similar to the notion introduced in chapter 14, in
+which divine knowledge was described as a form of “meta-knowledge.”
+
+
+
+
+       As the creator of both ‘heaven’ and ‘earth,’ God cannot be known
+through regular knowledge, but only by the transcendence of regular
+knowledge. For similar reasons, the creator of both ‘time’ and ‘space’
+cannot be hosted by regular space, but only by the transcendence of
+regular space.1
+       The concept of a meta-space is symbolized within creation by
+the balanced coexistence between the artificial forces of stability and
+the natural forces of transformation. By making peace between space
+and time in this manner, the Sabbath hosts the creator of all things
+within creation itself.
+
+1    Even though they are similar, the “pillars” of the meta-space should not be
+confused with the negative and positive pillars of regular space from chapter 47.
+```
+
+```neutral-visual-transcript
+status: pending_visual_review
+visible_structure: []
+```
+
+## Page 157
+
+Source text lines: `62-67`
+
+Image: `pages/page-157.png`
+
+![Page 157](pages/page-157.png)
+
+```pageau-text
+       In general, the purpose of the sabbatical rest is the renewal
+of space. However, in the context of divine knowledge, this renewal
+also elevates regular space into a higher and more inclusive version
+of space. This sacred space can host the singular principle of time and
+space, cyclical and straight, foreign and familiar, irrational and rational,
+hidden and revealed, etc.
+```
+
+```neutral-visual-transcript
+status: pending_visual_review
+visible_structure: []
+```
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'wc -l corpus/pageau/chapters/ch049/reader.md' in /home/ark/language-of-creation
+ succeeded in 0ms:
+129 corpus/pageau/chapters/ch049/reader.md
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' corpus/pageau/chapters/ch049/manifest.json" in /home/ark/language-of-creation
+ succeeded in 0ms:
+{
+  "artifact": "pageau_chapter_package",
+  "chapter_number": 49,
+  "chapter_slug": "ch049",
+  "title": "The Sabbath As Balance of Time and Space",
+  "start_page": 155,
+  "end_page": 157,
+  "page_count": 3,
+  "text_path": "corpus/pageau/chapters/ch049/text.md",
+  "text_sha256": "9c6a7c6b50dacd81bf1ab3f1f8c94c622be3a05519560bb28e0aaf60c3e4031c",
+  "char_count": 3109,
+  "page_images": [
+    "corpus/pageau/chapters/ch049/pages/page-155.png",
+    "corpus/pageau/chapters/ch049/pages/page-156.png",
+    "corpus/pageau/chapters/ch049/pages/page-157.png"
+  ],
+  "interpretation_status": "not_started_neutral_extraction_only"
+}
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' wiki/sources/council-synthesis-ch048.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+type: source
+created: 2026-05-29
+updated: 2026-05-29
+sources:
+  - agent_wikis/codex/ch048-first-pass.md
+  - agent_wikis/claude/ch048-first-pass.md
+  - agent_wikis/grok/ch048-first-pass.md
+tags: [loc, pageau, council, chapter-48]
+confidence: medium
+---
+
+# Council Synthesis - Chapter 48
+
+**Kind:** council-synthesis
+**Chapter:** 48
+**Chapter slug:** `ch048`
+**Raw agent journals:** `agent_wikis/codex/ch048-first-pass.md`, `agent_wikis/claude/ch048-first-pass.md`, `agent_wikis/grok/ch048-first-pass.md`
+
+Status: provisional_council_synthesis
+
+## Source journals
+
+- Codex: `agent_wikis/codex/ch048-first-pass.md`
+- Claude: `agent_wikis/claude/ch048-first-pass.md`
+- Grok: `agent_wikis/grok/ch048-first-pass.md`
+
+Missing journals:
+
+- None
+
+## Key movement
+
+The council reads Chapter 48 as the point where Sabbath rest, sabbatical remission, Jubilee return, and Jericho's collapse are gathered under one ambivalent operation of cyclical time. Pageau is not only presenting Jubilee as mercy or Jericho as conquest. He is showing the same recurrent force loosening bonds, returning land and persons, and also overturning an artificial walled space.
+
+The chapter therefore sharpens the rest/recreation problem from Chapters 44-47. Rest is not merely pause or consolation. It can be a measured release from accumulated human claims, but the same release can become disintegration when it acts against built stability. The constructive/destructive difference depends on what kind of space is being exposed to the cycle: oppressive, false, over-possessed, or genuinely ordered.
+
+All three agents treat the Jericho material as ordered cyclicity rather than raw chaos. The sevens, procession, priests, ark, trumpet, and shout matter because the destructive face of the cycle is liturgically directed. The council should preserve that precision: Chapter 48 gives neither simple nature-romanticism nor simple anti-space polemic.
+
+## Agent perspectives
+
+Codex foregrounded the chapter as a hinge from Chapter 47's displaced rest problem into a lawful exposure of space to time. Its strongest contribution is the caution that Jubilee's "primitive" return is not sentimental. The same loosening that restores proper relations can dissolve real structures when unbounded or weaponized. Codex also marked Rahab, holy metals, fire, and the rebuilding curse as Joshua details to hold without forcing into the current synthesis.
+
+Claude framed the chapter most sharply as a demonstration that Pageau's categories are forces rather than moral values. Jubilee and Jericho use the same mechanism for opposite effects. Claude also gave the most weight to the visual page-154 fork from God into axle/trumpet/recreative disintegration and pillar/tool/constructive imposition, reading it as stronger confirmation of the fragile Chapter 47 pillar/axle thread.
+
+Grok emphasized the legal precision of Leviticus 25 and Deuteronomy 15. Jubilee is not only a cosmic idea; it acts through concrete remission, servant release, land return, and the confession that the land belongs to God. Grok's most distinctive observation is the walled-city exception in `LEV.25:29-30`, which makes Jericho as walled artificial space feel less arbitrary and more textually sharpened.
+
+## Convergences
+
+- All three agents saw Sabbath, sabbatical year, and Jubilee as nested cycles or microcosms: weekly rest scales into seventh-year remission and fiftieth-year return.
+- All three saw the chapter's main thesis as ambivalent cyclical time: the cycle renews space in Jubilee and destroys space at Jericho.
+- All three treated Jericho's fall as ordered ritual action, especially through sevenfold patterning, trumpet/horn, procession, ark/presence, and shout.
+- All three flagged the translation or philology tension between Pageau's Jubilee/yobel framing and the local OSB's "Year of Remission," "Signal of Remission," and "trumpet" renderings.
+- All three resisted over-hardening Pageau's Hebrew sound cluster. It is a live Pageau claim and possible symbolic field, not independently verified lexical evidence for this study.
+- All three expect Chapter 49 to continue or qualify the Jericho thread because Chapter 48 is titled as part I.
+
+## Productive disagreements
+
+- Claude leaned furthest toward "same force, opposite valence" as the chapter's governing thesis. Codex and Grok agree on the ambivalence but keep more weight on whether the cycle is measured, lawful, and ritually directed.
+- Claude treated the page-154 axle/pillar diagram as major confirmation of an emerging concept. Codex saw the trumpet/tool opposition as important but still a live visual intuition. Grok did not base its synthesis on diagram evidence and reported no diagram claims from its package, creating an evidence-status asymmetry that should be corrected by neutral visual transcript work.
+- Grok gave the walled-city exception in Leviticus 25 more interpretive weight than the others. This may be a strong textual control for "artificial space," but it should be tested against Pageau's next chapter before becoming a fixed rule.
+- Codex uniquely held Rahab, preserved goods, burning, and the rebuilding curse as possible survivals or transfers after the city's dissolution. The others acknowledged those details but did not make them part of the chapter's center.
+
+## Blind spots and asymmetries
+
+- The council has not independently verified Pageau's Hebrew etymology or sound-symbolism claims. The local Scripture layer confirms structural links but does not surface all of Pageau's lexical links in English.
+- Diagram evidence is uneven. Codex and Claude inspected page images and saw the page-154 trumpet/tool, axle/pillar fork as important. Grok's package did not treat diagrams as present. A neutral visual transcript remains a needed evidence cleanup before concept promotion.
+- The council has not yet tested how Pageau distinguishes lawful restorative release from destructive judgment beyond this example.
+- The Joshua 6 aftermath remains underdeveloped: Rahab's preservation, devoted metals, fire, curse on rebuilding, and the city's later memory may matter if the Jericho sequence continues.
+- The chapter's social/legal material risks being flattened into abstract cosmology. Grok's emphasis on debt, servants, land tenure, sojourner status, and divine ownership is a needed guardrail.
+
+## Live intuitions worth preserving
+
+- Jubilee may be a bounded, lawful dose of the same dissolving force that appears catastrophically in flood, exile, or conquest.
+- Cyclical time is not automatically evil or good. Its meaning depends on the space, claim, or bond it loosens.
+- Divine ownership of land is exposed by periodic return. Human tenure is relativized without being erased.
+- Jericho may be artificial stability judged by ordered cyclicity rather than a generic "city bad" example.
+- Trumpet/horn may be a key instrument of cyclical release, disintegration, proclamation, and return, but the local translation layer must stay visible.
+- The axle/pillar and trumpet/tool fork may be ready for an emerging tracker only after Chapter 49 confirms whether Pageau continues to use it.
+
+## Candidate recurring threads
+
+- Sabbath/Jubilee as scaled return: evidence from Chapter 44's Sabbath/Jubilee pressure, Chapter 47's rest/exile tension, and Chapter 48's remission/Jericho pairing.
+- Cyclical time as active ambivalent force: evidence from the council's shared reading of Jubilee and Jericho.
+- Axle/pillar, trumpet/tool, disintegration/construction: evidence from Codex and Claude image inspection of Chapter 48, but still awaiting neutral visual transcript and next-chapter confirmation.
+- Philology-layer mismatch: Pageau's Hebrew sound-field and yobel links may operate differently from the LXX-based OSB surface used for local Scripture checks.
+- Walled/artificial space: Grok's `LEV.25:29-30` observation and the Jericho example make this worth watching without crystallizing.
+- Sojourner status and divine ownership of land: `LEV.25:23` and related remission passages may become a control against treating space as permanent human possession.
+
+## Scripture curiosities to revisit
+
+Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+
+- `DEU.5:12-15`: Sabbath command with Egypt-memory. Branch reason: Pageau's Sabbath/Jubilee scaling and the link between rest and release from servitude.
+- `DEU.15:1-18`: seventh-year remission of debts and Hebrew servant release. Branch reason: concrete legal form of periodic loosening.
+- `LEV.25:1-55`: sabbatical year, fiftieth-year remission/Jubilee, land return, servant release, divine ownership, sojourner status, and walled-city exception. Branch reason: Pageau's central Jubilee claim and Grok's artificial-space control.
+- `LEV.26:34-35`: land enjoying its Sabbaths during desolation. Branch reason: Chapter 47-48 relation between land-rest, exile, and release.
+- `JOS.6:1-27`: sevenfold Jericho procession, ark, trumpets, shout, wall collapse, Rahab, devoted goods, burning, and rebuilding curse. Branch reason: Pageau's destructive counterpart to Jubilee.
+- `GEN.15:13`, `GEN.17:8`, `GEN.23:4`: sojourner and stranger language around land promise and patriarchal tenure. Branch reason: Grok's follow-up on `LEV.25:23`; useful only if the sojourner thread continues.
+
+Follow-up should prioritize Chapter 49 before opening a broad Judges, Samson, David, Rahab, or Hebrew philology branch. Those branches are live but would outrun the current sequential reading if opened now.
+
+## Questions for user dialogue
+
+- Should the study promote the axle/pillar, trumpet/tool, disintegration/construction fork to an emerging concept tracker now, or wait for Chapter 49 to confirm it?
+- How should the council handle Pageau's Hebrew-root and sound-symbolism claims when the local OSB surface preserves the structural pattern but not always the lexical link?
+- Is "bounded Jubilee as lawful exposure of human space to cyclical time" a useful provisional handle, or too abstract for this stage?
+- Should Rahab, devoted metals, fire, and the rebuilding curse be actively watched as survivals/transfers after Jericho's dissolution, or held only if Pageau returns to them?
+
+## What to watch in Chapter 49
+
+- Whether Chapter 49 continues Jericho directly and clarifies why this is "I."
+- Whether Pageau stabilizes the axle/pillar and trumpet/tool fork or leaves it as one diagrammatic instance.
+- Whether destructive cyclicity is treated as judgment, danger, warfare, re-creation, or all of these.
+- Whether Judges, Samson, David, sun/moon, or other cyclical warfare material appears as the footnote suggests.
+- Whether walled space, city space, Rahab, fire, metals, or rebuilding are used to refine what survives the collapse of artificial space.
+- Whether the philology layer becomes more load-bearing and therefore needs a standing evidence protocol.
+
+## Artifact consequences
+
+- Scribe-owned loose capture updates needed: none in this step. The optional `captures/pageau/loose/ch048.json` was not written.
+- Study wiki concept/question updates needed: consider an emerging tracker after Chapter 49 for axle/pillar plus trumpet/tool, and consider a question page for philology-layer mismatch if Pageau continues to rely on Hebrew sound fields against an OSB/LXX local surface.
+- Do not crystallize yet: moral neutrality of cyclical time; walled city as a general artificial-space rule; Hebrew b-l/yobel field; Rahab and devoted goods as transfer logic.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+Chapter 49 has pending visual transcripts, and the prose explicitly depends on two diagrams. I am inspecting the local page images directly so the journal can separate Pageau prose from visible diagram evidence.
+codex
+The diagrams confirm the chapter turns Chapter 48’s release/destruction tension into a balance problem: cyclic/rest arrows and square/work arrows are held together, then lifted into “meta-space.” I am opening a small local Scripture branch around the cited Sabbath command and creation-grounding line.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc 'rg -n "For six days you shall do|seventh day is Sabbath|observe the Sabbath" sources/scripture/osb_markdown corpus/scripture/verses.jsonl' in /home/ark/language-of-creation
+ exited 1 in 0ms:
+hook: PostToolUse
+exec
+/bin/bash -lc 'rg -n "new heavens and a new earth|new heaven and a new earth|I saw a new heaven" sources/scripture/osb_markdown corpus/scripture/verses.jsonl' in /home/ark/language-of-creation
+ succeeded in 0ms:
+sources/scripture/osb_markdown/NT/71_2PE.md:108:[[2PE.3:13]] Nevertheless we, according to His promise, look for new heavens and a new earth in which righteousness dwells.
+corpus/scripture/verses.jsonl:7393:{"anchor": "2PE.3:13", "book_code": "2PE", "book_name": "2 Peter", "canon_position": 71, "chapter": 3, "source_file": "sources/scripture/osb_markdown/NT/71_2PE.md", "source_line": 95, "testament": "NT", "text": "Nevertheless we, according to His promise, look for new heavens and a new earth in which righteousness dwells.", "verse": "13"}
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'rg -n "For in six days|six days.*heaven and earth|Sabbath.*seventh" sources/scripture/osb_markdown corpus/scripture/verses.jsonl' in /home/ark/language-of-creation
+ succeeded in 0ms:
+sources/scripture/osb_markdown/OT/17_NEH.md:645:[[NEH.10:31]] and if the peoples of the land brought wares to sell on the Sabbath day, we would not buy from them on the Sabbath or on a holy day; and we would forgo the seventh year's produce and the exacting of every debt.
+sources/scripture/osb_markdown/OT/02_EXO.md:580:[[EXO.16:29]] Behold, for the Lord has given you this day as the Sabbath; therefore, on the sixth day He gives you bread for two days. Let every man remain in his house; let no man go out of his place on the seventh day.'
+sources/scripture/osb_markdown/OT/02_EXO.md:689:[[EXO.20:11]] For in six days the Lord made heaven and earth, the sea, and everything in them, and rested on the seventh day. Therefore, the Lord blessed the Sabbath Day and hallowed it.
+sources/scripture/osb_markdown/OT/02_EXO.md:1175:[[EXO.31:15]] Work shall be done for six days, but the seventh is the Sabbath, a holy rest to the Lord. Whoever works on the seventh day shall be put to death.
+sources/scripture/osb_markdown/OT/02_EXO.md:1177:[[EXO.31:17]] It is a sign between Me and the children of Israel forever; for in six days the Lord created heaven and earth, and on the seventh day He ceased and rested.' '
+corpus/scripture/verses.jsonl:9935:{"anchor": "EXO.16:29", "book_code": "EXO", "book_name": "Exodus", "canon_position": 2, "chapter": 16, "source_file": "sources/scripture/osb_markdown/OT/02_EXO.md", "source_line": 567, "testament": "OT", "text": "Behold, for the Lord has given you this day as the Sabbath; therefore, on the sixth day He gives you bread for two days. Let every man remain in his house; let no man go out of his place on the seventh day.'", "verse": "29"}
+corpus/scripture/verses.jsonl:10021:{"anchor": "EXO.20:11", "book_code": "EXO", "book_name": "Exodus", "canon_position": 2, "chapter": 20, "source_file": "sources/scripture/osb_markdown/OT/02_EXO.md", "source_line": 676, "testament": "OT", "text": "For in six days the Lord made heaven and earth, the sea, and everything in them, and rested on the seventh day. Therefore, the Lord blessed the Sabbath Day and hallowed it.", "verse": "11"}
+corpus/scripture/verses.jsonl:10389:{"anchor": "EXO.31:15", "book_code": "EXO", "book_name": "Exodus", "canon_position": 2, "chapter": 31, "source_file": "sources/scripture/osb_markdown/OT/02_EXO.md", "source_line": 1162, "testament": "OT", "text": "Work shall be done for six days, but the seventh is the Sabbath, a holy rest to the Lord. Whoever works on the seventh day shall be put to death.", "verse": "15"}
+corpus/scripture/verses.jsonl:10391:{"anchor": "EXO.31:17", "book_code": "EXO", "book_name": "Exodus", "canon_position": 2, "chapter": 31, "source_file": "sources/scripture/osb_markdown/OT/02_EXO.md", "source_line": 1164, "testament": "OT", "text": "It is a sign between Me and the children of Israel forever; for in six days the Lord created heaven and earth, and on the seventh day He ceased and rested.' '", "verse": "17"}
+corpus/scripture/verses.jsonl:20915:{"anchor": "NEH.10:31", "book_code": "NEH", "book_name": "Nehemiah", "canon_position": 17, "chapter": 10, "source_file": "sources/scripture/osb_markdown/OT/17_NEH.md", "source_line": 632, "testament": "OT", "text": "and if the peoples of the land brought wares to sell on the Sabbath day, we would not buy from them on the Sabbath or on a holy day; and we would forgo the seventh year's produce and the exacting of every debt.", "verse": "31"}
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '660,700p' sources/scripture/osb_markdown/OT/02_EXO.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+[[EXO.19:12]] You shall set bounds for the people all around, saying, 'Take heed to yourselves that you do not go up to the mountain or touch its base. Whoever touches the mountain shall surely die.
+[[EXO.19:13]] Not a hand shall touch him, but he shall surely be stoned or shot with an arrow; whether man or beast, he shall not live.' When the thunders, the trumpets, and the cloud depart from the mountain, they shall ascend the mountain.'
+[[EXO.19:14]] So Moses went down from the mountain to the people and sanctified them, and they washed their clothes.
+[[EXO.19:15]] Then he said to the people, 'Be ready for the third day; do not come near your wives.'
+[[EXO.19:16]] So it was that on the third day in the morning, there were thunderings and lightnings and a dark cloud on Mount Sinai; and the sound of the trumpet was very loud, and all the people in the camp trembled.
+[[EXO.19:17]] And Moses brought the people out of the camp to meet with God, and they stood at the foot of the mountain.
+[[EXO.19:18]] Now Mount Sinai was completely enveloped in smoke, because God descended upon it in fire. Its smoke ascended like the smoke of a furnace, and the people were exceedingly amazed.
+[[EXO.19:19]] And when the blast of the trumpet sounded long and became louder and louder, Moses spoke, and God answered him by voice.
+[[EXO.19:20]] Then the Lord came down upon Mount Sinai, on the top of the mountain, and the Lord called Moses to the top of the mountain, and Moses went up.
+[[EXO.19:21]] Then God spoke to Moses, 'Go down and solemnly charge the people, lest they break through to gaze at God, and many of them perish.
+[[EXO.19:22]] Also let the priests who come near the Lord God sanctify themselves, lest He destroy some of them.'
+[[EXO.19:23]] But Moses said to God, 'The people cannot come up to Mount Sinai; for You solemnly charged us, saying, 'Set bounds around the mountain and sanctify it.' '
+[[EXO.19:24]] The Lord then said to him, 'Go! Go down and then come up, you and Aaron with you. But do not let the priests and the people break through to come up to God, lest the Lord destroy some of them.'
+
+### The Ten Commandments
+
+[[EXO.19:25]] So Moses went down to the people and spoke to them.
+## Chapter 20
+
+[[EXO.20:1]] Now the Lord spoke all these words, saying:
+[[EXO.20:2]] 'I am the Lord your God, who brought you out of the land of Egypt, out of the house of bondage.
+[[EXO.20:3]] You shall have no other gods before Me.
+[[EXO.20:4]] 'You shall not make for yourself an idol or a likeness of anything in heaven above, or in the earth beneath, or in the waters under the earth.
+[[EXO.20:5]] You shall not bow down to them or serve them, for I, the Lord your God, am a jealous God, recompensing the sins of the fathers on the children to the third and fourth generation of those who hate Me;
+[[EXO.20:6]] but showing mercy to thousands, to those who love Me and keep My commandments.
+[[EXO.20:7]] 'You shall not take the name of the Lord your God in vain, for the Lord will not hold him guiltless who takes His name in vain.
+[[EXO.20:8]] 'Remember the Sabbath Day, to keep it holy.
+[[EXO.20:9]] Six days you shall labor and do all your work,
+[[EXO.20:10]] but the seventh day is the Sabbath of the Lord your God. In it you shall do no work: neither you, nor your son, your daughter, your male servant, your female servant, your cattle, nor your stranger who sojourns with you.
+[[EXO.20:11]] For in six days the Lord made heaven and earth, the sea, and everything in them, and rested on the seventh day. Therefore, the Lord blessed the Sabbath Day and hallowed it.
+[[EXO.20:12]] 'Honor your father and mother that it may be well with you, and your days may be long upon the good land the Lord your God is giving you.
+[[EXO.20:13]] 'You shall not murder.
+[[EXO.20:14]] 'You shall not commit adultery.
+[[EXO.20:15]] 'You shall not steal.
+[[EXO.20:16]] 'You shall not bear false witness against your neighbor.
+
+### The People Tremble
+
+[[EXO.20:17]] 'You shall not covet your neighbor's wife or his house, and neither shall you covet his field, nor his male servant, his female servant, his ox, his donkey, any of his cattle, or whatever belongs to your neighbor.'
+[[EXO.20:18]] Now all the people witnessed the thunderings, the lightning flashes, the sound of the trumpet, and the mountain smoking; and when the people saw this, they trembled and stood afar off.
+[[EXO.20:19]] Then they said to Moses, 'You speak with us, and we will hear; but let not God speak with us, lest we die.'
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '540,590p' sources/scripture/osb_markdown/OT/02_EXO.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+
+[[EXO.15:22]] Horse and rider He cast into the sea.' Thus Moses brought Israel from the Red Sea; then they went out into the Wilderness of Shur. They went three days in the desert and found no water to drink.
+[[EXO.15:23]] Now when they came to Marah, they could not drink the waters of Marah, for they were bitter. Therefore he named that place Bitterness.
+[[EXO.15:24]] Then the people complained against Moses, saying, 'What shall we drink?'
+[[EXO.15:25]] So he cried to the Lord, and the Lord showed him a tree. When he cast it into the waters, the waters were made sweet. There He made a statute and an ordinance for them. There He proved him
+[[EXO.15:26]] and said, 'If you diligently heed the voice of the Lord your God and do what is pleasing in His sight, give ear to His commandments and keep all His ordinances, I will put none of the diseases on you that I brought on the Egyptians; for I am the Lord your God who heals you.'
+
+### Manna and Quail
+
+[[EXO.15:27]] Then they came to Elim, where there were twelve fountains of water and seventy palm trees; so they camped there by the waters.
+## Chapter 16
+
+[[EXO.16:1]] Now they journeyed from Elim, and all the congregation of the children of Israel came to the Wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after they departed from the land of Egypt.
+[[EXO.16:2]] Then the whole congregation of the children of Israel complained against Moses and Aaron.
+[[EXO.16:3]] The children of Israel said to them, 'Would we had died, smitten by the Lord in the land of Egypt, when we sat by the pots of meat and ate bread to the full. For you brought us out into this desert to kill this whole assembly with hunger.'
+[[EXO.16:4]] Then the Lord said to Moses, 'Behold, I will rain bread out of heaven for you; and the people shall go out and gather a certain quota every day, that I may test them, whether they will walk in My law or not.
+[[EXO.16:5]] So it shall be on the sixth day, they shall prepare what they bring in, and it shall be twice as much as they gather daily.'
+[[EXO.16:6]] Then Moses and Aaron said to all the congregation of the children of Israel, 'At evening you shall know the Lord brought you out of the land of Egypt.
+[[EXO.16:7]] In the morning you shall see the Lord's glory; for He hears your complaints against God. But what are we, that you complain against us?'
+[[EXO.16:8]] Also Moses said, 'The Lord's glory shall be seen when He gives you meat to eat in the evening, and in the morning bread to the full; for the Lord hears your complaints you make against Him. But what are we? Your complaints are not against us but against God.'
+[[EXO.16:9]] Then Moses spoke to Aaron, 'Say to all the congregation of the children of Israel, 'Come near before God, for He has heard your complaints.' '
+[[EXO.16:10]] Now when Aaron spoke to the whole congregation of the children of Israel, they looked toward the desert, and behold, the Lord's glory appeared in the cloud.
+[[EXO.16:11]] Then the Lord spoke to Moses, saying,
+[[EXO.16:12]] 'I have heard the complaints of the children of Israel. Speak to them, saying, 'At twilight you shall eat meat, and in the morning you shall be filled with bread. Then you shall know I am the Lord your God.' '
+[[EXO.16:13]] So it was that quail came up at evening and covered the camp, and in the morning the dew lay all around the camp.
+[[EXO.16:14]] But when the layer of dew lifted, there, on the surface of the desert, was a small round substance, white like coriander seed, like frost on the ground.
+[[EXO.16:15]] So when the children of Israel saw it, they said to one another, 'What is this?' For they did not know what it was. Thus Moses said to them, 'This is the bread the Lord gives you to eat.
+[[EXO.16:16]] This is what the Lord has ordered, 'Let every man gather it for his family, one omer according to the head count and number of souls among you. Each one should gather it with those who share your tents.' '
+[[EXO.16:17]] Then the children of Israel did so and gathered, some more, some less.
+[[EXO.16:18]] So when they measured it by omers, he who gathered much had nothing left over, and he who gathered little had no lack. Each one gathered according to the need of those sharing the tent with him.
+[[EXO.16:19]] Moses then said, 'Let no one leave any of it till morning.'
+[[EXO.16:20]] Notwithstanding, they did not heed Moses. But some of them left part of it until morning, and it bred worms and stank. So Moses was angry with them.
+[[EXO.16:21]] Thus they gathered it every morning, every man according to his need, and when the sun became hot, it melted.
+[[EXO.16:22]] So it was, on the sixth day, they gathered twice as much bread, two omers for each one; and all the rulers of the congregation came and told Moses.
+[[EXO.16:23]] Then he said to them, 'This is the word the Lord has spoken: 'Tomorrow is the Sabbath, a holy rest to the Lord. Bake what you will bake, and boil what you will boil; and lay up for yourselves all that remains to be kept until morning.' '
+[[EXO.16:24]] So they laid it up till morning as Moses commanded them; but it did not stink, nor were there any worms in it.
+[[EXO.16:25]] Then Moses said, 'Eat that today, for today is a Sabbath to the Lord; today you will not find it in the field.
+[[EXO.16:26]] Six days you shall gather it, but on the seventh day, which is the Sabbath, there will be none.'
+[[EXO.16:27]] Now it happened that some of the people went out on the seventh day to gather, but they found none.
+[[EXO.16:28]] Then the Lord said to Moses, 'How long will you refuse to keep My commandments and My laws?
+[[EXO.16:29]] Behold, for the Lord has given you this day as the Sabbath; therefore, on the sixth day He gives you bread for two days. Let every man remain in his house; let no man go out of his place on the seventh day.'
+[[EXO.16:30]] Thus the people rested on the seventh day.
+[[EXO.16:31]] Now the children of Israel called its name manna, and it was white like coriander seed, and the taste of it was like wafers made with honey.
+[[EXO.16:32]] Then Moses said, 'This is the thing the Lord commanded: 'Fill an omer with the manna to be kept for your generations, so they may see the bread you ate in the desert when the Lord led you out of the land of Egypt.' '
+[[EXO.16:33]] Moses then said to Aaron, 'Take a golden pot, put one full omer of the manna in it, and lay it up before God to be kept for your generations.'
+[[EXO.16:34]] As the Lord commanded Moses, so Aaron laid it up before the testimony to be kept.
+[[EXO.16:35]] Thus the children of Israel ate the manna forty years until they came to an inhabited land; they ate the manna until they came to the border of Phoenicia.
+
+### Water from the Rock
+
+[[EXO.16:36]] Now an omer was the tenth part of three measures.
+
+hook: PostToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1156,1182p' sources/scripture/osb_markdown/OT/02_EXO.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+## Chapter 31
+
+[[EXO.31:1]] Uri, the son of Hur, of the tribe of Judah.
+[[EXO.31:2]] 'See, I have called by name Bezalel the son of Uri, the son of Hur, of the tribe of Judah.
+[[EXO.31:3]] I have filled him with the divine Spirit of wisdom, understanding, and knowledge, and in every manner of workmanship,
+[[EXO.31:4]] to design artistic works, to work in gold, silver, and bronze,
+[[EXO.31:5]] in cutting jewels for setting, in carving wood, and to work in every manner of workmanship.
+[[EXO.31:6]] Indeed I have appointed with him Aholiab the son of Ahisamach, of the tribe of Dan; and I have put understanding in the hearts of all who are gifted artisans, so they may make all I commanded you:
+[[EXO.31:7]] the tabernacle of testimony, the ark of the testimony and the mercy seat on it, and all the utensils of the tabernacle-
+[[EXO.31:8]] the altars and the table and its utensils, the pure gold lamp-stand with all its utensils,
+[[EXO.31:9]] and the laver and its base-
+[[EXO.31:10]] the liturgical garments for Aaron and the garments of his sons, to minister to Me as priests,
+
+### Keeping the Sabbath
+
+[[EXO.31:11]] and the anointing oil and the compound incense for the holy place. According to all I have commanded you they shall do.'
+[[EXO.31:12]] Again the Lord spoke to Moses, saying,
+[[EXO.31:13]] 'You shall direct the children of Israel, saying, 'See to it that you keep My Sabbaths, for it is a sign between Me and you throughout your generations, that you may know I am the Lord who sanctifies you.
+[[EXO.31:14]] You shall keep the Sabbaths, because this is holy for you to the Lord. Everyone who profanes it shall be put to death; for whoever works on it, that soul shall be cut off from among his people.
+[[EXO.31:15]] Work shall be done for six days, but the seventh is the Sabbath, a holy rest to the Lord. Whoever works on the seventh day shall be put to death.
+[[EXO.31:16]] Therefore the children of Israel shall keep the Sabbaths, to observe them throughout their generations as a perpetual covenant.
+[[EXO.31:17]] It is a sign between Me and the children of Israel forever; for in six days the Lord created heaven and earth, and on the seventh day He ceased and rested.' '
+
+### The Golden Calf
+
+[[EXO.31:18]] So when He made an end of speaking with Moses on Mount Sinai, He gave him two tablets of testimony, tablets of stone, written with the finger of God.
+## Chapter 32
+
+hook: PostToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '260,310p' sources/scripture/osb_markdown/OT/05_DEU.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+
+### The Great Commandment
+
+[[DEU.5:33]] You shall walk in every way the Lord your God commanded you, that He may give you rest, and it be well with you, and you prolong your days in the land you are to inherit.
+## Chapter 6
+
+[[DEU.6:1]] Now these are the commandments, the ordinances, and the judgments the Lord our God commanded to teach you, that you may do them in the land you are crossing over to inherit,
+[[DEU.6:2]] and may fear the Lord your God, to keep all His ordinances and commandments I command you today, you and your sons and the sons of your sons, all the days of your life, so your days may be prolonged.
+[[DEU.6:3]] Therefore hear, O Israel, and be careful to do it, that it may be well with you, and you may multiply greatly as the Lord God of your fathers told you-'to give you a land flowing with milk and honey.' '
+[[DEU.6:4]] These are the ordinances and the judgments the Lord commanded the children of Israel in the desert, when they came from the land of Egypt: 'Hear, O Israel, the Lord our God is one Lord.
+[[DEU.6:5]] You shall love the Lord your God from your whole heart, from your whole soul, and from your whole power.
+[[DEU.6:6]] So these words I command you todayshall be in your heart and in your soul.
+[[DEU.6:7]] You shall teach them to your sons, and shall talk of them when you sit in your house, when you walk by the way, when you lie down, and when you rise up.
+[[DEU.6:8]] You shall bind them as a sign on your hand, and it shall be immovable before your eyes;
+
+### Do Not Disobey
+
+[[DEU.6:9]] and you shall write them on the doorposts of your houses and on your gates.
+[[DEU.6:10]] 'So it shall be, when the Lord your God brings you into the land He swore to your fathers, to Abraham, Isaac, and Jacob, to give you large and beautiful cities you did not build,
+[[DEU.6:11]] and houses full of all good things you did not fill, and hewn-out wells you did not dig, and vineyards and olive groves you did not plant-and when you have eaten and are full-
+[[DEU.6:12]] then beware, lest you forget the Lord who brings you from the land of Egypt, out of the house of bondage.
+[[DEU.6:13]] You shall fear the Lord your God and serve Him, and you shall cling to Him and take oaths in His name.
+[[DEU.6:14]] You shall not go after different gods, the gods of the nations around you,
+[[DEU.6:15]] because the Lord your God is a jealous God among you, lest the anger of the Lord your God be aroused against you and destroy you from the face of the earth.
+[[DEU.6:16]] 'You shall not tempt the Lord your God, as you tempted Him in the Temptation.
+[[DEU.6:17]] You shall diligently keep the commandments of the Lord your God, His testimonies, and the ordinances He commanded you.
+[[DEU.6:18]] So you shall do what is pleasing and good before the Lord your God, that it may be well with you, and you may go in and inherit the good land the Lord swore to your fathers,
+[[DEU.6:19]] to chase out all your enemies from before your face, as He said.
+[[DEU.6:20]] 'Then it shall be when your son asks you tomorrow, saying, 'What are the testimonies, the ordinances, and the judgments the Lord our God commanded you?'
+[[DEU.6:21]] you shall say to your son, 'We were servants of Pharaoh in Egypt, and the Lord brought us out of Egypt with a mighty hand and an outstretched arm;
+[[DEU.6:22]] and the Lord set great and evil signs affecting Egypt, Pharaoh, and his house before us.
+[[DEU.6:23]] Then He brought us out from there, that He might bring us in to give us this land He swore to give our fathers.
+[[DEU.6:24]] So the Lord commanded us to do all these ordinances, to fear the Lord our God, that it may be well with us all our days, and we may live as today.
+
+### The Chosen People
+
+[[DEU.6:25]] Then we shall have mercy, if we are careful to do all these commandments before the Lord our God, as the Lord commanded us.'
+## Chapter 7
+
+[[DEU.7:1]] Now if the Lord your God brings you into the land you go to inherit, and casts out great nations before your face, the Hittites, the Girgashites, the Amorites, the Canaanites, the Perizzites, the Hivites and the Jebusites, seven nations greater and mightier than you,
+[[DEU.7:2]] and the Lord your God delivers them into your hands, you shall strike and utterly destroy them. You shall make no covenant with them nor show them mercy.
+[[DEU.7:3]] Nor shall you make marriages with them. You shall not give your daughter to his son, nor take his daughter for your son.
+[[DEU.7:4]] For she will turn your son away from Me, and he will serve other gods; so the Lord will be very angry with you and destroy you suddenly.
+[[DEU.7:5]] But thus you shall deal with them: you shall destroy their altars, and break down their pillars, and cut down their groves, and burn the carved images of their gods with fire.
+[[DEU.7:6]] 'For you are a holy people to the Lord your God; the Lord your God chose you to be a people for Himself, special above all the nations on the face of the earth.
+[[DEU.7:7]] The Lord did not prefer nor choose you because you were more in number than all the nations, for you are the least of all the nations;
+[[DEU.7:8]] but because the Lord loves you, and because He would keep the oath He swore to your fathers, the Lord brought you out with a mighty hand and redeemed you from the house of bondage, from the hand of Pharaoh king of Egypt.
+[[DEU.7:9]] Therefore know, the Lord your God, this God, is a faithful God, who keeps covenant and mercy for a thousand generations with those who love Him and keep His commandments;
+[[DEU.7:10]] and He repays those who hate Him to their face, to destroy them. He will not be slack with those who hate Him; He will repay them to their face.
+
+### Obedience Brings Blessing
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '88,116p' sources/scripture/osb_markdown/NT/71_2PE.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+## Chapter 3
+
+[[2PE.3:1]] Beloved, I now write to you this second epistle (in both of which I stir up your pure minds by way of reminder),
+[[2PE.3:2]] that you may be mindful of the words which were spoken before by the holy prophets, and of the commandment of us, the apostles of the Lord and Savior,
+[[2PE.3:3]] knowing this first: that scoffers will come in the last days, walking according to their own lusts,
+[[2PE.3:4]] and saying, 'Where is the promise of His coming? For since the fathers fell asleep, all things continue as they were from the beginning of creation.'
+[[2PE.3:5]] For this they willfully forget: that by the word of God the heavens were of old, and the earth standing out of water and in the water,
+[[2PE.3:6]] by which the world that then existed perished, being flooded with water.
+[[2PE.3:7]] But the heavens and the earth which are now preserved by the same word, are reserved for fire until the day of judgment and perdition of ungodly men.
+[[2PE.3:8]] But, beloved, do not forget this one thing, that with the Lord one day is as a thousand years, and a thousand years as one day.
+
+### Purified by Waiting
+
+[[2PE.3:9]] The Lord is not slack concerning His promise, as some count slackness, but is longsuffering toward us, not willing that any should perish but that all should come to repentance.
+[[2PE.3:10]] But the day of the Lord will come as a thief in the night, in which the heavens will pass away with a great noise, and the elements will melt with fervent heat; both the earth and the works that are in it will be burned up.
+[[2PE.3:11]] Therefore, since all these things will be dissolved, what manner of persons ought you to be in holy conduct and godliness,
+[[2PE.3:12]] looking for and hastening the coming of the day of God, because of which the heavens will be dissolved, being on fire, and the elements will melt with fervent heat?
+
+### The Truth of Apostolic Teaching
+
+[[2PE.3:13]] Nevertheless we, according to His promise, look for new heavens and a new earth in which righteousness dwells.
+[[2PE.3:14]] Therefore, beloved, looking forward to these things, be diligent to be found by Him in peace, without spot and blameless;
+[[2PE.3:15]] and consider that the longsuffering of our Lord is salvation-as also our beloved brother Paul, according to the wisdom given to him, has written to you,
+[[2PE.3:16]] as also in all his epistles, speaking in them of these things, in which are some things hard to understand, which untaught and unstable people twist to their own destruction, as they do also the rest of the Scriptures.
+[[2PE.3:17]] You therefore, beloved, since you know this beforehand, beware lest you also fall from your own steadfastness, being led away with the error of the wicked;
+[[2PE.3:18]] but grow in the grace and knowledge of our Lord and Savior Jesus Christ. To Him be the glory both now and forever. Amen.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '628,648p' sources/scripture/osb_markdown/OT/17_NEH.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+
+[[NEH.10:23]] Hoshea, Hananiah, Hasshub,
+
+[[NEH.10:24]] Hallohesh, Pilha, Shobek,
+
+[[NEH.10:25]] Rehum, Hashabnah, Maaseiah,
+
+[[NEH.10:26]] Ahijah, Hanan, Anan,
+
+[[NEH.10:27]] Malluch, Harim, and Baanah.
+
+[[NEH.10:28]] And the rest of the people-the priests, the Levites, the gatekeepers, the singers, the Nethinim, and all those separating from the peoples of the land to the Law of God, their wives, their sons, and their daughters, everyone who had knowledge and understanding
+
+[[NEH.10:29]] these, joining with their brothers, bound themselves with a curse and entered into a curse and an oath to walk in God's Law which was given by Moses the servant of God, and to observe and do all the commandments of our Lord and His statutes:
+
+[[NEH.10:30]] not to give our daughters as wives to the peoples of the land, nor take their daughters for our sons;
+
+[[NEH.10:31]] and if the peoples of the land brought wares to sell on the Sabbath day, we would not buy from them on the Sabbath or on a holy day; and we would forgo the seventh year's produce and the exacting of every debt.
+
+[[NEH.10:32]] Also we will make ordinances for ourselves to exact from ourselves yearly one-third of a shekel for the service of the house of our God:
+
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "rg -n \"Sabbath|work|Egypt|rest\" sources/scripture/osb_markdown/OT/05_DEU.md | sed -n '1,80p'" in /home/ark/language-of-creation
+ succeeded in 0ms:
+49:[[DEU.1:27]] and you murmured in your tents, and said, 'Because the Lord hates us, He brought us out of the land of Egypt to deliver us into the hands of the Amorites, to destroy us.
+52:[[DEU.1:30]] The Lord your God, who goes before your face, He will fight them with you in all things, as He did for you in Egypt
+83:[[DEU.2:7]] For the Lord your God blessed you in all the work of your hands. Consider how you crossed that great and fearful desert. Behold, these forty years the Lord your God was with you, and you lacked nothing.' '
+137:[[DEU.3:13]] The rest of Gilead and all Bashan, the kingdom of Og, I gave to half the tribe of Manasseh. (All the region of Argob, all that Bashan, will be reckoned as the land of the Rephaim.
+147:[[DEU.3:20]] until the Lord your God gives rest to your brethren as to you, and they also inherit the land the Lord our God is giving them beyond the Jordan. Then each may return to the inheritance I gave you.'
+151:[[DEU.3:24]] 'O Lord, O Lord, You have begun to show Your servant Your strength and power and Your mighty hand and outstretched arm, for what god is there in heaven or on earth who can do anything like Your works and Your mighty deeds?
+184:[[DEU.4:20]] But the Lord took you and brought you out of the iron furnace, from Egypt, to be His people, an inheritance, as you are this day.
+192:[[DEU.4:28]] There you will serve different gods, the works of men's hands, wood and stone, which neither see, hear, eat, nor smell.
+198:[[DEU.4:34]] Or did God ever try to go and take for Himself a nation from the midst of another nation, in testing, signs, wonders, and war, and by a mighty hand and outstretched arm, and by great visions, according to all the Lord your God did for you in Egypt before your eyes?
+201:[[DEU.4:37]] Because He loved your fathers, therefore, He chose you their seed after them; and He brought you out of Egypt with His great strength,
+215:[[DEU.4:45]] These are the testimonies, the ordinances, and the judgments Moses spoke to the sons of Israel in the desert after they came out of Egypt,
+216:[[DEU.4:46]] beyond the Jordan, in the valley near Beth Peor, in the land of Sihon king of the Amorites, who dwelt in Heshbon, whom Moses and the children of Israel defeated after they came out of Egypt.
+230:[[DEU.5:6]] 'I am the Lord your God who brings you from the land of Egypt, out of the house of bondage.
+236:[[DEU.5:12]] 'Observe the Sabbath day to keep it holy, as the Lord your God commanded you.
+237:[[DEU.5:13]] Six days you shall labor and do all your works,
+238:[[DEU.5:14]] but the seventh day is the Sabbath to the Lord your God. In it you shall do no work-you, your son and your daughter, your male servant, your female servant, your ox, your donkey, and all of your cattle, and your resident alien dwelling among you; that your male servant and your female servant may rest as well as you.
+239:[[DEU.5:15]] Remember, you were a servant in the land of Egypt, and the Lord your God brought you out from there by a mighty hand and by an outstretched arm; therefore, the Lord your God ordered you to guard the Sabbath day and to sanctify it.
+263:[[DEU.5:33]] You shall walk in every way the Lord your God commanded you, that He may give you rest, and it be well with you, and you prolong your days in the land you are to inherit.
+269:[[DEU.6:4]] These are the ordinances and the judgments the Lord commanded the children of Israel in the desert, when they came from the land of Egypt: 'Hear, O Israel, the Lord our God is one Lord.
+280:[[DEU.6:12]] then beware, lest you forget the Lord who brings you from the land of Egypt, out of the house of bondage.
+289:[[DEU.6:21]] you shall say to your son, 'We were servants of Pharaoh in Egypt, and the Lord brought us out of Egypt with a mighty hand and an outstretched arm;
+290:[[DEU.6:22]] and the Lord set great and evil signs affecting Egypt, Pharaoh, and his house before us.
+306:[[DEU.7:8]] but because the Lord loves you, and because He would keep the oath He swore to your fathers, the Lord brought you out with a mighty hand and redeemed you from the house of bondage, from the hand of Pharaoh king of Egypt.
+316:[[DEU.7:15]] And the Lord will take away from you all sickness, and He will not put on you the evil diseases you saw and knew in Egypt, but will put them on all who hate you.
+319:[[DEU.7:18]] you shall not be afraid of them, but shall remember well what the Lord your God did to Pharaoh and to all the Egyptians:
+346:[[DEU.8:14]] when your heart is lifted up and you forget the Lord your God who brought you from the land of Egypt, out of the house of bondage,
+364:[[DEU.9:7]] Remember, do not forget how you provoked the Lord your God to wrath in the desert. From the day you came out of Egypt until you came into this land, you continued being disobedient to the Lord.
+369:[[DEU.9:12]] 'Then the Lord said to me, 'Arise, go down quickly from here, for your people you brought out of Egypt have acted lawlessly; they turned aside quickly from the way I commanded them; they made themselves a molten image.'
+383:[[DEU.9:26]] Therefore, I prayed to God, and said, 'O Lord, O Lord, O King of the gods, do not destroy Your people and Your portion You redeemed through Your great strength, whom You brought from the land of Egypt with Your great strength, Your mighty hand and Your outstretched arm.
+413:[[DEU.10:19]] Therefore, love the resident aliens, for you were resident aliens in the land of Egypt.
+419:[[DEU.10:22]] Your fathers went down to Egypt with seventy-five souls, and now, the Lord your God made you as the stars of heaven in multitude.
+427:[[DEU.11:3]] the signs and wonders He did in the midst of Egypt, to Pharaoh king of Egypt, and to all his land;
+428:[[DEU.11:4]] what He did to the army of Egypt, to their horse and chariots; how He made the water of the Red Sea overflow them as they pursued you, and how the Lord destroyed them to this day;
+431:[[DEU.11:7]] but your eyes saw all the great works the Lord did for you today.
+434:[[DEU.11:10]] For the land you go to inherit is not like the land of Egypt from which you came, where you sowed your seed and watered it by foot, as a vegetable garden;
+470:[[DEU.12:9]] for as yet, you have not come to the rest and the inheritance the Lord your God gives you.
+471:[[DEU.12:10]] But when you cross over the Jordan and dwell in the land the Lord your God is giving you to inherit, and He gives you rest from all your enemies round about, and you dwell in safety,
+503:[[DEU.13:6]] But that prophet or dreamer of dreams shall be put to death, because he has spoken to lead you astray from the Lord your God who brought you out of the land of Egypt and redeemed you from bondage, to entice you from the way the Lord your God commanded you to walk. So you shall put away the evil from your midst.
+508:[[DEU.13:11]] So they shall stone him with stones until he dies, because he sought to turn you away from the Lord your God, who brought you out of the land of Egypt, from the house of bondage.
+559:[[DEU.14:29]] Then the Levite, because he has no portion or inheritance with you, and the resident alien and the fatherless and the widow who are within your cities may come and eat and be satisfied, so the Lord your God may bless you in all the works you do.
+571:[[DEU.15:10]] You shall surely give him and loan him as much as he needs, and your heart should not be grieved when you give to him, because for this thing the Lord your God will bless you in all your works and in everything to which you put your hand.
+579:[[DEU.15:15]] For you shall remember you were a servant in the land of Egypt, and the Lord your God redeemed you from that place; therefore, I command you this thing.
+585:[[DEU.15:18]] It shall not seem hard to you when you send him away free from you; for he has worked the yearly wage of a hired servant in serving you six years. Then the Lord your God will bless you in all you do.
+586:[[DEU.15:19]] 'All the firstborn males that come from your oxen and sheep you shall sanctify to the Lord your God; you shall do no work with the firstborn young bull, nor shear the firstborn of your sheep.
+596:[[DEU.16:1]] Observe the month of new corn, and keep Pascha to the Lord your God, for in the month of new corn He brought you out of Egypt by night.
+598:[[DEU.16:3]] You shall eat no leavened bread with it; seven days you shall eat unleavened bread with it, that is, the bread of affliction (for you came out of the land of Egypt in haste), that you may remember the day you came out of the land of Egypt all the days of your life.
+601:[[DEU.16:6]] but at the place the Lord your God chooses for His name to be called upon there, there you shall sacrifice Pascha at twilight, at the going down of the sun, at the time you came out of Egypt.
+606:[[DEU.16:8]] Six days you shall eat unleavened bread, and on the seventh and final day, there shall be a feast to the Lord your God. You shall do no work on it except what must be done for life.
+610:[[DEU.16:12]] And you shall remember you were a servant in the land of Egypt, and you shall be careful to observe these commandments.
+613:[[DEU.16:15]] Seven days you shall keep a feast to the Lord your God in the place the Lord your God chooses for Himself, and if the Lord your God should bless you in all your produce and in all the work of your hands, you will be rejoicing.
+644:[[DEU.17:16]] Wherefore he shall not multiply a cavalry for himself, nor cause the people to return to Egypt; for the Lord said to you, 'You shall not return that way again.'
+717:[[DEU.20:1]] Now if you go out to war against your enemies and see horse and rider and a people more numerous than you, do not be afraid of them; for the Lord your God is with you who brought you up from the land of Egypt.
+744:[[DEU.21:3]] Then it shall be the elder of the city nearest to the slain man will take a heifer from the oxen which has not been worked and pulled with a yoke.
+747:[[DEU.21:6]] After this, all the elders of that city nearest to the slain man shall wash their hands over the heifer which was hamstrung in the valley.
+749:[[DEU.21:8]] Be merciful, O Lord, to Your people Israel, whom You redeemed from the land of Egypt, so there may be no bloodguiltiness among Your people Israel.' Thus the blood shall atone for them.
+771:[[DEU.21:21]] Then all the men of his city shall stone him to death with stones, and he shall die; so you shall put away the evil from among you, and the rest shall hear and be afraid.
+776:[[DEU.22:1]] 'When you see your brother's young bull or his sheep wandering on the road, you should not ignore them; you shall certainly return them to your brother and restore them to him.
+777:[[DEU.22:2]] But if your brother is not near you, or if you do not know him, then you shall bring them to your own house, and they shall remain with you until your brother seeks them; then you shall restore them to him.
+817:[[DEU.23:5]] because they did not meet you with bread and water when you came out of Egypt, and because they hired against you Balaam the son of Beor from Mesopotamia to curse you.
+820:[[DEU.23:8]] You shall not abhor an Edomite, for he is your brother. You shall not abhor an Egyptian, because you were an alien in his land.
+838:[[DEU.23:20]] 'You shall not charge interest to your brother-interest on money or food or anything you lend out.
+839:[[DEU.23:21]] You may charge interest to a foreigner, but you shall not charge interest to your brother, that the Lord your God may bless you in all your works in the land you are entering to inherit.
+861:[[DEU.24:9]] Remember what the Lord your God did to Miriam on the way when you proceeded out of Egypt.
+870:[[DEU.24:18]] But you shall remember you were a servant in Egypt, and the Lord your God redeemed you from there; therefore, I command you to do this thing.
+871:[[DEU.24:19]] 'If you should reap your harvest in your field and forget a sheaf in the field, you shall not go back to get it; it shall be for the poor and the resident alien and the fatherless and the widow, that the Lord your God may bless you in all the works of your hands.
+872:[[DEU.24:20]] If you pick olives, you shall not go back to glean what you left behind you; it shall be for the resident alien, the fatherless, and the widow; and remember, you were a servant in Egypt; therefore, I command you to do this.
+874:[[DEU.24:22]] So remember, you were a servant in the land of Egypt; therefore, I command you to do this thing.
+899:[[DEU.25:17]] 'Remember what Amalek did to you on the way as you were coming out of Egypt,
+904:[[DEU.25:19]] Therefore it shall be, when the Lord your God gives you rest from your enemies all around in the land the Lord your God is giving you to possess as an inheritance, you will blot out the name of Amalek from under heaven. You shall not forget.
+911:[[DEU.26:5]] So you shall answer and say before the Lord your God, 'My father left Syria, and he went down to Egypt and dwelt there, few in number; and there he became a nation, great, mighty, and populous.
+912:[[DEU.26:6]] But the Egyptians maltreated us, humbled us, and laid hard tasks on us.
+914:[[DEU.26:8]] So the Lord brought us out of Egypt with a mighty hand and with an outstretched arm, with great spectacles and with signs and wonders.
+951:[[DEU.27:15]] 'Cursed is the man who makes a carved or molten image, an abomination to the Lord, the work of the hands of the craftsman, and sets it up in secret.' Then all the people shall answer and say, 'Amen!'
+979:[[DEU.28:12]] The Lord will open to you His good treasure, the heaven, to give the rain to your land in its season and to bless all the works of your hands. You shall lend to many nations, but you shall not borrow; and you shall rule over many nations, and they shall not rule over you.
+994:[[DEU.28:27]] The Lord will strike you with the sores of Egypt on the buttocks, with furious itching and scratching from which you cannot be healed.
+998:[[DEU.28:31]] Your young bull shall be slaughtered before you, but you shall not eat of it; your donkey shall be violently taken away from before you, and shall not be restored to you; your sheep shall be given to your enemies, and you shall have no one to help you.
+1021:[[DEU.28:54]] The tender and very refined man among you will turn a grudging eye toward his brother, toward the wife of his bosom, and toward the rest of his children whom he leaves behind,
+1027:[[DEU.28:60]] Moreover He will bring back on you all the evil pain of Egypt of which you were in dread, and they shall cling to you.
+1032:[[DEU.28:65]] But even among those nations He shall give you no rest, nor shall the sole of your foot have a resting place; but there the Lord will give you a trembling heart, failing eyes, and anguish of soul.
+1035:[[DEU.28:68]] Then the Lord will take you back to Egypt in ships, by the way of which I said to you, 'You shall never see it again.' There you shall be offered for sale to your enemies as male and female servants, but no one will buy you.'
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '224,242p' sources/scripture/osb_markdown/OT/05_DEU.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+
+[[DEU.5:1]] Now Moses called all Israel, and said to them, “Hear, O Israel, the ordinances and the judgments I speak in your hearing on this day, and you shall learn them and be careful to do them.
+[[DEU.5:2]] The Lord our God made a covenant with you in Horeb.
+[[DEU.5:3]] The Lord did not make this covenant with your fathers, but with you, all of you alive here today.
+[[DEU.5:4]] The Lord spoke to you face to face on the mountain from the midst of the fire.
+[[DEU.5:5]] I stood between the Lord and you at that time to declare to you the words of the Lord; for you were afraid because of the fire, and you did not go up the mountain. And He said,
+[[DEU.5:6]] 'I am the Lord your God who brings you from the land of Egypt, out of the house of bondage.
+[[DEU.5:7]] There shall be no different gods before My face.
+[[DEU.5:8]] You shall not make for yourself an image, neither any likeness of anything in heaven above, or in the earth beneath, or in the waters under the earth;
+[[DEU.5:9]] you shall not bow down to them nor serve them, because I am the Lord your God, a jealous God, repaying the sins of the fathers upon the children to the third and fourth generation of those who hate Me,
+[[DEU.5:10]] but showing mercy to thousands who love Me and keep My commandments.
+[[DEU.5:11]] 'You shall not take the name of the Lord your God in vain, for the Lord will not cleanse him who takes His name in vain.
+[[DEU.5:12]] 'Observe the Sabbath day to keep it holy, as the Lord your God commanded you.
+[[DEU.5:13]] Six days you shall labor and do all your works,
+[[DEU.5:14]] but the seventh day is the Sabbath to the Lord your God. In it you shall do no work-you, your son and your daughter, your male servant, your female servant, your ox, your donkey, and all of your cattle, and your resident alien dwelling among you; that your male servant and your female servant may rest as well as you.
+[[DEU.5:15]] Remember, you were a servant in the land of Egypt, and the Lord your God brought you out from there by a mighty hand and by an outstretched arm; therefore, the Lord your God ordered you to guard the Sabbath day and to sanctify it.
+[[DEU.5:16]] 'Honor your father and mother in the manner the Lord your God commanded you, that it may be well with you, and you may be a long time in the land the Lord your God is giving you.
+[[DEU.5:17]] 'You shall not murder.
+[[DEU.5:18]] 'You shall not commit adultery.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc 'test -e agent_wikis/codex/ch049-first-pass.md; echo $?' in /home/ark/language-of-creation
+ succeeded in 0ms:
+1
+
+hook: PostToolUse
+hook: PostToolUse Completed
+codex
+I have enough source evidence to write the first-pass journal. Edits are limited to `agent_wikis/codex/ch049-first-pass.md`; no capture file or study-wiki concept page will be created.
+hook: PreToolUse
+hook: PreToolUse Completed
+apply patch
+patch: completed
+/home/ark/language-of-creation/agent_wikis/codex/ch049-first-pass.md
+diff --git a/agent_wikis/codex/ch049-first-pass.md b/agent_wikis/codex/ch049-first-pass.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..04d10c9634a9759928cbf8e023f1099efd36aab0
+--- /dev/null
++++ b/agent_wikis/codex/ch049-first-pass.md
+@@ -0,0 +1,102 @@
++---
++artifact: loc_agent_chapter_journal
++agent_id: codex
++chapter: 49
++chapter_slug: ch049
++status: provisional_first_pass
++visibility: independent_before_council
++source_policy: no_raw_source_dumps
++created: 2026-05-29
++---
++
++# Chapter 49 First-Pass Journal - Codex
++
++## Encounter posture
++
++- Dense attention to Pageau's chapter progression.
++- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
++- No forced terminology.
++- Live intuitions, not conclusions.
++- Same-chapter peer journals were not read or listed before writing this first pass.
++
++## What the chapter seemed to be doing
++
++- Chapter 49 completes the movement expected from Chapter 48 by turning Sabbath/Jubilee/Jericho from a release-and-collapse problem into a balance problem. Pageau no longer leaves cyclical time as only restorative or destructive. He makes Sabbath the treaty line where time and space can coexist without one swallowing the other.
++- The chapter reframes Sabbath as more than rest. Rest is the practical face of a larger cosmic peace between natural transformation and artificial stability. If time overextends, the result is flood-like dissolution. If space overextends, the result is a rational square that tries to absorb nature.
++- The surprise is that Sabbath's positive end is not a return to undifferentiated origin. Pageau says the Sabbath preserves the gains of work while allowing renewal. The balanced middle is not compromise in a weak sense; it is the condition in which creation can host God.
++- The chapter then raises the balance into "meta-space," explicitly linked to Chapter 14's "meta-knowledge." The logic seems parallel: the creator of a pair cannot be contained by one side of the pair. God, as creator of time and space, is hosted only by a transcended space made from their balanced coexistence.
++- The final page gathers several oppositions: cyclical/straight, foreign/familiar, irrational/rational, hidden/revealed. I read this as Pageau testing whether Sabbath can hold opposites without flattening them. The opposites remain real, but their ordered peace forms a higher space.
++
++## Attention shifts
++
++- From Chapter 48's ambivalent cycle to Chapter 49's bounded balance: the same force that can release, flood, or collapse is now shown as livable when ritually and cosmologically held.
++- From legal/social Sabbath to cosmic covenant: Pageau uses the cited commandment, but he is reading the command as a miniature cosmology of land/sea, space/time, work/rest.
++- From anti-work rest to work-preserving rest: Sabbath does not erase the six days. It prevents the six days from hardening into total artificial stability and prevents rest from becoming total dissolution.
++- From regular space to meta-space: the second diagram makes Sabbath not only defensive but priestly/hosting in function. It creates a place where God can be present within creation without being reduced to one created pole.
++- From Chapter 47 pillar language to a corrected pillar distinction: Pageau's footnote warns that these "pillars" are not simply the negative/positive pillars of regular space. That warning matters; it blocks a too-fast merger with the earlier pillar/axle thread.
++
++## Diagram observations
++
++- Page 155 shows three positions: left, a circular "Flood Land" / extreme-time image; center, the Sabbath as balance of time and space; right, a square "Dry Land" / extreme-space image. Work arrows move toward the square; rest arrows move toward the circle. The center visually nests a square inside a circular/cyclic frame.
++- Page 156 shows "The Meta-Space" above a diagram where God descends toward Sabbath, and Sabbath branches toward two pillars: time/rest/natural change and space/work/artificial stability. The visual claim supports Pageau's prose that Sabbath elevates regular space by balancing transformation and stability.
++- Page 157 shows a combined circle/square diagram labeled as balance. The outer circular element is marked as time/complete, while the inner square element is marked as space/consistent. This is the clearest visual summary of the chapter's claim.
++- Diagram status: direct image inspection was required because the reader's neutral visual transcripts are pending. My diagram claims above are observational, not a replacement for a later neutral transcript.
++
++## Live intuitions
++
++- Intuition: Sabbath may be Pageau's first fully positive account of a limit that does not merely restrain chaos but creates a higher hosting condition.
++- Intuition: Chapter 49 may be correcting a temptation from Chapter 48: cyclical time is not a sacred solvent by itself. It becomes sacred when held in a Sabbath covenant with stable space.
++- Intuition: "Meta-space" may be the spatial analogue of humanity's mediating vocation. It is not simply a place; it is a reconciled condition in which creation can bear the creator without collapse.
++- Intuition: The chapter's balance is not symmetric neutrality. Space and time are both created goods, both dangerous when totalized, and both lifted only by Sabbath's peace.
++- Intuition: The footnote about not confusing pillars may be a methodological signal: Pageau reuses visual grammar, but a repeated form does not always carry the same conceptual role.
++
++## Scripture curiosities
++
++- Branch trigger from Pageau: the opening citation and the explicit Deuteronomy Sabbath command made me check the local Sabbath texts rather than rely on memory.
++- Local Scripture references read:
++  - `EXO.20:8-11`: Sabbath command grounded in creation of heaven, earth, sea, and all within them.
++  - `DEU.5:12-15`: Sabbath command grounded in Israel's release from Egyptian servitude and extended to servants, animals, and resident alien.
++  - `EXO.16:4-30`: manna tests daily gathering, sixth-day double provision, and seventh-day non-gathering/rest.
++  - `EXO.31:12-17`: Sabbath as sign/perpetual covenant, placed immediately after tabernacle/artisan commands.
++  - `NEH.10:28-32`: covenant renewal joins Sabbath market restraint, seventh-year produce release, debt remission, and temple support.
++  - `2PE.3:5-13`: local curiosity branch only; flood, preservation, fiery dissolution, and new heavens/new earth echoed Pageau's "countless worlds flooded and rebuilt" problem without being a direct Pageau citation.
++- What the branch sharpened / why it stopped:
++  - `EXO.20` confirms Pageau's creation triad: heaven, earth, sea. `DEU.5` adds the social liberation grounding, which keeps Sabbath from becoming only abstract cosmology.
++  - `EXO.16` makes Sabbath concrete as measured restraint in relation to daily need: the people must neither hoard ordinary manna nor gather when none is given. This sharpened the balance between natural provision and imposed human control.
++  - `EXO.31` mattered because Sabbath follows tabernacle craftsmanship. Work/artifice is not rejected, but it is bounded by the sign of divine sanctification.
++  - `NEH.10` ties Sabbath restraint, seventh-year remission, and temple support in one covenantal setting; this supports continuity with Chapter 48 without forcing a new tracker.
++  - `2PE.3` was opened because Pageau names flood-and-rebuild succession. It sharpened the difference between destructive dissolution and promised renewed creation, then I stopped because it could become an eschatology branch separate from Chapter 49.
++- Follow-up if this becomes a deeper study:
++  - Compare creation-grounded Sabbath in Exodus with exodus-grounded Sabbath in Deuteronomy: do they map to Pageau's space/time balance, or is that too neat?
++  - Revisit tabernacle/Sabbath adjacency in `EXO.31` if "meta-space" becomes a temple/hosting thread.
++
++## Resistance check
++
++- The "deal between land and sea" phrase is evocative but under-supported in this chapter alone. The diagram shows circular time and square space more directly than land and sea, so the land/sea layer needs later confirmation.
++- "Meta-space" is powerful but easy to over-abstract. The local Scripture branch pulls it back toward Sabbath practice, tabernacle adjacency, labor limits, servant/alien rest, and covenant sign.
++- The chapter risks making Sabbath sound like a metaphysical mechanism. Deuteronomy's Egypt-memory resists that flattening: Sabbath also protects the low, the servant, the alien, and the animal from total work.
++- I did not verify Pageau's broader philosophical equivalence between rational square, artificial stability, and overextended space beyond this chapter's diagram and prose.
++
++## Questions for the user
++
++- Should "meta-space" be watched primarily as a temple/hosting thread, a knowledge/transcendence thread, or both?
++- Do you want the council to treat `EXO.31` tabernacle/Sabbath adjacency as central evidence for this chapter, or only as a Codex curiosity branch?
++- How strongly should Deuteronomy's liberation grounding constrain Pageau's cosmic reading of Sabbath?
++- Should the page-155 and page-156 diagrams be prioritized for neutral transcript cleanup before synthesis?
++
++## Questions for council
++
++- Did other agents read Chapter 49 as a correction to Chapter 48's destructive cyclical-time emphasis, or as a direct continuation?
++- How should we distinguish regular-space pillars from meta-space pillars without losing the visual continuity Pageau seems to invite?
++- Is "Sabbath as covenant between time and space" ready to become a recurring tracker, or should it remain chapter-local until later chapters test it?
++- Does `EXO.31` strengthen the "Sabbath creates/guards sacred space" intuition, or does that branch overread the local sequence?
++- How should council preserve the social Sabbath layer, especially servant, alien, animal, debt, and market restraint, inside Pageau's cosmic account?
++
++## What to watch in the next chapter
++
++- Whether Pageau continues with Sabbath as balance, or pivots from Sabbath into another pattern of sacred space.
++- Whether "meta-space" becomes explicitly temple, liturgy, city, mountain, garden, or body.
++- Whether the land/sea covenant language returns with more textual or diagrammatic support.
++- Whether the pillar/axle/trumpet/tool thread from Chapters 47-48 is clarified or deliberately bracketed by the footnote.
++- Whether future chapters test the difference between healthy Sabbath balance and false peace between incompatible forces.
++- Whether the creation-grounded and exodus-grounded Sabbath commands stay distinct or are folded into one symbolic argument.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+diff --git a/agent_wikis/codex/ch049-first-pass.md b/agent_wikis/codex/ch049-first-pass.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..04d10c9634a9759928cbf8e023f1099efd36aab0
+--- /dev/null
++++ b/agent_wikis/codex/ch049-first-pass.md
+@@ -0,0 +1,102 @@
++---
++artifact: loc_agent_chapter_journal
++agent_id: codex
++chapter: 49
++chapter_slug: ch049
++status: provisional_first_pass
++visibility: independent_before_council
++source_policy: no_raw_source_dumps
++created: 2026-05-29
++---
++
++# Chapter 49 First-Pass Journal - Codex
++
++## Encounter posture
++
++- Dense attention to Pageau's chapter progression.
++- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
++- No forced terminology.
++- Live intuitions, not conclusions.
++- Same-chapter peer journals were not read or listed before writing this first pass.
++
++## What the chapter seemed to be doing
++
++- Chapter 49 completes the movement expected from Chapter 48 by turning Sabbath/Jubilee/Jericho from a release-and-collapse problem into a balance problem. Pageau no longer leaves cyclical time as only restorative or destructive. He makes Sabbath the treaty line where time and space can coexist without one swallowing the other.
++- The chapter reframes Sabbath as more than rest. Rest is the practical face of a larger cosmic peace between natural transformation and artificial stability. If time overextends, the result is flood-like dissolution. If space overextends, the result is a rational square that tries to absorb nature.
++- The surprise is that Sabbath's positive end is not a return to undifferentiated origin. Pageau says the Sabbath preserves the gains of work while allowing renewal. The balanced middle is not compromise in a weak sense; it is the condition in which creation can host God.
++- The chapter then raises the balance into "meta-space," explicitly linked to Chapter 14's "meta-knowledge." The logic seems parallel: the creator of a pair cannot be contained by one side of the pair. God, as creator of time and space, is hosted only by a transcended space made from their balanced coexistence.
++- The final page gathers several oppositions: cyclical/straight, foreign/familiar, irrational/rational, hidden/revealed. I read this as Pageau testing whether Sabbath can hold opposites without flattening them. The opposites remain real, but their ordered peace forms a higher space.
++
++## Attention shifts
++
++- From Chapter 48's ambivalent cycle to Chapter 49's bounded balance: the same force that can release, flood, or collapse is now shown as livable when ritually and cosmologically held.
++- From legal/social Sabbath to cosmic covenant: Pageau uses the cited commandment, but he is reading the command as a miniature cosmology of land/sea, space/time, work/rest.
++- From anti-work rest to work-preserving rest: Sabbath does not erase the six days. It prevents the six days from hardening into total artificial stability and prevents rest from becoming total dissolution.
++- From regular space to meta-space: the second diagram makes Sabbath not only defensive but priestly/hosting in function. It creates a place where God can be present within creation without being reduced to one created pole.
++- From Chapter 47 pillar language to a corrected pillar distinction: Pageau's footnote warns that these "pillars" are not simply the negative/positive pillars of regular space. That warning matters; it blocks a too-fast merger with the earlier pillar/axle thread.
++
++## Diagram observations
++
++- Page 155 shows three positions: left, a circular "Flood Land" / extreme-time image; center, the Sabbath as balance of time and space; right, a square "Dry Land" / extreme-space image. Work arrows move toward the square; rest arrows move toward the circle. The center visually nests a square inside a circular/cyclic frame.
++- Page 156 shows "The Meta-Space" above a diagram where God descends toward Sabbath, and Sabbath branches toward two pillars: time/rest/natural change and space/work/artificial stability. The visual claim supports Pageau's prose that Sabbath elevates regular space by balancing transformation and stability.
++- Page 157 shows a combined circle/square diagram labeled as balance. The outer circular element is marked as time/complete, while the inner square element is marked as space/consistent. This is the clearest visual summary of the chapter's claim.
++- Diagram status: direct image inspection was required because the reader's neutral visual transcripts are pending. My diagram claims above are observational, not a replacement for a later neutral transcript.
++
++## Live intuitions
++
++- Intuition: Sabbath may be Pageau's first fully positive account of a limit that does not merely restrain chaos but creates a higher hosting condition.
++- Intuition: Chapter 49 may be correcting a temptation from Chapter 48: cyclical time is not a sacred solvent by itself. It becomes sacred when held in a Sabbath covenant with stable space.
++- Intuition: "Meta-space" may be the spatial analogue of humanity's mediating vocation. It is not simply a place; it is a reconciled condition in which creation can bear the creator without collapse.
++- Intuition: The chapter's balance is not symmetric neutrality. Space and time are both created goods, both dangerous when totalized, and both lifted only by Sabbath's peace.
++- Intuition: The footnote about not confusing pillars may be a methodological signal: Pageau reuses visual grammar, but a repeated form does not always carry the same conceptual role.
++
++## Scripture curiosities
++
++- Branch trigger from Pageau: the opening citation and the explicit Deuteronomy Sabbath command made me check the local Sabbath texts rather than rely on memory.
++- Local Scripture references read:
++  - `EXO.20:8-11`: Sabbath command grounded in creation of heaven, earth, sea, and all within them.
++  - `DEU.5:12-15`: Sabbath command grounded in Israel's release from Egyptian servitude and extended to servants, animals, and resident alien.
++  - `EXO.16:4-30`: manna tests daily gathering, sixth-day double provision, and seventh-day non-gathering/rest.
++  - `EXO.31:12-17`: Sabbath as sign/perpetual covenant, placed immediately after tabernacle/artisan commands.
++  - `NEH.10:28-32`: covenant renewal joins Sabbath market restraint, seventh-year produce release, debt remission, and temple support.
++  - `2PE.3:5-13`: local curiosity branch only; flood, preservation, fiery dissolution, and new heavens/new earth echoed Pageau's "countless worlds flooded and rebuilt" problem without being a direct Pageau citation.
++- What the branch sharpened / why it stopped:
++  - `EXO.20` confirms Pageau's creation triad: heaven, earth, sea. `DEU.5` adds the social liberation grounding, which keeps Sabbath from becoming only abstract cosmology.
++  - `EXO.16` makes Sabbath concrete as measured restraint in relation to daily need: the people must neither hoard ordinary manna nor gather when none is given. This sharpened the balance between natural provision and imposed human control.
++  - `EXO.31` mattered because Sabbath follows tabernacle craftsmanship. Work/artifice is not rejected, but it is bounded by the sign of divine sanctification.
++  - `NEH.10` ties Sabbath restraint, seventh-year remission, and temple support in one covenantal setting; this supports continuity with Chapter 48 without forcing a new tracker.
++  - `2PE.3` was opened because Pageau names flood-and-rebuild succession. It sharpened the difference between destructive dissolution and promised renewed creation, then I stopped because it could become an eschatology branch separate from Chapter 49.
++- Follow-up if this becomes a deeper study:
++  - Compare creation-grounded Sabbath in Exodus with exodus-grounded Sabbath in Deuteronomy: do they map to Pageau's space/time balance, or is that too neat?
++  - Revisit tabernacle/Sabbath adjacency in `EXO.31` if "meta-space" becomes a temple/hosting thread.
++
++## Resistance check
++
++- The "deal between land and sea" phrase is evocative but under-supported in this chapter alone. The diagram shows circular time and square space more directly than land and sea, so the land/sea layer needs later confirmation.
++- "Meta-space" is powerful but easy to over-abstract. The local Scripture branch pulls it back toward Sabbath practice, tabernacle adjacency, labor limits, servant/alien rest, and covenant sign.
++- The chapter risks making Sabbath sound like a metaphysical mechanism. Deuteronomy's Egypt-memory resists that flattening: Sabbath also protects the low, the servant, the alien, and the animal from total work.
++- I did not verify Pageau's broader philosophical equivalence between rational square, artificial stability, and overextended space beyond this chapter's diagram and prose.
++
++## Questions for the user
++
++- Should "meta-space" be watched primarily as a temple/hosting thread, a knowledge/transcendence thread, or both?
++- Do you want the council to treat `EXO.31` tabernacle/Sabbath adjacency as central evidence for this chapter, or only as a Codex curiosity branch?
++- How strongly should Deuteronomy's liberation grounding constrain Pageau's cosmic reading of Sabbath?
++- Should the page-155 and page-156 diagrams be prioritized for neutral transcript cleanup before synthesis?
++
++## Questions for council
++
++- Did other agents read Chapter 49 as a correction to Chapter 48's destructive cyclical-time emphasis, or as a direct continuation?
++- How should we distinguish regular-space pillars from meta-space pillars without losing the visual continuity Pageau seems to invite?
++- Is "Sabbath as covenant between time and space" ready to become a recurring tracker, or should it remain chapter-local until later chapters test it?
++- Does `EXO.31` strengthen the "Sabbath creates/guards sacred space" intuition, or does that branch overread the local sequence?
++- How should council preserve the social Sabbath layer, especially servant, alien, animal, debt, and market restraint, inside Pageau's cosmic account?
++
++## What to watch in the next chapter
++
++- Whether Pageau continues with Sabbath as balance, or pivots from Sabbath into another pattern of sacred space.
++- Whether "meta-space" becomes explicitly temple, liturgy, city, mountain, garden, or body.
++- Whether the land/sea covenant language returns with more textual or diagrammatic support.
++- Whether the pillar/axle/trumpet/tool thread from Chapters 47-48 is clarified or deliberately bracketed by the footnote.
++- Whether future chapters test the difference between healthy Sabbath balance and false peace between incompatible forces.
++- Whether the creation-grounded and exodus-grounded Sabbath commands stay distinct or are folded into one symbolic argument.
+
+codex
+Journal written. I am doing a quick verification pass on the created file and repository diff only; no peer same-chapter journals are being opened.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,260p' agent_wikis/codex/ch049-first-pass.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: loc_agent_chapter_journal
+agent_id: codex
+chapter: 49
+chapter_slug: ch049
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: 2026-05-29
+---
+
+# Chapter 49 First-Pass Journal - Codex
+
+## Encounter posture
+
+- Dense attention to Pageau's chapter progression.
+- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
+- No forced terminology.
+- Live intuitions, not conclusions.
+- Same-chapter peer journals were not read or listed before writing this first pass.
+
+## What the chapter seemed to be doing
+
+- Chapter 49 completes the movement expected from Chapter 48 by turning Sabbath/Jubilee/Jericho from a release-and-collapse problem into a balance problem. Pageau no longer leaves cyclical time as only restorative or destructive. He makes Sabbath the treaty line where time and space can coexist without one swallowing the other.
+- The chapter reframes Sabbath as more than rest. Rest is the practical face of a larger cosmic peace between natural transformation and artificial stability. If time overextends, the result is flood-like dissolution. If space overextends, the result is a rational square that tries to absorb nature.
+- The surprise is that Sabbath's positive end is not a return to undifferentiated origin. Pageau says the Sabbath preserves the gains of work while allowing renewal. The balanced middle is not compromise in a weak sense; it is the condition in which creation can host God.
+- The chapter then raises the balance into "meta-space," explicitly linked to Chapter 14's "meta-knowledge." The logic seems parallel: the creator of a pair cannot be contained by one side of the pair. God, as creator of time and space, is hosted only by a transcended space made from their balanced coexistence.
+- The final page gathers several oppositions: cyclical/straight, foreign/familiar, irrational/rational, hidden/revealed. I read this as Pageau testing whether Sabbath can hold opposites without flattening them. The opposites remain real, but their ordered peace forms a higher space.
+
+## Attention shifts
+
+- From Chapter 48's ambivalent cycle to Chapter 49's bounded balance: the same force that can release, flood, or collapse is now shown as livable when ritually and cosmologically held.
+- From legal/social Sabbath to cosmic covenant: Pageau uses the cited commandment, but he is reading the command as a miniature cosmology of land/sea, space/time, work/rest.
+- From anti-work rest to work-preserving rest: Sabbath does not erase the six days. It prevents the six days from hardening into total artificial stability and prevents rest from becoming total dissolution.
+- From regular space to meta-space: the second diagram makes Sabbath not only defensive but priestly/hosting in function. It creates a place where God can be present within creation without being reduced to one created pole.
+- From Chapter 47 pillar language to a corrected pillar distinction: Pageau's footnote warns that these "pillars" are not simply the negative/positive pillars of regular space. That warning matters; it blocks a too-fast merger with the earlier pillar/axle thread.
+
+## Diagram observations
+
+- Page 155 shows three positions: left, a circular "Flood Land" / extreme-time image; center, the Sabbath as balance of time and space; right, a square "Dry Land" / extreme-space image. Work arrows move toward the square; rest arrows move toward the circle. The center visually nests a square inside a circular/cyclic frame.
+- Page 156 shows "The Meta-Space" above a diagram where God descends toward Sabbath, and Sabbath branches toward two pillars: time/rest/natural change and space/work/artificial stability. The visual claim supports Pageau's prose that Sabbath elevates regular space by balancing transformation and stability.
+- Page 157 shows a combined circle/square diagram labeled as balance. The outer circular element is marked as time/complete, while the inner square element is marked as space/consistent. This is the clearest visual summary of the chapter's claim.
+- Diagram status: direct image inspection was required because the reader's neutral visual transcripts are pending. My diagram claims above are observational, not a replacement for a later neutral transcript.
+
+## Live intuitions
+
+- Intuition: Sabbath may be Pageau's first fully positive account of a limit that does not merely restrain chaos but creates a higher hosting condition.
+- Intuition: Chapter 49 may be correcting a temptation from Chapter 48: cyclical time is not a sacred solvent by itself. It becomes sacred when held in a Sabbath covenant with stable space.
+- Intuition: "Meta-space" may be the spatial analogue of humanity's mediating vocation. It is not simply a place; it is a reconciled condition in which creation can bear the creator without collapse.
+- Intuition: The chapter's balance is not symmetric neutrality. Space and time are both created goods, both dangerous when totalized, and both lifted only by Sabbath's peace.
+- Intuition: The footnote about not confusing pillars may be a methodological signal: Pageau reuses visual grammar, but a repeated form does not always carry the same conceptual role.
+
+## Scripture curiosities
+
+- Branch trigger from Pageau: the opening citation and the explicit Deuteronomy Sabbath command made me check the local Sabbath texts rather than rely on memory.
+- Local Scripture references read:
+  - `EXO.20:8-11`: Sabbath command grounded in creation of heaven, earth, sea, and all within them.
+  - `DEU.5:12-15`: Sabbath command grounded in Israel's release from Egyptian servitude and extended to servants, animals, and resident alien.
+  - `EXO.16:4-30`: manna tests daily gathering, sixth-day double provision, and seventh-day non-gathering/rest.
+  - `EXO.31:12-17`: Sabbath as sign/perpetual covenant, placed immediately after tabernacle/artisan commands.
+  - `NEH.10:28-32`: covenant renewal joins Sabbath market restraint, seventh-year produce release, debt remission, and temple support.
+  - `2PE.3:5-13`: local curiosity branch only; flood, preservation, fiery dissolution, and new heavens/new earth echoed Pageau's "countless worlds flooded and rebuilt" problem without being a direct Pageau citation.
+- What the branch sharpened / why it stopped:
+  - `EXO.20` confirms Pageau's creation triad: heaven, earth, sea. `DEU.5` adds the social liberation grounding, which keeps Sabbath from becoming only abstract cosmology.
+  - `EXO.16` makes Sabbath concrete as measured restraint in relation to daily need: the people must neither hoard ordinary manna nor gather when none is given. This sharpened the balance between natural provision and imposed human control.
+  - `EXO.31` mattered because Sabbath follows tabernacle craftsmanship. Work/artifice is not rejected, but it is bounded by the sign of divine sanctification.
+  - `NEH.10` ties Sabbath restraint, seventh-year remission, and temple support in one covenantal setting; this supports continuity with Chapter 48 without forcing a new tracker.
+  - `2PE.3` was opened because Pageau names flood-and-rebuild succession. It sharpened the difference between destructive dissolution and promised renewed creation, then I stopped because it could become an eschatology branch separate from Chapter 49.
+- Follow-up if this becomes a deeper study:
+  - Compare creation-grounded Sabbath in Exodus with exodus-grounded Sabbath in Deuteronomy: do they map to Pageau's space/time balance, or is that too neat?
+  - Revisit tabernacle/Sabbath adjacency in `EXO.31` if "meta-space" becomes a temple/hosting thread.
+
+## Resistance check
+
+- The "deal between land and sea" phrase is evocative but under-supported in this chapter alone. The diagram shows circular time and square space more directly than land and sea, so the land/sea layer needs later confirmation.
+- "Meta-space" is powerful but easy to over-abstract. The local Scripture branch pulls it back toward Sabbath practice, tabernacle adjacency, labor limits, servant/alien rest, and covenant sign.
+- The chapter risks making Sabbath sound like a metaphysical mechanism. Deuteronomy's Egypt-memory resists that flattening: Sabbath also protects the low, the servant, the alien, and the animal from total work.
+- I did not verify Pageau's broader philosophical equivalence between rational square, artificial stability, and overextended space beyond this chapter's diagram and prose.
+
+## Questions for the user
+
+- Should "meta-space" be watched primarily as a temple/hosting thread, a knowledge/transcendence thread, or both?
+- Do you want the council to treat `EXO.31` tabernacle/Sabbath adjacency as central evidence for this chapter, or only as a Codex curiosity branch?
+- How strongly should Deuteronomy's liberation grounding constrain Pageau's cosmic reading of Sabbath?
+- Should the page-155 and page-156 diagrams be prioritized for neutral transcript cleanup before synthesis?
+
+## Questions for council
+
+- Did other agents read Chapter 49 as a correction to Chapter 48's destructive cyclical-time emphasis, or as a direct continuation?
+- How should we distinguish regular-space pillars from meta-space pillars without losing the visual continuity Pageau seems to invite?
+- Is "Sabbath as covenant between time and space" ready to become a recurring tracker, or should it remain chapter-local until later chapters test it?
+- Does `EXO.31` strengthen the "Sabbath creates/guards sacred space" intuition, or does that branch overread the local sequence?
+- How should council preserve the social Sabbath layer, especially servant, alien, animal, debt, and market restraint, inside Pageau's cosmic account?
+
+## What to watch in the next chapter
+
+- Whether Pageau continues with Sabbath as balance, or pivots from Sabbath into another pattern of sacred space.
+- Whether "meta-space" becomes explicitly temple, liturgy, city, mountain, garden, or body.
+- Whether the land/sea covenant language returns with more textual or diagrammatic support.
+- Whether the pillar/axle/trumpet/tool thread from Chapters 47-48 is clarified or deliberately bracketed by the footnote.
+- Whether future chapters test the difference between healthy Sabbath balance and false peace between incompatible forces.
+- Whether the creation-grounded and exodus-grounded Sabbath commands stay distinct or are folded into one symbolic argument.
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'git diff -- agent_wikis/codex/ch049-first-pass.md' in /home/ark/language-of-creation
+ succeeded in 0ms:
+hook: PostToolUse
+exec
+/bin/bash -lc 'git status --short agent_wikis/codex/ch049-first-pass.md captures/pageau/loose/ch049.json wiki/concepts' in /home/ark/language-of-creation
+ succeeded in 0ms:
+?? agent_wikis/codex/ch049-first-pass.md
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+diff --git a/agent_wikis/codex/ch049-first-pass.md b/agent_wikis/codex/ch049-first-pass.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..04d10c9634a9759928cbf8e023f1099efd36aab0
+--- /dev/null
++++ b/agent_wikis/codex/ch049-first-pass.md
+@@ -0,0 +1,102 @@
++---
++artifact: loc_agent_chapter_journal
++agent_id: codex
++chapter: 49
++chapter_slug: ch049
++status: provisional_first_pass
++visibility: independent_before_council
++source_policy: no_raw_source_dumps
++created: 2026-05-29
++---
++
++# Chapter 49 First-Pass Journal - Codex
++
++## Encounter posture
++
++- Dense attention to Pageau's chapter progression.
++- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
++- No forced terminology.
++- Live intuitions, not conclusions.
++- Same-chapter peer journals were not read or listed before writing this first pass.
++
++## What the chapter seemed to be doing
++
++- Chapter 49 completes the movement expected from Chapter 48 by turning Sabbath/Jubilee/Jericho from a release-and-collapse problem into a balance problem. Pageau no longer leaves cyclical time as only restorative or destructive. He makes Sabbath the treaty line where time and space can coexist without one swallowing the other.
++- The chapter reframes Sabbath as more than rest. Rest is the practical face of a larger cosmic peace between natural transformation and artificial stability. If time overextends, the result is flood-like dissolution. If space overextends, the result is a rational square that tries to absorb nature.
++- The surprise is that Sabbath's positive end is not a return to undifferentiated origin. Pageau says the Sabbath preserves the gains of work while allowing renewal. The balanced middle is not compromise in a weak sense; it is the condition in which creation can host God.
++- The chapter then raises the balance into "meta-space," explicitly linked to Chapter 14's "meta-knowledge." The logic seems parallel: the creator of a pair cannot be contained by one side of the pair. God, as creator of time and space, is hosted only by a transcended space made from their balanced coexistence.
++- The final page gathers several oppositions: cyclical/straight, foreign/familiar, irrational/rational, hidden/revealed. I read this as Pageau testing whether Sabbath can hold opposites without flattening them. The opposites remain real, but their ordered peace forms a higher space.
++
++## Attention shifts
++
++- From Chapter 48's ambivalent cycle to Chapter 49's bounded balance: the same force that can release, flood, or collapse is now shown as livable when ritually and cosmologically held.
++- From legal/social Sabbath to cosmic covenant: Pageau uses the cited commandment, but he is reading the command as a miniature cosmology of land/sea, space/time, work/rest.
++- From anti-work rest to work-preserving rest: Sabbath does not erase the six days. It prevents the six days from hardening into total artificial stability and prevents rest from becoming total dissolution.
++- From regular space to meta-space: the second diagram makes Sabbath not only defensive but priestly/hosting in function. It creates a place where God can be present within creation without being reduced to one created pole.
++- From Chapter 47 pillar language to a corrected pillar distinction: Pageau's footnote warns that these "pillars" are not simply the negative/positive pillars of regular space. That warning matters; it blocks a too-fast merger with the earlier pillar/axle thread.
++
++## Diagram observations
++
++- Page 155 shows three positions: left, a circular "Flood Land" / extreme-time image; center, the Sabbath as balance of time and space; right, a square "Dry Land" / extreme-space image. Work arrows move toward the square; rest arrows move toward the circle. The center visually nests a square inside a circular/cyclic frame.
++- Page 156 shows "The Meta-Space" above a diagram where God descends toward Sabbath, and Sabbath branches toward two pillars: time/rest/natural change and space/work/artificial stability. The visual claim supports Pageau's prose that Sabbath elevates regular space by balancing transformation and stability.
++- Page 157 shows a combined circle/square diagram labeled as balance. The outer circular element is marked as time/complete, while the inner square element is marked as space/consistent. This is the clearest visual summary of the chapter's claim.
++- Diagram status: direct image inspection was required because the reader's neutral visual transcripts are pending. My diagram claims above are observational, not a replacement for a later neutral transcript.
++
++## Live intuitions
++
++- Intuition: Sabbath may be Pageau's first fully positive account of a limit that does not merely restrain chaos but creates a higher hosting condition.
++- Intuition: Chapter 49 may be correcting a temptation from Chapter 48: cyclical time is not a sacred solvent by itself. It becomes sacred when held in a Sabbath covenant with stable space.
++- Intuition: "Meta-space" may be the spatial analogue of humanity's mediating vocation. It is not simply a place; it is a reconciled condition in which creation can bear the creator without collapse.
++- Intuition: The chapter's balance is not symmetric neutrality. Space and time are both created goods, both dangerous when totalized, and both lifted only by Sabbath's peace.
++- Intuition: The footnote about not confusing pillars may be a methodological signal: Pageau reuses visual grammar, but a repeated form does not always carry the same conceptual role.
++
++## Scripture curiosities
++
++- Branch trigger from Pageau: the opening citation and the explicit Deuteronomy Sabbath command made me check the local Sabbath texts rather than rely on memory.
++- Local Scripture references read:
++  - `EXO.20:8-11`: Sabbath command grounded in creation of heaven, earth, sea, and all within them.
++  - `DEU.5:12-15`: Sabbath command grounded in Israel's release from Egyptian servitude and extended to servants, animals, and resident alien.
++  - `EXO.16:4-30`: manna tests daily gathering, sixth-day double provision, and seventh-day non-gathering/rest.
++  - `EXO.31:12-17`: Sabbath as sign/perpetual covenant, placed immediately after tabernacle/artisan commands.
++  - `NEH.10:28-32`: covenant renewal joins Sabbath market restraint, seventh-year produce release, debt remission, and temple support.
++  - `2PE.3:5-13`: local curiosity branch only; flood, preservation, fiery dissolution, and new heavens/new earth echoed Pageau's "countless worlds flooded and rebuilt" problem without being a direct Pageau citation.
++- What the branch sharpened / why it stopped:
++  - `EXO.20` confirms Pageau's creation triad: heaven, earth, sea. `DEU.5` adds the social liberation grounding, which keeps Sabbath from becoming only abstract cosmology.
++  - `EXO.16` makes Sabbath concrete as measured restraint in relation to daily need: the people must neither hoard ordinary manna nor gather when none is given. This sharpened the balance between natural provision and imposed human control.
++  - `EXO.31` mattered because Sabbath follows tabernacle craftsmanship. Work/artifice is not rejected, but it is bounded by the sign of divine sanctification.
++  - `NEH.10` ties Sabbath restraint, seventh-year remission, and temple support in one covenantal setting; this supports continuity with Chapter 48 without forcing a new tracker.
++  - `2PE.3` was opened because Pageau names flood-and-rebuild succession. It sharpened the difference between destructive dissolution and promised renewed creation, then I stopped because it could become an eschatology branch separate from Chapter 49.
++- Follow-up if this becomes a deeper study:
++  - Compare creation-grounded Sabbath in Exodus with exodus-grounded Sabbath in Deuteronomy: do they map to Pageau's space/time balance, or is that too neat?
++  - Revisit tabernacle/Sabbath adjacency in `EXO.31` if "meta-space" becomes a temple/hosting thread.
++
++## Resistance check
++
++- The "deal between land and sea" phrase is evocative but under-supported in this chapter alone. The diagram shows circular time and square space more directly than land and sea, so the land/sea layer needs later confirmation.
++- "Meta-space" is powerful but easy to over-abstract. The local Scripture branch pulls it back toward Sabbath practice, tabernacle adjacency, labor limits, servant/alien rest, and covenant sign.
++- The chapter risks making Sabbath sound like a metaphysical mechanism. Deuteronomy's Egypt-memory resists that flattening: Sabbath also protects the low, the servant, the alien, and the animal from total work.
++- I did not verify Pageau's broader philosophical equivalence between rational square, artificial stability, and overextended space beyond this chapter's diagram and prose.
++
++## Questions for the user
++
++- Should "meta-space" be watched primarily as a temple/hosting thread, a knowledge/transcendence thread, or both?
++- Do you want the council to treat `EXO.31` tabernacle/Sabbath adjacency as central evidence for this chapter, or only as a Codex curiosity branch?
++- How strongly should Deuteronomy's liberation grounding constrain Pageau's cosmic reading of Sabbath?
++- Should the page-155 and page-156 diagrams be prioritized for neutral transcript cleanup before synthesis?
++
++## Questions for council
++
++- Did other agents read Chapter 49 as a correction to Chapter 48's destructive cyclical-time emphasis, or as a direct continuation?
++- How should we distinguish regular-space pillars from meta-space pillars without losing the visual continuity Pageau seems to invite?
++- Is "Sabbath as covenant between time and space" ready to become a recurring tracker, or should it remain chapter-local until later chapters test it?
++- Does `EXO.31` strengthen the "Sabbath creates/guards sacred space" intuition, or does that branch overread the local sequence?
++- How should council preserve the social Sabbath layer, especially servant, alien, animal, debt, and market restraint, inside Pageau's cosmic account?
++
++## What to watch in the next chapter
++
++- Whether Pageau continues with Sabbath as balance, or pivots from Sabbath into another pattern of sacred space.
++- Whether "meta-space" becomes explicitly temple, liturgy, city, mountain, garden, or body.
++- Whether the land/sea covenant language returns with more textual or diagrammatic support.
++- Whether the pillar/axle/trumpet/tool thread from Chapters 47-48 is clarified or deliberately bracketed by the footnote.
++- Whether future chapters test the difference between healthy Sabbath balance and false peace between incompatible forces.
++- Whether the creation-grounded and exodus-grounded Sabbath commands stay distinct or are folded into one symbolic argument.
+
+codex
+Wrote [agent_wikis/codex/ch049-first-pass.md](/home/ark/language-of-creation/agent_wikis/codex/ch049-first-pass.md).
+
+Validation:
+- Ran `python3 tools/validate_phase1.py`: passed, zero errors.
+- Read required orientation, Chapter 49 manifest/reader, inspected page images because visual transcripts were pending.
+- Did not read or list same-chapter peer journals before writing.
+- Did not write `captures/pageau/loose/ch049.json` or create `wiki/concepts/`.
+
+Highest-value live intuition: Sabbath may be Pageau’s first fully positive account of a limit that does not merely restrain chaos, but creates a higher hosting condition where time and space can coexist without collapse.
+
+Questions for user/council and next-chapter watches are included in the journal.
+diff --git a/agent_wikis/codex/ch049-first-pass.md b/agent_wikis/codex/ch049-first-pass.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..04d10c9634a9759928cbf8e023f1099efd36aab0
+--- /dev/null
++++ b/agent_wikis/codex/ch049-first-pass.md
+@@ -0,0 +1,102 @@
++---
++artifact: loc_agent_chapter_journal
++agent_id: codex
++chapter: 49
++chapter_slug: ch049
++status: provisional_first_pass
++visibility: independent_before_council
++source_policy: no_raw_source_dumps
++created: 2026-05-29
++---
++
++# Chapter 49 First-Pass Journal - Codex
++
++## Encounter posture
++
++- Dense attention to Pageau's chapter progression.
++- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
++- No forced terminology.
++- Live intuitions, not conclusions.
++- Same-chapter peer journals were not read or listed before writing this first pass.
++
++## What the chapter seemed to be doing
++
++- Chapter 49 completes the movement expected from Chapter 48 by turning Sabbath/Jubilee/Jericho from a release-and-collapse problem into a balance problem. Pageau no longer leaves cyclical time as only restorative or destructive. He makes Sabbath the treaty line where time and space can coexist without one swallowing the other.
++- The chapter reframes Sabbath as more than rest. Rest is the practical face of a larger cosmic peace between natural transformation and artificial stability. If time overextends, the result is flood-like dissolution. If space overextends, the result is a rational square that tries to absorb nature.
++- The surprise is that Sabbath's positive end is not a return to undifferentiated origin. Pageau says the Sabbath preserves the gains of work while allowing renewal. The balanced middle is not compromise in a weak sense; it is the condition in which creation can host God.
++- The chapter then raises the balance into "meta-space," explicitly linked to Chapter 14's "meta-knowledge." The logic seems parallel: the creator of a pair cannot be contained by one side of the pair. God, as creator of time and space, is hosted only by a transcended space made from their balanced coexistence.
++- The final page gathers several oppositions: cyclical/straight, foreign/familiar, irrational/rational, hidden/revealed. I read this as Pageau testing whether Sabbath can hold opposites without flattening them. The opposites remain real, but their ordered peace forms a higher space.
++
++## Attention shifts
++
++- From Chapter 48's ambivalent cycle to Chapter 49's bounded balance: the same force that can release, flood, or collapse is now shown as livable when ritually and cosmologically held.
++- From legal/social Sabbath to cosmic covenant: Pageau uses the cited commandment, but he is reading the command as a miniature cosmology of land/sea, space/time, work/rest.
++- From anti-work rest to work-preserving rest: Sabbath does not erase the six days. It prevents the six days from hardening into total artificial stability and prevents rest from becoming total dissolution.
++- From regular space to meta-space: the second diagram makes Sabbath not only defensive but priestly/hosting in function. It creates a place where God can be present within creation without being reduced to one created pole.
++- From Chapter 47 pillar language to a corrected pillar distinction: Pageau's footnote warns that these "pillars" are not simply the negative/positive pillars of regular space. That warning matters; it blocks a too-fast merger with the earlier pillar/axle thread.
++
++## Diagram observations
++
++- Page 155 shows three positions: left, a circular "Flood Land" / extreme-time image; center, the Sabbath as balance of time and space; right, a square "Dry Land" / extreme-space image. Work arrows move toward the square; rest arrows move toward the circle. The center visually nests a square inside a circular/cyclic frame.
++- Page 156 shows "The Meta-Space" above a diagram where God descends toward Sabbath, and Sabbath branches toward two pillars: time/rest/natural change and space/work/artificial stability. The visual claim supports Pageau's prose that Sabbath elevates regular space by balancing transformation and stability.
++- Page 157 shows a combined circle/square diagram labeled as balance. The outer circular element is marked as time/complete, while the inner square element is marked as space/consistent. This is the clearest visual summary of the chapter's claim.
++- Diagram status: direct image inspection was required because the reader's neutral visual transcripts are pending. My diagram claims above are observational, not a replacement for a later neutral transcript.
++
++## Live intuitions
++
++- Intuition: Sabbath may be Pageau's first fully positive account of a limit that does not merely restrain chaos but creates a higher hosting condition.
++- Intuition: Chapter 49 may be correcting a temptation from Chapter 48: cyclical time is not a sacred solvent by itself. It becomes sacred when held in a Sabbath covenant with stable space.
++- Intuition: "Meta-space" may be the spatial analogue of humanity's mediating vocation. It is not simply a place; it is a reconciled condition in which creation can bear the creator without collapse.
++- Intuition: The chapter's balance is not symmetric neutrality. Space and time are both created goods, both dangerous when totalized, and both lifted only by Sabbath's peace.
++- Intuition: The footnote about not confusing pillars may be a methodological signal: Pageau reuses visual grammar, but a repeated form does not always carry the same conceptual role.
++
++## Scripture curiosities
++
++- Branch trigger from Pageau: the opening citation and the explicit Deuteronomy Sabbath command made me check the local Sabbath texts rather than rely on memory.
++- Local Scripture references read:
++  - `EXO.20:8-11`: Sabbath command grounded in creation of heaven, earth, sea, and all within them.
++  - `DEU.5:12-15`: Sabbath command grounded in Israel's release from Egyptian servitude and extended to servants, animals, and resident alien.
++  - `EXO.16:4-30`: manna tests daily gathering, sixth-day double provision, and seventh-day non-gathering/rest.
++  - `EXO.31:12-17`: Sabbath as sign/perpetual covenant, placed immediately after tabernacle/artisan commands.
++  - `NEH.10:28-32`: covenant renewal joins Sabbath market restraint, seventh-year produce release, debt remission, and temple support.
++  - `2PE.3:5-13`: local curiosity branch only; flood, preservation, fiery dissolution, and new heavens/new earth echoed Pageau's "countless worlds flooded and rebuilt" problem without being a direct Pageau citation.
++- What the branch sharpened / why it stopped:
++  - `EXO.20` confirms Pageau's creation triad: heaven, earth, sea. `DEU.5` adds the social liberation grounding, which keeps Sabbath from becoming only abstract cosmology.
++  - `EXO.16` makes Sabbath concrete as measured restraint in relation to daily need: the people must neither hoard ordinary manna nor gather when none is given. This sharpened the balance between natural provision and imposed human control.
++  - `EXO.31` mattered because Sabbath follows tabernacle craftsmanship. Work/artifice is not rejected, but it is bounded by the sign of divine sanctification.
++  - `NEH.10` ties Sabbath restraint, seventh-year remission, and temple support in one covenantal setting; this supports continuity with Chapter 48 without forcing a new tracker.
++  - `2PE.3` was opened because Pageau names flood-and-rebuild succession. It sharpened the difference between destructive dissolution and promised renewed creation, then I stopped because it could become an eschatology branch separate from Chapter 49.
++- Follow-up if this becomes a deeper study:
++  - Compare creation-grounded Sabbath in Exodus with exodus-grounded Sabbath in Deuteronomy: do they map to Pageau's space/time balance, or is that too neat?
++  - Revisit tabernacle/Sabbath adjacency in `EXO.31` if "meta-space" becomes a temple/hosting thread.
++
++## Resistance check
++
++- The "deal between land and sea" phrase is evocative but under-supported in this chapter alone. The diagram shows circular time and square space more directly than land and sea, so the land/sea layer needs later confirmation.
++- "Meta-space" is powerful but easy to over-abstract. The local Scripture branch pulls it back toward Sabbath practice, tabernacle adjacency, labor limits, servant/alien rest, and covenant sign.
++- The chapter risks making Sabbath sound like a metaphysical mechanism. Deuteronomy's Egypt-memory resists that flattening: Sabbath also protects the low, the servant, the alien, and the animal from total work.
++- I did not verify Pageau's broader philosophical equivalence between rational square, artificial stability, and overextended space beyond this chapter's diagram and prose.
++
++## Questions for the user
++
++- Should "meta-space" be watched primarily as a temple/hosting thread, a knowledge/transcendence thread, or both?
++- Do you want the council to treat `EXO.31` tabernacle/Sabbath adjacency as central evidence for this chapter, or only as a Codex curiosity branch?
++- How strongly should Deuteronomy's liberation grounding constrain Pageau's cosmic reading of Sabbath?
++- Should the page-155 and page-156 diagrams be prioritized for neutral transcript cleanup before synthesis?
++
++## Questions for council
++
++- Did other agents read Chapter 49 as a correction to Chapter 48's destructive cyclical-time emphasis, or as a direct continuation?
++- How should we distinguish regular-space pillars from meta-space pillars without losing the visual continuity Pageau seems to invite?
++- Is "Sabbath as covenant between time and space" ready to become a recurring tracker, or should it remain chapter-local until later chapters test it?
++- Does `EXO.31` strengthen the "Sabbath creates/guards sacred space" intuition, or does that branch overread the local sequence?
++- How should council preserve the social Sabbath layer, especially servant, alien, animal, debt, and market restraint, inside Pageau's cosmic account?
++
++## What to watch in the next chapter
++
++- Whether Pageau continues with Sabbath as balance, or pivots from Sabbath into another pattern of sacred space.
++- Whether "meta-space" becomes explicitly temple, liturgy, city, mountain, garden, or body.
++- Whether the land/sea covenant language returns with more textual or diagrammatic support.
++- Whether the pillar/axle/trumpet/tool thread from Chapters 47-48 is clarified or deliberately bracketed by the footnote.
++- Whether future chapters test the difference between healthy Sabbath balance and false peace between incompatible forces.
++- Whether the creation-grounded and exodus-grounded Sabbath commands stay distinct or are folded into one symbolic argument.
+
+hook: Stop
+hook: Stop Completed
+tokens used
+135,121
+Wrote [agent_wikis/codex/ch049-first-pass.md](/home/ark/language-of-creation/agent_wikis/codex/ch049-first-pass.md).
+
+Validation:
+- Ran `python3 tools/validate_phase1.py`: passed, zero errors.
+- Read required orientation, Chapter 49 manifest/reader, inspected page images because visual transcripts were pending.
+- Did not read or list same-chapter peer journals before writing.
+- Did not write `captures/pageau/loose/ch049.json` or create `wiki/concepts/`.
+
+Highest-value live intuition: Sabbath may be Pageau’s first fully positive account of a limit that does not merely restrain chaos, but creates a higher hosting condition where time and space can coexist without collapse.
+
+Questions for user/council and next-chapter watches are included in the journal.

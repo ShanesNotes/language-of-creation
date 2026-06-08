@@ -1,0 +1,34 @@
+{
+  "goal_id": "G003-extractor-migration-equivalence",
+  "commit": "f55ccdb",
+  "scripture_equivalence": {
+    "files": [
+      "corpus/scripture/verses.jsonl",
+      "corpus/manifests/scripture_manifest.json"
+    ],
+    "status": "pass"
+  },
+  "pageau_equivalence": {
+    "artifact_hashes_compared": 449,
+    "changed": 0,
+    "missing": 0,
+    "extra": 0,
+    "status": "pass"
+  },
+  "final_snapshot": {
+    "artifact_hashes_compared": 451,
+    "changed": 0,
+    "missing": 0,
+    "extra": 0,
+    "status": "pass"
+  },
+  "verification": [
+    "python3 -m compileall -q loc_core tools tests",
+    "python3 -m unittest discover -s tests -v (42 OK)",
+    "python3 tools/extract_scripture.py with exact scripture artifact hash equality",
+    "python3 tools/extract_pageau.py --render-pages --dpi 120 with exact Pageau artifact hash equality",
+    "python3 tools/validate_phase1.py (passed)",
+    "git diff --check",
+    "pyproject dependencies []; no yaml imports; no forbidden tracked artifacts"
+  ]
+}

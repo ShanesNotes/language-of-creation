@@ -1,0 +1,24 @@
+{
+  "sessions": {
+    "019e5ae4-3070-7a63-9558-6ce8a854f182": {
+      "ordinary_no_progress_guard": {
+        "fingerprint": "ordinary|done. full chapter 20 synthesis is at [council-synthesis-ch020.md](/home/ark/language-of-creation/wiki/sources/council-synthesis-ch020.md). i created [four-scales-of-humanity.md](/home/ark/language-of-creation/wiki/concepts/four-scales-of-humanity.md) as the new narrow tracker, with `macro-adam` kept inside it for now. i also updated the connected sexuality, microcosm, humanity/image, language, diagram, and evidence-threshold trackers. validation passed: - all three journals found, no invalid journals - council synthesis validation passed - study wiki lint passed - `tools/validate_phase1.py` passed - `tests/test_capture.py`: 9 passed - terminology check: no `universe-as-language` in updated wiki surfaces best next dialogue prompt: should the four scales become a required field in future first-pass journals, or only activate when pageau or the passage makes scale-crossing explicit?",
+        "first_seen_at": "2026-05-27T01:16:54.177Z",
+        "last_seen_at": "2026-05-27T01:16:54.177Z",
+        "repeat_count": 1,
+        "last_turn_id": "019e66fb-e067-7d31-8ac0-7053938c7620",
+        "last_thread_id": null
+      }
+    },
+    "019e671e-5c1a-7bd2-ba1c-c8a5cf061c39": {
+      "ordinary_no_progress_guard": {
+        "fingerprint": "ordinary|completed chapter 21 council synthesis. created/updated: - [council-synthesis-ch021.md](/home/ark/language-of-creation/wiki/sources/council-synthesis-ch021.md) - [four-scales-of-humanity.md](/home/ark/language-of-creation/wiki/concepts/four-scales-of-humanity.md) - [daniel-stone-mountain.md](/home/ark/language-of-creation/wiki/questions/daniel-stone-mountain.md) evidence: - found all three journals: codex, claude, grok. - synthesis is full, not partial. - `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py` passed. - `python3 tools/validate_phase1.py` passed: 85 pageau packages, 0 errors. next dialogue prompt preserved in the synthesis: should the daniel stone/mountain question now become an urgent watch since pageau returned to daniel 2 and still left that ending mostly untreated?",
+        "first_seen_at": "2026-05-27T01:54:19.576Z",
+        "last_seen_at": "2026-05-27T01:54:19.576Z",
+        "repeat_count": 1,
+        "last_turn_id": "019e6721-a090-7f52-8fca-17038ff9f091",
+        "last_thread_id": null
+      }
+    }
+  }
+}

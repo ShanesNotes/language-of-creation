@@ -1,0 +1,32 @@
+{
+  "artifact": "loc_council_orchestrator_preflight_contract",
+  "status": "passed",
+  "story": "G001-preflight-and-contracts-inspect-exis",
+  "evidence": {
+    "phase1_validation": "passed: 76 books, 35996 verses, 85 Pageau packages, 278 page images, errors []",
+    "current_progression": "wiki/sources/council-synthesis-ch030.md validates; ch031 is missing, so auto start should be 31",
+    "launch_script": ".codex/skills/loc-council-study-launch/scripts/build_study_invocations.py prints JSON by default and writes per-agent prompt files under .omx/artifacts/loc-council-study-launch/chNNN/",
+    "synthesis_script": ".codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --check-only --json validates journals; --write writes final wiki/sources scaffold and must not be called by orchestrator as mechanical completion",
+    "synthesis_gate": "loc_core.capture.validate_council_synthesis_file rejects missing/empty/frontmatterless/scaffold-placeholder syntheses",
+    "dirty_tree_boundary": "repo has substantial pre-existing user edits/untracked study artifacts; implementation will add new orchestrator files and avoid rewriting unrelated dirty files"
+  },
+  "contract": {
+    "module": "loc_core/council_orchestrator.py",
+    "cli": "tools/run_council_loop.py",
+    "state_root": ".omx/artifacts/loc-council-orchestrator",
+    "default_agents": ["codex", "claude", "grok"],
+    "default_scribe_mode": "manual_gate",
+    "phases": ["planned", "launching", "waiting_for_journals", "waiting_for_scribe", "waiting_for_synthesis", "completed", "blocked"],
+    "invariants": [
+      "standard library only",
+      "reuse existing launch and synthesis check scripts",
+      "dry-run sends no terminal input and writes no final wiki/sources synthesis",
+      "manual_gate writes scribe prompt only under .omx/artifacts/loc-council-orchestrator/chNNN/",
+      "scribe_pane sends a prompt only after journal gate passes",
+      "orchestrator never mechanically writes placeholder final syntheses to wiki/sources/",
+      "final chapter advancement requires loc_core.capture.validate_council_synthesis_file status passed",
+      "events/state log prompt paths and statuses, not prompt bodies or source-private text",
+      "configured panes are never killed during teardown; only orchestrator-created panes may be killed"
+    ]
+  }
+}

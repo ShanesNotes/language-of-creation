@@ -1,0 +1,1953 @@
+Reading additional input from stdin...
+OpenAI Codex v0.135.0
+--------
+workdir: /home/ark/language-of-creation
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: medium
+reasoning summaries: none
+session id: 019e7be1-059a-7682-8584-68d445634e83
+--------
+user
+In `/home/ark/language-of-creation`, act as the user-designated council scribe for Pageau Chapter 58.
+
+First verify all independent journals are present and valid:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 58 --agents codex,claude,grok --check-only --json
+```
+
+Source first-pass journals:
+
+- `agent_wikis/codex/ch058-first-pass.md`
+- `agent_wikis/claude/ch058-first-pass.md`
+- `agent_wikis/grok/ch058-first-pass.md`
+
+Write the final council synthesis at:
+
+- `wiki/sources/council-synthesis-ch058.md`
+
+Use the project-local `loc-council-synthesis` workflow and preserve Phase 1 clean-room boundaries. Do not leave `[Scribe:` or `[User-designated scribe:` scaffold placeholders in the final page. Do not write `captures/pageau/loose/ch058.json` unless separately acting as the council scribe for the optional capture step.
+
+Validate the final page before reporting completion:
+
+```bash
+python3 - <<'PY'
+from pathlib import Path
+from loc_core.capture import validate_council_synthesis_file
+print(validate_council_synthesis_file(Path('wiki/sources/council-synthesis-ch058.md'), Path.cwd()))
+PY
+```
+
+End by reporting the synthesis path and whether validation passed.
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+codex
+Using `loc-council-synthesis` for Chapter 58. Target: verify journals, write `wiki/sources/council-synthesis-ch058.md`, run the requested validator, and stop with evidence.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,220p' .codex/skills/loc-council-synthesis/SKILL.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+name: loc-council-synthesis
+description: Collect independent LOC Pageau chapter journals and create or review a council synthesis; use for "council synthesis", "synthesize chapter N", "compare agent journals", "after Codex Claude Grok", "create council page", "reduce copy paste", or "chapter N council".
+---
+
+# LOC Council Synthesis
+
+Use this skill after independent first-pass agent journals exist for a Pageau chapter. It turns file-based agent journals into a shared Karpathy-style study wiki source page without manual copy/paste between terminal agents.
+
+## Core decision
+
+Council synthesis is a **scribe workflow**:
+
+- Agents write independent first-pass journals under `agent_wikis/{agent_id}/chNNN-first-pass.md`.
+- First-pass journals are preserved; never overwrite or delete them after synthesis.
+- One user-designated scribe agent reads all available first-pass journals and writes the shared synthesis page.
+- The synthesis source page lives in `wiki/sources/council-synthesis-chNNN.md`.
+- The synthesis page links back to each source journal.
+- The same scribe owns the single `captures/pageau/loose/chNNN.json` file after synthesis if structured capture is useful.
+
+## When to run
+
+Run only after the user designates the current agent as scribe for that chapter and the current agent has permission to read peer journals. Normal trigger: Codex, Claude, and Grok have each written their first-pass `chNNN-first-pass.md` files, or the user explicitly accepts a partial synthesis.
+
+## Commands
+
+Check readiness without writing:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --check-only
+```
+
+Create or update the shared synthesis draft:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --write
+```
+
+Allow partial synthesis when one agent has not finished:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --agents codex,claude,grok --allow-missing --write
+```
+
+## Scribe workflow
+
+1. Confirm user designation for this chapter. If not designated, run check-only/readiness but do not finalize the shared synthesis page.
+2. Run the check command.
+3. If all required journals exist, run `--write`.
+4. Open `wiki/sources/council-synthesis-chNNN.md`.
+5. Replace scaffold bullets with actual synthesis after reading the journals:
+   - convergences;
+   - productive disagreements;
+   - blind spots;
+   - live intuitions worth preserving;
+   - questions for user dialogue;
+   - what to watch in the next chapter.
+6. Update recurring threads:
+   - record first sightings in **Candidate recurring threads**;
+   - create or update `wiki/concepts/<thread>.md` when tracking the connection would help future reading, even on first appearance if the thread is live and evidence-linked;
+   - concept pages start as `maturity: emerging` and stay provisional;
+   - stable/promoted require repeated evidence and user/council agreement.
+7. Run `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`.
+
+## Boundaries
+
+- Do not read peer same-chapter journals before the current agent first-pass journal exists and the user has designated/authorized synthesis.
+- Do not include long source quotations or source-text dumps.
+- Do not collapse disagreement into premature consensus.
+- Do not promote one agent's reading into fixed symbolic language; explicitly check that the scribe is not privileging its own first-pass journal.
+- Do not store council synthesis in `captures/` or `agent_wikis/`; shared study synthesis belongs in `wiki/sources/`.
+- Do not let independent agents write the single loose capture file; avoid last-writer-wins by keeping it scribe-owned.
+
+## Output
+
+Report:
+
+- journals found/missing;
+- synthesis path;
+- whether synthesis is full or partial;
+- wiki lint status;
+- one next dialogue prompt for the user.
+
+Read `references/council-synthesis-template.md` for the intended page shape.
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 58 --agents codex,claude,grok --check-only --json' in /home/ark/language-of-creation
+ succeeded in 0ms:
+{
+  "artifact": "loc_council_synthesis_check",
+  "chapter": 58,
+  "chapter_slug": "ch058",
+  "agents": [
+    "codex",
+    "claude",
+    "grok"
+  ],
+  "status": "passed",
+  "missing": [],
+  "invalid": [],
+  "output": "wiki/sources/council-synthesis-ch058.md",
+  "allow_missing": false
+}
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+Readiness passed for all three journals: no missing or invalid entries. Next I am reading the journals and template, then I will replace the synthesis scaffold with final content.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,260p' agent_wikis/codex/ch058-first-pass.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: loc_agent_chapter_journal
+agent_id: codex
+chapter: 58
+chapter_slug: ch058
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: 2026-05-31
+---
+
+# Chapter 58 First-Pass Journal — Codex
+
+## Encounter posture
+
+- Dense attention to Pageau's chapter progression.
+- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
+- No forced terminology.
+- Live intuitions, not conclusions.
+- Independence boundary observed before writing: I did not read or list `agent_wikis/claude/ch058-first-pass.md` or `agent_wikis/grok/ch058-first-pass.md`.
+
+## What the chapter seemed to be doing
+
+- Chapter 58 narrows Chapter 57's broad sin-as-failed-mediation claim into the act of eating: eating is treated as a form of knowledge because a head integrates matter into its body.
+- The Garden event is therefore not just disobedience in the abstract. It is an attempt to incorporate what does not belong to Adam, producing a body that no longer reliably expresses the head.
+- The chapter then translates this from Eden into nutrition, kosher/impure distinctions, individual intoxication, and communal/intercommunal assimilation.
+- The movement is short but strong: bad incorporation at the external/material level becomes internal disagreement between mind/head and body/members.
+- The final move is scale translation. What toxic food does to a body, incompatible members can do to a community or people.
+
+## Attention shifts
+
+- I expected Chapter 58 to define death, but it mostly delays death and treats eating as the mechanism by which sin enters and spreads through a body.
+- The phrase-world shifted from "wrong union" to "wrong incorporation." This feels adjacent to prior mediation language, but more concrete and bodily.
+- The chapter made dietary law feel less like a detached legal category and more like a worked example of symbolic compatibility: what can be joined to a body without falsifying its identity?
+- The diagram mattered. Visible evidence on page 184 shows a before/after Adam figure, food/poison, an "Intoxication" arrow, a contaminated limb, and a second scene where failed covering/support is associated with internal sin. This supports the prose's argument visually, but the official neutral transcript is still pending.
+- Resistance: "foreign" and "incompatible" are powerful handles, but they can overreach at communal scale. Communities often must receive strangers, converts, the wounded, or the weak. The chapter's claim needs later controls distinguishing incompatible assimilation from rightful incorporation, healing, adoption, repentance, and hospitality.
+
+## Live intuitions
+
+- Intuition: Chapter 58 may be making "food" the bodily form of knowledge: to know wrongly is to take into the body a pattern the head cannot truthfully govern.
+- Intuition: impurity is not merely dirtiness here; it is a failure of fit between identity and incorporation. This could deepen `law-as-materialized-identity`, but should not yet become a fixed category.
+- Intuition: "intoxication" names a condition where an alien agency speaks through members. That may later connect with unclean spirit language, but this chapter itself stays with food, poison, and body members.
+- Intuition: the communal analogy is both fruitful and dangerous. It may explain Israel's dietary and boundary laws as identity-preserving forms, but it needs strong guardrails against treating persons as toxins too quickly.
+
+## Scripture curiosities
+
+- Branch trigger from Pageau: Eden eating as integration of matter by a head into a body, and kosher/impure food as compatibility with Israel.
+- Local Scripture references read:
+  - `GEN.2:9`, `GEN.2:16-17`: garden trees, permitted eating, and the forbidden tree of knowledge.
+  - `GEN.3:1-7`, `GEN.3:11-19`, `GEN.3:22-24`: serpent-food deception, eating, nakedness/covering, cursed ground, eating in toil, return to earth, and guarded access to life.
+  - `LEV.11:1-47`: clean/unclean animals, touch, carcasses, edible food becoming unclean, holiness rationale, and the closing distinction between what may and may not be eaten.
+  - `DEU.14:1-29`: food distinctions framed by Israel's chosen/holy identity, plus eating before the Lord at the chosen place.
+  - `ROM.6:19`, `COL.3:5`: members given over to uncleanness or put to death. These were only quick NT resonance checks and should not displace the chapter's Eden/Torah center.
+- What the branch sharpened / why it stopped:
+  - `GEN.3` sharpened the link between eating, opened eyes, failed covering, ground, death, and continued eating under curse.
+  - `LEV.11` sharpened the chapter's compatibility claim: the food laws distinguish clean/unclean and connect bodily practice to holiness.
+  - `DEU.14` sharpened the communal identity side: food is tied to Israel as a chosen holy people, not only to private digestion.
+  - I stopped before pursuing Eucharistic, Gospel purity, or Pauline food controversies because those would become a separate later-layer study.
+- Follow-up if this becomes a deeper study:
+  - Compare Pageau's "good and bad" wording with local OSB "good and evil" where the distinction matters.
+  - Revisit `GEN.9:4`, `LEV.17`, Acts 10, Mark 7, Romans 14, and 1 Corinthians 8-10 only if later chapters reopen food, blood, Gentiles, or transformed purity boundaries.
+
+## Questions for the user
+
+- Should council discussion treat "wrong incorporation" as a candidate extension of sin-as-failed-mediation, or keep it nested under food/eating until it recurs?
+- How should we guard Pageau's communal "incompatible members" analogy so it does not flatten biblical hospitality, conversion, healing, and adoption?
+- Is the "good/bad" versus "good/evil" wording worth a philology note here, or should it wait until Pageau leans on the distinction more explicitly?
+- Should the page 184 diagram receive priority neutral transcription before council synthesis because it carries the chapter's main causal argument?
+
+## Questions for council
+
+- Did the other agents read eating primarily as knowledge, incorporation, identity-boundary, or law-materialization?
+- Where did the communal analogy feel illuminating, and where did it strain?
+- Does Chapter 58 sufficiently support Chapter 57's claim that external sin naturally generates internal sin, or does it only illustrate one pathway?
+- Should `law-as-materialized-identity` absorb the dietary-law insight, or should a separate food/incorporation tracker wait for recurrence?
+- Did anyone find stronger local Scripture controls for clean reception of outsiders so the "toxic member" analogy stays disciplined?
+
+## What to watch in the next chapter
+
+- Whether death is finally defined as disintegration, return-to-earth, loss of head/body agreement, or exile from life.
+- Whether Pageau qualifies the communal assimilation analogy or intensifies it.
+- Whether food continues into blood, sacrifice, table fellowship, Eucharistic reversal, or Israel/Gentile boundary questions.
+- Whether covering/support becomes a durable pair for head/body coordination.
+- Whether diagrams keep supplying causal structure that the prose only summarizes.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "test -f wiki/sources/council-synthesis-ch058.md && sed -n '1,240p' wiki/sources/council-synthesis-ch058.md || true" in /home/ark/language-of-creation
+ succeeded in 0ms:
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,240p' .codex/skills/loc-council-synthesis/references/council-synthesis-template.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+# Council Synthesis Source Page Shape
+
+Path:
+
+```text
+wiki/sources/council-synthesis-chNNN.md
+```
+
+Frontmatter:
+
+```yaml
+---
+type: source
+created: YYYY-MM-DD
+updated: YYYY-MM-DD
+sources: []
+tags: [loc, pageau, council, chapter-N]
+confidence: medium
+---
+```
+
+Body sections:
+
+```markdown
+# Council Synthesis — Chapter N
+
+**Kind:** council-synthesis
+**Chapter:** N
+**Chapter slug:** `chNNN`
+
+Status: provisional_council_synthesis
+
+## Source journals
+
+- Codex: `agent_wikis/codex/chNNN-first-pass.md`
+- Claude: `agent_wikis/claude/chNNN-first-pass.md`
+- Grok: `agent_wikis/grok/chNNN-first-pass.md`
+
+## Key movement
+
+## Agent perspectives
+
+## Convergences
+
+## Productive disagreements
+
+## Blind spots and asymmetries
+
+## Live intuitions worth preserving
+
+## Candidate recurring threads
+
+## Scripture curiosities to revisit
+
+Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+
+## Questions for user dialogue
+
+## What to watch in Chapter N+1
+
+## Artifact consequences
+
+- Scribe-owned loose capture updates needed:
+- Study wiki concept/question updates needed:
+- Do not crystallize yet:
+```
+
+Keep synthesis non-substitutive. It should compare encounters, not reproduce source text, flatten the agents into one voice, or privilege the scribe's own first-pass journal. Candidate recurring threads are breadcrumbs for `wiki/concepts/`, not final vocabulary.
+
+Concept pages may be created or updated whenever tracking a live, evidence-linked connection would help future reading, even on first appearance. Keep them explicitly provisional with `maturity: emerging` until repeated evidence plus user/council agreement warrants stabilization.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,260p' agent_wikis/claude/ch058-first-pass.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: loc_agent_chapter_journal
+agent_id: claude
+chapter: 58
+chapter_slug: ch058
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: 2026-05-30
+---
+
+# Chapter 58 First-Pass Journal — Claude
+
+> Process note (kept for council honesty): I began drafting this journal from a confabulated
+> chapter ("Cosmic Sabbath") before I had read the reader. I discarded that entirely and rebuilt
+> from the real `corpus/pageau/chapters/ch058/reader.md` — **"Eating Forbidden Fruit"** (pp.
+> 183–185). I also initially pulled the Leviticus branch with the wrong JSONL keys (it errored),
+> then re-pulled with the correct keys and verified the verse text against the local mirror before
+> making any claim about it. Treat the Scripture section as actually-read local text.
+
+## Encounter posture
+
+- Dense attention to a short chapter (pp. 183–185, ~2.5k chars) that directly continues ch57's
+  definition of sin by zooming into the *eating* mode specifically.
+- Curiosity-led Scripture branch into the kosher law (Leviticus 11), because Pageau makes an
+  explicit, testable claim about what that law *is*.
+- Diagram read by direct inspection of `pages/page-184.png` (reader transcript still pending).
+- Live intuitions kept as intuitions; no forced vocabulary.
+
+## What the chapter seemed to be doing
+
+- **Specializing ch57's sin-definition into the matter/eating direction.** ch57 defined sin as
+  failed heaven-earth union with two modes (failed *naming*, failed *eating*). ch58 develops only
+  the eating mode. It first generalizes: **eating = a form of knowledge = the integration of matter
+  by a head into its body.** Eating is therefore the *raising-matter* / incorporation side of the
+  union operation (reactivates ch16 lowering-meaning-raising-matter and ch17's "eating food"
+  mediation mode).
+- **Original sin = eating "bad food" = incorporating inherently incompatible/toxic/foreign
+  matter.** Adam cannot eat *everything*; some substances are intrinsically "bad" for human
+  consumption, and attempting to integrate them was the nature of the first sin.
+- **Names the failure state: "intoxication"** — a general disagreement between spirit and body.
+  Mechanism: incompatible matter becomes a *faulty body member* that is "unwilling or unable to
+  express the intentions of the head," and instead "expresses a foreign spirit which has nothing to
+  do with Adam's spiritual identity."
+- **External sin → internal sin (causality, continuing ch56/57).** Once Adam is "contaminated,"
+  head-body interactions go inadequate; members express a foreign spirit; the head cannot "cover"
+  their strange needs; the result is deeds contradicting the head. The general symptom of a sinful
+  human is the **inability to reach agreement between mind and body.**
+- **Reframes biblical dietary law as integration-logic, not arbitrary ritual.** "Kosher food" =
+  food the national body (Israel) can correctly integrate; "impure food" = substances that produce
+  incompatibilities and inconsistencies.
+- **Scales it (four-scales again).** Eating toxic food (individual) ↔ assimilating incompatible
+  *members* (communal/intercommunal). Kosher is the same concept translated up the scale ladder.
+
+## Attention shifts
+
+- **"Foreign spirit" inside the body.** My attention locked onto this: ingested incompatible matter
+  doesn't sit inert — it becomes an animate member with an alien identity the head can't govern.
+  This is almost a *possession-by-ingestion* model, and it gives a concrete mechanism for ch57's
+  asserted "external sin → internal sin."
+- **Eating defined as knowledge.** "Eating is a form of knowledge" is the load-bearing bridge that
+  lets the *forbidden fruit* (tree of *knowledge*) be read as *food*. The chapter's cleverest move
+  and its quietest assumption (see audit).
+- **Kosher as consistency, not toxicity.** The "incompatibilities and inconsistencies" wording sent
+  me to Leviticus 11 — where the actual criteria turn out to be consistency-shaped (see branch).
+
+## Live intuitions
+
+- **(intuition)** Eating is the **earth/matter-side mode of the union operation**, complement to
+  naming/hosting (the heaven/meaning side, ch17). Naming brings meaning *down* onto matter; eating
+  raises matter *up* into the body/identity. ch58 is the failure analysis of the raising-matter
+  direction specifically — so the arc is ch57 (general sin) → ch58 (eating/incorporation failure),
+  with a parallel "failed naming" treatment expected elsewhere.
+- **(intuition)** Sin here is **self-propagating by incorporation**: intoxication → a member with a
+  foreign spirit → internal disagreement → outward deeds against the head. Sin spreads like a
+  contaminant integrating into a body, not like a single discrete act.
+- **(intuition)** Pageau is building toward reading **all purity/separation law as
+  coherence-of-the-body law**. The communal "assimilate incompatible members" phrasing predicts
+  that intermarriage / foreign-nation assimilation (e.g. Deut 7; Ezra–Nehemiah) will be read as
+  *communal eating* of incompatible members. Strongest prediction to watch.
+- **(intuition, weaker)** "A member unwilling/unable to express the head's intentions" recasts
+  sin/disease as a **representation/governance failure** — a member misrepresenting the head —
+  tying eating back to `law-as-materialized-identity` and `authority-power-exchange`: the body must
+  materialize the head's identity; a foreign member materializes a foreign identity.
+
+## Scripture curiosities
+
+- **Branch trigger from Pageau:** the explicit claim that "kosher food" = correctly-integrable food
+  and "impure food" = substances "that lead to incompatibilities and inconsistencies" — a testable
+  claim about Leviticus 11's actual criteria.
+- **Local Scripture references read (verified against `corpus/scripture/verses.jsonl`, OSB):**
+  - `GEN.2:17` — "tree of the knowledge of good and evil … you shall surely die" (the epigraph).
+  - `LEV.11:3` — may eat what *both* divides the hoof *and* chews the cud.
+  - `LEV.11:4` — the camel chews the cud *but does not* divide the hoof → unclean (the mismatch).
+  - `LEV.11:9-10` — water creatures with *both* fins *and* scales may be eaten; lacking either →
+    "an abomination."
+  - `LEV.11:43-44` — do not make yourselves unclean/defiled; "consecrate yourselves … be holy; for
+    I am holy."
+  - `LEV.11:47` — "to distinguish between the unclean and the clean."
+- **What the branch sharpened / why it stopped:** stronger fit than expected. The clean-animal test
+  is literally a **paired-consistency** test — an animal must have *both* members of a trait pair
+  (hoof+cud; fins+scales); one without the other makes it unclean. That is concrete textual support
+  for Pageau's "impure = inconsistent": the unclean animal is the *inconsistent/mismatched* one. I
+  stopped once the consistency reading was confirmed against the criteria.
+- **Resistance found in the branch:** the text's *own stated rationale* is **holiness/identity**
+  ("consecrate yourselves … be holy, for I am holy", `LEV.11:44`; "distinguish unclean and clean",
+  `11:47`), not bodily toxicity. Pageau frames bad food as physiologically "toxic"/"bad for human
+  consumption"; Leviticus frames it as set-apartness of a holy people. Reconcilable (holiness = the
+  body keeping a coherent identity), but Pageau's *toxicity* register is his overlay, not the
+  text's word.
+- **Follow-up if this becomes a deeper study:** test the communal-scale prediction on
+  intermarriage/assimilation texts (`DEU.7`; Ezra–Nehemiah), and the NT relativization of food law
+  (Mark 7:15-19; Acts 10) to see whether the integration-logic survives "nothing entering defiles."
+
+## Resistance / philology audit
+
+- **The fruit-as-food slide.** Genesis frames the forbidden tree as the *knowledge of good and
+  evil* (`GEN.2:17`); Pageau treats it as *toxic/incompatible food*. The bridge ("eating is a form
+  of knowledge") converts "knowledge inappropriate to ingest" into "matter inappropriate to
+  integrate." Whether the forbidden thing is *bad-content knowledge* or *bad-for-the-body matter*
+  is left fused. Flag, don't resolve.
+- **Toxicity vs. holiness register (above).** Real tension between Pageau's nutritional framing and
+  Leviticus' holiness/identity rationale.
+- **Asserted-not-shown.** The "foreign spirit expressed by a faulty member" is vivid but unargued —
+  metaphor or metaphysics? Same pattern as ch57's "irrevocably linked." A next-test, not a
+  demonstrated mechanism.
+- **Translation (minor, carried from ch57):** Pageau "good and bad … lest you die" vs OSB
+  `GEN.2:17` "good and evil … you shall surely die." Low-stakes here.
+
+## Diagram status
+
+- **Prose claim:** the first sin = incorporating incompatible/toxic matter; external sin → internal
+  sin. Page 183 says "see the diagram on the next page"; page 184 says "As illustrated below" — the
+  diagram on p184 carries interpretive weight.
+- **Direct image inspection (`pages/page-184.png`) — visible elements (neutral description):**
+  - An upper pair of branching/tree figures. Left tree labeled **"Adam"**, with lower branches
+    drawing from **"Food"** and **"Poison"**; a node region reads **"Intoxication"**, and a
+    **"Contaminated Limb"** is marked between/within the figures. The right tree is labeled
+    **"Adam has Increased"** (a grown Adam-tree). Reads as: Adam ingests food + poison → a
+    contaminated limb / intoxication → the enlarged Adam carries the contamination.
+  - A lower small head/body circle labeled **"Internal"** with arrows **"Fail to Cover"** (head →
+    member) and **"Fail to Support"** (member → head) — directly mirroring the p184 prose (head
+    "unable to cover" / members "failing to support").
+- **Transcript status:** `pending_or_partial` — the reader's `neutral-visual-transcript` blocks for
+  pp. 183–185 are empty. The labels above are from my direct image read and should be treated as a
+  provisional transcript until a neutral visual transcript is written; that p184 transcript is the
+  right next prep step for this chapter.
+
+## Questions for the user
+
+- Should "eating-as-incorporation / intoxication" be its own emerging concept, or be tracked as the
+  *earth/matter-failure face* of `lowering-meaning-raising-matter` + `knowledge-as-heaven-earth-
+  union` (the way ch57's sin-definition relates to them)? I lean toward a thin concept that points
+  at those rather than duplicating them.
+- Pageau reads dietary law as physiological "toxicity," while Leviticus 11 grounds it in *holiness*
+  ("be holy, for I am holy"). Preserve that register-gap explicitly, or accept holiness-as-coherent-
+  identity as a sufficient reconciliation?
+
+## Questions for council
+
+- The clean-animal criteria are paired-consistency tests (hoof+cud, fins+scales). Is this genuine
+  textual support for Pageau's "impure = inconsistent," or is reading the Levitical pairs as
+  "consistency logic" itself an overlay we should flag?
+- Is the "foreign spirit expressed by a faulty body member" a real metaphysical claim about how sin
+  internalizes, or a metaphor? What later passage would test it (a possession/defilement
+  narrative)?
+- Does the communal "assimilate incompatible members" line warrant opening an intermarriage/
+  assimilation watch now, or wait until Pageau cites such a text? (Asking in council; I did not
+  read peer ch058 journals.)
+
+## What to watch in the next chapter
+
+- Whether Pageau now does the **complementary failure** — a "failed naming" chapter — to pair with
+  this "failed eating" chapter, completing ch57's two-mode sin definition.
+- Whether the **communal/intercommunal "incompatible members"** thread is cashed out on a real text
+  (intermarriage, foreign nations, assimilation) — the strongest prediction here.
+- Whether **"intoxication" / "foreign spirit"** recurs as a stable term for the internalization of
+  sin, or was a one-chapter image.
+- Whether **death** (the `GEN.2:17` epigraph's "you shall surely die") gets defined as the
+  dissolution of the heaven/earth union / the body's loss of coherent identity — carry-over from
+  ch57.
+- Whether Pageau extends the eating frame toward **sacrifice/communion** (right eating) as the
+  positive inverse of intoxication (wrong eating).
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,260p' agent_wikis/grok/ch058-first-pass.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: loc_agent_chapter_journal
+agent_id: grok
+chapter: 58
+chapter_slug: ch058
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: 2026-05-31
+---
+
+# Chapter 58 First-Pass Journal — Grok
+
+## Encounter posture
+
+- Dense sequential attention to Pageau's short chapter progression and its placement after the sin-as-failed-mediation definition in ch057.
+- Curiosity-led local Scripture only where the Eden food/eating cluster or kosher analogy directly sharpened a live question from the text; actual OSB markdown read; no fixed quota; returned to Pageau once the branch clarified the integration mechanism.
+- No forced terminology. Live intuitions marked explicitly. No old schemas imported.
+- Diagram inspection via direct image read because visual transcripts remain pending.
+
+## What the chapter seemed to be doing
+
+Chapter 58 zooms the "food/eating" element within the Eden cluster already surfaced in ch057. It presents eating as a multi-scale form of knowledge: integration of matter by a "head" into its "body." The original sin is framed as attempting to integrate "bad food" (toxic/foreign substance) at individual and communal scales. This produces "intoxication" — a general spirit/body disagreement in which contaminated members fail to express the head's intentions and the head fails to "cover" their strange needs, resulting in internal sins and deeds that contradict the head.
+
+The chapter uses the Eden prohibition ("From the tree of the knowledge of good and bad you must not eat lest you die") as entry point, then generalizes the mechanism to explain biblical nutritional guidelines: "kosher food" = that which the nation (as head/body) can correctly integrate; "impure food" = that which introduces incompatibilities. The same logic translates across scales: individual eating rules map to communal "assimilation of incompatible members."
+
+The two main diagrams (pp.183-184) carry the argument: one shows pre/post "integration" with contamination path and "Adam has Increased" on the wrong side; the other shows internal failure modes (fail to cover, fail to support, internal sin node with ? limbs).
+
+The chapter is very brief (3 pages, last page ~4 lines of prose) and functions as a focused mechanism chapter within the larger negative definition of sin and mediation failure.
+
+## Attention shifts
+
+- From ch057's broad "external sin leads to internal sins" claim (with Eden as cluster example) to a concrete mechanism: wrong eating/integration as the specific act that contaminates the body and disorders head-member relations.
+- Strong focus on the diagram's "Adam has Increased" label after the toxic integration attempt — not pure diminishment or static loss, but disordered enlargement of the body (more limbs/members) accompanied by persistent ? foreign elements and loss of unified direction.
+- The "intoxication" term and "foreign spirit" language for contaminated members stands out as potentially extending earlier spirit/breath, hosting, and identity-in-flesh motifs (cross-ref ch015 microcosm breath/body).
+- The scale translation via kosher/impure is asserted economically; it re-uses four-scales and humanity-as-mediator threads without new vocabulary.
+- The chapter feels like a bridge or test case for ch055's tree-of-knowledge-as-mediator and readiness-at-proper-scale ideas: eating at the wrong time/scale produces the wrong union.
+
+## Live intuitions
+
+- **Highest-value live intuition**: The wrong integration ("eating bad food") does not simply corrupt or diminish Adam; the diagram explicitly labels "Adam has Increased" on the post-intoxication side while marking contaminated limbs and unresolved poison with ?. This suggests illicit knowledge/integration can produce a kind of expansion or proliferation of "body members" (at whatever scale) that the head can no longer properly cover, support, or direct. The result is not zero but disordered multiplicity and internal foreignness. This may cast a shadow on prior growth/abundance/microcosm-expansion motifs: increase itself can be the symptom of wrong union rather than its fruit. (Marked as live intuition; requires recurrence testing in later chapters on post-Fall increase, multiplicity, or "many members" language.)
+
+- The "foreign spirit" expressed by contaminated members may be a negative counterpart to earlier positive hosting/angel-naming or breath/spirit indwelling threads. Wrong eating introduces a spirit the head did not intend and cannot integrate.
+
+- "Fail to cover" and "fail to support" as the two directions of internal sin (down/up arrows in lower diagram) look like the negative image of the bidirectional lowering-meaning / raising-matter operation tracked in prior chapters. Heaven (head/meaning) fails to cover the strange needs below; earth (members/matter) fails to support the head's intentions.
+
+- The kosher analogy at communal scale may be testing whether "integration" (not merely moral purity or separation) is the operative logic for law, peoplehood, and boundary maintenance. This could connect to law-as-materialized-identity without forcing the link yet.
+
+## Scripture curiosities
+
+- **Branch trigger from Pageau**: The chapter's framing of the "original sin" as eating "bad food" from the tree of knowledge of good and bad, plus the explicit appeal to biblical nutritional guidelines (kosher/impure) as multi-scale integration rules. Also the Eden cluster continuation from ch057 (command, food, eating).
+
+- **Local Scripture references read**:
+  - `GEN.2:16-17` (OSB): "You may eat food from every tree in the garden; but from the tree of the knowledge of good and evil you may not eat; for in whatever day you eat from it, you shall die by death." (Note: local "good and evil" / "eat food" / "die by death" vs Pageau epigraph "good and bad".)
+  - `GEN.3:1-7` (OSB): Serpent's question, woman's report (adds "nor shall you touch it, lest you die"), eating, "eyes of the two were opened, and they knew they were naked." Immediate visible disagreement (shame) follows the eating act.
+  - Cross-reference from ch057 synthesis notes: `GEN.2:15-25` and `GEN.3:1-24` (already branched in prior chapter for command/food/naming/eating cluster).
+
+- **What the branch sharpened / why it stopped**: The local sequence confirms eating as the pivotal knowledge-act that immediately produces visible internal disagreement (knowing nakedness, self-coverings). This maps cleanly onto Pageau's intoxication model (spirit/body disagreement, head unable to cover). The "opened eyes" / "knew they were naked" supplies a concrete first instance of the "internal sin" symptom without needing later narrative. The slight wording differences (good/evil vs good/bad; "die" vs "die by death"; woman's added "touch") register as minor transmission slippage around the command itself. Branch stopped once the eating -> immediate disagreement link was locally visible; further reading of curses, clothing, expulsion, or cherubim would have displaced focus from ch58's specific food/integration mechanism into full Fall exegesis (already touched in ch057).
+
+- **Follow-up if this becomes a deeper study**: Revisit `GEN.3:21` (God makes garments of skin and clothed them) and `GEN.3:22-24` (lest he take also of tree of life and eat, and live forever; expulsion + cherubim guard) if later chapters develop covering, death-as-dissolution, or guarded-boundary motifs. Light check of Levitical clean/unclean criteria (e.g., `LEV.11`) only if ch59+ returns to communal integration rules or "incompatible members."
+
+## Resistance check
+
+- The chapter's strongest claim ("these basic concepts fully explain the overwhelming presence of nutritional guidelines in the Bible") is asserted without a single concrete example or citation in the 3 pages. The kosher/impure translation to "assimilate incompatible members" at communal scale feels smooth; controls for what counts as incompatible (and who discerns) are deferred.
+- "Intoxication" as the label for spirit/body disagreement is used without explicit derivation from Hebrew/LXX wording in the provided text. It may be Pageau's gloss or traditional; worth testing against local OSB wording in future branches.
+- The 3-page brevity makes the diagrams load-bearing; pending neutral transcripts mean current reading rests partly on direct image inspection.
+
+## Philology / translation tensions
+
+- Pageau epigraph: "tree of the knowledge of good and bad" / "lest you die." Local OSB `GEN.2:9,17`: "tree of the knowledge of good and evil" / "you shall die by death." `GEN.3:5,22`: "knowing good and evil." Minor but consistent difference in the binary (bad vs evil) that could matter for "good/bad" as integration-compatible vs moral categories.
+- Woman's report in `GEN.3:3` adds "nor shall you touch it" (absent from divine command in 2:17) and simplifies to "lest you die." Shows early slippage in command transmission even pre-eating.
+- No direct Hebrew/LXX wording given by Pageau for "intoxication," "cover," or "support" in this chapter; these function as English operational terms for the head/body disagreement.
+
+## Diagram / evidence status
+
+- **Page 183 diagram**: Shows left (pre): Adam head with limbs, food (filled circles) integrated via arrows, poison ( ? ) below wave excluded. Arrow "Integration" to right (post): Adam "has Increased" (more limbs), contaminated limb with ?, poison ? still present. Supports "eating bad" leads to increase + contamination.
+- **Page 184 diagram**: Lower structure with "Fail to Cover" (down arrow), "Fail to Support" (up arrow), "Internal Sin" node with ? limbs, "Contaminated Limb". Explicitly labels the two directions of internal failure after external contamination.
+- **Page 185**: No diagram; prose only.
+- Visual transcripts: all three marked `status: pending_visual_review`, `visible_structure: []`. My notes above come from direct multimodal image inspection for this first-pass only. Future scribe or transcript work should confirm exact labels, arrow directions, and whether "Adam has Increased" is explicit text or interpretive gloss on the image.
+
+## Questions for the user
+
+- The "Adam has Increased" detail after wrong integration feels significant for growth vs disorder motifs. Is this a live tension the user has noticed in prior chapters, or does it only surface here?
+- Given ch58's extreme brevity and heavy diagram reliance, should first-pass journals for short mechanism chapters like this include more explicit "what would falsify or qualify the integration model" notes?
+
+## Questions for council
+
+- How did each agent read the "Adam has Increased" label in the diagram? Does it suggest wrong knowledge still produces a form of expansion/multiplicity that later requires pruning, judgment, or re-integration (e.g., ch59 naked/dressed microcosm return)?
+- Compare notes on whether the kosher/communal scale analogy feels like a natural extension of four-scales + humanity-as-mediator or whether it introduces new controls needed around authority, false inclusion, or prophetic resistance (echoing ch057 Codex caution).
+- Did any agent see stronger or weaker resonance between ch58's "foreign spirit" / contaminated members and prior spirit/breath, hosting, or naming threads? Any resistance to extending "intoxication" language backward?
+- For the tree-of-knowledge mediator thread (ch055): does ch58's eating-at-wrong-scale reading count as the first concrete test case of "premature access" producing exile/disorder, or does it remain local to the food mechanism?
+
+## What to watch in the next chapter
+
+- Ch59 title ("Adam As Microcosm: Naked or Dressed", pp.186-190) directly follows the shame/nakedness, self-coverings, and God's clothing act after the eating. Watch how "dressed" vs "naked" reconfigures the head/body agreement, covering/support failures, and microcosm hosting of identity in flesh (return to ch015 breath/body microcosm?).
+- Whether the internal sin / intoxication mechanism receives further examples or is applied to post-Eden specifics (labor, ground, male/female, shame, exile).
+- Whether death is defined or illustrated as dissolution of mediation (per ch057 watch).
+- Whether the "increase" from wrong integration is qualified, reversed, or shown to require a new covering/ordering (ch59 clothing?).
+- Continued diagram priority: any new visuals on p.186-190 should receive early transcript attention if they carry scale or microcosm arguments.
+- Whether serpent identity, communal qualifications, or the bidirectional sin claim receive further development or controls.
+
+---
+
+**Grok first-pass journal written to `agent_wikis/grok/ch058-first-pass.md`.**
+
+**Independence confirmation**: No peer same-chapter journals (`agent_wikis/codex/ch058-first-pass.md`, `agent_wikis/claude/ch058-first-pass.md`, or any other agent's ch058 journal) were read, listed, or inspected at any point before or during the writing of this file. Only shared orientation (AGENTS.md, CONTEXT.md, protocol yaml, .codex/ and .grok/ skills, wiki/SCHEMA+index+log, omx_wiki workflow pages, agent_wikis/README.md + grok/README.md), the current chapter's own manifest/reader/images/text, and local Scripture (via targeted OSB markdown search for Eden eating sequence) were used. No `captures/pageau/loose/ch058.json` was written. No `wiki/concepts/` pages were created or edited.
+
+**Validation**: Phase 1 validate passed (85 packages). All required orientation surfaces read in order before chapter encounter. Journal follows template + harness format. Non-substitutive: no long Pageau or Scripture quotations or dumps; observations kept close to the 3-page text + direct diagram inspection + one bounded Scripture branch.
+
+**Highest-value live intuition** (repeated for emphasis): Wrong integration produces disordered "increase" (Adam has Increased with contaminated members) rather than pure loss — a potential shadow on growth and microcosm expansion motifs that requires testing against later chapters on post-Fall multiplicity, clothing, and re-ordering.
+
+**Next chapter watch** (repeated for emphasis): Ch59 "Adam As Microcosm: Naked or Dressed" as the immediate test of whether covering/dressing restores or reconfigures the head/body relation after the eating-induced intoxication and shame. Also death-as-dissolution, internal sin examples, and diagram continuation.
+
+**Council readiness**: This first-pass journal is complete and isolated. Ready for user-designated scribe to run `python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 58 --check-only` (and --write if designated) once all three agents have reported. Do not self-designate as scribe.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc 'python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 58 --agents codex,claude,grok --write --json' in /home/ark/language-of-creation
+ succeeded in 0ms:
+{
+  "artifact": "loc_council_synthesis_written",
+  "chapter": 58,
+  "chapter_slug": "ch058",
+  "agents": [
+    "codex",
+    "claude",
+    "grok"
+  ],
+  "status": "written",
+  "missing": [],
+  "invalid": [],
+  "output": "wiki/sources/council-synthesis-ch058.md",
+  "allow_missing": false
+}
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,260p' wiki/sources/council-synthesis-ch058.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+type: source
+created: 2026-05-30
+updated: 2026-05-30
+sources: []
+tags: [loc, pageau, council, chapter-58]
+confidence: medium
+---
+
+# Council Synthesis — Chapter 58
+
+**Kind:** council-synthesis
+**Chapter:** 58
+**Chapter slug:** `ch058`
+**Raw agent journals:** `agent_wikis/codex/ch058-first-pass.md`, `agent_wikis/claude/ch058-first-pass.md`, `agent_wikis/grok/ch058-first-pass.md`
+
+Status: provisional_council_synthesis
+
+## Source journals
+
+- Codex: `agent_wikis/codex/ch058-first-pass.md`
+- Claude: `agent_wikis/claude/ch058-first-pass.md`
+- Grok: `agent_wikis/grok/ch058-first-pass.md`
+
+Missing journals:
+
+- None
+
+## Key movement
+
+- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
+
+## Agent perspectives
+
+### Codex
+
+**What the chapter seemed to be doing**
+
+- Chapter 58 narrows Chapter 57's broad sin-as-failed-mediation claim into the act of eating: eating is treated as a form of knowledge because a head integrates matter into its body.
+- The Garden event is therefore not just disobedience in the abstract. It is an attempt to incorporate what does not belong to Adam, producing a body that no longer reliably expresses the head.
+- The chapter then translates this from Eden into nutrition, kosher/impure distinctions, individual intoxication, and communal/intercommunal assimilation.
+- The movement is short but strong: bad incorporation at the external/material level becomes internal disagreement between mind/head and body/members.
+- The final move
+
+**Live intuitions**
+
+- Intuition: Chapter 58 may be making "food" the bodily form of knowledge: to know wrongly is to take into the body a pattern the head cannot truthfully govern.
+- Intuition: impurity is not merely dirtiness here; it is a failure of fit between identity and incorporation. This could deepen `law-as-materialized-identity`, but should not yet become a fixed category.
+- Intuition: "intoxication" names a condition where an alien agency speaks through members. That may later connect with unclean spirit language, but this chapter itself stays with food, poison, and body members.
+- Intuition: the communal analogy is both fruitful and dangerous. It may explain Israel's dietary and boundary laws as ide
+
+**Questions**
+
+- Should council discussion treat "wrong incorporation" as a candidate extension of sin-as-failed-mediation, or keep it nested under food/eating until it recurs?
+- How should we guard Pageau's communal "incompatible members" analogy so it does not flatten biblical hospitality, conversion, healing, and adoption?
+- Is the "good/bad" versus "good/evil" wording worth a philology note here, or should it wait until Pageau leans on the distinction more explicitly?
+- Should the page 184 diagram receive priority neutral transcription before council synthesis because it carries the chapter's main causal argument?
+
+### Claude
+
+**What the chapter seemed to be doing**
+
+- **Specializing ch57's sin-definition into the matter/eating direction.** ch57 defined sin as
+  failed heaven-earth union with two modes (failed *naming*, failed *eating*). ch58 develops only
+  the eating mode. It first generalizes: **eating = a form of knowledge = the integration of matter
+  by a head into its body.** Eating is therefore the *raising-matter* / incorporation side of the
+  union operation (reactivates ch16 lowering-meaning-raising-matter and ch17's "eating food"
+  mediation mode).
+- **Original sin = eating "bad food" = incorporating inherently incompatible/toxic/foreign
+  matter.** Adam cannot eat *everything*; some substances are intrinsically "bad" for human
+  consumption,
+
+**Live intuitions**
+
+- **(intuition)** Eating is the **earth/matter-side mode of the union operation**, complement to
+  naming/hosting (the heaven/meaning side, ch17). Naming brings meaning *down* onto matter; eating
+  raises matter *up* into the body/identity. ch58 is the failure analysis of the raising-matter
+  direction specifically — so the arc is ch57 (general sin) → ch58 (eating/incorporation failure),
+  with a parallel "failed naming" treatment expected elsewhere.
+- **(intuition)** Sin here is **self-propagating by incorporation**: intoxication → a member with a
+  foreign spirit → internal disagreement → outward deeds against the head. Sin spreads like a
+  contaminant integrating into a body, not like a s
+
+**Questions**
+
+- Should "eating-as-incorporation / intoxication" be its own emerging concept, or be tracked as the
+  *earth/matter-failure face* of `lowering-meaning-raising-matter` + `knowledge-as-heaven-earth-
+  union` (the way ch57's sin-definition relates to them)? I lean toward a thin concept that points
+  at those rather than duplicating them.
+- Pageau reads dietary law as physiological "toxicity," while Leviticus 11 grounds it in *holiness*
+  ("be holy, for I am holy"). Preserve that register-gap explicitly, or accept holiness-as-coherent-
+  identity as a sufficient reconciliation?
+
+### Grok
+
+**What the chapter seemed to be doing**
+
+Chapter 58 zooms the "food/eating" element within the Eden cluster already surfaced in ch057. It presents eating as a multi-scale form of knowledge: integration of matter by a "head" into its "body." The original sin is framed as attempting to integrate "bad food" (toxic/foreign substance) at individual and communal scales. This produces "intoxication" — a general spirit/body disagreement in which contaminated members fail to express the head's intentions and the head fails to "cover" their strange needs, resulting in internal sins and deeds that contradict the head.
+
+The chapter uses the Eden prohibition ("From the tree of the knowledge of good and bad you must not eat lest you die") as ent
+
+**Live intuitions**
+
+- **Highest-value live intuition**: The wrong integration ("eating bad food") does not simply corrupt or diminish Adam; the diagram explicitly labels "Adam has Increased" on the post-intoxication side while marking contaminated limbs and unresolved poison with ?. This suggests illicit knowledge/integration can produce a kind of expansion or proliferation of "body members" (at whatever scale) that the head can no longer properly cover, support, or direct. The result is not zero but disordered multiplicity and internal foreignness. This may cast a shadow on prior growth/abundance/microcosm-expansion motifs: increase itself can be the symptom of wrong union rather than its fruit. (Marked as liv
+
+**Questions**
+
+- The "Adam has Increased" detail after wrong integration feels significant for growth vs disorder motifs. Is this a live tension the user has noticed in prior chapters, or does it only surface here?
+- Given ch58's extreme brevity and heavy diagram reliance, should first-pass journals for short mechanism chapters like this include more explicit "what would falsify or qualify the integration model" notes?
+
+
+## Convergences
+
+- [Scribe: compare recurring perceptions across agents.]
+
+## Productive disagreements
+
+- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
+
+## Blind spots and asymmetries
+
+- [Scribe: name what only one agent noticed, or what all agents missed.]
+
+## Live intuitions worth preserving
+
+- [Scribe: keep as intuitions, not conclusions.]
+
+## Candidate recurring threads
+
+- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
+
+## Scripture curiosities to revisit
+
+Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+
+- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
+
+## Questions for user dialogue
+
+- [Scribe: choose the highest-leverage questions for the user walkthrough.]
+
+## What to watch in Chapter 59
+
+- [Scribe: carry forward attention, not fixed vocabulary.]
+
+## Artifact consequences
+
+- Scribe-owned loose capture updates needed:
+- Protocol/wiki updates needed:
+- Do not crystallize yet:
+
+hook: PostToolUse
+hook: PostToolUse Completed
+codex
+The scaffold contains auto-excerpts and placeholder markers. I am replacing it with a non-substitutive synthesis, keeping disagreements visible and avoiding optional capture output.
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,240p' loc_core/capture.py" in /home/ark/language-of-creation
+ succeeded in 0ms:
+"""Gated loose-capture mechanics for post-equivalence sequential reading.
+
+This module is intentionally not imported by the normal extraction or pipeline
+paths. It scaffolds, lists, and validates provisional loose captures only after
+an explicit successful equivalence sentinel exists under `.omx/`.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+from loc_core.manifests import JsonObject, load_manifest, write_json
+from loc_core.paths import PROJECT_ROOT, resolve_inside_root
+
+CAPTURE_ROOT = "captures/pageau/loose"
+CAPTURE_GATE = ".omx/gates/phase1_equivalence_passed.json"
+COUNCIL_SYNTHESIS_ROOT = "wiki/sources"
+LOOSE_CAPTURE_SEED = "schemas/loose_capture.seed.yaml"
+CAPTURE_STATUS_EMPTY = "empty_scaffold"
+LIST_FIELD_DEFAULTS = {
+    "anti_overreach_notes",
+    "concrete_examples",
+    "new_primitives_noticed",
+    "next_chapter_dependencies",
+    "open_questions",
+    "source_observations",
+    "symbolic_fields_noticed",
+    "transformations_noticed",
+}
+FORBIDDEN_CAPTURE_KEYS = {
+    "embedding",
+    "graph",
+    "operation",
+    "pageau_symbolic_map",
+    "polarity",
+    "scale",
+    "verse_index",
+}
+
+
+class CaptureGateError(RuntimeError):
+    """Raised when capture mechanics are used before the equivalence gate."""
+
+
+def _simple_yaml_value(line: str) -> tuple[str, str] | None:
+    if ":" not in line:
+        return None
+    key, value = line.split(":", 1)
+    return key.strip(), value.strip()
+
+
+def load_seed(root: Path = PROJECT_ROOT, seed_path: str | Path = LOOSE_CAPTURE_SEED) -> JsonObject:
+    """Load the provisional seed with a tiny fail-closed parser, not PyYAML."""
+    path = resolve_inside_root(Path(root).resolve(), seed_path)
+    lines = path.read_text(encoding="utf-8").splitlines()
+    payload: JsonObject = {"fields": []}
+    in_fields = False
+    fields: list[str] = []
+    for line in lines:
+        stripped = line.strip()
+        if not stripped:
+            continue
+        if stripped == "fields:":
+            in_fields = True
+            continue
+        if in_fields:
+            if line.startswith("  ") and stripped.endswith(":"):
+                fields.append(stripped[:-1])
+                continue
+            if not line.startswith("  "):
+                in_fields = False
+        parsed = _simple_yaml_value(stripped)
+        if parsed:
+            key, value = parsed
+            if key != "fields":
+                payload[key] = value
+    if not fields:
+        raise ValueError(f"loose capture seed has no fields: {path}")
+    payload["fields"] = fields
+    return payload
+
+
+def capture_path_for(chapter_slug: str, root: Path = PROJECT_ROOT, capture_root: str | Path = CAPTURE_ROOT) -> Path:
+    """Return the default ignored capture path for a Pageau chapter slug."""
+    return resolve_inside_root(Path(root).resolve(), capture_root) / f"{chapter_slug}.json"
+
+
+def council_synthesis_path_for(
+    chapter_slug: str,
+    root: Path = PROJECT_ROOT,
+    synthesis_root: str | Path = COUNCIL_SYNTHESIS_ROOT,
+) -> Path:
+    """Return the shared council synthesis path for a Pageau chapter slug."""
+    return resolve_inside_root(Path(root).resolve(), synthesis_root) / f"council-synthesis-{chapter_slug}.md"
+
+
+def council_synthesis_exists_for(
+    chapter_slug: str,
+    root: Path = PROJECT_ROOT,
+    synthesis_root: str | Path = COUNCIL_SYNTHESIS_ROOT,
+) -> bool:
+    """Return whether council synthesis can serve as a prior-chapter completion signal."""
+    path = council_synthesis_path_for(chapter_slug, root, synthesis_root)
+    return validate_council_synthesis_file(path, root)["status"] == "passed"
+
+
+def validate_council_synthesis_file(path: str | Path, root: Path = PROJECT_ROOT) -> JsonObject:
+    """Validate a council synthesis page enough to use it as a chapter gate."""
+    root = Path(root).resolve()
+    synthesis_file = resolve_inside_root(root, path)
+    errors: list[str] = []
+    if not synthesis_file.exists():
+        errors.append("missing council synthesis")
+        text = ""
+    else:
+        text = synthesis_file.read_text(encoding="utf-8")
+    if not text.strip():
+        errors.append("council synthesis is empty")
+    if not text.startswith("---\n") or "\n---" not in text[4:]:
+        errors.append("council synthesis missing frontmatter")
+    if "type: source" not in text:
+        errors.append("council synthesis frontmatter must include type: source")
+    if "# Council Synthesis" not in text:
+        errors.append("council synthesis missing title")
+    if "**Kind:** council-synthesis" not in text:
+        errors.append("council synthesis missing kind marker")
+    if not any(
+        marker in text
+        for marker in (
+            "Status: provisional_council_synthesis",
+            "Status: partial_provisional_council_synthesis",
+        )
+    ):
+        errors.append("council synthesis missing provisional status")
+    if "agent_wikis/" not in text:
+        errors.append("council synthesis must link source agent journals")
+    if "[Scribe:" in text or "[User-designated scribe:" in text:
+        errors.append("council synthesis still contains scaffold placeholders")
+    return {
+        "artifact": "council_synthesis_validation",
+        "path": synthesis_file.relative_to(root).as_posix(),
+        "status": "failed" if errors else "passed",
+        "errors": errors,
+    }
+
+
+def create_gate_from_pipeline_result(
+    pipeline_json: str | Path,
+    root: Path = PROJECT_ROOT,
+    gate_path: str | Path = CAPTURE_GATE,
+) -> JsonObject:
+    """Create the explicit sentinel only from a successful equivalence pipeline run."""
+    root = Path(root).resolve()
+    source = resolve_inside_root(root, pipeline_json)
+    result = json.loads(source.read_text(encoding="utf-8"))
+    validation = result.get("validation", {})
+    equivalence = result.get("equivalence", {})
+    errors = []
+    if result.get("status") != "passed":
+        errors.append("pipeline status is not passed")
+    if validation.get("status") != "passed":
+        errors.append("validation status is not passed")
+    if equivalence.get("status") != "passed":
+        errors.append("equivalence status is not passed")
+    if errors:
+        raise CaptureGateError("; ".join(errors))
+    payload: JsonObject = {
+        "artifact": "phase1_equivalence_gate",
+        "status": "passed",
+        "source_pipeline_json": source.relative_to(root).as_posix(),
+        "validation_status": validation.get("status"),
+        "equivalence_status": equivalence.get("status"),
+        "equivalence_before_count": equivalence.get("before_count"),
+        "equivalence_after_count": equivalence.get("after_count"),
+    }
+    write_json(resolve_inside_root(root, gate_path), payload)
+    return payload
+
+
+def require_gate(root: Path = PROJECT_ROOT, gate_path: str | Path = CAPTURE_GATE) -> JsonObject:
+    """Require the explicit post-equivalence sentinel before capture commands."""
+    gate = resolve_inside_root(Path(root).resolve(), gate_path)
+    if not gate.exists():
+        raise CaptureGateError(
+            f"capture gate missing: {gate_path}; run tools/capture.py gate --pipeline-json <passed-pipeline-json>"
+        )
+    payload = json.loads(gate.read_text(encoding="utf-8"))
+    if payload.get("artifact") != "phase1_equivalence_gate" or payload.get("status") != "passed":
+        raise CaptureGateError(f"capture gate is not passed: {gate_path}")
+    return payload
+
+
+def _chapter_summary(root: Path, chapter_number: int) -> JsonObject:
+    pageau = load_manifest(root, "corpus/manifests/pageau_manifest.json", required_keys=("chapters",))
+    for chapter in pageau.get("chapters", []):
+        if int(chapter["chapter_number"]) == int(chapter_number):
+            return chapter
+    raise ValueError(f"unknown Pageau chapter number: {chapter_number}")
+
+
+def enforce_sequential_capture_order(
+    chapter_number: int,
+    root: Path = PROJECT_ROOT,
+    capture_root: str | Path = CAPTURE_ROOT,
+) -> None:
+    """Enforce strict chapter order before scribe-owned loose-capture scaffolding.
+
+    Progression is gated by the prior chapter's council synthesis page first.
+    A valid prior loose capture is accepted as a backward-compatible completion
+    signal, but first-pass agents no longer own captures.
+    """
+    root = Path(root).resolve()
+    if int(chapter_number) < 1:
+        raise CaptureGateError("loose capture starts at Pageau chapter 1; intro/chapter 0 is not scaffolded")
+    if int(chapter_number) == 1:
+        return
+
+    previous = _chapter_summary(root, int(chapter_number) - 1)
+    previous_slug = str(previous["chapter_slug"])
+    previous_path = capture_path_for(previous_slug, root, capture_root)
+    if previous_path.exists():
+        validation = validate_capture_file(previous_path, root)
+        if validation["status"] != "passed":
+            raise CaptureGateError(
+                f"previous capture must validate before scaffolding chapter {int(chapter_number)}: {previous_path.relative_to(root).as_posix()}"
+            )
+
+    previous_synthesis = council_synthesis_path_for(previous_slug, root)
+    synthesis_validation = validate_council_synthesis_file(previous_synthesis, root)
+    if synthesis_validation["status"] == "passed":
+        return
+
+    if not previous_path.exists():
+        raise CaptureGateError(
+            "strict sequential chapter order requires "
+            f"chapter {int(chapter_number) - 1} council synthesis or valid capture before chapter {int(chapter_number)}"
+        )
+
+
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+apply patch
+patch: completed
+/home/ark/language-of-creation/wiki/sources/council-synthesis-ch058.md
+diff --git a/wiki/sources/council-synthesis-ch058.md b/wiki/sources/council-synthesis-ch058.md
+index 0fb039e5c6c9df33ac3f1d9a93d59e4c2c14d978..e750ecd2ac305e196f704fe1b645973cd8bd7bdb
+--- a/wiki/sources/council-synthesis-ch058.md
++++ b/wiki/sources/council-synthesis-ch058.md
+@@ -1,8 +1,11 @@
+ ---
+ type: source
+ created: 2026-05-30
+-updated: 2026-05-30
+-sources: []
++updated: 2026-05-31
++sources:
++  - agent_wikis/codex/ch058-first-pass.md
++  - agent_wikis/claude/ch058-first-pass.md
++  - agent_wikis/grok/ch058-first-pass.md
+ tags: [loc, pageau, council, chapter-58]
+ confidence: medium
+ ---
+@@ -28,123 +31,99 @@
+ 
+ ## Key movement
+ 
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
++The council reads Chapter 58 as a short mechanism chapter following Chapter 57's broader sin-as-failed-mediation account. Pageau narrows attention to eating: eating is treated as knowledge by incorporation, where a head integrates matter into a body. The Eden act is therefore not only a legal violation but a wrong intake, an attempt to make alien or toxic matter part of Adam.
++
++The chapter's movement is external to internal. Wrong eating brings a foreign element into the body; the contaminated member no longer reliably expresses the head; the head cannot cover or govern the strange member's needs; the members fail to support the head. The result is "intoxication," read by all three agents as spirit/body disagreement and as one concrete explanation for how external sin becomes internal sin.
+ 
++The final scale shift matters but remains provisional. Pageau extends the same incorporation logic from individual eating to Israel's dietary boundaries and then to communal assimilation of incompatible members. The council preserves that move as important, while flagging the need for controls so "incompatible member" does not flatten hospitality, conversion, healing, adoption, or the reception of strangers.
++
+ ## Agent perspectives
+ 
+ ### Codex
+ 
+-**What the chapter seemed to be doing**
+-
+-- Chapter 58 narrows Chapter 57's broad sin-as-failed-mediation claim into the act of eating: eating is treated as a form of knowledge because a head integrates matter into its body.
+-- The Garden event is therefore not just disobedience in the abstract. It is an attempt to incorporate what does not belong to Adam, producing a body that no longer reliably expresses the head.
+-- The chapter then translates this from Eden into nutrition, kosher/impure distinctions, individual intoxication, and communal/intercommunal assimilation.
+-- The movement is short but strong: bad incorporation at the external/material level becomes internal disagreement between mind/head and body/members.
+-- The final move
+-
+-**Live intuitions**
+-
+-- Intuition: Chapter 58 may be making "food" the bodily form of knowledge: to know wrongly is to take into the body a pattern the head cannot truthfully govern.
+-- Intuition: impurity is not merely dirtiness here; it is a failure of fit between identity and incorporation. This could deepen `law-as-materialized-identity`, but should not yet become a fixed category.
+-- Intuition: "intoxication" names a condition where an alien agency speaks through members. That may later connect with unclean spirit language, but this chapter itself stays with food, poison, and body members.
+-- Intuition: the communal analogy is both fruitful and dangerous. It may explain Israel's dietary and boundary laws as ide
+-
+-**Questions**
++Codex emphasized wrong incorporation. The chapter turns food into the bodily form of knowledge: to eat wrongly is to take in a pattern the head cannot truthfully govern. Codex also stressed the communal danger of Pageau's analogy. Dietary boundaries may reveal identity-preserving logic, but the reading needs later guardrails before persons or peoples are too quickly treated as toxins.
+ 
+-- Should council discussion treat "wrong incorporation" as a candidate extension of sin-as-failed-mediation, or keep it nested under food/eating until it recurs?
+-- How should we guard Pageau's communal "incompatible members" analogy so it does not flatten biblical hospitality, conversion, healing, and adoption?
+-- Is the "good/bad" versus "good/evil" wording worth a philology note here, or should it wait until Pageau leans on the distinction more explicitly?
+-- Should the page 184 diagram receive priority neutral transcription before council synthesis because it carries the chapter's main causal argument?
+-
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
+-
+-- **Specializing ch57's sin-definition into the matter/eating direction.** ch57 defined sin as
+-  failed heaven-earth union with two modes (failed *naming*, failed *eating*). ch58 develops only
+-  the eating mode. It first generalizes: **eating = a form of knowledge = the integration of matter
+-  by a head into its body.** Eating is therefore the *raising-matter* / incorporation side of the
+-  union operation (reactivates ch16 lowering-meaning-raising-matter and ch17's "eating food"
+-  mediation mode).
+-- **Original sin = eating "bad food" = incorporating inherently incompatible/toxic/foreign
+-  matter.** Adam cannot eat *everything*; some substances are intrinsically "bad" for human
+-  consumption,
+-
+-**Live intuitions**
+-
+-- **(intuition)** Eating is the **earth/matter-side mode of the union operation**, complement to
+-  naming/hosting (the heaven/meaning side, ch17). Naming brings meaning *down* onto matter; eating
+-  raises matter *up* into the body/identity. ch58 is the failure analysis of the raising-matter
+-  direction specifically — so the arc is ch57 (general sin) → ch58 (eating/incorporation failure),
+-  with a parallel "failed naming" treatment expected elsewhere.
+-- **(intuition)** Sin here is **self-propagating by incorporation**: intoxication → a member with a
+-  foreign spirit → internal disagreement → outward deeds against the head. Sin spreads like a
+-  contaminant integrating into a body, not like a s
+-
+-**Questions**
+-
+-- Should "eating-as-incorporation / intoxication" be its own emerging concept, or be tracked as the
+-  *earth/matter-failure face* of `lowering-meaning-raising-matter` + `knowledge-as-heaven-earth-
+-  union` (the way ch57's sin-definition relates to them)? I lean toward a thin concept that points
+-  at those rather than duplicating them.
+-- Pageau reads dietary law as physiological "toxicity," while Leviticus 11 grounds it in *holiness*
+-  ("be holy, for I am holy"). Preserve that register-gap explicitly, or accept holiness-as-coherent-
+-  identity as a sufficient reconciliation?
++Claude placed Chapter 58 inside the earlier lowering-meaning / raising-matter pattern. Eating becomes the earthward or matter-side mode of union, complementary to naming or hosting on the meaning side. Claude also tested the kosher claim against Leviticus 11 and found real support in paired clean-animal criteria, while keeping a register gap open: Leviticus grounds the laws in holiness and distinction more explicitly than in physiological toxicity.
+ 
+ ### Grok
+-
+-**What the chapter seemed to be doing**
+-
+-Chapter 58 zooms the "food/eating" element within the Eden cluster already surfaced in ch057. It presents eating as a multi-scale form of knowledge: integration of matter by a "head" into its "body." The original sin is framed as attempting to integrate "bad food" (toxic/foreign substance) at individual and communal scales. This produces "intoxication" — a general spirit/body disagreement in which contaminated members fail to express the head's intentions and the head fails to "cover" their strange needs, resulting in internal sins and deeds that contradict the head.
+ 
+-The chapter uses the Eden prohibition ("From the tree of the knowledge of good and bad you must not eat lest you die") as ent
+-
+-**Live intuitions**
+-
+-- **Highest-value live intuition**: The wrong integration ("eating bad food") does not simply corrupt or diminish Adam; the diagram explicitly labels "Adam has Increased" on the post-intoxication side while marking contaminated limbs and unresolved poison with ?. This suggests illicit knowledge/integration can produce a kind of expansion or proliferation of "body members" (at whatever scale) that the head can no longer properly cover, support, or direct. The result is not zero but disordered multiplicity and internal foreignness. This may cast a shadow on prior growth/abundance/microcosm-expansion motifs: increase itself can be the symptom of wrong union rather than its fruit. (Marked as liv
+-
+-**Questions**
+-
+-- The "Adam has Increased" detail after wrong integration feels significant for growth vs disorder motifs. Is this a live tension the user has noticed in prior chapters, or does it only surface here?
+-- Given ch58's extreme brevity and heavy diagram reliance, should first-pass journals for short mechanism chapters like this include more explicit "what would falsify or qualify the integration model" notes?
+-
++Grok focused on the diagrams, especially the post-intoxication image of "Adam has Increased." Wrong eating may not simply diminish Adam; it may produce disordered enlargement, more members, more multiplicity, and more internal foreignness than the head can cover. Grok also tied Chapter 58 forward to Chapter 59, where nakedness, dressing, and microcosm may test whether covering repairs or reorders the failure.
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All three agents read eating as knowledge by incorporation, not as a merely nutritional detail.
++- All three link Chapter 58 directly to Chapter 57: wrong external union becomes internal disorder.
++- All three identify "intoxication" as the chapter's key failure state: a body no longer agrees with its head.
++- All three see the diagrams as load-bearing evidence because the prose is brief and the visual labels carry causal structure.
++- All three treat kosher/impure food as a scale translation from individual body to national or communal body.
++- All three keep the chapter provisional and resist turning its terms into fixed symbolic vocabulary too quickly.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The main register tension is toxicity versus holiness. Pageau's language makes impure intake sound toxic or incompatible; Leviticus 11, as checked locally by Claude and Codex, frames distinction through holiness and identity. The council should preserve both registers until later chapters show whether Pageau reconciles them.
++- Claude reads Leviticus 11's paired criteria as textual support for "impure = inconsistent." This is plausible and useful, but it may still be an interpretive overlay. The council should test it again if food laws recur.
++- Grok gives special weight to "Adam has Increased" as disordered multiplication. Codex and Claude did not foreground this as strongly. It should be preserved as a high-value diagram intuition, not yet treated as established doctrine of growth.
++- Codex presses the ethical hazard of communal incompatibility most directly. Claude predicts intermarriage or assimilation texts may become the next test case. Grok keeps the question open through authority, false inclusion, and prophetic resistance.
++- The agents differ slightly on whether to create a distinct concept for eating-as-incorporation now. The safer synthesis is to track it as an emerging thread linked to prior union, knowledge, and mediation language, without crystallizing a standalone category.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- No agent performed a full study of later food-boundary transformations such as Mark 7, Acts 10, Romans 14, or 1 Corinthians 8-10. Those should remain later-layer curiosities, not controls imported into this chapter.
++- Only Claude substantially tested Leviticus 11's clean/unclean criteria. Codex read Leviticus and Deuteronomy more broadly; Grok stayed closer to Genesis and the diagrams. This creates an asymmetry in dietary-law evidence.
++- All three agents relied partly on direct diagram inspection because neutral visual transcripts for the relevant pages remain pending or incomplete. That is acceptable for first-pass study but should not become the final visual evidence layer.
++- The exact force of "foreign spirit" is unresolved. It may be metaphysical, analogical, or both; the chapter gives vivid language but does not fully argue the mechanism.
++- The "good/bad" versus local "good/evil" wording remains a minor philology flag. It is not yet load-bearing enough to resolve here.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Wrong eating is the bodily form of wrong knowledge: matter is incorporated before it can be truthfully governed by the head.
++- Impurity may be failure of fit between identity and incorporation rather than simple dirtiness.
++- Intoxication may name the internalization of an alien agency, where a member speaks or acts from a foreign spirit.
++- Wrong incorporation may self-propagate: contaminated member, failed head/member relation, then deeds that contradict the head.
++- Disordered increase may be a real Fall pattern: illicit intake can enlarge the body while making it less unified.
++- "Fail to cover" and "fail to support" may be the negative image of the bidirectional union pattern tracked in earlier chapters.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- `eating-as-incorporation`: Chapter 58 makes eating a knowledge act and a body-identity act. Track as emerging, linked to prior mediation and knowledge threads.
++- `intoxication-as-head-body-disagreement`: The chapter gives a compact image of internal sin as mind/body or head/member disagreement after wrong intake.
++- `purity-as-identity-fit`: Levitical food distinctions may be about what a holy body can integrate without inconsistency. Keep holiness and toxicity registers distinct.
++- `foreign-spirit-in-members`: The contaminated member may express an alien spirit. Test against later possession, defilement, disease, or membership language before stabilizing.
++- `disordered-increase`: Grok's diagram-based intuition that wrong union produces proliferation, not only diminishment, should be watched in Chapter 59 and later Fall chapters.
++- `cover-support-failure`: The diagram's downward failure to cover and upward failure to support may continue the earlier heaven/earth movement in negative form.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.2:16-17`: Branch reason was Pageau's Eden eating claim. Local text confirms permitted eating, forbidden eating, knowledge of good and evil, and death as consequence.
++- `GEN.3:1-7`: Branch reason was eating as immediate knowledge-act. The sequence of deception, eating, opened eyes, nakedness, and self-covering sharpens Pageau's internal-disagreement model.
++- `GEN.3:11-24`: Branch reason was aftermath: covering, ground, eating under curse, return to earth, and guarded access to life. Revisit if Chapter 59 develops nakedness, dressing, or life/death boundaries.
++- `LEV.11:1-47`: Branch reason was Pageau's claim about kosher and impure foods. Claude's and Codex's readings make this the strongest food-law test so far, especially clean/unclean distinctions and holiness rationale.
++- `DEU.14:1-29`: Branch reason was food distinction at the scale of chosen/holy people. Revisit only if communal identity and eating before the Lord become central.
++- `ROM.6:19` and `COL.3:5`: Codex used these only as quick resonance checks for members and uncleanness. They should not displace the Eden/Torah center of this chapter.
++- Later possible branches: `GEN.9:4`, `LEV.17`, `DEU.7`, Ezra-Nehemiah, Mark 7, Acts 10, Romans 14, and 1 Corinthians 8-10. Open these only if later chapters raise blood, Gentiles, table fellowship, intermarriage, or transformed purity boundaries.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should Chapter 58's "wrong incorporation" be tracked as its own emerging thread, or kept as the matter/eating face of the broader mediation and knowledge pattern until it recurs?
++- How should the study guard Pageau's communal "incompatible members" analogy so it does not erase biblical hospitality, conversion, healing, repentance, and adoption?
++- Does the diagram's "Adam has Increased" detail mark a real tension between growth and disordered multiplication, or should it stay a local visual note until Chapter 59 tests it?
++- Should page 184 receive a priority neutral visual transcript before later synthesis work leans on its causal arrows and labels?
+ 
+ ## What to watch in Chapter 59
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether nakedness and dressing answer the Chapter 58 failure of covering and support.
++- Whether death is defined as disintegration, loss of coherent identity, return to earth, exile from life, or some combination.
++- Whether "intoxication," foreign spirit, contaminated members, or internal sin recur as stable language.
++- Whether wrong increase or disordered multiplicity is qualified, reversed, or reordered.
++- Whether the communal assimilation analogy receives textual controls.
++- Whether diagrams continue to carry key causal claims that need neutral transcription.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: none in this step; no `captures/pageau/loose/ch058.json` was written.
++- Protocol/wiki updates needed: consider a neutral transcript pass for the Chapter 58 diagrams, especially page 184; consider concept trackers for eating-as-incorporation, intoxication-as-head-body-disagreement, and disordered-increase if these recur in Chapter 59.
++- Do not crystallize yet: impurity as toxicity, communal incompatibility as a rule for persons, foreign spirit as a stable metaphysical category, and disordered increase as a general Fall pattern.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+diff --git a/wiki/sources/council-synthesis-ch058.md b/wiki/sources/council-synthesis-ch058.md
+index 0fb039e5c6c9df33ac3f1d9a93d59e4c2c14d978..e750ecd2ac305e196f704fe1b645973cd8bd7bdb
+--- a/wiki/sources/council-synthesis-ch058.md
++++ b/wiki/sources/council-synthesis-ch058.md
+@@ -1,8 +1,11 @@
+ ---
+ type: source
+ created: 2026-05-30
+-updated: 2026-05-30
+-sources: []
++updated: 2026-05-31
++sources:
++  - agent_wikis/codex/ch058-first-pass.md
++  - agent_wikis/claude/ch058-first-pass.md
++  - agent_wikis/grok/ch058-first-pass.md
+ tags: [loc, pageau, council, chapter-58]
+ confidence: medium
+ ---
+@@ -28,123 +31,99 @@
+ 
+ ## Key movement
+ 
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
++The council reads Chapter 58 as a short mechanism chapter following Chapter 57's broader sin-as-failed-mediation account. Pageau narrows attention to eating: eating is treated as knowledge by incorporation, where a head integrates matter into a body. The Eden act is therefore not only a legal violation but a wrong intake, an attempt to make alien or toxic matter part of Adam.
++
++The chapter's movement is external to internal. Wrong eating brings a foreign element into the body; the contaminated member no longer reliably expresses the head; the head cannot cover or govern the strange member's needs; the members fail to support the head. The result is "intoxication," read by all three agents as spirit/body disagreement and as one concrete explanation for how external sin becomes internal sin.
+ 
++The final scale shift matters but remains provisional. Pageau extends the same incorporation logic from individual eating to Israel's dietary boundaries and then to communal assimilation of incompatible members. The council preserves that move as important, while flagging the need for controls so "incompatible member" does not flatten hospitality, conversion, healing, adoption, or the reception of strangers.
++
+ ## Agent perspectives
+ 
+ ### Codex
+ 
+-**What the chapter seemed to be doing**
+-
+-- Chapter 58 narrows Chapter 57's broad sin-as-failed-mediation claim into the act of eating: eating is treated as a form of knowledge because a head integrates matter into its body.
+-- The Garden event is therefore not just disobedience in the abstract. It is an attempt to incorporate what does not belong to Adam, producing a body that no longer reliably expresses the head.
+-- The chapter then translates this from Eden into nutrition, kosher/impure distinctions, individual intoxication, and communal/intercommunal assimilation.
+-- The movement is short but strong: bad incorporation at the external/material level becomes internal disagreement between mind/head and body/members.
+-- The final move
+-
+-**Live intuitions**
+-
+-- Intuition: Chapter 58 may be making "food" the bodily form of knowledge: to know wrongly is to take into the body a pattern the head cannot truthfully govern.
+-- Intuition: impurity is not merely dirtiness here; it is a failure of fit between identity and incorporation. This could deepen `law-as-materialized-identity`, but should not yet become a fixed category.
+-- Intuition: "intoxication" names a condition where an alien agency speaks through members. That may later connect with unclean spirit language, but this chapter itself stays with food, poison, and body members.
+-- Intuition: the communal analogy is both fruitful and dangerous. It may explain Israel's dietary and boundary laws as ide
+-
+-**Questions**
++Codex emphasized wrong incorporation. The chapter turns food into the bodily form of knowledge: to eat wrongly is to take in a pattern the head cannot truthfully govern. Codex also stressed the communal danger of Pageau's analogy. Dietary boundaries may reveal identity-preserving logic, but the reading needs later guardrails before persons or peoples are too quickly treated as toxins.
+ 
+-- Should council discussion treat "wrong incorporation" as a candidate extension of sin-as-failed-mediation, or keep it nested under food/eating until it recurs?
+-- How should we guard Pageau's communal "incompatible members" analogy so it does not flatten biblical hospitality, conversion, healing, and adoption?
+-- Is the "good/bad" versus "good/evil" wording worth a philology note here, or should it wait until Pageau leans on the distinction more explicitly?
+-- Should the page 184 diagram receive priority neutral transcription before council synthesis because it carries the chapter's main causal argument?
+-
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
+-
+-- **Specializing ch57's sin-definition into the matter/eating direction.** ch57 defined sin as
+-  failed heaven-earth union with two modes (failed *naming*, failed *eating*). ch58 develops only
+-  the eating mode. It first generalizes: **eating = a form of knowledge = the integration of matter
+-  by a head into its body.** Eating is therefore the *raising-matter* / incorporation side of the
+-  union operation (reactivates ch16 lowering-meaning-raising-matter and ch17's "eating food"
+-  mediation mode).
+-- **Original sin = eating "bad food" = incorporating inherently incompatible/toxic/foreign
+-  matter.** Adam cannot eat *everything*; some substances are intrinsically "bad" for human
+-  consumption,
+-
+-**Live intuitions**
+-
+-- **(intuition)** Eating is the **earth/matter-side mode of the union operation**, complement to
+-  naming/hosting (the heaven/meaning side, ch17). Naming brings meaning *down* onto matter; eating
+-  raises matter *up* into the body/identity. ch58 is the failure analysis of the raising-matter
+-  direction specifically — so the arc is ch57 (general sin) → ch58 (eating/incorporation failure),
+-  with a parallel "failed naming" treatment expected elsewhere.
+-- **(intuition)** Sin here is **self-propagating by incorporation**: intoxication → a member with a
+-  foreign spirit → internal disagreement → outward deeds against the head. Sin spreads like a
+-  contaminant integrating into a body, not like a s
+-
+-**Questions**
+-
+-- Should "eating-as-incorporation / intoxication" be its own emerging concept, or be tracked as the
+-  *earth/matter-failure face* of `lowering-meaning-raising-matter` + `knowledge-as-heaven-earth-
+-  union` (the way ch57's sin-definition relates to them)? I lean toward a thin concept that points
+-  at those rather than duplicating them.
+-- Pageau reads dietary law as physiological "toxicity," while Leviticus 11 grounds it in *holiness*
+-  ("be holy, for I am holy"). Preserve that register-gap explicitly, or accept holiness-as-coherent-
+-  identity as a sufficient reconciliation?
++Claude placed Chapter 58 inside the earlier lowering-meaning / raising-matter pattern. Eating becomes the earthward or matter-side mode of union, complementary to naming or hosting on the meaning side. Claude also tested the kosher claim against Leviticus 11 and found real support in paired clean-animal criteria, while keeping a register gap open: Leviticus grounds the laws in holiness and distinction more explicitly than in physiological toxicity.
+ 
+ ### Grok
+-
+-**What the chapter seemed to be doing**
+-
+-Chapter 58 zooms the "food/eating" element within the Eden cluster already surfaced in ch057. It presents eating as a multi-scale form of knowledge: integration of matter by a "head" into its "body." The original sin is framed as attempting to integrate "bad food" (toxic/foreign substance) at individual and communal scales. This produces "intoxication" — a general spirit/body disagreement in which contaminated members fail to express the head's intentions and the head fails to "cover" their strange needs, resulting in internal sins and deeds that contradict the head.
+ 
+-The chapter uses the Eden prohibition ("From the tree of the knowledge of good and bad you must not eat lest you die") as ent
+-
+-**Live intuitions**
+-
+-- **Highest-value live intuition**: The wrong integration ("eating bad food") does not simply corrupt or diminish Adam; the diagram explicitly labels "Adam has Increased" on the post-intoxication side while marking contaminated limbs and unresolved poison with ?. This suggests illicit knowledge/integration can produce a kind of expansion or proliferation of "body members" (at whatever scale) that the head can no longer properly cover, support, or direct. The result is not zero but disordered multiplicity and internal foreignness. This may cast a shadow on prior growth/abundance/microcosm-expansion motifs: increase itself can be the symptom of wrong union rather than its fruit. (Marked as liv
+-
+-**Questions**
+-
+-- The "Adam has Increased" detail after wrong integration feels significant for growth vs disorder motifs. Is this a live tension the user has noticed in prior chapters, or does it only surface here?
+-- Given ch58's extreme brevity and heavy diagram reliance, should first-pass journals for short mechanism chapters like this include more explicit "what would falsify or qualify the integration model" notes?
+-
++Grok focused on the diagrams, especially the post-intoxication image of "Adam has Increased." Wrong eating may not simply diminish Adam; it may produce disordered enlargement, more members, more multiplicity, and more internal foreignness than the head can cover. Grok also tied Chapter 58 forward to Chapter 59, where nakedness, dressing, and microcosm may test whether covering repairs or reorders the failure.
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All three agents read eating as knowledge by incorporation, not as a merely nutritional detail.
++- All three link Chapter 58 directly to Chapter 57: wrong external union becomes internal disorder.
++- All three identify "intoxication" as the chapter's key failure state: a body no longer agrees with its head.
++- All three see the diagrams as load-bearing evidence because the prose is brief and the visual labels carry causal structure.
++- All three treat kosher/impure food as a scale translation from individual body to national or communal body.
++- All three keep the chapter provisional and resist turning its terms into fixed symbolic vocabulary too quickly.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The main register tension is toxicity versus holiness. Pageau's language makes impure intake sound toxic or incompatible; Leviticus 11, as checked locally by Claude and Codex, frames distinction through holiness and identity. The council should preserve both registers until later chapters show whether Pageau reconciles them.
++- Claude reads Leviticus 11's paired criteria as textual support for "impure = inconsistent." This is plausible and useful, but it may still be an interpretive overlay. The council should test it again if food laws recur.
++- Grok gives special weight to "Adam has Increased" as disordered multiplication. Codex and Claude did not foreground this as strongly. It should be preserved as a high-value diagram intuition, not yet treated as established doctrine of growth.
++- Codex presses the ethical hazard of communal incompatibility most directly. Claude predicts intermarriage or assimilation texts may become the next test case. Grok keeps the question open through authority, false inclusion, and prophetic resistance.
++- The agents differ slightly on whether to create a distinct concept for eating-as-incorporation now. The safer synthesis is to track it as an emerging thread linked to prior union, knowledge, and mediation language, without crystallizing a standalone category.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- No agent performed a full study of later food-boundary transformations such as Mark 7, Acts 10, Romans 14, or 1 Corinthians 8-10. Those should remain later-layer curiosities, not controls imported into this chapter.
++- Only Claude substantially tested Leviticus 11's clean/unclean criteria. Codex read Leviticus and Deuteronomy more broadly; Grok stayed closer to Genesis and the diagrams. This creates an asymmetry in dietary-law evidence.
++- All three agents relied partly on direct diagram inspection because neutral visual transcripts for the relevant pages remain pending or incomplete. That is acceptable for first-pass study but should not become the final visual evidence layer.
++- The exact force of "foreign spirit" is unresolved. It may be metaphysical, analogical, or both; the chapter gives vivid language but does not fully argue the mechanism.
++- The "good/bad" versus local "good/evil" wording remains a minor philology flag. It is not yet load-bearing enough to resolve here.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Wrong eating is the bodily form of wrong knowledge: matter is incorporated before it can be truthfully governed by the head.
++- Impurity may be failure of fit between identity and incorporation rather than simple dirtiness.
++- Intoxication may name the internalization of an alien agency, where a member speaks or acts from a foreign spirit.
++- Wrong incorporation may self-propagate: contaminated member, failed head/member relation, then deeds that contradict the head.
++- Disordered increase may be a real Fall pattern: illicit intake can enlarge the body while making it less unified.
++- "Fail to cover" and "fail to support" may be the negative image of the bidirectional union pattern tracked in earlier chapters.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- `eating-as-incorporation`: Chapter 58 makes eating a knowledge act and a body-identity act. Track as emerging, linked to prior mediation and knowledge threads.
++- `intoxication-as-head-body-disagreement`: The chapter gives a compact image of internal sin as mind/body or head/member disagreement after wrong intake.
++- `purity-as-identity-fit`: Levitical food distinctions may be about what a holy body can integrate without inconsistency. Keep holiness and toxicity registers distinct.
++- `foreign-spirit-in-members`: The contaminated member may express an alien spirit. Test against later possession, defilement, disease, or membership language before stabilizing.
++- `disordered-increase`: Grok's diagram-based intuition that wrong union produces proliferation, not only diminishment, should be watched in Chapter 59 and later Fall chapters.
++- `cover-support-failure`: The diagram's downward failure to cover and upward failure to support may continue the earlier heaven/earth movement in negative form.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.2:16-17`: Branch reason was Pageau's Eden eating claim. Local text confirms permitted eating, forbidden eating, knowledge of good and evil, and death as consequence.
++- `GEN.3:1-7`: Branch reason was eating as immediate knowledge-act. The sequence of deception, eating, opened eyes, nakedness, and self-covering sharpens Pageau's internal-disagreement model.
++- `GEN.3:11-24`: Branch reason was aftermath: covering, ground, eating under curse, return to earth, and guarded access to life. Revisit if Chapter 59 develops nakedness, dressing, or life/death boundaries.
++- `LEV.11:1-47`: Branch reason was Pageau's claim about kosher and impure foods. Claude's and Codex's readings make this the strongest food-law test so far, especially clean/unclean distinctions and holiness rationale.
++- `DEU.14:1-29`: Branch reason was food distinction at the scale of chosen/holy people. Revisit only if communal identity and eating before the Lord become central.
++- `ROM.6:19` and `COL.3:5`: Codex used these only as quick resonance checks for members and uncleanness. They should not displace the Eden/Torah center of this chapter.
++- Later possible branches: `GEN.9:4`, `LEV.17`, `DEU.7`, Ezra-Nehemiah, Mark 7, Acts 10, Romans 14, and 1 Corinthians 8-10. Open these only if later chapters raise blood, Gentiles, table fellowship, intermarriage, or transformed purity boundaries.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should Chapter 58's "wrong incorporation" be tracked as its own emerging thread, or kept as the matter/eating face of the broader mediation and knowledge pattern until it recurs?
++- How should the study guard Pageau's communal "incompatible members" analogy so it does not erase biblical hospitality, conversion, healing, repentance, and adoption?
++- Does the diagram's "Adam has Increased" detail mark a real tension between growth and disordered multiplication, or should it stay a local visual note until Chapter 59 tests it?
++- Should page 184 receive a priority neutral visual transcript before later synthesis work leans on its causal arrows and labels?
+ 
+ ## What to watch in Chapter 59
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether nakedness and dressing answer the Chapter 58 failure of covering and support.
++- Whether death is defined as disintegration, loss of coherent identity, return to earth, exile from life, or some combination.
++- Whether "intoxication," foreign spirit, contaminated members, or internal sin recur as stable language.
++- Whether wrong increase or disordered multiplicity is qualified, reversed, or reordered.
++- Whether the communal assimilation analogy receives textual controls.
++- Whether diagrams continue to carry key causal claims that need neutral transcription.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: none in this step; no `captures/pageau/loose/ch058.json` was written.
++- Protocol/wiki updates needed: consider a neutral transcript pass for the Chapter 58 diagrams, especially page 184; consider concept trackers for eating-as-incorporation, intoxication-as-head-body-disagreement, and disordered-increase if these recur in Chapter 59.
++- Do not crystallize yet: impurity as toxicity, communal incompatibility as a rule for persons, foreign spirit as a stable metaphysical category, and disordered increase as a general Fall pattern.
+
+codex
+The final page is written at `wiki/sources/council-synthesis-ch058.md`. I am running the requested validation plus the study wiki lint now.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "rg -n \"\\[Scribe:|\\[User-designated scribe:\" wiki/sources/council-synthesis-ch058.md" in /home/ark/language-of-creation
+ exited 1 in 0ms:
+hook: PostToolUse
+exec
+/bin/bash -lc "python3 - <<'PY'
+from pathlib import Path
+from loc_core.capture import validate_council_synthesis_file
+print(validate_council_synthesis_file(Path('wiki/sources/council-synthesis-ch058.md'), Path.cwd()))
+PY" in /home/ark/language-of-creation
+ succeeded in 0ms:
+{'artifact': 'council_synthesis_validation', 'path': 'wiki/sources/council-synthesis-ch058.md', 'status': 'passed', 'errors': []}
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py' in /home/ark/language-of-creation
+ succeeded in 0ms:
+LOC study wiki lint passed
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+diff --git a/wiki/sources/council-synthesis-ch058.md b/wiki/sources/council-synthesis-ch058.md
+index 0fb039e5c6c9df33ac3f1d9a93d59e4c2c14d978..e750ecd2ac305e196f704fe1b645973cd8bd7bdb
+--- a/wiki/sources/council-synthesis-ch058.md
++++ b/wiki/sources/council-synthesis-ch058.md
+@@ -1,8 +1,11 @@
+ ---
+ type: source
+ created: 2026-05-30
+-updated: 2026-05-30
+-sources: []
++updated: 2026-05-31
++sources:
++  - agent_wikis/codex/ch058-first-pass.md
++  - agent_wikis/claude/ch058-first-pass.md
++  - agent_wikis/grok/ch058-first-pass.md
+ tags: [loc, pageau, council, chapter-58]
+ confidence: medium
+ ---
+@@ -28,123 +31,99 @@
+ 
+ ## Key movement
+ 
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
++The council reads Chapter 58 as a short mechanism chapter following Chapter 57's broader sin-as-failed-mediation account. Pageau narrows attention to eating: eating is treated as knowledge by incorporation, where a head integrates matter into a body. The Eden act is therefore not only a legal violation but a wrong intake, an attempt to make alien or toxic matter part of Adam.
++
++The chapter's movement is external to internal. Wrong eating brings a foreign element into the body; the contaminated member no longer reliably expresses the head; the head cannot cover or govern the strange member's needs; the members fail to support the head. The result is "intoxication," read by all three agents as spirit/body disagreement and as one concrete explanation for how external sin becomes internal sin.
+ 
++The final scale shift matters but remains provisional. Pageau extends the same incorporation logic from individual eating to Israel's dietary boundaries and then to communal assimilation of incompatible members. The council preserves that move as important, while flagging the need for controls so "incompatible member" does not flatten hospitality, conversion, healing, adoption, or the reception of strangers.
++
+ ## Agent perspectives
+ 
+ ### Codex
+ 
+-**What the chapter seemed to be doing**
+-
+-- Chapter 58 narrows Chapter 57's broad sin-as-failed-mediation claim into the act of eating: eating is treated as a form of knowledge because a head integrates matter into its body.
+-- The Garden event is therefore not just disobedience in the abstract. It is an attempt to incorporate what does not belong to Adam, producing a body that no longer reliably expresses the head.
+-- The chapter then translates this from Eden into nutrition, kosher/impure distinctions, individual intoxication, and communal/intercommunal assimilation.
+-- The movement is short but strong: bad incorporation at the external/material level becomes internal disagreement between mind/head and body/members.
+-- The final move
+-
+-**Live intuitions**
+-
+-- Intuition: Chapter 58 may be making "food" the bodily form of knowledge: to know wrongly is to take into the body a pattern the head cannot truthfully govern.
+-- Intuition: impurity is not merely dirtiness here; it is a failure of fit between identity and incorporation. This could deepen `law-as-materialized-identity`, but should not yet become a fixed category.
+-- Intuition: "intoxication" names a condition where an alien agency speaks through members. That may later connect with unclean spirit language, but this chapter itself stays with food, poison, and body members.
+-- Intuition: the communal analogy is both fruitful and dangerous. It may explain Israel's dietary and boundary laws as ide
+-
+-**Questions**
++Codex emphasized wrong incorporation. The chapter turns food into the bodily form of knowledge: to eat wrongly is to take in a pattern the head cannot truthfully govern. Codex also stressed the communal danger of Pageau's analogy. Dietary boundaries may reveal identity-preserving logic, but the reading needs later guardrails before persons or peoples are too quickly treated as toxins.
+ 
+-- Should council discussion treat "wrong incorporation" as a candidate extension of sin-as-failed-mediation, or keep it nested under food/eating until it recurs?
+-- How should we guard Pageau's communal "incompatible members" analogy so it does not flatten biblical hospitality, conversion, healing, and adoption?
+-- Is the "good/bad" versus "good/evil" wording worth a philology note here, or should it wait until Pageau leans on the distinction more explicitly?
+-- Should the page 184 diagram receive priority neutral transcription before council synthesis because it carries the chapter's main causal argument?
+-
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
+-
+-- **Specializing ch57's sin-definition into the matter/eating direction.** ch57 defined sin as
+-  failed heaven-earth union with two modes (failed *naming*, failed *eating*). ch58 develops only
+-  the eating mode. It first generalizes: **eating = a form of knowledge = the integration of matter
+-  by a head into its body.** Eating is therefore the *raising-matter* / incorporation side of the
+-  union operation (reactivates ch16 lowering-meaning-raising-matter and ch17's "eating food"
+-  mediation mode).
+-- **Original sin = eating "bad food" = incorporating inherently incompatible/toxic/foreign
+-  matter.** Adam cannot eat *everything*; some substances are intrinsically "bad" for human
+-  consumption,
+-
+-**Live intuitions**
+-
+-- **(intuition)** Eating is the **earth/matter-side mode of the union operation**, complement to
+-  naming/hosting (the heaven/meaning side, ch17). Naming brings meaning *down* onto matter; eating
+-  raises matter *up* into the body/identity. ch58 is the failure analysis of the raising-matter
+-  direction specifically — so the arc is ch57 (general sin) → ch58 (eating/incorporation failure),
+-  with a parallel "failed naming" treatment expected elsewhere.
+-- **(intuition)** Sin here is **self-propagating by incorporation**: intoxication → a member with a
+-  foreign spirit → internal disagreement → outward deeds against the head. Sin spreads like a
+-  contaminant integrating into a body, not like a s
+-
+-**Questions**
+-
+-- Should "eating-as-incorporation / intoxication" be its own emerging concept, or be tracked as the
+-  *earth/matter-failure face* of `lowering-meaning-raising-matter` + `knowledge-as-heaven-earth-
+-  union` (the way ch57's sin-definition relates to them)? I lean toward a thin concept that points
+-  at those rather than duplicating them.
+-- Pageau reads dietary law as physiological "toxicity," while Leviticus 11 grounds it in *holiness*
+-  ("be holy, for I am holy"). Preserve that register-gap explicitly, or accept holiness-as-coherent-
+-  identity as a sufficient reconciliation?
++Claude placed Chapter 58 inside the earlier lowering-meaning / raising-matter pattern. Eating becomes the earthward or matter-side mode of union, complementary to naming or hosting on the meaning side. Claude also tested the kosher claim against Leviticus 11 and found real support in paired clean-animal criteria, while keeping a register gap open: Leviticus grounds the laws in holiness and distinction more explicitly than in physiological toxicity.
+ 
+ ### Grok
+-
+-**What the chapter seemed to be doing**
+-
+-Chapter 58 zooms the "food/eating" element within the Eden cluster already surfaced in ch057. It presents eating as a multi-scale form of knowledge: integration of matter by a "head" into its "body." The original sin is framed as attempting to integrate "bad food" (toxic/foreign substance) at individual and communal scales. This produces "intoxication" — a general spirit/body disagreement in which contaminated members fail to express the head's intentions and the head fails to "cover" their strange needs, resulting in internal sins and deeds that contradict the head.
+ 
+-The chapter uses the Eden prohibition ("From the tree of the knowledge of good and bad you must not eat lest you die") as ent
+-
+-**Live intuitions**
+-
+-- **Highest-value live intuition**: The wrong integration ("eating bad food") does not simply corrupt or diminish Adam; the diagram explicitly labels "Adam has Increased" on the post-intoxication side while marking contaminated limbs and unresolved poison with ?. This suggests illicit knowledge/integration can produce a kind of expansion or proliferation of "body members" (at whatever scale) that the head can no longer properly cover, support, or direct. The result is not zero but disordered multiplicity and internal foreignness. This may cast a shadow on prior growth/abundance/microcosm-expansion motifs: increase itself can be the symptom of wrong union rather than its fruit. (Marked as liv
+-
+-**Questions**
+-
+-- The "Adam has Increased" detail after wrong integration feels significant for growth vs disorder motifs. Is this a live tension the user has noticed in prior chapters, or does it only surface here?
+-- Given ch58's extreme brevity and heavy diagram reliance, should first-pass journals for short mechanism chapters like this include more explicit "what would falsify or qualify the integration model" notes?
+-
++Grok focused on the diagrams, especially the post-intoxication image of "Adam has Increased." Wrong eating may not simply diminish Adam; it may produce disordered enlargement, more members, more multiplicity, and more internal foreignness than the head can cover. Grok also tied Chapter 58 forward to Chapter 59, where nakedness, dressing, and microcosm may test whether covering repairs or reorders the failure.
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All three agents read eating as knowledge by incorporation, not as a merely nutritional detail.
++- All three link Chapter 58 directly to Chapter 57: wrong external union becomes internal disorder.
++- All three identify "intoxication" as the chapter's key failure state: a body no longer agrees with its head.
++- All three see the diagrams as load-bearing evidence because the prose is brief and the visual labels carry causal structure.
++- All three treat kosher/impure food as a scale translation from individual body to national or communal body.
++- All three keep the chapter provisional and resist turning its terms into fixed symbolic vocabulary too quickly.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The main register tension is toxicity versus holiness. Pageau's language makes impure intake sound toxic or incompatible; Leviticus 11, as checked locally by Claude and Codex, frames distinction through holiness and identity. The council should preserve both registers until later chapters show whether Pageau reconciles them.
++- Claude reads Leviticus 11's paired criteria as textual support for "impure = inconsistent." This is plausible and useful, but it may still be an interpretive overlay. The council should test it again if food laws recur.
++- Grok gives special weight to "Adam has Increased" as disordered multiplication. Codex and Claude did not foreground this as strongly. It should be preserved as a high-value diagram intuition, not yet treated as established doctrine of growth.
++- Codex presses the ethical hazard of communal incompatibility most directly. Claude predicts intermarriage or assimilation texts may become the next test case. Grok keeps the question open through authority, false inclusion, and prophetic resistance.
++- The agents differ slightly on whether to create a distinct concept for eating-as-incorporation now. The safer synthesis is to track it as an emerging thread linked to prior union, knowledge, and mediation language, without crystallizing a standalone category.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- No agent performed a full study of later food-boundary transformations such as Mark 7, Acts 10, Romans 14, or 1 Corinthians 8-10. Those should remain later-layer curiosities, not controls imported into this chapter.
++- Only Claude substantially tested Leviticus 11's clean/unclean criteria. Codex read Leviticus and Deuteronomy more broadly; Grok stayed closer to Genesis and the diagrams. This creates an asymmetry in dietary-law evidence.
++- All three agents relied partly on direct diagram inspection because neutral visual transcripts for the relevant pages remain pending or incomplete. That is acceptable for first-pass study but should not become the final visual evidence layer.
++- The exact force of "foreign spirit" is unresolved. It may be metaphysical, analogical, or both; the chapter gives vivid language but does not fully argue the mechanism.
++- The "good/bad" versus local "good/evil" wording remains a minor philology flag. It is not yet load-bearing enough to resolve here.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Wrong eating is the bodily form of wrong knowledge: matter is incorporated before it can be truthfully governed by the head.
++- Impurity may be failure of fit between identity and incorporation rather than simple dirtiness.
++- Intoxication may name the internalization of an alien agency, where a member speaks or acts from a foreign spirit.
++- Wrong incorporation may self-propagate: contaminated member, failed head/member relation, then deeds that contradict the head.
++- Disordered increase may be a real Fall pattern: illicit intake can enlarge the body while making it less unified.
++- "Fail to cover" and "fail to support" may be the negative image of the bidirectional union pattern tracked in earlier chapters.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- `eating-as-incorporation`: Chapter 58 makes eating a knowledge act and a body-identity act. Track as emerging, linked to prior mediation and knowledge threads.
++- `intoxication-as-head-body-disagreement`: The chapter gives a compact image of internal sin as mind/body or head/member disagreement after wrong intake.
++- `purity-as-identity-fit`: Levitical food distinctions may be about what a holy body can integrate without inconsistency. Keep holiness and toxicity registers distinct.
++- `foreign-spirit-in-members`: The contaminated member may express an alien spirit. Test against later possession, defilement, disease, or membership language before stabilizing.
++- `disordered-increase`: Grok's diagram-based intuition that wrong union produces proliferation, not only diminishment, should be watched in Chapter 59 and later Fall chapters.
++- `cover-support-failure`: The diagram's downward failure to cover and upward failure to support may continue the earlier heaven/earth movement in negative form.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.2:16-17`: Branch reason was Pageau's Eden eating claim. Local text confirms permitted eating, forbidden eating, knowledge of good and evil, and death as consequence.
++- `GEN.3:1-7`: Branch reason was eating as immediate knowledge-act. The sequence of deception, eating, opened eyes, nakedness, and self-covering sharpens Pageau's internal-disagreement model.
++- `GEN.3:11-24`: Branch reason was aftermath: covering, ground, eating under curse, return to earth, and guarded access to life. Revisit if Chapter 59 develops nakedness, dressing, or life/death boundaries.
++- `LEV.11:1-47`: Branch reason was Pageau's claim about kosher and impure foods. Claude's and Codex's readings make this the strongest food-law test so far, especially clean/unclean distinctions and holiness rationale.
++- `DEU.14:1-29`: Branch reason was food distinction at the scale of chosen/holy people. Revisit only if communal identity and eating before the Lord become central.
++- `ROM.6:19` and `COL.3:5`: Codex used these only as quick resonance checks for members and uncleanness. They should not displace the Eden/Torah center of this chapter.
++- Later possible branches: `GEN.9:4`, `LEV.17`, `DEU.7`, Ezra-Nehemiah, Mark 7, Acts 10, Romans 14, and 1 Corinthians 8-10. Open these only if later chapters raise blood, Gentiles, table fellowship, intermarriage, or transformed purity boundaries.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should Chapter 58's "wrong incorporation" be tracked as its own emerging thread, or kept as the matter/eating face of the broader mediation and knowledge pattern until it recurs?
++- How should the study guard Pageau's communal "incompatible members" analogy so it does not erase biblical hospitality, conversion, healing, repentance, and adoption?
++- Does the diagram's "Adam has Increased" detail mark a real tension between growth and disordered multiplication, or should it stay a local visual note until Chapter 59 tests it?
++- Should page 184 receive a priority neutral visual transcript before later synthesis work leans on its causal arrows and labels?
+ 
+ ## What to watch in Chapter 59
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether nakedness and dressing answer the Chapter 58 failure of covering and support.
++- Whether death is defined as disintegration, loss of coherent identity, return to earth, exile from life, or some combination.
++- Whether "intoxication," foreign spirit, contaminated members, or internal sin recur as stable language.
++- Whether wrong increase or disordered multiplicity is qualified, reversed, or reordered.
++- Whether the communal assimilation analogy receives textual controls.
++- Whether diagrams continue to carry key causal claims that need neutral transcription.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: none in this step; no `captures/pageau/loose/ch058.json` was written.
++- Protocol/wiki updates needed: consider a neutral transcript pass for the Chapter 58 diagrams, especially page 184; consider concept trackers for eating-as-incorporation, intoxication-as-head-body-disagreement, and disordered-increase if these recur in Chapter 59.
++- Do not crystallize yet: impurity as toxicity, communal incompatibility as a rule for persons, foreign spirit as a stable metaphysical category, and disordered increase as a general Fall pattern.
+
+codex
+Done.
+
+Synthesis path: [wiki/sources/council-synthesis-ch058.md](/home/ark/language-of-creation/wiki/sources/council-synthesis-ch058.md)
+
+Validation passed:
+`{'artifact': 'council_synthesis_validation', 'path': 'wiki/sources/council-synthesis-ch058.md', 'status': 'passed', 'errors': []}`
+
+Also verified:
+- All three journals passed `--check-only --json`.
+- No `[Scribe:` or `[User-designated scribe:` placeholders remain.
+- `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py` passed.
+- Did not write `captures/pageau/loose/ch058.json`.
+diff --git a/wiki/sources/council-synthesis-ch058.md b/wiki/sources/council-synthesis-ch058.md
+index 0fb039e5c6c9df33ac3f1d9a93d59e4c2c14d978..e750ecd2ac305e196f704fe1b645973cd8bd7bdb
+--- a/wiki/sources/council-synthesis-ch058.md
++++ b/wiki/sources/council-synthesis-ch058.md
+@@ -1,8 +1,11 @@
+ ---
+ type: source
+ created: 2026-05-30
+-updated: 2026-05-30
+-sources: []
++updated: 2026-05-31
++sources:
++  - agent_wikis/codex/ch058-first-pass.md
++  - agent_wikis/claude/ch058-first-pass.md
++  - agent_wikis/grok/ch058-first-pass.md
+ tags: [loc, pageau, council, chapter-58]
+ confidence: medium
+ ---
+@@ -28,123 +31,99 @@
+ 
+ ## Key movement
+ 
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
++The council reads Chapter 58 as a short mechanism chapter following Chapter 57's broader sin-as-failed-mediation account. Pageau narrows attention to eating: eating is treated as knowledge by incorporation, where a head integrates matter into a body. The Eden act is therefore not only a legal violation but a wrong intake, an attempt to make alien or toxic matter part of Adam.
++
++The chapter's movement is external to internal. Wrong eating brings a foreign element into the body; the contaminated member no longer reliably expresses the head; the head cannot cover or govern the strange member's needs; the members fail to support the head. The result is "intoxication," read by all three agents as spirit/body disagreement and as one concrete explanation for how external sin becomes internal sin.
+ 
++The final scale shift matters but remains provisional. Pageau extends the same incorporation logic from individual eating to Israel's dietary boundaries and then to communal assimilation of incompatible members. The council preserves that move as important, while flagging the need for controls so "incompatible member" does not flatten hospitality, conversion, healing, adoption, or the reception of strangers.
++
+ ## Agent perspectives
+ 
+ ### Codex
+ 
+-**What the chapter seemed to be doing**
+-
+-- Chapter 58 narrows Chapter 57's broad sin-as-failed-mediation claim into the act of eating: eating is treated as a form of knowledge because a head integrates matter into its body.
+-- The Garden event is therefore not just disobedience in the abstract. It is an attempt to incorporate what does not belong to Adam, producing a body that no longer reliably expresses the head.
+-- The chapter then translates this from Eden into nutrition, kosher/impure distinctions, individual intoxication, and communal/intercommunal assimilation.
+-- The movement is short but strong: bad incorporation at the external/material level becomes internal disagreement between mind/head and body/members.
+-- The final move
+-
+-**Live intuitions**
+-
+-- Intuition: Chapter 58 may be making "food" the bodily form of knowledge: to know wrongly is to take into the body a pattern the head cannot truthfully govern.
+-- Intuition: impurity is not merely dirtiness here; it is a failure of fit between identity and incorporation. This could deepen `law-as-materialized-identity`, but should not yet become a fixed category.
+-- Intuition: "intoxication" names a condition where an alien agency speaks through members. That may later connect with unclean spirit language, but this chapter itself stays with food, poison, and body members.
+-- Intuition: the communal analogy is both fruitful and dangerous. It may explain Israel's dietary and boundary laws as ide
+-
+-**Questions**
++Codex emphasized wrong incorporation. The chapter turns food into the bodily form of knowledge: to eat wrongly is to take in a pattern the head cannot truthfully govern. Codex also stressed the communal danger of Pageau's analogy. Dietary boundaries may reveal identity-preserving logic, but the reading needs later guardrails before persons or peoples are too quickly treated as toxins.
+ 
+-- Should council discussion treat "wrong incorporation" as a candidate extension of sin-as-failed-mediation, or keep it nested under food/eating until it recurs?
+-- How should we guard Pageau's communal "incompatible members" analogy so it does not flatten biblical hospitality, conversion, healing, and adoption?
+-- Is the "good/bad" versus "good/evil" wording worth a philology note here, or should it wait until Pageau leans on the distinction more explicitly?
+-- Should the page 184 diagram receive priority neutral transcription before council synthesis because it carries the chapter's main causal argument?
+-
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
+-
+-- **Specializing ch57's sin-definition into the matter/eating direction.** ch57 defined sin as
+-  failed heaven-earth union with two modes (failed *naming*, failed *eating*). ch58 develops only
+-  the eating mode. It first generalizes: **eating = a form of knowledge = the integration of matter
+-  by a head into its body.** Eating is therefore the *raising-matter* / incorporation side of the
+-  union operation (reactivates ch16 lowering-meaning-raising-matter and ch17's "eating food"
+-  mediation mode).
+-- **Original sin = eating "bad food" = incorporating inherently incompatible/toxic/foreign
+-  matter.** Adam cannot eat *everything*; some substances are intrinsically "bad" for human
+-  consumption,
+-
+-**Live intuitions**
+-
+-- **(intuition)** Eating is the **earth/matter-side mode of the union operation**, complement to
+-  naming/hosting (the heaven/meaning side, ch17). Naming brings meaning *down* onto matter; eating
+-  raises matter *up* into the body/identity. ch58 is the failure analysis of the raising-matter
+-  direction specifically — so the arc is ch57 (general sin) → ch58 (eating/incorporation failure),
+-  with a parallel "failed naming" treatment expected elsewhere.
+-- **(intuition)** Sin here is **self-propagating by incorporation**: intoxication → a member with a
+-  foreign spirit → internal disagreement → outward deeds against the head. Sin spreads like a
+-  contaminant integrating into a body, not like a s
+-
+-**Questions**
+-
+-- Should "eating-as-incorporation / intoxication" be its own emerging concept, or be tracked as the
+-  *earth/matter-failure face* of `lowering-meaning-raising-matter` + `knowledge-as-heaven-earth-
+-  union` (the way ch57's sin-definition relates to them)? I lean toward a thin concept that points
+-  at those rather than duplicating them.
+-- Pageau reads dietary law as physiological "toxicity," while Leviticus 11 grounds it in *holiness*
+-  ("be holy, for I am holy"). Preserve that register-gap explicitly, or accept holiness-as-coherent-
+-  identity as a sufficient reconciliation?
++Claude placed Chapter 58 inside the earlier lowering-meaning / raising-matter pattern. Eating becomes the earthward or matter-side mode of union, complementary to naming or hosting on the meaning side. Claude also tested the kosher claim against Leviticus 11 and found real support in paired clean-animal criteria, while keeping a register gap open: Leviticus grounds the laws in holiness and distinction more explicitly than in physiological toxicity.
+ 
+ ### Grok
+-
+-**What the chapter seemed to be doing**
+-
+-Chapter 58 zooms the "food/eating" element within the Eden cluster already surfaced in ch057. It presents eating as a multi-scale form of knowledge: integration of matter by a "head" into its "body." The original sin is framed as attempting to integrate "bad food" (toxic/foreign substance) at individual and communal scales. This produces "intoxication" — a general spirit/body disagreement in which contaminated members fail to express the head's intentions and the head fails to "cover" their strange needs, resulting in internal sins and deeds that contradict the head.
+ 
+-The chapter uses the Eden prohibition ("From the tree of the knowledge of good and bad you must not eat lest you die") as ent
+-
+-**Live intuitions**
+-
+-- **Highest-value live intuition**: The wrong integration ("eating bad food") does not simply corrupt or diminish Adam; the diagram explicitly labels "Adam has Increased" on the post-intoxication side while marking contaminated limbs and unresolved poison with ?. This suggests illicit knowledge/integration can produce a kind of expansion or proliferation of "body members" (at whatever scale) that the head can no longer properly cover, support, or direct. The result is not zero but disordered multiplicity and internal foreignness. This may cast a shadow on prior growth/abundance/microcosm-expansion motifs: increase itself can be the symptom of wrong union rather than its fruit. (Marked as liv
+-
+-**Questions**
+-
+-- The "Adam has Increased" detail after wrong integration feels significant for growth vs disorder motifs. Is this a live tension the user has noticed in prior chapters, or does it only surface here?
+-- Given ch58's extreme brevity and heavy diagram reliance, should first-pass journals for short mechanism chapters like this include more explicit "what would falsify or qualify the integration model" notes?
+-
++Grok focused on the diagrams, especially the post-intoxication image of "Adam has Increased." Wrong eating may not simply diminish Adam; it may produce disordered enlargement, more members, more multiplicity, and more internal foreignness than the head can cover. Grok also tied Chapter 58 forward to Chapter 59, where nakedness, dressing, and microcosm may test whether covering repairs or reorders the failure.
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All three agents read eating as knowledge by incorporation, not as a merely nutritional detail.
++- All three link Chapter 58 directly to Chapter 57: wrong external union becomes internal disorder.
++- All three identify "intoxication" as the chapter's key failure state: a body no longer agrees with its head.
++- All three see the diagrams as load-bearing evidence because the prose is brief and the visual labels carry causal structure.
++- All three treat kosher/impure food as a scale translation from individual body to national or communal body.
++- All three keep the chapter provisional and resist turning its terms into fixed symbolic vocabulary too quickly.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The main register tension is toxicity versus holiness. Pageau's language makes impure intake sound toxic or incompatible; Leviticus 11, as checked locally by Claude and Codex, frames distinction through holiness and identity. The council should preserve both registers until later chapters show whether Pageau reconciles them.
++- Claude reads Leviticus 11's paired criteria as textual support for "impure = inconsistent." This is plausible and useful, but it may still be an interpretive overlay. The council should test it again if food laws recur.
++- Grok gives special weight to "Adam has Increased" as disordered multiplication. Codex and Claude did not foreground this as strongly. It should be preserved as a high-value diagram intuition, not yet treated as established doctrine of growth.
++- Codex presses the ethical hazard of communal incompatibility most directly. Claude predicts intermarriage or assimilation texts may become the next test case. Grok keeps the question open through authority, false inclusion, and prophetic resistance.
++- The agents differ slightly on whether to create a distinct concept for eating-as-incorporation now. The safer synthesis is to track it as an emerging thread linked to prior union, knowledge, and mediation language, without crystallizing a standalone category.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- No agent performed a full study of later food-boundary transformations such as Mark 7, Acts 10, Romans 14, or 1 Corinthians 8-10. Those should remain later-layer curiosities, not controls imported into this chapter.
++- Only Claude substantially tested Leviticus 11's clean/unclean criteria. Codex read Leviticus and Deuteronomy more broadly; Grok stayed closer to Genesis and the diagrams. This creates an asymmetry in dietary-law evidence.
++- All three agents relied partly on direct diagram inspection because neutral visual transcripts for the relevant pages remain pending or incomplete. That is acceptable for first-pass study but should not become the final visual evidence layer.
++- The exact force of "foreign spirit" is unresolved. It may be metaphysical, analogical, or both; the chapter gives vivid language but does not fully argue the mechanism.
++- The "good/bad" versus local "good/evil" wording remains a minor philology flag. It is not yet load-bearing enough to resolve here.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Wrong eating is the bodily form of wrong knowledge: matter is incorporated before it can be truthfully governed by the head.
++- Impurity may be failure of fit between identity and incorporation rather than simple dirtiness.
++- Intoxication may name the internalization of an alien agency, where a member speaks or acts from a foreign spirit.
++- Wrong incorporation may self-propagate: contaminated member, failed head/member relation, then deeds that contradict the head.
++- Disordered increase may be a real Fall pattern: illicit intake can enlarge the body while making it less unified.
++- "Fail to cover" and "fail to support" may be the negative image of the bidirectional union pattern tracked in earlier chapters.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- `eating-as-incorporation`: Chapter 58 makes eating a knowledge act and a body-identity act. Track as emerging, linked to prior mediation and knowledge threads.
++- `intoxication-as-head-body-disagreement`: The chapter gives a compact image of internal sin as mind/body or head/member disagreement after wrong intake.
++- `purity-as-identity-fit`: Levitical food distinctions may be about what a holy body can integrate without inconsistency. Keep holiness and toxicity registers distinct.
++- `foreign-spirit-in-members`: The contaminated member may express an alien spirit. Test against later possession, defilement, disease, or membership language before stabilizing.
++- `disordered-increase`: Grok's diagram-based intuition that wrong union produces proliferation, not only diminishment, should be watched in Chapter 59 and later Fall chapters.
++- `cover-support-failure`: The diagram's downward failure to cover and upward failure to support may continue the earlier heaven/earth movement in negative form.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.2:16-17`: Branch reason was Pageau's Eden eating claim. Local text confirms permitted eating, forbidden eating, knowledge of good and evil, and death as consequence.
++- `GEN.3:1-7`: Branch reason was eating as immediate knowledge-act. The sequence of deception, eating, opened eyes, nakedness, and self-covering sharpens Pageau's internal-disagreement model.
++- `GEN.3:11-24`: Branch reason was aftermath: covering, ground, eating under curse, return to earth, and guarded access to life. Revisit if Chapter 59 develops nakedness, dressing, or life/death boundaries.
++- `LEV.11:1-47`: Branch reason was Pageau's claim about kosher and impure foods. Claude's and Codex's readings make this the strongest food-law test so far, especially clean/unclean distinctions and holiness rationale.
++- `DEU.14:1-29`: Branch reason was food distinction at the scale of chosen/holy people. Revisit only if communal identity and eating before the Lord become central.
++- `ROM.6:19` and `COL.3:5`: Codex used these only as quick resonance checks for members and uncleanness. They should not displace the Eden/Torah center of this chapter.
++- Later possible branches: `GEN.9:4`, `LEV.17`, `DEU.7`, Ezra-Nehemiah, Mark 7, Acts 10, Romans 14, and 1 Corinthians 8-10. Open these only if later chapters raise blood, Gentiles, table fellowship, intermarriage, or transformed purity boundaries.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should Chapter 58's "wrong incorporation" be tracked as its own emerging thread, or kept as the matter/eating face of the broader mediation and knowledge pattern until it recurs?
++- How should the study guard Pageau's communal "incompatible members" analogy so it does not erase biblical hospitality, conversion, healing, repentance, and adoption?
++- Does the diagram's "Adam has Increased" detail mark a real tension between growth and disordered multiplication, or should it stay a local visual note until Chapter 59 tests it?
++- Should page 184 receive a priority neutral visual transcript before later synthesis work leans on its causal arrows and labels?
+ 
+ ## What to watch in Chapter 59
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether nakedness and dressing answer the Chapter 58 failure of covering and support.
++- Whether death is defined as disintegration, loss of coherent identity, return to earth, exile from life, or some combination.
++- Whether "intoxication," foreign spirit, contaminated members, or internal sin recur as stable language.
++- Whether wrong increase or disordered multiplicity is qualified, reversed, or reordered.
++- Whether the communal assimilation analogy receives textual controls.
++- Whether diagrams continue to carry key causal claims that need neutral transcription.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: none in this step; no `captures/pageau/loose/ch058.json` was written.
++- Protocol/wiki updates needed: consider a neutral transcript pass for the Chapter 58 diagrams, especially page 184; consider concept trackers for eating-as-incorporation, intoxication-as-head-body-disagreement, and disordered-increase if these recur in Chapter 59.
++- Do not crystallize yet: impurity as toxicity, communal incompatibility as a rule for persons, foreign spirit as a stable metaphysical category, and disordered increase as a general Fall pattern.
+
+hook: Stop
+hook: Stop Completed
+tokens used
+43,786
+Done.
+
+Synthesis path: [wiki/sources/council-synthesis-ch058.md](/home/ark/language-of-creation/wiki/sources/council-synthesis-ch058.md)
+
+Validation passed:
+`{'artifact': 'council_synthesis_validation', 'path': 'wiki/sources/council-synthesis-ch058.md', 'status': 'passed', 'errors': []}`
+
+Also verified:
+- All three journals passed `--check-only --json`.
+- No `[Scribe:` or `[User-designated scribe:` placeholders remain.
+- `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py` passed.
+- Did not write `captures/pageau/loose/ch058.json`.

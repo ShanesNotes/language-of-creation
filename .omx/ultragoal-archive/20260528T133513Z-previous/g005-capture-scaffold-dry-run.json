@@ -1,0 +1,35 @@
+{
+  "artifact": "loose_capture_scaffold",
+  "status": "dry_run",
+  "path": "captures/pageau/loose/ch001.json",
+  "capture": {
+    "artifact": "loose_capture",
+    "status": "empty_scaffold",
+    "seed_status": "provisional_not_schema",
+    "warning": "Do not force chapters into these fields. Use only as capture scaffolding.",
+    "gate": {
+      "artifact": "phase1_equivalence_gate",
+      "status": "passed",
+      "source_pipeline_json": ".omx/ultragoal/g004-pipeline-postcommit.json",
+      "validation_status": "passed",
+      "equivalence_status": "passed",
+      "equivalence_before_count": 451,
+      "equivalence_after_count": 451
+    },
+    "chapter": 1,
+    "chapter_slug": "ch001",
+    "source_refs": {
+      "pageau_manifest": "corpus/manifests/pageau_manifest.json",
+      "chapter_manifest": "corpus/pageau/chapters/ch001/manifest.json"
+    },
+    "source_observations": [],
+    "concrete_examples": [],
+    "transformations_noticed": [],
+    "symbolic_fields_noticed": [],
+    "new_primitives_noticed": [],
+    "agent_perceptual_shift": "",
+    "open_questions": [],
+    "anti_overreach_notes": [],
+    "next_chapter_dependencies": []
+  }
+}

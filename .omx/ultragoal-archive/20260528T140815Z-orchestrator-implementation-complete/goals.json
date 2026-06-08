@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "createdAt": "2026-05-28T13:35:32.650Z",
+  "updatedAt": "2026-05-28T14:04:22.935Z",
+  "briefPath": ".omx/ultragoal/brief.md",
+  "goalsPath": ".omx/ultragoal/goals.json",
+  "ledgerPath": ".omx/ultragoal/ledger.jsonl",
+  "codexGoalMode": "aggregate",
+  "goals": [
+    {
+      "id": "G001-preflight-and-contracts-inspect-exis",
+      "title": "Preflight and contracts: inspect existing launch/synthesis/capture sc...",
+      "objective": "Preflight and contracts: inspect existing launch/synthesis/capture scripts, current wiki state, dirty tree boundaries, and create the orchestrator contract/API shape.",
+      "status": "complete",
+      "attempt": 1,
+      "createdAt": "2026-05-28T13:35:32.650Z",
+      "updatedAt": "2026-05-28T13:36:59.238Z",
+      "startedAt": "2026-05-28T13:35:37.155Z",
+      "completedAt": "2026-05-28T13:36:59.238Z",
+      "evidence": "Preflight complete. Evidence in .omx/artifacts/loc-council-orchestrator/G001-preflight-contract.json: phase1 validation passed; ch030 validates and ch031 is missing; launch/synthesis/capture gates inspected; contract fixed for stdlib-only file-gated orchestrator with no final wiki/sources placeholder writes and prompt-path-only logging."
+    },
+    {
+      "id": "G002-core-orchestrator-cli-add-dependency",
+      "title": "Core orchestrator + CLI: add dependency-free `loc_core/council_orches...",
+      "objective": "Core orchestrator + CLI: add dependency-free `loc_core/council_orchestrator.py` and `tools/run_council_loop.py` with status, dry-run, range/resume, configurable tmux panes/spawn, file gates, state, logs, manual_gate and scribe_pane. Hard invariant: never write placeholder final synthesis files under `wiki/sources/`.",
+      "status": "complete",
+      "attempt": 1,
+      "createdAt": "2026-05-28T13:35:32.650Z",
+      "updatedAt": "2026-05-28T13:46:04.542Z",
+      "startedAt": "2026-05-28T13:37:47.186Z",
+      "completedAt": "2026-05-28T13:46:04.542Z",
+      "evidence": "Core orchestrator and CLI added: loc_core/council_orchestrator.py and tools/run_council_loop.py. Evidence: compileall passed; status --end 52 reports completed_through 30 next_chapter 31; dry-run --start 31 --end 31 generated prompt paths for codex/claude/grok, sent no tmux input, and wiki/sources/council-synthesis-ch031.md remains absent. Invariants implemented: stdlib only, existing launch/check scripts reused, manual_gate/scribe_pane, file gates, state/events under .omx/artifacts, prompt-path-only logging, no mechanical final synthesis writes."
+    },
+    {
+      "id": "G003-test-coverage-add-tests-test-council",
+      "title": "Test coverage: add `tests/test_council_orchestrator.py` with fake ada...",
+      "objective": "Test coverage: add `tests/test_council_orchestrator.py` with fake adapters covering range detection, resume/skip, launch wrapper, tmux adapter, scribe modes, journal/synthesis gates, state/logging, compaction hooks, and independence boundary.",
+      "status": "complete",
+      "attempt": 0,
+      "createdAt": "2026-05-28T13:35:32.650Z",
+      "updatedAt": "2026-05-28T13:48:17.683Z",
+      "completedAt": "2026-05-28T13:48:17.683Z",
+      "evidence": "Added tests/test_council_orchestrator.py with fake subprocess/tmux adapters. Coverage includes status/next chapter and placeholder rejection, dry-run prompt planning with no tmux/final synthesis writes, live missing-session blocker, spawn+newline-safe tmux buffer paste, manual_gate artifact-only scribe prompt, scribe_pane prompt send after journal gate, compaction hook behavior, and teardown only for orchestrator-created panes. Verification passed: python3 -m unittest tests.test_council_orchestrator -v; python3 -m pytest tests/test_council_orchestrator.py -q (8 passed)."
+    },
+    {
+      "id": "G004-operator-docs-config-add-docs-loc-co",
+      "title": "Operator docs/config: add `docs/loc-council-orchestrator.runbook.md`,...",
+      "objective": "Operator docs/config: add `docs/loc-council-orchestrator.runbook.md`, include config template, persistent vs spawn behavior, compaction, recovery, manual live pilot, clean-room/source-private constraints, and optional small context note only if safe with existing user edits.",
+      "status": "complete",
+      "attempt": 1,
+      "createdAt": "2026-05-28T13:35:32.650Z",
+      "updatedAt": "2026-05-28T13:49:12.770Z",
+      "startedAt": "2026-05-28T13:48:24.254Z",
+      "completedAt": "2026-05-28T13:49:12.770Z",
+      "evidence": "Added docs/loc-council-orchestrator.runbook.md with commands, .omx config template, persistent vs spawned pane guidance, scribe modes, compaction hooks, state/recovery, Chapter 31 pilot checklist, and clean-room/source-private constraints. Did not edit CONTEXT.md because it has pre-existing user edits and the PRD made the context note optional if safe."
+    },
+    {
+      "id": "G005-final-quality-gate-run-targeted-test",
+      "title": "Final quality gate: run targeted tests, CLI smoke checks, dependency/...",
+      "objective": "Final quality gate: run targeted tests, CLI smoke checks, dependency/static checks, ai-slop-cleaner on changed files, rerun verification, then code-review. Only mark Codex goal complete after clean final gate.",
+      "status": "complete",
+      "attempt": 1,
+      "createdAt": "2026-05-28T13:35:32.650Z",
+      "updatedAt": "2026-05-28T14:04:22.935Z",
+      "startedAt": "2026-05-28T13:49:24.000Z",
+      "evidence": "G005 final quality gate complete. Implemented LOC council orchestrator and passed mandatory gate: compileall; targeted pytest 13 passed; full pytest 80 passed plus 12 subtests; CLI status next_chapter 31; CLI dry-run status dry_run with no ch031 final synthesis written; validate_phase1 passed 76/35996/85/278 errors []; git diff --check passed. ai-slop-cleaner report .omx/ultragoal/g005-ai-slop-cleaner-report.md passed; code-review report .omx/ultragoal/g005-code-review-report.md APPROVE with architect CLEAR. Quality gate JSON .omx/ultragoal/g005-quality-gate.json.",
+      "completedAt": "2026-05-28T14:04:22.935Z"
+    }
+  ],
+  "codexObjective": "Complete the durable ultragoal plan in .omx/ultragoal/goals.json, including later accepted/appended stories, under the original brief constraints; use .omx/ultragoal/ledger.jsonl as the audit trail."
+}

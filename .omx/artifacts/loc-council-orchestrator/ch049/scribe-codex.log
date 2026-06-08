@@ -1,0 +1,2000 @@
+Reading additional input from stdin...
+OpenAI Codex v0.134.0
+--------
+workdir: /home/ark/language-of-creation
+model: gpt-5.5
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: medium
+reasoning summaries: none
+session id: 019e7172-5ee4-7ff2-94df-38d19329b76a
+--------
+user
+In `/home/ark/language-of-creation`, act as the user-designated council scribe for Pageau Chapter 49.
+
+First verify all independent journals are present and valid:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 49 --agents codex,claude,grok --check-only --json
+```
+
+Source first-pass journals:
+
+- `agent_wikis/codex/ch049-first-pass.md`
+- `agent_wikis/claude/ch049-first-pass.md`
+- `agent_wikis/grok/ch049-first-pass.md`
+
+Write the final council synthesis at:
+
+- `wiki/sources/council-synthesis-ch049.md`
+
+Use the project-local `loc-council-synthesis` workflow and preserve Phase 1 clean-room boundaries. Do not leave `[Scribe:` or `[User-designated scribe:` scaffold placeholders in the final page. Do not write `captures/pageau/loose/ch049.json` unless separately acting as the council scribe for the optional capture step.
+
+Validate the final page before reporting completion:
+
+```bash
+python3 - <<'PY'
+from pathlib import Path
+from loc_core.capture import validate_council_synthesis_file
+print(validate_council_synthesis_file(Path('wiki/sources/council-synthesis-ch049.md'), Path.cwd()))
+PY
+```
+
+End by reporting the synthesis path and whether validation passed.
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+codex
+Using `loc-council-synthesis`: target is a validated Chapter 49 council page at `wiki/sources/council-synthesis-ch049.md`; constraint is Phase 1 clean-room, no scaffold placeholders, no optional capture file. First I will run the requested journal gate, then build/write and validate.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,220p' /home/ark/language-of-creation/.codex/skills/loc-council-synthesis/SKILL.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+name: loc-council-synthesis
+description: Collect independent LOC Pageau chapter journals and create or review a council synthesis; use for "council synthesis", "synthesize chapter N", "compare agent journals", "after Codex Claude Grok", "create council page", "reduce copy paste", or "chapter N council".
+---
+
+# LOC Council Synthesis
+
+Use this skill after independent first-pass agent journals exist for a Pageau chapter. It turns file-based agent journals into a shared Karpathy-style study wiki source page without manual copy/paste between terminal agents.
+
+## Core decision
+
+Council synthesis is a **scribe workflow**:
+
+- Agents write independent first-pass journals under `agent_wikis/{agent_id}/chNNN-first-pass.md`.
+- First-pass journals are preserved; never overwrite or delete them after synthesis.
+- One user-designated scribe agent reads all available first-pass journals and writes the shared synthesis page.
+- The synthesis source page lives in `wiki/sources/council-synthesis-chNNN.md`.
+- The synthesis page links back to each source journal.
+- The same scribe owns the single `captures/pageau/loose/chNNN.json` file after synthesis if structured capture is useful.
+
+## When to run
+
+Run only after the user designates the current agent as scribe for that chapter and the current agent has permission to read peer journals. Normal trigger: Codex, Claude, and Grok have each written their first-pass `chNNN-first-pass.md` files, or the user explicitly accepts a partial synthesis.
+
+## Commands
+
+Check readiness without writing:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --check-only
+```
+
+Create or update the shared synthesis draft:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --write
+```
+
+Allow partial synthesis when one agent has not finished:
+
+```bash
+python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --agents codex,claude,grok --allow-missing --write
+```
+
+## Scribe workflow
+
+1. Confirm user designation for this chapter. If not designated, run check-only/readiness but do not finalize the shared synthesis page.
+2. Run the check command.
+3. If all required journals exist, run `--write`.
+4. Open `wiki/sources/council-synthesis-chNNN.md`.
+5. Replace scaffold bullets with actual synthesis after reading the journals:
+   - convergences;
+   - productive disagreements;
+   - blind spots;
+   - live intuitions worth preserving;
+   - questions for user dialogue;
+   - what to watch in the next chapter.
+6. Update recurring threads:
+   - record first sightings in **Candidate recurring threads**;
+   - create or update `wiki/concepts/<thread>.md` when tracking the connection would help future reading, even on first appearance if the thread is live and evidence-linked;
+   - concept pages start as `maturity: emerging` and stay provisional;
+   - stable/promoted require repeated evidence and user/council agreement.
+7. Run `python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py`.
+
+## Boundaries
+
+- Do not read peer same-chapter journals before the current agent first-pass journal exists and the user has designated/authorized synthesis.
+- Do not include long source quotations or source-text dumps.
+- Do not collapse disagreement into premature consensus.
+- Do not promote one agent's reading into fixed symbolic language; explicitly check that the scribe is not privileging its own first-pass journal.
+- Do not store council synthesis in `captures/` or `agent_wikis/`; shared study synthesis belongs in `wiki/sources/`.
+- Do not let independent agents write the single loose capture file; avoid last-writer-wins by keeping it scribe-owned.
+
+## Output
+
+Report:
+
+- journals found/missing;
+- synthesis path;
+- whether synthesis is full or partial;
+- wiki lint status;
+- one next dialogue prompt for the user.
+
+Read `references/council-synthesis-template.md` for the intended page shape.
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 49 --agents codex,claude,grok --check-only --json' in /home/ark/language-of-creation
+ succeeded in 0ms:
+{
+  "artifact": "loc_council_synthesis_check",
+  "chapter": 49,
+  "chapter_slug": "ch049",
+  "agents": [
+    "codex",
+    "claude",
+    "grok"
+  ],
+  "status": "passed",
+  "missing": [],
+  "invalid": [],
+  "output": "wiki/sources/council-synthesis-ch049.md",
+  "allow_missing": false
+}
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+Journal gate passed for codex, claude, and grok. Next I am generating/updating the council page scaffold, then I will replace it with actual synthesis from the three journals and run the requested validator.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,220p' .codex/skills/loc-council-synthesis/references/council-synthesis-template.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+# Council Synthesis Source Page Shape
+
+Path:
+
+```text
+wiki/sources/council-synthesis-chNNN.md
+```
+
+Frontmatter:
+
+```yaml
+---
+type: source
+created: YYYY-MM-DD
+updated: YYYY-MM-DD
+sources: []
+tags: [loc, pageau, council, chapter-N]
+confidence: medium
+---
+```
+
+Body sections:
+
+```markdown
+# Council Synthesis — Chapter N
+
+**Kind:** council-synthesis
+**Chapter:** N
+**Chapter slug:** `chNNN`
+
+Status: provisional_council_synthesis
+
+## Source journals
+
+- Codex: `agent_wikis/codex/chNNN-first-pass.md`
+- Claude: `agent_wikis/claude/chNNN-first-pass.md`
+- Grok: `agent_wikis/grok/chNNN-first-pass.md`
+
+## Key movement
+
+## Agent perspectives
+
+## Convergences
+
+## Productive disagreements
+
+## Blind spots and asymmetries
+
+## Live intuitions worth preserving
+
+## Candidate recurring threads
+
+## Scripture curiosities to revisit
+
+Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+
+## Questions for user dialogue
+
+## What to watch in Chapter N+1
+
+## Artifact consequences
+
+- Scribe-owned loose capture updates needed:
+- Study wiki concept/question updates needed:
+- Do not crystallize yet:
+```
+
+Keep synthesis non-substitutive. It should compare encounters, not reproduce source text, flatten the agents into one voice, or privilege the scribe's own first-pass journal. Candidate recurring threads are breadcrumbs for `wiki/concepts/`, not final vocabulary.
+
+Concept pages may be created or updated whenever tracking a live, evidence-linked connection would help future reading, even on first appearance. Keep them explicitly provisional with `maturity: emerging` until repeated evidence plus user/council agreement warrants stabilization.
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter 49 --agents codex,claude,grok --write' in /home/ark/language-of-creation
+ succeeded in 0ms:
+{
+  "artifact": "loc_council_synthesis_written",
+  "chapter": 49,
+  "chapter_slug": "ch049",
+  "agents": [
+    "codex",
+    "claude",
+    "grok"
+  ],
+  "status": "written",
+  "missing": [],
+  "invalid": [],
+  "output": "wiki/sources/council-synthesis-ch049.md",
+  "allow_missing": false
+}
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,300p' agent_wikis/grok/ch049-first-pass.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: loc_agent_chapter_journal
+agent_id: grok
+chapter: 49
+chapter_slug: ch049
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: 2026-05-28
+---
+
+# Chapter 49 First-Pass Journal — Grok
+
+## Encounter posture
+
+- Dense attention to Pageau's chapter progression.
+- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
+- No forced terminology.
+- Live intuitions, not conclusions.
+- Post-Section II lightweight rigor applied where patterns from prior chapters (ch14 meta-knowledge, ch47 pillars, ch48 cyclical time ambivalence) surfaced naturally.
+
+## What the chapter seemed to be doing
+
+Chapter 49 presents the Sabbath as a cosmic covenantal balance or "sacred peace" between the opposed domains of space and time (also figured as land and sea, stability and transformation, artificial and natural, work and rest). Without this 7th-day pause, the two would destroy each other in endless flood-and-rebuild cycles.
+
+The defensive aspect prevents time's cycle from erasing spatial order (flood archetype) and prevents spatial/reason structures from over-ruling natural transformation. The positive aspect is that the balance itself elevates regular space into a "meta-space" capable of hosting the transcendent creator who cannot be contained in or known through regular space/knowledge (explicit cross-ref to ch14 meta-knowledge and ch47 regular-space pillars, with footnote caution against conflation).
+
+Diagrams on pp.155-157 make the visual argument: a three-stage progression from extreme cyclical (circle) through balanced cross-in-square-in-circle (Sabbath) to extreme square stability; a two-pillar "meta-space" structure with Sabbath as the mediating host between God and the pillars of time (wavy/natural) and space (geometric/artificial); and a final concentric balance symbol labeling space as "Consistent" and time as "Complete."
+
+The chapter closes by framing the sabbatical renewal of space as elevation into a higher inclusive version that can hold opposites together (cyclical/straight, foreign/familiar, irrational/rational, hidden/revealed).
+
+## Attention shifts
+
+- From primarily defensive (anti-flood, anti-over-rationalization) to constructive hosting function for divine knowledge.
+- From Sabbath as human work/rest rhythm to cosmic principle that generates meta-level space/time union within creation.
+- Explicit linkage back to ch14 (meta-knowledge) and ch47 (pillars), plus continuation from ch48's ambivalent cyclical time (Jubilee renewal vs Jericho destruction) — here the balance supplies the stabilizing condition that makes the cycle renewing rather than disintegrating.
+- Visual grammar: consistent use of square = artificial space/stability/order; circle = natural time/cycle/change; cross/arrows = directional axes or 4-fold mediation; the balanced center hosts the union.
+
+## Live intuitions
+
+- The Sabbath functions as a *mediating covenant* that produces a "meta-space" (transcendent yet immanent hosting structure) precisely by holding the opposed principles in balanced coexistence rather than allowing either to dominate. This feels like a temporal analogue or extension of the spatial temple/body hosting and humanity-as-mediator threads encountered earlier.
+- Human participation in the 6+1 rhythm (work/rest) is not merely ethical or restorative but cosmological: it enacts the peace that allows the creator to be "housed" in creation without collapse of the distinctions.
+- The diagrams' progression and pillar structure suggest the 7th-day rest is the active operator that prevents the two extremes while enabling the higher synthesis — the "artificial stability of space" is not rejected but reconciled with natural flow.
+
+**Rigor notes (Section II protocol, post-ch31 calibration):**
+- Resistance check: The move from "defensive peace" to "meta-space hosting the singular principle" is asserted via the diagrams and ch14 parallel, but the precise mechanism by which the weekly cycle *creates* the meta-level (beyond symbolic balance) remains lightly specified in prose; the footnote on not confusing meta-pillars with ch47 regular pillars shows authorial care but also flags the need for later confirmation.
+- Philology / translation tensions: Pageau places ‘space’ and ‘time’ in quotes as reconstructed cosmological categories. Local OSB wording in the cited commands (DEU.5:12-15, EXO.20:8-11, EXO.31:16-17, GEN.2:2-3) centers on "Sabbath," "rest," "work," "bless," "sanctify," "sign," and "perpetual covenant." The "land/sea deal" and "meta-space" are interpretive overlays; the creation 6-days + rest formula is close but not verbatim in any single local verse.
+- Diagram / evidence status: All three pages contain substantive diagrams whose structure (circle/square nesting, cross axes, wavy vs pyramidal forms, labeled pillars) carries significant interpretive weight. Neutral visual transcripts in reader.md remain pending (empty visible_structure blocks); observations above rest on direct multimodal inspection of the rendered page images.
+- Next test: Whether later chapters on temple, law, Jubilee return, or 7-patterns explicitly test or extend the "meta-space hosting" claim, or whether the space/time balance reappears in spatial syntax / ladder / cherubim contexts (recent ch26-30 trackers).
+
+## Scripture curiosities
+
+- Branch trigger from Pageau: explicit quotation of the 6-days creation + 7th-day rest formula and the Deut 5:12-13 command ("For six days you shall do all your work, but the seventh day is Sabbath... in which you shall not work").
+- Local Scripture references read: GEN.2:1-3 (primordial completion of heaven/earth works, 7th-day rest/bless/sanctify, immediate adjacency to GEN.2:7 man formed from dust + breath of life); EXO.20:8-11 (full command with creation motive + "the Lord blessed the Sabbath Day and hallowed it"); EXO.31:16-17 (Sabbath as "sign" and "perpetual covenant" between God and Israel, "for in six days the Lord created heaven and earth, and on the seventh day He ceased and rested"); DEU.5:12-15 (full local context: observe to keep holy, 6 days labor, 7th no work for all including servants/animals/sojourner "that your male servant and your female servant may rest as well as you", motive: remembrance of Egypt servitude and deliverance).
+- What the branch sharpened / why it stopped: Grounded the cosmic 6+1 pattern in actual local text and highlighted the two distinct motives (creation order vs exodus release from servitude) as potentially resonant with Pageau's stability/transformation and land/sea dialectic; also noted the "sign/covenant" language in EXO.31 as direct biblical warrant for the covenant framing. Stopped after sampling these anchors plus GEN.1:9-10 separation of land/sea and flood boundary echoes in GEN.8-9 (light sampling only); did not pursue full legal Sabbath corpus or Jubilee texts (already surfaced in prior ch48 council notes) to avoid displacing the current chapter's space/time focus.
+- Follow-up if this becomes a deeper study: The relation between the two Sabbath motives and the meta-space claim; whether the "sign" function (Ex31) aligns with hosting/transcendence; land-Sabbath rest in LEV.25-26 as spatial analogue; possible tie from GEN.2:2-3 + 2:7 to ch15 microcosm/breath thread.
+
+## Questions for the user
+
+- The chapter's brevity and heavy reliance on the three diagrams (with pending neutral transcripts) — does the visual grammar here (especially the meta-space pillars and the final balance symbol on p157) introduce new elements or is it largely continuous with ch47-48 and earlier spatial syntax?
+- Given the explicit ch14 and ch47 cross-references plus the post-ch48 placement, is this chapter intended as a calibration point for the space/time (or natural/artificial) pair before Part IV or later temple/knowledge material?
+
+## Questions for council
+
+- How do the three agents read the "meta-space" claim in relation to prior hosting/mediation trackers (temple-as-body, humanity-as-mediator, cherubim-as-knowledge-throne)? Is it a new tracker or a temporal inflection of existing ones?
+- Does the diagram progression on p155 (extreme time → balance → extreme space) or the two-pillar structure on p156 change or qualify any agent's reading of cyclical time ambivalence from ch48?
+- Any productive disagreement on the strength of the ch14 parallel or on whether the "hosting the singular principle" language risks over-unifying before the text has fully tested the opposites?
+
+## What to watch in the next chapter
+
+- Whether the meta-space / Sabbath balance is tested, extended, or complicated by whatever spatial, temporal, or knowledge themes open ch50 (possible return of axis, temple, or 7-pattern material).
+- Any reappearance of the land/sea, flood, or reason-over-nature tensions, or explicit linkage of Sabbath rest to divine knowledge hosting.
+- Diagram grammar: does the circle/square/cross vocabulary continue or pivot, and does neutral transcript work for these pages become available for tighter comparison?
+
+---
+
+**Grok first-pass journal written to agent_wikis/grok/ch049-first-pass.md.**
+
+**Independence confirmation:** No peer same-chapter journals (`agent_wikis/codex/ch049-first-pass.md` or `agent_wikis/claude/ch049-first-pass.md`) were read or listed at any point before this journal was written. All orientation followed the listed shared surfaces plus grok harness files only. No `captures/pageau/loose/ch049.json` was created. No `wiki/concepts/` pages were created or edited during this first-pass study.
+
+**Highest-value live intuition (marked as such):** Sabbath as the *covenantal balance that generates a meta-level hosting space* for the transcendent within the immanent, by reconciling the opposed principles (time/space, natural/artificial, cyclical/straight) without collapse into either extreme. This reads as a temporal extension of the spatial hosting/mediation patterns, with the 7th-day rhythm as the active operator that makes safe renewal possible.
+
+**No long quotations or source dumps** were used; only short non-substitutive references and exact citation anchors.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,300p' agent_wikis/claude/ch049-first-pass.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: loc_agent_chapter_journal
+agent_id: claude
+chapter: 49
+chapter_slug: ch049
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: 2026-05-28
+---
+
+# Chapter 49 First-Pass Journal — Claude
+
+## What the chapter seemed to be doing
+
+A short chapter (3 pages) that pivots hard away from where Chapter 48 pointed. The ch48 council expected a Jericho/Jubilee continuation ("why is this 'I'"); instead Pageau zooms *out* from the legal/narrative specifics to the cosmological frame underneath them. The move is to lift **time** up to be a full cosmological axis paired with **space**, and then re-run the book's heaven/earth grammar on this new pair.
+
+Three nested claims:
+
+1. **Sabbath as covenant between space and time.** Not merely rest/renewal but a "cosmic covenant" — a peace treaty that lets space and time coexist instead of destroying each other in a "tug of war." He restates the same covenant as a deal between **land and sea** "to not overextend onto the other's domain." Without it: endless flooding and rebuilding of worlds.
+
+2. **A two-sided balance with symmetric failure modes.** (1) Don't overextend time into space → guards against the **flood** (dissolution). (2) Don't overextend space into time → guards against subsuming nature "into the square patterns of reason" (over-rigid rationalization). Sabbath is the balanced mean between extreme-time and extreme-space.
+
+3. **Sabbath's positive purpose = creating a "meta-space."** Explicitly analogized to Chapter 14's "meta-knowledge." As creator of heaven *and* earth, God is known only by transcending regular knowledge; likewise, as creator of time *and* space, God can be *hosted* only by transcending regular space. The balanced coexistence of artificial stability and natural transformation symbolizes this meta-space, and so "the Sabbath hosts the creator of all things within creation itself." Closing: meta-space is "higher and more inclusive" space that can hold the united opposites (cyclical/straight, irrational/rational, hidden/revealed, etc.).
+
+## Attention shifts
+
+- Opened braced for Jericho-part-II; the abstraction-pivot was the first surprise. Retroactively, ch48's destructive cyclicity (flood, Jericho collapse) is just *one* of the two failure modes named here (time-eats-space). That recasts ch48 as the half-picture.
+- The land/sea = space/time mapping pulled my attention back to Genesis 1's gathering of waters and the flood; the "deal to not overextend" reads as maintenance of the Gen 1:9-10 sea/dry-land boundary.
+- The chapter "clicked" at the symmetry: ch48 only had the time-danger; ch49 supplies the opposite space-danger ("square patterns of reason"). Pageau is symmetrizing, not just continuing.
+- Highest-energy moment was the explicit ch14 callback: the same "meta-" operator (transcend-the-pair-to-know/host-the-Creator) is being generalized from the knowledge domain to the space domain.
+- Footnote braked me: meta-space has "pillars," but Pageau *explicitly* warns these are not the negative/positive pillars of regular space from ch47. A deliberate "don't merge these" signal.
+
+## Live intuitions
+
+*(marked as live intuitions, not conclusions)*
+
+- **Strongest:** Pageau is running a repeatable **meta-operator**. For a fundamental pair {A, B} that God creates both of, God is unreachable through "regular A/B" and is known/hosted only via a transcendent "meta-" union of the pair. heaven/earth → meta-knowledge (ch14); time/space → meta-space (ch49). The structural homology is `knowledge : space :: meta-knowledge : meta-space`. If this is real, it predicts further "meta-" pairs later and reframes the whole book as iterations of one transcendence move.
+- **Sabbath = the time/space analogue of what knowledge/Adam was for heaven/earth.** The Sabbath is the *mediating union point* of time and space, exactly as knowledge unites heaven and earth and Adam mediates them. Intuition: the Sabbath is a "mediator in the temporal register."
+- **Sabbath as temple-in-time.** "Hosts the creator within creation" is the same *hosting* verb as the temple/body-hosting-breath and host-the-angels threads. Intuition: meta-space is a temporal-shaped hosting of God; the Sabbath is to time what the temple is to space.
+- **The two failure modes are a homeostatic error-pair around a mean.** Flood (too much cyclical flux) and "square patterns of reason" (too much artificial stability) bracket the balanced Sabbath. This is a both-errors structure, not a single danger — and it gives a possible diagnostic axis for earlier material (e.g., Babel/over-construction vs. flood/dissolution).
+- **Coincidentia oppositorum signature.** Meta-space is *defined* as what can host united opposites — a strong tie to the open `opposites-support-knowledge` question. Intuition: "meta-" = the locus where an opposed pair is held together rather than collapsed.
+
+## Resistance / philology / diagram check
+
+- **Resistance (where the reading strained):**
+  - "Square patterns of reason" is asserted, not developed. The space-overextending-into-time failure mode is far thinner than the well-developed flood/time danger. I should *not* over-confidently name it "over-rationalization"; the constructive content of failure-mode-2 is a gap.
+  - land/sea = space/time is asserted, not argued. It coheres with the flood, but "sea" carried other valences earlier (Gen 1 waters; Red Sea in ch7). Mild strain on whether sea consistently = time.
+  - "meta-space" leans heavily on the ch14 meta-knowledge analogy, which I am recalling from the wiki rather than re-reading. The mechanism is compressed; I'm trusting the parallel more than the chapter's own argument supplies.
+- **Philology / translation:** Pageau's epigraph ("In six days God made heaven and earth, and the sea ... rested on the seventh day") is the **Exodus 20:11** creation-rationale for Sabbath, though he cites **Deuteronomy 5:12-13** for the command itself. Local OSB EXO.20:11 matches closely ("the Lord made heaven and earth, the sea, and everything in them, and rested on the seventh day"). Worth noting he *blends* the two Decalogue rationales: creation-grounding (Exodus) as epigraph + the command text (Deuteronomy). No heavy lexical reconstruction here (unlike ch48's yobel).
+- **Diagram status — visible diagram evidence (inspected page images directly; reader transcripts still `pending_visual_review`):**
+  - Page 155 ("illustrated above"): a **three-state spectrum**. Left = "Flood Land / Extreme Time" rendered as a pure circle (cyclical). Center = "The Sabbath – Balance of Time and Space" rendered as circle+square combined. Right = "Dry Land / Extreme Space" rendered as a square/grid. Each state carries Rest/Work labels. This is the balanced-mean-between-two-extremes claim made visual.
+  - Page 156 ("illustrated below"): a **downward branching / descent**. Top = "God" → "The Meta-Space" (circle+square balance symbol) → forks into two pillars: "The Pillar of Time" (Rest / natural change, circle) and "The Pillar of Artificial Stability"/space (Work, square/grid). These are the footnote's "pillars of the meta-space" — diagrammatically distinct from ch47's regular-space pillars.
+  - Flag for council: this is exactly the diagram-evidence asymmetry the ch48 synthesis warned about; a neutral visual transcript should be filled before any concept promotion.
+
+## Scripture curiosities
+
+- **Branch trigger from Pageau:** the land/sea = space/time covenant and the seventh-day rest epigraph.
+- **Local Scripture references read:**
+  - `GEN.1:9-10` — waters gathered "into one place," dry land appears and is named Earth, the gathered waters named Seas. Directly underwrites Pageau's "Dry Land / Extreme Space" vs. sea, and frames the Sabbath covenant as maintaining the Gen 1 sea/dry-land boundary.
+  - `GEN.2:1-3` — heaven and earth finished; God rests, blesses, and sanctifies the seventh day. The original Sabbath that grounds the chapter.
+  - `EXO.20:8-11` — Decalogue Sabbath with the *creation* rationale (the epigraph source).
+- **What the branch sharpened / why it stopped:** confirmed that "land/sea" is not a free metaphor but tracks Gen 1's separation/gathering, and that Pageau's epigraph is the Exodus (creation) rationale rather than the Deuteronomy (deliverance) one he cites for the command. Stopped before opening the flood narrative or the sea-boundary wisdom texts, to avoid outrunning the sequential reading.
+- **Follow-up if this becomes a deeper study:** `JOB.38:8-11` (God sets bounds for the sea — "thus far and no farther") is almost a verbatim image of Pageau's "deal between land and sea to not overextend"; strong candidate but deferred. Also `PSA.104` (waters set a bound) and the flood boundary in `GEN.8-9` if the time-eats-space failure mode recurs.
+
+## Questions for the user
+
+- Chapter 49 abandons the Jericho thread the ch48 council was tracking and goes abstract/cosmological. Is this the start of a new sub-section (time/space cosmology) rather than a Jericho-part-II? Knowing the Part/section boundary would calibrate how much carry-forward weight to give ch44-48's cyclical-time material.
+- Is the "meta-operator" generalization (one transcendence move applied to successive pairs: heaven/earth→meta-knowledge, time/space→meta-space) a thread you want tracked now, or held until a third instance appears? It feels like a possible spine of the whole book, which is exactly when I want to be careful.
+
+## Questions for council
+
+- The ch48 synthesis deferred a decision on promoting an **axle/pillar, trumpet/tool** tracker. Chapter 49 now uses "pillars" again (the two pillars of meta-space) but the footnote *explicitly forbids* merging them with ch47's pillars. Does this confirm a real "pillar" pattern, or warn us that "pillar" is a recurring *form* Pageau reuses with different content each time (and therefore a trap to crystallize)?
+- Should we open an **emerging concept** for time/space (or Sabbath-as-time/space-balance) now, or treat it as a fresh application of `knowledge-as-heaven-earth-union` + `ladder-pillar-axis-of-space` rather than a new tracker?
+- How do we register the **meta-knowledge ↔ meta-space homology** without prematurely declaring a "meta-operator" schema? It may deserve a question page (candidate: "is there a repeatable transcend-the-pair operator?").
+- The two symmetric failure modes (flood vs. "square patterns of reason") are a potential diagnostic axis. Is that a council-worthy reading frame for earlier material (Babel/over-build vs. flood/dissolution), or over-reach from one short chapter?
+
+## What to watch in the next chapter
+
+- Whether Pageau **develops the under-specified failure mode** (space overextending into time / "square patterns of reason"). It's the weak leg of this chapter.
+- Whether the **meta-operator** recurs on a *third* pair — that would move it from intuition toward a trackable pattern.
+- Whether the **two pillars of meta-space** get further articulated, and whether Pageau keeps them distinct from ch47's pillars or quietly reconnects them.
+- Whether **time** continues as a named co-equal axis (a "Pillar of Time"), i.e., whether the book is now building a time-axis to match the space-axis work of ch11/ch29/ch30.
+- Whether the **hosting** language (Sabbath/meta-space hosts the Creator) links back explicitly to the temple/body-hosting-breath thread — i.e., whether "temple in time" is Pageau's own move or just my intuition.
+- Whether the **coincidentia-oppositorum** closing list becomes load-bearing for the `opposites-support-knowledge` question.
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,220p' wiki/sources/council-synthesis-ch049.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+type: source
+created: 2026-05-28
+updated: 2026-05-28
+sources: []
+tags: [loc, pageau, council, chapter-49]
+confidence: medium
+---
+
+# Council Synthesis — Chapter 49
+
+**Kind:** council-synthesis
+**Chapter:** 49
+**Chapter slug:** `ch049`
+**Raw agent journals:** `agent_wikis/codex/ch049-first-pass.md`, `agent_wikis/claude/ch049-first-pass.md`, `agent_wikis/grok/ch049-first-pass.md`
+
+Status: provisional_council_synthesis
+
+## Source journals
+
+- Codex: `agent_wikis/codex/ch049-first-pass.md`
+- Claude: `agent_wikis/claude/ch049-first-pass.md`
+- Grok: `agent_wikis/grok/ch049-first-pass.md`
+
+Missing journals:
+
+- None
+
+## Key movement
+
+- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
+
+## Agent perspectives
+
+### Codex
+
+**What the chapter seemed to be doing**
+
+- Chapter 49 completes the movement expected from Chapter 48 by turning Sabbath/Jubilee/Jericho from a release-and-collapse problem into a balance problem. Pageau no longer leaves cyclical time as only restorative or destructive. He makes Sabbath the treaty line where time and space can coexist without one swallowing the other.
+- The chapter reframes Sabbath as more than rest. Rest is the practical face of a larger cosmic peace between natural transformation and artificial stability. If time overextends, the result is flood-like dissolution. If space overextends, the result is a rational square that tries to absorb nature.
+- The surprise is that Sabbath's positive end is not a return to undi
+
+**Live intuitions**
+
+- Intuition: Sabbath may be Pageau's first fully positive account of a limit that does not merely restrain chaos but creates a higher hosting condition.
+- Intuition: Chapter 49 may be correcting a temptation from Chapter 48: cyclical time is not a sacred solvent by itself. It becomes sacred when held in a Sabbath covenant with stable space.
+- Intuition: "Meta-space" may be the spatial analogue of humanity's mediating vocation. It is not simply a place; it is a reconciled condition in which creation can bear the creator without collapse.
+- Intuition: The chapter's balance is not symmetric neutrality. Space and time are both created goods, both dangerous when totalized, and both lifted only by
+
+**Questions**
+
+- Should "meta-space" be watched primarily as a temple/hosting thread, a knowledge/transcendence thread, or both?
+- Do you want the council to treat `EXO.31` tabernacle/Sabbath adjacency as central evidence for this chapter, or only as a Codex curiosity branch?
+- How strongly should Deuteronomy's liberation grounding constrain Pageau's cosmic reading of Sabbath?
+- Should the page-155 and page-156 diagrams be prioritized for neutral transcript cleanup before synthesis?
+
+### Claude
+
+**What the chapter seemed to be doing**
+
+A short chapter (3 pages) that pivots hard away from where Chapter 48 pointed. The ch48 council expected a Jericho/Jubilee continuation ("why is this 'I'"); instead Pageau zooms *out* from the legal/narrative specifics to the cosmological frame underneath them. The move is to lift **time** up to be a full cosmological axis paired with **space**, and then re-run the book's heaven/earth grammar on this new pair.
+
+Three nested claims:
+
+1. **Sabbath as covenant between space and time.** Not merely rest/renewal but a "cosmic covenant" — a peace treaty that lets space and time coexist instead of destroying each other in a "tug of war." He restates the same covenant as a deal between **land and sea
+
+**Live intuitions**
+
+*(marked as live intuitions, not conclusions)*
+
+- **Strongest:** Pageau is running a repeatable **meta-operator**. For a fundamental pair {A, B} that God creates both of, God is unreachable through "regular A/B" and is known/hosted only via a transcendent "meta-" union of the pair. heaven/earth → meta-knowledge (ch14); time/space → meta-space (ch49). The structural homology is `knowledge : space :: meta-knowledge : meta-space`. If this is real, it predicts further "meta-" pairs later and reframes the whole book as iterations of one transcendence move.
+- **Sabbath = the time/space analogue of what knowledge/Adam was for heaven/earth.** The Sabbath is the *mediating union point* of time and sp
+
+**Questions**
+
+- Chapter 49 abandons the Jericho thread the ch48 council was tracking and goes abstract/cosmological. Is this the start of a new sub-section (time/space cosmology) rather than a Jericho-part-II? Knowing the Part/section boundary would calibrate how much carry-forward weight to give ch44-48's cyclical-time material.
+- Is the "meta-operator" generalization (one transcendence move applied to successive pairs: heaven/earth→meta-knowledge, time/space→meta-space) a thread you want tracked now, or held until a third instance appears? It feels like a possible spine of the whole book, which is exactly when I want to be careful.
+
+### Grok
+
+**What the chapter seemed to be doing**
+
+Chapter 49 presents the Sabbath as a cosmic covenantal balance or "sacred peace" between the opposed domains of space and time (also figured as land and sea, stability and transformation, artificial and natural, work and rest). Without this 7th-day pause, the two would destroy each other in endless flood-and-rebuild cycles.
+
+The defensive aspect prevents time's cycle from erasing spatial order (flood archetype) and prevents spatial/reason structures from over-ruling natural transformation. The positive aspect is that the balance itself elevates regular space into a "meta-space" capable of hosting the transcendent creator who cannot be contained in or known through regular space/knowledge (ex
+
+**Live intuitions**
+
+- The Sabbath functions as a *mediating covenant* that produces a "meta-space" (transcendent yet immanent hosting structure) precisely by holding the opposed principles in balanced coexistence rather than allowing either to dominate. This feels like a temporal analogue or extension of the spatial temple/body hosting and humanity-as-mediator threads encountered earlier.
+- Human participation in the 6+1 rhythm (work/rest) is not merely ethical or restorative but cosmological: it enacts the peace that allows the creator to be "housed" in creation without collapse of the distinctions.
+- The diagrams' progression and pillar structure suggest the 7th-day rest is the active operator that prevents t
+
+**Questions**
+
+- The chapter's brevity and heavy reliance on the three diagrams (with pending neutral transcripts) — does the visual grammar here (especially the meta-space pillars and the final balance symbol on p157) introduce new elements or is it largely continuous with ch47-48 and earlier spatial syntax?
+- Given the explicit ch14 and ch47 cross-references plus the post-ch48 placement, is this chapter intended as a calibration point for the space/time (or natural/artificial) pair before Part IV or later temple/knowledge material?
+
+
+## Convergences
+
+- [Scribe: compare recurring perceptions across agents.]
+
+## Productive disagreements
+
+- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
+
+## Blind spots and asymmetries
+
+- [Scribe: name what only one agent noticed, or what all agents missed.]
+
+## Live intuitions worth preserving
+
+- [Scribe: keep as intuitions, not conclusions.]
+
+## Candidate recurring threads
+
+- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
+
+## Scripture curiosities to revisit
+
+Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+
+- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
+
+## Questions for user dialogue
+
+- [Scribe: choose the highest-leverage questions for the user walkthrough.]
+
+## What to watch in Chapter 50
+
+- [Scribe: carry forward attention, not fixed vocabulary.]
+
+## Artifact consequences
+
+- Scribe-owned loose capture updates needed:
+- Protocol/wiki updates needed:
+- Do not crystallize yet:
+
+hook: PostToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc 'wc -l agent_wikis/codex/ch049-first-pass.md agent_wikis/claude/ch049-first-pass.md agent_wikis/grok/ch049-first-pass.md wiki/sources/council-synthesis-ch049.md' in /home/ark/language-of-creation
+ succeeded in 0ms:
+  102 agent_wikis/codex/ch049-first-pass.md
+   85 agent_wikis/claude/ch049-first-pass.md
+   83 agent_wikis/grok/ch049-first-pass.md
+  137 wiki/sources/council-synthesis-ch049.md
+  407 total
+
+hook: PostToolUse
+exec
+/bin/bash -lc "sed -n '1,260p' agent_wikis/codex/ch049-first-pass.md" in /home/ark/language-of-creation
+ succeeded in 0ms:
+---
+artifact: loc_agent_chapter_journal
+agent_id: codex
+chapter: 49
+chapter_slug: ch049
+status: provisional_first_pass
+visibility: independent_before_council
+source_policy: no_raw_source_dumps
+created: 2026-05-29
+---
+
+# Chapter 49 First-Pass Journal - Codex
+
+## Encounter posture
+
+- Dense attention to Pageau's chapter progression.
+- Curiosity-led local Scripture ingestion when it genuinely helps learning; actual local text over pretrained recall; no fixed verse quota.
+- No forced terminology.
+- Live intuitions, not conclusions.
+- Same-chapter peer journals were not read or listed before writing this first pass.
+
+## What the chapter seemed to be doing
+
+- Chapter 49 completes the movement expected from Chapter 48 by turning Sabbath/Jubilee/Jericho from a release-and-collapse problem into a balance problem. Pageau no longer leaves cyclical time as only restorative or destructive. He makes Sabbath the treaty line where time and space can coexist without one swallowing the other.
+- The chapter reframes Sabbath as more than rest. Rest is the practical face of a larger cosmic peace between natural transformation and artificial stability. If time overextends, the result is flood-like dissolution. If space overextends, the result is a rational square that tries to absorb nature.
+- The surprise is that Sabbath's positive end is not a return to undifferentiated origin. Pageau says the Sabbath preserves the gains of work while allowing renewal. The balanced middle is not compromise in a weak sense; it is the condition in which creation can host God.
+- The chapter then raises the balance into "meta-space," explicitly linked to Chapter 14's "meta-knowledge." The logic seems parallel: the creator of a pair cannot be contained by one side of the pair. God, as creator of time and space, is hosted only by a transcended space made from their balanced coexistence.
+- The final page gathers several oppositions: cyclical/straight, foreign/familiar, irrational/rational, hidden/revealed. I read this as Pageau testing whether Sabbath can hold opposites without flattening them. The opposites remain real, but their ordered peace forms a higher space.
+
+## Attention shifts
+
+- From Chapter 48's ambivalent cycle to Chapter 49's bounded balance: the same force that can release, flood, or collapse is now shown as livable when ritually and cosmologically held.
+- From legal/social Sabbath to cosmic covenant: Pageau uses the cited commandment, but he is reading the command as a miniature cosmology of land/sea, space/time, work/rest.
+- From anti-work rest to work-preserving rest: Sabbath does not erase the six days. It prevents the six days from hardening into total artificial stability and prevents rest from becoming total dissolution.
+- From regular space to meta-space: the second diagram makes Sabbath not only defensive but priestly/hosting in function. It creates a place where God can be present within creation without being reduced to one created pole.
+- From Chapter 47 pillar language to a corrected pillar distinction: Pageau's footnote warns that these "pillars" are not simply the negative/positive pillars of regular space. That warning matters; it blocks a too-fast merger with the earlier pillar/axle thread.
+
+## Diagram observations
+
+- Page 155 shows three positions: left, a circular "Flood Land" / extreme-time image; center, the Sabbath as balance of time and space; right, a square "Dry Land" / extreme-space image. Work arrows move toward the square; rest arrows move toward the circle. The center visually nests a square inside a circular/cyclic frame.
+- Page 156 shows "The Meta-Space" above a diagram where God descends toward Sabbath, and Sabbath branches toward two pillars: time/rest/natural change and space/work/artificial stability. The visual claim supports Pageau's prose that Sabbath elevates regular space by balancing transformation and stability.
+- Page 157 shows a combined circle/square diagram labeled as balance. The outer circular element is marked as time/complete, while the inner square element is marked as space/consistent. This is the clearest visual summary of the chapter's claim.
+- Diagram status: direct image inspection was required because the reader's neutral visual transcripts are pending. My diagram claims above are observational, not a replacement for a later neutral transcript.
+
+## Live intuitions
+
+- Intuition: Sabbath may be Pageau's first fully positive account of a limit that does not merely restrain chaos but creates a higher hosting condition.
+- Intuition: Chapter 49 may be correcting a temptation from Chapter 48: cyclical time is not a sacred solvent by itself. It becomes sacred when held in a Sabbath covenant with stable space.
+- Intuition: "Meta-space" may be the spatial analogue of humanity's mediating vocation. It is not simply a place; it is a reconciled condition in which creation can bear the creator without collapse.
+- Intuition: The chapter's balance is not symmetric neutrality. Space and time are both created goods, both dangerous when totalized, and both lifted only by Sabbath's peace.
+- Intuition: The footnote about not confusing pillars may be a methodological signal: Pageau reuses visual grammar, but a repeated form does not always carry the same conceptual role.
+
+## Scripture curiosities
+
+- Branch trigger from Pageau: the opening citation and the explicit Deuteronomy Sabbath command made me check the local Sabbath texts rather than rely on memory.
+- Local Scripture references read:
+  - `EXO.20:8-11`: Sabbath command grounded in creation of heaven, earth, sea, and all within them.
+  - `DEU.5:12-15`: Sabbath command grounded in Israel's release from Egyptian servitude and extended to servants, animals, and resident alien.
+  - `EXO.16:4-30`: manna tests daily gathering, sixth-day double provision, and seventh-day non-gathering/rest.
+  - `EXO.31:12-17`: Sabbath as sign/perpetual covenant, placed immediately after tabernacle/artisan commands.
+  - `NEH.10:28-32`: covenant renewal joins Sabbath market restraint, seventh-year produce release, debt remission, and temple support.
+  - `2PE.3:5-13`: local curiosity branch only; flood, preservation, fiery dissolution, and new heavens/new earth echoed Pageau's "countless worlds flooded and rebuilt" problem without being a direct Pageau citation.
+- What the branch sharpened / why it stopped:
+  - `EXO.20` confirms Pageau's creation triad: heaven, earth, sea. `DEU.5` adds the social liberation grounding, which keeps Sabbath from becoming only abstract cosmology.
+  - `EXO.16` makes Sabbath concrete as measured restraint in relation to daily need: the people must neither hoard ordinary manna nor gather when none is given. This sharpened the balance between natural provision and imposed human control.
+  - `EXO.31` mattered because Sabbath follows tabernacle craftsmanship. Work/artifice is not rejected, but it is bounded by the sign of divine sanctification.
+  - `NEH.10` ties Sabbath restraint, seventh-year remission, and temple support in one covenantal setting; this supports continuity with Chapter 48 without forcing a new tracker.
+  - `2PE.3` was opened because Pageau names flood-and-rebuild succession. It sharpened the difference between destructive dissolution and promised renewed creation, then I stopped because it could become an eschatology branch separate from Chapter 49.
+- Follow-up if this becomes a deeper study:
+  - Compare creation-grounded Sabbath in Exodus with exodus-grounded Sabbath in Deuteronomy: do they map to Pageau's space/time balance, or is that too neat?
+  - Revisit tabernacle/Sabbath adjacency in `EXO.31` if "meta-space" becomes a temple/hosting thread.
+
+## Resistance check
+
+- The "deal between land and sea" phrase is evocative but under-supported in this chapter alone. The diagram shows circular time and square space more directly than land and sea, so the land/sea layer needs later confirmation.
+- "Meta-space" is powerful but easy to over-abstract. The local Scripture branch pulls it back toward Sabbath practice, tabernacle adjacency, labor limits, servant/alien rest, and covenant sign.
+- The chapter risks making Sabbath sound like a metaphysical mechanism. Deuteronomy's Egypt-memory resists that flattening: Sabbath also protects the low, the servant, the alien, and the animal from total work.
+- I did not verify Pageau's broader philosophical equivalence between rational square, artificial stability, and overextended space beyond this chapter's diagram and prose.
+
+## Questions for the user
+
+- Should "meta-space" be watched primarily as a temple/hosting thread, a knowledge/transcendence thread, or both?
+- Do you want the council to treat `EXO.31` tabernacle/Sabbath adjacency as central evidence for this chapter, or only as a Codex curiosity branch?
+- How strongly should Deuteronomy's liberation grounding constrain Pageau's cosmic reading of Sabbath?
+- Should the page-155 and page-156 diagrams be prioritized for neutral transcript cleanup before synthesis?
+
+## Questions for council
+
+- Did other agents read Chapter 49 as a correction to Chapter 48's destructive cyclical-time emphasis, or as a direct continuation?
+- How should we distinguish regular-space pillars from meta-space pillars without losing the visual continuity Pageau seems to invite?
+- Is "Sabbath as covenant between time and space" ready to become a recurring tracker, or should it remain chapter-local until later chapters test it?
+- Does `EXO.31` strengthen the "Sabbath creates/guards sacred space" intuition, or does that branch overread the local sequence?
+- How should council preserve the social Sabbath layer, especially servant, alien, animal, debt, and market restraint, inside Pageau's cosmic account?
+
+## What to watch in the next chapter
+
+- Whether Pageau continues with Sabbath as balance, or pivots from Sabbath into another pattern of sacred space.
+- Whether "meta-space" becomes explicitly temple, liturgy, city, mountain, garden, or body.
+- Whether the land/sea covenant language returns with more textual or diagrammatic support.
+- Whether the pillar/axle/trumpet/tool thread from Chapters 47-48 is clarified or deliberately bracketed by the footnote.
+- Whether future chapters test the difference between healthy Sabbath balance and false peace between incompatible forces.
+- Whether the creation-grounded and exodus-grounded Sabbath commands stay distinct or are folded into one symbolic argument.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+All three journals agree on the core movement: Sabbath becomes the balance that prevents time/space from devouring each other and opens “meta-space” as hosting. I am editing the generated page now, keeping disagreements visible: meta-operator strength, social Sabbath weight, diagram dependence, and pillar non-conflation.
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "sed -n '1,240p' loc_core/capture.py" in /home/ark/language-of-creation
+ succeeded in 0ms:
+"""Gated loose-capture mechanics for post-equivalence sequential reading.
+
+This module is intentionally not imported by the normal extraction or pipeline
+paths. It scaffolds, lists, and validates provisional loose captures only after
+an explicit successful equivalence sentinel exists under `.omx/`.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+from loc_core.manifests import JsonObject, load_manifest, write_json
+from loc_core.paths import PROJECT_ROOT, resolve_inside_root
+
+CAPTURE_ROOT = "captures/pageau/loose"
+CAPTURE_GATE = ".omx/gates/phase1_equivalence_passed.json"
+COUNCIL_SYNTHESIS_ROOT = "wiki/sources"
+LOOSE_CAPTURE_SEED = "schemas/loose_capture.seed.yaml"
+CAPTURE_STATUS_EMPTY = "empty_scaffold"
+LIST_FIELD_DEFAULTS = {
+    "anti_overreach_notes",
+    "concrete_examples",
+    "new_primitives_noticed",
+    "next_chapter_dependencies",
+    "open_questions",
+    "source_observations",
+    "symbolic_fields_noticed",
+    "transformations_noticed",
+}
+FORBIDDEN_CAPTURE_KEYS = {
+    "embedding",
+    "graph",
+    "operation",
+    "pageau_symbolic_map",
+    "polarity",
+    "scale",
+    "verse_index",
+}
+
+
+class CaptureGateError(RuntimeError):
+    """Raised when capture mechanics are used before the equivalence gate."""
+
+
+def _simple_yaml_value(line: str) -> tuple[str, str] | None:
+    if ":" not in line:
+        return None
+    key, value = line.split(":", 1)
+    return key.strip(), value.strip()
+
+
+def load_seed(root: Path = PROJECT_ROOT, seed_path: str | Path = LOOSE_CAPTURE_SEED) -> JsonObject:
+    """Load the provisional seed with a tiny fail-closed parser, not PyYAML."""
+    path = resolve_inside_root(Path(root).resolve(), seed_path)
+    lines = path.read_text(encoding="utf-8").splitlines()
+    payload: JsonObject = {"fields": []}
+    in_fields = False
+    fields: list[str] = []
+    for line in lines:
+        stripped = line.strip()
+        if not stripped:
+            continue
+        if stripped == "fields:":
+            in_fields = True
+            continue
+        if in_fields:
+            if line.startswith("  ") and stripped.endswith(":"):
+                fields.append(stripped[:-1])
+                continue
+            if not line.startswith("  "):
+                in_fields = False
+        parsed = _simple_yaml_value(stripped)
+        if parsed:
+            key, value = parsed
+            if key != "fields":
+                payload[key] = value
+    if not fields:
+        raise ValueError(f"loose capture seed has no fields: {path}")
+    payload["fields"] = fields
+    return payload
+
+
+def capture_path_for(chapter_slug: str, root: Path = PROJECT_ROOT, capture_root: str | Path = CAPTURE_ROOT) -> Path:
+    """Return the default ignored capture path for a Pageau chapter slug."""
+    return resolve_inside_root(Path(root).resolve(), capture_root) / f"{chapter_slug}.json"
+
+
+def council_synthesis_path_for(
+    chapter_slug: str,
+    root: Path = PROJECT_ROOT,
+    synthesis_root: str | Path = COUNCIL_SYNTHESIS_ROOT,
+) -> Path:
+    """Return the shared council synthesis path for a Pageau chapter slug."""
+    return resolve_inside_root(Path(root).resolve(), synthesis_root) / f"council-synthesis-{chapter_slug}.md"
+
+
+def council_synthesis_exists_for(
+    chapter_slug: str,
+    root: Path = PROJECT_ROOT,
+    synthesis_root: str | Path = COUNCIL_SYNTHESIS_ROOT,
+) -> bool:
+    """Return whether council synthesis can serve as a prior-chapter completion signal."""
+    path = council_synthesis_path_for(chapter_slug, root, synthesis_root)
+    return validate_council_synthesis_file(path, root)["status"] == "passed"
+
+
+def validate_council_synthesis_file(path: str | Path, root: Path = PROJECT_ROOT) -> JsonObject:
+    """Validate a council synthesis page enough to use it as a chapter gate."""
+    root = Path(root).resolve()
+    synthesis_file = resolve_inside_root(root, path)
+    errors: list[str] = []
+    if not synthesis_file.exists():
+        errors.append("missing council synthesis")
+        text = ""
+    else:
+        text = synthesis_file.read_text(encoding="utf-8")
+    if not text.strip():
+        errors.append("council synthesis is empty")
+    if not text.startswith("---\n") or "\n---" not in text[4:]:
+        errors.append("council synthesis missing frontmatter")
+    if "type: source" not in text:
+        errors.append("council synthesis frontmatter must include type: source")
+    if "# Council Synthesis" not in text:
+        errors.append("council synthesis missing title")
+    if "**Kind:** council-synthesis" not in text:
+        errors.append("council synthesis missing kind marker")
+    if not any(
+        marker in text
+        for marker in (
+            "Status: provisional_council_synthesis",
+            "Status: partial_provisional_council_synthesis",
+        )
+    ):
+        errors.append("council synthesis missing provisional status")
+    if "agent_wikis/" not in text:
+        errors.append("council synthesis must link source agent journals")
+    if "[Scribe:" in text or "[User-designated scribe:" in text:
+        errors.append("council synthesis still contains scaffold placeholders")
+    return {
+        "artifact": "council_synthesis_validation",
+        "path": synthesis_file.relative_to(root).as_posix(),
+        "status": "failed" if errors else "passed",
+        "errors": errors,
+    }
+
+
+def create_gate_from_pipeline_result(
+    pipeline_json: str | Path,
+    root: Path = PROJECT_ROOT,
+    gate_path: str | Path = CAPTURE_GATE,
+) -> JsonObject:
+    """Create the explicit sentinel only from a successful equivalence pipeline run."""
+    root = Path(root).resolve()
+    source = resolve_inside_root(root, pipeline_json)
+    result = json.loads(source.read_text(encoding="utf-8"))
+    validation = result.get("validation", {})
+    equivalence = result.get("equivalence", {})
+    errors = []
+    if result.get("status") != "passed":
+        errors.append("pipeline status is not passed")
+    if validation.get("status") != "passed":
+        errors.append("validation status is not passed")
+    if equivalence.get("status") != "passed":
+        errors.append("equivalence status is not passed")
+    if errors:
+        raise CaptureGateError("; ".join(errors))
+    payload: JsonObject = {
+        "artifact": "phase1_equivalence_gate",
+        "status": "passed",
+        "source_pipeline_json": source.relative_to(root).as_posix(),
+        "validation_status": validation.get("status"),
+        "equivalence_status": equivalence.get("status"),
+        "equivalence_before_count": equivalence.get("before_count"),
+        "equivalence_after_count": equivalence.get("after_count"),
+    }
+    write_json(resolve_inside_root(root, gate_path), payload)
+    return payload
+
+
+def require_gate(root: Path = PROJECT_ROOT, gate_path: str | Path = CAPTURE_GATE) -> JsonObject:
+    """Require the explicit post-equivalence sentinel before capture commands."""
+    gate = resolve_inside_root(Path(root).resolve(), gate_path)
+    if not gate.exists():
+        raise CaptureGateError(
+            f"capture gate missing: {gate_path}; run tools/capture.py gate --pipeline-json <passed-pipeline-json>"
+        )
+    payload = json.loads(gate.read_text(encoding="utf-8"))
+    if payload.get("artifact") != "phase1_equivalence_gate" or payload.get("status") != "passed":
+        raise CaptureGateError(f"capture gate is not passed: {gate_path}")
+    return payload
+
+
+def _chapter_summary(root: Path, chapter_number: int) -> JsonObject:
+    pageau = load_manifest(root, "corpus/manifests/pageau_manifest.json", required_keys=("chapters",))
+    for chapter in pageau.get("chapters", []):
+        if int(chapter["chapter_number"]) == int(chapter_number):
+            return chapter
+    raise ValueError(f"unknown Pageau chapter number: {chapter_number}")
+
+
+def enforce_sequential_capture_order(
+    chapter_number: int,
+    root: Path = PROJECT_ROOT,
+    capture_root: str | Path = CAPTURE_ROOT,
+) -> None:
+    """Enforce strict chapter order before scribe-owned loose-capture scaffolding.
+
+    Progression is gated by the prior chapter's council synthesis page first.
+    A valid prior loose capture is accepted as a backward-compatible completion
+    signal, but first-pass agents no longer own captures.
+    """
+    root = Path(root).resolve()
+    if int(chapter_number) < 1:
+        raise CaptureGateError("loose capture starts at Pageau chapter 1; intro/chapter 0 is not scaffolded")
+    if int(chapter_number) == 1:
+        return
+
+    previous = _chapter_summary(root, int(chapter_number) - 1)
+    previous_slug = str(previous["chapter_slug"])
+    previous_path = capture_path_for(previous_slug, root, capture_root)
+    if previous_path.exists():
+        validation = validate_capture_file(previous_path, root)
+        if validation["status"] != "passed":
+            raise CaptureGateError(
+                f"previous capture must validate before scaffolding chapter {int(chapter_number)}: {previous_path.relative_to(root).as_posix()}"
+            )
+
+    previous_synthesis = council_synthesis_path_for(previous_slug, root)
+    synthesis_validation = validate_council_synthesis_file(previous_synthesis, root)
+    if synthesis_validation["status"] == "passed":
+        return
+
+    if not previous_path.exists():
+        raise CaptureGateError(
+            "strict sequential chapter order requires "
+            f"chapter {int(chapter_number) - 1} council synthesis or valid capture before chapter {int(chapter_number)}"
+        )
+
+
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+apply patch
+patch: completed
+/home/ark/language-of-creation/wiki/sources/council-synthesis-ch049.md
+diff --git a/wiki/sources/council-synthesis-ch049.md b/wiki/sources/council-synthesis-ch049.md
+index 70207ec1f7d0f4485c3df0384c041dd63d13cd53..9b507bffe1efc64df6b545250bc8ec3e4a76d1df
+--- a/wiki/sources/council-synthesis-ch049.md
++++ b/wiki/sources/council-synthesis-ch049.md
+@@ -1,8 +1,11 @@
+ ---
+ type: source
+ created: 2026-05-28
+-updated: 2026-05-28
+-sources: []
++updated: 2026-05-29
++sources:
++  - agent_wikis/codex/ch049-first-pass.md
++  - agent_wikis/claude/ch049-first-pass.md
++  - agent_wikis/grok/ch049-first-pass.md
+ tags: [loc, pageau, council, chapter-49]
+ confidence: medium
+ ---
+@@ -27,111 +30,101 @@
+ - None
+ 
+ ## Key movement
+-
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
+ 
+-## Agent perspectives
+-
+-### Codex
++The council reads Chapter 49 as a short but important elevation of the Sabbath question. Chapter 48 left cyclical time with an ambivalent force: release, Jubilee, collapse, Jericho, flood-like dissolution. Chapter 49 does not merely continue that narrative line. It widens the frame and treats Sabbath as the covenantal balance between time and space, or between sea-like transformation and land-like stability.
+ 
+-**What the chapter seemed to be doing**
+-
+-- Chapter 49 completes the movement expected from Chapter 48 by turning Sabbath/Jubilee/Jericho from a release-and-collapse problem into a balance problem. Pageau no longer leaves cyclical time as only restorative or destructive. He makes Sabbath the treaty line where time and space can coexist without one swallowing the other.
+-- The chapter reframes Sabbath as more than rest. Rest is the practical face of a larger cosmic peace between natural transformation and artificial stability. If time overextends, the result is flood-like dissolution. If space overextends, the result is a rational square that tries to absorb nature.
+-- The surprise is that Sabbath's positive end is not a return to undi
++The shared movement is from Sabbath as rest to Sabbath as cosmic peace. Time and space are both goods, but each becomes destructive when totalized. Time without stable space dissolves forms into flood and endless rebuilding. Space without living time hardens nature into artificial rational pattern. Sabbath is the center that preserves the gains of work while allowing renewal.
+ 
+-**Live intuitions**
++The constructive turn is "meta-space." The agents agree that Pageau is not only describing a defensive limit. He presents balanced Sabbath as the condition in which creation can host the creator without reducing God to one created pole. The chapter's explicit callback to Chapter 14's "meta-knowledge" makes this more than a local rest/work observation, but the council keeps the general pattern provisional until later chapters test it.
+ 
+-- Intuition: Sabbath may be Pageau's first fully positive account of a limit that does not merely restrain chaos but creates a higher hosting condition.
+-- Intuition: Chapter 49 may be correcting a temptation from Chapter 48: cyclical time is not a sacred solvent by itself. It becomes sacred when held in a Sabbath covenant with stable space.
+-- Intuition: "Meta-space" may be the spatial analogue of humanity's mediating vocation. It is not simply a place; it is a reconciled condition in which creation can bear the creator without collapse.
+-- Intuition: The chapter's balance is not symmetric neutrality. Space and time are both created goods, both dangerous when totalized, and both lifted only by
++## Agent perspectives
+ 
+-**Questions**
++### Codex
+ 
+-- Should "meta-space" be watched primarily as a temple/hosting thread, a knowledge/transcendence thread, or both?
+-- Do you want the council to treat `EXO.31` tabernacle/Sabbath adjacency as central evidence for this chapter, or only as a Codex curiosity branch?
+-- How strongly should Deuteronomy's liberation grounding constrain Pageau's cosmic reading of Sabbath?
+-- Should the page-155 and page-156 diagrams be prioritized for neutral transcript cleanup before synthesis?
++Codex emphasized Chapter 49 as a correction or completion of Chapter 48. Cyclical time is not sacred solvent by itself; it becomes livable when held in covenant with stable space. Codex also pressed the social and liturgical anchors of Sabbath through local Scripture branches, especially Exodus, Deuteronomy, manna, Sabbath as covenant sign, tabernacle adjacency, release, debt, servant, animal, and resident alien rest. This perspective guards the meta-space reading from becoming a purely abstract mechanism.
+ 
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
+-
+-A short chapter (3 pages) that pivots hard away from where Chapter 48 pointed. The ch48 council expected a Jericho/Jubilee continuation ("why is this 'I'"); instead Pageau zooms *out* from the legal/narrative specifics to the cosmological frame underneath them. The move is to lift **time** up to be a full cosmological axis paired with **space**, and then re-run the book's heaven/earth grammar on this new pair.
+-
+-Three nested claims:
+-
+-1. **Sabbath as covenant between space and time.** Not merely rest/renewal but a "cosmic covenant" — a peace treaty that lets space and time coexist instead of destroying each other in a "tug of war." He restates the same covenant as a deal between **land and sea
+-
+-**Live intuitions**
+-
+-*(marked as live intuitions, not conclusions)*
+-
+-- **Strongest:** Pageau is running a repeatable **meta-operator**. For a fundamental pair {A, B} that God creates both of, God is unreachable through "regular A/B" and is known/hosted only via a transcendent "meta-" union of the pair. heaven/earth → meta-knowledge (ch14); time/space → meta-space (ch49). The structural homology is `knowledge : space :: meta-knowledge : meta-space`. If this is real, it predicts further "meta-" pairs later and reframes the whole book as iterations of one transcendence move.
+-- **Sabbath = the time/space analogue of what knowledge/Adam was for heaven/earth.** The Sabbath is the *mediating union point* of time and sp
+-
+-**Questions**
+-
+-- Chapter 49 abandons the Jericho thread the ch48 council was tracking and goes abstract/cosmological. Is this the start of a new sub-section (time/space cosmology) rather than a Jericho-part-II? Knowing the Part/section boundary would calibrate how much carry-forward weight to give ch44-48's cyclical-time material.
+-- Is the "meta-operator" generalization (one transcendence move applied to successive pairs: heaven/earth→meta-knowledge, time/space→meta-space) a thread you want tracked now, or held until a third instance appears? It feels like a possible spine of the whole book, which is exactly when I want to be careful.
++Claude emphasized the abstraction pivot. The chapter shifts away from the expected Jericho/Jubilee continuation and turns time into a full cosmological axis paired with space. Claude's strongest intuition is that Pageau may be using a repeatable meta-pattern: when God creates both sides of a pair, God is not contained by either side but is known or hosted through a higher union of the pair. Claude also highlighted the weakness of the second failure mode: flood/time is vivid, while space-over-time as rational square remains thinner in the chapter.
+ 
+ ### Grok
+-
+-**What the chapter seemed to be doing**
+-
+-Chapter 49 presents the Sabbath as a cosmic covenantal balance or "sacred peace" between the opposed domains of space and time (also figured as land and sea, stability and transformation, artificial and natural, work and rest). Without this 7th-day pause, the two would destroy each other in endless flood-and-rebuild cycles.
+-
+-The defensive aspect prevents time's cycle from erasing spatial order (flood archetype) and prevents spatial/reason structures from over-ruling natural transformation. The positive aspect is that the balance itself elevates regular space into a "meta-space" capable of hosting the transcendent creator who cannot be contained in or known through regular space/knowledge (ex
+-
+-**Live intuitions**
+-
+-- The Sabbath functions as a *mediating covenant* that produces a "meta-space" (transcendent yet immanent hosting structure) precisely by holding the opposed principles in balanced coexistence rather than allowing either to dominate. This feels like a temporal analogue or extension of the spatial temple/body hosting and humanity-as-mediator threads encountered earlier.
+-- Human participation in the 6+1 rhythm (work/rest) is not merely ethical or restorative but cosmological: it enacts the peace that allows the creator to be "housed" in creation without collapse of the distinctions.
+-- The diagrams' progression and pillar structure suggest the 7th-day rest is the active operator that prevents t
+ 
+-**Questions**
+-
+-- The chapter's brevity and heavy reliance on the three diagrams (with pending neutral transcripts) — does the visual grammar here (especially the meta-space pillars and the final balance symbol on p157) introduce new elements or is it largely continuous with ch47-48 and earlier spatial syntax?
+-- Given the explicit ch14 and ch47 cross-references plus the post-ch48 placement, is this chapter intended as a calibration point for the space/time (or natural/artificial) pair before Part IV or later temple/knowledge material?
+-
++Grok emphasized Sabbath as mediating covenant and active operator. The 6+1 rhythm is not merely ethical or restorative but enacts a peace that lets creation house the creator without collapsing distinctions. Grok also stressed the diagram grammar: circle/time/natural change, square/space/artificial stability, cross or center as mediation, and the two-pillar meta-space structure. Grok kept a rigor note that the mechanism by which weekly rhythm creates meta-level hosting is still lightly specified.
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All three journals identify Sabbath as the balance between time and space, with land/sea, work/rest, natural/artificial, cyclical/straight, and dissolution/stability as linked expressions.
++- All three read Chapter 49 as responding to Chapter 48's ambivalent cyclical time: the destructive flood/collapse side becomes only one extreme, not the whole account of time.
++- All three treat "meta-space" as the positive claim of the chapter, not just an added flourish. Sabbath creates or reveals a higher inclusive space capable of hosting divine presence within creation.
++- All three see Chapter 14's meta-knowledge callback as load-bearing. The chapter invites comparison between knowing the creator beyond heaven/earth and hosting the creator beyond ordinary time/space.
++- All three warn against confusing the meta-space pillars with Chapter 47's regular-space pillars. Pageau's own footnote makes this a methodological checkpoint.
++- All three regard the diagrams on pages 155-157 as essential evidence, while also noting that neutral visual transcripts remain pending.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The strength of the "meta-operator" differs. Claude treats it as the chapter's strongest possible structural discovery; Codex and Grok accept the homology but keep it closer to a live intuition until a third instance or later explicit development appears.
++- The land/sea mapping has different weight across the journals. Claude sees Genesis 1 sea/dry-land boundary as a strong confirmation. Codex marks the land/sea phrase as evocative but under-supported in this chapter alone. Grok treats it as real but still an interpretive overlay on local Sabbath texts.
++- The social Sabbath layer is unevenly weighted. Codex makes Deuteronomy's liberation grounding and rest for servants, animals, and resident aliens a serious constraint on the cosmic reading. Claude's branch stays closer to creation, land/sea, and Genesis boundary. Grok names both creation and exodus motives but does not yet decide how they map onto Pageau's pair.
++- The chapter's section function is unresolved. Claude reads a possible pivot into a new time/space cosmology; Codex reads a completion of the prior Sabbath/Jubilee/Jericho movement; Grok treats it as both continuation and calibration.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- The second failure mode remains thin. Flood-like time-over-space dissolution is easy to see from Chapter 48 and the diagrams. Space-over-time as square reason absorbing nature needs later textual support before becoming a stable diagnostic category.
++- The council depends heavily on visual evidence. Each journal inspected diagrams directly, but the project still lacks neutral visual transcripts for these pages. Any future concept promotion should wait for that cleanup or remain explicitly image-observation based.
++- The Deuteronomy motive could correct the abstraction. Sabbath as creation order and Sabbath as liberation from servitude are both local biblical witnesses. The council has not yet resolved whether Pageau's time/space balance can carry both without flattening the social command.
++- The hosting language may be over-linked too early. Temple, body, Adamic mediation, breath, angels, and sacred space all resonate, but the chapter itself gives a compressed claim rather than a full temple argument.
++- The repeated form of "pillar" is a trap as well as a clue. It may mark a recurring visual syntax, but the chapter explicitly blocks a simple merger with the prior pillar thread.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Sabbath may be a positive limit: not only a restraint against chaos or overwork, but a higher hosting condition.
++- Meta-space may be the time/space analogue of meta-knowledge: a transcending union of a created pair that allows relation to the creator of both.
++- Sabbath may function as a temple-in-time or temporal hosting structure, but this should remain a question until Pageau connects it more explicitly.
++- The circle/square balance may become a useful visual grammar for reading natural transformation and artificial stability, if future chapters continue it.
++- Human participation in Sabbath rhythm may be cosmological enactment rather than only moral obedience, but Deuteronomy's liberation grounding must remain in view.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- `Sabbath as time-space balance`: first strong council marker in Chapter 49; tied to Chapter 48's cycle ambivalence and to local Sabbath texts.
++- `Meta-knowledge / meta-space homology`: possible broader pattern from Chapter 14 to Chapter 49; do not crystallize as a fixed meta-operator yet.
++- `Hosting the creator within creation`: possible bridge to temple/body/human mediation threads; keep provisional.
++- `Circle-square visual grammar`: diagrams make this central here; needs neutral transcript support.
++- `Two symmetric failure modes`: flood/dissolution versus rigid artificial stability; the second side needs later confirmation.
++- `Land/sea boundary as covenant`: Genesis boundary and flood imagery support the intuition, but Pageau's exact mapping needs further testing.
++- `Pillar recurrence with non-equivalence`: track repeated form without merging Chapter 47 regular-space pillars and Chapter 49 meta-space pillars.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.1:9-10`: opened from the land/sea boundary. It sharpens the sea/dry-land covenant intuition and may support Pageau's land/sea expression.
++- `GEN.2:1-3`: opened from the seventh-day rest pattern. It anchors Sabbath in creation completion, blessing, and sanctification.
++- `EXO.20:8-11`: opened from Pageau's creation-grounded Sabbath citation. It grounds Sabbath in heaven, earth, sea, and all within them.
++- `DEU.5:12-15`: opened from the cited Sabbath command. It adds liberation from servitude and rest for household, servants, animals, and resident alien, which should discipline any purely abstract cosmology.
++- `EXO.16:4-30`: Codex branch from manna. It makes Sabbath a training in measured reception: neither ordinary hoarding nor futile gathering.
++- `EXO.31:12-17`: Codex and Grok branch from covenant/sign language and tabernacle adjacency. It may matter if meta-space becomes temple or hosting.
++- `NEH.10:28-32`: Codex branch from covenant renewal. It connects Sabbath restraint, seventh-year release, debt remission, and temple support.
++- `2PE.3:5-13`: Codex curiosity branch from flood-and-rebuild language. It sharpened destructive dissolution versus promised renewal, but should not drive the Chapter 49 synthesis.
++- Deferred follow-up candidates: `JOB.38:8-11`, `PSA.104`, `GEN.8-9`, and land-Sabbath passages in `LEV.25-26`, if the boundary/rest theme recurs.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should the study track "meta-space" mainly as a temple/hosting thread, as a knowledge/transcendence homology with Chapter 14, or as both held separately for now?
++- How much should Deuteronomy's liberation motive constrain the council's reading of Pageau's cosmic Sabbath?
++- Is Chapter 49 best treated as a new time/space subsection, or as the balancing answer to the Chapter 48 Jubilee/Jericho cycle?
++- Should the page 155-157 diagrams receive neutral visual transcript cleanup before any Chapter 49 concept page is promoted?
+ 
+ ## What to watch in Chapter 50
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether Pageau develops the space-over-time failure mode beyond the brief "square reason" side of the diagram.
++- Whether "meta-space" returns as temple, liturgy, body, city, mountain, garden, or another hosting form.
++- Whether the meta-knowledge / meta-space homology receives a third instance or stays a local analogy.
++- Whether the two meta-space pillars remain distinct from Chapter 47's regular-space pillars.
++- Whether Sabbath remains tied to concrete social release, or the book continues mainly with cosmic abstraction.
++- Whether land/sea, flood, and dry-land boundary language returns with stronger textual support.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: optional only; none written in this synthesis step.
++- Protocol/wiki updates needed: consider neutral visual transcripts for pages 155-157 before promoting diagram-dependent concepts.
++- Do not crystallize yet: a general "meta-operator" schema, a fixed land/sea=time/space mapping, a merged pillar tracker, or a fully stable temple-in-time concept.
+
+hook: PostToolUse
+hook: PostToolUse Completed
+diff --git a/wiki/sources/council-synthesis-ch049.md b/wiki/sources/council-synthesis-ch049.md
+index 70207ec1f7d0f4485c3df0384c041dd63d13cd53..9b507bffe1efc64df6b545250bc8ec3e4a76d1df
+--- a/wiki/sources/council-synthesis-ch049.md
++++ b/wiki/sources/council-synthesis-ch049.md
+@@ -1,8 +1,11 @@
+ ---
+ type: source
+ created: 2026-05-28
+-updated: 2026-05-28
+-sources: []
++updated: 2026-05-29
++sources:
++  - agent_wikis/codex/ch049-first-pass.md
++  - agent_wikis/claude/ch049-first-pass.md
++  - agent_wikis/grok/ch049-first-pass.md
+ tags: [loc, pageau, council, chapter-49]
+ confidence: medium
+ ---
+@@ -27,111 +30,101 @@
+ - None
+ 
+ ## Key movement
+-
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
+ 
+-## Agent perspectives
+-
+-### Codex
++The council reads Chapter 49 as a short but important elevation of the Sabbath question. Chapter 48 left cyclical time with an ambivalent force: release, Jubilee, collapse, Jericho, flood-like dissolution. Chapter 49 does not merely continue that narrative line. It widens the frame and treats Sabbath as the covenantal balance between time and space, or between sea-like transformation and land-like stability.
+ 
+-**What the chapter seemed to be doing**
+-
+-- Chapter 49 completes the movement expected from Chapter 48 by turning Sabbath/Jubilee/Jericho from a release-and-collapse problem into a balance problem. Pageau no longer leaves cyclical time as only restorative or destructive. He makes Sabbath the treaty line where time and space can coexist without one swallowing the other.
+-- The chapter reframes Sabbath as more than rest. Rest is the practical face of a larger cosmic peace between natural transformation and artificial stability. If time overextends, the result is flood-like dissolution. If space overextends, the result is a rational square that tries to absorb nature.
+-- The surprise is that Sabbath's positive end is not a return to undi
++The shared movement is from Sabbath as rest to Sabbath as cosmic peace. Time and space are both goods, but each becomes destructive when totalized. Time without stable space dissolves forms into flood and endless rebuilding. Space without living time hardens nature into artificial rational pattern. Sabbath is the center that preserves the gains of work while allowing renewal.
+ 
+-**Live intuitions**
++The constructive turn is "meta-space." The agents agree that Pageau is not only describing a defensive limit. He presents balanced Sabbath as the condition in which creation can host the creator without reducing God to one created pole. The chapter's explicit callback to Chapter 14's "meta-knowledge" makes this more than a local rest/work observation, but the council keeps the general pattern provisional until later chapters test it.
+ 
+-- Intuition: Sabbath may be Pageau's first fully positive account of a limit that does not merely restrain chaos but creates a higher hosting condition.
+-- Intuition: Chapter 49 may be correcting a temptation from Chapter 48: cyclical time is not a sacred solvent by itself. It becomes sacred when held in a Sabbath covenant with stable space.
+-- Intuition: "Meta-space" may be the spatial analogue of humanity's mediating vocation. It is not simply a place; it is a reconciled condition in which creation can bear the creator without collapse.
+-- Intuition: The chapter's balance is not symmetric neutrality. Space and time are both created goods, both dangerous when totalized, and both lifted only by
++## Agent perspectives
+ 
+-**Questions**
++### Codex
+ 
+-- Should "meta-space" be watched primarily as a temple/hosting thread, a knowledge/transcendence thread, or both?
+-- Do you want the council to treat `EXO.31` tabernacle/Sabbath adjacency as central evidence for this chapter, or only as a Codex curiosity branch?
+-- How strongly should Deuteronomy's liberation grounding constrain Pageau's cosmic reading of Sabbath?
+-- Should the page-155 and page-156 diagrams be prioritized for neutral transcript cleanup before synthesis?
++Codex emphasized Chapter 49 as a correction or completion of Chapter 48. Cyclical time is not sacred solvent by itself; it becomes livable when held in covenant with stable space. Codex also pressed the social and liturgical anchors of Sabbath through local Scripture branches, especially Exodus, Deuteronomy, manna, Sabbath as covenant sign, tabernacle adjacency, release, debt, servant, animal, and resident alien rest. This perspective guards the meta-space reading from becoming a purely abstract mechanism.
+ 
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
+-
+-A short chapter (3 pages) that pivots hard away from where Chapter 48 pointed. The ch48 council expected a Jericho/Jubilee continuation ("why is this 'I'"); instead Pageau zooms *out* from the legal/narrative specifics to the cosmological frame underneath them. The move is to lift **time** up to be a full cosmological axis paired with **space**, and then re-run the book's heaven/earth grammar on this new pair.
+-
+-Three nested claims:
+-
+-1. **Sabbath as covenant between space and time.** Not merely rest/renewal but a "cosmic covenant" — a peace treaty that lets space and time coexist instead of destroying each other in a "tug of war." He restates the same covenant as a deal between **land and sea
+-
+-**Live intuitions**
+-
+-*(marked as live intuitions, not conclusions)*
+-
+-- **Strongest:** Pageau is running a repeatable **meta-operator**. For a fundamental pair {A, B} that God creates both of, God is unreachable through "regular A/B" and is known/hosted only via a transcendent "meta-" union of the pair. heaven/earth → meta-knowledge (ch14); time/space → meta-space (ch49). The structural homology is `knowledge : space :: meta-knowledge : meta-space`. If this is real, it predicts further "meta-" pairs later and reframes the whole book as iterations of one transcendence move.
+-- **Sabbath = the time/space analogue of what knowledge/Adam was for heaven/earth.** The Sabbath is the *mediating union point* of time and sp
+-
+-**Questions**
+-
+-- Chapter 49 abandons the Jericho thread the ch48 council was tracking and goes abstract/cosmological. Is this the start of a new sub-section (time/space cosmology) rather than a Jericho-part-II? Knowing the Part/section boundary would calibrate how much carry-forward weight to give ch44-48's cyclical-time material.
+-- Is the "meta-operator" generalization (one transcendence move applied to successive pairs: heaven/earth→meta-knowledge, time/space→meta-space) a thread you want tracked now, or held until a third instance appears? It feels like a possible spine of the whole book, which is exactly when I want to be careful.
++Claude emphasized the abstraction pivot. The chapter shifts away from the expected Jericho/Jubilee continuation and turns time into a full cosmological axis paired with space. Claude's strongest intuition is that Pageau may be using a repeatable meta-pattern: when God creates both sides of a pair, God is not contained by either side but is known or hosted through a higher union of the pair. Claude also highlighted the weakness of the second failure mode: flood/time is vivid, while space-over-time as rational square remains thinner in the chapter.
+ 
+ ### Grok
+-
+-**What the chapter seemed to be doing**
+-
+-Chapter 49 presents the Sabbath as a cosmic covenantal balance or "sacred peace" between the opposed domains of space and time (also figured as land and sea, stability and transformation, artificial and natural, work and rest). Without this 7th-day pause, the two would destroy each other in endless flood-and-rebuild cycles.
+-
+-The defensive aspect prevents time's cycle from erasing spatial order (flood archetype) and prevents spatial/reason structures from over-ruling natural transformation. The positive aspect is that the balance itself elevates regular space into a "meta-space" capable of hosting the transcendent creator who cannot be contained in or known through regular space/knowledge (ex
+-
+-**Live intuitions**
+-
+-- The Sabbath functions as a *mediating covenant* that produces a "meta-space" (transcendent yet immanent hosting structure) precisely by holding the opposed principles in balanced coexistence rather than allowing either to dominate. This feels like a temporal analogue or extension of the spatial temple/body hosting and humanity-as-mediator threads encountered earlier.
+-- Human participation in the 6+1 rhythm (work/rest) is not merely ethical or restorative but cosmological: it enacts the peace that allows the creator to be "housed" in creation without collapse of the distinctions.
+-- The diagrams' progression and pillar structure suggest the 7th-day rest is the active operator that prevents t
+ 
+-**Questions**
+-
+-- The chapter's brevity and heavy reliance on the three diagrams (with pending neutral transcripts) — does the visual grammar here (especially the meta-space pillars and the final balance symbol on p157) introduce new elements or is it largely continuous with ch47-48 and earlier spatial syntax?
+-- Given the explicit ch14 and ch47 cross-references plus the post-ch48 placement, is this chapter intended as a calibration point for the space/time (or natural/artificial) pair before Part IV or later temple/knowledge material?
+-
++Grok emphasized Sabbath as mediating covenant and active operator. The 6+1 rhythm is not merely ethical or restorative but enacts a peace that lets creation house the creator without collapsing distinctions. Grok also stressed the diagram grammar: circle/time/natural change, square/space/artificial stability, cross or center as mediation, and the two-pillar meta-space structure. Grok kept a rigor note that the mechanism by which weekly rhythm creates meta-level hosting is still lightly specified.
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All three journals identify Sabbath as the balance between time and space, with land/sea, work/rest, natural/artificial, cyclical/straight, and dissolution/stability as linked expressions.
++- All three read Chapter 49 as responding to Chapter 48's ambivalent cyclical time: the destructive flood/collapse side becomes only one extreme, not the whole account of time.
++- All three treat "meta-space" as the positive claim of the chapter, not just an added flourish. Sabbath creates or reveals a higher inclusive space capable of hosting divine presence within creation.
++- All three see Chapter 14's meta-knowledge callback as load-bearing. The chapter invites comparison between knowing the creator beyond heaven/earth and hosting the creator beyond ordinary time/space.
++- All three warn against confusing the meta-space pillars with Chapter 47's regular-space pillars. Pageau's own footnote makes this a methodological checkpoint.
++- All three regard the diagrams on pages 155-157 as essential evidence, while also noting that neutral visual transcripts remain pending.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The strength of the "meta-operator" differs. Claude treats it as the chapter's strongest possible structural discovery; Codex and Grok accept the homology but keep it closer to a live intuition until a third instance or later explicit development appears.
++- The land/sea mapping has different weight across the journals. Claude sees Genesis 1 sea/dry-land boundary as a strong confirmation. Codex marks the land/sea phrase as evocative but under-supported in this chapter alone. Grok treats it as real but still an interpretive overlay on local Sabbath texts.
++- The social Sabbath layer is unevenly weighted. Codex makes Deuteronomy's liberation grounding and rest for servants, animals, and resident aliens a serious constraint on the cosmic reading. Claude's branch stays closer to creation, land/sea, and Genesis boundary. Grok names both creation and exodus motives but does not yet decide how they map onto Pageau's pair.
++- The chapter's section function is unresolved. Claude reads a possible pivot into a new time/space cosmology; Codex reads a completion of the prior Sabbath/Jubilee/Jericho movement; Grok treats it as both continuation and calibration.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- The second failure mode remains thin. Flood-like time-over-space dissolution is easy to see from Chapter 48 and the diagrams. Space-over-time as square reason absorbing nature needs later textual support before becoming a stable diagnostic category.
++- The council depends heavily on visual evidence. Each journal inspected diagrams directly, but the project still lacks neutral visual transcripts for these pages. Any future concept promotion should wait for that cleanup or remain explicitly image-observation based.
++- The Deuteronomy motive could correct the abstraction. Sabbath as creation order and Sabbath as liberation from servitude are both local biblical witnesses. The council has not yet resolved whether Pageau's time/space balance can carry both without flattening the social command.
++- The hosting language may be over-linked too early. Temple, body, Adamic mediation, breath, angels, and sacred space all resonate, but the chapter itself gives a compressed claim rather than a full temple argument.
++- The repeated form of "pillar" is a trap as well as a clue. It may mark a recurring visual syntax, but the chapter explicitly blocks a simple merger with the prior pillar thread.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Sabbath may be a positive limit: not only a restraint against chaos or overwork, but a higher hosting condition.
++- Meta-space may be the time/space analogue of meta-knowledge: a transcending union of a created pair that allows relation to the creator of both.
++- Sabbath may function as a temple-in-time or temporal hosting structure, but this should remain a question until Pageau connects it more explicitly.
++- The circle/square balance may become a useful visual grammar for reading natural transformation and artificial stability, if future chapters continue it.
++- Human participation in Sabbath rhythm may be cosmological enactment rather than only moral obedience, but Deuteronomy's liberation grounding must remain in view.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- `Sabbath as time-space balance`: first strong council marker in Chapter 49; tied to Chapter 48's cycle ambivalence and to local Sabbath texts.
++- `Meta-knowledge / meta-space homology`: possible broader pattern from Chapter 14 to Chapter 49; do not crystallize as a fixed meta-operator yet.
++- `Hosting the creator within creation`: possible bridge to temple/body/human mediation threads; keep provisional.
++- `Circle-square visual grammar`: diagrams make this central here; needs neutral transcript support.
++- `Two symmetric failure modes`: flood/dissolution versus rigid artificial stability; the second side needs later confirmation.
++- `Land/sea boundary as covenant`: Genesis boundary and flood imagery support the intuition, but Pageau's exact mapping needs further testing.
++- `Pillar recurrence with non-equivalence`: track repeated form without merging Chapter 47 regular-space pillars and Chapter 49 meta-space pillars.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.1:9-10`: opened from the land/sea boundary. It sharpens the sea/dry-land covenant intuition and may support Pageau's land/sea expression.
++- `GEN.2:1-3`: opened from the seventh-day rest pattern. It anchors Sabbath in creation completion, blessing, and sanctification.
++- `EXO.20:8-11`: opened from Pageau's creation-grounded Sabbath citation. It grounds Sabbath in heaven, earth, sea, and all within them.
++- `DEU.5:12-15`: opened from the cited Sabbath command. It adds liberation from servitude and rest for household, servants, animals, and resident alien, which should discipline any purely abstract cosmology.
++- `EXO.16:4-30`: Codex branch from manna. It makes Sabbath a training in measured reception: neither ordinary hoarding nor futile gathering.
++- `EXO.31:12-17`: Codex and Grok branch from covenant/sign language and tabernacle adjacency. It may matter if meta-space becomes temple or hosting.
++- `NEH.10:28-32`: Codex branch from covenant renewal. It connects Sabbath restraint, seventh-year release, debt remission, and temple support.
++- `2PE.3:5-13`: Codex curiosity branch from flood-and-rebuild language. It sharpened destructive dissolution versus promised renewal, but should not drive the Chapter 49 synthesis.
++- Deferred follow-up candidates: `JOB.38:8-11`, `PSA.104`, `GEN.8-9`, and land-Sabbath passages in `LEV.25-26`, if the boundary/rest theme recurs.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should the study track "meta-space" mainly as a temple/hosting thread, as a knowledge/transcendence homology with Chapter 14, or as both held separately for now?
++- How much should Deuteronomy's liberation motive constrain the council's reading of Pageau's cosmic Sabbath?
++- Is Chapter 49 best treated as a new time/space subsection, or as the balancing answer to the Chapter 48 Jubilee/Jericho cycle?
++- Should the page 155-157 diagrams receive neutral visual transcript cleanup before any Chapter 49 concept page is promoted?
+ 
+ ## What to watch in Chapter 50
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether Pageau develops the space-over-time failure mode beyond the brief "square reason" side of the diagram.
++- Whether "meta-space" returns as temple, liturgy, body, city, mountain, garden, or another hosting form.
++- Whether the meta-knowledge / meta-space homology receives a third instance or stays a local analogy.
++- Whether the two meta-space pillars remain distinct from Chapter 47's regular-space pillars.
++- Whether Sabbath remains tied to concrete social release, or the book continues mainly with cosmic abstraction.
++- Whether land/sea, flood, and dry-land boundary language returns with stronger textual support.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: optional only; none written in this synthesis step.
++- Protocol/wiki updates needed: consider neutral visual transcripts for pages 155-157 before promoting diagram-dependent concepts.
++- Do not crystallize yet: a general "meta-operator" schema, a fixed land/sea=time/space mapping, a merged pillar tracker, or a fully stable temple-in-time concept.
+
+codex
+The synthesis page has been replaced with a full council synthesis and no optional capture was written. I am running the requested validator plus the study-wiki lint now; if either fails, I will fix the page before reporting completion.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/bash -lc "rg -n '\\[Scribe:|\\[User-designated scribe:' wiki/sources/council-synthesis-ch049.md || true" in /home/ark/language-of-creation
+ succeeded in 0ms:
+hook: PostToolUse
+exec
+/bin/bash -lc 'test ! -e captures/pageau/loose/ch049.json && printf '"'no optional capture file\\n' || { printf 'capture exists\\n'; exit 1; }" in /home/ark/language-of-creation
+ succeeded in 0ms:
+no optional capture file
+
+hook: PostToolUse
+exec
+/bin/bash -lc 'python3 .codex/skills/loc-study-wiki/scripts/lint_study_wiki.py' in /home/ark/language-of-creation
+ succeeded in 0ms:
+LOC study wiki lint passed
+
+hook: PostToolUse
+exec
+/bin/bash -lc "python3 - <<'PY'
+from pathlib import Path
+from loc_core.capture import validate_council_synthesis_file
+print(validate_council_synthesis_file(Path('wiki/sources/council-synthesis-ch049.md'), Path.cwd()))
+PY" in /home/ark/language-of-creation
+ succeeded in 0ms:
+{'artifact': 'council_synthesis_validation', 'path': 'wiki/sources/council-synthesis-ch049.md', 'status': 'passed', 'errors': []}
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+diff --git a/wiki/sources/council-synthesis-ch049.md b/wiki/sources/council-synthesis-ch049.md
+index 70207ec1f7d0f4485c3df0384c041dd63d13cd53..9b507bffe1efc64df6b545250bc8ec3e4a76d1df
+--- a/wiki/sources/council-synthesis-ch049.md
++++ b/wiki/sources/council-synthesis-ch049.md
+@@ -1,8 +1,11 @@
+ ---
+ type: source
+ created: 2026-05-28
+-updated: 2026-05-28
+-sources: []
++updated: 2026-05-29
++sources:
++  - agent_wikis/codex/ch049-first-pass.md
++  - agent_wikis/claude/ch049-first-pass.md
++  - agent_wikis/grok/ch049-first-pass.md
+ tags: [loc, pageau, council, chapter-49]
+ confidence: medium
+ ---
+@@ -27,111 +30,101 @@
+ - None
+ 
+ ## Key movement
+-
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
+ 
+-## Agent perspectives
+-
+-### Codex
++The council reads Chapter 49 as a short but important elevation of the Sabbath question. Chapter 48 left cyclical time with an ambivalent force: release, Jubilee, collapse, Jericho, flood-like dissolution. Chapter 49 does not merely continue that narrative line. It widens the frame and treats Sabbath as the covenantal balance between time and space, or between sea-like transformation and land-like stability.
+ 
+-**What the chapter seemed to be doing**
+-
+-- Chapter 49 completes the movement expected from Chapter 48 by turning Sabbath/Jubilee/Jericho from a release-and-collapse problem into a balance problem. Pageau no longer leaves cyclical time as only restorative or destructive. He makes Sabbath the treaty line where time and space can coexist without one swallowing the other.
+-- The chapter reframes Sabbath as more than rest. Rest is the practical face of a larger cosmic peace between natural transformation and artificial stability. If time overextends, the result is flood-like dissolution. If space overextends, the result is a rational square that tries to absorb nature.
+-- The surprise is that Sabbath's positive end is not a return to undi
++The shared movement is from Sabbath as rest to Sabbath as cosmic peace. Time and space are both goods, but each becomes destructive when totalized. Time without stable space dissolves forms into flood and endless rebuilding. Space without living time hardens nature into artificial rational pattern. Sabbath is the center that preserves the gains of work while allowing renewal.
+ 
+-**Live intuitions**
++The constructive turn is "meta-space." The agents agree that Pageau is not only describing a defensive limit. He presents balanced Sabbath as the condition in which creation can host the creator without reducing God to one created pole. The chapter's explicit callback to Chapter 14's "meta-knowledge" makes this more than a local rest/work observation, but the council keeps the general pattern provisional until later chapters test it.
+ 
+-- Intuition: Sabbath may be Pageau's first fully positive account of a limit that does not merely restrain chaos but creates a higher hosting condition.
+-- Intuition: Chapter 49 may be correcting a temptation from Chapter 48: cyclical time is not a sacred solvent by itself. It becomes sacred when held in a Sabbath covenant with stable space.
+-- Intuition: "Meta-space" may be the spatial analogue of humanity's mediating vocation. It is not simply a place; it is a reconciled condition in which creation can bear the creator without collapse.
+-- Intuition: The chapter's balance is not symmetric neutrality. Space and time are both created goods, both dangerous when totalized, and both lifted only by
++## Agent perspectives
+ 
+-**Questions**
++### Codex
+ 
+-- Should "meta-space" be watched primarily as a temple/hosting thread, a knowledge/transcendence thread, or both?
+-- Do you want the council to treat `EXO.31` tabernacle/Sabbath adjacency as central evidence for this chapter, or only as a Codex curiosity branch?
+-- How strongly should Deuteronomy's liberation grounding constrain Pageau's cosmic reading of Sabbath?
+-- Should the page-155 and page-156 diagrams be prioritized for neutral transcript cleanup before synthesis?
++Codex emphasized Chapter 49 as a correction or completion of Chapter 48. Cyclical time is not sacred solvent by itself; it becomes livable when held in covenant with stable space. Codex also pressed the social and liturgical anchors of Sabbath through local Scripture branches, especially Exodus, Deuteronomy, manna, Sabbath as covenant sign, tabernacle adjacency, release, debt, servant, animal, and resident alien rest. This perspective guards the meta-space reading from becoming a purely abstract mechanism.
+ 
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
+-
+-A short chapter (3 pages) that pivots hard away from where Chapter 48 pointed. The ch48 council expected a Jericho/Jubilee continuation ("why is this 'I'"); instead Pageau zooms *out* from the legal/narrative specifics to the cosmological frame underneath them. The move is to lift **time** up to be a full cosmological axis paired with **space**, and then re-run the book's heaven/earth grammar on this new pair.
+-
+-Three nested claims:
+-
+-1. **Sabbath as covenant between space and time.** Not merely rest/renewal but a "cosmic covenant" — a peace treaty that lets space and time coexist instead of destroying each other in a "tug of war." He restates the same covenant as a deal between **land and sea
+-
+-**Live intuitions**
+-
+-*(marked as live intuitions, not conclusions)*
+-
+-- **Strongest:** Pageau is running a repeatable **meta-operator**. For a fundamental pair {A, B} that God creates both of, God is unreachable through "regular A/B" and is known/hosted only via a transcendent "meta-" union of the pair. heaven/earth → meta-knowledge (ch14); time/space → meta-space (ch49). The structural homology is `knowledge : space :: meta-knowledge : meta-space`. If this is real, it predicts further "meta-" pairs later and reframes the whole book as iterations of one transcendence move.
+-- **Sabbath = the time/space analogue of what knowledge/Adam was for heaven/earth.** The Sabbath is the *mediating union point* of time and sp
+-
+-**Questions**
+-
+-- Chapter 49 abandons the Jericho thread the ch48 council was tracking and goes abstract/cosmological. Is this the start of a new sub-section (time/space cosmology) rather than a Jericho-part-II? Knowing the Part/section boundary would calibrate how much carry-forward weight to give ch44-48's cyclical-time material.
+-- Is the "meta-operator" generalization (one transcendence move applied to successive pairs: heaven/earth→meta-knowledge, time/space→meta-space) a thread you want tracked now, or held until a third instance appears? It feels like a possible spine of the whole book, which is exactly when I want to be careful.
++Claude emphasized the abstraction pivot. The chapter shifts away from the expected Jericho/Jubilee continuation and turns time into a full cosmological axis paired with space. Claude's strongest intuition is that Pageau may be using a repeatable meta-pattern: when God creates both sides of a pair, God is not contained by either side but is known or hosted through a higher union of the pair. Claude also highlighted the weakness of the second failure mode: flood/time is vivid, while space-over-time as rational square remains thinner in the chapter.
+ 
+ ### Grok
+-
+-**What the chapter seemed to be doing**
+-
+-Chapter 49 presents the Sabbath as a cosmic covenantal balance or "sacred peace" between the opposed domains of space and time (also figured as land and sea, stability and transformation, artificial and natural, work and rest). Without this 7th-day pause, the two would destroy each other in endless flood-and-rebuild cycles.
+-
+-The defensive aspect prevents time's cycle from erasing spatial order (flood archetype) and prevents spatial/reason structures from over-ruling natural transformation. The positive aspect is that the balance itself elevates regular space into a "meta-space" capable of hosting the transcendent creator who cannot be contained in or known through regular space/knowledge (ex
+-
+-**Live intuitions**
+-
+-- The Sabbath functions as a *mediating covenant* that produces a "meta-space" (transcendent yet immanent hosting structure) precisely by holding the opposed principles in balanced coexistence rather than allowing either to dominate. This feels like a temporal analogue or extension of the spatial temple/body hosting and humanity-as-mediator threads encountered earlier.
+-- Human participation in the 6+1 rhythm (work/rest) is not merely ethical or restorative but cosmological: it enacts the peace that allows the creator to be "housed" in creation without collapse of the distinctions.
+-- The diagrams' progression and pillar structure suggest the 7th-day rest is the active operator that prevents t
+ 
+-**Questions**
+-
+-- The chapter's brevity and heavy reliance on the three diagrams (with pending neutral transcripts) — does the visual grammar here (especially the meta-space pillars and the final balance symbol on p157) introduce new elements or is it largely continuous with ch47-48 and earlier spatial syntax?
+-- Given the explicit ch14 and ch47 cross-references plus the post-ch48 placement, is this chapter intended as a calibration point for the space/time (or natural/artificial) pair before Part IV or later temple/knowledge material?
+-
++Grok emphasized Sabbath as mediating covenant and active operator. The 6+1 rhythm is not merely ethical or restorative but enacts a peace that lets creation house the creator without collapsing distinctions. Grok also stressed the diagram grammar: circle/time/natural change, square/space/artificial stability, cross or center as mediation, and the two-pillar meta-space structure. Grok kept a rigor note that the mechanism by which weekly rhythm creates meta-level hosting is still lightly specified.
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All three journals identify Sabbath as the balance between time and space, with land/sea, work/rest, natural/artificial, cyclical/straight, and dissolution/stability as linked expressions.
++- All three read Chapter 49 as responding to Chapter 48's ambivalent cyclical time: the destructive flood/collapse side becomes only one extreme, not the whole account of time.
++- All three treat "meta-space" as the positive claim of the chapter, not just an added flourish. Sabbath creates or reveals a higher inclusive space capable of hosting divine presence within creation.
++- All three see Chapter 14's meta-knowledge callback as load-bearing. The chapter invites comparison between knowing the creator beyond heaven/earth and hosting the creator beyond ordinary time/space.
++- All three warn against confusing the meta-space pillars with Chapter 47's regular-space pillars. Pageau's own footnote makes this a methodological checkpoint.
++- All three regard the diagrams on pages 155-157 as essential evidence, while also noting that neutral visual transcripts remain pending.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The strength of the "meta-operator" differs. Claude treats it as the chapter's strongest possible structural discovery; Codex and Grok accept the homology but keep it closer to a live intuition until a third instance or later explicit development appears.
++- The land/sea mapping has different weight across the journals. Claude sees Genesis 1 sea/dry-land boundary as a strong confirmation. Codex marks the land/sea phrase as evocative but under-supported in this chapter alone. Grok treats it as real but still an interpretive overlay on local Sabbath texts.
++- The social Sabbath layer is unevenly weighted. Codex makes Deuteronomy's liberation grounding and rest for servants, animals, and resident aliens a serious constraint on the cosmic reading. Claude's branch stays closer to creation, land/sea, and Genesis boundary. Grok names both creation and exodus motives but does not yet decide how they map onto Pageau's pair.
++- The chapter's section function is unresolved. Claude reads a possible pivot into a new time/space cosmology; Codex reads a completion of the prior Sabbath/Jubilee/Jericho movement; Grok treats it as both continuation and calibration.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- The second failure mode remains thin. Flood-like time-over-space dissolution is easy to see from Chapter 48 and the diagrams. Space-over-time as square reason absorbing nature needs later textual support before becoming a stable diagnostic category.
++- The council depends heavily on visual evidence. Each journal inspected diagrams directly, but the project still lacks neutral visual transcripts for these pages. Any future concept promotion should wait for that cleanup or remain explicitly image-observation based.
++- The Deuteronomy motive could correct the abstraction. Sabbath as creation order and Sabbath as liberation from servitude are both local biblical witnesses. The council has not yet resolved whether Pageau's time/space balance can carry both without flattening the social command.
++- The hosting language may be over-linked too early. Temple, body, Adamic mediation, breath, angels, and sacred space all resonate, but the chapter itself gives a compressed claim rather than a full temple argument.
++- The repeated form of "pillar" is a trap as well as a clue. It may mark a recurring visual syntax, but the chapter explicitly blocks a simple merger with the prior pillar thread.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Sabbath may be a positive limit: not only a restraint against chaos or overwork, but a higher hosting condition.
++- Meta-space may be the time/space analogue of meta-knowledge: a transcending union of a created pair that allows relation to the creator of both.
++- Sabbath may function as a temple-in-time or temporal hosting structure, but this should remain a question until Pageau connects it more explicitly.
++- The circle/square balance may become a useful visual grammar for reading natural transformation and artificial stability, if future chapters continue it.
++- Human participation in Sabbath rhythm may be cosmological enactment rather than only moral obedience, but Deuteronomy's liberation grounding must remain in view.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- `Sabbath as time-space balance`: first strong council marker in Chapter 49; tied to Chapter 48's cycle ambivalence and to local Sabbath texts.
++- `Meta-knowledge / meta-space homology`: possible broader pattern from Chapter 14 to Chapter 49; do not crystallize as a fixed meta-operator yet.
++- `Hosting the creator within creation`: possible bridge to temple/body/human mediation threads; keep provisional.
++- `Circle-square visual grammar`: diagrams make this central here; needs neutral transcript support.
++- `Two symmetric failure modes`: flood/dissolution versus rigid artificial stability; the second side needs later confirmation.
++- `Land/sea boundary as covenant`: Genesis boundary and flood imagery support the intuition, but Pageau's exact mapping needs further testing.
++- `Pillar recurrence with non-equivalence`: track repeated form without merging Chapter 47 regular-space pillars and Chapter 49 meta-space pillars.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.1:9-10`: opened from the land/sea boundary. It sharpens the sea/dry-land covenant intuition and may support Pageau's land/sea expression.
++- `GEN.2:1-3`: opened from the seventh-day rest pattern. It anchors Sabbath in creation completion, blessing, and sanctification.
++- `EXO.20:8-11`: opened from Pageau's creation-grounded Sabbath citation. It grounds Sabbath in heaven, earth, sea, and all within them.
++- `DEU.5:12-15`: opened from the cited Sabbath command. It adds liberation from servitude and rest for household, servants, animals, and resident alien, which should discipline any purely abstract cosmology.
++- `EXO.16:4-30`: Codex branch from manna. It makes Sabbath a training in measured reception: neither ordinary hoarding nor futile gathering.
++- `EXO.31:12-17`: Codex and Grok branch from covenant/sign language and tabernacle adjacency. It may matter if meta-space becomes temple or hosting.
++- `NEH.10:28-32`: Codex branch from covenant renewal. It connects Sabbath restraint, seventh-year release, debt remission, and temple support.
++- `2PE.3:5-13`: Codex curiosity branch from flood-and-rebuild language. It sharpened destructive dissolution versus promised renewal, but should not drive the Chapter 49 synthesis.
++- Deferred follow-up candidates: `JOB.38:8-11`, `PSA.104`, `GEN.8-9`, and land-Sabbath passages in `LEV.25-26`, if the boundary/rest theme recurs.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should the study track "meta-space" mainly as a temple/hosting thread, as a knowledge/transcendence homology with Chapter 14, or as both held separately for now?
++- How much should Deuteronomy's liberation motive constrain the council's reading of Pageau's cosmic Sabbath?
++- Is Chapter 49 best treated as a new time/space subsection, or as the balancing answer to the Chapter 48 Jubilee/Jericho cycle?
++- Should the page 155-157 diagrams receive neutral visual transcript cleanup before any Chapter 49 concept page is promoted?
+ 
+ ## What to watch in Chapter 50
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether Pageau develops the space-over-time failure mode beyond the brief "square reason" side of the diagram.
++- Whether "meta-space" returns as temple, liturgy, body, city, mountain, garden, or another hosting form.
++- Whether the meta-knowledge / meta-space homology receives a third instance or stays a local analogy.
++- Whether the two meta-space pillars remain distinct from Chapter 47's regular-space pillars.
++- Whether Sabbath remains tied to concrete social release, or the book continues mainly with cosmic abstraction.
++- Whether land/sea, flood, and dry-land boundary language returns with stronger textual support.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: optional only; none written in this synthesis step.
++- Protocol/wiki updates needed: consider neutral visual transcripts for pages 155-157 before promoting diagram-dependent concepts.
++- Do not crystallize yet: a general "meta-operator" schema, a fixed land/sea=time/space mapping, a merged pillar tracker, or a fully stable temple-in-time concept.
+
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+/bin/bash -lc 'git status --short wiki/sources/council-synthesis-ch049.md captures/pageau/loose/ch049.json agent_wikis/codex/ch049-first-pass.md agent_wikis/claude/ch049-first-pass.md agent_wikis/grok/ch049-first-pass.md' in /home/ark/language-of-creation
+ succeeded in 0ms:
+?? agent_wikis/claude/ch049-first-pass.md
+?? agent_wikis/codex/ch049-first-pass.md
+?? agent_wikis/grok/ch049-first-pass.md
+?? wiki/sources/council-synthesis-ch049.md
+
+hook: PostToolUse
+hook: PostToolUse Completed
+diff --git a/wiki/sources/council-synthesis-ch049.md b/wiki/sources/council-synthesis-ch049.md
+index 70207ec1f7d0f4485c3df0384c041dd63d13cd53..9b507bffe1efc64df6b545250bc8ec3e4a76d1df
+--- a/wiki/sources/council-synthesis-ch049.md
++++ b/wiki/sources/council-synthesis-ch049.md
+@@ -1,8 +1,11 @@
+ ---
+ type: source
+ created: 2026-05-28
+-updated: 2026-05-28
+-sources: []
++updated: 2026-05-29
++sources:
++  - agent_wikis/codex/ch049-first-pass.md
++  - agent_wikis/claude/ch049-first-pass.md
++  - agent_wikis/grok/ch049-first-pass.md
+ tags: [loc, pageau, council, chapter-49]
+ confidence: medium
+ ---
+@@ -27,111 +30,101 @@
+ - None
+ 
+ ## Key movement
+-
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
+ 
+-## Agent perspectives
+-
+-### Codex
++The council reads Chapter 49 as a short but important elevation of the Sabbath question. Chapter 48 left cyclical time with an ambivalent force: release, Jubilee, collapse, Jericho, flood-like dissolution. Chapter 49 does not merely continue that narrative line. It widens the frame and treats Sabbath as the covenantal balance between time and space, or between sea-like transformation and land-like stability.
+ 
+-**What the chapter seemed to be doing**
+-
+-- Chapter 49 completes the movement expected from Chapter 48 by turning Sabbath/Jubilee/Jericho from a release-and-collapse problem into a balance problem. Pageau no longer leaves cyclical time as only restorative or destructive. He makes Sabbath the treaty line where time and space can coexist without one swallowing the other.
+-- The chapter reframes Sabbath as more than rest. Rest is the practical face of a larger cosmic peace between natural transformation and artificial stability. If time overextends, the result is flood-like dissolution. If space overextends, the result is a rational square that tries to absorb nature.
+-- The surprise is that Sabbath's positive end is not a return to undi
++The shared movement is from Sabbath as rest to Sabbath as cosmic peace. Time and space are both goods, but each becomes destructive when totalized. Time without stable space dissolves forms into flood and endless rebuilding. Space without living time hardens nature into artificial rational pattern. Sabbath is the center that preserves the gains of work while allowing renewal.
+ 
+-**Live intuitions**
++The constructive turn is "meta-space." The agents agree that Pageau is not only describing a defensive limit. He presents balanced Sabbath as the condition in which creation can host the creator without reducing God to one created pole. The chapter's explicit callback to Chapter 14's "meta-knowledge" makes this more than a local rest/work observation, but the council keeps the general pattern provisional until later chapters test it.
+ 
+-- Intuition: Sabbath may be Pageau's first fully positive account of a limit that does not merely restrain chaos but creates a higher hosting condition.
+-- Intuition: Chapter 49 may be correcting a temptation from Chapter 48: cyclical time is not a sacred solvent by itself. It becomes sacred when held in a Sabbath covenant with stable space.
+-- Intuition: "Meta-space" may be the spatial analogue of humanity's mediating vocation. It is not simply a place; it is a reconciled condition in which creation can bear the creator without collapse.
+-- Intuition: The chapter's balance is not symmetric neutrality. Space and time are both created goods, both dangerous when totalized, and both lifted only by
++## Agent perspectives
+ 
+-**Questions**
++### Codex
+ 
+-- Should "meta-space" be watched primarily as a temple/hosting thread, a knowledge/transcendence thread, or both?
+-- Do you want the council to treat `EXO.31` tabernacle/Sabbath adjacency as central evidence for this chapter, or only as a Codex curiosity branch?
+-- How strongly should Deuteronomy's liberation grounding constrain Pageau's cosmic reading of Sabbath?
+-- Should the page-155 and page-156 diagrams be prioritized for neutral transcript cleanup before synthesis?
++Codex emphasized Chapter 49 as a correction or completion of Chapter 48. Cyclical time is not sacred solvent by itself; it becomes livable when held in covenant with stable space. Codex also pressed the social and liturgical anchors of Sabbath through local Scripture branches, especially Exodus, Deuteronomy, manna, Sabbath as covenant sign, tabernacle adjacency, release, debt, servant, animal, and resident alien rest. This perspective guards the meta-space reading from becoming a purely abstract mechanism.
+ 
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
+-
+-A short chapter (3 pages) that pivots hard away from where Chapter 48 pointed. The ch48 council expected a Jericho/Jubilee continuation ("why is this 'I'"); instead Pageau zooms *out* from the legal/narrative specifics to the cosmological frame underneath them. The move is to lift **time** up to be a full cosmological axis paired with **space**, and then re-run the book's heaven/earth grammar on this new pair.
+-
+-Three nested claims:
+-
+-1. **Sabbath as covenant between space and time.** Not merely rest/renewal but a "cosmic covenant" — a peace treaty that lets space and time coexist instead of destroying each other in a "tug of war." He restates the same covenant as a deal between **land and sea
+-
+-**Live intuitions**
+-
+-*(marked as live intuitions, not conclusions)*
+-
+-- **Strongest:** Pageau is running a repeatable **meta-operator**. For a fundamental pair {A, B} that God creates both of, God is unreachable through "regular A/B" and is known/hosted only via a transcendent "meta-" union of the pair. heaven/earth → meta-knowledge (ch14); time/space → meta-space (ch49). The structural homology is `knowledge : space :: meta-knowledge : meta-space`. If this is real, it predicts further "meta-" pairs later and reframes the whole book as iterations of one transcendence move.
+-- **Sabbath = the time/space analogue of what knowledge/Adam was for heaven/earth.** The Sabbath is the *mediating union point* of time and sp
+-
+-**Questions**
+-
+-- Chapter 49 abandons the Jericho thread the ch48 council was tracking and goes abstract/cosmological. Is this the start of a new sub-section (time/space cosmology) rather than a Jericho-part-II? Knowing the Part/section boundary would calibrate how much carry-forward weight to give ch44-48's cyclical-time material.
+-- Is the "meta-operator" generalization (one transcendence move applied to successive pairs: heaven/earth→meta-knowledge, time/space→meta-space) a thread you want tracked now, or held until a third instance appears? It feels like a possible spine of the whole book, which is exactly when I want to be careful.
++Claude emphasized the abstraction pivot. The chapter shifts away from the expected Jericho/Jubilee continuation and turns time into a full cosmological axis paired with space. Claude's strongest intuition is that Pageau may be using a repeatable meta-pattern: when God creates both sides of a pair, God is not contained by either side but is known or hosted through a higher union of the pair. Claude also highlighted the weakness of the second failure mode: flood/time is vivid, while space-over-time as rational square remains thinner in the chapter.
+ 
+ ### Grok
+-
+-**What the chapter seemed to be doing**
+-
+-Chapter 49 presents the Sabbath as a cosmic covenantal balance or "sacred peace" between the opposed domains of space and time (also figured as land and sea, stability and transformation, artificial and natural, work and rest). Without this 7th-day pause, the two would destroy each other in endless flood-and-rebuild cycles.
+-
+-The defensive aspect prevents time's cycle from erasing spatial order (flood archetype) and prevents spatial/reason structures from over-ruling natural transformation. The positive aspect is that the balance itself elevates regular space into a "meta-space" capable of hosting the transcendent creator who cannot be contained in or known through regular space/knowledge (ex
+-
+-**Live intuitions**
+-
+-- The Sabbath functions as a *mediating covenant* that produces a "meta-space" (transcendent yet immanent hosting structure) precisely by holding the opposed principles in balanced coexistence rather than allowing either to dominate. This feels like a temporal analogue or extension of the spatial temple/body hosting and humanity-as-mediator threads encountered earlier.
+-- Human participation in the 6+1 rhythm (work/rest) is not merely ethical or restorative but cosmological: it enacts the peace that allows the creator to be "housed" in creation without collapse of the distinctions.
+-- The diagrams' progression and pillar structure suggest the 7th-day rest is the active operator that prevents t
+ 
+-**Questions**
+-
+-- The chapter's brevity and heavy reliance on the three diagrams (with pending neutral transcripts) — does the visual grammar here (especially the meta-space pillars and the final balance symbol on p157) introduce new elements or is it largely continuous with ch47-48 and earlier spatial syntax?
+-- Given the explicit ch14 and ch47 cross-references plus the post-ch48 placement, is this chapter intended as a calibration point for the space/time (or natural/artificial) pair before Part IV or later temple/knowledge material?
+-
++Grok emphasized Sabbath as mediating covenant and active operator. The 6+1 rhythm is not merely ethical or restorative but enacts a peace that lets creation house the creator without collapsing distinctions. Grok also stressed the diagram grammar: circle/time/natural change, square/space/artificial stability, cross or center as mediation, and the two-pillar meta-space structure. Grok kept a rigor note that the mechanism by which weekly rhythm creates meta-level hosting is still lightly specified.
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All three journals identify Sabbath as the balance between time and space, with land/sea, work/rest, natural/artificial, cyclical/straight, and dissolution/stability as linked expressions.
++- All three read Chapter 49 as responding to Chapter 48's ambivalent cyclical time: the destructive flood/collapse side becomes only one extreme, not the whole account of time.
++- All three treat "meta-space" as the positive claim of the chapter, not just an added flourish. Sabbath creates or reveals a higher inclusive space capable of hosting divine presence within creation.
++- All three see Chapter 14's meta-knowledge callback as load-bearing. The chapter invites comparison between knowing the creator beyond heaven/earth and hosting the creator beyond ordinary time/space.
++- All three warn against confusing the meta-space pillars with Chapter 47's regular-space pillars. Pageau's own footnote makes this a methodological checkpoint.
++- All three regard the diagrams on pages 155-157 as essential evidence, while also noting that neutral visual transcripts remain pending.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The strength of the "meta-operator" differs. Claude treats it as the chapter's strongest possible structural discovery; Codex and Grok accept the homology but keep it closer to a live intuition until a third instance or later explicit development appears.
++- The land/sea mapping has different weight across the journals. Claude sees Genesis 1 sea/dry-land boundary as a strong confirmation. Codex marks the land/sea phrase as evocative but under-supported in this chapter alone. Grok treats it as real but still an interpretive overlay on local Sabbath texts.
++- The social Sabbath layer is unevenly weighted. Codex makes Deuteronomy's liberation grounding and rest for servants, animals, and resident aliens a serious constraint on the cosmic reading. Claude's branch stays closer to creation, land/sea, and Genesis boundary. Grok names both creation and exodus motives but does not yet decide how they map onto Pageau's pair.
++- The chapter's section function is unresolved. Claude reads a possible pivot into a new time/space cosmology; Codex reads a completion of the prior Sabbath/Jubilee/Jericho movement; Grok treats it as both continuation and calibration.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- The second failure mode remains thin. Flood-like time-over-space dissolution is easy to see from Chapter 48 and the diagrams. Space-over-time as square reason absorbing nature needs later textual support before becoming a stable diagnostic category.
++- The council depends heavily on visual evidence. Each journal inspected diagrams directly, but the project still lacks neutral visual transcripts for these pages. Any future concept promotion should wait for that cleanup or remain explicitly image-observation based.
++- The Deuteronomy motive could correct the abstraction. Sabbath as creation order and Sabbath as liberation from servitude are both local biblical witnesses. The council has not yet resolved whether Pageau's time/space balance can carry both without flattening the social command.
++- The hosting language may be over-linked too early. Temple, body, Adamic mediation, breath, angels, and sacred space all resonate, but the chapter itself gives a compressed claim rather than a full temple argument.
++- The repeated form of "pillar" is a trap as well as a clue. It may mark a recurring visual syntax, but the chapter explicitly blocks a simple merger with the prior pillar thread.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Sabbath may be a positive limit: not only a restraint against chaos or overwork, but a higher hosting condition.
++- Meta-space may be the time/space analogue of meta-knowledge: a transcending union of a created pair that allows relation to the creator of both.
++- Sabbath may function as a temple-in-time or temporal hosting structure, but this should remain a question until Pageau connects it more explicitly.
++- The circle/square balance may become a useful visual grammar for reading natural transformation and artificial stability, if future chapters continue it.
++- Human participation in Sabbath rhythm may be cosmological enactment rather than only moral obedience, but Deuteronomy's liberation grounding must remain in view.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- `Sabbath as time-space balance`: first strong council marker in Chapter 49; tied to Chapter 48's cycle ambivalence and to local Sabbath texts.
++- `Meta-knowledge / meta-space homology`: possible broader pattern from Chapter 14 to Chapter 49; do not crystallize as a fixed meta-operator yet.
++- `Hosting the creator within creation`: possible bridge to temple/body/human mediation threads; keep provisional.
++- `Circle-square visual grammar`: diagrams make this central here; needs neutral transcript support.
++- `Two symmetric failure modes`: flood/dissolution versus rigid artificial stability; the second side needs later confirmation.
++- `Land/sea boundary as covenant`: Genesis boundary and flood imagery support the intuition, but Pageau's exact mapping needs further testing.
++- `Pillar recurrence with non-equivalence`: track repeated form without merging Chapter 47 regular-space pillars and Chapter 49 meta-space pillars.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.1:9-10`: opened from the land/sea boundary. It sharpens the sea/dry-land covenant intuition and may support Pageau's land/sea expression.
++- `GEN.2:1-3`: opened from the seventh-day rest pattern. It anchors Sabbath in creation completion, blessing, and sanctification.
++- `EXO.20:8-11`: opened from Pageau's creation-grounded Sabbath citation. It grounds Sabbath in heaven, earth, sea, and all within them.
++- `DEU.5:12-15`: opened from the cited Sabbath command. It adds liberation from servitude and rest for household, servants, animals, and resident alien, which should discipline any purely abstract cosmology.
++- `EXO.16:4-30`: Codex branch from manna. It makes Sabbath a training in measured reception: neither ordinary hoarding nor futile gathering.
++- `EXO.31:12-17`: Codex and Grok branch from covenant/sign language and tabernacle adjacency. It may matter if meta-space becomes temple or hosting.
++- `NEH.10:28-32`: Codex branch from covenant renewal. It connects Sabbath restraint, seventh-year release, debt remission, and temple support.
++- `2PE.3:5-13`: Codex curiosity branch from flood-and-rebuild language. It sharpened destructive dissolution versus promised renewal, but should not drive the Chapter 49 synthesis.
++- Deferred follow-up candidates: `JOB.38:8-11`, `PSA.104`, `GEN.8-9`, and land-Sabbath passages in `LEV.25-26`, if the boundary/rest theme recurs.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should the study track "meta-space" mainly as a temple/hosting thread, as a knowledge/transcendence homology with Chapter 14, or as both held separately for now?
++- How much should Deuteronomy's liberation motive constrain the council's reading of Pageau's cosmic Sabbath?
++- Is Chapter 49 best treated as a new time/space subsection, or as the balancing answer to the Chapter 48 Jubilee/Jericho cycle?
++- Should the page 155-157 diagrams receive neutral visual transcript cleanup before any Chapter 49 concept page is promoted?
+ 
+ ## What to watch in Chapter 50
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether Pageau develops the space-over-time failure mode beyond the brief "square reason" side of the diagram.
++- Whether "meta-space" returns as temple, liturgy, body, city, mountain, garden, or another hosting form.
++- Whether the meta-knowledge / meta-space homology receives a third instance or stays a local analogy.
++- Whether the two meta-space pillars remain distinct from Chapter 47's regular-space pillars.
++- Whether Sabbath remains tied to concrete social release, or the book continues mainly with cosmic abstraction.
++- Whether land/sea, flood, and dry-land boundary language returns with stronger textual support.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: optional only; none written in this synthesis step.
++- Protocol/wiki updates needed: consider neutral visual transcripts for pages 155-157 before promoting diagram-dependent concepts.
++- Do not crystallize yet: a general "meta-operator" schema, a fixed land/sea=time/space mapping, a merged pillar tracker, or a fully stable temple-in-time concept.
+
+codex
+Completed Chapter 49 council synthesis.
+
+Path: [wiki/sources/council-synthesis-ch049.md](/home/ark/language-of-creation/wiki/sources/council-synthesis-ch049.md)
+
+Validation passed:
+`{'artifact': 'council_synthesis_validation', 'path': 'wiki/sources/council-synthesis-ch049.md', 'status': 'passed', 'errors': []}`
+
+Also verified:
+- all three journals passed the requested readiness check
+- study wiki lint passed
+- no `captures/pageau/loose/ch049.json` was written
+- no `[Scribe:` or `[User-designated scribe:` placeholders remain
+diff --git a/wiki/sources/council-synthesis-ch049.md b/wiki/sources/council-synthesis-ch049.md
+index 70207ec1f7d0f4485c3df0384c041dd63d13cd53..9b507bffe1efc64df6b545250bc8ec3e4a76d1df
+--- a/wiki/sources/council-synthesis-ch049.md
++++ b/wiki/sources/council-synthesis-ch049.md
+@@ -1,8 +1,11 @@
+ ---
+ type: source
+ created: 2026-05-28
+-updated: 2026-05-28
+-sources: []
++updated: 2026-05-29
++sources:
++  - agent_wikis/codex/ch049-first-pass.md
++  - agent_wikis/claude/ch049-first-pass.md
++  - agent_wikis/grok/ch049-first-pass.md
+ tags: [loc, pageau, council, chapter-49]
+ confidence: medium
+ ---
+@@ -27,111 +30,101 @@
+ - None
+ 
+ ## Key movement
+-
+-- [User-designated scribe: summarize the chapter's movement across the council without replacing Pageau's text, and check against over-favoring your own first-pass journal.]
+ 
+-## Agent perspectives
+-
+-### Codex
++The council reads Chapter 49 as a short but important elevation of the Sabbath question. Chapter 48 left cyclical time with an ambivalent force: release, Jubilee, collapse, Jericho, flood-like dissolution. Chapter 49 does not merely continue that narrative line. It widens the frame and treats Sabbath as the covenantal balance between time and space, or between sea-like transformation and land-like stability.
+ 
+-**What the chapter seemed to be doing**
+-
+-- Chapter 49 completes the movement expected from Chapter 48 by turning Sabbath/Jubilee/Jericho from a release-and-collapse problem into a balance problem. Pageau no longer leaves cyclical time as only restorative or destructive. He makes Sabbath the treaty line where time and space can coexist without one swallowing the other.
+-- The chapter reframes Sabbath as more than rest. Rest is the practical face of a larger cosmic peace between natural transformation and artificial stability. If time overextends, the result is flood-like dissolution. If space overextends, the result is a rational square that tries to absorb nature.
+-- The surprise is that Sabbath's positive end is not a return to undi
++The shared movement is from Sabbath as rest to Sabbath as cosmic peace. Time and space are both goods, but each becomes destructive when totalized. Time without stable space dissolves forms into flood and endless rebuilding. Space without living time hardens nature into artificial rational pattern. Sabbath is the center that preserves the gains of work while allowing renewal.
+ 
+-**Live intuitions**
++The constructive turn is "meta-space." The agents agree that Pageau is not only describing a defensive limit. He presents balanced Sabbath as the condition in which creation can host the creator without reducing God to one created pole. The chapter's explicit callback to Chapter 14's "meta-knowledge" makes this more than a local rest/work observation, but the council keeps the general pattern provisional until later chapters test it.
+ 
+-- Intuition: Sabbath may be Pageau's first fully positive account of a limit that does not merely restrain chaos but creates a higher hosting condition.
+-- Intuition: Chapter 49 may be correcting a temptation from Chapter 48: cyclical time is not a sacred solvent by itself. It becomes sacred when held in a Sabbath covenant with stable space.
+-- Intuition: "Meta-space" may be the spatial analogue of humanity's mediating vocation. It is not simply a place; it is a reconciled condition in which creation can bear the creator without collapse.
+-- Intuition: The chapter's balance is not symmetric neutrality. Space and time are both created goods, both dangerous when totalized, and both lifted only by
++## Agent perspectives
+ 
+-**Questions**
++### Codex
+ 
+-- Should "meta-space" be watched primarily as a temple/hosting thread, a knowledge/transcendence thread, or both?
+-- Do you want the council to treat `EXO.31` tabernacle/Sabbath adjacency as central evidence for this chapter, or only as a Codex curiosity branch?
+-- How strongly should Deuteronomy's liberation grounding constrain Pageau's cosmic reading of Sabbath?
+-- Should the page-155 and page-156 diagrams be prioritized for neutral transcript cleanup before synthesis?
++Codex emphasized Chapter 49 as a correction or completion of Chapter 48. Cyclical time is not sacred solvent by itself; it becomes livable when held in covenant with stable space. Codex also pressed the social and liturgical anchors of Sabbath through local Scripture branches, especially Exodus, Deuteronomy, manna, Sabbath as covenant sign, tabernacle adjacency, release, debt, servant, animal, and resident alien rest. This perspective guards the meta-space reading from becoming a purely abstract mechanism.
+ 
+ ### Claude
+ 
+-**What the chapter seemed to be doing**
+-
+-A short chapter (3 pages) that pivots hard away from where Chapter 48 pointed. The ch48 council expected a Jericho/Jubilee continuation ("why is this 'I'"); instead Pageau zooms *out* from the legal/narrative specifics to the cosmological frame underneath them. The move is to lift **time** up to be a full cosmological axis paired with **space**, and then re-run the book's heaven/earth grammar on this new pair.
+-
+-Three nested claims:
+-
+-1. **Sabbath as covenant between space and time.** Not merely rest/renewal but a "cosmic covenant" — a peace treaty that lets space and time coexist instead of destroying each other in a "tug of war." He restates the same covenant as a deal between **land and sea
+-
+-**Live intuitions**
+-
+-*(marked as live intuitions, not conclusions)*
+-
+-- **Strongest:** Pageau is running a repeatable **meta-operator**. For a fundamental pair {A, B} that God creates both of, God is unreachable through "regular A/B" and is known/hosted only via a transcendent "meta-" union of the pair. heaven/earth → meta-knowledge (ch14); time/space → meta-space (ch49). The structural homology is `knowledge : space :: meta-knowledge : meta-space`. If this is real, it predicts further "meta-" pairs later and reframes the whole book as iterations of one transcendence move.
+-- **Sabbath = the time/space analogue of what knowledge/Adam was for heaven/earth.** The Sabbath is the *mediating union point* of time and sp
+-
+-**Questions**
+-
+-- Chapter 49 abandons the Jericho thread the ch48 council was tracking and goes abstract/cosmological. Is this the start of a new sub-section (time/space cosmology) rather than a Jericho-part-II? Knowing the Part/section boundary would calibrate how much carry-forward weight to give ch44-48's cyclical-time material.
+-- Is the "meta-operator" generalization (one transcendence move applied to successive pairs: heaven/earth→meta-knowledge, time/space→meta-space) a thread you want tracked now, or held until a third instance appears? It feels like a possible spine of the whole book, which is exactly when I want to be careful.
++Claude emphasized the abstraction pivot. The chapter shifts away from the expected Jericho/Jubilee continuation and turns time into a full cosmological axis paired with space. Claude's strongest intuition is that Pageau may be using a repeatable meta-pattern: when God creates both sides of a pair, God is not contained by either side but is known or hosted through a higher union of the pair. Claude also highlighted the weakness of the second failure mode: flood/time is vivid, while space-over-time as rational square remains thinner in the chapter.
+ 
+ ### Grok
+-
+-**What the chapter seemed to be doing**
+-
+-Chapter 49 presents the Sabbath as a cosmic covenantal balance or "sacred peace" between the opposed domains of space and time (also figured as land and sea, stability and transformation, artificial and natural, work and rest). Without this 7th-day pause, the two would destroy each other in endless flood-and-rebuild cycles.
+-
+-The defensive aspect prevents time's cycle from erasing spatial order (flood archetype) and prevents spatial/reason structures from over-ruling natural transformation. The positive aspect is that the balance itself elevates regular space into a "meta-space" capable of hosting the transcendent creator who cannot be contained in or known through regular space/knowledge (ex
+-
+-**Live intuitions**
+-
+-- The Sabbath functions as a *mediating covenant* that produces a "meta-space" (transcendent yet immanent hosting structure) precisely by holding the opposed principles in balanced coexistence rather than allowing either to dominate. This feels like a temporal analogue or extension of the spatial temple/body hosting and humanity-as-mediator threads encountered earlier.
+-- Human participation in the 6+1 rhythm (work/rest) is not merely ethical or restorative but cosmological: it enacts the peace that allows the creator to be "housed" in creation without collapse of the distinctions.
+-- The diagrams' progression and pillar structure suggest the 7th-day rest is the active operator that prevents t
+ 
+-**Questions**
+-
+-- The chapter's brevity and heavy reliance on the three diagrams (with pending neutral transcripts) — does the visual grammar here (especially the meta-space pillars and the final balance symbol on p157) introduce new elements or is it largely continuous with ch47-48 and earlier spatial syntax?
+-- Given the explicit ch14 and ch47 cross-references plus the post-ch48 placement, is this chapter intended as a calibration point for the space/time (or natural/artificial) pair before Part IV or later temple/knowledge material?
+-
++Grok emphasized Sabbath as mediating covenant and active operator. The 6+1 rhythm is not merely ethical or restorative but enacts a peace that lets creation house the creator without collapsing distinctions. Grok also stressed the diagram grammar: circle/time/natural change, square/space/artificial stability, cross or center as mediation, and the two-pillar meta-space structure. Grok kept a rigor note that the mechanism by which weekly rhythm creates meta-level hosting is still lightly specified.
+ 
+ ## Convergences
+ 
+-- [Scribe: compare recurring perceptions across agents.]
++- All three journals identify Sabbath as the balance between time and space, with land/sea, work/rest, natural/artificial, cyclical/straight, and dissolution/stability as linked expressions.
++- All three read Chapter 49 as responding to Chapter 48's ambivalent cyclical time: the destructive flood/collapse side becomes only one extreme, not the whole account of time.
++- All three treat "meta-space" as the positive claim of the chapter, not just an added flourish. Sabbath creates or reveals a higher inclusive space capable of hosting divine presence within creation.
++- All three see Chapter 14's meta-knowledge callback as load-bearing. The chapter invites comparison between knowing the creator beyond heaven/earth and hosting the creator beyond ordinary time/space.
++- All three warn against confusing the meta-space pillars with Chapter 47's regular-space pillars. Pageau's own footnote makes this a methodological checkpoint.
++- All three regard the diagrams on pages 155-157 as essential evidence, while also noting that neutral visual transcripts remain pending.
+ 
+ ## Productive disagreements
+ 
+-- [Scribe: preserve meaningful differences; do not flatten into consensus too early.]
++- The strength of the "meta-operator" differs. Claude treats it as the chapter's strongest possible structural discovery; Codex and Grok accept the homology but keep it closer to a live intuition until a third instance or later explicit development appears.
++- The land/sea mapping has different weight across the journals. Claude sees Genesis 1 sea/dry-land boundary as a strong confirmation. Codex marks the land/sea phrase as evocative but under-supported in this chapter alone. Grok treats it as real but still an interpretive overlay on local Sabbath texts.
++- The social Sabbath layer is unevenly weighted. Codex makes Deuteronomy's liberation grounding and rest for servants, animals, and resident aliens a serious constraint on the cosmic reading. Claude's branch stays closer to creation, land/sea, and Genesis boundary. Grok names both creation and exodus motives but does not yet decide how they map onto Pageau's pair.
++- The chapter's section function is unresolved. Claude reads a possible pivot into a new time/space cosmology; Codex reads a completion of the prior Sabbath/Jubilee/Jericho movement; Grok treats it as both continuation and calibration.
+ 
+ ## Blind spots and asymmetries
+ 
+-- [Scribe: name what only one agent noticed, or what all agents missed.]
++- The second failure mode remains thin. Flood-like time-over-space dissolution is easy to see from Chapter 48 and the diagrams. Space-over-time as square reason absorbing nature needs later textual support before becoming a stable diagnostic category.
++- The council depends heavily on visual evidence. Each journal inspected diagrams directly, but the project still lacks neutral visual transcripts for these pages. Any future concept promotion should wait for that cleanup or remain explicitly image-observation based.
++- The Deuteronomy motive could correct the abstraction. Sabbath as creation order and Sabbath as liberation from servitude are both local biblical witnesses. The council has not yet resolved whether Pageau's time/space balance can carry both without flattening the social command.
++- The hosting language may be over-linked too early. Temple, body, Adamic mediation, breath, angels, and sacred space all resonate, but the chapter itself gives a compressed claim rather than a full temple argument.
++- The repeated form of "pillar" is a trap as well as a clue. It may mark a recurring visual syntax, but the chapter explicitly blocks a simple merger with the prior pillar thread.
+ 
+ ## Live intuitions worth preserving
+ 
+-- [Scribe: keep as intuitions, not conclusions.]
++- Sabbath may be a positive limit: not only a restraint against chaos or overwork, but a higher hosting condition.
++- Meta-space may be the time/space analogue of meta-knowledge: a transcending union of a created pair that allows relation to the creator of both.
++- Sabbath may function as a temple-in-time or temporal hosting structure, but this should remain a question until Pageau connects it more explicitly.
++- The circle/square balance may become a useful visual grammar for reading natural transformation and artificial stability, if future chapters continue it.
++- Human participation in Sabbath rhythm may be cosmological enactment rather than only moral obedience, but Deuteronomy's liberation grounding must remain in view.
+ 
+ ## Candidate recurring threads
+ 
+-- [Scribe: name evidence-linked threads worth watching; link existing `[[concepts]]` when present, and create/update concept trackers when they help future reading.]
++- `Sabbath as time-space balance`: first strong council marker in Chapter 49; tied to Chapter 48's cycle ambivalence and to local Sabbath texts.
++- `Meta-knowledge / meta-space homology`: possible broader pattern from Chapter 14 to Chapter 49; do not crystallize as a fixed meta-operator yet.
++- `Hosting the creator within creation`: possible bridge to temple/body/human mediation threads; keep provisional.
++- `Circle-square visual grammar`: diagrams make this central here; needs neutral transcript support.
++- `Two symmetric failure modes`: flood/dissolution versus rigid artificial stability; the second side needs later confirmation.
++- `Land/sea boundary as covenant`: Genesis boundary and flood imagery support the intuition, but Pageau's exact mapping needs further testing.
++- `Pillar recurrence with non-equivalence`: track repeated form without merging Chapter 47 regular-space pillars and Chapter 49 meta-space pillars.
+ 
+ ## Scripture curiosities to revisit
+ 
+ Record exact local references and branch reasons; distinguish first-pass curiosity from deeper follow-up study.
+ 
+-- [Scribe: collect exact local references, branch triggers, what sharpened, and follow-up branches worth revisiting.]
++- `GEN.1:9-10`: opened from the land/sea boundary. It sharpens the sea/dry-land covenant intuition and may support Pageau's land/sea expression.
++- `GEN.2:1-3`: opened from the seventh-day rest pattern. It anchors Sabbath in creation completion, blessing, and sanctification.
++- `EXO.20:8-11`: opened from Pageau's creation-grounded Sabbath citation. It grounds Sabbath in heaven, earth, sea, and all within them.
++- `DEU.5:12-15`: opened from the cited Sabbath command. It adds liberation from servitude and rest for household, servants, animals, and resident alien, which should discipline any purely abstract cosmology.
++- `EXO.16:4-30`: Codex branch from manna. It makes Sabbath a training in measured reception: neither ordinary hoarding nor futile gathering.
++- `EXO.31:12-17`: Codex and Grok branch from covenant/sign language and tabernacle adjacency. It may matter if meta-space becomes temple or hosting.
++- `NEH.10:28-32`: Codex branch from covenant renewal. It connects Sabbath restraint, seventh-year release, debt remission, and temple support.
++- `2PE.3:5-13`: Codex curiosity branch from flood-and-rebuild language. It sharpened destructive dissolution versus promised renewal, but should not drive the Chapter 49 synthesis.
++- Deferred follow-up candidates: `JOB.38:8-11`, `PSA.104`, `GEN.8-9`, and land-Sabbath passages in `LEV.25-26`, if the boundary/rest theme recurs.
+ 
+ ## Questions for user dialogue
+ 
+-- [Scribe: choose the highest-leverage questions for the user walkthrough.]
++- Should the study track "meta-space" mainly as a temple/hosting thread, as a knowledge/transcendence homology with Chapter 14, or as both held separately for now?
++- How much should Deuteronomy's liberation motive constrain the council's reading of Pageau's cosmic Sabbath?
++- Is Chapter 49 best treated as a new time/space subsection, or as the balancing answer to the Chapter 48 Jubilee/Jericho cycle?
++- Should the page 155-157 diagrams receive neutral visual transcript cleanup before any Chapter 49 concept page is promoted?
+ 
+ ## What to watch in Chapter 50
+ 
+-- [Scribe: carry forward attention, not fixed vocabulary.]
++- Whether Pageau develops the space-over-time failure mode beyond the brief "square reason" side of the diagram.
++- Whether "meta-space" returns as temple, liturgy, body, city, mountain, garden, or another hosting form.
++- Whether the meta-knowledge / meta-space homology receives a third instance or stays a local analogy.
++- Whether the two meta-space pillars remain distinct from Chapter 47's regular-space pillars.
++- Whether Sabbath remains tied to concrete social release, or the book continues mainly with cosmic abstraction.
++- Whether land/sea, flood, and dry-land boundary language returns with stronger textual support.
+ 
+ ## Artifact consequences
+ 
+-- Scribe-owned loose capture updates needed:
+-- Protocol/wiki updates needed:
+-- Do not crystallize yet:
++- Scribe-owned loose capture updates needed: optional only; none written in this synthesis step.
++- Protocol/wiki updates needed: consider neutral visual transcripts for pages 155-157 before promoting diagram-dependent concepts.
++- Do not crystallize yet: a general "meta-operator" schema, a fixed land/sea=time/space mapping, a merged pillar tracker, or a fully stable temple-in-time concept.
+
+hook: Stop
+hook: Stop Completed
+tokens used
+42,135
+Completed Chapter 49 council synthesis.
+
+Path: [wiki/sources/council-synthesis-ch049.md](/home/ark/language-of-creation/wiki/sources/council-synthesis-ch049.md)
+
+Validation passed:
+`{'artifact': 'council_synthesis_validation', 'path': 'wiki/sources/council-synthesis-ch049.md', 'status': 'passed', 'errors': []}`
+
+Also verified:
+- all three journals passed the requested readiness check
+- study wiki lint passed
+- no `captures/pageau/loose/ch049.json` was written
+- no `[Scribe:` or `[User-designated scribe:` placeholders remain

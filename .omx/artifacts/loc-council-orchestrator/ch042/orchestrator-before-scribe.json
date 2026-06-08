@@ -1,0 +1,32 @@
+{
+  "artifact": "loc_council_orchestrator_run",
+  "status": "waiting_for_scribe",
+  "start": 42,
+  "end": 42,
+  "dry_run": false,
+  "results": [
+    {
+      "chapter": 42,
+      "chapter_slug": "ch042",
+      "status": "waiting_for_scribe",
+      "phase": "waiting_for_scribe",
+      "scribe_prompt": ".omx/artifacts/loc-council-orchestrator/ch042/scribe-prompt.md",
+      "synthesis_gate": {
+        "artifact": "council_synthesis_validation",
+        "path": "wiki/sources/council-synthesis-ch042.md",
+        "status": "failed",
+        "errors": [
+          "missing council synthesis",
+          "council synthesis is empty",
+          "council synthesis missing frontmatter",
+          "council synthesis frontmatter must include type: source",
+          "council synthesis missing title",
+          "council synthesis missing kind marker",
+          "council synthesis missing provisional status",
+          "council synthesis must link source agent journals"
+        ],
+        "timed_out": false
+      }
+    }
+  ]
+}
