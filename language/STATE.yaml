@@ -1,0 +1,44 @@
+# Machine-readable Phase 2 state. Updated by every run (charter §4 step 5).
+charter_version: 0.1.0
+charter_ratified: false
+cycle: 1
+current_pass: P1-evidence
+current_pass_status: pending          # pending | in_progress | complete
+runs_completed: 0
+last_run: null
+review_queue_open: 5                  # cap 7 — pause composition at cap
+
+# Per-primitive matrix.
+# ledger: none | stub | drafted-v0 | audited | composed
+# controls: none | drafted-v0 | attacked
+# evals: counts of cases passed
+primitives:
+  lowering-meaning-raising-matter:   {tier: A, maturity: emerging, ledger: drafted-v0, controls: drafted-v0, evals: {biblical: 0, participatory: 0}}
+  meta-cognitive-reading:            {tier: A, maturity: emerging, ledger: drafted-v0, controls: drafted-v0, evals: {biblical: 0, participatory: 0}}
+  microcosm-re-presentation:         {tier: A, maturity: emerging, ledger: drafted-v0, controls: drafted-v0, evals: {biblical: 0, participatory: 0}}
+  creation-as-language:              {tier: A, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  heaven-earth-cosmological-categories: {tier: A, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  knowledge-as-heaven-earth-union:   {tier: A, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  humanity-as-mediator:              {tier: A, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  linguistic-rules-of-symbolism:     {tier: A, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  symbol-as-fact-embodying-higher-truth: {tier: A, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  light-darkness-process-of-knowledge: {tier: A, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  spiritual-material-dimensions:     {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  ladder-pillar-axis-of-space:       {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  four-scales-of-humanity:           {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  wisdom-understanding-knowledge:    {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  authority-power-exchange:          {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  language-of-creation-reconstruction: {tier: C, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  diagram-as-visual-grammar:         {tier: C, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+
+eval_cases:
+  biblical-red-sea-microcosm:        {status: drafted-v0}
+  nonbiblical-platos-cave-metacognition: {status: drafted-v0}
+  system-build-runtime-lowering-raising: {status: drafted-v0}
+
+blockers:
+  - reorg commit pending locally (moves done from sandbox 2026-06-09; run
+    `git add -A` + commit + push — see REVIEW-QUEUE item 4)
+  - charter not yet ratified by Shane
