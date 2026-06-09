@@ -1,0 +1,90 @@
+# evidence-ledger.schema.yaml
+# Hardened from wiki/SCHEMA.md "Evidence ledger fields" + "Concept maturity".
+#
+# Every primitive carries exactly one evidence ledger. The ledger is not
+# bureaucracy. It is what makes the instrument safe to apply to texts it was
+# never derived from, AND it is an act of subordination: it keeps the composed
+# grammar answerable to its source (see PHASE-2-PLAN.md 2.1).
+#
+# Scripture is cited here as the wellspring the operation learns to read -- the
+# primary attestation -- never as a dataset the operation is scored against.
+
+schema_version: 0.1
+kind: evidence-ledger
+
+required:
+  - pageau_category_wording
+  - chapter_sources
+  - local_scripture_refs
+  - evidence_type
+  - overreach_risk
+  - next_test
+
+optional:
+  - translation_tensions
+  - diagram_status
+
+fields:
+
+  pageau_category_wording:
+    type: string_or_list
+    description: >-
+      Pageau's own category-defining wording. Name the operation from his
+      explanatory language, not from a chapter title or an agent paraphrase
+      when those differ (wiki/SCHEMA.md rule 5).
+
+  chapter_sources:
+    type: list
+    description: >-
+      Pageau chapters giving direct evidence. Cite the committed council pages
+      at wiki/sources/council-synthesis-chNNN.md so the evidence base stays
+      referenceable.
+
+  local_scripture_refs:
+    type: list
+    description: >-
+      Local OSB/LXX references (e.g. GEN.2:7, EXO.16:1-36). These are the
+      sacred, primary attestation the operation reads -- the standard that
+      lets us recognize the pattern at all -- not a corpus the operation is
+      proven against.
+
+  evidence_type:
+    type: enum_list
+    values:
+      - local-coherence
+      - cross-text-recurrence
+      - diagram-text-convergence
+      - explanatory-fruitfulness
+      - preserved-tension
+      - resistance
+      - deferred-question
+
+  translation_tensions:
+    type: string_or_list
+    description: >-
+      Pageau wording set beside local OSB/LXX wording wherever the difference
+      affects the reading. Record the tension; never flatten it.
+
+  diagram_status:
+    type: string
+    description: >-
+      Distinguish (a) Pageau's prose claims, (b) what is visibly present in a
+      diagram, and (c) pending neutral visual-transcript work.
+
+  overreach_risk:
+    type: string
+    description: >-
+      The specific over-application this operation invites. Mirrors the
+      primitive's controls.over_application_boundary.
+
+  next_test:
+    type: string
+    description: >-
+      The next passage, narrative, or built system that could confirm,
+      qualify, or overturn the reading.
+
+disagreement_policy:
+  rule: >-
+    Preserve council disagreement and resistance (wiki/SCHEMA.md rules 3 and 6).
+    Repeated fit does not become automatic stability. A ledger with no recorded
+    tension on a contested operation is suspect, not strong.
