@@ -1,103 +1,76 @@
-# Language of Creation — Agent Contract
+# Language of Creation — Agent Contract (Phase 2)
 
 ## Mission
 
-Build a clean-room, agent-native Orthodox symbolic intelligence laboratory.
-Phase 1 uses only:
+Compose a usable, evidence-disciplined **grammar for *reading* the Language of
+Creation**. Phase 1 (the study) learned to perceive; Phase 2 composes what was
+perceived into a portable instrument — a perception discipline of operations and
+relations, **not** a dictionary of symbols.
 
-- Orthodox Scripture mirror copied from the prior archive canonical substrate.
-- Matthieu Pageau, *The Language of Creation*, as source-private PDF plus neutral extraction.
+The working surface is `language/`. The evidence base is `wiki/` (cited, never
+imported wholesale). Read `PHASE-2-PLAN.md` and `CONTEXT.md` first.
 
-The aim is not a verse annotation database. The aim is to train agents in symbolic perception: how Scripture presents nested, recurring, transformation-rich symbolic fields.
+## The one guardrail that matters most
 
-## Clean-room boundary
+> The Language of Creation is the generative order of reality itself, and
+> **Scripture is its sacred, authoritative encoding** — the wellspring, not a
+> test corpus. What we compose is downstream and fallible, always answerable to
+> the source. Other narratives and built systems carry the patterns by
+> participation.
 
-Hard exclusions for Phase 1:
+If you ever call the composed vocabulary "the language," or treat Scripture as a
+corpus/dataset/test set, **stop** — that inversion is the single failure mode that
+cannot be fixed by later editing. It is enforced as `language/controls.md` C0.
 
-- Do not import old Pageau symbolic maps, verse indexes, embeddings, graph annotations, per-chapter analyses, or polarity/operation/scale schemas.
-- Do not use prior symbolic categories as governing schema unless they re-emerge from fresh sequential reading.
-- Do not add Orthodox witness/commentary yet. That layer begins after the initial Pageau+Scripture method stabilizes.
+## Evidence discipline (every primitive)
 
-Allowed Phase 1 sources:
+- Carries an **evidence ledger** (`language/schemas/evidence-ledger.schema.yaml`):
+  sources, disagreements, a falsifier, and an over-application boundary.
+- **Preserve disagreement and resistance.** Repeated fit is not automatic
+  stability.
+- **State a falsifier** — "this reading is wrong if …". No falsifier → decoration,
+  not grammar.
+- **Respect the over-application boundary.** Resemblance is not re-presentation.
+- **Promotion is earned** (`emerging → stable → promoted`) by recurrence +
+  cross-narrative transfer + the user's judgment. The transfer test gates
+  `stable`: recognize the pattern in a participatory instance without collapsing
+  into vague analogy or paraphrase.
 
-- `sources/scripture/osb_markdown/` local-only Scripture mirror.
-- `sources/pageau/language-of-creation.pdf` local-only PDF.
-- `sources/pageau/chapter_boundaries.json` neutral source-location metadata only.
+Run `language/controls.md` as an active checklist when composing a primitive or
+reading a sentence with the grammar.
+
+## Hard rules (carried from Phase 1)
+
+- Do **not** import old symbolic maps, embeddings, graphs, verse indexes, or old
+  chapter analyses. The grammar re-emerges from the study's own evidence.
+- Name operations from **Pageau's category-defining wording**, not a chapter title
+  or agent paraphrase when those differ.
+- The committed source substrate **stays committed** (private-repo decision); do
+  not re-gitignore it.
+- The **archive boundary**: `archive/phase-1-study/` holds study machinery
+  (extraction/council pipeline, study skills, method ADRs). Do not pull it into a
+  Phase 2 working context; reference findings in `wiki/` instead.
+- The **Orthodox witness layer** remains a deliberate aperture — enters only after
+  the language stabilizes, marked, never imported prematurely.
+- Use **plan mode** before a large reorg; use `git mv` to preserve history.
 
 ## Documentation style
 
-Prefer agent-native artifacts over human prose:
+Agent-native: YAML/JSON for contracts, schemas, cases, evals; Markdown where it
+improves agent retrieval. Keep provenance explicit and claims reversible and
+status-tagged.
 
-- YAML/JSON/JSONL for contracts, manifests, schemas, cases, evals.
-- Markdown only when it improves agent retrieval or local issue workflows.
-- Keep source provenance explicit.
-- Keep claims reversible and status-tagged.
+## Generic project-agent conventions (retained)
 
-## Extraction principles
+- **Issue tracker** — local markdown under `.scratch/<feature-slug>/`. See
+  `docs/agents/issue-tracker.md`.
+- **Triage labels** — `needs-triage`, `needs-info`, `ready-for-agent`,
+  `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+- **Domain docs** — read `CONTEXT.md` and relevant `docs/adr/` before
+  architecture, diagnosis, or planning work. See `docs/agents/domain.md`.
 
-- First preserve source material neutrally; interpret later.
-- Pageau diagrams/pages are evidence, not pre-interpreted during extraction.
-- Full verbatim source text and page images are source-private/local-only and ignored by git.
-- Commit-worthy artifacts should be tools, schemas, checksums, manifests, decisions, and generated symbolic cases when they are non-verbatim or appropriately excerpted.
+## First task
 
-## Sequential reading rule
-
-Symbolic extraction starts at Chapter 1 and proceeds in order. Do not jump ahead for representative examples. Track connections when they emerge naturally from the current sequential reading, with explicit provenance and provisional status; do not force a symbolic vocabulary or import old schema.
-
-## Agent skills
-
-### Issue tracker
-
-Issues and PRDs are tracked as local markdown under `.scratch/<feature-slug>/`. See `docs/agents/issue-tracker.md`.
-
-### Triage labels
-
-Use the default five-label local vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
-
-### Domain docs
-
-Single-context repo: read `CONTEXT.md` and relevant `docs/adr/` records before architecture, diagnosis, TDD, PRD, issue, or zoom-out work. See `docs/agents/domain.md`.
-
-## Phase 1 study session reference
-
-Primary study workflow: use project-local skill `loc-chapter-study-session` for "initiate Phase 1", "start chapter study", "study Pageau chapter N", "encounter chapter N", or council study with Codex/Claude/Grok.
-
-Study posture:
-
-- Start chapter-by-chapter with Pageau Chapter 1 unless prior first-pass journals already exist and the user is asking for synthesis.
-- Pageau has 84 numbered chapters; the extracted corpus has 85 packages because it includes the Introduction as `chapter_number: 0`.
-- Treat Pageau as dense sequential focus and Scripture as curiosity-led local exploration. Scripture branches should be anchored in actual local text, opened by a Pageau trigger, expanded only while they sharpen the live question, recorded with exact local references, and then returned to Pageau; do not use a fixed verse quota or rely on pretrained recall.
-- Use `wiki/` as the Karpathy-style study wiki, `omx_wiki/` as project-development memory, `agent_wikis/{agent_id}/` as isolated first-pass agent journals, and `captures/pageau/loose/` as scribe-owned structured distillation after council synthesis. Within `wiki/`, council source pages under `wiki/sources/` are committed because they are chapter gates; concept/entity/question/index/log workshop files stay local.
-- In council mode, each agent writes an agent-specific first-pass journal before reading other agents' notes or creating cross-agent synthesis.
-- Current focus is encountering Pageau and the Language of Creation; MCP/product design is deferred.
-- After independent first-pass journals exist, the user designates the scribe for that chapter; use `loc-council-synthesis` to write shared study synthesis to `wiki/sources/council-synthesis-chNNN.md`; preserve first-pass journals. Agents must not self-designate as the council voice.
-- Independent agents must not write `captures/pageau/loose/chNNN.json`; the council scribe owns that single file after synthesis to prevent last-writer-wins.
-- Chapter progression is user-initiated. The prior chapter council synthesis source page in `wiki/sources/` is the normal completion signal; a valid prior capture is accepted only for backward compatibility.
-
-First-pass study readiness command:
-
-```bash
-python3 tools/validate_phase1.py
-```
-
-Council synthesis commands:
-
-```bash
-python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --check-only
-python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --write
-```
-
-Optional scribe-owned capture commands:
-
-```bash
-python3 tools/capture.py check-gate
-python3 tools/capture.py scaffold --chapter N --dry-run   # council scribe only
-python3 tools/capture.py scaffold --chapter N             # council scribe only
-python3 tools/capture.py validate --path captures/pageau/loose/chNNN.json
-```
-
-Hard boundaries:
-
-- Do not import old symbolic schemas, maps, verse indexes, embeddings, graphs, or old chapter analyses.
-- Do not force a symbolic vocabulary from early impressions.
-- Do not publish raw source dumps, long quotations, or source-private full text.
+Execute `PHASE-2-PLAN.md` §4 (scaffold `language/`, write exemplar primitives with
+real ledgers, seed the eval set). The exemplars are the template for porting the
+remaining concept stubs in `language/primitives/`.

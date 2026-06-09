@@ -4,7 +4,7 @@ tags: ["index", "navigation"]
 created: 2026-05-23T22:04:58.646Z
 updated: 2026-05-24T13:45:00.000Z
 sources: []
-links: ["clean-room-mission.md", "phase-1-decisions.md", "extraction-status-2026-05-23.md", "skill-stack.md", "study-workflow-index.md"]
+links: ["clean-room-mission.md", "phase-1-decisions.md", "phase-2-decisions.md", "extraction-status-2026-05-23.md", "skill-stack.md", "study-workflow-index.md"]
 category: reference
 confidence: medium
 schemaVersion: 1

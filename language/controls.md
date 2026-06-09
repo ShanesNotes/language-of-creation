@@ -1,0 +1,101 @@
+# Controls — active guardrails for using the instrument
+
+> These are not background principles. They are **checks you run** when composing
+> a primitive or reading a sentence with the grammar. If a check fires, stop and
+> resolve it before continuing.
+
+## C0 — The hierarchy guard (the one that matters most)
+
+**The Language of Creation is the generative order of reality itself, and
+Scripture is its sacred, authoritative encoding.** What we compose in
+`language/` is downstream and fallible: a grammar for *reading* that order, an
+instrument, never the order itself, and always answerable to the source.
+
+Run this check on every output:
+
+- [ ] Have I called the composed vocabulary "the language"? → **Fail.** It is an
+      instrument for reading the language.
+- [ ] Have I treated Scripture as "one corpus among many," a "dataset," or a
+      "test corpus" the vocabulary is *scored against*? → **Fail.** Scripture is
+      the wellspring and the standard that lets us recognize the patterns at all.
+- [ ] Have I let a non-biblical narrative or a system stand as *equal evidence*
+      to Scripture rather than as **participation** in an order Scripture
+      primarily reveals? → **Fail.**
+
+If any box fails, the output is inverted at the root. Re-read `PHASE-2-PLAN.md`
+2.1 and rewrite. This is the single failure mode that cannot be recovered by
+later editing — everything else is recoverable.
+
+## C1 — No fixed decoder
+
+The instrument is a discipline of **perception**, not a symbol→meaning lookup.
+
+- [ ] Am I producing a mechanical "X always means Y" mapping applied without
+      judgment? → **Fail.** Read operations and relations, not a dictionary.
+- [ ] Did I reach a reading without finding a real polarity to operate across?
+      → Suspect. You may be imposing the pattern (see C2).
+
+## C2 — Respect every over-application boundary
+
+Each primitive names where its reading stops being warranted. That boundary is
+live, not ornamental.
+
+- [ ] Does this reading stay inside the primitive's
+      `controls.over_application_boundary`? → If not, **stop.**
+- [ ] Am I treating *any resemblance* as a valid instance? → Resemblance is not
+      re-presentation. Microcosm requires a recognizable cosmic pattern actually
+      re-presented, not a loose analogy.
+
+## C3 — Run the falsifier
+
+Every primitive states "this reading is wrong if …".
+
+- [ ] Did I actually run the falsifier against this reading? → If you can't state
+      what would make the reading wrong, you have decoration, not grammar.
+- [ ] Is the reading constructed so that every apparent disproof is auto-counted
+      as confirmation? → **Fail** (the unfalsifiability trap flagged repeatedly in
+      `../wiki/concepts/meta-cognitive-reading.md`).
+
+## C4 — The transfer test (gates `stable`)
+
+Breadth confirms the patterns are real; it does **not** make Scripture a corpus.
+Transfer-testing guards one specific failure: that the instrument has merely
+*re-described its scriptural source* instead of perceiving a real pattern.
+
+A primitive earns `stable` only when it recognizes the pattern in a participatory
+instance (non-biblical narrative or a built system) **without** collapsing into:
+
+- [ ] (a) vague analogy — "these both have a high thing and a low thing"; or
+- [ ] (b) mere paraphrase of its scriptural attestation.
+
+An instrument that "works" only by paraphrasing the passages it was drawn from
+has perceived nothing. The discipline cuts both ways.
+
+## C5 — Preserve disagreement and resistance
+
+From the study's own rules (`../wiki/SCHEMA.md` 3 and 6):
+
+- [ ] Did I record where the reading strained, or explicitly note "no resistance
+      found"?
+- [ ] Did I flatten council disagreement into false consensus? → **Fail.**
+- [ ] Am I turning repeated fit into automatic stability? → **Fail** (that's C4's
+      job to gate, with judgment).
+
+## C6 — Carried hard rules from Phase 1
+
+- [ ] No imported old symbolic maps, embeddings, graphs, verse indexes, or old
+      chapter analyses. The grammar re-emerges from the study's own evidence.
+- [ ] Name operations from Pageau's category-defining wording, not a chapter
+      title or agent paraphrase when those differ.
+- [ ] Promotion `emerging → stable → promoted` is earned by recurrence +
+      cross-narrative transfer + the user's judgment. Never automatic.
+
+## C7 — The instrument is subordinate, and so is its confidence
+
+The evidence-ledger discipline is not only about robustness; it is an act of
+subordination, keeping the instrument accountable to what it reads.
+
+- [ ] Is the reading offered with more certainty than its ledger supports?
+- [ ] Would promoting this primitive make the language "feel settled"? → A late,
+      strong attestation (e.g. Pageau's own closing chapters) does not remove
+      local text resistance or earn promotion by itself.

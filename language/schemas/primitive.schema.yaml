@@ -1,0 +1,127 @@
+# primitive.schema.yaml
+# The required structure of one primitive in the Language-of-Creation reading
+# grammar.
+#
+# A primitive is a VOCABULARY or GRAMMAR element -- an operation or relation for
+# READING the generative order. It is never a fixed symbol->meaning decoder
+# entry, and the set of primitives is never "the language" itself. The language
+# is the generative order of reality; Scripture is its sacred encoding; this
+# grammar is a downstream, fallible instrument for reading both (PHASE-2-PLAN.md
+# 2.1).
+
+schema_version: 0.1
+kind: primitive
+
+required:
+  - id
+  - title
+  - layer
+  - tier
+  - maturity
+  - definition
+  - evidence_ledger
+  - portability
+  - controls
+  - source_concepts
+
+fields:
+
+  id:
+    type: string
+    format: kebab-case
+    description: Slug; matches the filename (e.g. meta-cognitive-reading).
+
+  title:
+    type: string
+
+  layer:
+    type: enum
+    values: [alphabet, vocabulary, grammar]
+    description: >-
+      Pageau's own written-language spine (marks -> vocabulary -> grammar ->
+      sentence). A primitive sits at alphabet, vocabulary, or grammar.
+      'sentence' is deliberately NOT a primitive layer: it is where the language
+      is spoken -- Scripture as primary revelation, other narratives and built
+      systems by participation. We compose the reading grammar, not the
+      sentences.
+
+  tier:
+    type: enum
+    values: [A, B, C]
+    description: >-
+      A = core portable operation (a "verb"). B = structural / dimensional
+      grammar. C = method / modality control. Tier D items are attestations
+      (instances), NOT vocabulary -- they live in primitives/attestations.md and
+      link UP to the operation they attest.
+
+  maturity:
+    type: enum
+    values: [emerging, stable, promoted]
+    ladder:
+      emerging: >-
+        Tracked recurrence within the study's evidence base; not yet
+        load-bearing across corpora.
+      stable: >-
+        Recurs AND transfers to at least one participatory instance (a
+        non-biblical narrative or a built system) without collapsing into
+        (a) vague analogy or (b) mere paraphrase of its scriptural attestation;
+        council disagreements are recorded.
+      promoted: >-
+        Lifted into a committed reusable artifact -- consumed by an eval, the
+        dev-lens, or the MCP -- on the user's judgment.
+    rule: >-
+      Promotion is earned by recurrence + cross-narrative transfer + the user's
+      judgment. Never automatic. Never by eagerness.
+
+  definition:
+    type: prose
+    rule: >-
+      State the operation/relation portably. Do not define it as "what Genesis
+      says." Define the relation; then let the evidence ledger show Scripture as
+      its primary attestation.
+
+  evidence_ledger:
+    type: object
+    conforms_to: evidence-ledger.schema.yaml
+
+  portability:
+    type: object
+    required: [narrative, system]
+    fields:
+      narrative: >-
+        How the operation reads in other narratives / myth / story. This is
+        participation, not proof.
+      system: >-
+        How it reads in built systems / code (the dev-lens hook).
+    rule: >-
+      Portability is what keeps the instrument a grammar for reading rather than
+      a commentary bound to one passage. It is also where over-application is
+      most tempting -- the controls exist for this.
+
+  controls:
+    type: object
+    required: [over_application_boundary, falsifier]
+    fields:
+      over_application_boundary: >-
+        Where this reading stops being warranted -- the boundary past which the
+        operation is being imposed, not perceived.
+      falsifier: >-
+        A concrete defeater, stated as "this reading is wrong if ...". An
+        operation with no falsifier is decoration, not grammar.
+
+  source_concepts:
+    type: list
+    items: path to wiki/concepts/*.md
+    rule: >-
+      Every primitive cites the findings it is composed from. The study's
+      evidence base is never imported wholesale and never flattened into the
+      primitive; it is referenced, so the primitive stays auditable against it.
+
+hierarchy_guard:
+  # The single check that matters most (PHASE-2-PLAN.md 2.1).
+  rule: >-
+    This file specifies an instrument for READING the generative order. The
+    instrument is never "the Language of Creation" itself, and Scripture is
+    never "one corpus among many" or a "test corpus." If a primitive's wording
+    inverts this -- treating the composed vocabulary as the order, or Scripture
+    as data -- it fails review regardless of how well-evidenced it looks.
