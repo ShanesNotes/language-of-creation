@@ -2,8 +2,9 @@
 id: system-build-runtime-lowering-raising
 primitive: lowering-meaning-raising-matter
 instance_type: system
-controls_exercised: [C2, C3, C4]
-status: seed
+controls_exercised: [C2, C3, C4, C8]
+status: exercised (run 15)
+outcome: v0 PASS CONDITION DEFEATED (bare loop fails the rebuilt falsifier); ENRICHED reading survives conditionally — mediator, asymmetry of kind, knowledge-product, and disorder arms all required
 ---
 
 # A build/runtime loop as lowering meaning / raising matter
@@ -69,3 +70,40 @@ This case deliberately stresses the cleanest defeater in the grammar: a system
 that only ships intent (never learns from runtime) or only renders dashboards
 (that no one designs from) has a *broken* exchange — and the instrument should say
 so, rather than rewarding the resemblance.
+
+## Exercised (run 15) — the v0 pass condition is itself defeated
+
+The run-1 falsifier rebuild explicitly rejects what this case's v0 pass
+condition rewarded: "a thermostat or telemetry loop (fails 2, 3, 4)."
+**Bidirectional + reciprocal is not enough.** Run the current arms:
+
+1. **Both directions with local movement language** — present (spec
+   materialized downward; telemetry refined upward). PASS, but
+   insufficient alone.
+2. **Mediating third term** — the bare loop has none. The reading survives
+   only where an **engineer/team actually stands between** the
+   transactions, holding intent and runtime-fact together and judging
+   both. A fully autonomous loop (auto-scaler, thermostat) FAILS here by
+   design.
+3. **Asymmetry of kind** — spec is *normative* (what should be); telemetry
+   is *factual* (what is). Two data flows of the same kind (config down,
+   config up) FAIL. The enriched reading passes only by keeping this
+   normative/factual asymmetry explicit.
+4. **Knowledge/union as product** — the team's *understanding of the
+   system* must grow and re-inform the next lowering. A dashboard nobody
+   designs from is throughput, not knowledge: FAIL for the bare loop;
+   conditional PASS for the practiced loop.
+5. **Disorder checked against stated criteria** — the enriched reading can
+   classify disordered loops: vanity metrics (quantity craved without
+   nourishment — the NUM.11 shape), gamed SLOs (deceit — the GEN.27
+   shape). A reading that cannot name a disordered variant fails C8's
+   non-instance arm.
+
+**Verdict: the v0 candidate reading is DEFEATED as written; the enriched
+mediated reading SURVIVES conditionally.** Per charter §5, this graduated
+survival is recorded in the primitive's ledger: the spec/telemetry
+portability claim may now hold in-primitive prominence ONLY in the
+enriched form (mediator + asymmetry + knowledge-product + disorder
+criteria), never as "feedback loops are lowering/raising."
+Lowering/raising participatory-system count → recorded alongside the
+Prometheus narrative case.

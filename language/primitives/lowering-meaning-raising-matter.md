@@ -122,6 +122,11 @@ next_test: >-
   (craving / deceit / judgment markers), and whether direction-evidence can be
   held to local-text movement language rather than Pageau's gloss alone. The
   built-system case is deferred to derived_portability and P4/P5 evals.
+  [EVALS RECORDED runs 14-15 - participatory-prometheus: disorder-transfer
+  SURVIVED; system-build-runtime: bare-loop reading DEFEATED, enriched
+  mediated reading survived conditionally (the charter-§5 graduation holds
+  only in the enriched form). Remaining for the stable bar: one biblical
+  transfer beyond the ledger's own attestations, plus board judgment.]
 adversarial_audit:
   - date: 2026-06-09
     run: 1

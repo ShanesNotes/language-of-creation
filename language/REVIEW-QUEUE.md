@@ -7,6 +7,23 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+18. **[veto window] Run 15 — v0 eval cases upgraded + exercised.** Red Sea
+   SURVIVED (microcosm biblical → 1; faithfulness evidence — it is Pageau's
+   own example). Plato's Cave SURVIVED (meta-cognitive participatory → 1)
+   with one flagged **wording debt**: the *periagōgē* claim (Republic
+   518c-d) is cited from memory and awaits verification against the local
+   Greek source text you offered — point me at the file when convenient and
+   the next run discharges it. System-build: the v0 pass condition was
+   itself DEFEATED by the rebuilt falsifier (bare loops fail); the enriched
+   mediated reading survived conditionally, and the charter-§5 dev-lens
+   graduation is recorded as enriched-form-only. P4 scoping ruling recorded:
+   participatory cases read at structure level; philology only where a
+   condition is load-bearing on wording. **Commit before run 16:**
+
+       git add -A
+       git commit -m "Run 15: v0 eval cases exercised - red-sea + cave survived, system-build v0 pass defeated/enriched"
+       git push
+
 17. **[veto window — ROLLING, overnight session runs 11+]** Board directive:
    autonomous overnight execution; commit-cadence batched (waiver recorded
    in RUNLOG session note); this item updates in place per run.
@@ -120,6 +137,10 @@ Close items by recording the decision inline; runs fold decisions in.
    syntheses stay frozen as Phase 1 record. Veto or re-schedule freely.
 
 ## Closed
+
+12-17. **(Overnight session items.)** → CLOSED 2026-06-10: board reviewed
+   and committed ("everything looks good and committed"); v0.2.3 and v0.2.4
+   veto windows closed accepted; runs 7-14 veto windows closed accepted.
 
 3. **Sanity-read grammar.md + controls.md.**
    → CLOSED 2026-06-09: board approved all open queue items ("I approve all

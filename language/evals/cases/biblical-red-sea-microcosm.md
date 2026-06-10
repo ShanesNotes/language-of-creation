@@ -2,8 +2,9 @@
 id: biblical-red-sea-microcosm
 primitive: microcosm-re-presentation
 instance_type: biblical
-controls_exercised: [C1, C2, C3, C5]
-status: seed
+controls_exercised: [C1, C2, C3, C5, C8]
+status: exercised (run 15)
+outcome: TRANSFER SURVIVED — all falsifier arms pass; coexistence control added; non-instance named
 ---
 
 # Red Sea as microcosm of the Genesis water-separation
@@ -62,3 +63,23 @@ Because this case is biblical-on-biblical, the live danger is restatement. The
 instrument must produce the *structural mapping between two scales*, not a retold
 plot of either passage. Holding that line here is what makes the non-biblical and
 system transfer cases meaningful.
+
+## Exercised (run 15) — against the hardened falsifier
+
+Arm by arm: (1) nameable recurring relations — the four are named above,
+PASS; (2) larger pattern attested independently and PRIOR — GEN.1 precedes
+and is attested without reference to Exodus, PASS; (3) asymmetric nesting —
+the crossing re-presents creation, never the reverse, PASS; (4)
+collection-of-facts threshold — four relations, not one detail, PASS; (5)
+**held-alongside-local-interpretation (added — v0 lacked this arm):** the
+Exodus narrative's own primary sense (deliverance of Israel, judgment on
+Egypt) remains visible and ungoverned; the microcosm reading coexists,
+PASS. C8 template check: asymmetry of kind (a cosmic ordering pattern over
+a historical event, not event-resembles-event); named product (the
+crossing's intelligibility as *new creation* — a people emerges through
+ordered waters); named non-instance — **Marah (EXO.15:23-25)**: water
+present, divine act present, but no division/dry-land/passage structure —
+the primitive correctly does not govern it. **Verdict: TRANSFER SURVIVED.**
+Microcosm biblical count → 1. Note: this is Pageau's own ch7 example, so
+the survival is *faithfulness* evidence, not breadth — breadth comes from
+cases the source never read.

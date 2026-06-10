@@ -8,11 +8,11 @@ governance:
 cycle: 1
 current_pass: P4-evals
 current_pass_status: in_progress      # opened run 14; 2 cases exercised; W1 closed run 11; P2 closed run 12; P3 core closed run 13
-runs_completed: 14                    # overnight session: runs 11-14 (board directive; commit batched)
-last_run: 2026-06-09 run 14 (P4 opened - firmament-lights restraint case [light-darkness, biblical, declined correctly]; Prometheus disorder-transfer case [lowering/raising, participatory, SURVIVED])
-review_queue_open: 6                  # items 12-16 + rolling overnight item 17
-commit_gate: OPEN                     # runs 10-14 uncommitted — BATCHED commit command in queue item 17; board commits on waking
-# gate note: run 9 committed as 94aec00; overnight waiver recorded in RUNLOG session note
+runs_completed: 15                    # run 15: v0 eval cases upgraded + exercised
+last_run: 2026-06-10 run 15 (red-sea SURVIVED [microcosm biblical->1]; platos-cave SURVIVED with Greek wording debt [meta-cognitive participatory->1]; system-build v0 pass DEFEATED, enriched reading survived conditionally)
+review_queue_open: 1                  # items 12-17 closed per board review 2026-06-10; item 18 open
+commit_gate: OPEN                     # run 15 work uncommitted — board commits before run 16 (command in queue item 18)
+# gate note: overnight batch committed as 00ef049; derived/ regenerated from it run 15
 derived_layer:
   path: language/derived/
   regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
@@ -26,9 +26,9 @@ authorized_passes:
 # controls: none | drafted-v0 | attacked
 # evals: counts of cases passed
 primitives:
-  lowering-meaning-raising-matter:   {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 1}}  # Prometheus disorder-transfer survived (run 14)
-  meta-cognitive-reading:            {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  microcosm-re-presentation:         {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  lowering-meaning-raising-matter:   {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 2}}  # Prometheus (run 14) + enriched system case (run 15)
+  meta-cognitive-reading:            {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 1}}  # platos-cave survived (run 15; Greek wording debt open)
+  microcosm-re-presentation:         {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 0}}  # red-sea survived (run 15; faithfulness, not breadth)
   creation-as-language:              {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   heaven-earth-cosmological-categories: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   knowledge-as-heaven-earth-union:   {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
@@ -47,9 +47,9 @@ primitives:
   diagram-as-visual-grammar:         {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
 
 eval_cases:
-  biblical-red-sea-microcosm:        {status: drafted-v0}
-  nonbiblical-platos-cave-metacognition: {status: drafted-v0}
-  system-build-runtime-lowering-raising: {status: drafted-v0}
+  biblical-red-sea-microcosm:        {status: exercised-run-15, outcome: transfer-survived}
+  nonbiblical-platos-cave-metacognition: {status: exercised-run-15, outcome: transfer-survived, debt: periagoge 518c-d wording vs local Greek source (board to provide)}
+  system-build-runtime-lowering-raising: {status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}
 

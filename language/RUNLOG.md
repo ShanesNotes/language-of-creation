@@ -18,6 +18,42 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-10 — Run 15 (P4 slice 2: v0 case upgrades; rigor scoping ruling)
+
+**Slice declared:** upgrade and exercise the three v0 cases (red-sea →
+microcosm biblical; platos-cave → meta-cognitive participatory;
+system-build → lowering/raising system) against the hardened falsifiers.
+Board feedback folded (2026-06-10): eval rigor right-sized — **P4 scoping
+ruling:** full verbatim-philology discipline applies where a falsifier
+condition is load-bearing on wording; for participatory texts, cases read
+at structure level with wording-dependent claims FLAGGED as verification
+debts, dischargeable against original-language sources the board can
+provide locally (offer recorded — Greek texts for the Plato case).
+Commit-gate: batched overnight commit landed as 00ef049 — satisfied;
+derived/ regenerated from it this run. Queue items 12-17 closed per board
+review ("everything looks good and committed").
+
+**Closed.** All three v0 cases exercised. Red Sea: survived all five
+microcosm arms — the held-alongside-local-interpretation arm (which v0
+lacked) and a named non-instance (Marah, EXO.15:23-25) added; counted as
+faithfulness, not breadth. Plato's Cave: survived with the rebuilt
+falsifier's pre-stated defeater (cost-free information transfer would
+defeat it — it doesn't) and non-instance (Ship of State, Republic VI);
+the periagōgē wording claim (518c-d) flagged as a verification debt
+against the board's local Greek source. System-build: the most
+instructive result — **the v0 case's own pass condition was defeated**
+(bidirectional+reciprocal is the exact manufactured pass run 1 rejected);
+the enriched reading survives only with mediator, normative/factual
+asymmetry, knowledge-product, and nameable disordered variants (vanity
+metrics = NUM.11 shape; gamed SLOs = GEN.27 shape); §5 graduation recorded
+in the exemplar's ledger as enriched-form-only. Matrix: lowering/raising
+participatory → 2; meta-cognitive participatory → 1; microcosm biblical →
+1. Coverage now 5 of 34 slots. **Next run:** P4 slice 3 — discharge the
+Greek wording debt if the source is available, then 2-3 new cases from
+next_test candidates (knowledge-as-union GEN.3:1-7 register check;
+four-scales Babel ordered/disordered; mediator corporate-recurrence).
+BOARD GATE FIRST: commit run 15 (command in queue item 18).
+
 ## 2026-06-09 — Run 14 (P4-evals opened; overnight session closed)
 
 **Declared + closed.** Two cases composed and exercised, chosen to be
