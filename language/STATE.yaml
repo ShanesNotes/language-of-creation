@@ -1,21 +1,26 @@
 # Machine-readable Phase 2 state. Updated by every run (charter §4 step 5).
-charter_version: 0.1.0
-charter_ratified: false
+charter_version: 0.2.0
+charter_ratified: true                # v0.1.0 Shane 2026-06-09; v0.2.0 amendment in veto window (queue #8)
+governance:
+  board: shane                        # veto over everything; promoted; §1/§2-upper amendments
+  arbiter: claude                     # rulings, optimize-and-implement, emerging->stable at bar
+  since: 2026-06-09
 cycle: 1
 current_pass: P1-evidence
-current_pass_status: pending          # pending | in_progress | complete
-runs_completed: 0
-last_run: null
-review_queue_open: 5                  # cap 7 — pause composition at cap
+current_pass_status: in_progress
+runs_completed: 3                     # run 3 FAILED (session limit, 0 ports); 3b = repair
+last_run: 2026-06-09 run 3b (repair: 6 truncated stubs restored; 3 exemplars re-corrected; charter v0.2.1)
+review_queue_open: 4                  # cap 7 — pause composition at cap
+commit_gate: OPEN                     # charter v0.2.1 — board must commit before next run
 
 # Per-primitive matrix.
 # ledger: none | stub | drafted-v0 | audited | composed
 # controls: none | drafted-v0 | attacked
 # evals: counts of cases passed
 primitives:
-  lowering-meaning-raising-matter:   {tier: A, maturity: emerging, ledger: drafted-v0, controls: drafted-v0, evals: {biblical: 0, participatory: 0}}
-  meta-cognitive-reading:            {tier: A, maturity: emerging, ledger: drafted-v0, controls: drafted-v0, evals: {biblical: 0, participatory: 0}}
-  microcosm-re-presentation:         {tier: A, maturity: emerging, ledger: drafted-v0, controls: drafted-v0, evals: {biblical: 0, participatory: 0}}
+  lowering-meaning-raising-matter:   {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  meta-cognitive-reading:            {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  microcosm-re-presentation:         {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 0}}
   creation-as-language:              {tier: A, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
   heaven-earth-cosmological-categories: {tier: A, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
   knowledge-as-heaven-earth-union:   {tier: A, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}

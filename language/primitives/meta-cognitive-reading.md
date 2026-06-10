@@ -20,17 +20,19 @@ schema: ../schemas/primitive.schema.yaml
 
 ## Definition (portable)
 
-A reflexive reading stance: read a text or system as an account of **knowing
-itself** — how a knower joins fact and meaning — and, while reading, **audit your
-own act of perception**. The operation runs in two directions at once: the
-artifact models the act of knowing, and the reader holds that same mirror to
-their own reading. It is the grammar-level control that governs how every other
-operation is applied, which is why self-audit is built into the reading order
-(`grammar.md` step 4) rather than bolted on.
+A reflexive reading stance: read a text as an account of **knowing itself** —
+how a knower joins fact and meaning — and, while reading, **audit your own act
+of perception**. The operation runs in two directions at once: the artifact
+models the act of knowing, and the reader holds that same mirror to their own
+reading. Self-audit sits in the reading order (`grammar.md` step 4); that
+composition-governing placement is a Phase 2 composition choice, recorded as
+such — the wiki attests the stance, not the governance role.
 
-This is the council's strongest stabilization candidate — not because it decodes
-the most, but because it changes *how the agent perceives* fact, meaning, and
-knower joining, which the study named as the real learning.
+The final study closure names this the "strongest stabilization candidate" and
+in the same line directs: "keep emerging pending user/council decision"
+(parts-i-vi). The strength is contested — ch083 records Claude most ready to
+stabilize it, Codex and Grok retaining more caution. What the closure says the
+study trained is "symbolic perception, not symbol memorization."
 
 ## Evidence ledger
 
@@ -47,12 +49,16 @@ chapter_sources:
   - council-synthesis-ch010   # light/darkness defined by roles in the process of knowledge
   - council-synthesis-ch011   # true knowledge as central between too-high and too-low
   - council-synthesis-ch014   # Adam/image named as metacognition
-  - council-synthesis-ch028   # cherubim/tetramorph as a cognitive structure
+  - council-synthesis-ch028   # cherubim as cognitive structure — hedged: claim "stated more quickly than it demonstrates"; Codex: too-abstract risk
+  - council-synthesis-ch040   # all three agents: meta-prophetic / meta-cognitive account (closes part of the ch28->ch83 gap)
+  - council-synthesis-ch049   # explicit callback to ch14 "meta-knowledge" (recurrence support, with meta-operator cautions)
   - council-synthesis-ch083   # symbolic cosmology models knower/theory/fact/frontier
   - council-synthesis-ch084   # metacognitive frame turned into hermeneutics
-  - council-synthesis-part-i  # calibration: higher-level reading must not become unfalsifiable
-local_scripture_refs:        # passages the cited chapters engage; confirm exact ranges against the council pages
-  - GEN.2:4-3:24             # the Fall as an account of knowing
+  - council-synthesis-part-i  # calibration: evidence thresholds; expectations "open to correction"; guardrail against arbitrary broadening
+  - council-synthesis-parts-i-vi  # "strongest stabilization candidate; keep emerging pending user/council decision"; "trains symbolic perception, not symbol memorization"
+local_scripture_refs:        # ranges corrected to what the councils opened (Run 1 audit)
+  - GEN.2:7-25               # the Fall's approach as an account of knowing (ch002, Codex range)
+  - GEN.3:1-24               # opened eyes / exile / toil (ch002, ch084)
   - GEN.1:26-28              # image/Adam as the higher knowledge within creation
   - EZK.1:1-28               # the vision read as the structure of divine knowledge
 evidence_type:
@@ -61,7 +67,7 @@ evidence_type:
   - preserved-tension        # the unfalsifiability risk is never dissolved
   - deferred-question
 translation_tensions:
-  - '"metacognition" is the agents'' register term; Pageau''s own wording firms up later as "model of knowledge" (ch83) and the hermeneutic of recovered concept-boundaries (ch84).'
+  - '"meta-cognitive" began as the agents'' method handle (ch2); Pageau himself uses metacognition for Adam/image by ch14 ("Pageau''s own wording around... metacognition"); it firms up as "model of knowledge" (ch83) and recovered concept-boundaries (ch84). The local texts never use the term (ch14 warning).'
   - heaven/earth and light/darkness are read here as epistemic roles, not as physics.
 diagram_status:
   - ch10 blade/stairway and ch28 tetramorph diagrams were council-inspected; neutral transcripts pending.
@@ -70,26 +76,50 @@ overreach_risk: >-
   detaching the ch83 science analogy from Pageau's symbolic cosmology into
   generic modern epistemology. It is not permission to ignore material fact or
   defend obsolete physical models.
+council_disagreements:
+  - ch083 promotion split — Claude most ready to treat as approaching stable;
+    Codex/Grok retain more caution; parts-i-vi rules "keep emerging pending
+    user/council decision"
+  - ch028 hedges — cognitive claim "stated more quickly than it demonstrates";
+    Codex too-abstract worry; "do not crystallize meta-knowledge as license
+    for arbitrary all-scale matching"
+  - self-audit timing — open question whether a reusable agent self-audit
+    "imports modern AI concerns too early" (tracker; parts-i-v; ch063 marks
+    AI/self-audit analogies "a marked provocation, not a Pageau claim")
+  - ch014 instability — tracker - metacognition not yet shown to be a stable
+    anthropology, a local description of image, or a bridge term
+arbiter_rulings:
+  - date: 2026-06-09
+    dispute: ch083 promotion split — Claude ready to treat as approaching
+      stable; Codex/Grok caution; parts-i-vi "keep emerging pending
+      user/council decision"
+    ruling: remains emerging
+    rationale: >-
+      Ruled by the charter's bar, not by weighing voices - stable requires
+      >=1 biblical + >=1 participatory transfer eval survived; current count
+      is 0/0. The dispute dissolves operationally - when the evals exist, the
+      bar decides. Dissent stays recorded below the ruling.
 next_test: >-
-  A non-biblical narrative that thematizes coming-to-know (an initiation or
-  recognition story) and a system that models its own state (a program with
-  introspection / observability), read with the reflexive stance without
-  collapsing into vague analogy or paraphrase.
+  A non-biblical narrative that thematizes coming-to-know (initiation or
+  recognition story), read with the reflexive stance and with the defeater
+  stated in advance (see falsifier). The system-introspection case is deferred
+  to derived_portability and P4/P5 evals per charter §5 — ch063 marks it a
+  provocation, not a Pageau claim.
+adversarial_audit:
+  - date: 2026-06-09
+    run: 1
+    attack: >-
+      Detective-procedural misread — any competence narrative passes when the
+      falsifier tests only the reader's professed posture, certified by the
+      same self-audit faculty the primitive installs (self-attesting).
+      Also found: "real learning" attribution invented; parts-i-vi hedge
+      stripped; part-i annotation drifted to "unfalsifiable" wording the
+      source never uses.
+    outcome: >-
+      Falsifier rewritten to require a pre-stated textual defeater and a named
+      nearby non-instance (part-i's actual calibration); invented attribution
+      deleted; hedges restored; portability retyped per charter §5.
 ```
-
-## Portability
-
-- **Narrative.** Stories whose *movement is knowing* — initiations, detective
-  reveals, tragic recognition (anagnorisis) — can be read as modeling the
-  structure of knowledge: what opens sight, what it costs, who is displaced. The
-  reading must turn on the story *staging* knowing, not merely containing a clever
-  character.
-- **System.** A system that represents and inspects its own state —
-  observability/tracing, a type system checking a program, a test suite asserting
-  intended behavior — re-presents "the artifact models knowing." In the dev-lens
-  (spec = meaning, code = fact), the reflexive layer is where the system audits
-  its own perception of itself. The loop must actually close on the system's own
-  state; a log line is not metacognition.
 
 ## Controls
 
@@ -97,14 +127,29 @@ next_test: >-
   or model knowing. A text with a smart character, or a system that merely runs,
   is not thereby meta-cognitive. The reflexive claim requires the artifact to turn
   on its own act of knowing.
-- **Falsifier.** This reading is wrong if the "higher level" is held so that no
-  observation could disturb it — if every counter-reading is absorbed as further
-  confirmation. Here unfalsifiability is not depth; it is the failure mode (the
-  Part I calibration warning).
+- **Falsifier.** State, *before* reading, (a) one textual observation that would
+  defeat the meta-cognitive reading of this artifact, and (b) one nearby artifact
+  where the primitive does not apply, and why. The reading is wrong if no such
+  defeater can be named, if a met defeater is absorbed as further confirmation,
+  or if the artifact merely *contains* a knower rather than turning on the act
+  of knowing. Part I's calibration is the operational core: a reading must
+  "produce some expectation about what later texts should do, then remain open
+  to correction." Unfalsifiability is not depth; it is the failure mode.
+
+## derived_portability (composed inference — non-evidential; charter §5)
+
+Narrative: stories whose *movement is knowing* — initiations, detective reveals,
+anagnorisis — can be read as modeling knowledge's structure (what opens sight,
+what it costs, who is displaced), provided the story *stages* knowing rather
+than merely containing a clever character. System (quarantined): introspection /
+observability as self-modeling is deferred to `applications/` and a P4/P5
+transfer eval; ch063 marks AI-self-audit analogies as provocation, not Pageau
+claim. No claim graduates without a surviving eval.
 
 ## Why it is grammar, not vocabulary
 
-It is not one verb among others. It constrains how *all* operations are applied
-(does this reading perceive or impose?) and it models the knower in the act of
-reading. That reflexive, composition-governing role places it at the grammar
-layer even though it is a Tier A core element.
+It is not one verb among others: it asks of every reading "did I perceive or
+impose?" and it models the knower in the act of reading. Treating that
+reflexive role as *composition-governing* (the gate on how all other operations
+apply) is a Phase 2 composition choice — recorded here, not wiki-attested —
+which places it at the grammar layer even though it is a Tier A core element.

@@ -26,12 +26,14 @@ schema: ../schemas/primitive.schema.yaml
 
 Two opposite, paired directional operations across the meaning/matter
 (heaven/earth) polarity. Meaning is **lowered** — materialized, made concrete and
-specific — from above; matter is **raised** — refined, made significant — from
-below. The poles are joined, and knowledge of the union happens, *through this
-reciprocal exchange* at the mediator's scale. Pageau's seed symbols are making
-bread (lowering meaning) and preparing meat (raising matter). This already
-carries a complete ledger in the study and is the strongest recurrent
-*operational* pattern found across the human-scale arc.
+specific — from above; matter is **raised** — refined — from below. The poles
+are joined — and knowledge *of God* is received from the union (ch016) —
+*through this reciprocal exchange* at the mediator's scale. Pageau's closing
+symbols in Chapter 16 are making bread (lowering meaning) and preparing meat
+(raising matter). Part III's closure names this "the most recurrent operational
+pattern in Chapters 16–30" — a centrality the council contested (see
+council_disagreements) and Parts I–IV later scoped: **confirmed but not
+sovereign**.
 
 ## Evidence ledger
 
@@ -41,7 +43,7 @@ pageau_category_wording:
   - lowering meaning; raising matter; making bread; preparing meat
   - naming animals / hosting angels; raising the animal / lowering the spiritual
   - lowering a name and raising a nation; lowering laws and raising deeds
-  - lowering authority and raising power; anointing/appointing vs tithing/taxation
+  - lowering authority and raising power; anointing/appointing vs tithing/taxation (ch024 hedge - "stronger as a Pageau visual claim than as a locally controlled Exodus 18 claim"; Bethel is "a vow-scene, not a full Levitical tithe system")
 chapter_sources:                # direct evidence, nutrition -> Bethel ladder
   - council-synthesis-ch016     # manna (meaning materialized) / quail (matter refined)
   - council-synthesis-ch017     # naming animals, hosting angels, rider/mount, mind/body
@@ -52,8 +54,14 @@ chapter_sources:                # direct evidence, nutrition -> Bethel ladder
   - council-synthesis-ch024     # authority down / power up (-> authority-power-exchange)
   - council-synthesis-ch026     # temple: plans descend, materials rise
   - council-synthesis-ch027     # ritual: altar raises flesh, tent lowers breath
+  - council-synthesis-ch028     # cherubim p88: raising the animal while breath descends (tracker lists as direct evidence)
   - council-synthesis-ch030     # Bethel: anointing lowers heaven, tithing raises earth
   - council-synthesis-part-iii  # strongest recurrent operation; promotion refused pre-Part IV
+  - council-synthesis-ch032     # battle/tug-of-war register — "compare rather than merge" with the exchange
+  - council-synthesis-ch057     # the pattern "appears in negative form"
+  - council-synthesis-ch059     # fallen inversion: covering and support fail together
+  - council-synthesis-ch077     # "a failed lowering... not a successful union"
+  - council-synthesis-parts-i-iv  # standing revised: "lowering/raising is confirmed but not sovereign" — Part IV adds identity, negation, remainder, balance, hosting
 local_scripture_refs:
   - EXO.16:1-36                 # manna and quail
   - NUM.11:1-35                 # flesh-craving: the disordered/judgment case
@@ -64,7 +72,7 @@ local_scripture_refs:
   - GEN.28:10-22                # Bethel: anoint the pillar, vow the tithe
   - EXO.19:1-8                  # covenant: descend / answer by deed
   - EXO.25:1-22                 # pattern from the mountain
-  - LEV.1:1-17                  # the ascending offering
+  - LEV.1:1-17                  # ch027 gloss: gifts, blood, fire, sweet aroma, priestly portions ("ascending offering / olah" is an external gloss, not wiki-attested)
 evidence_type:
   - local-coherence
   - cross-text-recurrence
@@ -76,7 +84,11 @@ translation_tensions: >-
   Pageau uses flesh / ascended / lowering / raising language; local readings give
   meat, came up, practical food preparation, judgment after craving flesh, and
   Genesis 18's God/Lord/three-men ambiguity. Male/heaven and female/earth (ch19)
-  are Pageau's glosses, not local Genesis wording.
+  are Pageau's glosses, not local Genesis wording. Two recorded strains kept
+  live: Numbers 11's wind brings the quail "from the sea" — a directional
+  complication ch016 says "matters" against a clean upward reading; and manna
+  AND quail are both divinely given — "the simple split should not erase the
+  divine agency in both provisions."
 diagram_status: >-
   pp.83 (patterns descend, materials rise), 86 (altar raises flesh, tent lowers
   breath), 96 (authority/anointing down, power/tithing up around Jacob's ladder)
@@ -87,35 +99,75 @@ overreach_risk: >-
   architectural key before it is demonstrated across instances. Disordered or
   forced transfer (Genesis 27's stolen blessing; Numbers 11's craving) must be
   distinguished from the ordered, reciprocal exchange.
+council_disagreements:
+  - centrality dispute — part-iii - "Claude's recap makes lowering/raising
+    sound close to the governing engine...; Codex and Grok keep stronger
+    language around provisionality"; parts-i-iii - Codex and Grok "resist
+    making it the single master lens"
+  - quail direction — ch016 - Claude treats quail as "the first genuine
+    reading strain in the framework's application chapters" (wind from the
+    sea, horizontal arrival)
+  - hosting-side evidence — ch017 - "Hosting angels is announced, not
+    demonstrated"; rider/mount "not yet applied to a biblical passage"
+council_directives_pending:
+  - tracker lists ch028 as direct evidence (p88) — was missing here until Run 1
 next_test: >-
-  Whether later passages and a built system discipline the exchange rather than
-  merely repeat it — and whether both directions stay genuinely present.
+  The original test is partially answered by the corpus: Parts IV–VI confirm
+  the exchange persists but is "not sovereign" (ch032's battle register
+  compares rather than merges; chs 57/59/77 attest fallen/negative forms).
+  Remaining: whether a fresh text's disorder is detectable by stated criteria
+  (craving / deceit / judgment markers), and whether direction-evidence can be
+  held to local-text movement language rather than Pageau's gloss alone. The
+  built-system case is deferred to derived_portability and P4/P5 evals.
+adversarial_audit:
+  - date: 2026-06-09
+    run: 1
+    attack: >-
+      Manufactured bidirectionality — a thermostat, HTTP request/response, or
+      any telemetry feedback loop passed all three v0 falsifier arms while
+      being precisely the "universal key" abuse the controls exclude. A reader
+      classifying Genesis 27 as a VALID ordered exchange also passed (no
+      disorder criteria). Also found: "seed symbols" misnamed (source says
+      closing symbols); "complete ledger" overstated; LEV.1 gloss unattested;
+      ledger truncated at part-iii hiding the parts-i-iv "not sovereign"
+      revision.
+    outcome: >-
+      Falsifier rewritten with necessary conditions (mediating third term,
+      asymmetry of kind, knowledge/union as product, disorder criteria,
+      local-text direction evidence); ledger extended through parts-i-iv
+      including negative-form attestations; tensions restored; portability
+      retyped per charter §5.
 ```
-
-## Portability
-
-- **Narrative.** Any account where an abstract intent is given concrete
-  embodiment *while* raw material is refined toward significance: a command
-  (meaning) becoming deeds (matter raised); a myth where a god's word becomes a
-  thing and an offering rises in answer. The reading requires **both** directions,
-  reciprocal — a one-way "symbol of" is not the exchange.
-- **System.** Spec/intent is **lowered** into code and data (materialization);
-  logs, metrics, and usage are **raised** back into refined understanding that
-  informs the next spec (refinement). Compilation lowers meaning into
-  instructions; profiling/observability raises runtime matter into meaning. The
-  dev-lens reads a *healthy* system as sustaining both transactions; a system that
-  only lowers (ships intent, never learns from runtime) or only raises
-  (dashboards no one designs from) has a broken exchange.
 
 ## Controls
 
 - **Over-application boundary.** See `overreach_risk`. The exchange is not a
   master key; do not read every high/low pair as this operation, and never
   collapse disordered/forced transfer into the ordered reciprocal one.
-- **Falsifier.** This reading is wrong if only one direction is present (pure
-  materialization with nothing raised, or pure ascent with nothing lowered); if
-  the "exchange" is actually a one-way representation; or if it smooths away the
-  negative valence of disordered transfer (Numbers 11) into clean symmetry.
+- **Falsifier.** All of the following are *necessary*; absence of any one
+  defeats the reading: (1) both directions present, with **direction evidence
+  from the local text's own movement language** — Pageau's gloss alone is
+  insufficient (the quail strain is the canonical warning); (2) a **mediating
+  third term** at the exchange's center (priest, Moses, Adam — "a priest
+  stands between these transactions," ch027); (3) **asymmetry of kind** — a
+  meaning-side and a matter-side, not two flows of the same stuff; (4) the
+  exchange produces **knowledge/union** (Israel "receives knowledge of God
+  from the union," ch016), not mere throughput; (5) disorder is checked
+  against stated criteria — craving, deceit, judgment markers (NUM.11;
+  GEN.27) — and never smoothed into clean symmetry. Calibration cases the
+  falsifier must reject: a thermostat or telemetry loop (fails 2, 3, 4);
+  Genesis 27 read as ordered exchange (fails 5).
+
+## derived_portability (composed inference — non-evidential; charter §5)
+
+Narrative: an account where abstract intent is given concrete embodiment
+*while* raw material is refined toward significance — a command becoming deeds;
+a god's word becoming a thing as an offering rises in answer. Both directions,
+reciprocal, with a mediator. System (quarantined): the spec-lowered /
+telemetry-raised reading is deferred to `applications/dev-lens.md` and a P4/P5
+transfer eval — note the falsifier above currently *rejects* bare feedback
+loops, so any surviving system case must exhibit mediator, asymmetry of kind,
+and knowledge-product, not mere bidirectional flow.
 
 ## Attestations (Tier D — instances, not vocabulary)
 

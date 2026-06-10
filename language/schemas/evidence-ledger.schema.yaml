@@ -9,7 +9,8 @@
 # Scripture is cited here as the wellspring the operation learns to read -- the
 # primary attestation -- never as a dataset the operation is scored against.
 
-schema_version: 0.1
+schema_version: 0.2   # 0.2 (Run 1): added council_disagreements (required),
+                      # adversarial_audit (required once attacked), tracker_debt
 kind: evidence-ledger
 
 required:
@@ -18,11 +19,16 @@ required:
   - local_scripture_refs
   - evidence_type
   - overreach_risk
+  - council_disagreements   # "a ledger with no recorded tension on a contested operation is suspect"
   - next_test
 
 optional:
   - translation_tensions
   - diagram_status
+  - tracker_debt            # known staleness in the wiki tracker this ledger inherits from
+  - council_directives_pending
+  - adversarial_audit       # required after the primitive's first attack (charter §3)
+  - arbiter_rulings         # rulings on recorded disputes (charter §2.5) — recorded above dissent, never replacing it
 
 fields:
 
@@ -76,6 +82,34 @@ fields:
     description: >-
       The specific over-application this operation invites. Mirrors the
       primitive's controls.over_application_boundary.
+
+  council_disagreements:
+    type: list
+    description: >-
+      Disagreements, hedges, and counter-readings recorded in the cited
+      sources, carried verbatim or near-verbatim. Charter §3 evidence-or-
+      silence: disagreements are preserved, not resolved silently. Run 1
+      found all three v0 exemplars had silently resolved at least one.
+
+  tracker_debt:
+    type: list
+    description: >-
+      Known gaps in the wiki concept tracker this ledger composes from (e.g.
+      standing council directives never landed, unledgered chapters). The
+      wiki is Phase 1 record and is not edited; debt is carried here.
+
+  council_directives_pending:
+    type: list
+    description: >-
+      Council directives in the sources that bear on this ledger and remain
+      unexecuted.
+
+  adversarial_audit:
+    type: list
+    description: >-
+      One entry per attack (charter §3 adversarial-gate): date, run, the
+      attack attempted (strongest manufactured pass / misread), and the
+      outcome (what was corrected or why the artifact survived unchanged).
 
   next_test:
     type: string

@@ -1,0 +1,138 @@
+# index.yaml — canonical agent entry point for the language/ instrument
+# (charter §3 agent-native form factor, v0.2.0)
+#
+# An agent consuming this lens loads THIS file first, then only what the job
+# needs. Regenerate whenever primitives change (provenance rule b).
+generated_from: language/primitives/*.md frontmatter + STATE.yaml
+generated_by: arbiter, run 2
+generated_date: 2026-06-09
+charter_version: 0.2.0
+regeneration_rule: any run that touches primitives/ must refresh this index
+
+invariants:   # wrong-at-the-root checks; full text in controls.md (C0) and CHARTER.md §2
+  - The Language of Creation is the generative order of reality; Scripture is
+    its sacred, authoritative encoding; this instrument is downstream and
+    fallible. Never invert.
+  - Core semantics are never a fixed symbol->meaning lookup. Derived
+    structures navigate and propose; judgment reads.
+
+load_order:   # context engineering — load only what the job needs
+  apply_lens_to_text: [index.yaml, grammar.md, controls.md, <relevant primitives>]
+  extend_or_port_primitive: [CHARTER.md, STATE.yaml, schemas/*, one worked exemplar, <target stub>, <its wiki sources>]
+  run_governance_or_pass: [CHARTER.md, STATE.yaml, REVIEW-QUEUE.md, RUNLOG.md]
+  evaluate_transfer: [index.yaml, controls.md, <primitive>, evals/README.md, <case>]
+
+reading_protocol:   # grammar.md "How primitives compose", abbreviated
+  1: find the polarity (alphabet) — if none, stop; do not force one
+  2: name the operation (vocabulary)
+  3: apply the constraints (grammar + controls.md)
+  4: read, then audit yourself (meta-cognitive-reading) — run the falsifier
+
+primitives:
+  # status: worked = full evidence ledger; stub = port target (TODO body)
+  # ledger/controls/evals track STATE.yaml; falsifier_core is the operational
+  # heart of the worked falsifiers — full text lives in the primitive file.
+
+  creation-as-language:
+    {file: primitives/creation-as-language.md, layer: alphabet, tier: A, maturity: emerging, status: stub}
+  heaven-earth-cosmological-categories:
+    {file: primitives/heaven-earth-cosmological-categories.md, layer: alphabet, tier: A, maturity: emerging, status: stub}
+  light-darkness-process-of-knowledge:
+    {file: primitives/light-darkness-process-of-knowledge.md, layer: alphabet, tier: A, maturity: emerging, status: stub}
+
+  lowering-meaning-raising-matter:
+    file: primitives/lowering-meaning-raising-matter.md
+    layer: vocabulary
+    tier: A
+    maturity: emerging
+    status: worked
+    ledger: audited (run 1)
+    controls: attacked (run 1)
+    falsifier_core: >-
+      ALL necessary: both directions with local-text movement language; a
+      mediating third term; asymmetry of kind; knowledge/union as product;
+      disorder checked against stated criteria. Rejects: thermostat/telemetry
+      loops; GEN.27 read as ordered.
+    relations: [microcosm-re-presentation, ladder-pillar-axis-of-space, quality-quantity-trade-off]
+    attestations: [law-as-materialized-identity, authority-power-exchange, feeding-the-spiritual]
+  humanity-as-mediator:
+    {file: primitives/humanity-as-mediator.md, layer: vocabulary, tier: A, maturity: emerging, status: stub}
+  knowledge-as-heaven-earth-union:
+    {file: primitives/knowledge-as-heaven-earth-union.md, layer: vocabulary, tier: A, maturity: emerging, status: stub}
+  linguistic-rules-of-symbolism:
+    {file: primitives/linguistic-rules-of-symbolism.md, layer: vocabulary, tier: A, maturity: emerging, status: stub}
+  microcosm-re-presentation:
+    file: primitives/microcosm-re-presentation.md
+    layer: vocabulary
+    tier: A
+    maturity: emerging
+    status: worked
+    ledger: audited (run 1)
+    controls: attacked (run 1)
+    falsifier_core: >-
+      Requires: nameable recurring relations; larger pattern attested
+      independently and PRIOR; asymmetric nesting (smaller re-presents
+      established larger); ch8 collection-of-facts threshold; ch12
+      held-alongside-local-interpretation control. Rejects: "corporate reorg
+      as microcosm of the Exodus."
+    relations: [symbol-as-fact-embodying-higher-truth, lowering-meaning-raising-matter, spatial-syntax-horizontal-geography]
+    attestations: [genealogy-as-embedded-microcosm, temple-as-body-hosting-breath, sexuality-as-microcosm]
+  symbol-as-fact-embodying-higher-truth:
+    {file: primitives/symbol-as-fact-embodying-higher-truth.md, layer: vocabulary, tier: A, maturity: emerging, status: stub}
+
+  meta-cognitive-reading:
+    file: primitives/meta-cognitive-reading.md
+    layer: grammar
+    tier: A
+    maturity: emerging
+    status: worked
+    ledger: audited (run 1)
+    controls: attacked (run 1)
+    falsifier_core: >-
+      Pre-state (a) one textual observation that would defeat the reading and
+      (b) one nearby non-instance with reasons. Wrong if no defeater nameable,
+      if a met defeater is absorbed as confirmation, or if the artifact merely
+      contains a knower. Rejects: detective procedural via professed self-audit.
+    relations: [microcosm-re-presentation, symbol-as-fact-embodying-higher-truth, light-darkness-process-of-knowledge]
+    arbiter_rulings: 1   # remains emerging — eval bar unmet (0/0); see ledger
+  authority-power-exchange:
+    {file: primitives/authority-power-exchange.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+  four-scales-of-humanity:
+    {file: primitives/four-scales-of-humanity.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+  ladder-pillar-axis-of-space:
+    {file: primitives/ladder-pillar-axis-of-space.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+  quality-quantity-trade-off:
+    {file: primitives/quality-quantity-trade-off.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+  spatial-syntax-horizontal-geography:
+    {file: primitives/spatial-syntax-horizontal-geography.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+  spiritual-material-dimensions:
+    {file: primitives/spiritual-material-dimensions.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+  wisdom-understanding-knowledge:
+    {file: primitives/wisdom-understanding-knowledge.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+  diagram-as-visual-grammar:
+    {file: primitives/diagram-as-visual-grammar.md, layer: grammar, tier: C, maturity: emerging, status: stub}
+  language-of-creation-reconstruction:
+    {file: primitives/language-of-creation-reconstruction.md, layer: grammar, tier: C, maturity: emerging, status: stub}
+
+attestations_tier_d:   # instances, not vocabulary — primitives/attestations.md
+  [law-as-materialized-identity, authority-power-exchange, feeding-the-spiritual,
+   naming-animals-hosting-angels, genealogy-as-embedded-microcosm,
+   temple-as-body-hosting-breath, sexuality-as-microcosm, dentrocentric-perspective]
+
+evals:
+  biblical-red-sea-microcosm: {file: evals/cases/biblical-red-sea-microcosm.md, kind: biblical, status: drafted-v0}
+  nonbiblical-platos-cave-metacognition: {file: evals/cases/nonbiblical-platos-cave-metacognition.md, kind: participatory-narrative, status: drafted-v0}
+  system-build-runtime-lowering-raising: {file: evals/cases/system-build-runtime-lowering-raising.md, kind: participatory-system, status: drafted-v0}
+
+consumers:
+  dev-lens: {file: applications/dev-lens.md, status: deferred}
+  mcp: {file: applications/mcp.md, status: deferred}
+
+known_inconsistencies:   # arbiter-flagged; fix in P3-composition
+  - id-collision - `authority-power-exchange` exists as BOTH a Tier-B grammar
+    stub and a Tier-D attestation of lowering-meaning-raising-matter; P3 must
+    rule which it is (likely - attestation, per PHASE-2-PLAN tier table) and
+    rename or merge
+  - alias drift - exemplar frontmatter `related:` uses short ids
+    (ladder-pillar-axis, symbol-as-fact, light-darkness, spatial-syntax);
+    canonical ids are the file ids used in this index; P3 normalizes

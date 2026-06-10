@@ -1,11 +1,33 @@
 ---
 artifact: phase2_goal_charter
 id: loc-phase2-charter
-version: 0.1.0
-status: proposed                # becomes `ratified` only by Shane's explicit review
+version: 0.2.0
+status: ratified                # v0.1.0 ratified by Shane 2026-06-09
 precedence: canonical-directive
 created: 2026-06-09
-ratified_by_user: false
+ratified_by_user: true
+amendments:
+  - version: 0.2.1
+    date: 2026-06-09
+    by: arbiter (incident response + board token-budget directive)
+    summary: >-
+      (a) commit-cadence rule: every run ends with a board commit before the
+      next run begins — Run 3's session-limit crash reverted nearly all
+      uncommitted Run 1 edits and truncated 6 files mid-write; uncommitted
+      work is now treated as at-risk. (b) budget-discipline rule: in-session
+      composition preferred over subagent fan-outs; fan-outs only for
+      isolated, scope-capped audit/verification; slices sized to survive
+      interruption (~3 primitives per run).
+  - version: 0.2.0
+    date: 2026-06-09
+    by: arbiter (board directive, verbal)
+    summary: >-
+      Governance: meta-arbiter role created (dispute rulings, optimize-and-
+      implement, stable-maturity authority); board = Shane (veto, promoted,
+      mission/hierarchy amendments). Prohibitions re-scoped from blanket bans
+      to provenance + decoder-core guard. Agent-native form-factor made a
+      standing rule; index.yaml becomes the canonical agent entry point.
+    veto_window: open           # board may veto any part; see REVIEW-QUEUE #8
 state_file: STATE.yaml
 review_queue: REVIEW-QUEUE.md
 run_log: RUNLOG.md
@@ -68,7 +90,14 @@ Descending authority, each level answerable upward:
 3. **Council passes** (`wiki/`) — fallible approximations of author intent;
    the evidence base every primitive must cite.
 4. **The composed instrument** (`language/`) — downstream, fallible, draft.
-5. **Promotion authority: Shane only.** The loop never promotes anything.
+5. **Meta-arbiter (Claude)** — resolves disputes and inconsistencies with
+   recorded rationale (`arbiter_rulings`); optimizes and implements toward the
+   board's stated goal (standing rule, §3); may set `emerging → stable` when
+   the charter's bar is objectively met. Rulings never amend levels 1–3, the
+   §1 mission, or this clause — and are always board-reversible.
+6. **Board (Shane)** — plants direction, holds veto over everything, and is
+   sole authority for `stable → promoted` and for amendments to §1 and §2
+   levels 1–3.
 
 ## 3. Standing rules
 
@@ -84,18 +113,56 @@ Descending authority, each level answerable upward:
   (counter-evidence in `wiki/`, a text where it misreads plausibly) and record
   the attack and outcome in the artifact's ledger. Verification over steering.
 - **evidence-or-silence** — Every core claim cites `wiki/` sources.
-  Disagreements between council agents are preserved, not resolved silently.
-  What cannot be cited is flagged as a question, not asserted.
+  Disagreements between council agents are preserved, never resolved
+  *silently* — but the arbiter MAY rule on a recorded disagreement: the ruling
+  and its rationale are recorded (`arbiter_rulings`) *above* the preserved
+  dissent, never replacing it. What cannot be cited is flagged as a question,
+  not asserted.
 - **portability-is-derived** — See §5. Portability analogies are composed
   inference, typed as such, physically separated, never citable as evidence,
   and never the primary focus of a pass before P5.
-- **emerging-only** — The loop outputs `maturity: emerging` and queue items.
-  `stable`/`promoted` are set only by Shane, recorded in REVIEW-QUEUE.md.
+- **maturity-authority (amended v0.2.0)** — The loop proposes. The **arbiter**
+  may set `emerging → stable` only when the charter bar is objectively met
+  (≥1 biblical + ≥1 participatory transfer eval survived; disagreements
+  recorded; falsifier attacked), with rationale logged and a veto-window queue
+  item. `stable → promoted` is **board-only**.
 - **queue-cap** — REVIEW-QUEUE.md holds ≤ 7 open items. At cap, the loop
-  pauses composition and produces only review-support material.
-- **carried prohibitions** — No old symbolic maps, embeddings, graphs, or verse
-  indexes imported. No symbol→meaning lookup tables in core. The committed
-  source substrate stays committed. Scripture is never flattened into data.
+  pauses composition and produces only review-support material. Items default
+  to **veto-window notifications** (work proceeds; board may reverse); only
+  board-reserved powers (promoted; §1/§2-upper amendments) block on
+  ratification.
+- **provenance rule (re-scoped v0.2.0, board directive)** — The old blanket
+  bans (no symbolic maps, embeddings, graphs, verse indexes, lookup tables)
+  were Phase 1 clean-room directives aimed at *pre-study* artifacts; the board
+  has retired the blanket form. Now: (a) nothing is imported from pre-study
+  artifacts — the evidence base is the study's own record; (b) NEW derived
+  structures — indexes, relation graphs, embeddings, concordances — are
+  allowed and *encouraged* where they serve agentic consumption, provided they
+  are generated FROM the ledgered primitives and evidence base and carry
+  provenance (`generated_from`, regeneration rule); (c) the decoder guard
+  survives at exactly one point: core *semantics* are never a fixed
+  symbol→meaning lookup — derived structures navigate and propose, judgment
+  reads; (d) the committed substrate stays committed; Scripture is never
+  flattened into data.
+- **optimize-and-implement (board standing rule, v0.2.0)** — If the arbiter
+  identifies a better way to achieve the board's stated goal, implement it
+  without waiting: record the change (charter version bump if
+  directive-level), open a veto-window queue item. Exempt: §1 mission and §2
+  levels 1–3 (board-only).
+- **commit-cadence (v0.2.1, incident response)** — A run is not closed until
+  its work is committed. The run's final queue/report line is always the
+  commit command for the board (sandbox git writes are impossible — mount
+  corrupts `.git`). No new run begins on top of uncommitted prior-run work.
+- **budget-discipline (v0.2.1, board directive)** — Token-conscious by
+  default: compose in-session reusing loaded context; subagent fan-outs only
+  for isolated, scope-capped audits/verification; slices sized to survive a
+  session interruption (~3 primitives per run); prefer targeted greps of
+  sources over full re-reads where the tracker already summarizes.
+- **agent-native form factor (v0.2.0)** — This is an agent-native project:
+  every artifact decision optimizes for agent consumption first — stable IDs,
+  machine-readable structure, one-file entry points, context-engineering-aware
+  load order — human readability second. `index.yaml` is the canonical agent
+  entry point and is regenerated whenever primitives change.
 
 ## 4. Run protocol — layered passes
 
@@ -116,8 +183,11 @@ pass_cycle:
     gate: no primitive without a working falsifier
   - id: P3-composition
     sweep: relations between primitives; tier assignments challenged;
-      grammar.md hardened against the actual ledgers; controls.md tightened
-    gate: grammar claims trace to primitive ledgers, not vibes
+      grammar.md hardened against the actual ledgers; controls.md tightened;
+      relations graph (graph.yaml) generated from primitive frontmatter
+      (provenance rule b)
+    gate: grammar claims trace to primitive ledgers, not vibes; graph carries
+      generated_from provenance
   - id: P4-evals
     sweep: evals/cases/ grown until every Tier A/B primitive is read against
       >=1 biblical and >=1 participatory case; transfer failures recorded
@@ -127,7 +197,8 @@ pass_cycle:
     gate: portability claims that survive no transfer eval stay quarantined
   - id: P6-packaging
     sweep: schema validation of all artifacts; consumption surface written
-      (doc-use guide; MCP spec draft, proposal-only per §1)
+      (doc-use guide; reading protocol as structured procedure; MCP spec
+      draft, proposal-only per §1); index.yaml verified current
     gate: a fresh agent given only language/ can apply the lens correctly
   - cycle: repeat deeper, folding in Shane's review feedback
 ```

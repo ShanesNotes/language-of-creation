@@ -9,8 +9,9 @@
 # grammar is a downstream, fallible instrument for reading both (PHASE-2-PLAN.md
 # 2.1).
 
-schema_version: 0.1
-kind: primitive
+schema_version: 0.2   # 0.2 (Run 1): portability -> derived_portability, optional,
+                      # AFTER controls, per ratified CHARTER.md §5; added
+                      # council_disagreements + adversarial_audit ledger fields
 
 required:
   - id
@@ -20,9 +21,15 @@ required:
   - maturity
   - definition
   - evidence_ledger
-  - portability
   - controls
   - source_concepts
+
+optional:
+  - derived_portability   # charter §5: composed inference, non-evidential
+  - attestations
+  - related
+
+kind: primitive
 
 fields:
 
@@ -84,20 +91,6 @@ fields:
     type: object
     conforms_to: evidence-ledger.schema.yaml
 
-  portability:
-    type: object
-    required: [narrative, system]
-    fields:
-      narrative: >-
-        How the operation reads in other narratives / myth / story. This is
-        participation, not proof.
-      system: >-
-        How it reads in built systems / code (the dev-lens hook).
-    rule: >-
-      Portability is what keeps the instrument a grammar for reading rather than
-      a commentary bound to one passage. It is also where over-application is
-      most tempting -- the controls exist for this.
-
   controls:
     type: object
     required: [over_application_boundary, falsifier]
@@ -106,8 +99,24 @@ fields:
         Where this reading stops being warranted -- the boundary past which the
         operation is being imposed, not perceived.
       falsifier: >-
-        A concrete defeater, stated as "this reading is wrong if ...". An
-        operation with no falsifier is decoration, not grammar.
+        A concrete defeater, stated as "this reading is wrong if ...". It must
+        be OPERATIONAL: name necessary conditions a motivated reader cannot
+        manufacture, and at least one calibration case the falsifier rejects
+        (Run 1 lesson: posture-only falsifiers are rhetorical -- a thermostat
+        passed v0 lowering/raising; a detective procedural passed v0
+        meta-cognition). An operation with no exercisable falsifier is
+        decoration, not grammar.
+
+  derived_portability:
+    type: prose-block
+    placement: AFTER controls, never before    # charter §5
+    rule: >-
+      Composed inference, typed as such in the section heading -- "(composed
+      inference -- non-evidential; charter §5)". Never citable as evidence;
+      never inside the evidence ledger; short. Narrative analogies may be
+      sketched; SYSTEM readings stay quarantined in applications/ until a
+      P4/P5 transfer eval survives -- only then may a claim gain in-primitive
+      prominence, with the eval recorded in the ledger.
 
   source_concepts:
     type: list

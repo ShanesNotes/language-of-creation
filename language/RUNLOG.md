@@ -4,6 +4,96 @@ One entry per run (charter §4 steps 2 and 6). Newest first.
 
 ---
 
+## 2026-06-09 — Run 3 (P1-evidence, slice 2: port all 16 stub primitives)
+
+**Slice declared:** compose real evidence ledgers (schema 0.2) for the 16
+stubs, from their wiki trackers and cited council syntheses. Six parallel
+composer agents along concept-affinity clusters (alphabet core; union/
+mediation; linguistic ops; spatial grammar; scales+exchange; Tier-C method
+controls), each given the corrected `lowering-meaning-raising-matter` as
+template and the Run 1 failure signature as explicit prohibitions (no
+superlatives; hedges verbatim; council_disagreements required; ranges only as
+councils opened; operational falsifiers with calibration cases;
+derived_portability short/typed/after Controls). Gate: every ledger field
+cites checkable wiki sources; each agent must disclose its three weakest
+claims for arbiter follow-up. Single-writer rule: agents write only their
+assigned primitive files; STATE/index/queue/log updates stay with the
+orchestrator.
+
+**FAILED + REPAIRED.** All six composer agents hit the session usage limit
+mid-write: zero completed ports, six files left truncated mid-sentence
+(four-scales, loc-reconstruction, spiritual-material, creation-as-language,
+linguistic-rules, knowledge-as-union), and — separately — the session
+disruption reverted the *uncommitted* Run 1 edits to all three exemplars
+(schemas/grammar/README edits and all Run 2 new files survived). Run 3b
+repaired everything in-session at near-zero research cost: truncated six
+restored to clean stubs from git HEAD; three exemplars rewritten with their
+full Run 1 corrections from session context. Two charter rules issued
+(v0.2.1): commit-cadence (a run isn't closed until committed; no run starts
+on uncommitted work) and budget-discipline (in-session composition, no broad
+fan-outs, ~3 primitives per slice, targeted greps over full re-reads).
+Ops note: after host-side (file-tool) writes, the sandbox mount can serve
+stale reads — verify with file tools, not bash; git on the board's machine is
+the arbiter of truth, which is one more reason for commit-cadence.
+**Next run:** P1 slice 2a — port the alphabet trio (creation-as-language,
+heaven-earth, light-darkness) in-session under budget discipline. BOARD GATE
+FIRST: commit the repaired tree before any new composition.
+
+## 2026-06-09 — Run 2 (governance amendment v0.2.0 + agent-native entry point)
+
+**Slice declared:** codify the board's verbal directives into the canonical
+file (charter §0 — verbal directives must not govern from outside
+version-control); build the first agent-native artifact under the new rules.
+
+**Closed.** Charter v0.2.0: meta-arbiter inserted at §2.5 (rulings with
+recorded rationale above preserved dissent; optimize-and-implement standing
+rule; `emerging → stable` authority when the eval bar is objectively met),
+board (§2.6) retains veto, `promoted`, and §1/§2-upper amendments. Blanket
+Phase 1 prohibitions retired in favor of a provenance rule — new derived
+structures (indexes, graphs, embeddings, concordances) are now encouraged
+when generated from the ledgered evidence with provenance; the decoder guard
+survives only at core semantics. Agent-native form factor is a standing rule;
+`index.yaml` built as the canonical entry point (all 20 primitives, falsifier
+cores, relations, load_order per job, known_inconsistencies). First arbiter
+ruling exercised: meta-cognitive-reading remains `emerging` — ruled by the
+charter's own bar (0/0 evals), demonstrating that rulings cite bars, not
+preference. Two inconsistencies flagged for P3: authority-power-exchange
+id-collision (primitive AND attestation); related-id alias drift. **Next
+run:** P1 slice 2 — port stub ledgers (schema 0.2), refresh index; or board
+veto processing if #8 draws one.
+
+## 2026-06-09 — Run 1 (P1-evidence, slice 1: adversarial audit of v0 exemplars)
+
+**Slice declared:** claim-by-claim adversarial audit of the three v0 exemplar
+ledgers (`lowering-meaning-raising-matter`, `meta-cognitive-reading`,
+`microcosm-re-presentation`) against their cited sources in `wiki/concepts/`
+and `wiki/sources/`. Gate: every ledger field traces to checkable source text;
+unsupported or drifted claims are corrected or flagged; each falsifier is
+attacked once and the attack recorded in the artifact. Method: three parallel
+audit agents (red-team posture — hunt disconfirmation, quote sources verbatim,
+never assert from memory), findings folded back by the orchestrating session.
+
+**Closed.** Three parallel auditors returned PASS-WITH-FIXES on all three
+exemplars: 36/47 ledger claims verified verbatim, but every file showed the
+same signature — superlatives inflated past sources ("broadest-attested"
+invented; "strongest stabilization candidate" hedge-stripped), council
+disagreements silently resolved (centrality dispute, promotion split,
+metaphor-status tension), scripture ranges composed wider than councils opened
+(5 corrected in microcosm alone; LEV.1 "ascending offering" gloss unattested),
+and all three falsifiers rhetorical — a thermostat passed lowering/raising, a
+detective procedural passed meta-cognition, "reorg as Exodus" passed
+microcosm. All fixes applied: ledgers corrected and extended (negative-form
+attestations parts IV–VI restored), `council_disagreements` +
+`adversarial_audit` now ledger fields, falsifiers rewritten with necessary
+conditions + calibration cases, portability retyped `derived_portability`
+after Controls per charter §5 — including the schema that had mandated the
+violation (schema_version 0.2). What resisted: the citation skeleton itself —
+chapter annotations were overwhelmingly faithful; drift concentrated in
+dressing, superlatives, and falsifier design. Systemic finding queued: wiki
+trackers are stale (standing council directives ch075/ch080 never landed) —
+policy decision for Shane. **Next run:** P1 slice 2 — compose real evidence
+ledgers for the 17 stubs from wiki sources, schema 0.2 from the start.
+
 ## 2026-06-09 — Run 0 (charter creation, not a composition run)
 
 **Slice:** none — grilling session distilled Shane's intent into CHARTER.md

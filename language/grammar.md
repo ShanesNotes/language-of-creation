@@ -43,9 +43,13 @@ Each primitive (one file in `primitives/`) is validated by
 
 1. **Definition** — the operation stated portably (not as a biblical fact).
 2. **Evidence ledger** — `schemas/evidence-ledger.schema.yaml`; the findings in
-   `../wiki/` it is composed from, with disagreements, a falsifier, and limits.
-3. **Portability** — how it reads in other narratives and in built systems.
-4. **Controls** — an over-application boundary and a falsifier.
+   `../wiki/` it is composed from, with council disagreements preserved, an
+   adversarial-audit record, a falsifier, and limits.
+3. **Controls** — an over-application boundary and an *operational* falsifier
+   (necessary conditions + a calibration case it rejects).
+4. **derived_portability** — *after* Controls, typed "composed inference —
+   non-evidential" (charter §5). System readings stay quarantined in
+   `applications/` until a transfer eval survives.
 5. **Maturity** — `emerging | stable | promoted`.
 
 ## How primitives compose (reading order)

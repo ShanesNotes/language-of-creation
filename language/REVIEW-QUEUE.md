@@ -1,19 +1,50 @@
-# Review Queue — decisions only Shane can make
+# Review Queue — board oversight surface
 
 Cap: 7 open items (charter §3 queue-cap). Loop pauses composition at cap.
+Since charter v0.2.0: items default to **veto-window notifications** — work
+proceeds, the board may reverse; only board-reserved powers block.
 Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+3. **Sanity-read grammar.md + controls.md** (10 min). They encode the spine and
+   restraint rules every future run obeys. Flag anything that reads as drift.
+
+6. **Review Run 1 corrections** (the diff is the review surface): three
+   exemplar primitives corrected after adversarial audit — superlatives
+   deleted, hedges restored, disagreements recorded, falsifiers
+   operationalized, scripture ranges corrected, portability retyped per §5.
+   Schemas bumped to 0.2. Spot-check anything; promote/amend calls are yours.
+
+8. **[veto window] Charter amendment v0.2.0** — codifies your verbal board
+   directive: meta-arbiter role (rulings above preserved dissent;
+   optimize-and-implement; `emerging → stable` when the eval bar is
+   objectively met), board powers reserved (veto; `promoted`; §1 mission and
+   §2 Scripture-hierarchy amendments), prohibitions re-scoped to
+   provenance + decoder-core guard, agent-native form factor standing rule.
+   First artifacts under the new rules: `index.yaml` (agent entry point),
+   first arbiter ruling (meta-cognitive-reading stays `emerging` — eval bar
+   0/0). Veto any part; silence past your next review = accepted.
+
+7. **Tracker-staleness policy.** The wiki concept trackers carry standing
+   council directives that never landed (ch080: "a strong chapter-level
+   addition" to microcosm; ch075: "should eventually receive Chapters
+   71-72/75"; mid-book attestations unledgered). Current rule: wiki = frozen
+   Phase 1 record, debt carried in `language/` ledgers as `tracker_debt`.
+   Alternative: authorize a tracker-update pass in wiki/. Decide.
+
+## Closed
+
 1. **Ratify CHARTER.md v0.1.0.** It is the single canonical directive file for
    all Phase 2 runs. Especially confirm: §1 layered-architecture ruling,
    §4 pass cycle, §5 portability ruling, §6 v0 harden-by-attack ruling.
-   → On ratify: set `status: ratified`, `ratified_by_user: true`,
-   `charter_ratified: true` in STATE.yaml.
+   → CLOSED 2026-06-09: ratified by Shane ("proceed with red team intent").
+   Status fields updated.
 
 2. **Tag the three v0 exemplars** (`lowering-meaning-raising-matter`,
    `meta-cognitive-reading`, `microcosm-re-presentation`): keep / attack /
    discard. Default per charter §6 is **attack** (P1 adversarial audit).
+   → CLOSED 2026-06-09: **attack** confirmed by Shane's red-team directive.
 
 3. **Sanity-read grammar.md + controls.md** (10 min). They encode the spine and
    restraint rules every future run obeys. Flag anything that reads as drift.
@@ -27,12 +58,12 @@ Close items by recording the decision inline; runs fold decisions in.
        git commit -m "Phase 2: archive Phase 1 machinery; add goal charter (ADR-0004)"
        git push
 
-   Charter §0 demotion of CLAUDE.md/AGENTS.md/CONTEXT.md to pointers happens
-   *after* this commit and after item 1 ratifies the charter.
+   → CLOSED 2026-06-09: committed as 4ccf577 and pushed by Shane.
 
 5. **Confirm review-queue protocol**: ≤7 items, you clear between runs, loop
    pauses at cap. Adjust cap if it doesn't fit your tempo.
+   → CLOSED 2026-06-09: confirmed via charter ratification.
 
-## Closed
+## Closed (continued)
 
 *(none yet)*

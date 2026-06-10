@@ -40,6 +40,10 @@ language/
 
 ## How to consume it
 
+- **Agents start at `index.yaml`** — the canonical machine-readable entry
+  point: every primitive's id/layer/tier/maturity/status, falsifier cores,
+  relations, and a context-engineering `load_order` per job. Load it first,
+  then only what the job needs (charter §3 agent-native form factor).
 - **To read something** (a passage, a story, a system): follow the reading order
   in `grammar.md`, run the checks in `controls.md`, and cite the relevant
   primitive's ledger and falsifier.
