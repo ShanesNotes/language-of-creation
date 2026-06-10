@@ -1,65 +1,56 @@
-# CLAUDE.md — Language of Creation (project memory)
+# CLAUDE.md — Language of Creation (session bootstrap)
 
-Read this first, then **`PHASE-2-PLAN.md`** (the Phase 2 charter).
+> **Canonical directive source: `language/CHARTER.md`** (ratified). This file
+> is a pointer, not a directive surface (charter §0). If anything here seems
+> to conflict with the charter, the charter wins.
 
-## What this repo is
+## Boot sequence (token-lean — do not load more than this)
 
-Clean-room, agent-native symbolic intelligence lab. **Phase 1 (the study) is
-complete** — 84 Pageau chapters + the Introduction read by a three-agent council
-(Codex/Claude/Grok), producing council syntheses (`wiki/sources/`), ~28 emerging
-concept trackers (`wiki/concepts/`), and first-pass journals (`agent_wikis/`).
+1. `language/CHARTER.md` — the rules (§3) and run protocol (§4)
+2. `language/STATE.yaml` — current pass, per-primitive matrix, commit gate
+3. `language/RUNLOG.md` — read ONLY the top entry's "Next run" line
+4. `language/index.yaml` — agent entry point; per-job `load_order`
+5. Declare the slice, work it, close per charter §4. Queue is
+   `language/REVIEW-QUEUE.md` (≤7 open).
 
-**Phase 2 (now) composes a usable grammar for _reading_ the Language of
-Creation** — broad enough to recognize the same patterns in Scripture, other
-narratives, and built systems. Charter and reorg spec: `PHASE-2-PLAN.md`.
+## The hierarchy (never invert — full text in charter §2)
 
-## The non-negotiable hierarchy (do not get this backwards)
+The Language of Creation is the generative order of reality itself; Scripture
+is its sacred, authoritative encoding — the wellspring, never a test corpus.
+The composed instrument in `language/` is downstream and fallible. Council
+passes (`wiki/`) are fallible approximations used as evidence, not authority.
 
-> The Language of Creation is the generative order of reality itself, and
-> **Scripture is its sacred, authoritative encoding** — the wellspring, not a test
-> corpus. What we compose is a downstream, fallible **grammar for reading** that
-> order: an instrument, never the order itself, always answerable to the source.
-> Other narratives and built systems carry the same patterns **by participation**;
-> finding them there confirms the patterns are real, with Scripture as the
-> standard that lets us recognize them at all.
+## Governance
 
-Never treat the composed vocabulary as "the language," or Scripture as "one corpus
-among many." If any output drifts toward a fixed symbol→meaning decoder or flattens
-Scripture into data, stop and re-read `PHASE-2-PLAN.md` §2.1.
+Shane = board (veto; `promoted`; mission/hierarchy amendments). Claude =
+meta-arbiter (rulings with recorded rationale; optimize-and-implement;
+`emerging → stable` only at the eval bar). Charter §2.5–2.6.
 
-## Current state
+## Hard operational constraints (learned the hard way)
 
-- **Nothing reorganized yet** — the repo is still in its Phase 1 layout.
-- `PHASE-2-PLAN.md` §3 = the reorg spec (archive study machinery, keep findings as
-  the evidence base, rewrite direction docs). §4 = the recommended first pass.
-- Branch `claude/awesome-wozniak-UYfP2` → PR #1. Keep work on this branch.
+- **Never run git WRITE ops from the sandbox** (add/commit/mv/checkout) — the
+  mount corrupts `.git` (rename-over-existing zeroes files). Read-only git
+  with `GIT_OPTIONAL_LOCKS=0` only. The board commits; every run ends by
+  handing the board a commit command (charter commit-cadence).
+- **No run starts on uncommitted prior-run work.** Check `commit_gate` in
+  STATE.yaml.
+- After file-tool writes, sandbox bash may serve **stale reads** — verify
+  host-side content with the Read tool, not bash.
+- **Budget discipline (charter §3):** compose in-session; subagent fan-outs
+  only for scope-capped verification; route scout/grep/inventory subagents to
+  **haiku**, mechanical drafting to **sonnet**, judgment and composition stay
+  with the lead model; ~3 primitives per slice; targeted greps over full
+  re-reads.
 
-## Working surfaces
+## Current state (2026-06-09, end of Run 3b)
 
-- `PHASE-2-PLAN.md` — charter + reorg spec + first execution pass.
-- `wiki/concepts/`, `wiki/sources/` — the evidence base every primitive cites.
-- `wiki/SCHEMA.md` — the evidence-ledger field set + maturity ladder
-  (`emerging | stable | promoted`).
-- `CONTEXT.md`, `AGENTS.md` — Phase 1 direction docs, to be rewritten in the reorg.
-
-## Hard rules (carried from Phase 1)
-
-- Do not import old symbolic maps, embeddings, graphs, verse indexes, or old
-  chapter analyses. The language re-emerges from the study's own evidence.
-- Every primitive carries an **evidence ledger**: sources, disagreements, a
-  falsifier, and an over-application boundary.
-- Promotion `emerging → stable → promoted` is earned by recurrence + cross-narrative
-  transfer + the user's judgment — never automatic, never by eagerness.
-- The committed source substrate stays committed (private-repo decision); do not
-  re-gitignore it.
-- Reorg moves should use `git mv` to preserve history. Use **plan mode** before a
-  large reorg — it touches 30+ files.
-
-## First task
-
-Execute `PHASE-2-PLAN.md` §4: do the moves (§3.1–3.3), scaffold `language/`, write
-2–3 exemplar primitives (`meta-cognitive-reading`, `lowering-meaning /
-raising-matter`, `microcosm-re-presentation`) with real evidence ledgers pulled
-from `wiki/`, and seed `evals/cases/` with one biblical, one non-biblical, and one
-system case. This file can be folded into the proper `CONTEXT.md` / `AGENTS.md`
-rewrite during that reorg.
+Phase 2, pass P1-evidence in progress. Three exemplar primitives
+(lowering-meaning-raising-matter, meta-cognitive-reading,
+microcosm-re-presentation) are audited, corrected, attack-recorded. 16 stubs
+remain to port at ~3/run from `wiki/concepts/` + cited syntheses, schema 0.2,
+using the corrected lowering-meaning-raising-matter as template and the Run 1
+failure signature as prohibitions (no superlatives; hedges verbatim;
+council_disagreements required; ranges only as councils opened; operational
+falsifiers with calibration cases; derived_portability after Controls).
+Next slice: alphabet trio — creation-as-language, heaven-earth-cosmological-
+categories, light-darkness-process-of-knowledge.

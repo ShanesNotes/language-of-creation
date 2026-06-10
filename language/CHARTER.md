@@ -7,6 +7,14 @@ precedence: canonical-directive
 created: 2026-06-09
 ratified_by_user: true
 amendments:
+  - version: 0.2.2
+    date: 2026-06-09
+    by: arbiter (board directive - maximize token efficiency)
+    summary: >-
+      Model routing added to budget-discipline: scout/grep/inventory subagents
+      run on haiku, mechanical drafting on sonnet, judgment/composition/
+      rulings stay with the lead model. CLAUDE.md demoted to charter pointer +
+      session bootstrap (completes the §0 demotion for the auto-loaded file).
   - version: 0.2.1
     date: 2026-06-09
     by: arbiter (incident response + board token-budget directive)
@@ -153,11 +161,16 @@ Descending authority, each level answerable upward:
   its work is committed. The run's final queue/report line is always the
   commit command for the board (sandbox git writes are impossible — mount
   corrupts `.git`). No new run begins on top of uncommitted prior-run work.
-- **budget-discipline (v0.2.1, board directive)** — Token-conscious by
-  default: compose in-session reusing loaded context; subagent fan-outs only
-  for isolated, scope-capped audits/verification; slices sized to survive a
-  session interruption (~3 primitives per run); prefer targeted greps of
-  sources over full re-reads where the tracker already summarizes.
+- **budget-discipline (v0.2.1, board directive; routing added v0.2.2)** —
+  Token-conscious by default: compose in-session reusing loaded context;
+  subagent fan-outs only for isolated, scope-capped audits/verification;
+  slices sized to survive a session interruption (~3 primitives per run);
+  prefer targeted greps of sources over full re-reads where the tracker
+  already summarizes. **Model routing:** scout/grep/inventory/citation-check
+  subagents → `haiku`; mechanical drafting from a fixed template → `sonnet`;
+  composition judgment, dispute rulings, and adversarial design stay with the
+  lead model. Verification of a cheap model's output is a haiku-priced task
+  too: spot-check citations, don't re-derive.
 - **agent-native form factor (v0.2.0)** — This is an agent-native project:
   every artifact decision optimizes for agent consumption first — stable IDs,
   machine-readable structure, one-file entry points, context-engineering-aware
