@@ -26,6 +26,20 @@ Close items by recording the decision inline; runs fold decisions in.
    first arbiter ruling (meta-cognitive-reading stays `emerging` — eval bar
    0/0). Veto any part; silence past your next review = accepted.
 
+10. **[veto window] Run 5 — union/mediation trio ported.**
+   `knowledge-as-heaven-earth-union`, `humanity-as-mediator`, and
+   `symbol-as-fact-embodying-higher-truth` now carry full schema-0.2
+   ledgers, attacked falsifiers, recorded attacks (thermometer/database-join;
+   middleman/API-gateway; brand-logo + interpretation-override). Haiku
+   verifier caught one quote misattributed to ch014 (it was verbatim tracker
+   wording) — fixed with dual attribution. Note for P1 review: the Fall
+   register (GEN.3:5-7) is deliberately held OPEN in the knowledge falsifier;
+   confirm you want that as the standing posture. **Commit before run 6:**
+
+       git add -A
+       git commit -m "Run 5: P1 slice 2b - union/mediation trio ledgers composed + attacked"
+       git push
+
 9. **[veto window] Run 4 — alphabet trio ported.** `creation-as-language`,
    `heaven-earth-cosmological-categories`, and
    `light-darkness-process-of-knowledge` now carry full schema-0.2 evidence

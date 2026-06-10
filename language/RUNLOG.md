@@ -4,6 +4,39 @@ One entry per run (charter §4 steps 2 and 6). Newest first.
 
 ---
 
+## 2026-06-09 — Run 5 (P1-evidence, slice 2b: union/mediation trio)
+
+**Slice declared:** port `knowledge-as-heaven-earth-union`,
+`humanity-as-mediator`, and `symbol-as-fact-embodying-higher-truth` from
+their wiki trackers + cited council syntheses, in-session, schema 0.2, same
+protocol and prohibitions as Run 4. Gate: every ledger field cites checkable
+wiki sources; each falsifier exercised once with the attack recorded.
+Commit-gate check: run 4 committed by board as 90849d5 — gate satisfied.
+Queue at 5 open (≤7).
+
+**Closed.** All three vocabulary primitives ported. Ledger highlights: the
+knowledge primitive holds the Fall register (GEN.3:5-7) deliberately open as
+a falsifier condition rather than resolving it (flagged for board in queue
+item 10); the mediator primitive carries the tracker's own pre-drafted
+evidence-ledger notes forward including the failure controls (Cain, golden
+calf); the symbol primitive operationalizes the tracker's post-ch084
+question ("what minimal evidence ledger distinguishes fact-bearing symbolism
+from uncontrolled association") as its falsifier. Attacks recorded:
+thermometer/database-join vs knowledge (fix: both-arms + register
+declaration); middleman/API-gateway vs mediator (fix: polarity-poles +
+knowledge-product + disorder-readable); brand-logo vs symbol (fix:
+structural-not-conventional + derived-not-imposed). The Run 4 observation
+recurred for the third consecutive run: every draft falsifier first failed
+by admitting same-order or function-free passes — P3 should consider
+promoting "asymmetry of kind / named product / named non-instance" to a
+grammar-level falsifier template. Verification: haiku agent caught one
+misattributed quote (tracker wording cited as ch014) — fixed with dual
+attribution; everything else clean (52 sources exist, refs confirmed, no
+unquoted superlatives). 10 stubs remain. **Next run:** P1 slice 2c —
+linguistic-ops trio (linguistic-rules-of-symbolism,
+wisdom-understanding-knowledge, spiritual-material-dimensions). BOARD GATE
+FIRST: commit run 5 (command in queue item 10).
+
 ## 2026-06-09 — Run 4 (P1-evidence, slice 2a: alphabet trio)
 
 **Slice declared:** port `creation-as-language`,

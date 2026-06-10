@@ -4,7 +4,7 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 4
+generated_by: arbiter, run 5
 generated_date: 2026-06-09
 charter_version: 0.2.2
 regeneration_rule: any run that touches primitives/ must refresh this index
@@ -97,9 +97,39 @@ primitives:
     relations: [microcosm-re-presentation, ladder-pillar-axis-of-space, quality-quantity-trade-off]
     attestations: [law-as-materialized-identity, authority-power-exchange, feeding-the-spiritual]
   humanity-as-mediator:
-    {file: primitives/humanity-as-mediator.md, layer: vocabulary, tier: A, maturity: emerging, status: stub}
+    file: primitives/humanity-as-mediator.md
+    layer: vocabulary
+    tier: A
+    maturity: emerging
+    status: worked
+    ledger: composed (run 5)
+    controls: attacked (run 5)
+    falsifier_core: >-
+      ALL necessary: poles are the heaven/earth polarity, not any two
+      parties; both arms active (receives/bears downward AND raises upward);
+      product is knowledge of God / higher principle embodied; mediator
+      distinct from both poles; disorder readable by corpus markers (murder,
+      calf, deception), never smoothed. Rejects: middle manager; API gateway;
+      EXO.32 as successful mediation.
+    relations: [heaven-earth-cosmological-categories, knowledge-as-heaven-earth-union, lowering-meaning-raising-matter, microcosm-re-presentation, four-scales-of-humanity, authority-power-exchange, meta-cognitive-reading]
+    attestations: [naming-animals-hosting-angels, feeding-the-spiritual, genealogy-as-embedded-microcosm]
   knowledge-as-heaven-earth-union:
-    {file: primitives/knowledge-as-heaven-earth-union.md, layer: vocabulary, tier: A, maturity: emerging, status: stub}
+    file: primitives/knowledge-as-heaven-earth-union.md
+    layer: vocabulary
+    tier: A
+    maturity: emerging
+    status: worked
+    ledger: composed (run 5)
+    controls: attacked (run 5)
+    falsifier_core: >-
+      ALL necessary: both poles with functions; BOTH arms evidenced
+      (one-directional reception fails); a knowing product with nameable
+      intelligibility gain; Genesis knowledge-register declared, never
+      collapsed (Fall register stays open); nearby non-instance named.
+      Rejects: thermometer reading; database join; GEN.3:5-7 as settled
+      positive instance.
+    relations: [heaven-earth-cosmological-categories, creation-as-language, lowering-meaning-raising-matter, light-darkness-process-of-knowledge, humanity-as-mediator, wisdom-understanding-knowledge, symbol-as-fact-embodying-higher-truth]
+    attestations: [feeding-the-spiritual, sexuality-as-microcosm]
   linguistic-rules-of-symbolism:
     {file: primitives/linguistic-rules-of-symbolism.md, layer: vocabulary, tier: A, maturity: emerging, status: stub}
   microcosm-re-presentation:
@@ -119,7 +149,22 @@ primitives:
     relations: [symbol-as-fact-embodying-higher-truth, lowering-meaning-raising-matter, spatial-syntax-horizontal-geography]
     attestations: [genealogy-as-embedded-microcosm, temple-as-body-hosting-breath, sexuality-as-microcosm]
   symbol-as-fact-embodying-higher-truth:
-    {file: primitives/symbol-as-fact-embodying-higher-truth.md, layer: vocabulary, tier: A, maturity: emerging, status: stub}
+    file: primitives/symbol-as-fact-embodying-higher-truth.md
+    layer: vocabulary
+    tier: A
+    maturity: emerging
+    status: worked
+    ledger: composed (run 5)
+    controls: attacked (run 5)
+    falsifier_core: >-
+      ALL necessary: factuality preserved (neither metaphorized away nor
+      meaning-stripped); collection of facts, not a single detail; identity
+      derived from the arrangement, not imposed; structural, not
+      conventional/stipulated; truth higher in kind; coexists with explicit
+      local interpretation (Daniel rule). Rejects: corporate logo;
+      same-order generalization; interpretation-overriding Daniel decode;
+      serpent=time as local wording.
+    relations: [creation-as-language, knowledge-as-heaven-earth-union, microcosm-re-presentation, linguistic-rules-of-symbolism, humanity-as-mediator, meta-cognitive-reading]
 
   meta-cognitive-reading:
     file: primitives/meta-cognitive-reading.md
