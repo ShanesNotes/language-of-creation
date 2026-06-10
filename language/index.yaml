@@ -4,7 +4,7 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 5
+generated_by: arbiter, run 6
 generated_date: 2026-06-09
 charter_version: 0.2.2
 regeneration_rule: any run that touches primitives/ must refresh this index
@@ -131,7 +131,23 @@ primitives:
     relations: [heaven-earth-cosmological-categories, creation-as-language, lowering-meaning-raising-matter, light-darkness-process-of-knowledge, humanity-as-mediator, wisdom-understanding-knowledge, symbol-as-fact-embodying-higher-truth]
     attestations: [feeding-the-spiritual, sexuality-as-microcosm]
   linguistic-rules-of-symbolism:
-    {file: primitives/linguistic-rules-of-symbolism.md, layer: vocabulary, tier: A, maturity: emerging, status: stub}
+    file: primitives/linguistic-rules-of-symbolism.md
+    layer: vocabulary
+    tier: A
+    maturity: emerging
+    status: worked
+    ledger: composed (run 6)
+    controls: attacked (run 6)
+    falsifier_core: >-
+      ALL necessary: derivation shown from named instances (generalization)
+      and re-illumination of each instance (specialization); collection
+      threshold (>1 fact); discrimination — name facts the principle would
+      NOT gather and an excluded alternative (an unfailable principle is
+      imported by definition); enigma discipline (unresolved pairs stay
+      unresolved); local interpretation never overridden. Rejects:
+      horoscope-style accommodating principle; imported lion-bull solution;
+      analogy-only temple detail decode.
+    relations: [symbol-as-fact-embodying-higher-truth, creation-as-language, knowledge-as-heaven-earth-union, light-darkness-process-of-knowledge, wisdom-understanding-knowledge, microcosm-re-presentation]
   microcosm-re-presentation:
     file: primitives/microcosm-re-presentation.md
     layer: vocabulary
@@ -192,9 +208,40 @@ primitives:
   spatial-syntax-horizontal-geography:
     {file: primitives/spatial-syntax-horizontal-geography.md, layer: grammar, tier: B, maturity: emerging, status: stub}
   spiritual-material-dimensions:
-    {file: primitives/spiritual-material-dimensions.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+    file: primitives/spiritual-material-dimensions.md
+    layer: grammar
+    tier: B
+    maturity: emerging
+    status: worked
+    ledger: composed (run 6)
+    controls: attacked (run 6)
+    falsifier_core: >-
+      ALL necessary: two distinct gradients inversely related in the
+      material's own language (one gradient wearing two labels fails); both
+      dimensions stated per item (no spiritual-vs-material binning); extremes
+      check live (too-high = too simple, too-low = too obscure — monotone
+      better/worse ladders fail); no code-freeze of layers/metals;
+      explicit interpretations and moral narratives stay visible. Rejects:
+      org chart / leaderboard; metal-element decoder; GEN.4 with the murder
+      incidental.
+    relations: [heaven-earth-cosmological-categories, light-darkness-process-of-knowledge, quality-quantity-trade-off, knowledge-as-heaven-earth-union, spatial-syntax-horizontal-geography, ladder-pillar-axis-of-space]
   wisdom-understanding-knowledge:
-    {file: primitives/wisdom-understanding-knowledge.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+    file: primitives/wisdom-understanding-knowledge.md
+    layer: grammar
+    tier: B
+    maturity: emerging
+    status: worked
+    ledger: composed (run 6)
+    controls: attacked (run 6)
+    falsifier_core: >-
+      ALL necessary: three irreducible roles (compact principle-bearer,
+      stretching/supporting development, resulting knowing) — two-pole
+      exchanges in costume fail; wisdom-side compact and implicit (detailed
+      plan/spec fails the anti-DNA hedge); understanding kept double-facing;
+      knowledge is a knowing-product, not an artifact; translation tensions
+      stated. Rejects: requirements/implementation/system; plan-do-check;
+      Name->Law->Deed cited as Pageau's own identification.
+    relations: [knowledge-as-heaven-earth-union, linguistic-rules-of-symbolism, spiritual-material-dimensions, lowering-meaning-raising-matter, creation-as-language]
   diagram-as-visual-grammar:
     {file: primitives/diagram-as-visual-grammar.md, layer: grammar, tier: C, maturity: emerging, status: stub}
   language-of-creation-reconstruction:

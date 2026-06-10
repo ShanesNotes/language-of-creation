@@ -8,11 +8,11 @@ governance:
 cycle: 1
 current_pass: P1-evidence
 current_pass_status: in_progress
-runs_completed: 5                     # run 5: union/mediation trio ported (P1 slice 2b)
-last_run: 2026-06-09 run 5 (P1 slice 2b: knowledge-as-union, humanity-as-mediator, symbol-as-fact composed + attacked; citations verified, 1 misattribution caught + fixed)
-review_queue_open: 6                  # cap 7 — pause composition at cap
-commit_gate: OPEN                     # run 5 work uncommitted — board commits before run 6 (commit command in queue item 10)
-# gate note: run 4 committed as 90849d5
+runs_completed: 6                     # run 6: linguistic-ops trio ported (P1 slice 2c)
+last_run: 2026-06-09 run 6 (P1 slice 2c: linguistic-rules, wisdom-understanding-knowledge, spiritual-material-dimensions composed + attacked; citations verified clean)
+review_queue_open: 7                  # AT CAP — composition PAUSES until board clears items (charter §3 queue-cap)
+commit_gate: OPEN                     # run 6 work uncommitted — board commits before run 7 (commit command in queue item 11)
+# gate note: run 5 committed as e8ac8aa
 
 # Per-primitive matrix.
 # ledger: none | stub | drafted-v0 | audited | composed
@@ -26,15 +26,15 @@ primitives:
   heaven-earth-cosmological-categories: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   knowledge-as-heaven-earth-union:   {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   humanity-as-mediator:              {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  linguistic-rules-of-symbolism:     {tier: A, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  linguistic-rules-of-symbolism:     {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   symbol-as-fact-embodying-higher-truth: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   light-darkness-process-of-knowledge: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  spiritual-material-dimensions:     {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  spiritual-material-dimensions:     {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
   ladder-pillar-axis-of-space:       {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
   quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
   four-scales-of-humanity:           {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
-  wisdom-understanding-knowledge:    {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  wisdom-understanding-knowledge:    {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   authority-power-exchange:          {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
   language-of-creation-reconstruction: {tier: C, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
   diagram-as-visual-grammar:         {tier: C, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
@@ -45,5 +45,7 @@ eval_cases:
   system-build-runtime-lowering-raising: {status: drafted-v0}
 
 blockers:
-  - run 5 commit pending (board: see commit command in queue item 10); no
-    run 6 until committed
+  - run 6 commit pending (board: commit command in queue item 11); no run 7
+    until committed
+  - queue AT CAP (7 open) — per charter §3 queue-cap, the next run may only
+    produce review-support material until the board closes items

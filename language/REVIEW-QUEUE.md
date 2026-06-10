@@ -26,6 +26,20 @@ Close items by recording the decision inline; runs fold decisions in.
    first arbiter ruling (meta-cognitive-reading stays `emerging` — eval bar
    0/0). Veto any part; silence past your next review = accepted.
 
+11. **[veto window] Run 6 — linguistic-ops trio ported.** QUEUE NOW AT CAP
+   (7 open): per charter §3 queue-cap, composition pauses until you close
+   items — items 3, 6, 7, 8 are the oldest. `linguistic-rules-of-symbolism`,
+   `wisdom-understanding-knowledge`, and `spiritual-material-dimensions` now
+   carry full schema-0.2 ledgers, attacked falsifiers, recorded attacks
+   (horoscope/accommodating-principle; blueprint + plan-do-check;
+   status-ladder/single-gradient). Citations verified clean (19/19 sources,
+   15/15 quotes, 15/15 refs, 0 unquoted superlatives). **Commit before
+   run 7:**
+
+       git add -A
+       git commit -m "Run 6: P1 slice 2c - linguistic-ops trio ledgers composed + attacked"
+       git push
+
 10. **[veto window] Run 5 — union/mediation trio ported.**
    `knowledge-as-heaven-earth-union`, `humanity-as-mediator`, and
    `symbol-as-fact-embodying-higher-truth` now carry full schema-0.2

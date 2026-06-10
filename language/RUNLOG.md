@@ -4,6 +4,46 @@ One entry per run (charter §4 steps 2 and 6). Newest first.
 
 ---
 
+## 2026-06-09 — Run 6 (P1-evidence, slice 2c: linguistic-ops trio)
+
+**Slice declared:** port `linguistic-rules-of-symbolism`,
+`wisdom-understanding-knowledge`, and `spiritual-material-dimensions` from
+their wiki trackers + cited council syntheses, in-session, schema 0.2, same
+protocol and prohibitions as Runs 4–5. Gate: every ledger field cites
+checkable wiki sources; each falsifier exercised once with the attack
+recorded. Commit-gate check: run 5 committed by board as e8ac8aa — gate
+satisfied. Queue at 6 open (≤7): this run's close will hit the cap; next run
+must begin with queue review support if the board has not cleared items.
+
+**Closed.** Nine of nineteen primitives now worked (all Tier A except the
+three remaining vocabulary/grammar stubs, plus Tier B/C). This trio: the
+rules primitive turns the tracker's two open discrimination questions
+("what counts as enough concrete examples"; "derived vs imported") into
+falsifier conditions rather than answers — flagged so P3 doesn't mistake
+the operationalization for a resolution; the triad primitive guards the
+council-intuition status of Name->Law->Deed verbatim; the dimensions
+primitive carries the inverse double-gradient as its operational heart,
+which immediately defeated the single-gradient status-ladder attack.
+Attacks recorded: horoscope/accommodating-principle vs the rules (fix:
+discrimination condition — name what the principle would NOT gather);
+blueprint + plan-do-check vs the triad (fix: compact/implicit wisdom-side +
+knowing-product); org-chart/leaderboard vs dimensions (fix: two distinct
+inverse gradients + live extremes check). Same-order/function-free draft
+failure recurred a fourth time — the P3 falsifier-template recommendation
+(Run 5 log) now has four data points. Verification clean (19/19 sources,
+15/15 quotes with locations, 15/15 refs, 0 unquoted superlatives). STATE,
+index.yaml regenerated, queue item 11. **QUEUE AT CAP (7): run 7 may only
+produce review-support material until the board closes items (charter §3).
+Suggested closures: items 3, 6 (review surfaces long available), 7
+(tracker-staleness policy — now partially mooted by tracker_debt fields in
+all nine worked ledgers), 8 (veto window on v0.2.0 amendments).** Remaining
+stubs: 7 (4 grammar Tier B, 2 Tier C, 1 vocabulary Tier A:
+language-of-creation-reconstruction is Tier C; authority-power-exchange
+pends the P3 id-collision ruling). **Next run:** board clears queue; then
+P1 slice 2d — spatial trio (spatial-syntax-horizontal-geography,
+ladder-pillar-axis-of-space, quality-quantity-trade-off). BOARD GATE FIRST:
+commit run 6 (command in queue item 11).
+
 ## 2026-06-09 — Run 5 (P1-evidence, slice 2b: union/mediation trio)
 
 **Slice declared:** port `knowledge-as-heaven-earth-union`,
