@@ -8,11 +8,11 @@ governance:
 cycle: 1
 current_pass: P4-evals
 current_pass_status: in_progress      # opened run 14; 2 cases exercised; W1 closed run 11; P2 closed run 12; P3 core closed run 13
-runs_completed: 15                    # run 15: v0 eval cases upgraded + exercised
-last_run: 2026-06-10 run 15 (red-sea SURVIVED [microcosm biblical->1]; platos-cave SURVIVED with Greek wording debt [meta-cognitive participatory->1]; system-build v0 pass DEFEATED, enriched reading survived conditionally)
-review_queue_open: 1                  # items 12-17 closed per board review 2026-06-10; item 18 open
-commit_gate: OPEN                     # run 15 work uncommitted — board commits before run 16 (command in queue item 18)
-# gate note: overnight batch committed as 00ef049; derived/ regenerated from it run 15
+runs_completed: 16                    # run 16: wording debt discharged + register/scale cases
+last_run: 2026-06-10 run 16 (Cave periagoge debt DISCHARGED vs local Jowett; GEN.3 register case — discipline HELD, Fall stays open; Babel case SURVIVED — name-direction criterion found)
+review_queue_open: 2                  # items 18, 19
+commit_gate: OPEN                     # run 16 work uncommitted — board commits before run 17 (command in queue item 19)
+# gate note: run 15 committed as acef07c; classics archive mounted (C:\Users\Shane\classics) for source verification
 derived_layer:
   path: language/derived/
   regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
@@ -31,7 +31,7 @@ primitives:
   microcosm-re-presentation:         {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 0}}  # red-sea survived (run 15; faithfulness, not breadth)
   creation-as-language:              {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   heaven-earth-cosmological-categories: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  knowledge-as-heaven-earth-union:   {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  knowledge-as-heaven-earth-union:   {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 0}}  # GEN.3 register case: discipline held (run 16)
   humanity-as-mediator:              {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   linguistic-rules-of-symbolism:     {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   symbol-as-fact-embodying-higher-truth: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
@@ -40,7 +40,7 @@ primitives:
   spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   ladder-pillar-axis-of-space:       {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # P3 merge candidate -> spiritual-material-dimensions
-  four-scales-of-humanity:           {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  four-scales-of-humanity:           {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 0}}  # Babel case survived; name-direction criterion (run 16)
   wisdom-understanding-knowledge:    {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   authority-power-exchange:          {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # ruled Tier-B primitive (run 9); removed from Tier-D attestations
   language-of-creation-reconstruction: {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
@@ -48,7 +48,9 @@ primitives:
 
 eval_cases:
   biblical-red-sea-microcosm:        {status: exercised-run-15, outcome: transfer-survived}
-  nonbiblical-platos-cave-metacognition: {status: exercised-run-15, outcome: transfer-survived, debt: periagoge 518c-d wording vs local Greek source (board to provide)}
+  nonbiblical-platos-cave-metacognition: {status: exercised-run-15, outcome: transfer-survived, debt: "DISCHARGED run 16 at translation level (Jowett ll.5665-5729); grc-original layer reopens if a Greek text is added"}
+  biblical-gen3-knowledge-register:  {status: exercised-run-16, outcome: register-discipline-held}
+  biblical-babel-four-scales:        {status: exercised-run-16, outcome: transfer-survived}
   system-build-runtime-lowering-raising: {status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}

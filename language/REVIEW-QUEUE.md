@@ -7,6 +7,24 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+19. **[veto window] Run 16 — wording debt discharged + two restraint-grade
+   cases.** (a) The Cave's *periagōgē* claim verified against your classics
+   archive (Jowett Republic, Book VII, ll.5665-5729 — "like sight into
+   blind eyes"; "the instrument of knowledge... by the movement of the
+   whole soul"); Greek-original layer reopens only if a grc text is added.
+   (b) GEN.3:1-7 register case: the lens held its hardest restraint — it
+   read the Fall's knowledge-language structurally (counter-word, grasping
+   without offering, product-with-estrangement) while REFUSING to resolve
+   the register question the councils hold open. (c) Babel case survived
+   and yielded a portable criterion: **direction of the name** (received
+   name descending = covenantal body; self-made name + grasping ascent =
+   Babel); Sinai is its standing non-instance pair. Coverage: 7 of 34
+   slots. **Commit before run 17:**
+
+       git add -A
+       git commit -m "Run 16: periagoge debt discharged vs classics archive; GEN.3 register + Babel cases exercised"
+       git push
+
 18. **[veto window] Run 15 — v0 eval cases upgraded + exercised.** Red Sea
    SURVIVED (microcosm biblical → 1; faithfulness evidence — it is Pageau's
    own example). Plato's Cave SURVIVED (meta-cognitive participatory → 1)

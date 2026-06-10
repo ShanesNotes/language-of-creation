@@ -85,16 +85,21 @@ defeater** and a **nearby non-instance**, stated before reading.
   (*Republic* VI) — it contains knowers (the true pilot) and stages
   competence and misrecognition, but it turns on *governance*, not on the
   act of knowing itself; the primitive correctly does not govern it.
-- **Wording debt (flagged per the run-15 P4 scoping ruling):** the
-  strongest textual support is Plato's own term for the event — the
-  *periagōgē* (περιαγωγή), the "turning around" of the whole soul
-  (*Republic* 518c–d), where Plato states the instrument of knowing must be
-  converted, not filled — "education is not putting sight into blind eyes."
-  This is load-bearing (it is the artifact naming its own theory of
-  knowing), so it carries a **verification debt against the local Greek
-  source text the board has offered**: confirm the 518c-d wording and that
-  the turning is of the *psychē* as a whole. Until verified it is cited as
-  reconstructed-from-memory, not as established philology.
+- **Wording debt — DISCHARGED at translation level (run 16):** verified
+  against the board's local archive (`classics:
+  archive/works/ancient/greek/plato/republic/text.md`, Jowett, Book VII):
+  "certain professors of education must be wrong when they say that they
+  can put a knowledge into the soul which was not there before, like sight
+  into blind eyes" (l.5665); "the instrument of knowledge can only by the
+  movement of the whole soul be turned from the world of becoming into
+  that of being" (l.5669); "some art which will effect conversion"
+  (l.5673) and "the turning round of a soul passing from a day which is
+  little better than night to the true day of being" (l.5729) — Jowett's
+  renderings of *periagōgē*. The load-bearing claim (the artifact names
+  its own theory of knowing as conversion-of-the-knower, not
+  information-insertion) is CONFIRMED in the local source. Residual layer:
+  the literal Greek word at 518c-d remains unverified — no grc-language
+  Republic in the archive; reopens if one is added.
 
 **Verdict: TRANSFER SURVIVED** — structure named independently of Genesis;
 paraphrase and analogy foils rejected; defeater and non-instance held.

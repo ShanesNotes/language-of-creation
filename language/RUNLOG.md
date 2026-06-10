@@ -18,6 +18,39 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-10 — Run 16 (P4 slice 3: wording debt discharged + register/scale cases)
+
+**Slice declared:** (a) discharge the Cave wording debt against the
+board's local classics archive (mounted this run; Republic = Jowett,
+PG#1497). (b) Compose and exercise two new cases from next_test
+candidates: GEN.3:1-7 register check (knowledge-as-heaven-earth-union —
+the case that tests whether the lens can hold the Fall question OPEN under
+pressure) and Babel ordered/disordered (four-scales-of-humanity).
+Commit-gate: run 15 committed as acef07c — satisfied.
+
+**Closed.** (a) Debt discharged: the classics archive (board-provided,
+mounted) holds Jowett's Republic; the periagōgē claim verified at
+translation level with line citations (text.md ll.5665, 5669, 5673,
+5729); grc-original layer reopens if a Greek text is added. (b) GEN.3:1-7:
+the register-declaration arm survived the passage it was written about —
+the lens read the structural marks (counter-word,
+grasping-without-offering, product-with-estrangement) and REFUSED to
+resolve the open Fall register; the absorption foil ("just a disordered
+union") is the recorded temptation. (c) Babel: survived with a yield —
+the name-direction criterion (received vs self-made) now operationalizes
+the ordered/disordered distinction the tracker had held as an open
+question since ch020; Sinai recorded as the standing non-instance pair.
+Matrix: knowledge-as-union biblical → 1; four-scales biblical → 1.
+Coverage 7/34. A pattern worth naming: three of seven exercised cases are
+restraint-type passes (decline, hold-open, classify-as-disordered) — the
+instrument is so far better evidenced at NOT over-reading than at
+reaching, which is the right order to earn trust in. **Next run:** P4
+slice 4 — participatory slots (four-scales founding-narrative case with
+the name-direction criterion; heaven-earth and creation-as-language
+candidates from the classics archive, which is now a legitimate
+participatory source pool). BOARD GATE FIRST: commit run 16 (queue item
+19).
+
 ## 2026-06-10 — Run 15 (P4 slice 2: v0 case upgrades; rigor scoping ruling)
 
 **Slice declared:** upgrade and exercise the three v0 cases (red-sea →
