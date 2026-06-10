@@ -4,6 +4,44 @@ One entry per run (charter §4 steps 2 and 6). Newest first.
 
 ---
 
+## 2026-06-09 — Run 8 (P1-evidence, slice 2e: four-scales + Tier C method pair)
+
+**Slice declared:** port `four-scales-of-humanity`,
+`language-of-creation-reconstruction` (Tier C), and
+`diagram-as-visual-grammar` (Tier C) — same protocol as Runs 4–7. This
+completes P1's port phase except `authority-power-exchange`, deliberately
+held for the P3 id-collision ruling (it exists as both Tier-B stub and
+Tier-D attestation; porting blind would prejudge the ruling). Gate: every
+ledger field cites checkable wiki sources; each falsifier exercised once
+with the attack recorded. Commit-gate check: run 7 committed as 4457176 —
+satisfied. Queue at 2 open.
+
+**Closed.** P1's port phase is complete: 18 of 19 primitives worked (the
+original 3 exemplars audited in Run 1; 15 stubs ported in Runs 4–8), each
+with a schema-0.2 ledger, verbatim disagreements, tracker_debt, and a
+falsifier exercised at composition. This run's attacks: a sociology pass
+vs four-scales (fix: per-scale attestation + covenantal formation
+mechanism + ordered/disordered answerable); a jargon pass — invented
+"vessel-logic" — vs the reconstruction method (fix: the tracker's
+four-anchor rule made necessary conditions + concrete-fruitfulness +
+circularity guard); and a phantom-diagram replay vs the diagram channel
+using the corpus's own ch023 p.74 failure as the calibration case (fix:
+visible-feature citation + inference marking + promotion block on
+untranscribed diagrams). The two Tier C falsifiers are deliberately
+self-referential: they audit this instrument's own ledgers, which gives
+P2 a ready-made tool — running the Tier C falsifiers against all 18
+worked primitives is a natural P2 opening slice. Verification clean.
+What remains in P1: only `authority-power-exchange`, held for the
+id-collision ruling (the index has flagged since Run 2 that it exists as
+both Tier-B grammar stub and Tier-D attestation; PHASE-2-PLAN's tier
+table reportedly favors attestation). **Next run (9):** arbiter reads
+`wiki/concepts/authority-power-exchange.md` + the attestations file +
+PHASE-2-PLAN tier table, issues the ruling with recorded rationale
+(charter §2.5), and either ports it as vocabulary/grammar or merges it
+into the attestation — completing P1-evidence and unlocking the
+board-authorized W1-tracker-update pass. BOARD GATE FIRST: commit run 8
+(command in queue item 14).
+
 ## 2026-06-09 — Run 7 (board decisions folded + P1-evidence slice 2d: spatial trio)
 
 **Slice declared:** (a) fold the board's 2026-06-09 decisions — all open

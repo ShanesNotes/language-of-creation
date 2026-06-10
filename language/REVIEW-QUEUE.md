@@ -7,6 +7,22 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+14. **[veto window] Run 8 — P1 port phase complete (except one ruling).**
+   `four-scales-of-humanity` + both Tier C method primitives
+   (`language-of-creation-reconstruction`, `diagram-as-visual-grammar`)
+   ported with attacked falsifiers (sociology pass; jargon/"vessel-logic"
+   pass; phantom-diagram replay using the corpus's own ch023 p.74 case).
+   18 of 19 primitives now worked. The Tier C falsifiers double as quality
+   gates on the instrument itself. Remaining: `authority-power-exchange`,
+   held for the arbiter's id-collision ruling (Tier-B stub vs Tier-D
+   attestation) — run 9 rules it with the wiki tracker read, completing
+   P1-evidence and unlocking your authorized W1-tracker-update pass.
+   **Commit before run 9:**
+
+       git add -A
+       git commit -m "Run 8: P1 slice 2e - four-scales + Tier C method pair; port phase complete"
+       git push
+
 13. **[veto window] Run 7 — spatial trio ported + board decisions folded.**
    `spatial-syntax-horizontal-geography`, `ladder-pillar-axis-of-space`,
    and `quality-quantity-trade-off` now carry full schema-0.2 ledgers,

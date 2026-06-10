@@ -4,7 +4,7 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 7
+generated_by: arbiter, run 8
 charter_version_note: 0.2.3 (W1-tracker-update authorized, runs after P1)
 generated_date: 2026-06-09
 charter_version: 0.2.2
@@ -201,7 +201,22 @@ primitives:
   authority-power-exchange:
     {file: primitives/authority-power-exchange.md, layer: grammar, tier: B, maturity: emerging, status: stub}
   four-scales-of-humanity:
-    {file: primitives/four-scales-of-humanity.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+    file: primitives/four-scales-of-humanity.md
+    layer: grammar
+    tier: B
+    maturity: emerging
+    status: worked
+    ledger: composed (run 8)
+    controls: attacked (run 8)
+    falsifier_core: >-
+      ALL necessary: per-scale attestation (claim only scales the text
+      supports); communal bodies must show the covenantal formation
+      mechanism (identity down, deeds up — management structure fails);
+      ordered/disordered answerable (Babel check); self-similarity shown
+      via asymmetric nesting; explicit interpretations never conflated
+      with structural readings. Rejects: corporation as macro-Adam;
+      forced four-fold psalm; social-class reading as Daniel's own.
+    relations: [humanity-as-mediator, microcosm-re-presentation, spatial-syntax-horizontal-geography, authority-power-exchange, creation-as-language]
   ladder-pillar-axis-of-space:
     file: primitives/ladder-pillar-axis-of-space.md
     layer: grammar
@@ -290,9 +305,39 @@ primitives:
       Name->Law->Deed cited as Pageau's own identification.
     relations: [knowledge-as-heaven-earth-union, linguistic-rules-of-symbolism, spiritual-material-dimensions, lowering-meaning-raising-matter, creation-as-language]
   diagram-as-visual-grammar:
-    {file: primitives/diagram-as-visual-grammar.md, layer: grammar, tier: C, maturity: emerging, status: stub}
+    file: primitives/diagram-as-visual-grammar.md
+    layer: grammar
+    tier: C
+    maturity: emerging
+    status: worked
+    ledger: composed (run 8)
+    controls: attacked (run 8)
+    falsifier_core: >-
+      A diagram claim is wrong unless: visible feature named (not just a
+      page); diagram exists as described (ch023 p.74 phantom = permanent
+      calibration reject); inference marked, never reported as visible;
+      prose/visible/transcript status stated; no promotion on
+      untranscribed diagrams; visual clarity never overrides recorded
+      narrative resistance.
+    relations: [language-of-creation-reconstruction, meta-cognitive-reading, creation-as-language, heaven-earth-cosmological-categories]
   language-of-creation-reconstruction:
-    {file: primitives/language-of-creation-reconstruction.md, layer: grammar, tier: C, maturity: emerging, status: stub}
+    file: primitives/language-of-creation-reconstruction.md
+    layer: grammar
+    tier: C
+    maturity: emerging
+    status: worked
+    ledger: composed (run 8)
+    controls: attacked (run 8)
+    falsifier_core: >-
+      A reconstruction is illegitimate unless: derivation trail from the
+      cosmological categories shown; four anchors present (Pageau wording,
+      checkable local Scripture control, diagram status where visual,
+      recorded resistance) — else agent-generated jargon; concrete
+      fruitfulness (named passage + specific gain); circularity guard
+      (what would count against it); false-friend honesty. Rejects:
+      coined terms (vessel-logic); matter/energy; depth-feel validation.
+      Doubles as the instrument's own quality gate.
+    relations: [creation-as-language, heaven-earth-cosmological-categories, linguistic-rules-of-symbolism, meta-cognitive-reading, diagram-as-visual-grammar]
 
 attestations_tier_d:   # instances, not vocabulary — primitives/attestations.md
   [law-as-materialized-identity, authority-power-exchange, feeding-the-spiritual,

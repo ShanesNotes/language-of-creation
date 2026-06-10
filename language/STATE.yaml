@@ -8,11 +8,11 @@ governance:
 cycle: 1
 current_pass: P1-evidence
 current_pass_status: in_progress
-runs_completed: 7                     # run 7: board decisions folded + spatial trio ported (P1 slice 2d)
-last_run: 2026-06-09 run 7 (queue cleared per board; charter v0.2.3 W1 authorized; spatial-syntax, ladder-pillar, quality-quantity composed + attacked; citations clean)
-review_queue_open: 2                  # item 12 (v0.2.3 veto window) + item 13 (run 7 veto window)
-commit_gate: OPEN                     # run 7 work uncommitted — board commits before run 8 (command in queue item 13)
-# gate note: run 6 committed as 46dd920
+runs_completed: 8                     # run 8: four-scales + Tier C method pair ported (P1 slice 2e)
+last_run: 2026-06-09 run 8 (four-scales, loc-reconstruction, diagram-as-visual-grammar composed + attacked; P1 port phase complete except authority-power-exchange id-collision ruling)
+review_queue_open: 3                  # items 12, 13, 14 (veto windows)
+commit_gate: OPEN                     # run 8 work uncommitted — board commits before run 9 (command in queue item 14)
+# gate note: run 7 committed as 4457176
 authorized_passes:
   W1-tracker-update: after P1-evidence completes (board 2026-06-09; charter v0.2.3)
 
@@ -35,11 +35,11 @@ primitives:
   spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   ladder-pillar-axis-of-space:       {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # P3 merge candidate -> spiritual-material-dimensions
-  four-scales-of-humanity:           {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  four-scales-of-humanity:           {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   wisdom-understanding-knowledge:    {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  authority-power-exchange:          {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
-  language-of-creation-reconstruction: {tier: C, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
-  diagram-as-visual-grammar:         {tier: C, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  authority-power-exchange:          {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}  # LAST P1 ITEM — held for the id-collision ruling (also a Tier-D attestation); rule + resolve in run 9
+  language-of-creation-reconstruction: {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  diagram-as-visual-grammar:         {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
 
 eval_cases:
   biblical-red-sea-microcosm:        {status: drafted-v0}
@@ -47,5 +47,5 @@ eval_cases:
   system-build-runtime-lowering-raising: {status: drafted-v0}
 
 blockers:
-  - run 7 commit pending (board: commit command in queue item 13); no run 8
+  - run 8 commit pending (board: commit command in queue item 14); no run 9
     until committed
