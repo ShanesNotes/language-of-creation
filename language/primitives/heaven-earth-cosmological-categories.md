@@ -3,7 +3,7 @@ id: heaven-earth-cosmological-categories
 title: Heaven / Earth
 layer: alphabet
 tier: A
-maturity: emerging
+maturity: stable          # ruled run 20 (board-confirmed); see ledger arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/heaven-earth-cosmological-categories.md
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md
@@ -151,6 +151,30 @@ next_test: >-
   nested-naming control must be exercised — the pair as encompassing poles AND
   as named items inside the same field — without the reading equivocating
   between the two uses.
+arbiter_rulings:
+  - date: 2026-06-10
+    run: 20
+    dispute: none — promotion at the charter bar (§3 maturity-authority)
+    ruling: emerging -> stable
+    rationale: >-
+      Bar met item by item. (1) Biblical transfer survived -
+      biblical-nested-naming-heaven-earth (run 19): the encompassing-scope
+      arm held the corpus's oldest complication, returning different
+      verdicts on the same words two verses apart (polarity at GEN.1:1,
+      named participant at GEN.1:8/1:10). (2) Participatory transfer
+      survived - participatory-theogony-heaven-earth (run 17, verified
+      against local archive lines): the function arms separated
+      cover-that-informs from cover-that-smothers; the pagan pair was
+      legible precisely in its broken difference — neither vague analogy
+      nor paraphrase (C4 both arms). (3) Disagreements recorded and
+      unresolved (ch005 evidence-weight split; nested naming; ch019
+      hierarchy strain; gloss drift). (4) Falsifier attacked (run 4
+      org-chart/bird-over-fish) and exercised independently twice. Board
+      confirmed "promote" 2026-06-10. SCOPE LIMITS: the nested-naming
+      question stays formally open at tracker level; the male/female and
+      geographic hierarchy risks remain live controls; the parts-i-iii
+      elasticity directive stands untested against chs 31+; stable raises
+      the falsifier's authority, not the polarity's reach.
 adversarial_audit:
   - date: 2026-06-09
     run: 4

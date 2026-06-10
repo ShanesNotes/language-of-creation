@@ -7,6 +7,23 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+23. **[veto window + promotion available] Run 20 — heaven-earth STABLE;
+   Oedipus cuts clean.** Second promotion ruled (board-confirmed): the
+   founding polarity is stable, with scope limits in its ledger ruling
+   (nested-naming stays open at tracker level; hierarchy risks live;
+   elasticity directive untested against chs 31+). The Oedipus case is the
+   methodological high-point so far: the lens **cut within the artifact**
+   — the whodunit layer failed arm 3 exactly as the detective calibration
+   predicts, while the sight-inversion layer (blind seer / seeing-blind
+   king / self-blinding at the moment of sight) passed all five arms with
+   the suffering control held. **Light-darkness has met its eval bar
+   (third primitive) — say "promote" when ready.** Coverage: 13 of 34.
+   **Commit before run 21:**
+
+       git add -A
+       git commit -m "Run 20: heaven-earth ruled stable; Oedipus discrimination case; light-darkness at eval bar"
+       git push
+
 22. **[veto window + promotion available] Run 19 — the stone, read.** Your
    directive executed: the corpus's highest-value deferred control
    (DAN.2's stone) read with Pageau's own attested vocabulary (ch035

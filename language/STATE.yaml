@@ -8,13 +8,13 @@ governance:
 cycle: 1
 current_pass: P4-evals
 current_pass_status: in_progress      # opened run 14; 2 cases exercised; W1 closed run 11; P2 closed run 12; P3 core closed run 13
-runs_completed: 19                    # run 19: Daniel stone read (board-directed) + nested-naming control
-last_run: 2026-06-10 run 19 (stone problem DISSOLVED operationally — received-foundation reading, interpretation deepened not displaced; nested-naming control HELD — heaven-earth EVAL BAR MET)
-review_queue_open: 2                  # items 21, 22
-commit_gate: OPEN                     # run 19 work uncommitted — board commits before run 20 (command in queue item 22)
-# gate note: run 18 committed as 5721ef5; board directive recorded: Pageau's symbolic vocabulary governs the stone problem
+runs_completed: 20                    # run 20: heaven-earth ruled STABLE; Oedipus discrimination case
+last_run: 2026-06-10 run 20 (heaven-earth emerging->stable, board-confirmed; Oedipus SURVIVED AS DISCRIMINATION — whodunit layer failed as calibrated, sight-inversion layer passed — light-darkness EVAL BAR MET)
+review_queue_open: 2                  # items 22, 23
+commit_gate: OPEN                     # run 20 work uncommitted — board commits before run 21 (command in queue item 23)
+# gate note: run 19 committed as a9e645b
 promotion_review_pending:
-  - heaven-earth-cosmological-categories: eval bar met (Theogony participatory + nested-naming biblical); ready for promotion review at board's convenience
+  - light-darkness-process-of-knowledge: eval bar met (firmament-lights biblical + Oedipus participatory); say "promote" when ready
 derived_layer:
   path: language/derived/
   regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
@@ -32,12 +32,12 @@ primitives:
   meta-cognitive-reading:            {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 1}}  # platos-cave survived (run 15; Greek wording debt open)
   microcosm-re-presentation:         {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 0}}  # red-sea survived (run 15; faithfulness, not breadth)
   creation-as-language:              {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  heaven-earth-cosmological-categories: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # EVAL BAR MET (nested-naming + Theogony); promotion review available
+  heaven-earth-cosmological-categories: {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 20, board-confirmed; scope limits in ledger ruling
   knowledge-as-heaven-earth-union:   {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 0}}  # GEN.3 register case: discipline held (run 16)
   humanity-as-mediator:              {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   linguistic-rules-of-symbolism:     {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   symbol-as-fact-embodying-higher-truth: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  light-darkness-process-of-knowledge: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 0}}  # firmament-lights restraint case: correctly declined (run 14)
+  light-darkness-process-of-knowledge: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # EVAL BAR MET (firmament-lights + Oedipus); promotion review available
   spiritual-material-dimensions:     {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   ladder-pillar-axis-of-space:       {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
@@ -57,6 +57,7 @@ eval_cases:
   participatory-theogony-heaven-earth: {status: exercised-run-17, outcome: survived-as-discrimination}
   biblical-daniel-stone-received-foundation: {status: exercised-run-19, outcome: stone-problem-dissolved, board_directive: true}
   biblical-nested-naming-heaven-earth: {status: exercised-run-19, outcome: control-held}
+  participatory-oedipus-light-darkness: {status: exercised-run-20, outcome: survived-as-discrimination}
   system-build-runtime-lowering-raising: {status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}

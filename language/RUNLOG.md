@@ -18,6 +18,28 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-10 — Run 20 (second promotion: heaven-earth stable; Oedipus discrimination)
+
+**Declared + closed.** Heaven-earth ruled stable at the bar
+(board-confirmed; rationale + scope limits in ledger arbiter_rulings —
+notably: the nested-naming question stays open at tracker level even as
+the falsifier's handling of it earned the promotion). Oedipus Rex
+composed and exercised as the deliberate hardest case for light-darkness:
+the proto-detective story against a falsifier whose canonical rejection
+is the detective reveal. The lens cut WITHIN the artifact — whodunit
+layer rejected (arm 3, same-order reveal, calibration working
+off-corpus), sight-inversion layer passed (the enigma is the knower
+himself; the light is the already-given oracle word, suffered rather
+than discovered; the chiasm of blind-seer/seeing-king is knowledge
+structure not moral decode; the self-blinding left as horror — suffering
+control held in the hardest place yet). Light-darkness eval bar MET
+(third primitive). Fourth consecutive disorder-type participatory
+survival — the P5 observation (participation legible at its fractures)
+is now firm enough to deserve its own composed note when P5 opens.
+Coverage 13/34. **Next run:** P4 slice 7 — symbol + microcosm
+participatory cases from the archive; mediator pair. BOARD GATE FIRST:
+commit run 20 (queue item 23); light-darkness promotion available.
+
 ## 2026-06-10 — Run 19 (board directive: the Daniel stone, read; nested-naming control)
 
 **Declared + closed.** Board directive folded: Pageau's symbolic
