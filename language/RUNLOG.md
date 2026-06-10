@@ -18,6 +18,36 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-10 — Run 17 (P4 slice 4: participatory pair from the classics archive)
+
+**Declared + closed.** Board decision folded: original-language layer
+CLOSED — translation-level verification against the local archive is the
+standing sufficiency bar for participatory texts (Cave case updated).
+Two participatory cases composed from the board's classics archive, both
+verified against local text lines before composition: (a) **Romulus**
+(Livy I.6-7) — the run-16 name-direction criterion ran off-corpus and
+returned a graded verdict: *mixed founding* (augury received, name
+self-taken — "the city... was called after the name of its founder" —
+brother-blood at the base); the graded output is C1 evidence (perception
+discipline, not binary decoder); four-scales participatory → 1, **eval
+bar MET** (first primitive), promotion review requested with the board
+in queue item 20. (b) **Ouranos/Gaia** (Theogony 126-210) — the hardest
+surface-identical case available; the function arms separated
+cover-that-informs from cover-that-smothers ("to cover her on every
+side" vs "would not suffer them to come up into the light"; Earth
+"groaned within, being straitened"); survived as discrimination;
+heaven-earth participatory → 1. Cross-case pattern recorded as composed
+inference for P5: the lens's participatory survivals are consistently
+disorder-readings — participation may be most legible at its fractures
+(consonant with the corpus's fallen attestations, chs 57/59/77). Foil
+classes now standing: hero-flattering, founder-flattering, equivalence,
+gnostic-import. Coverage 9/34. **Next run:** P4 slice 5 — light-darkness
+participatory (archive candidates: cave-adjacent texts excluded as
+already used; Sophocles' Oedipus is the natural blind-sight candidate if
+present), symbol/microcosm participatory, and the heaven-earth biblical
+nested-naming case (GEN.1:8/1:10). BOARD GATE FIRST: commit run 17
+(queue item 20) and answer the promotion question.
+
 ## 2026-06-10 — Run 16 (P4 slice 3: wording debt discharged + register/scale cases)
 
 **Slice declared:** (a) discharge the Cave wording debt against the

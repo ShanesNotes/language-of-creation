@@ -8,11 +8,16 @@ governance:
 cycle: 1
 current_pass: P4-evals
 current_pass_status: in_progress      # opened run 14; 2 cases exercised; W1 closed run 11; P2 closed run 12; P3 core closed run 13
-runs_completed: 16                    # run 16: wording debt discharged + register/scale cases
-last_run: 2026-06-10 run 16 (Cave periagoge debt DISCHARGED vs local Jowett; GEN.3 register case — discipline HELD, Fall stays open; Babel case SURVIVED — name-direction criterion found)
-review_queue_open: 2                  # items 18, 19
-commit_gate: OPEN                     # run 16 work uncommitted — board commits before run 17 (command in queue item 19)
-# gate note: run 15 committed as acef07c; classics archive mounted (C:\Users\Shane\classics) for source verification
+runs_completed: 17                    # run 17: participatory pair from classics archive
+last_run: 2026-06-10 run 17 (Romulus/Livy SURVIVED — name-direction graded "mixed founding" [four-scales participatory->1, EVAL BAR MET]; Ouranos-Gaia/Theogony SURVIVED as discrimination — polarity present, relation broken [heaven-earth participatory->1])
+review_queue_open: 3                  # items 18, 19, 20
+commit_gate: OPEN                     # run 17 work uncommitted — board commits before run 18 (command in queue item 20)
+# gate note: run 16 committed as 8bca4cf; original-language layer CLOSED by board (translation-level verification = standing bar)
+promotion_review_pending:
+  - four-scales-of-humanity: first primitive to meet the stable bar's eval
+    requirement (biblical 1 [Babel] + participatory 1 [Romulus]); arbiter
+    may rule emerging->stable at the charter bar — held for a dedicated
+    promotion review WITH the board rather than ruled mid-slice
 derived_layer:
   path: language/derived/
   regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
@@ -30,7 +35,7 @@ primitives:
   meta-cognitive-reading:            {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 1}}  # platos-cave survived (run 15; Greek wording debt open)
   microcosm-re-presentation:         {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 0}}  # red-sea survived (run 15; faithfulness, not breadth)
   creation-as-language:              {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  heaven-earth-cosmological-categories: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  heaven-earth-cosmological-categories: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 1}}  # Theogony discrimination survived (run 17)
   knowledge-as-heaven-earth-union:   {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 0}}  # GEN.3 register case: discipline held (run 16)
   humanity-as-mediator:              {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   linguistic-rules-of-symbolism:     {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
@@ -40,7 +45,7 @@ primitives:
   spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   ladder-pillar-axis-of-space:       {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # P3 merge candidate -> spiritual-material-dimensions
-  four-scales-of-humanity:           {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 0}}  # Babel case survived; name-direction criterion (run 16)
+  four-scales-of-humanity:           {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # EVAL BAR MET (Babel + Romulus); promotion review pending
   wisdom-understanding-knowledge:    {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   authority-power-exchange:          {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # ruled Tier-B primitive (run 9); removed from Tier-D attestations
   language-of-creation-reconstruction: {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
@@ -51,6 +56,8 @@ eval_cases:
   nonbiblical-platos-cave-metacognition: {status: exercised-run-15, outcome: transfer-survived, debt: "DISCHARGED run 16 at translation level (Jowett ll.5665-5729); grc-original layer reopens if a Greek text is added"}
   biblical-gen3-knowledge-register:  {status: exercised-run-16, outcome: register-discipline-held}
   biblical-babel-four-scales:        {status: exercised-run-16, outcome: transfer-survived}
+  participatory-romulus-four-scales: {status: exercised-run-17, outcome: transfer-survived, note: graded "mixed founding" verdict}
+  participatory-theogony-heaven-earth: {status: exercised-run-17, outcome: survived-as-discrimination}
   system-build-runtime-lowering-raising: {status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}

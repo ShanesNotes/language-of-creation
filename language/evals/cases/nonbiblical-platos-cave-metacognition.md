@@ -97,9 +97,10 @@ defeater** and a **nearby non-instance**, stated before reading.
   little better than night to the true day of being" (l.5729) — Jowett's
   renderings of *periagōgē*. The load-bearing claim (the artifact names
   its own theory of knowing as conversion-of-the-knower, not
-  information-insertion) is CONFIRMED in the local source. Residual layer:
-  the literal Greek word at 518c-d remains unverified — no grc-language
-  Republic in the archive; reopens if one is added.
+  information-insertion) is CONFIRMED in the local source. Original-language
+  layer CLOSED by board decision (2026-06-10): translation-level
+  verification against the local archive is the standing sufficiency bar
+  for participatory texts.
 
 **Verdict: TRANSFER SURVIVED** — structure named independently of Genesis;
 paraphrase and analogy foils rejected; defeater and non-instance held.

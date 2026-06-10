@@ -7,6 +7,26 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+20. **[veto window + PROMOTION REVIEW REQUEST] Run 17 — participatory pair
+   from your classics archive.** Romulus (Livy I.6-7, verified by local
+   text lines): the Babel name-direction criterion generalized off-corpus
+   and returned a *graded* verdict — "mixed founding" (augury received,
+   name self-taken, brother-blood at the base) — evidence of perception
+   discipline, not a binary decoder. Ouranos/Gaia (Theogony, verified by
+   local lines): the heaven/earth falsifier separated cover-that-informs
+   from cover-that-smothers — the polarity present, the relation staged
+   broken; survived as discrimination. Original-language layer closed per
+   your decision (translation-level = standing bar). **Milestone:
+   four-scales-of-humanity is the first primitive to meet the stable bar's
+   eval requirement (Babel + Romulus). I can rule emerging→stable at the
+   charter bar; I'd rather do the first promotion WITH you — say
+   "promote" / "hold" / "rule it yourself."** Coverage: 9 of 34.
+   **Commit before run 18:**
+
+       git add -A
+       git commit -m "Run 17: Romulus + Theogony participatory cases; four-scales meets eval bar; grc layer closed"
+       git push
+
 19. **[veto window] Run 16 — wording debt discharged + two restraint-grade
    cases.** (a) The Cave's *periagōgē* claim verified against your classics
    archive (Jowett Republic, Book VII, ll.5665-5729 — "like sight into
