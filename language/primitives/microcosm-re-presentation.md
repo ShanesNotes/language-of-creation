@@ -13,10 +13,11 @@ attestations:
   - genealogy-as-embedded-microcosm
   - temple-as-body-hosting-breath
   - sexuality-as-microcosm
-related:
-  - symbol-as-fact
+related:                # ids normalized to canonical file ids (P3, run 13)
+  - symbol-as-fact-embodying-higher-truth
   - lowering-meaning-raising-matter
-  - spatial-syntax
+  - spatial-syntax-horizontal-geography
+  - four-scales-of-humanity
 schema: ../schemas/primitive.schema.yaml
 ---
 
@@ -108,9 +109,10 @@ tracker_debt:
   - "[LANDED W1 run 10] ch080's directed addition (bread/wine as time/space
     microcosms) and ch075's chapters-71-72/75 directive (landed in
     sexuality-as-microcosm) are now in the trackers, with controls carried"
-  - mid-book attestations remain unledgered (ch041 container/host, ch052
-    liturgical, ch053 Eden, ch056 hands, ch061 textile) — W1 slice 2+
-    worklist
+  - "[LANDED W1 run 11] mid-book attestations (ch041 container/host, ch052
+    liturgical-watch, ch053 Eden, ch056 hands, ch061 textile) landed in the
+    tracker with their controls (ch056 correspondence-vs-causality carried
+    verbatim)"
 next_test: >-
   ch084's recorded test comes first - "test embedded microcosm against one law,
   one ritual, and one later narrative" (tracker adds - or a return to Genesis

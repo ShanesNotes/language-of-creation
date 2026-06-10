@@ -1,8 +1,8 @@
 ---
 type: concept
 created: 2026-05-24
-updated: 2026-06-07
-sources: [council-synthesis-ch007, council-synthesis-ch008, council-synthesis-ch012, council-synthesis-ch013, council-synthesis-ch015, council-synthesis-ch016, council-synthesis-ch017, council-synthesis-ch018, council-synthesis-ch019, council-synthesis-ch020, council-synthesis-ch025, council-synthesis-ch026, council-synthesis-ch027, council-synthesis-ch028, council-synthesis-ch029, council-synthesis-ch030, council-synthesis-parts-i-iii, council-synthesis-ch083, council-synthesis-ch084]
+updated: 2026-06-09   # W1 runs 10-11: ch080 directive + mid-book attestations (41/52/53/56/61) landed
+sources: [council-synthesis-ch007, council-synthesis-ch008, council-synthesis-ch012, council-synthesis-ch013, council-synthesis-ch015, council-synthesis-ch016, council-synthesis-ch017, council-synthesis-ch018, council-synthesis-ch019, council-synthesis-ch020, council-synthesis-ch025, council-synthesis-ch026, council-synthesis-ch027, council-synthesis-ch028, council-synthesis-ch029, council-synthesis-ch030, council-synthesis-parts-i-iii, council-synthesis-ch041, council-synthesis-ch052, council-synthesis-ch053, council-synthesis-ch056, council-synthesis-ch061, council-synthesis-ch080, council-synthesis-ch083, council-synthesis-ch084]
 tags: [loc, pageau, microcosm, scale]
 maturity: emerging
 confidence: medium
@@ -70,6 +70,11 @@ Chapter 83 gives microcosm a knowledge-model application: a symbol can function 
 
 - [[council-synthesis-parts-i-iii]]: Parts I-III zoom-out notes that microcosm has expanded from spatial re-presentation into genealogy, social bodies, temple, geography, and possibly temporal recurrence; this is a strong carry-forward watch, but Part IV must test whether temporal microcosm is real or an agent extrapolation.
 
+- [[council-synthesis-ch041]]: Chapter 41 carries the container/host image — "the container that hosts a central identity or plan" as "a load-bearing image that may later travel into temple, body, ark, or microcosm language"; all three journals noticed the house/container motif "as more than an example." Landed by W1 run 11 from the mid-book attestation debt.
+- [[council-synthesis-ch052]]: Chapter 52's follow-up directive asks "whether the furnace hymn becomes a liturgical microcosm of creation" (OSB Daniel 3 expansion: Prayer, hymn, cooling of the furnace) — a watch, not a claim. Landed by W1 run 11.
+- [[council-synthesis-ch053]]: Chapter 53: "Eden is a microcosm: all agents saw Chapter 53 as translating the previous cosmic grammar into the Garden"; `eden-as-microcosm` named as a candidate thread. Landed by W1 run 11.
+- [[council-synthesis-ch056]]: Chapter 56 advances the tracker "by the body as a real site of cosmic patterning, especially through Adam's hands" — with Codex's control carried verbatim: bodily asymmetry counts "only if the council preserves the difference between useful correspondence and claimed causality." Landed by W1 run 11.
+- [[council-synthesis-ch061]]: Chapter 61: "Textile is the clearest microcosm: loose thread becomes fabric through tightening, knotting, and binding; spinning is aligned with cyclical time, while weaving is aligned with formed space"; tools as "miniature spatial axes." Landed by W1 run 11.
 - [[council-synthesis-ch080]]: Chapter 80 pairs wine and bread as individual-scale microcosms of time and space: wine belongs to time through trampling, fermentation, and strange toxin; bread to space/dry land through work, ground, cooking, and fire; leaven adds time to bread ("meta-space"). The ch080 council called this "a strong chapter-level addition to the food/body microcosm field" and directed it here — landed by W1-tracker-update (run 10) from the standing directive in council-synthesis-ch080's concept-update list. Controls carried with it: sacramental restraint (no Eucharistic import in Phase 1) and pp.268-269 transcript debt.
 - [[council-synthesis-ch083]]: Chapter 83 treats symbols as miniature representations of the whole cosmos and maps the creation pattern onto scientific discovery, rational space, unknown waters, and model transformation.
 - [[council-synthesis-ch084]]: Chapter 84 explicitly names embedded microcosms as the spiritual worldview's main interpretive power: the same cosmic principles can be expressed on different scales of reality.

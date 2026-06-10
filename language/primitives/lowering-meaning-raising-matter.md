@@ -14,10 +14,12 @@ attestations:
   - feeding-the-spiritual
 # authority-power-exchange removed from attestations by arbiter ruling
 # (run 9): ruled a Tier-B primitive; linkage continues via related
-related:
+related:                # ids normalized to canonical file ids (P3, run 13)
   - microcosm-re-presentation
-  - ladder-pillar-axis
+  - ladder-pillar-axis-of-space
   - quality-quantity-trade-off
+  - authority-power-exchange
+  - knowledge-as-heaven-earth-union
 schema: ../schemas/primitive.schema.yaml
 ---
 

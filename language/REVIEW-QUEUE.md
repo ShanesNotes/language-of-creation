@@ -7,6 +7,43 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+17. **[veto window — ROLLING, overnight session runs 11+]** Board directive:
+   autonomous overnight execution; commit-cadence batched (waiver recorded
+   in RUNLOG session note); this item updates in place per run.
+   - Run 11: W1 slice 2 — microcosm mid-book attestations (41/52/53/56/61)
+     landed with controls; **W1 CLOSED** (remaining per-concept sweeps =
+     standing worklist in STATE, resumable).
+   - Run 12: P2-controls — Tier-C self-audit of all 19 ledgers (four-anchor
+     + diagram three-status); results in language/audits/p2-self-audit.md;
+     fixes applied; **P2 CLOSED** (every falsifier already attacked at
+     composition; gate met).
+   - Run 13: P3-composition — alias drift normalized; quality-quantity
+     merge ruling; grammar.md + controls.md hardened against the actual
+     ledgers; falsifier template (asymmetry-of-kind / named product /
+     named non-instance) promoted into controls.md; graph verified;
+     index + derived regenerated.
+   - Run 14: P4-evals opened — two cases exercised under the hardened
+     falsifiers: **firmament-lights** (biblical; the instrument correctly
+     DECLINED — restraint discrimination; light-darkness biblical count → 1)
+     and **Prometheus** (participatory; TRANSFER SURVIVED — the lens read
+     Hesiod's exchange as disordered via its own deceit/theft/judgment
+     markers, no paraphrase; lowering/raising participatory count → 1, half
+     the C4 stable-bar now met pending your judgment). Session closed
+     cleanly; next-run line in RUNLOG.
+   - Review surfaces, in priority order: the two eval cases (smallest,
+     highest-signal); controls.md C6/C8 diff; the run-9 and run-13 rulings;
+     wiki/concepts/ diffs.
+
+   **BATCHED COMMIT ON WAKING (covers runs 10-14):**
+
+       git add -A
+       git commit -m "Runs 10-14: W1 tracker pass; P2 self-audit; P3 composition hardening; P4 opened (overnight session)"
+       git push
+       python3 language/derived/regenerate.py
+       git add -A
+       git commit -m "derived: regenerate from committed HEAD"
+       git push
+
 16. **[veto window] Run 10 — W1 slice 1: wiki trackers updated.** First
    edits to wiki/ under your tracker-pass authorization: ch080's bread/wine
    directive landed in the microcosm tracker; ch075's directive landed in

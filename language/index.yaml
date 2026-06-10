@@ -369,20 +369,28 @@ evals:
   biblical-red-sea-microcosm: {file: evals/cases/biblical-red-sea-microcosm.md, kind: biblical, status: drafted-v0}
   nonbiblical-platos-cave-metacognition: {file: evals/cases/nonbiblical-platos-cave-metacognition.md, kind: participatory-narrative, status: drafted-v0}
   system-build-runtime-lowering-raising: {file: evals/cases/system-build-runtime-lowering-raising.md, kind: participatory-system, status: drafted-v0}
+  biblical-firmament-lights-light-darkness: {file: evals/cases/biblical-firmament-lights-light-darkness.md, kind: biblical, status: exercised-run-14, outcome: correctly-declined}
+  participatory-prometheus-lowering-raising: {file: evals/cases/participatory-prometheus-lowering-raising.md, kind: participatory-narrative, status: exercised-run-14, outcome: transfer-survived}
 
 consumers:
   dev-lens: {file: applications/dev-lens.md, status: deferred}
   mcp: {file: applications/mcp.md, status: deferred}
 
-known_inconsistencies:   # arbiter-flagged; fix in P3-composition
+known_inconsistencies:   # arbiter-flagged
   - "[RESOLVED run 9] id-collision - authority-power-exchange ruled a Tier-B
-    primitive (PHASE-2-PLAN tier table + six-register recurrence; the old
-    note's 'likely attestation per PHASE-2-PLAN' claim was checked against
-    the plan and found wrong — the plan lists it under Tier B); attestation
-    row removed, rationale in attestations.md"
-  - alias drift - exemplar frontmatter `related:` uses short ids
-    (ladder-pillar-axis, symbol-as-fact, light-darkness, spatial-syntax);
-    canonical ids are the file ids used in this index; P3 normalizes
-  - attestations_tier_d list: authority-power-exchange removed (run 9);
-    cherubim-as-knowledge-throne added (it was in attestations.md but missing
-    here) — P3 verifies the list against attestations.md as part of its sweep
+    primitive; attestation row removed, rationale in attestations.md"
+  - "[RESOLVED run 13] alias drift - all three exemplar `related:` lists
+    normalized to canonical file ids; graph dangling-edge check now passes
+    except expected Tier-D attestation endpoints"
+  - "[RESOLVED run 13] attestations_tier_d verified against attestations.md
+    (8 entries, matches)"
+p3_rulings:
+  - quality-quantity-trade-off KEPT SEPARATE from spiritual-material-dimensions
+    (run 13) - own Pageau category naming at ch012 (C6 wording rule), distinct
+    trade-off semantics (each end pays vs. co-varying gradients), and merging
+    would bury the GEN.4:7 explanatory-humility control and institutional
+    register links. Condition - if resumed W1 sweeps or P4 evals find no
+    recurrence beyond ch012's orbit, cycle-2 revisits the merge.
+  - controls.md C6 aligned to charter v0.2.0 provenance rule (was a stale
+    Phase-1 blanket ban); C8 falsifier template added (asymmetry-of-kind /
+    named product / named non-instance) from the five-run finding.

@@ -81,10 +81,16 @@ From the study's own rules (`../wiki/SCHEMA.md` 3 and 6):
 - [ ] Am I turning repeated fit into automatic stability? → **Fail** (that's C4's
       job to gate, with judgment).
 
-## C6 — Carried hard rules from Phase 1
+## C6 — Provenance rules (re-scoped by charter v0.2.0; aligned here P3 run 13)
 
-- [ ] No imported old symbolic maps, embeddings, graphs, verse indexes, or old
-      chapter analyses. The grammar re-emerges from the study's own evidence.
+- [ ] Nothing imported from **pre-study** artifacts (old symbolic maps,
+      embeddings, graphs, verse indexes, old chapter analyses). The grammar
+      re-emerges from the study's own evidence. NEW derived structures
+      (indexes, graphs, concordances — e.g. `derived/`) are allowed and
+      encouraged when generated FROM the ledgered primitives WITH provenance
+      (`generated_from` + regeneration rule) — charter §3 provenance rule.
+- [ ] Core *semantics* are never a fixed symbol→meaning lookup; derived
+      structures navigate and propose, judgment reads (the decoder guard).
 - [ ] Name operations from Pageau's category-defining wording, not a chapter
       title or agent paraphrase when those differ.
 - [ ] Promotion `emerging → stable → promoted` is earned by recurrence +
@@ -99,3 +105,23 @@ subordination, keeping the instrument accountable to what it reads.
 - [ ] Would promoting this primitive make the language "feel settled"? → A late,
       strong attestation (e.g. Pageau's own closing chapters) does not remove
       local text resistance or earn promotion by itself.
+
+## C8 — The falsifier template (promoted P3 run 13 from a 5-run finding)
+
+Every falsifier drafted for this instrument, across five independent runs
+(1, 4, 5, 6, 7-9), first failed the same way: it admitted **same-order or
+function-free passes** (thermostat, detective reveal, org chart, middleman,
+logo, horoscope, axis-mundi, scarcity pricing) until three conditions were
+added. Treat them as the default template for any new or revised falsifier:
+
+- [ ] **Asymmetry of kind** — the higher term must be of a different order
+      than what it gathers/illumines/governs; a missing fact, a bigger force,
+      or a higher rank of the same stuff is not the meaning-side.
+- [ ] **Named product** — the relation must yield its product (knowledge,
+      union, legitimacy, intelligibility gain), named concretely; throughput,
+      storage, control, or mere transmission fails.
+- [ ] **Named non-instance** — the reader states a nearby case the primitive
+      does NOT govern, with reasons; a reading that can reject nothing is
+      imposing, not perceiving.
+
+A falsifier missing any of the three is presumed draft-grade until attacked.

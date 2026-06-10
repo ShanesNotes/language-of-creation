@@ -9,10 +9,10 @@ source_concepts:
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md
   - ../../wiki/concepts/light-darkness-process-of-knowledge.md
   - ../../wiki/concepts/symbol-as-fact-embodying-higher-truth.md
-related:
+related:                # ids normalized to canonical file ids (P3, run 13)
   - microcosm-re-presentation
-  - symbol-as-fact
-  - light-darkness
+  - symbol-as-fact-embodying-higher-truth
+  - light-darkness-process-of-knowledge
 schema: ../schemas/primitive.schema.yaml
 ---
 

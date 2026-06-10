@@ -4,6 +4,108 @@ One entry per run (charter §4 steps 2 and 6). Newest first.
 
 ---
 
+## 2026-06-09 — OVERNIGHT SESSION NOTE (runs 11+, board directive)
+
+Board (verbal, 2026-06-09, before rest): proceed autonomously through the
+remaining slices; all arbiter judgment calls to date approved. Two session
+waivers recorded (board-reversible): (1) **commit-cadence batched** — the
+board cannot commit between overnight runs; each run still closes its files
+fully (interruption-consistency preserved); ALL overnight work commits in
+one batch on waking (command maintained in queue item 17). (2) **rolling
+queue item** — overnight runs update item 17 in place rather than appending
+per-run items, honoring the cap's review-surface intent without flooding.
+Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
+are small slices, no broad fan-outs, and full file-closure at every run
+boundary.
+
+## 2026-06-09 — Run 14 (P4-evals opened; overnight session closed)
+
+**Declared + closed.** Two cases composed and exercised, chosen to be
+non-paraphrasable by construction: (a)
+`biblical-firmament-lights-light-darkness` — a **restraint
+discrimination** drawn from the primitive's own next_test; the instrument
+passed by *declining* (falsifier condition 1 — no staged enigma — fails on
+GEN.1:14-19, which is time-ordering material; the Day/Night question is now
+operationally located at exactly the point where the primitive stops).
+First independent exercise of that falsifier; light-darkness biblical count
+→ 1. (b) `participatory-prometheus-lowering-raising` — a **disorder-reading
+transfer**: Hesiod's Mecone trick + fire-theft + Pandora ran through all
+five falsifier arms and classified cleanly as the GEN.27/NUM.11
+failure-shape, off-corpus, with no scriptural gloss imported. Transfer
+survived; lowering/raising participatory count → 1 (half its C4 stable-bar
+now met, board judgment pending). Both cases carry foils (the
+ordered-smoothing foil — hero-narratives flatter the mediator — is flagged
+as a standing foil class for future participatory cases). **Session
+summary, runs 11–14:** W1 closed (directives + mid-book sweep landed;
+remaining sweeps a standing worklist); P2 closed (Tier-C self-audit 19/19,
+artifact in language/audits/); P3 core closed (alias drift fixed,
+quality-quantity kept separate with revisit condition, controls.md C6
+charter-aligned + C8 falsifier template added, grammar.md corrected);
+P4 opened with the two cases above. ALL OVERNIGHT WORK UNCOMMITTED by
+design (board waiver) — **batched commit command in queue item 17; board
+runs it on waking, then regenerates derived/**. **Next run:** P4 slice 2 —
+the remaining v0 case upgrades (red-sea, platos-cave, system-build) to the
+hardened-falsifier format, then new cases toward the every-Tier-A/B
+coverage gate, ~2-3 cases per run, prioritizing primitives whose next_test
+names a concrete candidate (knowledge-as-union: GEN.3:1-7 register check;
+mediator: corporate-mediation recurrence; four-scales: Babel
+ordered/disordered).
+
+## 2026-06-09 — Run 13 (P3-composition: normalization, rulings, hardening; P3 core closed)
+
+**Declared + closed.** (a) Alias drift resolved: all three exemplar
+`related:` lists normalized to canonical ids (the graph's dangling-edge
+check surfaced exactly the four short ids); two thin relation lists
+enriched (lowering += authority-power-exchange, knowledge-as-union;
+microcosm += four-scales). (b) Merge ruling: quality-quantity-trade-off
+KEPT SEPARATE from spiritual-material-dimensions — own ch012 Pageau naming,
+distinct each-end-pays semantics, and the merge would bury the GEN.4:7
+control; revisit in cycle 2 if recurrence stays thin (rationale in
+index.yaml p3_rulings). (c) controls.md hardened: C6 was a stale Phase-1
+blanket ban contradicting the ratified charter's provenance rule — aligned
+(pre-study imports banned; provenance-bearing derived structures
+encouraged; decoder guard explicit). C8 added: the falsifier template
+(asymmetry-of-kind / named product / named non-instance) promoted from the
+five-run draft-failure finding. (d) grammar.md hardened: Tier-D example
+corrected against the attestations table; the run-9 register-test precedent
+recorded; consumers section tagged per charter §5 and pointed at derived/.
+(e) attestations_tier_d verified against attestations.md. Graph claims now
+trace to ledgers; gate met. Deferred within P3 (cycle-2 items): per-edge
+relation-type semantics in graph.json; tier challenges beyond the two
+ruled. index.yaml updated in place; derived/ regenerates at the batched
+commit. Next: P4-evals.
+
+## 2026-06-09 — Run 12 (P2-controls: Tier-C self-audit; P2 closed)
+
+**Declared + closed.** P2's sweep ("every primitive gets an
+over-application boundary and falsifier; each falsifier exercised once")
+was substantively completed during P1 composition — this run verified it
+and ran the deeper check the Tier-C primitives make possible: their
+falsifiers applied to the instrument itself, deterministically over the
+derived layer. Results in `language/audits/p2-self-audit.md`: four-anchor
+19/19; diagram three-status 19/19 (one checker false-positive, verified by
+reading); attacked-falsifier 19/19; maturity discipline clean. Gate met;
+P2 closes. Carried to P3: promote the falsifier template
+(asymmetry-of-kind / named product / named non-instance) into controls.md.
+Carried to P4: independent exercise of falsifiers is the real test —
+composition-time attacks were self-attacks.
+
+## 2026-06-09 — Run 11 (W1 slice 2: microcosm mid-book sweep; W1 closed)
+
+**Declared + closed.** The five named mid-book attestations (ch041
+container/host, ch052 furnace-hymn liturgical watch, ch053 Eden, ch056
+hands with the correspondence-vs-causality control verbatim, ch061
+textile/tools) landed in the microcosm tracker, each citing its synthesis
+line; frontmatter sources updated; the primitive's tracker_debt marked
+landed. **W1 closure ruling (arbiter):** the remaining tracker_debt
+entries across the other 18 ledgers are of the form "chapters X+
+unledgered for this concept" — per-concept sweeps of Parts IV-VI
+syntheses, research-grade with diminishing returns against P2/P3 value.
+W1 closes; the remaining debt stays visible in every ledger's
+tracker_debt field and in STATE's w1_worklist_remaining as a standing,
+resumable worklist (sonnet-routed when resumed). Gate held: edits cite
+sources; syntheses untouched. Next: P2-controls.
+
 ## 2026-06-09 — Run 10 (W1-tracker-update, slice 1: directives + cross-reference layer)
 
 **Slice declared:** open the board-authorized W1 pass. (a) Regenerate

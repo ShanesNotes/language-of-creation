@@ -80,9 +80,13 @@ than bolted on.
 - **Tier C** — method / modality controls.
 - **Tier D** — **attestations, not vocabulary.** Instances like
   `law-as-materialized-identity` are where the source *attests* an operation;
-  they live in `primitives/attestations.md` and link up to the operation
-  (here, generalization/specialization). Instances attest operations; the
-  operations are the portable vocabulary.
+  they live in `primitives/attestations.md` and link up to the operation(s)
+  they attest (for law-as-materialized-identity:
+  `lowering-meaning-raising-matter` and `linguistic-rules-of-symbolism`, per
+  the attestations table). Instances attest operations; the operations are
+  the portable vocabulary. Boundary precedent: `authority-power-exchange`
+  was listed both here and as a Tier-B stub; ruled Tier-B (run 9) because it
+  recurs across six registers — the attestation test is *specific register*.
 
 ## Maturity ladder
 
@@ -95,6 +99,9 @@ the scriptural source. See `schemas/primitive.schema.yaml` and `controls.md`.
 ## Consumers
 
 `applications/dev-lens.md` and `applications/mcp.md` are **consumers** of this
-grammar, not separate languages. They read software (spec=heaven, code=earth) and
-expose the grammar as an agent perception tool. Both are deferred to later passes;
-the grammar stabilizes first.
+grammar, not separate languages. They read software (spec=heaven, code=earth —
+derived analogies, composed inference per charter §5, non-evidential) and
+expose the grammar as an agent perception tool. Both are deferred to later
+passes; the grammar stabilizes first. Structured consumption for agents goes
+through `derived/` (primitives.jsonl, graph.json, scripture-index.json),
+generated with provenance — see controls.md C6.

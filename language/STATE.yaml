@@ -6,21 +6,18 @@ governance:
   arbiter: claude                     # rulings, optimize-and-implement, emerging->stable at bar
   since: 2026-06-09
 cycle: 1
-current_pass: W1-tracker-update
-current_pass_status: in_progress      # slice 1 done (directives landed; cross-ref blocks on 19 trackers)
-next_pass: P2-controls                # may open in parallel — its slice 1 (Tier-C self-audit) needs no tracker work
-runs_completed: 10                    # run 10: W1 slice 1
-last_run: 2026-06-09 run 10 (W1 slice 1: ch080+ch075 directives landed; Phase-2 blocks on 19 trackers via sonnet; derived layer's first production use)
-review_queue_open: 5                  # items 12, 13, 14, 15, 16 (veto windows)
-commit_gate: OPEN                     # run 10 work uncommitted — board commits before run 11 (command in queue item 16)
-# gate note: run 9 committed as 94aec00
+current_pass: P4-evals
+current_pass_status: in_progress      # opened run 14; 2 cases exercised; W1 closed run 11; P2 closed run 12; P3 core closed run 13
+runs_completed: 14                    # overnight session: runs 11-14 (board directive; commit batched)
+last_run: 2026-06-09 run 14 (P4 opened - firmament-lights restraint case [light-darkness, biblical, declined correctly]; Prometheus disorder-transfer case [lowering/raising, participatory, SURVIVED])
+review_queue_open: 6                  # items 12-16 + rolling overnight item 17
+commit_gate: OPEN                     # runs 10-14 uncommitted — BATCHED commit command in queue item 17; board commits on waking
+# gate note: run 9 committed as 94aec00; overnight waiver recorded in RUNLOG session note
 derived_layer:
   path: language/derived/
   regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
-  note: generated from HEAD 94aec00; one primitives/ edit (microcosm tracker_debt) post-dates it — run 11 opens by regenerating
-w1_worklist_remaining:
-  - microcosm mid-book attestations sweep (chs 41/52/53/56/61)
-  - per-tracker unledgered-chapter sweeps per tracker_debt fields (~3/run, sonnet-routed)
+  note: generated from HEAD 94aec00; runs 10-14 edits post-date it — regenerate after the batched commit (command included in queue item 17)
+w1_status: CLOSED (run 11) — remaining per-tracker unledgered-chapter sweeps are a standing, resumable worklist (sonnet-routed)
 authorized_passes:
   W1-tracker-update: after P1-evidence completes (board 2026-06-09; charter v0.2.3)
 
@@ -29,7 +26,7 @@ authorized_passes:
 # controls: none | drafted-v0 | attacked
 # evals: counts of cases passed
 primitives:
-  lowering-meaning-raising-matter:   {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  lowering-meaning-raising-matter:   {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 1}}  # Prometheus disorder-transfer survived (run 14)
   meta-cognitive-reading:            {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 0}}
   microcosm-re-presentation:         {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 0}}
   creation-as-language:              {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
@@ -38,7 +35,7 @@ primitives:
   humanity-as-mediator:              {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   linguistic-rules-of-symbolism:     {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   symbol-as-fact-embodying-higher-truth: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  light-darkness-process-of-knowledge: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  light-darkness-process-of-knowledge: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 0}}  # firmament-lights restraint case: correctly declined (run 14)
   spiritual-material-dimensions:     {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   ladder-pillar-axis-of-space:       {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
@@ -53,6 +50,8 @@ eval_cases:
   biblical-red-sea-microcosm:        {status: drafted-v0}
   nonbiblical-platos-cave-metacognition: {status: drafted-v0}
   system-build-runtime-lowering-raising: {status: drafted-v0}
+  biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
+  participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}
 
 blockers:
   - run 9 commit pending (board: commit command in queue item 15); no run 10
