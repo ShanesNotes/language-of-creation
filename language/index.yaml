@@ -4,9 +4,9 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 2
+generated_by: arbiter, run 4
 generated_date: 2026-06-09
-charter_version: 0.2.0
+charter_version: 0.2.2
 regeneration_rule: any run that touches primitives/ must refresh this index
 
 invariants:   # wrong-at-the-root checks; full text in controls.md (C0) and CHARTER.md §2
@@ -34,11 +34,52 @@ primitives:
   # heart of the worked falsifiers — full text lives in the primitive file.
 
   creation-as-language:
-    {file: primitives/creation-as-language.md, layer: alphabet, tier: A, maturity: emerging, status: stub}
+    file: primitives/creation-as-language.md
+    layer: alphabet
+    tier: A
+    maturity: emerging
+    status: worked
+    ledger: composed (run 4)
+    controls: attacked (run 4)
+    falsifier_core: >-
+      The axiom licenses, never decodes. ALL necessary: meaning rides on a
+      nameable ordered arrangement; read through an attested operation (never
+      axiom-to-meaning directly); principle gathers a collection of facts and
+      is load-bearing; survives local wording; hierarchy never inverted.
+      Rejects: blue-loops/gold-clasps detail decoding; numerological
+      everything-connects readings.
+    relations: [heaven-earth-cosmological-categories, knowledge-as-heaven-earth-union, linguistic-rules-of-symbolism, symbol-as-fact-embodying-higher-truth, microcosm-re-presentation, language-of-creation-reconstruction]
   heaven-earth-cosmological-categories:
-    {file: primitives/heaven-earth-cosmological-categories.md, layer: alphabet, tier: A, maturity: emerging, status: stub}
+    file: primitives/heaven-earth-cosmological-categories.md
+    layer: alphabet
+    tier: A
+    maturity: emerging
+    status: worked
+    ledger: composed (run 4)
+    controls: attacked (run 4)
+    falsifier_core: >-
+      ALL necessary: asymmetric function in local text (inform/cover vs
+      express/support), not mere spatial position; encompassing scope, not
+      local rank; joining yields knowledge/union, not control/throughput; no
+      modern-frame translation (matter/energy blocked); nearby non-instance
+      named. Rejects: org chart as heaven/earth; bird-above-fish; matter/energy.
+    relations: [creation-as-language, knowledge-as-heaven-earth-union, light-darkness-process-of-knowledge, spiritual-material-dimensions, humanity-as-mediator, spatial-syntax-horizontal-geography, lowering-meaning-raising-matter]
   light-darkness-process-of-knowledge:
-    {file: primitives/light-darkness-process-of-knowledge.md, layer: alphabet, tier: A, maturity: emerging, status: stub}
+    file: primitives/light-darkness-process-of-knowledge.md
+    layer: alphabet
+    tier: A
+    maturity: emerging
+    status: worked
+    ledger: composed (run 4)
+    controls: attacked (run 4)
+    falsifier_core: >-
+      ALL necessary: darkness stages a question/enigma in the local text (not
+      night/evil imagery); light arrives as an illuminating principle with
+      named intelligibility gain; asymmetry of kind (higher-order principle,
+      not same-order missing fact); epistemic role survives subtraction of
+      morality; suffering preserved as suffering. Rejects: detective reveal;
+      light/dark moral dualism; EXO.21 as aestheticized cognitive fuel.
+    relations: [heaven-earth-cosmological-categories, knowledge-as-heaven-earth-union, linguistic-rules-of-symbolism, quality-quantity-trade-off, spiritual-material-dimensions, meta-cognitive-reading]
 
   lowering-meaning-raising-matter:
     file: primitives/lowering-meaning-raising-matter.md

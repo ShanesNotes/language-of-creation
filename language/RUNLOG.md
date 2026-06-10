@@ -4,6 +4,44 @@ One entry per run (charter §4 steps 2 and 6). Newest first.
 
 ---
 
+## 2026-06-09 — Run 4 (P1-evidence, slice 2a: alphabet trio)
+
+**Slice declared:** port `creation-as-language`,
+`heaven-earth-cosmological-categories`, and
+`light-darkness-process-of-knowledge` from their wiki trackers + cited council
+syntheses, in-session (no fan-out; charter v0.2.1 budget-discipline), schema
+0.2, corrected `lowering-meaning-raising-matter` as template, Run 1 failure
+signature as prohibitions (no superlatives; hedges verbatim;
+council_disagreements required; ranges only as councils opened; operational
+falsifiers with calibration cases; derived_portability after Controls). Gate:
+every ledger field cites checkable wiki sources; each falsifier exercised once
+with the attack recorded. Commit-gate check: HEAD 756232f contains Runs 1–3b
+(charter v0.2.2 present in committed CHARTER.md); host-side files verified
+intact via file tools — sandbox `git status` modifications are stale-mount
+noise, not uncommitted work. Gate satisfied; STATE.yaml flag flipped this run.
+
+**Closed.** All three alphabet primitives ported in-session: full schema-0.2
+ledgers (category wording, chapter sources with inline gloss,
+local scripture refs verified checkable, disagreements verbatim, tracker_debt,
+operational falsifiers with calibration rejects), each falsifier exercised
+once at composition (attacks recorded: conspiracy-decoder vs
+creation-as-language; org-chart/bird-over-fish vs heaven/earth;
+detective-reveal + missing suffering-control vs light/darkness). The
+recurring failure-shape across all three attacks is the same one Run 1 found
+in the exemplars: draft falsifiers admit same-order or function-free passes
+until asymmetry-of-kind / product / scope conditions are added — this looks
+like a general law of the lens worth a P3 grammar note. What resisted:
+alphabet primitives are not operations, so the template's verb-shaped
+falsifier had to be reshaped into license-conditions
+(creation-as-language now explicitly decodes nothing; readings route through
+vocabulary primitives). Citations haiku-verified (33 sources exist; quotes,
+refs, superlative scan clean). STATE matrix, index.yaml (regenerated, three
+entries worked with falsifier cores), queue item 9 (veto window + commit
+command) updated. **Next run:** P1 slice 2b — union/mediation trio
+(knowledge-as-heaven-earth-union, humanity-as-mediator,
+symbol-as-fact-embodying-higher-truth) under the same protocol. BOARD GATE
+FIRST: commit run 4 (command in queue item 9).
+
 ## 2026-06-09 — Run 3 (P1-evidence, slice 2: port all 16 stub primitives)
 
 **Slice declared:** compose real evidence ledgers (schema 0.2) for the 16

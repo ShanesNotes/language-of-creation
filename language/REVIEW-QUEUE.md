@@ -26,6 +26,19 @@ Close items by recording the decision inline; runs fold decisions in.
    first arbiter ruling (meta-cognitive-reading stays `emerging` — eval bar
    0/0). Veto any part; silence past your next review = accepted.
 
+9. **[veto window] Run 4 — alphabet trio ported.** `creation-as-language`,
+   `heaven-earth-cosmological-categories`, and
+   `light-darkness-process-of-knowledge` now carry full schema-0.2 evidence
+   ledgers, attacked falsifiers, and recorded composition-time attacks
+   (conspiracy-decoder; org-chart/bird-over-fish; detective-reveal +
+   suffering-control). Citations spot-verified against sources (haiku
+   verifier, 0 misses). Review surface = the three file diffs. **Commit
+   before run 5:**
+
+       git add -A
+       git commit -m "Run 4: P1 slice 2a - alphabet trio ledgers composed + attacked"
+       git push
+
 7. **Tracker-staleness policy.** The wiki concept trackers carry standing
    council directives that never landed (ch080: "a strong chapter-level
    addition" to microcosm; ch075: "should eventually receive Chapters
