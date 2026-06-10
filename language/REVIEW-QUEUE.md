@@ -7,6 +7,20 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+21. **[veto window] Run 18 — FIRST PROMOTION RULED.**
+   `four-scales-of-humanity` is `stable` (emerging→stable at the charter
+   bar, board confirmed "promote" 2026-06-10). Full rationale and scope
+   limits in the primitive's `arbiter_rulings`: the ruling raises the
+   falsifier's authority, not the primitive's reach — the mandatory-grid
+   prohibition, the Daniel stone problem, and the open tracker questions
+   all stand. `stable → promoted` remains yours alone whenever you want a
+   primitive lifted into a committed consumer artifact. **Commit before
+   run 19:**
+
+       git add -A
+       git commit -m "Run 18: first promotion - four-scales-of-humanity ruled stable (board-confirmed)"
+       git push
+
 20. **[veto window + PROMOTION REVIEW REQUEST] Run 17 — participatory pair
    from your classics archive.** Romulus (Livy I.6-7, verified by local
    text lines): the Babel name-direction criterion generalized off-corpus

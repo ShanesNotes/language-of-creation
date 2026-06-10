@@ -223,10 +223,10 @@ primitives:
     file: primitives/four-scales-of-humanity.md
     layer: grammar
     tier: B
-    maturity: emerging
+    maturity: stable        # FIRST PROMOTION (run 18, board-confirmed); evals 1+1; scope limits in ledger ruling
     status: worked
     ledger: composed (run 8)
-    controls: attacked (run 8)
+    controls: attacked (run 8; exercised independently runs 16-17)
     falsifier_core: >-
       ALL necessary: per-scale attestation (claim only scales the text
       supports); communal bodies must show the covenantal formation

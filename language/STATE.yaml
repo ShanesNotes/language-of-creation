@@ -8,16 +8,12 @@ governance:
 cycle: 1
 current_pass: P4-evals
 current_pass_status: in_progress      # opened run 14; 2 cases exercised; W1 closed run 11; P2 closed run 12; P3 core closed run 13
-runs_completed: 17                    # run 17: participatory pair from classics archive
-last_run: 2026-06-10 run 17 (Romulus/Livy SURVIVED — name-direction graded "mixed founding" [four-scales participatory->1, EVAL BAR MET]; Ouranos-Gaia/Theogony SURVIVED as discrimination — polarity present, relation broken [heaven-earth participatory->1])
-review_queue_open: 3                  # items 18, 19, 20
-commit_gate: OPEN                     # run 17 work uncommitted — board commits before run 18 (command in queue item 20)
-# gate note: run 16 committed as 8bca4cf; original-language layer CLOSED by board (translation-level verification = standing bar)
-promotion_review_pending:
-  - four-scales-of-humanity: first primitive to meet the stable bar's eval
-    requirement (biblical 1 [Babel] + participatory 1 [Romulus]); arbiter
-    may rule emerging->stable at the charter bar — held for a dedicated
-    promotion review WITH the board rather than ruled mid-slice
+runs_completed: 18                    # run 18: FIRST PROMOTION — four-scales emerging->stable
+last_run: 2026-06-10 run 18 (four-scales-of-humanity ruled stable at the charter bar; board confirmed "promote"; scope limits recorded in ledger ruling)
+review_queue_open: 2                  # items 18, 21 (19, 20 closed by board commits/confirmation)
+commit_gate: OPEN                     # run 18 work uncommitted — board commits before run 19 (command in queue item 21)
+# gate note: run 17 committed as 1cba212
+promotion_review_pending: []          # four-scales ruled run 18; next candidates reach review as their bars fill
 derived_layer:
   path: language/derived/
   regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
@@ -45,7 +41,7 @@ primitives:
   spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   ladder-pillar-axis-of-space:       {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # P3 merge candidate -> spiritual-material-dimensions
-  four-scales-of-humanity:           {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # EVAL BAR MET (Babel + Romulus); promotion review pending
+  four-scales-of-humanity:           {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # FIRST PROMOTION — ruled run 18, board-confirmed; scope limits in ledger ruling
   wisdom-understanding-knowledge:    {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   authority-power-exchange:          {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # ruled Tier-B primitive (run 9); removed from Tier-D attestations
   language-of-creation-reconstruction: {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}

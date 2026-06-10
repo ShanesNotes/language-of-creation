@@ -18,6 +18,24 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-10 — Run 18 (first promotion: four-scales emerging → stable)
+
+**Declared + closed.** Board answered "promote." Ruling issued under §3
+maturity-authority with the bar checked item by item (≥1 biblical
+survived: Babel; ≥1 participatory survived: Romulus, graded verdict;
+disagreements carried verbatim and unresolved; falsifier attacked at
+composition and exercised independently twice). Recorded in the
+primitive's `arbiter_rulings` above preserved dissent, with scope limits:
+stable raises the falsifier's authority, not the primitive's reach — the
+mandatory-grid prohibition stands, the Daniel stone problem stays open,
+tracker_debt unaffected, and `stable → promoted` remains board-only. The
+promotion path is now a worn groove for the next seventeen: fill both
+eval slots honestly, then rule at the bar. **Next run:** P4 slice 5 —
+heaven-earth biblical (nested-naming, GEN.1:8/1:10), light-darkness
+participatory (archive candidate: Sophocles' Oedipus blind-sight
+material if present), symbol or microcosm participatory from the
+archive. BOARD GATE FIRST: commit run 18 (queue item 21).
+
 ## 2026-06-10 — Run 17 (P4 slice 4: participatory pair from the classics archive)
 
 **Declared + closed.** Board decision folded: original-language layer

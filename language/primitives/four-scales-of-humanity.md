@@ -3,7 +3,7 @@ id: four-scales-of-humanity
 title: Four Scales of Humanity
 layer: grammar
 tier: B
-maturity: emerging
+maturity: stable          # ruled run 18 (first promotion); see ledger arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/four-scales-of-humanity.md
   - ../../wiki/concepts/humanity-as-mediator.md
@@ -118,6 +118,32 @@ next_test: >-
   deeds up) should separate macro-Adam from empire, or the framework
   fails its own distinction. Secondary: the Daniel stone as the named
   hard case for scale anatomy.
+arbiter_rulings:
+  - date: 2026-06-10
+    run: 18
+    dispute: none — promotion at the charter bar (§3 maturity-authority)
+    ruling: emerging -> stable
+    rationale: >-
+      The bar is objectively met, item by item. (1) >=1 biblical transfer
+      survived - biblical-babel-four-scales (run 16): the
+      ordered/disordered arm classified Babel by the local text's own
+      movement language and yielded the name-direction criterion. (2) >=1
+      participatory transfer survived - participatory-romulus-four-scales
+      (run 17): the criterion generalized off-corpus against Livy I.6-7
+      (verified by local archive lines) and returned a GRADED verdict
+      (mixed founding), failing neither into vague analogy nor paraphrase
+      (C4 both arms). (3) Disagreements recorded - the
+      neither-metaphors-nor-similes strain, the Daniel stone problem, and
+      the grid-discipline caution are carried verbatim in
+      council_disagreements and are NOT resolved by this ruling. (4)
+      Falsifier attacked - composition attack run 8 (sociology pass) plus
+      two independent exercises (runs 16-17). Board confirmation recorded
+      2026-06-10 ("promote"). SCOPE LIMITS: stable is not promoted
+      (board-only); the mandatory-grid prohibition stands; the open
+      tracker questions (ordered macro-Adam beyond Babel; Daniel
+      stone/mountain; common discourse recurrence) remain open; the
+      tracker_debt (Parts IV-VI unledgered) is unaffected; and this ruling
+      raises the falsifier's authority, not the primitive's reach.
 adversarial_audit:
   - date: 2026-06-09
     run: 8
