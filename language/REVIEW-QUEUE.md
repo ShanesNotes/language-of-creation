@@ -7,6 +7,24 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+26. **[veto window] Run 23 — four survivals, two promotions; seven stable.**
+   Antigone (participatory symbol), Samuel at Shiloh (biblical mediator),
+   Numa (participatory mediator, graded), Ethiopian eunuch (biblical
+   meta-cognitive). `humanity-as-mediator` and `meta-cognitive-reading`
+   ruled **stable** under standing delegation. Seven stable; coverage 19/34.
+   Run-22 RUNLOG entry reconstructed; index refreshed. **Commit before
+   run 24** (then regenerate derived):
+
+       git add -A
+       git commit -m "Run 23: Antigone/Samuel/Numa/eunuch cases; mediator + meta-cognitive stable; run-22 entry reconstructed"
+       git push
+       python3 language/derived/regenerate.py
+       git add -A
+       git commit -m "derived: regenerate from committed HEAD (runs 15-23)"
+       git push
+
+## Closed (runs 21–22)
+
 25. **[veto window] Run 22 — fifth stable; the first exemplar comes home.**
    Carmel (1KI.18) read entirely beyond the ledger's orbit: all five arms
    passed on Kings' own wording, the knowledge-product arm satisfied by
@@ -25,6 +43,10 @@ Close items by recording the decision inline; runs fold decisions in.
        git commit -m "Run 22: Carmel case beyond ledger orbit; lowering-raising stable - first exemplar; five stable"
        git push
 
+   → CLOSED 2026-06-10: board committed as 20bda60; veto window stands
+   board-reversible as always. Note: run 22's RUNLOG entry was lost to the
+   session end — reconstructed by run 23 (flagged in that entry).
+
 24. **[veto window] Run 21 — two promotions; delegation active; the
    disorder-streak broken by design.** Light-darkness ruled stable (your
    "promote"). Then the Shield of Achilles (Iliad XVIII, local archive
@@ -42,6 +64,8 @@ Close items by recording the decision inline; runs fold decisions in.
        git add -A
        git commit -m "Run 21: light-darkness + microcosm stable; shield case breaks disorder-streak; delegation recorded"
        git push
+
+   → CLOSED 2026-06-10: board committed as bb8c3dd.
 
 23. **[veto window + promotion available] Run 20 — heaven-earth STABLE;
    Oedipus cuts clean.** Second promotion ruled (board-confirmed): the

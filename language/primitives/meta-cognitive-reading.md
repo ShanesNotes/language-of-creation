@@ -3,7 +3,7 @@ id: meta-cognitive-reading
 title: Meta-Cognitive Reading
 layer: grammar
 tier: A
-maturity: emerging
+maturity: stable        # ruled run 23 under standing delegation; rationale in arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/meta-cognitive-reading.md
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md
@@ -99,6 +99,33 @@ arbiter_rulings:
       >=1 biblical + >=1 participatory transfer eval survived; current count
       is 0/0. The dispute dissolves operationally - when the evals exist, the
       bar decides. Dissent stays recorded below the ruling.
+  - date: 2026-06-10
+    run: 23
+    ruling: emerging -> stable
+    authority: standing board delegation (2026-06-10, recorded run 21); veto-windowed
+    rationale: >-
+      The 2026-06-09 ruling said the bar would decide when the evals
+      existed; they now exist. Participatory: Plato's Cave (run 15;
+      periagoge wording debt discharged run 16 against the board's local
+      Jowett text; original-language layer closed by board decision run 17
+      - translation-level is the standing bar). Biblical: Philip and the
+      Ethiopian eunuch (ACT.8, run 23 - beyond ledger orbit; defeater
+      pre-stated and survived; detective calibration held). Falsifier
+      attacked run 1 and rebuilt (pre-stated defeater + named
+      non-instance), exercised in both cases. The parts-i-vi closure
+      ("keep emerging pending user/council decision") meets its decision
+      mechanism here: the charter bar plus the board's standing delegation
+      is that user decision. Dissent preserved below.
+    scope_limits: >-
+      (a) ch028 hedges stand (cognitive claim "stated more quickly than it
+      demonstrates"; too-abstract risk); (b) the self-audit-timing
+      question stays open (modern-AI-concerns provocation, ch063); (c) the
+      composition-governing placement (grammar.md step 4) remains a
+      Phase 2 composition choice, recorded as such, not wiki-attested;
+      (d) unfalsifiability remains the named failure mode - stable raises
+      the falsifier's authority, not the stance's reach; (e) grc-original
+      eval layer reopens if a Greek text is added to the archive;
+      (f) stable -> promoted remains board-only.
 next_test: >-
   A non-biblical narrative that thematizes coming-to-know (initiation or
   recognition story), read with the reflexive stance and with the defeater

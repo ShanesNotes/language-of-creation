@@ -70,7 +70,7 @@ primitives:
     file: primitives/light-darkness-process-of-knowledge.md
     layer: alphabet
     tier: A
-    maturity: emerging
+    maturity: stable        # ruled run 21 (board "promote"); evals 1+1
     status: worked
     ledger: composed (run 4)
     controls: attacked (run 4)
@@ -87,7 +87,7 @@ primitives:
     file: primitives/lowering-meaning-raising-matter.md
     layer: vocabulary
     tier: A
-    maturity: emerging
+    maturity: stable        # ruled run 22 (delegation); evals 1+2; first v0 exemplar to stable
     status: worked
     ledger: audited (run 1)
     controls: attacked (run 1)
@@ -102,7 +102,7 @@ primitives:
     file: primitives/humanity-as-mediator.md
     layer: vocabulary
     tier: A
-    maturity: emerging
+    maturity: stable        # ruled run 23 (delegation); evals 1+1 (Samuel, Numa-graded)
     status: worked
     ledger: composed (run 5)
     controls: attacked (run 5)
@@ -154,7 +154,7 @@ primitives:
     file: primitives/microcosm-re-presentation.md
     layer: vocabulary
     tier: A
-    maturity: emerging
+    maturity: stable        # ruled run 21 (delegation); evals 1+1; shield case
     status: worked
     ledger: audited (run 1)
     controls: attacked (run 1)
@@ -188,7 +188,7 @@ primitives:
     file: primitives/meta-cognitive-reading.md
     layer: grammar
     tier: A
-    maturity: emerging
+    maturity: stable        # ruled run 23 (delegation); evals 1+1 (eunuch, cave)
     status: worked
     ledger: audited (run 1)
     controls: attacked (run 1)
@@ -198,7 +198,7 @@ primitives:
       if a met defeater is absorbed as confirmation, or if the artifact merely
       contains a knower. Rejects: detective procedural via professed self-audit.
     relations: [microcosm-re-presentation, symbol-as-fact-embodying-higher-truth, light-darkness-process-of-knowledge]
-    arbiter_rulings: 1   # remains emerging — eval bar unmet (0/0); see ledger
+    arbiter_rulings: 2   # run 2: remains emerging (bar 0/0); run 23: stable at the bar; see ledger
   authority-power-exchange:
     file: primitives/authority-power-exchange.md
     layer: grammar

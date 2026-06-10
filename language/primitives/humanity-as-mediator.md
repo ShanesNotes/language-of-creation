@@ -3,7 +3,7 @@ id: humanity-as-mediator
 title: Humanity as Mediator
 layer: vocabulary
 tier: A
-maturity: emerging
+maturity: stable        # ruled run 23 under standing delegation; rationale in arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/humanity-as-mediator.md
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md
@@ -165,6 +165,29 @@ next_test: >-
   example. Cross-corpus candidate (P4): a participatory narrative where an
   intermediary transmits without anything coming to know — the falsifier
   must reject it.
+arbiter_rulings:
+  - date: 2026-06-10
+    run: 23
+    ruling: emerging -> stable
+    authority: standing board delegation (2026-06-10, recorded run 21); veto-windowed
+    rationale: >-
+      Charter bar objectively met: ledger composed (run 5) with council
+      disagreements preserved; falsifier attacked at composition
+      (middleman/API-gateway calibrations) and exercised twice off-ledger
+      this run; >=1 biblical transfer survived (Samuel at Shiloh, 1SA.1-3 —
+      beyond ledger orbit, knowledge product attested in the text's own
+      verb on both sides); >=1 participatory transfer survived (Numa,
+      Livy I.18-21 — GRADED verdict per the Romulus precedent, the feigned
+      Egeria channel carried rather than smoothed). The ruling raises the
+      falsifier's authority, not the primitive's reach.
+    scope_limits: >-
+      (a) tracker_debt stands — the wiki tracker ends at parts-i-iii;
+      chs 26-30 and Parts IV-VI mediation material remain unledgered here;
+      (b) the hosting-evidence and Sarah's-side disagreements remain open
+      as recorded; (c) ch083 scientist-as-Adam stays analogical, not
+      exhaustive; (d) the graded character of the Numa survival is part of
+      the evidence — the falsifier discriminates channels, it does not
+      certify whole figures; (e) stable -> promoted remains board-only.
 adversarial_audit:
   - date: 2026-06-09
     run: 5

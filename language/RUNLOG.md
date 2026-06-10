@@ -18,6 +18,68 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-10 — Run 23 (P4 slice 8: symbol via Antigone; mediator pair; meta-cognitive biblical)
+
+**Slice declared.** Inherited from run 21/22's next-run line and the prior
+session's handoff: (a) `symbol-as-fact-embodying-higher-truth` participatory
+slot — Antigone from the local classics archive; (b) `humanity-as-mediator`
+pair (biblical + participatory, both open); (c) `meta-cognitive-reading`
+biblical slot (its participatory survived run 15; biblical still 0). Gate:
+each case exercised against the primitive's attacked falsifier; a case that
+only paraphrases its source attestation fails; non-instances named where the
+text supplies them. Four cases is above the ~3 norm — if budget tightens the
+run closes cleanly after (a)+(b), leaving (c) declared for run 24.
+
+**Closed.** All four cases exercised, all survived; the budget held. The
+session opened on two repairs: run 22's RUNLOG entry had been lost to the
+prior session's end (reconstructed from STATE + queue 25) and the sandbox
+mount was serving truncated stale reads of committed files (RUNLOG seen as
+664 bytes against 42,951 at HEAD) — git-diff-from-sandbox is now recorded in
+STATE as untrustworthy, and regenerate.py is barred from in-sandbox runs.
+The archive mount did NOT inherit; it was re-requested and re-granted
+(C:\Users\Shane\classics). The cases: Antigone gave the symbol primitive its
+demanded conventional-meaning rejection in the strongest available form —
+Creon's decree IS the flag/logo calibration, staged and defeated by the play
+itself ("thou usurp'st a power not thine"); the in-text non-instance is a
+decree. Samuel put the mediator's knowledge product on both sides of one
+narrative in the text's own verb (knew / not knowing; "nullified the
+sacrifice"). Numa returned the second graded verdict off-corpus (after
+Romulus): the feigned Egeria channel carried verbatim, Tullus-at-Elicius as
+non-instance — "the mediation is not in the furniture." The eunuch case
+discharged meta-cognitive's last open slot with the canon's own
+reading-about-reading scene; defeater pre-stated and survived; Simon Magus
+cut the boundary inside the chapter. Two bars filled → two rulings under the
+standing delegation: **humanity-as-mediator stable; meta-cognitive-reading
+stable** (the parts-i-vi hedge read as answered by the delegation —
+veto-windowed in queue 26). **Seven stable; coverage 19/34.** What resisted:
+nothing structural — but note the C8 streak (six consecutive cases where the
+non-instance came from inside the text) is now itself a pattern worth a P5
+composed note: the corpus-trained falsifiers keep finding their contrasts
+*staged by the artifacts*, which is either deep confirmation or a selection
+bias in case design — flagged for the next participatory slice to test with
+a text that supplies NO internal contrast. **Next run:** P4 slice 9 —
+symbol biblical (the Daniel-2-shaped case its next_test names),
+creation-as-language pair (both slots open, last Tier-A alphabet gap), and
+if budget allows knowledge-union participatory. BOARD GATE FIRST: commit
+run 23 (queue item 26), then regenerate derived on the host.
+
+## 2026-06-10 — Run 22 (RECONSTRUCTED ENTRY — written by run 23)
+
+**Declared + closed, but the session ended before this entry landed** (STATE
+and queue item 25 were written; RUNLOG was not — reconstructed here from
+those records; flagged for board awareness, not as new work). Carmel (1KI.18)
+read entirely beyond the ledger's orbit: all five lowering/raising arms
+passed on Kings' own wording; the knowledge-product arm satisfied by the
+prayer's explicit "that this people may know"; the non-instance staged by the
+scene itself — Baal's dead exchange (no mediator with a received word, no
+answer, no knowledge, only blood). `lowering-meaning-raising-matter` ruled
+stable under the standing delegation — the first of the three original v0
+exemplars, the primitive whose run-1 thermostat audit taught the instrument
+its falsifier discipline. Scope limit carried verbatim: "confirmed but not
+sovereign." Coverage 15/34; **five stable.** Board committed as 20bda60.
+**Next run:** P4 slice 8 — symbol participatory (Antigone), mediator pair,
+meta-cognitive biblical.
+
 ## 2026-06-10 — Run 21 (third + fourth promotions; delegation; the ordered case)
 
 **Declared + closed.** Board delegation recorded ("you have the keys"):
