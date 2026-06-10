@@ -137,3 +137,19 @@ Chapter 25 turns from communal mediation back to Adam's descendants. Adam's medi
 - Does Mosaic Law become a stable means of communal mediation, and how does Pageau handle hard legal cases?
 - Does distributed authority become a stable form of mediation, and how does Pageau handle corrupt or unqualified intermediaries?
 - Does Adamic mediation develop through genealogy as recovery after fracture, or does Chapter 25 remain a local Cain/Abel/Seth reading?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/humanity-as-mediator.md` (P1-evidence, run 5): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker last updated 2026-05-27; ends at parts-i-iii — ch026-ch030
+    temple/cherubim/geography/ladder material and all Parts IV-VI mediation
+    development (including ch083's scientist-as-Adam, which the
+    knowledge tracker carries) are unledgered HERE
+  - the tracker's own next_test ("Chapter 26, especially whether
+    authority/power, law/deed embodiment... recur") was overtaken by events
+    but never closed out
+- Machine-readable record: `language/derived/primitives.jsonl` (id: humanity-as-mediator);
+  relations in `language/derived/graph.json`.

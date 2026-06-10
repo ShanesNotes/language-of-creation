@@ -119,3 +119,18 @@ Chapter 83 reframes reconstruction as worldview-level category discipline: tradi
 - Should the next artifact be a protocol for reconstructing ancient terms rather than a glossary of reconstructed terms?
 - Which false-friend term should be tested first after the book: time, space, matter, light, water, or the whole heaven/earth/time/space frame?
 
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/language-of-creation-reconstruction.md` (P1-evidence, run 8): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker updated 2026-06-07 (through ch084) — current; the open
+    stabilization questions (fruitfulness criteria; derivation strictness
+    for later motifs; notation policy; "should the next artifact be a
+    protocol for reconstructing ancient terms rather than a glossary")
+    remain open and are partially answered by this instrument's own
+    existence — W1 should note that in the tracker
+- Machine-readable record: `language/derived/primitives.jsonl` (id: language-of-creation-reconstruction);
+  relations in `language/derived/graph.json`.
+

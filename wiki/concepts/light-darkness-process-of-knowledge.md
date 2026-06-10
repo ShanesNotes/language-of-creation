@@ -88,3 +88,17 @@ Chapter 28 applies the same knowledge process to cherubim: material beasts and r
 - Do evening/morning become stable temporal markers for material obscurity and heavenly light?
 - Does legal or moral darkness keep functioning as revelatory material, and how does Pageau preserve suffering as suffering?
 - Do cherubim, riddles, guardians, and thresholds become recurring forms of corporeal darkness supporting divine light?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/light-darkness-process-of-knowledge.md` (P1-evidence, run 4): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker last updated 2026-05-27; ends at ch028 — light/darkness usage in
+    chs 29-84 and the part zoom-outs is unledgered
+  - the Day/Night time question ("Do Day and Night become temporal names for
+    the light/darkness relation?") was never resolved
+  - neutral visual transcripts for pp.37, 39, 41, 73, 88-90 remain pending
+- Machine-readable record: `language/derived/primitives.jsonl` (id: light-darkness-process-of-knowledge);
+  relations in `language/derived/graph.json`.

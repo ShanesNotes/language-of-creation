@@ -4,6 +4,38 @@ One entry per run (charter §4 steps 2 and 6). Newest first.
 
 ---
 
+## 2026-06-09 — Run 10 (W1-tracker-update, slice 1: directives + cross-reference layer)
+
+**Slice declared:** open the board-authorized W1 pass. (a) Regenerate
+derived/ from the run-9 HEAD (94aec00) — all 19 records now worked,
+authority-power-exchange healed. (b) Land the two standing council
+directives from old queue item 7: ch080's bread/wine time/space microcosm
+addition into the microcosm tracker; ch075's "Chapters 71-72 and 75
+together" directive into sexuality-as-microcosm (ch071 space/time-axis and
+ch072 reproduction+recreation entries landed with it, open questions and
+the unresolved gender-asymmetry control carried verbatim). (c) Templated
+"Phase 2 Status" cross-reference blocks appended to all 19 ported trackers
+— mechanical work routed to a sonnet agent per charter v0.2.2, data drawn
+from derived/primitives.jsonl (the derived layer's first production use).
+
+**Closed.** Gate held: every tracker edit cites the synthesis line or
+ledger field it lands; syntheses untouched (verified by grep — zero
+matches in wiki/sources/). 19/19 blocks verified present. The sonnet agent
+caught and repaired a truncated working-tree view of
+microcosm-re-presentation.md mid-append (the session's stale-mount
+artifact again); the run's ch080 entry and the block both verified intact
+host-side afterward. The microcosm primitive's tracker_debt updated to
+mark the two landed directives (remaining debt: ch041/052/053/056/061
+mid-book attestations — the W1 slice-2+ worklist). Primitives/ was touched
+(that one debt edit), so run 11 opens by regenerating derived/ — the
+standing one-commit-lag pattern. **Next run:** W1 slice 2 — the mid-book
+attestation sweep for microcosm (chs 41/52/53/56/61), ~3 syntheses per
+run, sonnet-drafted from synthesis greps with lead-model verification; OR,
+if the board prefers momentum toward the lens itself, P2-controls can open
+in parallel since its first slice (Tier-C self-audit of all 19 ledgers)
+needs no tracker work. BOARD GATE FIRST: commit run 10 (command in queue
+item 16).
+
 ## 2026-06-09 — Run 9 (P1 completion ruling + agent-native derived layer)
 
 **Slice declared:** (a) arbiter ruling on the `authority-power-exchange`

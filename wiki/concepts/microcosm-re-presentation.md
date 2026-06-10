@@ -70,6 +70,7 @@ Chapter 83 gives microcosm a knowledge-model application: a symbol can function 
 
 - [[council-synthesis-parts-i-iii]]: Parts I-III zoom-out notes that microcosm has expanded from spatial re-presentation into genealogy, social bodies, temple, geography, and possibly temporal recurrence; this is a strong carry-forward watch, but Part IV must test whether temporal microcosm is real or an agent extrapolation.
 
+- [[council-synthesis-ch080]]: Chapter 80 pairs wine and bread as individual-scale microcosms of time and space: wine belongs to time through trampling, fermentation, and strange toxin; bread to space/dry land through work, ground, cooking, and fire; leaven adds time to bread ("meta-space"). The ch080 council called this "a strong chapter-level addition to the food/body microcosm field" and directed it here — landed by W1-tracker-update (run 10) from the standing directive in council-synthesis-ch080's concept-update list. Controls carried with it: sacramental restraint (no Eucharistic import in Phase 1) and pp.268-269 transcript debt.
 - [[council-synthesis-ch083]]: Chapter 83 treats symbols as miniature representations of the whole cosmos and maps the creation pattern onto scientific discovery, rational space, unknown waters, and model transformation.
 - [[council-synthesis-ch084]]: Chapter 84 explicitly names embedded microcosms as the spiritual worldview's main interpretive power: the same cosmic principles can be expressed on different scales of reality.
 
@@ -153,4 +154,14 @@ Chapter 83 gives microcosm a knowledge-model application: a symbol can function 
 - Does geography become a stable microcosmic medium, and how does Pageau keep it from ethnic or geopolitical overreach?
 - Which first post-book test should control embedded microcosm: one law, one ritual, one later narrative, or a return to Genesis 1-3?
 - What prevents a multi-scale reading from becoming arbitrary once Chapter 84 validates cross-scale symbolism?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/microcosm-re-presentation.md` (P1-evidence, run 1): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - the wiki tracker is stale - standing council directives never landed - ch080 directs "a strong chapter-level addition" to this tracker; ch075 says it "should eventually receive Chapters 71-72 and 75"; mid-book attestations unledgered (ch041 container/host, ch052 liturgical, ch053 Eden, ch056 hands, ch061 textile, ch071/075 sexuality)
+- Machine-readable record: `language/derived/primitives.jsonl` (id: microcosm-re-presentation);
+  relations in `language/derived/graph.json`.
 

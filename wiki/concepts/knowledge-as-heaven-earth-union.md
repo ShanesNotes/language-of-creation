@@ -137,3 +137,18 @@ Chapter 83 reactivates knowledge as heaven-earth union at the level of scientifi
 - Does the cherubim/tetramorph become a stable image of divine knowledge, or is Chapter 28 a local culmination?
 - Does Chapter 83 stabilize knowledge as a model-making process, or only use model-making as a final analogy for heaven-earth mediation?
 
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/knowledge-as-heaven-earth-union.md` (P1-evidence, run 5): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker updated 2026-06-07 (through ch083) — most current of this run's
+    trio; remaining gap: Parts IV-V chapters between ch028 and ch083 are
+    unledgered for this concept
+  - the inform/cover and express/support actions were flagged at ch005 as a
+    possible reusable interaction grammar "only if later chapters keep using
+    them" — recurrence never formally tallied
+- Machine-readable record: `language/derived/primitives.jsonl` (id: knowledge-as-heaven-earth-union);
+  relations in `language/derived/graph.json`.
+

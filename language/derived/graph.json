@@ -2,8 +2,33 @@
  "edges": [
   {
    "from": "authority-power-exchange",
+   "to": "four-scales-of-humanity",
+   "type": "related"
+  },
+  {
+   "from": "authority-power-exchange",
+   "to": "humanity-as-mediator",
+   "type": "related"
+  },
+  {
+   "from": "authority-power-exchange",
+   "to": "ladder-pillar-axis-of-space",
+   "type": "related"
+  },
+  {
+   "from": "authority-power-exchange",
    "to": "lowering-meaning-raising-matter",
-   "type": "attests"
+   "type": "related"
+  },
+  {
+   "from": "authority-power-exchange",
+   "to": "quality-quantity-trade-off",
+   "type": "related"
+  },
+  {
+   "from": "authority-power-exchange",
+   "to": "spatial-syntax-horizontal-geography",
+   "type": "related"
   },
   {
    "from": "creation-as-language",
@@ -536,7 +561,7 @@
    "id": "authority-power-exchange",
    "layer": "grammar",
    "maturity": "emerging",
-   "status": "stub",
+   "status": "worked",
    "tier": "B"
   },
   {

@@ -65,3 +65,16 @@ Chapter 30 also connects this axis to Chapter 29's [[spatial-syntax-horizontal-g
 - How should the study distinguish ordered anointing/tithing exchange from forced or deceptive earth-transfer?
 - Can the axis account integrate north/south geography and east/west temple orientation without becoming an arbitrary compass system?
 - Does the Bethel axis recur as a controlled biblical pattern, or is it one dense example?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/ladder-pillar-axis-of-space.md` (P1-evidence, run 7): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker created and last updated 2026-05-27; single-chapter evidence
+    base — whether the Bethel axis recurs as a controlled pattern (the
+    tracker's own stabilization question) is unledgered; GEN.35's return
+    to Bethel was flagged for later attention and never taken up
+- Machine-readable record: `language/derived/primitives.jsonl` (id: ladder-pillar-axis-of-space);
+  relations in `language/derived/graph.json`.

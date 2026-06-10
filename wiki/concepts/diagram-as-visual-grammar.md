@@ -168,3 +168,17 @@ Chapters 83-84 make diagram debt newly important because the final methodologica
 - Should pages 282, 283, and 284 become priority neutral transcript targets before final concept promotion?
 - Does Part VI require a separate diagram-evidence standard because diagrams now describe knowledge and interpretation, not only biblical examples?
 
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/diagram-as-visual-grammar.md` (P1-evidence, run 8): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker updated 2026-06-07 (through ch084) — current; but the
+    transcript backlog it documents is itself the debt: priority lists
+    named at part-ii and grown since were never executed; W1 should
+    convert the tracker's ~30 "should pX join the priority list"
+    questions into one ordered worklist
+- Machine-readable record: `language/derived/primitives.jsonl` (id: diagram-as-visual-grammar);
+  relations in `language/derived/graph.json`.
+

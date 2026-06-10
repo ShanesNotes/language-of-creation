@@ -7,6 +7,19 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+16. **[veto window] Run 10 — W1 slice 1: wiki trackers updated.** First
+   edits to wiki/ under your tracker-pass authorization: ch080's bread/wine
+   directive landed in the microcosm tracker; ch075's directive landed in
+   sexuality-as-microcosm (chs 71-72 entries + unresolved gender-asymmetry
+   control carried verbatim); templated "Phase 2 Status" blocks appended to
+   all 19 ported trackers (sonnet-drafted from primitives.jsonl; verified
+   19/19, syntheses untouched). Review surface = the wiki/concepts/ diffs.
+   **Commit before run 11:**
+
+       git add -A
+       git commit -m "Run 10: W1 slice 1 - ch080/ch075 directives landed; Phase-2 cross-ref blocks on 19 trackers"
+       git push
+
 15. **[veto window] Run 9 — P1 COMPLETE + agent-native derived layer
    (charter v0.2.4).** Two arbiter rulings, both board-reversible:
    (a) `authority-power-exchange` ruled a **Tier-B primitive**, not a

@@ -1,8 +1,8 @@
 ---
 type: concept
 created: 2026-05-26
-updated: 2026-05-26
-sources: [council-synthesis-ch019, council-synthesis-ch020]
+updated: 2026-06-09   # W1-tracker-update run 10: ch071/072/075 landed per ch075 standing directive
+sources: [council-synthesis-ch019, council-synthesis-ch020, council-synthesis-ch071, council-synthesis-ch072, council-synthesis-ch075]
 tags: [loc, pageau, sexuality, microcosm, adam, reproduction]
 maturity: emerging
 confidence: medium
@@ -24,6 +24,9 @@ Chapter 20 develops reproduction into multiplication. Adam's ability to reproduc
 
 - [[council-synthesis-ch019]]: Chapter 19 reads Genesis 1:27 and Genesis 2:18-24 through sexuality as a microcosmic union of heaven and earth, with the child as image-within-image and the father/seed and mother/food relation as a reproductive form of matter/meaning.
 - [[council-synthesis-ch020]]: Chapter 20 extends Adam's reproduction into multiplication, macro-Adam, and four scales of humanity.
+- [[council-synthesis-ch071]]: Chapter 71 "extends the Chapter 19 heaven/earth mapping by adding the space/time axis" (ch071 candidate-threads list). Open question carried from that council: whether space-time-gender is a subthread here or a distinct concept.
+- [[council-synthesis-ch072]]: Chapter 72 "clearly expands the thread from reproduction into reproduction plus recreation" (ch072 candidate-threads list), with the food-law/sexual-law analogy and a cross-scale taxonomy of failed materialized identity. Open question carried: whether the recreation pole and Eden-balance language belong here or await ch073's test.
+- [[council-synthesis-ch075]]: Chapter 75 concretizes the thread through law, taboo, paternity, and lineage; its council directed that this tracker "should eventually receive Chapters 71-72 and 75 together rather than treating Chapter 19 as the only developed evidence" — landed by W1-tracker-update (run 10). Controls carried with it: the gender asymmetry of chs 71-72 "remains... the council has not resolved the asymmetry" (ch075); coercion/consent/trauma must never be flattened (ch075 moral-risk paragraph); paternity/incest diagrams carry transcript-status caution.
 
 ## Evidence Ledger Notes
 

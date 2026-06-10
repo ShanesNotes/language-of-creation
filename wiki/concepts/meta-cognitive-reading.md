@@ -95,3 +95,13 @@ Chapter 83 gives the tracker its strongest late confirmation: biblical cosmology
 - Does Part VI require a reusable agent self-audit for how agents join facts to higher meaning, or would that import modern AI concerns too early?
 - Does Chapter 84 stabilize metacognitive reading as the book's hermeneutic posture, or only as one final method warning?
 
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/meta-cognitive-reading.md` (P1-evidence, run 1): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  none recorded
+- Machine-readable record: `language/derived/primitives.jsonl` (id: meta-cognitive-reading);
+  relations in `language/derived/graph.json`.
+

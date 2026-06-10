@@ -89,3 +89,17 @@ Chapter 29 develops horizontal space directly. Northern height and southern dept
 - Does the cosmic tree become the full principle of space or a narrower image?
 - Does the spiritual/animal/vegetable/mineral hierarchy recur as part of the vertical-space model?
 - Does temple east/west, north/south, and inner/outer space become a stable extension of vertical cosmology?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/spiritual-material-dimensions.md` (P1-evidence, run 6): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker last updated 2026-05-27; ends at ch029 — Part IV's direct space
+    treatment (the very thing chs 27/29 defer to) is unledgered here, as is
+    the Day/Night time question shared with light/darkness
+  - the spiritual/animal/vegetable/mineral recurrence question (ch025) was
+    never tallied
+- Machine-readable record: `language/derived/primitives.jsonl` (id: spiritual-material-dimensions);
+  relations in `language/derived/graph.json`.

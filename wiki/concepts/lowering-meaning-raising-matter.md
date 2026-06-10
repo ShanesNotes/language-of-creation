@@ -133,3 +133,13 @@ Chapter 30 gives a direct Bethel instance. Jacob anoints the pillar, lowering he
 - Does Jacob's Bethel anointing/tithing become the clearest narrative instance of the authority/power exchange, or only one example?
 
 - Does the cherubim/tetramorph application remain controlled by ark, Eden, and Ezekiel details, or become too abstract as a universal exchange?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/lowering-meaning-raising-matter.md` (P1-evidence, run 1): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  none recorded — council_directives_pending: tracker lists ch028 as direct evidence (p88) — was missing here until Run 1
+- Machine-readable record: `language/derived/primitives.jsonl` (id: lowering-meaning-raising-matter);
+  relations in `language/derived/graph.json`.

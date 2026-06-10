@@ -89,3 +89,17 @@ Chapter 26 applies the rule layer to temple construction. Material details are c
 - Does Pageau keep using wisdom/understanding language to define the abstract/concrete relation?
 - Does legal branching remain a disciplined generalization/specialization test, or does it become too broad when applied to the whole law?
 - Does the arcane language of the temple become a demonstrated grammar, or only an analogy for precision?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/linguistic-rules-of-symbolism.md` (P1-evidence, run 6): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker last updated 2026-05-27; ends at ch026 — whether the named
+    operations recur in Parts IV-VI (the tracker's own first stabilization
+    question) is unledgered
+  - the "how many facts are enough" threshold question was never answered by
+    a later council; carried as an open calibration parameter, not a number
+- Machine-readable record: `language/derived/primitives.jsonl` (id: linguistic-rules-of-symbolism);
+  relations in `language/derived/graph.json`.

@@ -80,3 +80,18 @@ Chapter 83 restates the symbol as a fact bearing higher meaning and adds a metac
 - What minimal evidence ledger distinguishes fact-bearing symbolism from uncontrolled association after Chapter 84?
 - How should future agents state symbolic readings without sliding back into literal-versus-figurative language?
 
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/symbol-as-fact-embodying-higher-truth.md` (P1-evidence, run 5): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker updated 2026-06-07 (through ch084) — current; remaining gap: the
+    sign/miracle/type boundary and the "minimal evidence ledger
+    distinguishing fact-bearing symbolism from uncontrolled association
+    after Chapter 84" are open tracker questions this primitive now
+    partially answers via its falsifier, but the tracker was never updated
+    to say so
+- Machine-readable record: `language/derived/primitives.jsonl` (id: symbol-as-fact-embodying-higher-truth);
+  relations in `language/derived/graph.json`.
+

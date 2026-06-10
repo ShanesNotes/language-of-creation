@@ -110,3 +110,20 @@ Chapter 29 applies heaven and earth horizontally. North/south geography, patriar
 - Does humanity/image become the stable site where heaven and earth are mediated, and how does that relate to Genesis 1 and Genesis 2?
 - Does male/female as heaven/earth remain limited to reproduction until Chapters 71 and 72, or does it become a broader symbolic category?
 - Does north/south become a stable horizontal expression of heaven/earth, and how does it relate to east/west, temple, Babel, and exile?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/heaven-earth-cosmological-categories.md` (P1-evidence, run 4): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker last updated 2026-05-27; ends at ch029/parts-i-iii — the
+    parts-i-iii directive (show that the grammar integrates horizontal space
+    and time "without becoming too elastic" from ch31 on) was never folded
+    back into the tracker
+  - ch019 defers fuller male/female symbolism to chapters 71-72, which are
+    unledgered for this concept
+  - time as a co-foundational category (raised from ch009 onward) never
+    received a tracker resolution
+- Machine-readable record: `language/derived/primitives.jsonl` (id: heaven-earth-cosmological-categories);
+  relations in `language/derived/graph.json`.

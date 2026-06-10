@@ -106,3 +106,18 @@ Chapter 26 gives the strongest material-language analogy so far. Temple plans or
 - Does Adamic naming become the stable human form of creation as language?
 - Does common discourse become the stable communal form of creation as language, and how does Babel qualify it?
 - Does temple construction become the concrete architectural form of creation as language, or only a Chapter 26 analogy?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/creation-as-language.md` (P1-evidence, run 4): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker last updated 2026-05-27 and ends at ch026; chapters 27-84 and the
+    part zoom-outs are unledgered for this concept
+  - "the cosmological equivalents of alphabet, vocabulary, and grammar are not
+    yet identified" — the cosmic-law slot named at ch006 was never closed
+  - "Babel-like common speech remains a necessary future resistance test"
+    (ch020 directive) — never executed
+- Machine-readable record: `language/derived/primitives.jsonl` (id: creation-as-language);
+  relations in `language/derived/graph.json`.

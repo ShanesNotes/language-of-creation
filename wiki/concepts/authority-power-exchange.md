@@ -98,3 +98,17 @@ Chapter 30 gives the exchange a personal and ritualized Bethel form. Esau/Jacob 
 - Does Jacob/Esau confirm authority/power as a brother-pair, and how should deception/reconciliation constrain that confirmation?
 
 - Does the helper/opposite analogy remain compatible with local helper/comparable wording?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/authority-power-exchange.md` (P1-evidence, run 9): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- Arbiter ruling run 9: ruled a Tier-B grammar primitive, not a Tier-D attestation — rationale in language/primitives/attestations.md
+- tracker_debt recorded at port:
+  - tracker last updated 2026-05-27; ends at ch030 — corrupt authority,
+    rebellious lower members, kingship/priesthood development, and all
+    Parts IV-VI recurrence (the tracker's own stabilization questions)
+    are unledgered
+- Machine-readable record: `language/derived/primitives.jsonl` (id: authority-power-exchange);
+  relations in `language/derived/graph.json`.

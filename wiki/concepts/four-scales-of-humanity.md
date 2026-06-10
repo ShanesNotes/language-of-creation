@@ -101,3 +101,17 @@ Chapter 29 gives a stronger intercommunal and geographical test. Noah's descenda
 - Does institutional authority/power become a stable communal-scale pattern, and how is it tested by failed authority?
 - Does Adamic genealogy become a stable narrative test for all four scales, or only a Chapter 25 bridge back to Genesis?
 - Does Noahic geography become a stable intercommunal-scale test, and how do Babel, empire, and exile complicate it?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/four-scales-of-humanity.md` (P1-evidence, run 8): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker last updated 2026-05-27; ends at ch029 — whether Pageau
+    distinguishes ordered macro-Adam from disordered empire/Babel (the
+    tracker's first stabilization question) and the ch030+ / Parts IV-VI
+    scale usage are unledgered
+  - DAN.3:1-18 and DAN.4:7-37 were listed as future controls and never run
+- Machine-readable record: `language/derived/primitives.jsonl` (id: four-scales-of-humanity);
+  relations in `language/derived/graph.json`.

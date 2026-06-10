@@ -77,3 +77,16 @@ Chapter 30 supplies the immediate test. Jacob's northward flight toward Laban is
 - Does Egypt remain both provision and oppression in later readings?
 - Does Shem/Israel as center become a stable mediator pattern without becoming ethnic essentialism?
 - Does time receive an analogous syntax alongside space?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/spatial-syntax-horizontal-geography.md` (P1-evidence, run 7): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker created and last updated 2026-05-27; ends at parts-i-iii — the
+    ch31+ formal space treatment it defers to is unledgered, as are Babel,
+    Assyria/Babylon, exile/return, and east/west integration (the
+    tracker's own next_test list)
+- Machine-readable record: `language/derived/primitives.jsonl` (id: spatial-syntax-horizontal-geography);
+  relations in `language/derived/graph.json`.

@@ -79,3 +79,18 @@ Chapter 23 strengthens the Name thread by calling the Name seed-like and axiom-l
 - Does divine Name as seed recur, and does law/deed become its articulation and embodiment?
 - Does Pageau explicitly connect Name, law, deed, wisdom, understanding, and knowledge, or is that only a council intuition?
 - How should the study hold the Existing One wording beside Pageau's seed/axiom and future-tense Name claims?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/wisdom-understanding-knowledge.md` (P1-evidence, run 6): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker last updated 2026-05-27; ends at ch023 — whether the triad
+    recurs in Parts IV-VI, and whether head/wisdom recurs "in later body,
+    authority, kingship, anointing, or Adam passages" (the tracker's own
+    questions), is unledgered
+  - the cosmic tree / spatial axis deferral was never closed out against
+    the later space chapters
+- Machine-readable record: `language/derived/primitives.jsonl` (id: wisdom-understanding-knowledge);
+  relations in `language/derived/graph.json`.

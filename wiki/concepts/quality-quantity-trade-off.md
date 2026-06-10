@@ -71,3 +71,16 @@ Chapter 25 adds a food/offering register through Pageau's spiritual, animal, veg
 - Do manna, seed, bread, or other food symbols become stable non-metal instances of the quality/corporeality relation?
 - Does authority/power become a stable institutional form of quality/quantity, or only a Chapter 24 analogy?
 - Does the spiritual/animal/vegetable/mineral hierarchy recur as a stable food/offering pattern, or only explain Chapter 25?
+
+## Phase 2 Status (W1-tracker-update, run 10, 2026-06-09)
+
+- Ported to `language/primitives/quality-quantity-trade-off.md` (P1-evidence, run 7): schema-0.2
+  evidence ledger, council disagreements carried verbatim, falsifier
+  exercised with recorded attack.
+- tracker_debt recorded at port:
+  - tracker last updated 2026-05-27; ends at ch025 — whether the
+    quality/quantity phrase ever recurs verbatim (the tracker's first
+    stabilization question) is unledgered for Parts IV-VI
+  - the iron/clay feet question was never taken up
+- Machine-readable record: `language/derived/primitives.jsonl` (id: quality-quantity-trade-off);
+  relations in `language/derived/graph.json`.

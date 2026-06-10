@@ -105,11 +105,12 @@ council_disagreements:
   - ch056 (uncited) — useful correspondence must stay distinguished from
     claimed causality
 tracker_debt:
-  - the wiki tracker is stale - standing council directives never landed -
-    ch080 directs "a strong chapter-level addition" to this tracker; ch075
-    says it "should eventually receive Chapters 71-72 and 75"; mid-book
-    attestations unledgered (ch041 container/host, ch052 liturgical, ch053
-    Eden, ch056 hands, ch061 textile, ch071/075 sexuality)
+  - "[LANDED W1 run 10] ch080's directed addition (bread/wine as time/space
+    microcosms) and ch075's chapters-71-72/75 directive (landed in
+    sexuality-as-microcosm) are now in the trackers, with controls carried"
+  - mid-book attestations remain unledgered (ch041 container/host, ch052
+    liturgical, ch053 Eden, ch056 hands, ch061 textile) — W1 slice 2+
+    worklist
 next_test: >-
   ch084's recorded test comes first - "test embedded microcosm against one law,
   one ritual, and one later narrative" (tracker adds - or a return to Genesis
