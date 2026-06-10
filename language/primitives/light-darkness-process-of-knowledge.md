@@ -3,7 +3,7 @@ id: light-darkness-process-of-knowledge
 title: Light / Darkness
 layer: alphabet
 tier: A
-maturity: emerging
+maturity: stable          # ruled run 21 (board-confirmed); see ledger arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/light-darkness-process-of-knowledge.md
   - ../../wiki/concepts/heaven-earth-cosmological-categories.md
@@ -145,6 +145,29 @@ next_test: >-
   can discipline a fresh unresolved dichotomy (the lion-bull case was its
   in-corpus success at ch028) without an imported association sneaking in as
   the "principle."
+arbiter_rulings:
+  - date: 2026-06-10
+    run: 21
+    dispute: none — promotion at the charter bar (§3 maturity-authority)
+    ruling: emerging -> stable
+    rationale: >-
+      Bar met. (1) Biblical: biblical-firmament-lights-light-darkness
+      (run 14) — a restraint survival; the falsifier correctly DECLINED
+      adjacent light-vocabulary material, locating the Day/Night time
+      question at the primitive's exact boundary. (2) Participatory:
+      participatory-oedipus-light-darkness (run 20, verified against
+      local archive lines) — the lens cut within the artifact, rejecting
+      the whodunit layer per its own detective calibration while passing
+      the sight-inversion layer, suffering control held. (3)
+      Disagreements recorded and unresolved (evidence strength; tracker
+      independence; Day/Night; privation; ch023 suffering). (4) Falsifier
+      attacked (run 4 detective-reveal) and exercised independently
+      twice. Board confirmed "promote" 2026-06-10, with standing
+      delegation of stable-rulings recorded this run. SCOPE LIMITS:
+      Day/Night time question open; evening/morning stays a watch, not a
+      schema; the ch023 suffering control travels with every future
+      application; stable raises the falsifier's authority, not the
+      pair's reach.
 adversarial_audit:
   - date: 2026-06-09
     run: 4

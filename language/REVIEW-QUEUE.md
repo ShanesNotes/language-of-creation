@@ -7,6 +7,24 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+24. **[veto window] Run 21 — two promotions; delegation active; the
+   disorder-streak broken by design.** Light-darkness ruled stable (your
+   "promote"). Then the Shield of Achilles (Iliad XVIII, local archive
+   lines): chosen to test whether the lens had quietly become a
+   disorder-detector — it had not; the wrought shield passed all five
+   microcosm arms as the first ORDERED participatory survival, with the
+   in-text non-instance found (Achilles' first armor: armor without a
+   cosmos on it). That met microcosm's bar, and under your standing
+   delegation ("you have the keys" — recorded in STATE and the ruling)
+   microcosm was ruled stable in the same run. **Four primitives now
+   stable: four-scales, heaven-earth, light-darkness, microcosm.** All
+   rulings veto-windowed; `stable → promoted` stays yours. Coverage: 14
+   of 34. **Commit before run 22:**
+
+       git add -A
+       git commit -m "Run 21: light-darkness + microcosm stable; shield case breaks disorder-streak; delegation recorded"
+       git push
+
 23. **[veto window + promotion available] Run 20 — heaven-earth STABLE;
    Oedipus cuts clean.** Second promotion ruled (board-confirmed): the
    founding polarity is stable, with scope limits in its ledger ruling

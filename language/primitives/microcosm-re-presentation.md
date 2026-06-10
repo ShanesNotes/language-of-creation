@@ -3,7 +3,7 @@ id: microcosm-re-presentation
 title: Microcosm Re-Presentation
 layer: vocabulary
 tier: A
-maturity: emerging
+maturity: stable          # ruled run 21 under board delegation; see ledger arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/microcosm-re-presentation.md
   - ../../wiki/concepts/creation-as-language.md
@@ -119,6 +119,29 @@ next_test: >-
   1-3). Then one non-biblical narrative with genuinely nested scales. The
   built-system case is deferred to derived_portability and P4/P5 evals per
   charter §5.
+arbiter_rulings:
+  - date: 2026-06-10
+    run: 21
+    dispute: none — promotion at the charter bar, FIRST RULING UNDER THE
+      BOARD'S STANDING DELEGATION (2026-06-10, "you have the keys" —
+      stable-rulings proceed at the bar without per-case confirmation,
+      each veto-windowed)
+    ruling: emerging -> stable
+    rationale: >-
+      Bar met. (1) Biblical: biblical-red-sea-microcosm (run 15) — all
+      five arms including the added held-alongside control; faithfulness
+      evidence (Pageau's own ch7 example). (2) Participatory:
+      participatory-shield-of-achilles-microcosm (run 21, verified
+      against local archive lines) — the first ORDERED participatory
+      survival, designed to test whether the lens had become a mere
+      disorder-detector; it had not. (3) Disagreements recorded and
+      carried (ch7 microcosm-as-constraint vs recurrence vs scaling-law;
+      typology parked). (4) Falsifier attacked (run 1 corporate-reorg
+      audit) and exercised independently twice. SCOPE LIMITS: temporal
+      microcosm remains the parts-i-iii open test; the W1-landed
+      mid-book attestations (container, Eden, hands, textile, bread/wine)
+      remain tracker evidence, not in-ledger claims; stable raises the
+      falsifier's authority, not the operation's reach.
 adversarial_audit:
   - date: 2026-06-09
     run: 1

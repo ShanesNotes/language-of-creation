@@ -18,6 +18,30 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-10 — Run 21 (third + fourth promotions; delegation; the ordered case)
+
+**Declared + closed.** Board delegation recorded ("you have the keys"):
+emerging→stable rulings now issue at the bar without per-case
+confirmation, each veto-windowed; stable→promoted remains board-only
+(§2.6 — the delegation is read as not amending board-reserved powers).
+Light-darkness ruled stable (board's explicit "promote"). The Shield of
+Achilles composed as a designed control on the instrument itself: four
+consecutive participatory survivals had been disorder-readings, so the
+question was whether the lens recognizes ORDER off-corpus or has drifted
+into a disorder-detector. It recognizes order: the wrought shield passed
+all five microcosm arms (the Bear that "never dips into the stream of
+Oceanus" carrying the real sky's fact onto the wrought one is asymmetric
+nesting in Homer's own words), with the held-alongside arm sharpened by
+the death-bound bearer, and the in-text non-instance named (the first
+armor). Microcosm's bar met → ruled stable under the delegation, in-run.
+**Four stable: four-scales, heaven-earth, light-darkness, microcosm.**
+P5 composed note updated: participation legible at its fractures AND in
+its deliberate makings (shield, temple — the wrought microcosm as its
+clearest ordered form). Coverage 14/34. **Next run:** P4 slice 8 —
+symbol participatory (archive candidate needed), mediator pair,
+lowering/raising biblical (its last open slot). BOARD GATE FIRST: commit
+run 21 (queue item 24).
+
 ## 2026-06-10 — Run 20 (second promotion: heaven-earth stable; Oedipus discrimination)
 
 **Declared + closed.** Heaven-earth ruled stable at the bar
