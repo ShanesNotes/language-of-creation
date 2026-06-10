@@ -4,7 +4,8 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 6
+generated_by: arbiter, run 7
+charter_version_note: 0.2.3 (W1-tracker-update authorized, runs after P1)
 generated_date: 2026-06-09
 charter_version: 0.2.2
 regeneration_rule: any run that touches primitives/ must refresh this index
@@ -202,11 +203,57 @@ primitives:
   four-scales-of-humanity:
     {file: primitives/four-scales-of-humanity.md, layer: grammar, tier: B, maturity: emerging, status: stub}
   ladder-pillar-axis-of-space:
-    {file: primitives/ladder-pillar-axis-of-space.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+    file: primitives/ladder-pillar-axis-of-space.md
+    layer: grammar
+    tier: B
+    maturity: emerging
+    status: worked
+    ledger: composed (run 7)
+    controls: attacked (run 7)
+    falsifier_core: >-
+      ALL necessary: axis at a junction WITHIN a horizontal journey (a
+      freestanding vertical object fails); two-way exchange staged
+      (consecration down, vow/offering up — no exchange = landmark);
+      vertical traffic attested in the scene; no cognate substitution
+      (tree/mountain/gate) or cosmic-tree ontology; moral residue stands.
+      Rejects: obelisk/skyscraper axis mundi; Bethel as complete temple
+      theology; deception read as resolved.
+    relations: [spatial-syntax-horizontal-geography, authority-power-exchange, lowering-meaning-raising-matter, heaven-earth-cosmological-categories, microcosm-re-presentation]
   quality-quantity-trade-off:
-    {file: primitives/quality-quantity-trade-off.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+    file: primitives/quality-quantity-trade-off.md
+    layer: grammar
+    tier: B
+    maturity: emerging
+    status: worked
+    ledger: composed (run 7)
+    controls: attacked (run 7)
+    p3_note: possible merge into spiritual-material-dimensions if recurrence stays thin (tracker's own question, carried)
+    falsifier_core: >-
+      ALL necessary: both gradients in local language with the quality-side
+      of the meaning/brightness kind (price/prestige fails); genuine
+      trade-off (each end pays — monotone ranking fails); rooted in the
+      vertical polarity; never sufficient explanation where the text
+      supplies/withholds its own reason (GEN.4:7 block); register hedges
+      carried. Rejects: diamond/water economics; hierarchy-explains-Cain;
+      luxury-brand pyramid.
+    relations: [spiritual-material-dimensions, wisdom-understanding-knowledge, authority-power-exchange, lowering-meaning-raising-matter, light-darkness-process-of-knowledge]
   spatial-syntax-horizontal-geography:
-    {file: primitives/spatial-syntax-horizontal-geography.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+    file: primitives/spatial-syntax-horizontal-geography.md
+    layer: grammar
+    tier: B
+    maturity: emerging
+    status: worked
+    ledger: composed (run 7)
+    controls: attacked (run 7)
+    falsifier_core: >-
+      ALL necessary: pole-function evidenced in the narrative's own
+      acquisition/identity language (direction alone fails); double valence
+      at both poles (Egypt = provision AND bondage); center as mediating
+      function, not essence; story-world scope only (modern ethnic/
+      political/economic application fails outright); named non-instance
+      (Babel = standing pressure case). Rejects: global-north/south
+      socioeconomics; any-journey-south as descent; single-valence Egypt.
+    relations: [heaven-earth-cosmological-categories, spiritual-material-dimensions, ladder-pillar-axis-of-space, microcosm-re-presentation, four-scales-of-humanity, authority-power-exchange]
   spiritual-material-dimensions:
     file: primitives/spiritual-material-dimensions.md
     layer: grammar

@@ -7,6 +7,19 @@ precedence: canonical-directive
 created: 2026-06-09
 ratified_by_user: true
 amendments:
+  - version: 0.2.3
+    date: 2026-06-09
+    by: arbiter (recording board decision on queue item 7 + scheduling ruling)
+    summary: >-
+      Tracker-update pass in wiki/ AUTHORIZED by board (closes queue item 7;
+      retires the wiki-frozen rule for concept trackers). Scope: concept
+      trackers only — council syntheses remain frozen Phase 1 record.
+      Arbiter scheduling ruling: runs as pass W1-tracker-update AFTER
+      P1-evidence completes (not interleaved), because P1 ledgers cite
+      trackers as they stood and tracker_debt fields already carry the gap
+      list W1 works from. Board approved all open queue items 2026-06-09
+      (items 3, 6, 7, 8, 9, 10, 11 closed; v0.2.0 veto window closed
+      accepted).
   - version: 0.2.2
     date: 2026-06-09
     by: arbiter (board directive - maximize token efficiency)
@@ -190,6 +203,12 @@ pass_cycle:
       ledger composed from wiki/ sources; v0 exemplar ledgers are adversarially
       audited claim-by-claim against their cited syntheses
     gate: every ledger field cites checkable wiki/ sources; v0 audit recorded
+  - id: W1-tracker-update         # board-authorized 2026-06-09 (v0.2.3); runs after P1-evidence completes
+    sweep: wiki/ concept trackers updated against the tracker_debt fields
+      accumulated in language/ ledgers (standing council directives that
+      never landed; unledgered chapters); council syntheses stay frozen
+    gate: every tracker edit cites the synthesis or ledger line it lands;
+      no tracker edit alters a council synthesis
   - id: P2-controls
     sweep: every primitive gets an over-application boundary and falsifier;
       each falsifier exercised once (attack recorded)

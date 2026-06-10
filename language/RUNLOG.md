@@ -4,6 +4,48 @@ One entry per run (charter §4 steps 2 and 6). Newest first.
 
 ---
 
+## 2026-06-09 — Run 7 (board decisions folded + P1-evidence slice 2d: spatial trio)
+
+**Slice declared:** (a) fold the board's 2026-06-09 decisions — all open
+queue items approved and closed (3, 6, 7, 8, 9, 10, 11); item 7 decided as
+**tracker-update pass in wiki/ authorized**, recorded as charter v0.2.3 with
+the arbiter's scheduling ruling (W1-tracker-update after P1-evidence
+completes; syntheses stay frozen; veto-window item 12); v0.2.0–0.2.2
+amendments accepted; Fall-register posture in the knowledge falsifier
+confirmed. (b) port `spatial-syntax-horizontal-geography`,
+`ladder-pillar-axis-of-space`, `quality-quantity-trade-off` — same protocol
+as Runs 4–6. Commit-gate check: run 6 committed as 46dd920 — satisfied.
+Queue: 1 open after closures (cap released).
+
+**Closed.** Board decisions folded first: seven queue items closed with
+decisions inline; charter v0.2.3 records the W1-tracker-update
+authorization with the arbiter's scheduling ruling (after P1 completes —
+P1 cites trackers as they stood; tracker_debt fields are W1's worklist;
+syntheses stay frozen) and a W1 entry added to the §4 pass_cycle between
+P1 and P2; v0.2.0–0.2.2 veto windows closed accepted; the Fall-register
+posture stands confirmed. Then slice 2d: all three spatial-grammar
+primitives ported. The two ch029/ch030 trackers carried pre-drafted
+evidence-ledger notes (created late in Phase 1 under the hardened schema),
+making these the cleanest ports yet — worth noting for W1: trackers
+written to the late-phase standard need far less re-derivation. Attacks
+recorded: global-South socioeconomic + any-journey passes vs spatial
+syntax (fix: story-world scope as hard condition + function-over-direction
++ double valence); generic axis-mundi/obelisk pass vs ladder-pillar (fix:
+junction-within-journey + staged two-way exchange); diamond/water
+economics + hierarchy-explains-Cain vs quality-quantity (fix: quality-side
+must be meaning/brightness kind + GEN.4:7 explanatory-humility block).
+Verification clean (12/12, 15/15, 0). Twelve of nineteen primitives now
+worked; 7 stubs remain (four-scales, authority-power-exchange [pends P3
+id-collision ruling], language-of-creation-reconstruction,
+diagram-as-visual-grammar — note: meta-cognitive-reading,
+lowering-meaning-raising-matter, microcosm-re-presentation were the
+original three exemplars, leaving 4 actual stubs). **Next run:** P1 slice
+2e — four-scales-of-humanity + the two Tier C method primitives
+(language-of-creation-reconstruction, diagram-as-visual-grammar), which
+would complete P1's port phase except authority-power-exchange, to be
+resolved by the P3 id-collision ruling rather than ported blind. BOARD
+GATE FIRST: commit run 7 (command in queue item 13).
+
 ## 2026-06-09 — Run 6 (P1-evidence, slice 2c: linguistic-ops trio)
 
 **Slice declared:** port `linguistic-rules-of-symbolism`,

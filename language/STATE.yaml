@@ -1,6 +1,6 @@
 # Machine-readable Phase 2 state. Updated by every run (charter §4 step 5).
-charter_version: 0.2.2
-charter_ratified: true                # v0.1.0 Shane 2026-06-09; v0.2.0–0.2.2 amendments in veto window (queue #8)
+charter_version: 0.2.3
+charter_ratified: true                # v0.1.0 Shane 2026-06-09; v0.2.0-0.2.2 ACCEPTED by board 2026-06-09 (queue #8 closed); v0.2.3 in veto window (queue #12)
 governance:
   board: shane                        # veto over everything; promoted; §1/§2-upper amendments
   arbiter: claude                     # rulings, optimize-and-implement, emerging->stable at bar
@@ -8,11 +8,13 @@ governance:
 cycle: 1
 current_pass: P1-evidence
 current_pass_status: in_progress
-runs_completed: 6                     # run 6: linguistic-ops trio ported (P1 slice 2c)
-last_run: 2026-06-09 run 6 (P1 slice 2c: linguistic-rules, wisdom-understanding-knowledge, spiritual-material-dimensions composed + attacked; citations verified clean)
-review_queue_open: 7                  # AT CAP — composition PAUSES until board clears items (charter §3 queue-cap)
-commit_gate: OPEN                     # run 6 work uncommitted — board commits before run 7 (commit command in queue item 11)
-# gate note: run 5 committed as e8ac8aa
+runs_completed: 7                     # run 7: board decisions folded + spatial trio ported (P1 slice 2d)
+last_run: 2026-06-09 run 7 (queue cleared per board; charter v0.2.3 W1 authorized; spatial-syntax, ladder-pillar, quality-quantity composed + attacked; citations clean)
+review_queue_open: 2                  # item 12 (v0.2.3 veto window) + item 13 (run 7 veto window)
+commit_gate: OPEN                     # run 7 work uncommitted — board commits before run 8 (command in queue item 13)
+# gate note: run 6 committed as 46dd920
+authorized_passes:
+  W1-tracker-update: after P1-evidence completes (board 2026-06-09; charter v0.2.3)
 
 # Per-primitive matrix.
 # ledger: none | stub | drafted-v0 | audited | composed
@@ -30,9 +32,9 @@ primitives:
   symbol-as-fact-embodying-higher-truth: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   light-darkness-process-of-knowledge: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   spiritual-material-dimensions:     {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
-  ladder-pillar-axis-of-space:       {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
-  quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
+  spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  ladder-pillar-axis-of-space:       {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # P3 merge candidate -> spiritual-material-dimensions
   four-scales-of-humanity:           {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
   wisdom-understanding-knowledge:    {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   authority-power-exchange:          {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}
@@ -45,7 +47,5 @@ eval_cases:
   system-build-runtime-lowering-raising: {status: drafted-v0}
 
 blockers:
-  - run 6 commit pending (board: commit command in queue item 11); no run 7
+  - run 7 commit pending (board: commit command in queue item 13); no run 8
     until committed
-  - queue AT CAP (7 open) — per charter §3 queue-cap, the next run may only
-    produce review-support material until the board closes items
