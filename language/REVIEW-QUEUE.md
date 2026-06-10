@@ -7,6 +7,26 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+22. **[veto window + promotion available] Run 19 — the stone, read.** Your
+   directive executed: the corpus's highest-value deferred control
+   (DAN.2's stone) read with Pageau's own attested vocabulary (ch035
+   foundation/stumbling stone, ch032 Cosmic Mountain) plus the
+   name-direction criterion. Verdict: the stone is the **received
+   foundation** entering from outside the statue's anatomy — "cut without
+   hands" vs Babel's "let us make"; stumbling stone to the old edifice,
+   foundation of the mountain that FILLS the earth (GEN.1:28's verb,
+   the anti-Babel). Daniel's interpretation deepened, never displaced;
+   residue honestly carried (wind, iron/clay, Sinai/Zion). Provenance
+   clean: typed as the instrument's composed reading, since Pageau never
+   applied the vocabulary back to Daniel 2 himself. Also: the
+   nested-naming control (GEN.1:8/1:10) HELD — **heaven-earth has met its
+   eval bar (second primitive); say "promote" when ready.** Coverage:
+   12 of 34 slots. **Commit before run 20:**
+
+       git add -A
+       git commit -m "Run 19: Daniel stone read per board directive; nested-naming control held; heaven-earth at eval bar"
+       git push
+
 21. **[veto window] Run 18 — FIRST PROMOTION RULED.**
    `four-scales-of-humanity` is `stable` (emerging→stable at the charter
    bar, board confirmed "promote" 2026-06-10). Full rationale and scope

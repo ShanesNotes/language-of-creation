@@ -9,6 +9,17 @@ confidence: medium
 
 # Daniel Stone Mountain
 
+> **Phase 2 cross-reference (run 19, 2026-06-10, board-directed):** the
+> deferred control was read by the composed instrument in
+> `language/evals/cases/biblical-daniel-stone-received-foundation.md`,
+> using corpus-attested vocabulary only (ch035 foundation/stumbling
+> stone; ch032 Cosmic Mountain; the Babel/Sinai name-direction
+> criterion). Verdict: the stone reads as received foundation entering
+> from outside the statue's anatomy; Daniel's interpretation deepened,
+> not displaced. Residue still open: wind, iron/clay/seed-of-men,
+> mountain↔Sinai/Zion. Pageau's own application to Daniel 2 remains
+> unattested in the ledgered corpus.
+
 ## Question
 
 How will Pageau handle the stone, mountain, wind, feet of iron and clay, and explicit kingdom interpretation that follow Nebuchadnezzar's statue description in Daniel 2?

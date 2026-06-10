@@ -18,6 +18,37 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-10 — Run 19 (board directive: the Daniel stone, read; nested-naming control)
+
+**Declared + closed.** Board directive folded: Pageau's symbolic
+vocabulary governs the stone problem; longer runs authorized. Research
+first: the corpus DID develop stone/mountain vocabulary after the
+question was parked — ch035 (foundation stone as ordering principle;
+stumbling stone as unintegrated remainder) and ch032 (Cosmic Mountain as
+spatial axis; space re-established from a stable center). Pageau never
+applied it back to Daniel 2, so the case is typed as the instrument's
+composed reading (C6 provenance clean). **The verdict: the stone problem
+dissolves operationally.** Ch021 worried the stone defeats scale-anatomy
+because it arrives as disruptive divine intervention; the rebuilt grammar
+has the category the worry lacked — the received foundation. "Cut without
+hands" is the text's own negation of self-making (the anti-"let us make a
+name"); stumbling stone to the statue-edifice, foundation stone of the
+mountain that FILLS the earth (GEN.1:28's verb — the anti-Babel hoard).
+Daniel's explicit interpretation is the reading's skeleton, deepened not
+displaced. Residue carried honestly: wind, iron/clay/seed-of-men,
+mountain↔Sinai/Zion. Question file cross-referenced (W1 authority).
+Second case: nested-naming (GEN.1:8/1:10) — the corpus's oldest
+complication; the encompassing-scope arm returned different verdicts on
+the same words two verses apart (polarity at 1:1, named participant at
+1:8/1:10), which is the control holding, not breaking. **Heaven-earth's
+eval bar is MET (second primitive) — promotion review available.** The
+name-direction criterion is now 3-for-3 across biblical and participatory
+material; flagged for P5/cycle-2 codification into the grammar layer.
+Coverage 12/34. **Next run:** P4 slice 6 — Oedipus (light-darkness
+participatory; archive has oedipus-rex), symbol/microcosm participatory,
+mediator cases. BOARD GATE FIRST: commit run 19 (queue item 22); say
+"promote" on heaven-earth when ready.
+
 ## 2026-06-10 — Run 18 (first promotion: four-scales emerging → stable)
 
 **Declared + closed.** Board answered "promote." Ruling issued under §3
