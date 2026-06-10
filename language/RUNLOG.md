@@ -4,6 +4,55 @@ One entry per run (charter §4 steps 2 and 6). Newest first.
 
 ---
 
+## 2026-06-09 — Run 9 (P1 completion ruling + agent-native derived layer)
+
+**Slice declared:** (a) arbiter ruling on the `authority-power-exchange`
+id-collision (Tier-B grammar stub vs Tier-D attestation; flagged since
+Run 2), with the wiki tracker, attestations file, and PHASE-2-PLAN tier
+table read before ruling — completes P1-evidence. (b) Board directive
+folded (2026-06-09, verbal): "optimize for agent native use... wholesale
+defaulting to jsonl or json... architecting for entirely agent use, no
+human readership required." Arbiter implementation ruling
+(optimize-and-implement): canonical layer STAYS markdown+YAML (LLM
+agents parse it better than escaped-JSON prose; lower token cost; lower
+edit-corruption risk; diff-auditable provenance); a DERIVED consumption
+layer (primitives.jsonl, graph.json, scripture-index.json) is generated
+by a committed deterministic script — no model conversion, eliminating
+hallucination-drift risk; charter provenance rule (b) is the authority.
+Charter bump v0.2.4. Commit-gate check: run 8 committed as 939558f —
+satisfied. Ops note: sandbox mount serves stale working-tree reads for
+run-8 files; HEAD blobs verified intact — the regeneration script reads
+from `git show HEAD:` for exactly this reason.
+
+**Closed. P1-evidence is COMPLETE: 19/19 primitives ledgered, attacked,
+verified.** (a) The id-collision ruling went the opposite way from the
+Run-2 index note's guess: PHASE-2-PLAN's tier table was actually checked
+and lists authority-power-exchange under Tier B; combined with
+six-register recurrence and its own failure semantics (murder, deception,
+corruption — none carried by lowering/raising's falsifier), it fails the
+attestation definition's specific-register test. Ruled Tier-B, ported
+in-session from its tracker (which carried pre-drafted ledger notes),
+attestations.md row removed with the ruling note, exemplar frontmatter
+updated. Attack: management-consulting + mafia-hierarchy passes (fix:
+asymmetry of kind — legitimacy is not concentrated force; qualification
+dimension; failure taxonomy). (b) Board's agent-native directive
+implemented per the arbiter's format ruling (charter v0.2.4): canonical
+markdown+YAML + script-generated derived/ layer. regenerate.py committed;
+generated from HEAD 939558f in-session (the sandbox mount's stale
+working-tree view forced HEAD-blob reads — the script has a --source head
+mode for exactly this). Derived output verified: 19 records, structured
+chapter_sources + scripture_refs regex-recovered even where strict YAML
+fails on prose hedges (17/19 ledgers carry ": " inside quoted disagreement
+strings — known limitation, raw ledger text always included), graph 106
+edges, scripture index 102 refs. **Run 10 opens by regenerating derived/
+from the new HEAD.** What this unlocks: P1 done → board-authorized
+W1-tracker-update is next (the tracker_debt fields across all 19 ledgers
+are its worklist; route mechanical edits to sonnet per v0.2.2), then
+P2-controls — whose natural opening slice is running the two Tier-C
+falsifiers (reconstruction four-anchor check; diagram three-status check)
+against all 19 worked primitives as a self-audit. BOARD GATE FIRST: commit
+run 9 (command in queue item 15).
+
 ## 2026-06-09 — Run 8 (P1-evidence, slice 2e: four-scales + Tier C method pair)
 
 **Slice declared:** port `four-scales-of-humanity`,

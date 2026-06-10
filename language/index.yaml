@@ -4,7 +4,8 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 8
+generated_by: arbiter, run 9
+derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py)
 charter_version_note: 0.2.3 (W1-tracker-update authorized, runs after P1)
 generated_date: 2026-06-09
 charter_version: 0.2.2
@@ -199,7 +200,25 @@ primitives:
     relations: [microcosm-re-presentation, symbol-as-fact-embodying-higher-truth, light-darkness-process-of-knowledge]
     arbiter_rulings: 1   # remains emerging — eval bar unmet (0/0); see ledger
   authority-power-exchange:
-    {file: primitives/authority-power-exchange.md, layer: grammar, tier: B, maturity: emerging, status: stub}
+    file: primitives/authority-power-exchange.md
+    layer: grammar
+    tier: B
+    maturity: emerging
+    status: worked
+    ledger: composed (run 9)
+    controls: attacked (run 9)
+    ruling: run 9 — Tier-B primitive, not Tier-D attestation (rationale in attestations.md)
+    falsifier_core: >-
+      ALL necessary: asymmetry of kind (authority = qualitative legitimacy,
+      not concentrated force — force delegating force fails); both arms by
+      formal act (appoint/anoint down, organized support up); qualification/
+      legitimacy dimension present (EXO.18 judge criteria = calibration);
+      failure taxonomy applicable (refusal/murder, deception, corruption
+      classified as BROKEN, never smoothed); liturgical-before-state honesty
+      on tithing/anointing. Rejects: org chart; mafia hierarchy; Jacob's
+      deception as ordered exchange; altar-as-taxation past sacrifice
+      controls.
+    relations: [lowering-meaning-raising-matter, four-scales-of-humanity, humanity-as-mediator, quality-quantity-trade-off, ladder-pillar-axis-of-space, spatial-syntax-horizontal-geography]
   four-scales-of-humanity:
     file: primitives/four-scales-of-humanity.md
     layer: grammar
@@ -340,9 +359,11 @@ primitives:
     relations: [creation-as-language, heaven-earth-cosmological-categories, linguistic-rules-of-symbolism, meta-cognitive-reading, diagram-as-visual-grammar]
 
 attestations_tier_d:   # instances, not vocabulary — primitives/attestations.md
-  [law-as-materialized-identity, authority-power-exchange, feeding-the-spiritual,
+  # authority-power-exchange removed by run-9 ruling (now a Tier-B primitive)
+  [law-as-materialized-identity, feeding-the-spiritual,
    naming-animals-hosting-angels, genealogy-as-embedded-microcosm,
-   temple-as-body-hosting-breath, sexuality-as-microcosm, dentrocentric-perspective]
+   temple-as-body-hosting-breath, sexuality-as-microcosm, dentrocentric-perspective,
+   cherubim-as-knowledge-throne]
 
 evals:
   biblical-red-sea-microcosm: {file: evals/cases/biblical-red-sea-microcosm.md, kind: biblical, status: drafted-v0}
@@ -354,10 +375,14 @@ consumers:
   mcp: {file: applications/mcp.md, status: deferred}
 
 known_inconsistencies:   # arbiter-flagged; fix in P3-composition
-  - id-collision - `authority-power-exchange` exists as BOTH a Tier-B grammar
-    stub and a Tier-D attestation of lowering-meaning-raising-matter; P3 must
-    rule which it is (likely - attestation, per PHASE-2-PLAN tier table) and
-    rename or merge
+  - "[RESOLVED run 9] id-collision - authority-power-exchange ruled a Tier-B
+    primitive (PHASE-2-PLAN tier table + six-register recurrence; the old
+    note's 'likely attestation per PHASE-2-PLAN' claim was checked against
+    the plan and found wrong — the plan lists it under Tier B); attestation
+    row removed, rationale in attestations.md"
   - alias drift - exemplar frontmatter `related:` uses short ids
     (ladder-pillar-axis, symbol-as-fact, light-darkness, spatial-syntax);
     canonical ids are the file ids used in this index; P3 normalizes
+  - attestations_tier_d list: authority-power-exchange removed (run 9);
+    cherubim-as-knowledge-throne added (it was in attestations.md but missing
+    here) — P3 verifies the list against attestations.md as part of its sweep

@@ -1,18 +1,23 @@
 # Machine-readable Phase 2 state. Updated by every run (charter §4 step 5).
-charter_version: 0.2.3
-charter_ratified: true                # v0.1.0 Shane 2026-06-09; v0.2.0-0.2.2 ACCEPTED by board 2026-06-09 (queue #8 closed); v0.2.3 in veto window (queue #12)
+charter_version: 0.2.4
+charter_ratified: true                # v0.1.0 Shane 2026-06-09; v0.2.0-0.2.2 ACCEPTED; v0.2.3-0.2.4 in veto window (queue #12, #15)
 governance:
   board: shane                        # veto over everything; promoted; §1/§2-upper amendments
   arbiter: claude                     # rulings, optimize-and-implement, emerging->stable at bar
   since: 2026-06-09
 cycle: 1
 current_pass: P1-evidence
-current_pass_status: in_progress
-runs_completed: 8                     # run 8: four-scales + Tier C method pair ported (P1 slice 2e)
-last_run: 2026-06-09 run 8 (four-scales, loc-reconstruction, diagram-as-visual-grammar composed + attacked; P1 port phase complete except authority-power-exchange id-collision ruling)
-review_queue_open: 3                  # items 12, 13, 14 (veto windows)
-commit_gate: OPEN                     # run 8 work uncommitted — board commits before run 9 (command in queue item 14)
-# gate note: run 7 committed as 4457176
+current_pass_status: COMPLETE         # all 19 primitives ledgered + attacked; id-collision ruled (run 9)
+next_pass: W1-tracker-update          # board-authorized; then P2-controls
+runs_completed: 9                     # run 9: id-collision ruling + derived agent layer (charter v0.2.4)
+last_run: 2026-06-09 run 9 (authority-power-exchange ruled Tier-B + ported — P1 COMPLETE; derived/ layer + regenerate.py; charter v0.2.4)
+review_queue_open: 4                  # items 12, 13, 14, 15 (veto windows)
+commit_gate: OPEN                     # run 9 work uncommitted — board commits before run 10 (command in queue item 15)
+# gate note: run 8 committed as 939558f
+derived_layer:
+  path: language/derived/
+  regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
+  note: current derived files generated from HEAD 939558f (pre-run-9); run 10 opens by regenerating
 authorized_passes:
   W1-tracker-update: after P1-evidence completes (board 2026-06-09; charter v0.2.3)
 
@@ -37,7 +42,7 @@ primitives:
   quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # P3 merge candidate -> spiritual-material-dimensions
   four-scales-of-humanity:           {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   wisdom-understanding-knowledge:    {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  authority-power-exchange:          {tier: B, maturity: emerging, ledger: stub, controls: none, evals: {biblical: 0, participatory: 0}}  # LAST P1 ITEM — held for the id-collision ruling (also a Tier-D attestation); rule + resolve in run 9
+  authority-power-exchange:          {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # ruled Tier-B primitive (run 9); removed from Tier-D attestations
   language-of-creation-reconstruction: {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   diagram-as-visual-grammar:         {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
 
@@ -47,5 +52,5 @@ eval_cases:
   system-build-runtime-lowering-raising: {status: drafted-v0}
 
 blockers:
-  - run 8 commit pending (board: commit command in queue item 14); no run 9
+  - run 9 commit pending (board: commit command in queue item 15); no run 10
     until committed

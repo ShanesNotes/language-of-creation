@@ -11,8 +11,9 @@ source_concepts:
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md
 attestations:
   - law-as-materialized-identity
-  - authority-power-exchange
   - feeding-the-spiritual
+# authority-power-exchange removed from attestations by arbiter ruling
+# (run 9): ruled a Tier-B primitive; linkage continues via related
 related:
   - microcosm-re-presentation
   - ladder-pillar-axis
@@ -172,6 +173,8 @@ and knowledge-product, not mere bidirectional flow.
 ## Attestations (Tier D — instances, not vocabulary)
 
 `law-as-materialized-identity` (meaning descends as Name/law; matter rises as
-questions/judgments/deeds), `authority-power-exchange`, and `feeding-the-spiritual`
-are *instances* where the source attests this operation at specific registers.
-They link up to this primitive; they are not separate words.
+questions/judgments/deeds) and `feeding-the-spiritual` are *instances* where
+the source attests this operation at specific registers. They link up to this
+primitive; they are not separate words. (`authority-power-exchange` was listed
+here in v0; ruled a Tier-B primitive in run 9 — see its file and the
+attestations.md ruling note.)
