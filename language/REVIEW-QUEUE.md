@@ -7,6 +7,24 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+25. **[veto window] Run 22 — fifth stable; the first exemplar comes home.**
+   Carmel (1KI.18) read entirely beyond the ledger's orbit: all five arms
+   passed on Kings' own wording, the knowledge-product arm satisfied by
+   the prayer's explicit "that this people may know," and the
+   non-instance staged by the scene itself — Baal's dead exchange (no
+   mediator with a received word, no answer, no knowledge, only blood).
+   `lowering-meaning-raising-matter` ruled stable under your delegation —
+   the first of the three original v0 exemplars, the primitive whose
+   run-1 thermostat audit taught the whole instrument its falsifier
+   discipline. Scope limit carried verbatim: "confirmed but not
+   sovereign." Coverage: 15 of 34; **five stable** (four-scales,
+   heaven-earth, light-darkness, microcosm, lowering/raising). **Commit
+   before run 23:**
+
+       git add -A
+       git commit -m "Run 22: Carmel case beyond ledger orbit; lowering-raising stable - first exemplar; five stable"
+       git push
+
 24. **[veto window] Run 21 — two promotions; delegation active; the
    disorder-streak broken by design.** Light-darkness ruled stable (your
    "promote"). Then the Shield of Achilles (Iliad XVIII, local archive

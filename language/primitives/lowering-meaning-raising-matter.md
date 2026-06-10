@@ -3,7 +3,7 @@ id: lowering-meaning-raising-matter
 title: Lowering Meaning / Raising Matter
 layer: vocabulary
 tier: A
-maturity: emerging
+maturity: stable          # ruled run 22 under board delegation; see ledger arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/lowering-meaning-raising-matter.md
   - ../../wiki/concepts/heaven-earth-cosmological-categories.md
@@ -127,6 +127,32 @@ next_test: >-
   mediated reading survived conditionally (the charter-§5 graduation holds
   only in the enriched form). Remaining for the stable bar: one biblical
   transfer beyond the ledger's own attestations, plus board judgment.]
+arbiter_rulings:
+  - date: 2026-06-10
+    run: 22
+    dispute: none — promotion at the charter bar, under the board's
+      standing delegation (2026-06-10)
+    ruling: emerging -> stable
+    rationale: >-
+      Bar met, on the strictest reading available. (1) Biblical:
+      biblical-carmel-lowering-raising (run 22) — 1KI.18, entirely
+      beyond the ledger's Exodus-Genesis-Leviticus orbit; all five arms
+      passed on local wording, with the knowledge-product arm satisfied
+      by the text's own words ("that this people may know") and the
+      non-instance staged by the scene itself (Baal's dead exchange).
+      (2) Participatory: participatory-prometheus (run 14,
+      disorder-transfer) and the enriched system case (run 15, bare-loop
+      defeated). (3) Disagreements carried (centrality dispute; quail
+      direction; hosting-side evidence — all verbatim since run 1). (4)
+      Falsifier attacked hardest of any primitive (run 1
+      thermostat/GEN.27 audit) and exercised independently three times.
+      This is the first of the three original v0 exemplars to reach
+      stable — the primitive whose run-1 correction taught the
+      instrument its falsifier discipline. SCOPE LIMITS: "confirmed but
+      not sovereign" (parts-i-iv) stands — stable does not make it the
+      master lens; the quail strain and negative-form attestations
+      travel with it; the §5 system-graduation holds only in enriched
+      form.
 adversarial_audit:
   - date: 2026-06-09
     run: 1

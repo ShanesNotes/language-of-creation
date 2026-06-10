@@ -8,11 +8,11 @@ governance:
 cycle: 1
 current_pass: P4-evals
 current_pass_status: in_progress      # opened run 14; 2 cases exercised; W1 closed run 11; P2 closed run 12; P3 core closed run 13
-runs_completed: 21                    # run 21: light-darkness + microcosm STABLE (4 stable total); shield case
-last_run: 2026-06-10 run 21 (light-darkness stable [board-confirmed]; Shield of Achilles SURVIVED — first ORDERED participatory case; microcosm stable [first ruling under standing delegation])
-review_queue_open: 2                  # items 23, 24
-commit_gate: OPEN                     # run 21 work uncommitted — board commits before run 22 (command in queue item 24)
-# gate note: run 20 committed as df3a208
+runs_completed: 22                    # run 22: lowering/raising STABLE (5 stable; first v0 exemplar)
+last_run: 2026-06-10 run 22 (Carmel SURVIVED — 1KI.18 beyond ledger orbit, text supplied its own non-instance; lowering-meaning-raising-matter ruled stable under delegation)
+review_queue_open: 2                  # items 24, 25
+commit_gate: OPEN                     # run 22 work uncommitted — board commits before run 23 (command in queue item 25)
+# gate note: run 21 committed as bb8c3dd
 board_delegation: standing (2026-06-10) — arbiter rules emerging->stable at the bar without per-case confirmation; each ruling veto-windowed; stable->promoted remains board-only
 promotion_review_pending: []          # delegation active; rulings issue as bars fill
 derived_layer:
@@ -28,7 +28,7 @@ authorized_passes:
 # controls: none | drafted-v0 | attacked
 # evals: counts of cases passed
 primitives:
-  lowering-meaning-raising-matter:   {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 2}}  # Prometheus (run 14) + enriched system case (run 15)
+  lowering-meaning-raising-matter:   {tier: A, maturity: STABLE, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 2}}  # ruled stable run 22 (delegation); first v0 exemplar to stable; Carmel beyond-orbit case
   meta-cognitive-reading:            {tier: A, maturity: emerging, ledger: audited, controls: attacked, evals: {biblical: 0, participatory: 1}}  # platos-cave survived (run 15; Greek wording debt open)
   microcosm-re-presentation:         {tier: A, maturity: STABLE, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 21 (first ruling under standing delegation); shield case = first ordered participatory survival
   creation-as-language:              {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
@@ -59,6 +59,7 @@ eval_cases:
   biblical-nested-naming-heaven-earth: {status: exercised-run-19, outcome: control-held}
   participatory-oedipus-light-darkness: {status: exercised-run-20, outcome: survived-as-discrimination}
   participatory-shield-of-achilles-microcosm: {status: exercised-run-21, outcome: transfer-survived, note: first ordered participatory survival}
+  biblical-carmel-lowering-raising:  {status: exercised-run-22, outcome: transfer-survived, note: beyond-ledger-orbit; in-text non-instance}
   system-build-runtime-lowering-raising: {status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}
