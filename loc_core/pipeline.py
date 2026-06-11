@@ -7,10 +7,11 @@ from pathlib import Path
 from loc_core.adapters import GitAdapter
 from loc_core.contracts import (
     FORBIDDEN_OLD_ARTIFACT_NAMES,
-    REQUIRED_IGNORED_PATHS,
+    REQUIRED_CUSTODY_PATHS,
     forbidden_artifact_errors,
     validate_agent_contract_file,
     validate_gitignore_file,
+    validate_source_custody,
 )
 from loc_core.manifests import JsonObject, sha256_file
 from loc_core.pageau_extraction import extract_pageau
@@ -100,9 +101,13 @@ def run_custody_gate(root: Path = PROJECT_ROOT) -> list[str]:
     errors.extend(validate_agent_contract_file(root))
     errors.extend(validate_gitignore_file(root))
     git = GitAdapter(root)
-    for path in REQUIRED_IGNORED_PATHS:
-        if not git.check_ignored(path):
-            errors.append(f"source-private path not gitignored: {path}")
+    errors.extend(
+        validate_source_custody(
+            root,
+            git_ignored_fn=git.check_ignored,
+            git_list_files_fn=git.list_files,
+        )
+    )
     tracked = git.list_files()
     untracked = git.list_files("--others", "--exclude-standard")
     errors.extend(forbidden_artifact_errors(tracked, "tracked"))
@@ -172,7 +177,7 @@ def run_phase1(
                 "custody_gate",
                 "failed",
                 f"{len(custody_errors)} custody/forbidden-artifact error(s)",
-                hint="Fix .gitignore/source custody or remove forbidden old artifacts before extraction.",
+                    hint="Fix source custody (ADR-0004 tracked paths or gitignore patterns) or remove forbidden old artifacts before extraction.",
                 details={"errors": custody_errors},
             )
         )
@@ -182,7 +187,7 @@ def run_phase1(
             "custody_gate",
             "passed",
             "source-private custody and forbidden-artifact checks passed",
-            details={"required_ignored_paths": list(REQUIRED_IGNORED_PATHS), "forbidden_names": list(FORBIDDEN_OLD_ARTIFACT_NAMES)},
+                details={"required_custody_paths": list(REQUIRED_CUSTODY_PATHS), "forbidden_names": list(FORBIDDEN_OLD_ARTIFACT_NAMES)},
         )
     )
 

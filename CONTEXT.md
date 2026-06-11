@@ -2,7 +2,7 @@
 artifact: domain_context
 status: seed
 phase: 1
-updated: 2026-05-24
+updated: 2026-06-11
 ---
 
 # Context
@@ -222,4 +222,20 @@ g001_preflight:
   forbids: [extractor_movement, new_dependencies, ultragoal_mutation, pageau_interpretation]
   worker_source_private_absence: not_project_failure
   full_source_private_validation: leader_workspace_only
+
+private_remote_substrate:
+  adr: docs/adr/0004-private-versioned-substrate.md
+  source_policy: source-private-artifact-versioned
+  publication: private_repository_only
+  note: Do not publish source-private corpus or study substrate publicly.
+
+phase1_study_status:
+  pageau_chapters_completed: 84
+  council_synthesis_gate: wiki/sources/council-synthesis-ch001.md through ch084
+  final_closure: wiki/sources/council-synthesis-parts-i-vi.md
+  deferred:
+    - loose_capture_scaffolding
+    - pageau_study_protocol_crystallization
+    - future_mcp_product_direction
+    - orthodox_witness_layer
 ```

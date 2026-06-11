@@ -2,7 +2,8 @@
   "artifact": "phase1_preflight_snapshot",
   "captured_for": "G001-preflight-evidence-and-regression-ha",
   "captured_on": "2026-05-23",
-  "source_private_content_included": false,
+  "source_private_content_included": true,
+  "custody_policy": "source-private-artifact-versioned",
   "manifests": {
     "scripture": {
       "path": "corpus/manifests/scripture_manifest.json",
@@ -99,13 +100,13 @@
       "page-010.png"
     ]
   },
-  "source_private_gitignore_probe_paths": [
+  "source_private_custody_probe_paths": [
     "sources/pageau/language-of-creation.pdf",
     "sources/scripture/osb_markdown/OT/01_GEN.md",
     "corpus/scripture/verses.jsonl",
     "corpus/pageau/chapters/ch001/text.md",
-    "corpus/pageau/chapters/ch001/pages/page-009.png",
-    "corpus/pageau/chapters/ch001/pages/page-9.png"
+    "corpus/pageau/chapters/ch001/reader.md",
+    "corpus/pageau/chapters/ch001/pages/page-009.png"
   ],
   "forbidden_old_artifact_names": [
     "pageau_symbolic_map.json",

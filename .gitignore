@@ -1,4 +1,5 @@
-# Source-private custody: do not publish full local source texts or generated verbatim extractions.
+# Private-remote versioned substrate (ADR-0004): tracked copies override these
+# patterns. Do not publish this repository publicly.
 sources/scripture/osb_markdown/
 sources/pageau/*.pdf
 corpus/scripture/verses.jsonl
@@ -12,22 +13,20 @@ corpus/pageau/chapters/**/images/
 # prior-chapter council synthesis (see ADR-0003), not a fixed chapter checkpoint.
 /captures/
 
-# Karpathy-style study wiki for Pageau/Scripture learning.
-# Commit council source pages because they are chapter gates and user/agent
-# intellectual history; keep concept/entity/question/index/log workshop local.
+# Karpathy-style study wiki — versioned in private remote (ADR-0004).
 /wiki/*
-!/wiki/sources/
-!/wiki/sources/**
+!/wiki/**
 
 # agent_wikis/ is committed (unlike captures/). It holds the historical record
 # of independent first-pass agent encounters for council study. These are
 # core project artifacts, not private notes. See agent_wikis/README.md.
 # agent_wikis/ subdirs are created per agent (codex, claude, grok, ...)
 
-# Local/runtime state
+# Local/runtime state (selected .omx artifacts are versioned in private remote)
 .omx/
 .omx-config.local.json
 .claude/scheduled_tasks.lock
 __pycache__/
 *.pyc
+.pytest_cache/
 .DS_Store

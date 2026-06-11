@@ -1,21 +1,26 @@
 """Code enforcement mirror for Phase 1 clean-room contracts.
 
-ADR-0001 remains normative. This module mirrors the enforceable Phase 1 names
-and counts used by validator/preflight code so future agents do not spread
-clean-room boundary knowledge across scripts.
+ADR-0001 remains normative. ADR-0004 governs private-remote versioned substrate.
+This module mirrors the enforceable Phase 1 names and counts used by
+validator/preflight code so future agents do not spread clean-room boundary
+knowledge across scripts.
 """
 from __future__ import annotations
 
+import tomllib
+from collections.abc import Callable, Iterable
 from pathlib import Path
-from typing import Iterable
 
 # Manifest evidence locked by G001 preflight fixtures.
 EXPECTED_SCRIPTURE_BOOKS = 76
 EXPECTED_SCRIPTURE_VERSES = 35_996
 EXPECTED_PAGEAU_PACKAGES = 85
 
-# `.gitignore` custody probes required by ADR-0001 and docs/agent_contract.yaml.
-REQUIRED_IGNORED_PATHS = (
+SOURCE_POLICY_VERSIONED = "source-private-artifact-versioned"
+SOURCE_POLICY_GITIGNORED = "source-private-gitignored"
+
+# Custody probe paths required by ADR-0001/ADR-0004 and docs/agent_contract.yaml.
+REQUIRED_CUSTODY_PATHS = (
     "sources/pageau/language-of-creation.pdf",
     "sources/scripture/osb_markdown/OT/01_GEN.md",
     "corpus/scripture/verses.jsonl",
@@ -23,6 +28,7 @@ REQUIRED_IGNORED_PATHS = (
     "corpus/pageau/chapters/ch001/reader.md",
     "corpus/pageau/chapters/ch001/pages/page-009.png",
 )
+REQUIRED_IGNORED_PATHS = REQUIRED_CUSTODY_PATHS
 
 # Legacy symbolic outputs forbidden by ADR-0001 and the current validator gate.
 FORBIDDEN_OLD_ARTIFACT_NAMES = (
@@ -70,6 +76,14 @@ COMMIT_WORTHY_NAMES = (
     "decisions",
 )
 
+CUSTODY_CONTRACT_REQUIRED_LINES = (
+    "  mode: private_remote_versioned",
+    "  publication_boundary: private_repository_only",
+    "  full_text_sources: versioned_in_private_remote",
+    "  generated_full_text_extractions: versioned_in_private_remote",
+    "  gitignore_patterns: defense_in_depth_for_untracked_copies",
+)
+
 GITIGNORE_REQUIRED_PATTERNS = (
     "sources/scripture/osb_markdown/",
     "sources/pageau/*.pdf",
@@ -110,6 +124,46 @@ def validate_agent_contract_text(text: str) -> list[str]:
     for name in COMMIT_WORTHY_NAMES:
         if f"    - {name}" not in text:
             errors.append(f"agent contract missing commit_worthy name: {name}")
+    for line in CUSTODY_CONTRACT_REQUIRED_LINES:
+        if line not in text:
+            errors.append(f"agent contract missing custody line: {line}")
+    return errors
+
+
+def load_source_policy(root: Path) -> str:
+    """Read ``[tool.loc].source_policy`` from ``pyproject.toml``."""
+    path = Path(root) / "pyproject.toml"
+    try:
+        data = tomllib.loads(path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, tomllib.TOMLDecodeError, OSError):
+        return SOURCE_POLICY_GITIGNORED
+    return data.get("tool", {}).get("loc", {}).get("source_policy", SOURCE_POLICY_GITIGNORED)
+
+
+def validate_source_custody(
+    root: Path,
+    *,
+    source_policy: str | None = None,
+    git_ignored_fn: Callable[[str], bool] | None = None,
+    git_list_files_fn: Callable[..., Iterable[str]] | None = None,
+) -> list[str]:
+    """Validate source-private custody under the active policy (ADR-0001/ADR-0004)."""
+    root = Path(root)
+    policy = source_policy or load_source_policy(root)
+    errors: list[str] = []
+    if policy == SOURCE_POLICY_VERSIONED:
+        tracked = set(git_list_files_fn() if git_list_files_fn else [])
+        for path in REQUIRED_CUSTODY_PATHS:
+            if not (root / path).exists():
+                errors.append(f"source-private custody path missing: {path}")
+            elif path not in tracked:
+                errors.append(f"source-private custody path not tracked: {path}")
+        return errors
+
+    ignored_fn = git_ignored_fn or (lambda _path: False)
+    for path in REQUIRED_CUSTODY_PATHS:
+        if not ignored_fn(path):
+            errors.append(f"source-private path not gitignored: {path}")
     return errors
 
 

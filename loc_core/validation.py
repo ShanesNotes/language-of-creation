@@ -17,10 +17,10 @@ from loc_core.contracts import (
     EXPECTED_SCRIPTURE_BOOKS,
     EXPECTED_SCRIPTURE_VERSES,
     FORBIDDEN_OLD_ARTIFACT_NAMES,
-    REQUIRED_IGNORED_PATHS,
     forbidden_artifact_errors,
     validate_agent_contract_file,
     validate_gitignore_file,
+    validate_source_custody,
 )
 from loc_core.manifests import (
     JsonObject,
@@ -120,9 +120,13 @@ def validate_phase1(
     if pageau and image_count != expected_images:
         errors.append(f"expected {expected_images} page images, got {image_count}")
 
-    for path in REQUIRED_IGNORED_PATHS:
-        if not git_ignored_fn(path):
-            errors.append(f"source-private path not gitignored: {path}")
+    errors.extend(
+        validate_source_custody(
+            root,
+            git_ignored_fn=git_ignored_fn,
+            git_list_files_fn=lambda *args: git_list_files_fn(*args),
+        )
+    )
 
     try:
         tracked = list(git_list_files_fn())

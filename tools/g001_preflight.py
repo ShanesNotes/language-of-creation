@@ -12,7 +12,13 @@ if __package__ in {None, ""}:  # Keep direct `python tools/*.py` entrypoints imp
 from typing import Any
 
 from loc_core.adapters import CommandExecutionError, CommandRunner, GitAdapter
-from loc_core.contracts import FORBIDDEN_OLD_ARTIFACT_NAMES, REQUIRED_IGNORED_PATHS
+from loc_core.contracts import (
+    FORBIDDEN_OLD_ARTIFACT_NAMES,
+    REQUIRED_CUSTODY_PATHS,
+    REQUIRED_IGNORED_PATHS,
+    load_source_policy,
+    validate_source_custody,
+)
 from loc_core.manifests import load_manifest, sha256_file, write_json
 from loc_core.paths import PROJECT_ROOT
 
@@ -149,10 +155,14 @@ def collect_evidence(root: Path = ROOT) -> dict[str, Any]:
             "pdftotext": poppler_probe("pdftotext"),
             "pdftoppm": poppler_probe("pdftoppm"),
         },
-        "gitignore_custody": {
-            "required_ignored_paths": [
-                {"path": path, "ignored": git_ignored(root, path)} for path in REQUIRED_IGNORED_PATHS
-            ],
+        "source_custody": {
+            "source_policy": load_source_policy(root),
+            "required_custody_paths": list(REQUIRED_CUSTODY_PATHS),
+            "custody_errors": validate_source_custody(
+                root,
+                git_ignored_fn=lambda path: git_ignored(root, path),
+                git_list_files_fn=lambda *args: git_paths(root, *args),
+            ),
             "forbidden_old_artifact_names": list(FORBIDDEN_OLD_ARTIFACT_NAMES),
             "forbidden_old_artifact_paths_seen": forbidden,
         },

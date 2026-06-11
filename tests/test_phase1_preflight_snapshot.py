@@ -51,7 +51,7 @@ class Phase1PreflightSnapshotTests(unittest.TestCase):
 
     def test_committed_manifest_hashes_match_pre_refactor_snapshot(self) -> None:
         snapshot = self.snapshot
-        self.assertFalse(snapshot["source_private_content_included"])
+        self.assertTrue(snapshot["source_private_content_included"])
         scripture = load_json(snapshot["manifests"]["scripture"]["path"])
         pageau = load_json(snapshot["manifests"]["pageau"]["path"])
 
@@ -108,10 +108,12 @@ class Phase1PreflightSnapshotTests(unittest.TestCase):
         self.assertNotIn("page-9.png", basenames)
 
     def test_source_custody_and_forbidden_artifact_names_remain_enforced(self) -> None:
-        for rel_path in self.snapshot["source_private_gitignore_probe_paths"]:
+        self.assertEqual(self.snapshot["custody_policy"], "source-private-artifact-versioned")
+        tracked = set(subprocess.check_output(["git", "ls-files"], cwd=ROOT, text=True).splitlines())
+        for rel_path in self.snapshot["source_private_custody_probe_paths"]:
             with self.subTest(rel_path=rel_path):
-                result = subprocess.run(["git", "check-ignore", "-q", rel_path], cwd=ROOT)
-                self.assertEqual(result.returncode, 0)
+                self.assertTrue((ROOT / rel_path).exists(), f"missing custody path: {rel_path}")
+                self.assertIn(rel_path, tracked, f"custody path not tracked: {rel_path}")
 
         forbidden = set(self.snapshot["forbidden_old_artifact_names"])
         tracked = subprocess.check_output(["git", "ls-files"], cwd=ROOT, text=True).splitlines()

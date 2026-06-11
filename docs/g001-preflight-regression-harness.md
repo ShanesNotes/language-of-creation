@@ -2,7 +2,7 @@
 artifact: g001_preflight_regression_harness_runbook
 status: active
 phase: 1
-updated: 2026-05-23
+updated: 2026-06-11
 ---
 
 # G001 Preflight Regression Harness
@@ -17,15 +17,20 @@ G001 may add evidence, tests, and documentation only. It must not move extractor
 
 ## Source-private semantics
 
-Worker worktrees may intentionally omit ignored source-private files:
+This repository uses **private-remote versioned substrate** (ADR-0004). Source-private corpus paths are tracked in the private remote and must exist on disk in a leader workspace.
+
+Custody probe paths:
 
 - `sources/pageau/language-of-creation.pdf`
-- `sources/scripture/osb_markdown/`
+- `sources/scripture/osb_markdown/OT/01_GEN.md`
 - `corpus/scripture/verses.jsonl`
-- `corpus/pageau/chapters/**/text.md`
-- `corpus/pageau/chapters/**/pages/`
+- `corpus/pageau/chapters/ch001/text.md`
+- `corpus/pageau/chapters/ch001/reader.md`
+- `corpus/pageau/chapters/ch001/pages/page-009.png`
 
-Missing source-private files in a worker worktree are not a project failure. Dependency-free regression tests and fixture checks should use committed manifests and synthetic temporary fixtures rather than reading source-private content. Full extraction or source-private validation must run in the leader workspace when those files are present.
+`.gitignore` patterns remain as defense-in-depth for untracked copies. Do not publish this repository publicly.
+
+Worker worktrees that intentionally omit versioned substrate are not a project failure for manifest-only regression tests. Full extraction or source-private validation must run in the leader workspace when those files are present.
 
 Generated committed-safe manifests are strict regression inputs. If `corpus/manifests/*.json` or `corpus/pageau/chapters/*/manifest.json` are missing or malformed, treat that as a harness failure.
 
@@ -62,20 +67,18 @@ These checks do not require source-private files:
 
 ```bash
 python3 -m py_compile tools/*.py
-python3 -m unittest discover -v
-git check-ignore -q sources/pageau/language-of-creation.pdf
-git check-ignore -q sources/scripture/osb_markdown/OT/01_GEN.md
-git check-ignore -q corpus/scripture/verses.jsonl
-git check-ignore -q corpus/pageau/chapters/ch001/text.md
-git check-ignore -q corpus/pageau/chapters/ch001/pages/page-009.png
+python3 -m pytest tests/ -q
+python3 tools/validate_phase1.py
+git ls-files sources/pageau/language-of-creation.pdf sources/scripture/osb_markdown/OT/01_GEN.md corpus/scripture/verses.jsonl corpus/pageau/chapters/ch001/text.md corpus/pageau/chapters/ch001/reader.md corpus/pageau/chapters/ch001/pages/page-009.png
 git ls-files --others --exclude-standard | grep -E '(pageau_symbolic_map|pageau_verse_index|chapters\.jsonl|phronema_graph\.duckdb)' && exit 1 || true
 ```
 
 Interpretation:
 
 - `py_compile` must pass for changed Python files.
-- `unittest discover` should pass once G001 tests exist. A no-tests exit is a harness gap, not success.
-- `git check-ignore` must exit 0 for each source-private custody path.
+- `pytest` must pass.
+- `validate_phase1.py` must pass with custody paths present and tracked (ADR-0004).
+- The `git ls-files` custody probe must list every required path.
 - The forbidden legacy artifact probe must find no trackable legacy names.
 
 ## Strict validator check

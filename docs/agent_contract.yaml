@@ -16,8 +16,11 @@ source_policy:
     - prior_chapter_analyses
     - orthodox_witness_layer
 custody:
-  full_text_sources: local_only_gitignored
-  generated_full_text_extractions: local_only_gitignored
+  mode: private_remote_versioned
+  publication_boundary: private_repository_only
+  full_text_sources: versioned_in_private_remote
+  generated_full_text_extractions: versioned_in_private_remote
+  gitignore_patterns: defense_in_depth_for_untracked_copies
   commit_worthy:
     - tools
     - schemas

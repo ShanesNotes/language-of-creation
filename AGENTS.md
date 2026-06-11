@@ -101,3 +101,4 @@ Hard boundaries:
 - Do not import old symbolic schemas, maps, verse indexes, embeddings, graphs, or old chapter analyses.
 - Do not force a symbolic vocabulary from early impressions.
 - Do not publish raw source dumps, long quotations, or source-private full text.
+- Do not publish this repository publicly; private-remote versioned substrate is governed by `docs/adr/0004-private-versioned-substrate.md`.

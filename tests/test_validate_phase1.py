@@ -17,7 +17,7 @@ class ValidatePhase1Tests(unittest.TestCase):
     def make_valid_corpus(self) -> tuple[tempfile.TemporaryDirectory[str], Path]:
         tmp = tempfile.TemporaryDirectory()
         root = Path(tmp.name)
-        (root / "docs").mkdir(parents=True)
+        (root / "docs").mkdir(parents=True, exist_ok=True)
         (root / "docs/agent_contract.yaml").write_text(
             (Path(__file__).resolve().parents[1] / "docs/agent_contract.yaml").read_text(encoding="utf-8"),
             encoding="utf-8",
@@ -26,8 +26,21 @@ class ValidatePhase1Tests(unittest.TestCase):
             (Path(__file__).resolve().parents[1] / ".gitignore").read_text(encoding="utf-8"),
             encoding="utf-8",
         )
-        (root / "corpus/manifests").mkdir(parents=True)
-        (root / "corpus/scripture").mkdir(parents=True)
+        (root / "pyproject.toml").write_text(
+            (Path(__file__).resolve().parents[1] / "pyproject.toml").read_text(encoding="utf-8"),
+            encoding="utf-8",
+        )
+        (root / "corpus/manifests").mkdir(parents=True, exist_ok=True)
+        (root / "corpus/scripture").mkdir(parents=True, exist_ok=True)
+        for path in contracts.REQUIRED_CUSTODY_PATHS:
+            if path.endswith(".png"):
+                continue
+            target = root / path
+            target.parent.mkdir(parents=True, exist_ok=True)
+            if path.endswith(".pdf"):
+                target.write_bytes(b"%PDF-1.4")
+            else:
+                target.write_text("custody-fixture\n", encoding="utf-8")
         verse_count = contracts.EXPECTED_SCRIPTURE_VERSES
         (root / "corpus/scripture/verses.jsonl").write_text(
             ''.join(f'{{"anchor":"TST.{index}"}}\n' for index in range(verse_count)), encoding="utf-8"
@@ -40,12 +53,13 @@ class ValidatePhase1Tests(unittest.TestCase):
         for index in range(85):
             slug = "intro" if index == 0 else f"ch{index:03d}"
             chapter_dir = root / "corpus/pageau/chapters" / slug
-            (chapter_dir / "pages").mkdir(parents=True)
+            (chapter_dir / "pages").mkdir(parents=True, exist_ok=True)
             (chapter_dir / "manifest.json").write_text(
                 json.dumps({"artifact": "pageau_chapter_package", "chapter_slug": slug}),
                 encoding="utf-8",
             )
-            (chapter_dir / "pages" / f"page-{index + 1:03d}.png").write_bytes(b"png")
+            page_name = "page-009.png" if slug == "ch001" else f"page-{index + 1:03d}.png"
+            (chapter_dir / "pages" / page_name).write_bytes(b"png")
             chapters.append({"chapter_slug": slug, "page_count": 1})
         (root / "corpus/manifests/pageau_manifest.json").write_text(
             json.dumps({"artifact": "pageau_manifest", "package_count": 85, "chapters": chapters}),
@@ -59,6 +73,7 @@ class ValidatePhase1Tests(unittest.TestCase):
         *,
         ignored: bool | set[str] = True,
         untracked_output: str = "",
+        tracked_paths: list[str] | None = None,
     ) -> tuple[int, dict[str, object]]:
         if isinstance(ignored, set):
             def is_ignored(path: str, **_: object) -> bool:
@@ -70,7 +85,9 @@ class ValidatePhase1Tests(unittest.TestCase):
         def list_files(_root: Path, *args: str) -> list[str]:
             if args == ("--others", "--exclude-standard"):
                 return untracked_output.splitlines()
-            return []
+            if tracked_paths is not None:
+                return list(tracked_paths)
+            return list(contracts.REQUIRED_CUSTODY_PATHS)
 
         stdout = io.StringIO()
         with (
@@ -103,17 +120,18 @@ class ValidatePhase1Tests(unittest.TestCase):
             pageau = json.loads(manifest_path.read_text(encoding="utf-8"))
             pageau["package_count"] = 84
             manifest_path.write_text(json.dumps(pageau), encoding="utf-8")
-            ignored = {
+            tracked = sorted({
                 "sources/pageau/language-of-creation.pdf",
                 "sources/scripture/osb_markdown/OT/01_GEN.md",
                 "corpus/scripture/verses.jsonl",
                 "corpus/pageau/chapters/ch001/text.md",
-            }
-            code, result = self.run_validator(root, ignored=ignored)
+                "corpus/pageau/chapters/ch001/reader.md",
+            })
+            code, result = self.run_validator(root, tracked_paths=tracked)
         self.assertEqual(code, 1)
         errors = result["errors"]
         self.assertIn("expected 85 Pageau packages, got 84", errors)
-        self.assertIn("source-private path not gitignored: corpus/pageau/chapters/ch001/pages/page-009.png", errors)
+        self.assertIn("source-private custody path not tracked: corpus/pageau/chapters/ch001/pages/page-009.png", errors)
 
     def test_validator_enforces_expected_scripture_verse_count(self) -> None:
         tmp, root = self.make_valid_corpus()
@@ -158,7 +176,7 @@ class ValidatePhase1Tests(unittest.TestCase):
         self.assertEqual(validate_phase1.EXPECTED_SCRIPTURE_BOOKS, contracts.EXPECTED_SCRIPTURE_BOOKS)
         self.assertEqual(validate_phase1.EXPECTED_SCRIPTURE_VERSES, contracts.EXPECTED_SCRIPTURE_VERSES)
         self.assertEqual(validate_phase1.EXPECTED_PAGEAU_PACKAGES, contracts.EXPECTED_PAGEAU_PACKAGES)
-        self.assertEqual(validate_phase1.REQUIRED_IGNORED_PATHS, contracts.REQUIRED_IGNORED_PATHS)
+        self.assertEqual(validate_phase1.REQUIRED_IGNORED_PATHS, contracts.REQUIRED_CUSTODY_PATHS)
         self.assertEqual(validate_phase1.FORBIDDEN_OLD_ARTIFACT_NAMES, contracts.FORBIDDEN_OLD_ARTIFACT_NAMES)
 
 
