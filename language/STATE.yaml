@@ -7,11 +7,11 @@ governance:
   since: 2026-06-09
 cycle: 1
 current_pass: P5-portability
-current_pass_status: not_started      # P4-evals RULED CLOSED run 34 (gate met: every Tier A/B primitive >=1 biblical + >=1 participatory; 29 cases; 17 stable); P5 opens run 35 — name-direction designed system case is the staged opening move (FINDINGS §4)
-runs_completed: 34                    # run 34: consolidation II — FINDINGS second pass (taxonomy settled, 3 sub-modes named; C8 28/29); controls.md C9 (import-source quarantine); inform/cover tally closed; P4 closure ruling
-last_run: 2026-06-11 run 34 (P4 CLOSED; C9 promoted from three worked uses; graded condition-strength noted; Tier C stays emerging into P6/cycle-2 horizon with rationale)
-review_queue_open: 1                  # item 37 (run 34 veto window); items 31-36 closed (latest: 53eede3)
-commit_gate: OPEN                     # run 34 UNCOMMITTED — board commit required before run 35 (command in queue item 37); NO derived regen needed (primitives/ untouched run 34)
+current_pass_status: in_progress      # opened run 35; name-direction criterion GRADUATED (first §5 graduation); remaining P5 queue: dev-lens conditions revisit under C9, staircase candidate (waiting blind second instance)
+runs_completed: 35                    # run 35: name-direction graduating eval (DNS/DNSSEC designed system case) survived; portable_tests entry born in four-scales ledger
+last_run: 2026-06-11 run 35 (P5 slice 1 — name-direction graduated with root-ground limit and communal-scope clause; second clean system-type survival; RFC provenance debt flagged)
+review_queue_open: 1                  # item 38 (run 35 veto window); items 31-37 closed (latest: 0663ba8)
+commit_gate: OPEN                     # run 35 UNCOMMITTED — board commit required before run 36 (command in queue item 38); derived regen owed (primitives/ touched: four-scales portable_tests)
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to
@@ -94,6 +94,7 @@ eval_cases:
   participatory-republic-metals-quality-quantity: {status: exercised-run-32, outcome: transfer-survived, note: trade-off LEGISLATED (guardians' gold-ban; Book 8 fall); DAN.2 metal-content quarantined (third use); mass-produced-excellence decline calibration discharged in-foil}
   biblical-saul-kingship-authority-power: {status: exercised-run-33, outcome: transfer-survived, note: rising arm shown by negation (10:27 refused gifts); full failure taxonomy native (corruption/refusal/inversion); tithe-vs-taking distinction made by the text; 8:7 tension held}
   participatory-iliad2-sceptre-authority-power: {status: exercised-run-33, outcome: transfer-survived, note: borrowed-token datum (conferral-chain carries, not holder); force fails where token works; Thersites classified, grief left standing; condition-3 thinness recorded}
+  system-dns-trust-chain-name-direction: {status: exercised-run-35, outcome: transfer-survived, note: name-direction GRADUATING eval (charter §5); communal-scope clause sharpened; root-ground limit recorded and travels with the criterion; RFC provenance debt flagged}
   system-build-runtime-lowering-raising: {status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}

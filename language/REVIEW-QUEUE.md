@@ -7,6 +7,27 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+38. **[veto window] Run 35 — P5 opened; name-direction GRADUATED (first
+   charter-§5 graduation).** Designed system case
+   `system-dns-trust-chain-name-direction`: the criterion did independent
+   work — it organizes the system's OWN distinctions (delegated vs forged
+   bindings; chain-to-anchor vs key-strength; public vs private scope) and
+   gained a sharper clause (self-naming marks disorder only at COMMUNAL
+   scope). Limit recorded and traveling with the criterion: the corpus's
+   root is the LORD; the system's root is a configured convention — form
+   transfers, ground does not (the root_legitimation foil rejects the
+   smuggle). Four-scales ledger gains its `portable_tests` section.
+   Provenance debt: RFC wording is web-fetched (rfc-editor.org); board may
+   archive copies if system cases recur. Board may veto the graduation.
+   **COMMIT COMMAND (board, host-side):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   python language/derived/regenerate.py
+   git add -A
+   git commit -m "Run 35: P5 opens - name-direction criterion graduates (DNS/DNSSEC designed case)"
+   ```
+   (derived regen owed — four-scales touched)
+
 37. **[veto window] Run 34 — consolidation II; P4 RULED CLOSED.**
    (a) FINDINGS.md second pass over the twelve run-28-33 cases: NO eighth
    verdict shape (taxonomy settled — P6's blocker removed); three sub-modes
@@ -29,6 +50,7 @@ Close items by recording the decision inline; runs fold decisions in.
    git add -A
    git commit -m "Run 34: consolidation II - FINDINGS second pass, controls C9, P4 ruled closed"
    ```
+   → CLOSED 2026-06-11: board committed as `0663ba8`.
 
 36. **[veto window] Run 33 — authority-power stable (seventeenth); TIER B
    COMPLETE.** 1SA.8-12 kingship (anointing down; rising arm shown by

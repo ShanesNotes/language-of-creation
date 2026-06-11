@@ -18,6 +18,59 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-11 — Run 35 (P5 slice 1: name-direction graduating eval)
+
+**Slice declared.** Pass P5-portability opens per run 34's closure
+ruling. Scope: the name-direction criterion's graduating eval
+(FINDINGS §4: four-case attested — Babel/Sinai run 16, Romulus run 17,
+Numa run 23, Babel-resistance run 25 — needs one DESIGNED system-type
+case). Case: the DNS/PKI naming order — delegation from the root as
+received naming in a built communal namespace; self-asserted bindings
+(spoofing, cache poisoning, self-signed certificates) as the system's
+own disorder vocabulary; DNSSEC/CA chains as machinery the builders
+made to ENFORCE name-direction. Sources: RFC wording fetched and
+quoted with section numbers (provenance: web-fetched — archive copy
+flagged as board option). Disciplines stated in advance: C9 checked
+(DNS is not the criterion's source-domain — but the reverse
+romanticism is the live risk and is staged as a foil); the criterion
+must do INDEPENDENT discriminating work (a case that restates Babel in
+DNS words fails as paraphrase); a named non-instance (local naming
+that claims no communal scope) and an excluded alternative are
+required. If the case survives, the criterion GRADUATES to
+in-primitive prominence (charter §5) — recorded in the four-scales
+ledger as a portable test with the eval cited. Haiku extracts RFC
+wording (verbatim quotes required IN the final message). Gate: the
+criterion must be falsifiable in the system instance and must reject
+at least one reading the system itself does not reject.
+
+**Closed. The criterion GRADUATED — the loop's first charter-§5
+graduation.** The designed case did what the gate demanded: the
+criterion organized distinctions the system makes for its own reasons
+(a name IS the received path from the root, RFC 1034 §3.1; bindings
+accepted exactly insofar as vouched chain-to-anchor, RFC 4033;
+self-credentials legitimate at private scope, violations at public
+scope), predicted the guarded failure class (of all namespace
+failures, the builders armored exactly self-asserted name-bindings),
+and rejected four foils including the one the system does not reject
+for us (root_legitimation — the structure-match does NOT consecrate
+the root). Two gains beyond graduation: the COMMUNAL-SCOPE clause
+(self-naming breaks order only when it claims communal reach — implied
+by Babel/Sinai, stated as a clause for the first time) and the
+root-ground LIMIT (form transfers, ground does not), both of which now
+travel with the criterion in four-scales' new portable_tests section.
+Excluded-alternative arm did real work: key-strength vs
+chain-legitimacy is the authority/power asymmetry appearing natively
+(resonance, logged). Provenance debt flagged: RFC text is web-fetched.
+**Next run (36): P5 continues** — the dev-lens conditions revisit:
+`applications/dev-lens.md` re-read under C9 and graded
+condition-strength, its conditional survivals
+(system-build-runtime-lowering-raising) re-judged against the now-17
+stable falsifiers; quarantined claims that survive get
+derived_portability upgrades, the rest stay quarantined with reasons.
+The staircase candidate still waits for its blind second instance —
+do not force it. BOARD GATE FIRST: commit run 35 (queue item 38;
+derived regen owed).
+
 ## 2026-06-11 — Run 34 (P4 consolidation II + P4 closure ruling)
 
 **Slice declared.** Board approved the arbiter's recommendation.

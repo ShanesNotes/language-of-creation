@@ -166,7 +166,7 @@ listed with the eval it must survive to graduate:
 
 | candidate | source resonance | graduating eval |
 |---|---|---|
-| name-direction criterion as portable test | composed run 16 (Babel/Sinai), generalized Romulus (run 17), Numa (run 23), Babel-resistance (run 25) | already 4-case attested within evals; needs one DESIGNED cross-domain case (system instance type) |
+| ~~name-direction criterion as portable test~~ **GRADUATED run 35** | composed run 16 (Babel/Sinai), Romulus (run 17), Numa (run 23), Babel-resistance (run 25), Absalom resonance (run 30) | `system-dns-trust-chain-name-direction` survived (root-ground limit recorded); now a `portable_tests` entry in the four-scales ledger |
 | Π→Θ staircase ~ ch013 tree/Y | `participatory-boethius-knowledge-union` | a second independent vertical-pedagogy instance, read blind |
 | the ant as cross-corpus wisdom-instance | `biblical-proverbs30-linguistic-rules` + `participatory-aesop-ants-linguistic-rules` | none — likely stays a logged resonance (single creature, two texts) |
 | dev-lens readings (build/runtime, spec/code) | `system-build-runtime-lowering-raising` (enriched form survived conditionally) | the P5 pass proper; conditions recorded in `applications/dev-lens.md` |

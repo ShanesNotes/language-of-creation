@@ -118,6 +118,32 @@ next_test: >-
   deeds up) should separate macro-Adam from empire, or the framework
   fails its own distinction. Secondary: the Daniel stone as the named
   hard case for scale anatomy.
+portable_tests:
+  - name: name-direction criterion
+    graduated: run 35 (P5 graduating eval survived — charter §5)
+    statement: >-
+      In a communal identity/founding, ordered form is marked by the
+      name/identity being RECEIVED from the encompassing order;
+      self-made naming marks disorder ONLY AT COMMUNAL SCOPE
+      (self-naming that claims no communal reach is not disorder —
+      scope clause added by the graduating case). The criterion
+      travels with its LIMIT: it transfers as form
+      (received-vs-asserted within an encompassing order), never as a
+      claim about what grounds the order's root.
+    record: >-
+      Composed biblical-babel-four-scales (run 16, with Sinai as
+      standing non-instance); worked off-corpus at
+      participatory-romulus-four-scales (run 17, graded),
+      participatory-numa-mediator (run 23),
+      biblical-babel-resistance-creation-as-language (run 25);
+      resonances at biblical-daniel-stone-received-foundation (run 19)
+      and Absalom's Hand (biblical-ornan-threshing-floor-axis, run
+      30). Graduating designed system case:
+      system-dns-trust-chain-name-direction (run 35) — independent
+      discriminating work shown (the criterion organizes the system's
+      own delegated-vs-forged and public-vs-private-scope
+      distinctions); root-ground limit recorded there and carried
+      here.
 arbiter_rulings:
   - date: 2026-06-10
     run: 18

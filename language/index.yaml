@@ -4,8 +4,8 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 33 (authority-power stable — seventeenth; TIER B COMPLETE)
-derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 33; board runs it host-side with PyYAML)
+generated_by: arbiter, run 35 (P5 opened; name-direction criterion graduated — four-scales gains portable_tests)
+derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 35; board runs it host-side with PyYAML)
 charter_version_note: 0.2.4 (derived layer + W1 closed)
 generated_date: 2026-06-11
 charter_version: 0.2.4
@@ -403,6 +403,7 @@ evals:
   participatory-republic-metals-quality-quantity: {file: evals/cases/participatory-republic-metals-quality-quantity.md, kind: participatory-narrative, status: exercised-run-32, outcome: transfer-survived}
   biblical-saul-kingship-authority-power: {file: evals/cases/biblical-saul-kingship-authority-power.md, kind: biblical, status: exercised-run-33, outcome: transfer-survived}
   participatory-iliad2-sceptre-authority-power: {file: evals/cases/participatory-iliad2-sceptre-authority-power.md, kind: participatory-narrative, status: exercised-run-33, outcome: transfer-survived}
+  system-dns-trust-chain-name-direction: {file: evals/cases/system-dns-trust-chain-name-direction.md, kind: participatory-system, status: exercised-run-35, outcome: transfer-survived, note: name-direction graduating eval}
 
 consumers:
   dev-lens: {file: applications/dev-lens.md, status: deferred}
