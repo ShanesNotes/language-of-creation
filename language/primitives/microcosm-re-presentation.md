@@ -3,7 +3,7 @@ id: microcosm-re-presentation
 title: Microcosm Re-Presentation
 layer: vocabulary
 tier: A
-maturity: stable          # ruled run 21 under board delegation; see ledger arbiter_rulings
+maturity: promoted        # ruled stable run 21 under board delegation; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/microcosm-re-presentation.md
   - ../../wiki/concepts/creation-as-language.md

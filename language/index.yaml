@@ -4,7 +4,7 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 43 (cycle 2 opens — Tier C eval-type ruling; first Tier C case; mediator falsifier register clarification)
+generated_by: arbiter, run 43 + board actions 2026-06-11 (Tier C eval-type ruling; first Tier C case; mediator register clarification; CORE SET BOARD-PROMOTED — 17 Tier A/B primitives stable -> promoted)
 derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED run 43: primitives/ touched (reconstruction ledger + mediator falsifier); board runs it host-side, must print "OK: 19 primitives")
 charter_version_note: 0.2.4 (derived layer + W1 closed)
 generated_date: 2026-06-11
@@ -39,7 +39,7 @@ primitives:
     file: primitives/creation-as-language.md
     layer: alphabet
     tier: A
-    maturity: stable        # ruled run 24 (delegation); evals 1+1 (PSA.18, Enuma Elish-discrimination); Babel resistance discharged run 25
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 24 (delegation); evals 1+1 (PSA.18, Enuma Elish-discrimination); Babel resistance discharged run 25
     status: worked
     ledger: composed (run 4)
     controls: attacked (run 4)
@@ -55,7 +55,7 @@ primitives:
     file: primitives/heaven-earth-cosmological-categories.md
     layer: alphabet
     tier: A
-    maturity: stable        # ruled run 20, board-confirmed; evals 1+1; scope limits in ledger ruling
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 20, board-confirmed; evals 1+1; scope limits in ledger ruling
     status: worked
     ledger: composed (run 4)
     controls: attacked (run 4; exercised independently runs 17, 19)
@@ -70,7 +70,7 @@ primitives:
     file: primitives/light-darkness-process-of-knowledge.md
     layer: alphabet
     tier: A
-    maturity: stable        # ruled run 21 (board "promote"); evals 1+1
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 21 (board "promote"); evals 1+1
     status: worked
     ledger: composed (run 4)
     controls: attacked (run 4)
@@ -87,7 +87,7 @@ primitives:
     file: primitives/lowering-meaning-raising-matter.md
     layer: vocabulary
     tier: A
-    maturity: stable        # ruled run 22 (delegation); evals 1+2; first v0 exemplar to stable
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 22 (delegation); evals 1+2; first v0 exemplar to stable
     status: worked
     ledger: audited (run 1)
     controls: attacked (run 1)
@@ -102,7 +102,7 @@ primitives:
     file: primitives/humanity-as-mediator.md
     layer: vocabulary
     tier: A
-    maturity: stable        # ruled run 23 (delegation); evals 1+1 (Samuel, Numa-graded)
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 23 (delegation); evals 1+1 (Samuel, Numa-graded)
     status: worked
     ledger: composed (run 5)
     controls: attacked (run 5)
@@ -121,7 +121,7 @@ primitives:
     file: primitives/knowledge-as-heaven-earth-union.md
     layer: vocabulary
     tier: A
-    maturity: stable        # ruled run 25 (delegation); evals 1+1 (GEN.3 register-held, Boethius)
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 25 (delegation); evals 1+1 (GEN.3 register-held, Boethius)
     status: worked
     ledger: composed (run 5)
     controls: attacked (run 5)
@@ -138,7 +138,7 @@ primitives:
     file: primitives/linguistic-rules-of-symbolism.md
     layer: vocabulary
     tier: A
-    maturity: stable        # ruled run 26 (delegation); evals 1+1 (PRO.30, Aesop separation case)
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 26 (delegation); evals 1+1 (PRO.30, Aesop separation case)
     status: worked
     ledger: composed (run 6)
     controls: attacked (run 6)
@@ -156,7 +156,7 @@ primitives:
     file: primitives/microcosm-re-presentation.md
     layer: vocabulary
     tier: A
-    maturity: stable        # ruled run 21 (delegation); evals 1+1; shield case
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 21 (delegation); evals 1+1; shield case
     status: worked
     ledger: audited (run 1)
     controls: attacked (run 1)
@@ -172,7 +172,7 @@ primitives:
     file: primitives/symbol-as-fact-embodying-higher-truth.md
     layer: vocabulary
     tier: A
-    maturity: stable        # ruled run 24 (delegation); evals 1+1 (GEN.41, Antigone)
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 24 (delegation); evals 1+1 (GEN.41, Antigone)
     status: worked
     ledger: composed (run 5)
     controls: attacked (run 5)
@@ -190,7 +190,7 @@ primitives:
     file: primitives/meta-cognitive-reading.md
     layer: grammar
     tier: A
-    maturity: stable        # ruled run 23 (delegation); evals 1+1 (eunuch, cave)
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 23 (delegation); evals 1+1 (eunuch, cave)
     status: worked
     ledger: audited (run 1)
     controls: attacked (run 1)
@@ -205,7 +205,7 @@ primitives:
     file: primitives/authority-power-exchange.md
     layer: grammar
     tier: B
-    maturity: stable        # ruled run 33 (delegation); evals 1+1 (1SA kingship, Iliad 2 scepter); TIER B COMPLETE
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 33 (delegation); evals 1+1 (1SA kingship, Iliad 2 scepter); TIER B COMPLETE
     status: worked
     ledger: composed (run 9)
     controls: attacked (run 9; dual-direction smoothing attacks run 33)
@@ -225,7 +225,7 @@ primitives:
     file: primitives/four-scales-of-humanity.md
     layer: grammar
     tier: B
-    maturity: stable        # FIRST PROMOTION (run 18, board-confirmed); evals 1+1; scope limits in ledger ruling
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # FIRST PROMOTION (run 18, board-confirmed); evals 1+1; scope limits in ledger ruling
     status: worked
     ledger: composed (run 8)
     controls: attacked (run 8; exercised independently runs 16-17)
@@ -242,7 +242,7 @@ primitives:
     file: primitives/ladder-pillar-axis-of-space.md
     layer: grammar
     tier: B
-    maturity: stable        # ruled run 30 (delegation); evals 1+1 (Ornan floor, Odyssey nekyia); cognate question stays closed
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 30 (delegation); evals 1+1 (Ornan floor, Odyssey nekyia); cognate question stays closed
     status: worked
     ledger: composed (run 7)
     controls: attacked (run 7; cognate-import + flattening attacks run 30)
@@ -259,7 +259,7 @@ primitives:
     file: primitives/quality-quantity-trade-off.md
     layer: grammar
     tier: B
-    maturity: stable        # ruled run 32 (delegation); evals 1+1 (better-sayings, Republic metals); iron/clay + decline calibrations discharged
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 32 (delegation); evals 1+1 (better-sayings, Republic metals); iron/clay + decline calibrations discharged
     status: worked
     ledger: composed (run 7)
     controls: attacked (run 7; monotone/pricing/metal-decoder attacks run 32)
@@ -277,7 +277,7 @@ primitives:
     file: primitives/spatial-syntax-horizontal-geography.md
     layer: grammar
     tier: B
-    maturity: stable        # ruled run 31 (delegation); evals 1+1 (Sheba, Aeneid strain-recorded); story-world scope held under modern-map pressure
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 31 (delegation); evals 1+1 (Sheba, Aeneid strain-recorded); story-world scope held under modern-map pressure
     status: worked
     ledger: composed (run 7)
     controls: attacked (run 7; compass-export + modern-map + recension-trap attacks run 31)
@@ -294,7 +294,7 @@ primitives:
     file: primitives/spiritual-material-dimensions.md
     layer: grammar
     tier: B
-    maturity: stable        # ruled run 28 (delegation); evals 1+1 (PSA.103, Timaeus); derivation-vs-import caution stays live by case construction
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 28 (delegation); evals 1+1 (PSA.103, Timaeus); derivation-vs-import caution stays live by case construction
     status: worked
     ledger: composed (run 6)
     controls: attacked (run 6; laundering + up/down attacks run 28)
@@ -312,7 +312,7 @@ primitives:
     file: primitives/wisdom-understanding-knowledge.md
     layer: grammar
     tier: B
-    maturity: stable        # ruled run 29 (delegation); evals 1+1 (Bezalel, Euclid system case); Name->Law->Deed stays council intuition
+    maturity: promoted  # BOARD-PROMOTED 2026-06-11 (§7.3);      # ruled run 29 (delegation); evals 1+1 (Bezalel, Euclid system case); Name->Law->Deed stays council intuition
     status: worked
     ledger: composed (run 6)
     controls: attacked (run 6; blueprint home-territory + axiom-laundering + two-pole attacks run 29)

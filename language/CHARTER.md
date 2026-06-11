@@ -2,7 +2,7 @@
 artifact: phase2_goal_charter
 id: loc-phase2-charter
 version: 0.2.0
-status: ratified                # v0.1.0 ratified by Shane 2026-06-09
+status: ratified                # v0.1.0 ratified by Shane 2026-06-09; ALL amendment veto windows closed-accepted: v0.2.0-0.2.2 (2026-06-09), v0.2.3-0.2.4 (board, 2026-06-11)
 precedence: canonical-directive
 created: 2026-06-09
 ratified_by_user: true
@@ -69,7 +69,7 @@ amendments:
       mission/hierarchy amendments). Prohibitions re-scoped from blanket bans
       to provenance + decoder-core guard. Agent-native form-factor made a
       standing rule; index.yaml becomes the canonical agent entry point.
-    veto_window: open           # board may veto any part; see REVIEW-QUEUE #8
+    veto_window: closed-accepted  # board approved 2026-06-09 (queue #8); stale-open field corrected 2026-06-11
 state_file: STATE.yaml
 review_queue: REVIEW-QUEUE.md
 run_log: RUNLOG.md

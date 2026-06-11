@@ -3,7 +3,7 @@ id: symbol-as-fact-embodying-higher-truth
 title: Symbol as Fact Embodying Higher Truth
 layer: vocabulary
 tier: A
-maturity: stable        # ruled run 24 under standing delegation; rationale in arbiter_rulings
+maturity: promoted      # ruled stable run 24 under standing delegation; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/symbol-as-fact-embodying-higher-truth.md
   - ../../wiki/concepts/linguistic-rules-of-symbolism.md

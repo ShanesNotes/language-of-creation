@@ -1,6 +1,6 @@
 # Machine-readable Phase 2 state. Updated by every run (charter §4 step 5).
 charter_version: 0.2.4
-charter_ratified: true                # v0.1.0 Shane 2026-06-09; v0.2.0-0.2.2 ACCEPTED; v0.2.3-0.2.4 in veto window (queue #12, #15)
+charter_ratified: true                # v0.1.0 Shane 2026-06-09; v0.2.0-0.2.4 ALL ACCEPTED (v0.2.3-0.2.4 stale windows closed by board 2026-06-11)
 governance:
   board: shane                        # veto over everything; promoted; §1/§2-upper amendments
   arbiter: claude                     # rulings, optimize-and-implement, emerging->stable at bar
@@ -11,7 +11,7 @@ current_pass_status: OPEN             # Tier C 1/2 arms started: reconstruction 
 runs_completed: 43                    # run 43: eval-type ruling for method primitives (evals/README.md); first Tier C case (PRO.4:18-19 false-friend 'light', transfer-survived); mediator falsifier register clarification; deepen-vs-build RULED deepen-first (applications/mcp.md)
 last_run: 2026-06-11 run 43 (cycle 2 opens — Tier C eval-type ruling + first case; consolidation; deepen-first ruling)
 review_queue_open: 1                  # item 46 (run 43 veto window); item 45 closed (run 42 committed affbc9f; board chose opening (b))
-commit_gate: OPEN                     # run 43 UNCOMMITTED — board commit required (command in queue item 46); regen REQUIRED (primitives/ touched: reconstruction ledger + mediator falsifier); next run (44): diagram-as-visual-grammar first case (visual register per the run-43 ruling)
+commit_gate: OPEN                     # run 43 + board actions (core-set promotion; charter windows accepted) UNCOMMITTED — one batched board commit (command in queue item 46); regen REQUIRED (primitives/ touched: reconstruction ledger, mediator falsifier, 17 maturity fields); next run (44): diagram-as-visual-grammar first case (visual register per the run-43 ruling)
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to
@@ -26,6 +26,12 @@ commit_gate: OPEN                     # run 43 UNCOMMITTED — board commit requ
 # Read tool + board-side git remain the arbiters of truth
 board_delegation: standing (2026-06-10) — arbiter rules emerging->stable at the bar without per-case confirmation; each ruling veto-windowed; stable->promoted remains board-only
 promotion_review_pending: []          # delegation active; rulings issue as bars fill
+board_promotion: >-
+  2026-06-11 — BOARD PROMOTED THE CORE SET (charter §7.3, board-only act,
+  verbal): all 17 stable primitives (Tier A 10 + Tier B 7) stable ->
+  PROMOTED. Tier C stays emerging (ineligible until stable). §7.3 is MET;
+  v1 now turns on §7.2 alone (Tier C evals, arbiter-workable). Recorded in
+  each primitive's frontmatter, index.yaml, and the matrix below.
 derived_layer:
   path: language/derived/
   regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
@@ -39,23 +45,23 @@ authorized_passes:
 # controls: none | drafted-v0 | attacked
 # evals: counts of cases passed
 primitives:
-  lowering-meaning-raising-matter:   {tier: A, maturity: STABLE, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 2}}  # ruled stable run 22 (delegation); first v0 exemplar to stable; Carmel beyond-orbit case
-  meta-cognitive-reading:            {tier: A, maturity: STABLE, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 23 (delegation); eunuch ACT.8 + cave (debt discharged run 16; grc layer closed run 17)
-  microcosm-re-presentation:         {tier: A, maturity: STABLE, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 21 (first ruling under standing delegation); shield case = first ordered participatory survival
-  creation-as-language:              {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 24 (delegation); PSA.18 + Enuma Elish discrimination; Babel resistance test outstanding (ruling revisitable)
-  heaven-earth-cosmological-categories: {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 20, board-confirmed; scope limits in ledger ruling
-  knowledge-as-heaven-earth-union:   {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 25 (delegation); GEN.3 register-held + Boethius; Fall register stays OPEN
-  humanity-as-mediator:              {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 23 (delegation); Samuel 1SA.1-3 + Numa graded verdict
-  linguistic-rules-of-symbolism:     {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 26 (delegation); PRO.30 + Aesop separation; Tier A COMPLETE
-  symbol-as-fact-embodying-higher-truth: {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 24 (delegation); GEN.41 coexistence-off-anchor + Antigone
-  light-darkness-process-of-knowledge: {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 21, board-confirmed
-  spiritual-material-dimensions:     {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 28 (delegation); PSA.103 garment-parallel + Timaeus (import-quarantine; up/down defeater worked)
-  spatial-syntax-horizontal-geography: {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 31 (delegation); Sheba (recension trap held) + Aeneid (Crete misread-corrected; mobile-center strain recorded)
-  ladder-pillar-axis-of-space:       {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 30 (delegation); Ornan floor (angel between earth and heaven) + nekyia (two-oars contrast); cognate question stays closed
-  quality-quantity-trade-off:        {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 32 (delegation); better-sayings four-cell + Republic legislated trade-off; iron/clay + decline calibrations discharged
-  four-scales-of-humanity:           {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 2, participatory: 1}}  # stable (run 18); Daniel stone case adds biblical depth (run 19)
-  wisdom-understanding-knowledge:    {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 29 (delegation); Bezalel home-territory blueprint defeat + Euclid system case (participatory slot filled by system type per C4)
-  authority-power-exchange:          {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 33 (delegation) — TIER B COMPLETE; 1SA kingship + Iliad scepter; ruled Tier-B primitive run 9
+  lowering-meaning-raising-matter:   {tier: A, maturity: PROMOTED, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 2}}  # ruled stable run 22 (delegation); first v0 exemplar to stable; Carmel beyond-orbit case
+  meta-cognitive-reading:            {tier: A, maturity: PROMOTED, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 23 (delegation); eunuch ACT.8 + cave (debt discharged run 16; grc layer closed run 17)
+  microcosm-re-presentation:         {tier: A, maturity: PROMOTED, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 21 (first ruling under standing delegation); shield case = first ordered participatory survival
+  creation-as-language:              {tier: A, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 24 (delegation); PSA.18 + Enuma Elish discrimination; Babel resistance test outstanding (ruling revisitable)
+  heaven-earth-cosmological-categories: {tier: A, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 20, board-confirmed; scope limits in ledger ruling
+  knowledge-as-heaven-earth-union:   {tier: A, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 25 (delegation); GEN.3 register-held + Boethius; Fall register stays OPEN
+  humanity-as-mediator:              {tier: A, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 23 (delegation); Samuel 1SA.1-3 + Numa graded verdict
+  linguistic-rules-of-symbolism:     {tier: A, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 26 (delegation); PRO.30 + Aesop separation; Tier A COMPLETE
+  symbol-as-fact-embodying-higher-truth: {tier: A, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 24 (delegation); GEN.41 coexistence-off-anchor + Antigone
+  light-darkness-process-of-knowledge: {tier: A, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 21, board-confirmed
+  spiritual-material-dimensions:     {tier: B, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 28 (delegation); PSA.103 garment-parallel + Timaeus (import-quarantine; up/down defeater worked)
+  spatial-syntax-horizontal-geography: {tier: B, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 31 (delegation); Sheba (recension trap held) + Aeneid (Crete misread-corrected; mobile-center strain recorded)
+  ladder-pillar-axis-of-space:       {tier: B, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 30 (delegation); Ornan floor (angel between earth and heaven) + nekyia (two-oars contrast); cognate question stays closed
+  quality-quantity-trade-off:        {tier: B, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 32 (delegation); better-sayings four-cell + Republic legislated trade-off; iron/clay + decline calibrations discharged
+  four-scales-of-humanity:           {tier: B, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 2, participatory: 1}}  # stable (run 18); Daniel stone case adds biblical depth (run 19)
+  wisdom-understanding-knowledge:    {tier: B, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 29 (delegation); Bezalel home-territory blueprint defeat + Euclid system case (participatory slot filled by system type per C4)
+  authority-power-exchange:          {tier: B, maturity: PROMOTED, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 33 (delegation) — TIER B COMPLETE; 1SA kingship + Iliad scepter; ruled Tier-B primitive run 9
   language-of-creation-reconstruction: {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 0}}  # biblical arm filled run 43 (PRO.4 false-friend case under the run-43 eval-type ruling); participatory arm owed before the bar
   diagram-as-visual-grammar:         {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
 

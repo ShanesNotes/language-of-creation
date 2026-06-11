@@ -23,14 +23,20 @@ Close items by recording the decision inline; runs fold decisions in.
    (d) Deepen-vs-build (board-delegated): RULED DEEPEN-FIRST — build
    deferred until §7.2 met; rationale in applications/mcp.md. Next run
    (44): diagram-as-visual-grammar first case, visual register (part-ii
-   priority-six transcripts as staging material). Board may veto any part.
+   priority-six transcripts as staging material). Board may veto any part
+   of (a)-(d). **PLUS BOARD ACTS, same date (recorded, not veto-windowed —
+   board-only powers exercised directly):** (e) **§7.3 CORE-SET PROMOTION**
+   — all 17 stable primitives (Tier A 10 + Tier B 7) stable -> PROMOTED;
+   Tier C stays emerging; §7.3 MET — v1 now turns on §7.2 alone. (f) Stale
+   charter veto windows CLOSED-ACCEPTED: v0.2.3-0.2.4 (items 12, 15) and
+   the v0.2.0 frontmatter field corrected to its 2026-06-09 acceptance.
    **COMMIT COMMAND (board, host-side — regen REQUIRED, must print
-   "OK: 19 primitives"):**
+   "OK: 19 primitives"; one batched commit covers run 43 + board acts):**
    ```
    cd C:\Users\Shane\language-of-creation
    python language/derived/regenerate.py
    git add -A
-   git commit -m "Run 43: cycle 2 opens - Tier C eval-type ruling + first case (PRO.4 false-friend); mediator register clarification; deepen-first ruling"
+   git commit -m "Run 43 + board acts: cycle 2 opens (Tier C eval-type ruling, PRO.4 case, deepen-first); CORE SET PROMOTED (17); charter windows accepted"
    ```
 
 45. **[veto window + BOARD DECISION] Run 42 — P6 RULED CLOSED; CYCLE 1

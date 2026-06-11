@@ -3,7 +3,7 @@ id: heaven-earth-cosmological-categories
 title: Heaven / Earth
 layer: alphabet
 tier: A
-maturity: stable          # ruled run 20 (board-confirmed); see ledger arbiter_rulings
+maturity: promoted        # ruled stable run 20 (board-confirmed); BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/heaven-earth-cosmological-categories.md
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md

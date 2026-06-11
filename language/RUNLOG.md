@@ -18,6 +18,22 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-11 — BOARD ACTIONS (post-run 43, folded into the run-43 commit)
+
+Board (verbal, 2026-06-11): (1) **§7.3 CORE-SET PROMOTION** — the full
+stable set, all 17 Tier A/B primitives, `stable → promoted` (board-only
+power; first exercise of it). Tier C's two method primitives stay
+`emerging` — ineligible until they meet the stable bar. Recorded in every
+primitive frontmatter, index.yaml, and the STATE matrix; regen owed is
+unchanged (already required by run 43). **Charter §7 standing: 7.1, 7.3,
+7.4, 7.5 MET — v1 turns on §7.2 alone** (Tier C evals: reconstruction
+participatory arm + both diagram arms; arbiter-workable, deepen-first
+path already ruled). (2) **Stale charter veto windows closed-accepted**:
+v0.2.3–0.2.4 (queue items 12, 15) accepted; the v0.2.0 frontmatter
+`veto_window: open` field corrected to record its 2026-06-09 acceptance.
+Charter frontmatter and STATE updated; no directive text changed, no
+version bump (ratification status recorded, not directive amended).
+
 ## 2026-06-11 — Run 43 (CYCLE 2 OPENS: Tier C eval-type ruling + first case; consolidation; deepen-vs-build)
 
 **Slice declared.** Board direction received 2026-06-11 (closes queue item

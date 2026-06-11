@@ -17,6 +17,12 @@
 **Net: v1 is two arms short — Tier C transfer evals (arbiter-workable) and
 the board's promotion act. Everything else is in place.**
 
+> **ADDENDUM (2026-06-11, post-run 43):** §7.3 is now **MET** — the board
+> promoted the full 17-primitive stable set (RUNLOG board-actions entry).
+> §7.2 progressed: the eval-type ruling landed and reconstruction's
+> biblical arm filled (run 43). v1 turns on §7.2 alone: reconstruction's
+> participatory arm + both diagram-as-visual-grammar arms.
+
 ## Standing debts inventory (carried into cycle 2)
 
 - **Tier C evals** (§7.2): design transfer cases for the two method

@@ -3,7 +3,7 @@ id: spiritual-material-dimensions
 title: Spiritual / Material Dimensions
 layer: grammar
 tier: B
-maturity: stable        # ruled run 28 under standing delegation; rationale in arbiter_rulings
+maturity: promoted      # ruled stable run 28 under standing delegation; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/spiritual-material-dimensions.md
   - ../../wiki/concepts/heaven-earth-cosmological-categories.md

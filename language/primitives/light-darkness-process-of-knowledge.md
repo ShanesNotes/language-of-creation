@@ -3,7 +3,7 @@ id: light-darkness-process-of-knowledge
 title: Light / Darkness
 layer: alphabet
 tier: A
-maturity: stable          # ruled run 21 (board-confirmed); see ledger arbiter_rulings
+maturity: promoted        # ruled stable run 21 (board-confirmed); BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/light-darkness-process-of-knowledge.md
   - ../../wiki/concepts/heaven-earth-cosmological-categories.md

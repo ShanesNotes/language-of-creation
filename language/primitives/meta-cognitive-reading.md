@@ -3,7 +3,7 @@ id: meta-cognitive-reading
 title: Meta-Cognitive Reading
 layer: grammar
 tier: A
-maturity: stable        # ruled run 23 under standing delegation; rationale in arbiter_rulings
+maturity: promoted      # ruled stable run 23 under standing delegation; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/meta-cognitive-reading.md
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md

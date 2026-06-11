@@ -3,7 +3,7 @@ id: wisdom-understanding-knowledge
 title: Wisdom / Understanding / Knowledge
 layer: grammar
 tier: B
-maturity: stable        # ruled run 29 under standing delegation; rationale in arbiter_rulings
+maturity: promoted      # ruled stable run 29 under standing delegation; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/wisdom-understanding-knowledge.md
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md

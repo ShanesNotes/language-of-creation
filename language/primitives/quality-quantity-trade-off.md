@@ -3,7 +3,7 @@ id: quality-quantity-trade-off
 title: Quality / Quantity Trade-off
 layer: grammar
 tier: B
-maturity: stable        # ruled run 32 under standing delegation; rationale in arbiter_rulings
+maturity: promoted      # ruled stable run 32 under standing delegation; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/quality-quantity-trade-off.md
   - ../../wiki/concepts/spiritual-material-dimensions.md

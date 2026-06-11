@@ -3,7 +3,7 @@ id: four-scales-of-humanity
 title: Four Scales of Humanity
 layer: grammar
 tier: B
-maturity: stable          # ruled run 18 (first promotion); see ledger arbiter_rulings
+maturity: promoted        # ruled stable run 18 (first stable ruling); BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/four-scales-of-humanity.md
   - ../../wiki/concepts/humanity-as-mediator.md

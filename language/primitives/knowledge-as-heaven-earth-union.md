@@ -3,7 +3,7 @@ id: knowledge-as-heaven-earth-union
 title: Knowledge as Heaven–Earth Union
 layer: vocabulary
 tier: A
-maturity: stable        # ruled run 25 under standing delegation; rationale in arbiter_rulings
+maturity: promoted      # ruled stable run 25 under standing delegation; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md
   - ../../wiki/concepts/heaven-earth-cosmological-categories.md

@@ -3,7 +3,7 @@ id: creation-as-language
 title: Creation as Language (root axiom)
 layer: alphabet
 tier: A
-maturity: stable        # ruled run 24 under standing delegation; rationale in arbiter_rulings
+maturity: promoted      # ruled stable run 24 under standing delegation; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/creation-as-language.md
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md

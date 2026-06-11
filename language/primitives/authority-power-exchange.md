@@ -3,7 +3,7 @@ id: authority-power-exchange
 title: Authority / Power Exchange
 layer: grammar
 tier: B
-maturity: stable        # ruled run 33 under standing delegation; rationale in arbiter_rulings — TIER B COMPLETE
+maturity: promoted      # ruled stable run 33 under standing delegation — TIER B COMPLETE; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/authority-power-exchange.md
   - ../../wiki/concepts/lowering-meaning-raising-matter.md

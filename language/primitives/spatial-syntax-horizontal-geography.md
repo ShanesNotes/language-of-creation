@@ -3,7 +3,7 @@ id: spatial-syntax-horizontal-geography
 title: Spatial Syntax (Horizontal Geography)
 layer: grammar
 tier: B
-maturity: stable        # ruled run 31 under standing delegation; rationale in arbiter_rulings
+maturity: promoted      # ruled stable run 31 under standing delegation; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/spatial-syntax-horizontal-geography.md
   - ../../wiki/concepts/heaven-earth-cosmological-categories.md

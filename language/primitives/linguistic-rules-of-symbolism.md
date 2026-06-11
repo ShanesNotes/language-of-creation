@@ -3,7 +3,7 @@ id: linguistic-rules-of-symbolism
 title: Linguistic Rules of Symbolism (Generalization / Specialization)
 layer: vocabulary
 tier: A
-maturity: stable        # ruled run 26 under standing delegation; rationale in arbiter_rulings
+maturity: promoted      # ruled stable run 26 under standing delegation; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/linguistic-rules-of-symbolism.md
   - ../../wiki/concepts/symbol-as-fact-embodying-higher-truth.md

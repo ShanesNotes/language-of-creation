@@ -3,7 +3,7 @@ id: ladder-pillar-axis-of-space
 title: Ladder / Pillar — Axis of Space
 layer: grammar
 tier: B
-maturity: stable        # ruled run 30 under standing delegation; rationale in arbiter_rulings
+maturity: promoted      # ruled stable run 30 under standing delegation; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/ladder-pillar-axis-of-space.md
   - ../../wiki/concepts/spatial-syntax-horizontal-geography.md

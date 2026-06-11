@@ -3,7 +3,7 @@ id: lowering-meaning-raising-matter
 title: Lowering Meaning / Raising Matter
 layer: vocabulary
 tier: A
-maturity: stable          # ruled run 22 under board delegation; see ledger arbiter_rulings
+maturity: promoted        # ruled stable run 22 under board delegation; BOARD-PROMOTED 2026-06-11 (§7.3 core set)
 source_concepts:
   - ../../wiki/concepts/lowering-meaning-raising-matter.md
   - ../../wiki/concepts/heaven-earth-cosmological-categories.md
