@@ -7,11 +7,11 @@ governance:
   since: 2026-06-09
 cycle: 1
 current_pass: P6-packaging
-current_pass_status: in_progress      # run 39 (slice 1, schema validation) DONE: artifacts passed 19/19; schemas amended to v0.3 (serialization honesty; charter-bar alignment); next slice: consumption surface + eval-case schema
-runs_completed: 39                    # run 39: programmatic validation over derived layer — zero artifact failures; 3 instrument-side findings fixed (path determinism in regenerate.py; ledger serialization note; maturity.stable drift)
-last_run: 2026-06-11 run 39 (P6 slice 1 — schema validation; schemas v0.3; regenerate.py path normalization)
-review_queue_open: 1                  # item 42 (run 39 veto window); item 41 closed (2255d42)
-commit_gate: OPEN                     # run 39 UNCOMMITTED — board commit required before run 40 (command in queue item 42); regen REQUIRED (regenerate.py changed — derived file fields normalize to forward slashes)
+current_pass_status: in_progress      # run 40 (slice 2, consumption surface) DONE: USING.md + eval-case schema + strength-marker ruling + index load_order; remaining: fresh-agent gate + MCP spec draft (slice 3, run 41)
+runs_completed: 40                    # run 40: consumption surface composed — USING.md (operational protocol, verdict-shape interface), schemas/eval-case.schema.yaml (drafted from the 29-case record; strength markers ruled), FINDINGS §5 decision marked
+last_run: 2026-06-11 run 40 (P6 slice 2 — consumption surface; USING.md born; eval-case schema 0.1)
+review_queue_open: 1                  # item 43 (run 40 veto window); item 42 closed (9decade)
+commit_gate: OPEN                     # run 40 UNCOMMITTED — board commit required before run 41 (command in queue item 43); NO regen needed (primitives/ untouched)
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to

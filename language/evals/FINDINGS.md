@@ -205,8 +205,12 @@ four-cell structure (better-sayings), the blocked-road junction
 - ~~Verdict-shape settling~~ **MET run 34.** Twelve further cases, no
   eighth shape (three sub-modes of shape 1 named in §1). P6 packaging
   is no longer blocked by taxonomy growth.
-- NEW (run 34): graded condition-strength — a transfer can meet a
+- ~~NEW (run 34): graded condition-strength — a transfer can meet a
   falsifier condition at lower resolution than its biblical anchor
   (sub-mode 1b). P6 should decide whether verdict records carry a
   per-condition strength marker, and P5 should watch whether thin
-  conditions correlate with later failures.
+  conditions correlate with later failures.~~ **DECIDED run 40:**
+  markers required on reduced-resolution conditions (rule in
+  `schemas/eval-case.schema.yaml` strength_markers; surface in
+  USING.md §3). The thin-condition/later-failure correlation stays a
+  standing watch item for future cycles.

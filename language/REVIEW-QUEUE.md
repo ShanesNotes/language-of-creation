@@ -7,6 +7,27 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+43. **[veto window] Run 40 — P6 consumption surface: USING.md +
+   eval-case schema; strength markers ruled.** (a) `language/USING.md`
+   composed: C0 verbatim first, six-step operational reading procedure with
+   STOP conditions, pre-stated disciplines (defeater / non-instance / C9
+   check) as an explicit step, the seven verdict shapes + 1a/1b/1c
+   sub-modes installed as the reporting interface, never-do list with the
+   root-ground limit. (b) `schemas/eval-case.schema.yaml` 0.1 drafted FROM
+   the 29 exercised cases (legacy aliases noted; no case rewritten); foil
+   minimums; C9 cases must stage the content-overlap foil. (c) RULING (the
+   FINDINGS §5 open decision): per-condition strength markers required on
+   reduced-resolution conditions, by-negation noted, never grounds to relax
+   an arm; all-reduced readings presumed near-miss. (d) index.yaml
+   load_order routes apply/evaluate jobs through USING.md. Board may veto
+   any part. **COMMIT COMMAND (board, host-side — no regen needed,
+   primitives/ untouched):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   git add -A
+   git commit -m "Run 40: P6 consumption surface - USING.md, eval-case schema 0.1, strength-marker ruling, index load_order"
+   ```
+
 42. **[veto window] Run 39 — P6 schema validation: artifacts pass 19/19;
    schemas amended to v0.3.** Programmatic validation over the correct
    derived layer found ZERO artifact failures (required fields, enums,
@@ -27,6 +48,8 @@ Close items by recording the decision inline; runs fold decisions in.
    git add -A
    git commit -m "Run 39: P6 schema validation - artifacts pass; schemas v0.3 (serialization honesty, charter-bar alignment); regenerate.py path determinism"
    ```
+   → CLOSED 2026-06-11: board committed as `9decade`; regen ran (file
+   fields normalized — verified at run-40 gate check).
 
 41. **[veto window] Run 38 — P5 RULED CLOSED; P6-packaging opened.**
    Closure sweep run over the first correct derived layer: all 19

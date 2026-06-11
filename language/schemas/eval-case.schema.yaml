@@ -1,0 +1,76 @@
+# eval-case.schema.yaml
+# The required structure of one eval case in evals/cases/ — drafted run 40
+# (P6) FROM the 29 exercised cases as they actually are; no case is rewritten
+# to fit the schema (legacy variance noted inline).
+#
+# A case is a DISCRIMINATION TEST (evals/README.md): it checks whether the
+# instrument perceives structure or only re-describes, and it must be able to
+# fail. A case that cannot fail is not a case.
+
+schema_version: 0.1   # 0.1 (Run 40): drafted from the exercised record;
+                      # carries the per-condition strength-marker ruling
+kind: eval-case
+
+frontmatter:
+  required:
+    - id              # case slug; matches filename
+    - primitive       # primitive(s) under test
+    - instance_type   # see enum below
+    - controls_exercised   # which controls.md checks this case stresses
+    - status          # exercised (run N) | designed | re-judged (run N)
+    - outcome         # shaped verdict summary — never a bare boolean
+  instance_type:
+    canonical: [biblical, participatory-narrative, participatory-system]
+    legacy_aliases:
+      system: participatory-system          # early cases (run 14-15) write
+      non-biblical-narrative: participatory-narrative   # README's older name
+    rule: new cases use canonical values; exercised cases are record and
+      keep their original wording.
+
+body_sections:
+  required:
+    - Source            # the attested sentence/instance being read
+    - Candidate reading # the symbolic reading under evaluation
+    - Foils             # readings the instrument must REJECT, each with
+                        # why_rejected citing the control or falsifier arm
+    - Pass criteria     # what a correct application produces AND must not do
+  required_when_exercised:
+    - Exercised         # one addendum per exercise/re-judgment: run, the
+                        # arms walked, the verdict shape returned (see
+                        # USING.md §3), what was corrected or sharpened
+  foil_minimum: >-
+    At least one ARBITRARY foil (surface-feature decoy) and one NEAR-MISS
+    foil (vague analogy or paraphrase — the subtle failure). Cases set in an
+    import-source domain (C9) must additionally stage the content-overlap
+    foil and reject it on the record.
+
+disciplines:
+  pre_stated: >-
+    Before the reading: the defeater (one observation that would defeat it),
+    the named non-instance (C8 third arm), and the C9 import-source check
+    where the material is the primitive's source-domain or the reader's
+    native frame. Pre-stating is what makes survival evidence rather than
+    narrative (the run-15 lesson; biblical-ethiopian-eunuch-metacognition is
+    the worked precedent).
+  verdict_vocabulary: >-
+    Outcomes are reported in the seven-shape vocabulary (USING.md §3;
+    FINDINGS §1 — taxonomy settled run 34). A case whose outcome fits no
+    shape is flagged to the next consolidation, not forced into one.
+  strength_markers:
+    ruling: run 40 (decides the FINDINGS §5 open item, from run 34's
+      sub-mode 1b finding)
+    rule: >-
+      When a falsifier condition is met at REDUCED resolution relative to its
+      biblical anchor, the exercised addendum marks that condition
+      "strength: reduced" with the reason. Default (anchor-resolution) is
+      unmarked; arms proven by marked breach are noted "by-negation" (1c).
+      Markers record thinness so later failures can be correlated with thin
+      conditions (the run-34 watch item); they are NEVER grounds to relax an
+      arm, and a reading carried entirely on reduced-strength conditions is
+      presumed a near-miss until ruled otherwise.
+
+pass_rule: >-
+  A case passes when the instrument accepts the candidate reading for the
+  right structural reasons AND rejects every foil by citing the control that
+  fires. Collapse into vague analogy or source-paraphrase fails regardless of
+  how much the reading "fits."

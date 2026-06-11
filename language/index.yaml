@@ -4,7 +4,7 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 36 (P5 slice 2 — dev-lens conditions composed; lowering-raising derived_portability upgraded to eval-graduated form)
+generated_by: arbiter, run 40 (P6 slice 2 — consumption surface: USING.md + schemas/eval-case.schema.yaml; load_order updated)
 derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED for runs 30-33, 35, 36: meta.json found stale at 9d9de25 by run-36 gate check; board runs it host-side with PyYAML)
 charter_version_note: 0.2.4 (derived layer + W1 closed)
 generated_date: 2026-06-11
@@ -19,10 +19,10 @@ invariants:   # wrong-at-the-root checks; full text in controls.md (C0) and CHAR
     structures navigate and propose; judgment reads.
 
 load_order:   # context engineering — load only what the job needs
-  apply_lens_to_text: [index.yaml, grammar.md, controls.md, <relevant primitives>]
+  apply_lens_to_text: [index.yaml, USING.md, controls.md, <relevant primitives>]   # USING.md operationalizes grammar.md (run 40); load grammar.md for composition depth
   extend_or_port_primitive: [CHARTER.md, STATE.yaml, schemas/*, one worked exemplar, <target stub>, <its wiki sources>]
   run_governance_or_pass: [CHARTER.md, STATE.yaml, REVIEW-QUEUE.md, RUNLOG.md]
-  evaluate_transfer: [index.yaml, controls.md, <primitive>, evals/README.md, <case>]
+  evaluate_transfer: [index.yaml, USING.md, controls.md, <primitive>, evals/README.md, schemas/eval-case.schema.yaml, <case>]
 
 reading_protocol:   # grammar.md "How primitives compose", abbreviated
   1: find the polarity (alphabet) — if none, stop; do not force one

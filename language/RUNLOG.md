@@ -18,7 +18,61 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
-## 2026-06-11 — Run 39 (P6 slice 1: schema validation)
+## 2026-06-11 — Run 40 (P6 slice 2: consumption surface)
+
+**Slice declared.** Per run 39's next-run line. Scope: (1) the
+doc-use guide and reading protocol composed as `language/USING.md` —
+grammar.md's "How primitives compose" made into an operational
+procedure with stop conditions, the FINDINGS verdict-shape vocabulary
+folded in as the instrument's INTERFACE (FINDINGS §1 finding: treat
+the shapes as interface from P6 onward), controls as in-procedure
+checks; (2) `schemas/eval-case.schema.yaml` drafted from the
+exercised record's actual conventions (the P6 debt named run 39),
+carrying the PER-CONDITION STRENGTH-MARKER ruling (the FINDINGS §5
+open decision): markers required when a condition is met at reduced
+resolution (sub-mode 1b), never used to smooth; (3) index.yaml
+load_order updated to carry the new surface. MCP spec stays
+proposal-only and deferred to slice 3 with the fresh-agent gate.
+Discipline: USING.md is instrument, not evidence — it cites grammar/
+controls/FINDINGS rather than restating ledgers; nothing in it may
+soften the hierarchy invariant (C0 verbatim at the top). Gate: a
+reader following USING.md alone reaches the same procedure the
+grammar + controls + FINDINGS record requires; the eval-case schema
+describes the 29 exercised cases as they are (legacy aliases noted,
+no case rewritten).
+
+**Closed.** What changed: `language/USING.md` composed — C0 verbatim
+at the head, the four-step reading order expanded to six operational
+steps with STOP conditions (stopping = shapes 4/5, a result), the
+pre-stated disciplines (defeater, non-instance, C9 check) made step 3
+rather than scattered habits, the seven verdict shapes + 1a/1b/1c
+sub-modes installed as the reporting interface, the never-do list
+drawn from the controls with the run-35 root-ground limit included.
+`schemas/eval-case.schema.yaml` drafted from the record: frontmatter
+and body sections as the 29 cases actually carry them,
+instance_type canonicalized with legacy aliases (early cases keep
+their wording — record is record), foil minimums (arbitrary +
+near-miss; C9 cases must stage the content-overlap foil), and the
+STRENGTH-MARKER RULING: reduced-resolution conditions are marked with
+reasons, by-negation arms noted, markers never relax an arm, and a
+reading carried entirely on reduced conditions is presumed near-miss.
+FINDINGS §5 bullet marked decided (watch item stays standing).
+index.yaml load_order updated (apply_lens_to_text and
+evaluate_transfer now route through USING.md). What resisted:
+nothing structural; one honesty point — USING.md restates control
+substance in compressed form, which risks drift if controls.md
+changes; mitigation recorded here: USING.md cites C-numbers
+everywhere so a future edit to controls.md greps its dependents.
+**Next run (41): P6 slice 3 — the fresh-agent gate + MCP spec
+draft.** Gate design: a fresh agent (subagent, clean context) is
+given ONLY language/ and one unseen text, and must produce a shaped
+verdict with pre-stated disciplines; graded against USING.md §2-3 by
+the lead model. Then the MCP spec draft (proposal-only per charter
+§1: surfaces candidate patterns, judgment confirms; decoder-shaped
+interface, discipline-shaped core). Tier C method-primitives get
+their P6 exercise in that gate run (run-34 rationale). BOARD GATE
+FIRST: commit run 40 (queue item 43; no regen — primitives/
+untouched).
 
 **Slice declared.** P6 opens per run 38's closure ruling. Scope:
 (1) all 19 primitives validated against `schemas/primitive.schema.yaml`
