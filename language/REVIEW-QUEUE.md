@@ -7,6 +7,30 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+32. **[veto window] Run 29 — w-u-k stable (thirteenth); incident closed.**
+   (a) `wisdom-understanding-knowledge` ruled **stable** under standing
+   delegation: Bezalel (EXO.31/35-36 — blueprint foil defeated in its home
+   territory beside EXO.25-30; "ability to teach" as new knowing-product
+   exhibit; OSB skill/perception oscillation carried) + Euclid Elements
+   Book I (system type — axiom-simile overlap QUARANTINED, run-28 pattern's
+   second use; Problem/Theorem done-vs-proved as the text's own
+   artifact/knowing sort; two-pole reduction declined per next_test).
+   (b) Sonnet-routed W1 edits landed run-28 tracker debts in two wiki
+   concept trackers (ch021 register; PSA.103 garment datum) — syntheses
+   untouched. (c) `regenerate.py` now FAILS LOUD on missing PyYAML or
+   unparsed ledgers (run-28 degradation can't recur); board's repair
+   committed d52e31d. Board may veto the ruling. **COMMIT COMMAND
+   (board, host-side):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   python language/derived/regenerate.py
+   git add -A
+   git commit -m "Run 29: w-u-k stable (Bezalel + Euclid); W1 tracker debts landed; regenerate.py fail-loud guard"
+   ```
+   (derived regen owed — primitives/ touched run 29)
+
+## Closed
+
 31. **[veto window] Run 28 — merge flag discharged; twelfth stable.**
    (a) Quality-quantity merge ruling: KEPT SEPARATE — run 28's corpus grep
    found the trade-off recurring at ch021 in Pageau's own voice ("empires...
@@ -26,8 +50,9 @@ Close items by recording the decision inline; runs fold decisions in.
    git commit -m "Run 28: q-q merge flag discharged (ch021 register); spiritual-material stable (PSA.103 + Timaeus pair)"
    ```
    (derived regen owed — primitives/ touched; never run in-sandbox)
-
-## Closed
+   → CLOSED 2026-06-11: board committed as `9d9de25`. NOTE: the derived regen
+   in that commit ran without PyYAML and degraded silently — repair command
+   issued; fail-loud guard added run 29.
 
 30. **[veto window] Run 27 — the findings layer.** Both forks approved;
    consolidation taken first. New file: `language/evals/FINDINGS.md` —

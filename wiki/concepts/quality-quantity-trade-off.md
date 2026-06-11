@@ -2,7 +2,7 @@
 type: concept
 created: 2026-05-24
 updated: 2026-05-27
-sources: [council-synthesis-ch012, council-synthesis-ch013, council-synthesis-ch016, council-synthesis-ch024, council-synthesis-ch025]
+sources: [council-synthesis-ch012, council-synthesis-ch013, council-synthesis-ch016, council-synthesis-ch024, council-synthesis-ch025, council-synthesis-ch021]
 tags: [loc, pageau, cosmology, vertical-space]
 maturity: emerging
 confidence: medium
@@ -33,13 +33,14 @@ Chapter 25 adds a food/offering register through Pageau's spiritual, animal, veg
 - [[council-synthesis-ch016]]: Chapter 16 describes manna/seed as concentrated divine language or information: high meaning, low corporeality.
 - [[council-synthesis-ch024]]: Chapter 24 presents authority/power as a possible quality/quantity relation: concentrated authority descends into distributed institutional power.
 - [[council-synthesis-ch025]]: Chapter 25 diagrams a spiritual/animal/vegetable/mineral hierarchy and uses it to explain Abel's animal offering and Cain's ground-fruit offering.
+- [[council-synthesis-ch021]]: Chapter 21 extends the trade-off to a historical register: "the layers of the body are translated into a series of empires that gradually become less coherent as they grow in power and size... the empires that succeed it can only increase in corporeality at the price of their spiritual coherence" (corpus/pageau/chapters/ch021/text.md, ~lines 44-48). Head "made from the brightest and rarest of metals," lower levels "harder and more common metals" (~lines 25-30). Council synthesis directed: "watch historical descent as a new register of the same trade-off." Hedge carried verbatim: "Daniel's own movement includes divine interruption and replacement, not only decline" — the historical register must not erase the stone.
 
 ## Contradictions / Tensions
 
 - The trade-off may belong inside `spiritual-material-dimensions` rather than as a long-term separate concept unless it recurs.
 - The local Daniel wording includes appearance/excellence and copper/brass tensions that affect how brightness and material quality are described.
 - The trade-off should not become a general theory of value or economics unless Pageau develops it.
-- The iron/clay feet may complicate the pattern, but Chapter 12 does not yet interpret them.
+- The iron/clay feet may complicate the pattern, but Chapter 12 does not yet interpret them. Ch021 quotes Daniel's own interpretation ("a divided kingdom, strong and partly broken") without separately theorizing the mixture.
 - Chapter 13 may be an analogy rather than a direct repetition, so recurrence remains provisional.
 - Chapter 16 strengthens the concentrated-seed side but does not yet repeat the exact quality/quantity phrase.
 - Chapter 24 may give the trade-off a political/institutional register, but this should not become a general theory of hierarchy before later tests.
@@ -62,7 +63,7 @@ Chapter 25 adds a food/offering register through Pageau's spiritual, animal, veg
 
 ## Questions Before Stabilization
 
-- Does Pageau use quality/quantity language again?
+- Does Pageau use quality/quantity language again? Ch021 confirms the pattern recurs in a historical register (Nebuchadnezzar's dream reread as empire sequence).
 - Does rarity/commonness become a stable part of vertical symbolic reading?
 - How does this trade-off relate to corporeality, brightness, opacity, and complexity?
 - Do the iron/clay feet qualify the trade-off?
@@ -82,5 +83,8 @@ Chapter 25 adds a food/offering register through Pageau's spiritual, animal, veg
     quality/quantity phrase ever recurs verbatim (the tracker's first
     stabilization question) is unledgered for Parts IV-VI
   - the iron/clay feet question was never taken up
+- Ch021 evidence landed run 28 (Phase-2 loop, W1-tracker-update): historical
+  register confirmed; council synthesis directive from wiki/sources/council-synthesis-ch021.md
+  discharged; merge flag (P3, flagged at primitives arbiter_rulings run 28) cleared.
 - Machine-readable record: `language/derived/primitives.jsonl` (id: quality-quantity-trade-off);
   relations in `language/derived/graph.json`.

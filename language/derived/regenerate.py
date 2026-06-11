@@ -25,7 +25,14 @@ import json, os, re, subprocess, sys
 try:
     import yaml
 except ImportError:
-    yaml = None
+    # Fail-loud guard (run 29 incident): the run-28 regen on a host Python
+    # without PyYAML silently degraded the committed derived layer (empty
+    # graph edges, null tiers, ledger_parse_ok false). A degraded regen is
+    # worse than no regen — abort instead.
+    sys.stderr.write(
+        "FATAL: PyYAML is required — refusing to write a degraded derived "
+        "layer (run-28 incident). Fix: pip install pyyaml\n")
+    sys.exit(1)
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 PRIM_DIR = "language/primitives"
@@ -146,6 +153,15 @@ def main():
         for ref in sorted(set(SCRIPTURE_RE.findall(ledger_raw or "") if ledger is None
                               else SCRIPTURE_RE.findall(yaml.safe_dump(ledger) if yaml else ""))):
             scripture.setdefault(ref, []).append(pid)
+
+    # Fail-loud guard (run 29): a record with an unparsed ledger means a
+    # malformed primitive or a broken parser — abort rather than commit
+    # degraded output. Fix the primitive (or the parser), then rerun.
+    bad = [r["id"] for r in records if not r["ledger_parse_ok"]]
+    if bad:
+        sys.stderr.write("FATAL: ledger failed to parse for: %s — refusing "
+                         "to write degraded derived layer.\n" % ", ".join(bad))
+        sys.exit(1)
 
     records.sort(key=lambda r: r["id"])
     with open(os.path.join(OUT_DIR, "primitives.jsonl"), "w", encoding="utf-8") as f:

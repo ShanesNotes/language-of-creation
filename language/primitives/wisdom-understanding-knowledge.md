@@ -3,7 +3,7 @@ id: wisdom-understanding-knowledge
 title: Wisdom / Understanding / Knowledge
 layer: grammar
 tier: B
-maturity: emerging
+maturity: stable        # ruled run 29 under standing delegation; rationale in arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/wisdom-understanding-knowledge.md
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md
@@ -120,11 +120,14 @@ tracker_debt:
   - the cosmic tree / spatial axis deferral was never closed out against
     the later space chapters
 next_test: >-
-  A passage where all three roles must be found separately or the reading
-  declined — the falsifier's three-role condition exercised against a text
-  with only a two-pole exchange (the corpus's own lowering/raising cases
-  are the near neighbors to discriminate against). Tracker candidate:
-  whether wisdom-as-seed recurs beyond ch016 in unledgered chapters.
+  The two-pole discrimination was exercised run 29 in reverse (Euclid:
+  the polarity falsifiers fail while the three roles stand — see
+  system-euclid-elements-wisdom-triad). Still owed in forward form: a
+  text with ONLY a two-pole exchange that the triad reading must
+  decline. Tracker candidate: whether wisdom-as-seed recurs beyond
+  ch016 in unledgered chapters (Parts IV-VI unswept). New portable
+  test candidates for condition 4, awaiting recurrence: teachability
+  (EXO.35:34) and done-vs-proved sorting (Euclid's closing formulas).
 adversarial_audit:
   - date: 2026-06-09
     run: 6
@@ -141,6 +144,52 @@ adversarial_audit:
       knowing-product, not an artifact or running state; the three roles
       must be irreducible to a two-pole exchange. Blueprint and
       plan/do/check made the calibration rejections.
+  - date: 2026-06-11
+    run: 29
+    attack: >-
+      Three staged in-case attacks. (a) The blueprint foil run in its
+      HOME TERRITORY — the Bezalel case sits beside Scripture's most
+      detailed specification (EXO.25-30), so "instructions = wisdom,
+      labor = understanding, tabernacle = knowledge" had its best
+      possible ground. (b) Axiom-word laundering — the Euclid case was
+      set in the source-domain of Pageau's own "axiom-like" simile to
+      see whether verbal overlap would be accepted as confirmation.
+      (c) Two-pole costume — Euclid read as heaven/earth union to test
+      whether the triad collapses into an exchange.
+    outcome: >-
+      (a) Rejected, and by the text itself: 31:6 hangs the making on
+      the endowment ("so that they may make all I commanded"), so
+      spec-as-wisdom renders the Spirit-filling redundant; conditions
+      2 and 4 fire as designed. (b) Rejected by pre-stated quarantine
+      (run 28's pattern, second use): simile source-domain overlap is
+      non-evidence; only the role-structure counts. (c) Declined
+      correctly: the polarity falsifiers fail on Euclid while the
+      three roles stand — the next_test's two-pole discrimination
+      exercised in reverse. New condition-4 exhibits found in both
+      texts: teachability (EXO.35:34) and the Problem/Theorem
+      done-vs-proved sort (Casey l.371).
+arbiter_rulings:
+  - date: 2026-06-11
+    run: 29
+    ruling: emerging -> stable
+    authority: standing board delegation (2026-06-10, recorded run 21); veto-windowed
+    rationale: >-
+      The charter bar is met. Biblical: Bezalel (EXO.31:1-6, 35:30-36:2
+      — beyond ledger orbit; the three roles distributed by the
+      passage's own job description; blueprint foil defeated in home
+      territory; OSB skill/perception oscillation carried under
+      condition 5, not smoothed). Transfer: Euclid Elements Book I
+      (system type — roles in the system's own apparatus; axiom-word
+      overlap quarantined; two-pole reduction declined per the
+      ledger's next_test). Falsifier attacked run 6 (blueprint pass)
+      and exercised in both cases. Council disagreements preserved
+      untouched: Name->Law->Deed remains a council intuition (neither
+      case touches chs 22-23); understanding's double-facing tension
+      is exercised, not resolved; the cosmic-tree deferral stands.
+      Translation tension is not merely stated but now WORKED
+      (EXO.28:3 perception; 35:35 skill). Scope limits carried: Parts
+      IV-VI recurrence unswept (tracker_debt); the ruling does not
+      extend the primitive past its ledgered field.
 ```
 
 ## Controls

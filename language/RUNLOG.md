@@ -18,6 +18,57 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-11 — Run 29 (P4 slice 13: wisdom-understanding-knowledge pair)
+
+**Slice declared.** Pass P4-evals; run 28's preferred next-run option.
+Scope: (1) the `wisdom-understanding-knowledge` pair — one biblical case
+beyond the ledger's orbit (Proverbs/Exodus-Name fields are IN orbit and
+excluded; candidates scouted by haiku from the corpus) and one
+transfer case (non-biblical narrative or system), with the falsifier's
+three-role condition exercised against two-pole near-neighbors per the
+ledger's own next_test; (2) sonnet-routed W1 side-task — land the run-28
+tracker debts (ch021 historical-descent register; PSA.103
+garment-parallel observation) in the two wiki concept trackers, every
+edit citing its synthesis or ledger line, council syntheses untouched;
+(3) incident response — `derived/regenerate.py` gains a fail-loud guard
+(the run-28 host regen ran without PyYAML and silently degraded the
+committed derived layer; repair command issued to board). Model routing
+per charter §3: haiku scouts, sonnet mechanical edits, composition and
+rulings stay with the lead. Intended gate: both cases exercised with
+foils rejected by named controls; tracker edits cite their lines; the
+guard makes degraded regen impossible.
+
+**Closed.** The routing worked as the charter intends: haiku scouted 59
+triad-vocabulary hits down to ten clusters, sonnet landed both W1
+tracker debts with citations, and the lead spent its budget on case
+design and the two rulings. Bezalel was chosen as the blueprint foil's
+home territory — beside Scripture's most detailed specification, the
+foil had its best ground and still failed, by the text's own economy
+(31:6 hangs the making on the endowment; spec-as-wisdom renders the
+Spirit-filling redundant). Finds: "ability to teach" (35:34) as a
+portable condition-4 exhibit (artifacts can't be taught into another
+heart; knowing can), and the tracker's standing translation tension
+WORKED rather than recited (28:3 "wisdom and perception"; 35:35
+"skill"). Euclid ran the next_test in reverse: the two-pole costume
+foil fails the polarity primitives' own falsifiers while the three
+roles stand — and the system's closing formulas ("required to be
+done" vs proved) turned out to sort artifact-products from
+knowing-products in the text's own voice. The run-28 quarantine
+pattern got its second worked use (axiom-simile source-domain ruled
+non-evidence); two uses make it a serious candidate for named control
+vocabulary at the next consolidation. w-u-k ruled STABLE (thirteenth;
+veto-windowed, queue item 32). Incident closed: the run-28 derived
+degradation (host regen without PyYAML) was repaired by the board
+(d52e31d) and regenerate.py now aborts on missing PyYAML or unparsed
+ledgers. **Next run (30): Tier B coverage continues** — remaining
+emerging B-primitives: `quality-quantity-trade-off` (pair pre-designed:
+iron/clay in-corpus exercise + mass-produced-excellence decline case),
+`spatial-syntax-horizontal-geography`, `ladder-pillar-axis-of-space`,
+`authority-power-exchange`. Suggested: ladder-pillar + spatial-syntax
+share the journey/axis field and could scout together (haiku); compose
+one pair per run as usual. BOARD GATE FIRST: commit run 29 (queue item
+32; derived regen owed — primitives/ touched).
+
 ## 2026-06-11 — Run 28 (P4 slice 12: merge ruling + spiritual-material pair)
 
 **Slice declared.** Pass P4-evals, per run 27's next-run line. Scope, in

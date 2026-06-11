@@ -38,6 +38,7 @@ Chapter 29 develops horizontal space directly. Northern height and southern dept
 - [[council-synthesis-ch025]]: Chapter 25 diagrams spiritual, animal, vegetable, and mineral as a vertical hierarchy and places Abel/Cain offerings within it.
 - [[council-synthesis-ch027]]: Chapter 27 maps heaven-earth mediation into temple layout through altar/tent, bread/lamp, ark, and holy-place boundaries.
 - [[council-synthesis-ch029]]: Chapter 29 maps heaven-earth mediation into north/south geography: north as height/heaven, south as depth/earth, and Canaan/Shem/Israel as center.
+- [Phase-2-loop, run 28 — not a council synthesis]: PSA.103 OSB (Hebrew 104) stages the inverse double-gradient by parallel wording: "light as with a garment" above (PSA.103:2) and "the deep like a garment is His covering" below (PSA.103:6) — same covering function at opposite gradient-ends. Brightness vocabulary recurs at the human middle ("brighten his face with oil... bread strengthens man's heart," PSA.103:15). Source: language/evals/cases/biblical-psalm103-spiritual-material.md. Observation only; not promoted to rule. Sea panel (PSA.103:25-26) declined as in-text non-instance.
 
 ## Contradictions / Tensions
 

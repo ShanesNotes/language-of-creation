@@ -4,8 +4,8 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 28 (spiritual-material stable; q-q merge flag discharged)
-derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 28; board runs it host-side)
+generated_by: arbiter, run 29 (w-u-k stable; fail-loud guard on regenerate.py)
+derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 29; board runs it host-side with PyYAML)
 charter_version_note: 0.2.4 (derived layer + W1 closed)
 generated_date: 2026-06-11
 charter_version: 0.2.4
@@ -310,10 +310,10 @@ primitives:
     file: primitives/wisdom-understanding-knowledge.md
     layer: grammar
     tier: B
-    maturity: emerging
+    maturity: stable        # ruled run 29 (delegation); evals 1+1 (Bezalel, Euclid system case); Name->Law->Deed stays council intuition
     status: worked
     ledger: composed (run 6)
-    controls: attacked (run 6)
+    controls: attacked (run 6; blueprint home-territory + axiom-laundering + two-pole attacks run 29)
     falsifier_core: >-
       ALL necessary: three irreducible roles (compact principle-bearer,
       stretching/supporting development, resulting knowing) — two-pole
@@ -393,6 +393,8 @@ evals:
   participatory-aesop-ants-linguistic-rules: {file: evals/cases/participatory-aesop-ants-linguistic-rules.md, kind: participatory-narrative, status: exercised-run-26, outcome: transfer-survived-as-separation}
   biblical-psalm103-spiritual-material: {file: evals/cases/biblical-psalm103-spiritual-material.md, kind: biblical, status: exercised-run-28, outcome: transfer-survived}
   participatory-timaeus-spiritual-material: {file: evals/cases/participatory-timaeus-spiritual-material.md, kind: participatory-narrative, status: exercised-run-28, outcome: transfer-survived}
+  biblical-bezalel-wisdom-triad: {file: evals/cases/biblical-bezalel-wisdom-triad.md, kind: biblical, status: exercised-run-29, outcome: transfer-survived}
+  system-euclid-elements-wisdom-triad: {file: evals/cases/system-euclid-elements-wisdom-triad.md, kind: participatory-system, status: exercised-run-29, outcome: transfer-survived}
 
 consumers:
   dev-lens: {file: applications/dev-lens.md, status: deferred}
