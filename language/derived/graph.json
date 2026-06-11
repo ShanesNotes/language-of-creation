@@ -1,138 +1,709 @@
 {
- "edges": [],
+ "edges": [
+  {
+   "from": "authority-power-exchange",
+   "to": "four-scales-of-humanity",
+   "type": "related"
+  },
+  {
+   "from": "authority-power-exchange",
+   "to": "humanity-as-mediator",
+   "type": "related"
+  },
+  {
+   "from": "authority-power-exchange",
+   "to": "ladder-pillar-axis-of-space",
+   "type": "related"
+  },
+  {
+   "from": "authority-power-exchange",
+   "to": "lowering-meaning-raising-matter",
+   "type": "related"
+  },
+  {
+   "from": "authority-power-exchange",
+   "to": "quality-quantity-trade-off",
+   "type": "related"
+  },
+  {
+   "from": "authority-power-exchange",
+   "to": "spatial-syntax-horizontal-geography",
+   "type": "related"
+  },
+  {
+   "from": "creation-as-language",
+   "to": "heaven-earth-cosmological-categories",
+   "type": "related"
+  },
+  {
+   "from": "creation-as-language",
+   "to": "knowledge-as-heaven-earth-union",
+   "type": "related"
+  },
+  {
+   "from": "creation-as-language",
+   "to": "language-of-creation-reconstruction",
+   "type": "related"
+  },
+  {
+   "from": "creation-as-language",
+   "to": "linguistic-rules-of-symbolism",
+   "type": "related"
+  },
+  {
+   "from": "creation-as-language",
+   "to": "microcosm-re-presentation",
+   "type": "related"
+  },
+  {
+   "from": "creation-as-language",
+   "to": "symbol-as-fact-embodying-higher-truth",
+   "type": "related"
+  },
+  {
+   "from": "diagram-as-visual-grammar",
+   "to": "creation-as-language",
+   "type": "related"
+  },
+  {
+   "from": "diagram-as-visual-grammar",
+   "to": "heaven-earth-cosmological-categories",
+   "type": "related"
+  },
+  {
+   "from": "diagram-as-visual-grammar",
+   "to": "language-of-creation-reconstruction",
+   "type": "related"
+  },
+  {
+   "from": "diagram-as-visual-grammar",
+   "to": "meta-cognitive-reading",
+   "type": "related"
+  },
+  {
+   "from": "feeding-the-spiritual",
+   "to": "humanity-as-mediator",
+   "type": "attests"
+  },
+  {
+   "from": "feeding-the-spiritual",
+   "to": "knowledge-as-heaven-earth-union",
+   "type": "attests"
+  },
+  {
+   "from": "feeding-the-spiritual",
+   "to": "lowering-meaning-raising-matter",
+   "type": "attests"
+  },
+  {
+   "from": "four-scales-of-humanity",
+   "to": "authority-power-exchange",
+   "type": "related"
+  },
+  {
+   "from": "four-scales-of-humanity",
+   "to": "creation-as-language",
+   "type": "related"
+  },
+  {
+   "from": "four-scales-of-humanity",
+   "to": "humanity-as-mediator",
+   "type": "related"
+  },
+  {
+   "from": "four-scales-of-humanity",
+   "to": "microcosm-re-presentation",
+   "type": "related"
+  },
+  {
+   "from": "four-scales-of-humanity",
+   "to": "spatial-syntax-horizontal-geography",
+   "type": "related"
+  },
+  {
+   "from": "genealogy-as-embedded-microcosm",
+   "to": "humanity-as-mediator",
+   "type": "attests"
+  },
+  {
+   "from": "genealogy-as-embedded-microcosm",
+   "to": "microcosm-re-presentation",
+   "type": "attests"
+  },
+  {
+   "from": "heaven-earth-cosmological-categories",
+   "to": "creation-as-language",
+   "type": "related"
+  },
+  {
+   "from": "heaven-earth-cosmological-categories",
+   "to": "humanity-as-mediator",
+   "type": "related"
+  },
+  {
+   "from": "heaven-earth-cosmological-categories",
+   "to": "knowledge-as-heaven-earth-union",
+   "type": "related"
+  },
+  {
+   "from": "heaven-earth-cosmological-categories",
+   "to": "light-darkness-process-of-knowledge",
+   "type": "related"
+  },
+  {
+   "from": "heaven-earth-cosmological-categories",
+   "to": "lowering-meaning-raising-matter",
+   "type": "related"
+  },
+  {
+   "from": "heaven-earth-cosmological-categories",
+   "to": "spatial-syntax-horizontal-geography",
+   "type": "related"
+  },
+  {
+   "from": "heaven-earth-cosmological-categories",
+   "to": "spiritual-material-dimensions",
+   "type": "related"
+  },
+  {
+   "from": "humanity-as-mediator",
+   "to": "authority-power-exchange",
+   "type": "related"
+  },
+  {
+   "from": "humanity-as-mediator",
+   "to": "four-scales-of-humanity",
+   "type": "related"
+  },
+  {
+   "from": "humanity-as-mediator",
+   "to": "heaven-earth-cosmological-categories",
+   "type": "related"
+  },
+  {
+   "from": "humanity-as-mediator",
+   "to": "knowledge-as-heaven-earth-union",
+   "type": "related"
+  },
+  {
+   "from": "humanity-as-mediator",
+   "to": "lowering-meaning-raising-matter",
+   "type": "related"
+  },
+  {
+   "from": "humanity-as-mediator",
+   "to": "meta-cognitive-reading",
+   "type": "related"
+  },
+  {
+   "from": "humanity-as-mediator",
+   "to": "microcosm-re-presentation",
+   "type": "related"
+  },
+  {
+   "from": "knowledge-as-heaven-earth-union",
+   "to": "creation-as-language",
+   "type": "related"
+  },
+  {
+   "from": "knowledge-as-heaven-earth-union",
+   "to": "heaven-earth-cosmological-categories",
+   "type": "related"
+  },
+  {
+   "from": "knowledge-as-heaven-earth-union",
+   "to": "humanity-as-mediator",
+   "type": "related"
+  },
+  {
+   "from": "knowledge-as-heaven-earth-union",
+   "to": "light-darkness-process-of-knowledge",
+   "type": "related"
+  },
+  {
+   "from": "knowledge-as-heaven-earth-union",
+   "to": "lowering-meaning-raising-matter",
+   "type": "related"
+  },
+  {
+   "from": "knowledge-as-heaven-earth-union",
+   "to": "symbol-as-fact-embodying-higher-truth",
+   "type": "related"
+  },
+  {
+   "from": "knowledge-as-heaven-earth-union",
+   "to": "wisdom-understanding-knowledge",
+   "type": "related"
+  },
+  {
+   "from": "ladder-pillar-axis-of-space",
+   "to": "authority-power-exchange",
+   "type": "related"
+  },
+  {
+   "from": "ladder-pillar-axis-of-space",
+   "to": "heaven-earth-cosmological-categories",
+   "type": "related"
+  },
+  {
+   "from": "ladder-pillar-axis-of-space",
+   "to": "lowering-meaning-raising-matter",
+   "type": "related"
+  },
+  {
+   "from": "ladder-pillar-axis-of-space",
+   "to": "microcosm-re-presentation",
+   "type": "related"
+  },
+  {
+   "from": "ladder-pillar-axis-of-space",
+   "to": "spatial-syntax-horizontal-geography",
+   "type": "related"
+  },
+  {
+   "from": "language-of-creation-reconstruction",
+   "to": "creation-as-language",
+   "type": "related"
+  },
+  {
+   "from": "language-of-creation-reconstruction",
+   "to": "diagram-as-visual-grammar",
+   "type": "related"
+  },
+  {
+   "from": "language-of-creation-reconstruction",
+   "to": "heaven-earth-cosmological-categories",
+   "type": "related"
+  },
+  {
+   "from": "language-of-creation-reconstruction",
+   "to": "linguistic-rules-of-symbolism",
+   "type": "related"
+  },
+  {
+   "from": "language-of-creation-reconstruction",
+   "to": "meta-cognitive-reading",
+   "type": "related"
+  },
+  {
+   "from": "law-as-materialized-identity",
+   "to": "lowering-meaning-raising-matter",
+   "type": "attests"
+  },
+  {
+   "from": "light-darkness-process-of-knowledge",
+   "to": "heaven-earth-cosmological-categories",
+   "type": "related"
+  },
+  {
+   "from": "light-darkness-process-of-knowledge",
+   "to": "knowledge-as-heaven-earth-union",
+   "type": "related"
+  },
+  {
+   "from": "light-darkness-process-of-knowledge",
+   "to": "linguistic-rules-of-symbolism",
+   "type": "related"
+  },
+  {
+   "from": "light-darkness-process-of-knowledge",
+   "to": "meta-cognitive-reading",
+   "type": "related"
+  },
+  {
+   "from": "light-darkness-process-of-knowledge",
+   "to": "quality-quantity-trade-off",
+   "type": "related"
+  },
+  {
+   "from": "light-darkness-process-of-knowledge",
+   "to": "spiritual-material-dimensions",
+   "type": "related"
+  },
+  {
+   "from": "linguistic-rules-of-symbolism",
+   "to": "creation-as-language",
+   "type": "related"
+  },
+  {
+   "from": "linguistic-rules-of-symbolism",
+   "to": "knowledge-as-heaven-earth-union",
+   "type": "related"
+  },
+  {
+   "from": "linguistic-rules-of-symbolism",
+   "to": "light-darkness-process-of-knowledge",
+   "type": "related"
+  },
+  {
+   "from": "linguistic-rules-of-symbolism",
+   "to": "microcosm-re-presentation",
+   "type": "related"
+  },
+  {
+   "from": "linguistic-rules-of-symbolism",
+   "to": "symbol-as-fact-embodying-higher-truth",
+   "type": "related"
+  },
+  {
+   "from": "linguistic-rules-of-symbolism",
+   "to": "wisdom-understanding-knowledge",
+   "type": "related"
+  },
+  {
+   "from": "lowering-meaning-raising-matter",
+   "to": "authority-power-exchange",
+   "type": "related"
+  },
+  {
+   "from": "lowering-meaning-raising-matter",
+   "to": "knowledge-as-heaven-earth-union",
+   "type": "related"
+  },
+  {
+   "from": "lowering-meaning-raising-matter",
+   "to": "ladder-pillar-axis-of-space",
+   "type": "related"
+  },
+  {
+   "from": "lowering-meaning-raising-matter",
+   "to": "microcosm-re-presentation",
+   "type": "related"
+  },
+  {
+   "from": "lowering-meaning-raising-matter",
+   "to": "quality-quantity-trade-off",
+   "type": "related"
+  },
+  {
+   "from": "meta-cognitive-reading",
+   "to": "light-darkness-process-of-knowledge",
+   "type": "related"
+  },
+  {
+   "from": "meta-cognitive-reading",
+   "to": "microcosm-re-presentation",
+   "type": "related"
+  },
+  {
+   "from": "meta-cognitive-reading",
+   "to": "symbol-as-fact-embodying-higher-truth",
+   "type": "related"
+  },
+  {
+   "from": "microcosm-re-presentation",
+   "to": "four-scales-of-humanity",
+   "type": "related"
+  },
+  {
+   "from": "microcosm-re-presentation",
+   "to": "lowering-meaning-raising-matter",
+   "type": "related"
+  },
+  {
+   "from": "microcosm-re-presentation",
+   "to": "spatial-syntax-horizontal-geography",
+   "type": "related"
+  },
+  {
+   "from": "microcosm-re-presentation",
+   "to": "symbol-as-fact-embodying-higher-truth",
+   "type": "related"
+  },
+  {
+   "from": "naming-animals-hosting-angels",
+   "to": "humanity-as-mediator",
+   "type": "attests"
+  },
+  {
+   "from": "quality-quantity-trade-off",
+   "to": "authority-power-exchange",
+   "type": "related"
+  },
+  {
+   "from": "quality-quantity-trade-off",
+   "to": "light-darkness-process-of-knowledge",
+   "type": "related"
+  },
+  {
+   "from": "quality-quantity-trade-off",
+   "to": "lowering-meaning-raising-matter",
+   "type": "related"
+  },
+  {
+   "from": "quality-quantity-trade-off",
+   "to": "spiritual-material-dimensions",
+   "type": "related"
+  },
+  {
+   "from": "quality-quantity-trade-off",
+   "to": "wisdom-understanding-knowledge",
+   "type": "related"
+  },
+  {
+   "from": "sexuality-as-microcosm",
+   "to": "knowledge-as-heaven-earth-union",
+   "type": "attests"
+  },
+  {
+   "from": "sexuality-as-microcosm",
+   "to": "microcosm-re-presentation",
+   "type": "attests"
+  },
+  {
+   "from": "spatial-syntax-horizontal-geography",
+   "to": "authority-power-exchange",
+   "type": "related"
+  },
+  {
+   "from": "spatial-syntax-horizontal-geography",
+   "to": "four-scales-of-humanity",
+   "type": "related"
+  },
+  {
+   "from": "spatial-syntax-horizontal-geography",
+   "to": "heaven-earth-cosmological-categories",
+   "type": "related"
+  },
+  {
+   "from": "spatial-syntax-horizontal-geography",
+   "to": "ladder-pillar-axis-of-space",
+   "type": "related"
+  },
+  {
+   "from": "spatial-syntax-horizontal-geography",
+   "to": "microcosm-re-presentation",
+   "type": "related"
+  },
+  {
+   "from": "spatial-syntax-horizontal-geography",
+   "to": "spiritual-material-dimensions",
+   "type": "related"
+  },
+  {
+   "from": "spiritual-material-dimensions",
+   "to": "heaven-earth-cosmological-categories",
+   "type": "related"
+  },
+  {
+   "from": "spiritual-material-dimensions",
+   "to": "knowledge-as-heaven-earth-union",
+   "type": "related"
+  },
+  {
+   "from": "spiritual-material-dimensions",
+   "to": "ladder-pillar-axis-of-space",
+   "type": "related"
+  },
+  {
+   "from": "spiritual-material-dimensions",
+   "to": "light-darkness-process-of-knowledge",
+   "type": "related"
+  },
+  {
+   "from": "spiritual-material-dimensions",
+   "to": "quality-quantity-trade-off",
+   "type": "related"
+  },
+  {
+   "from": "spiritual-material-dimensions",
+   "to": "spatial-syntax-horizontal-geography",
+   "type": "related"
+  },
+  {
+   "from": "symbol-as-fact-embodying-higher-truth",
+   "to": "creation-as-language",
+   "type": "related"
+  },
+  {
+   "from": "symbol-as-fact-embodying-higher-truth",
+   "to": "humanity-as-mediator",
+   "type": "related"
+  },
+  {
+   "from": "symbol-as-fact-embodying-higher-truth",
+   "to": "knowledge-as-heaven-earth-union",
+   "type": "related"
+  },
+  {
+   "from": "symbol-as-fact-embodying-higher-truth",
+   "to": "linguistic-rules-of-symbolism",
+   "type": "related"
+  },
+  {
+   "from": "symbol-as-fact-embodying-higher-truth",
+   "to": "meta-cognitive-reading",
+   "type": "related"
+  },
+  {
+   "from": "symbol-as-fact-embodying-higher-truth",
+   "to": "microcosm-re-presentation",
+   "type": "related"
+  },
+  {
+   "from": "temple-as-body-hosting-breath",
+   "to": "microcosm-re-presentation",
+   "type": "attests"
+  },
+  {
+   "from": "wisdom-understanding-knowledge",
+   "to": "creation-as-language",
+   "type": "related"
+  },
+  {
+   "from": "wisdom-understanding-knowledge",
+   "to": "knowledge-as-heaven-earth-union",
+   "type": "related"
+  },
+  {
+   "from": "wisdom-understanding-knowledge",
+   "to": "linguistic-rules-of-symbolism",
+   "type": "related"
+  },
+  {
+   "from": "wisdom-understanding-knowledge",
+   "to": "lowering-meaning-raising-matter",
+   "type": "related"
+  },
+  {
+   "from": "wisdom-understanding-knowledge",
+   "to": "spiritual-material-dimensions",
+   "type": "related"
+  }
+ ],
  "nodes": [
   {
    "id": "authority-power-exchange",
-   "layer": null,
-   "maturity": null,
+   "layer": "grammar",
+   "maturity": "emerging",
    "status": "worked",
-   "tier": null
+   "tier": "B"
   },
   {
    "id": "creation-as-language",
-   "layer": null,
-   "maturity": null,
+   "layer": "alphabet",
+   "maturity": "stable",
    "status": "worked",
-   "tier": null
+   "tier": "A"
   },
   {
    "id": "diagram-as-visual-grammar",
-   "layer": null,
-   "maturity": null,
+   "layer": "grammar",
+   "maturity": "emerging",
    "status": "worked",
-   "tier": null
+   "tier": "C"
   },
   {
    "id": "four-scales-of-humanity",
-   "layer": null,
-   "maturity": null,
+   "layer": "grammar",
+   "maturity": "stable",
    "status": "worked",
-   "tier": null
+   "tier": "B"
   },
   {
    "id": "heaven-earth-cosmological-categories",
-   "layer": null,
-   "maturity": null,
+   "layer": "alphabet",
+   "maturity": "stable",
    "status": "worked",
-   "tier": null
+   "tier": "A"
   },
   {
    "id": "humanity-as-mediator",
-   "layer": null,
-   "maturity": null,
+   "layer": "vocabulary",
+   "maturity": "stable",
    "status": "worked",
-   "tier": null
+   "tier": "A"
   },
   {
    "id": "knowledge-as-heaven-earth-union",
-   "layer": null,
-   "maturity": null,
+   "layer": "vocabulary",
+   "maturity": "stable",
    "status": "worked",
-   "tier": null
+   "tier": "A"
   },
   {
    "id": "ladder-pillar-axis-of-space",
-   "layer": null,
-   "maturity": null,
+   "layer": "grammar",
+   "maturity": "emerging",
    "status": "worked",
-   "tier": null
+   "tier": "B"
   },
   {
    "id": "language-of-creation-reconstruction",
-   "layer": null,
-   "maturity": null,
+   "layer": "grammar",
+   "maturity": "emerging",
    "status": "worked",
-   "tier": null
+   "tier": "C"
   },
   {
    "id": "light-darkness-process-of-knowledge",
-   "layer": null,
-   "maturity": null,
+   "layer": "alphabet",
+   "maturity": "stable",
    "status": "worked",
-   "tier": null
+   "tier": "A"
   },
   {
    "id": "linguistic-rules-of-symbolism",
-   "layer": null,
-   "maturity": null,
+   "layer": "vocabulary",
+   "maturity": "stable",
    "status": "worked",
-   "tier": null
+   "tier": "A"
   },
   {
    "id": "lowering-meaning-raising-matter",
-   "layer": null,
-   "maturity": null,
+   "layer": "vocabulary",
+   "maturity": "stable",
    "status": "worked",
-   "tier": null
+   "tier": "A"
   },
   {
    "id": "meta-cognitive-reading",
-   "layer": null,
-   "maturity": null,
+   "layer": "grammar",
+   "maturity": "stable",
    "status": "worked",
-   "tier": null
+   "tier": "A"
   },
   {
    "id": "microcosm-re-presentation",
-   "layer": null,
-   "maturity": null,
+   "layer": "vocabulary",
+   "maturity": "stable",
    "status": "worked",
-   "tier": null
+   "tier": "A"
   },
   {
    "id": "quality-quantity-trade-off",
-   "layer": null,
-   "maturity": null,
+   "layer": "grammar",
+   "maturity": "emerging",
    "status": "worked",
-   "tier": null
+   "tier": "B"
   },
   {
    "id": "spatial-syntax-horizontal-geography",
-   "layer": null,
-   "maturity": null,
+   "layer": "grammar",
+   "maturity": "emerging",
    "status": "worked",
-   "tier": null
+   "tier": "B"
   },
   {
    "id": "spiritual-material-dimensions",
-   "layer": null,
-   "maturity": null,
+   "layer": "grammar",
+   "maturity": "stable",
    "status": "worked",
-   "tier": null
+   "tier": "B"
   },
   {
    "id": "symbol-as-fact-embodying-higher-truth",
-   "layer": null,
-   "maturity": null,
+   "layer": "vocabulary",
+   "maturity": "stable",
    "status": "worked",
-   "tier": null
+   "tier": "A"
   },
   {
    "id": "wisdom-understanding-knowledge",
-   "layer": null,
-   "maturity": null,
+   "layer": "grammar",
+   "maturity": "emerging",
    "status": "worked",
-   "tier": null
+   "tier": "B"
   }
  ]
 }
