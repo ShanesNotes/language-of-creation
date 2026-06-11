@@ -4,8 +4,8 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 32 (quality-quantity stable — sixteenth; Tier B 6/7)
-derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 32; board runs it host-side with PyYAML)
+generated_by: arbiter, run 33 (authority-power stable — seventeenth; TIER B COMPLETE)
+derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 33; board runs it host-side with PyYAML)
 charter_version_note: 0.2.4 (derived layer + W1 closed)
 generated_date: 2026-06-11
 charter_version: 0.2.4
@@ -203,10 +203,10 @@ primitives:
     file: primitives/authority-power-exchange.md
     layer: grammar
     tier: B
-    maturity: emerging
+    maturity: stable        # ruled run 33 (delegation); evals 1+1 (1SA kingship, Iliad 2 scepter); TIER B COMPLETE
     status: worked
     ledger: composed (run 9)
-    controls: attacked (run 9)
+    controls: attacked (run 9; dual-direction smoothing attacks run 33)
     ruling: run 9 — Tier-B primitive, not Tier-D attestation (rationale in attestations.md)
     falsifier_core: >-
       ALL necessary: asymmetry of kind (authority = qualitative legitimacy,
@@ -401,6 +401,8 @@ evals:
   participatory-aeneid-spatial-syntax: {file: evals/cases/participatory-aeneid-spatial-syntax.md, kind: participatory-narrative, status: exercised-run-31, outcome: transfer-survived-strain-recorded}
   biblical-better-sayings-quality-quantity: {file: evals/cases/biblical-better-sayings-quality-quantity.md, kind: biblical, status: exercised-run-32, outcome: transfer-survived}
   participatory-republic-metals-quality-quantity: {file: evals/cases/participatory-republic-metals-quality-quantity.md, kind: participatory-narrative, status: exercised-run-32, outcome: transfer-survived}
+  biblical-saul-kingship-authority-power: {file: evals/cases/biblical-saul-kingship-authority-power.md, kind: biblical, status: exercised-run-33, outcome: transfer-survived}
+  participatory-iliad2-sceptre-authority-power: {file: evals/cases/participatory-iliad2-sceptre-authority-power.md, kind: participatory-narrative, status: exercised-run-33, outcome: transfer-survived}
 
 consumers:
   dev-lens: {file: applications/dev-lens.md, status: deferred}

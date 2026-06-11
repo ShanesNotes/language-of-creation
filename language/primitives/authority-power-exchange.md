@@ -3,7 +3,7 @@ id: authority-power-exchange
 title: Authority / Power Exchange
 layer: grammar
 tier: B
-maturity: emerging
+maturity: stable        # ruled run 33 under standing delegation; rationale in arbiter_rulings — TIER B COMPLETE
 source_concepts:
   - ../../wiki/concepts/authority-power-exchange.md
   - ../../wiki/concepts/lowering-meaning-raising-matter.md
@@ -117,12 +117,14 @@ tracker_debt:
     Parts IV-VI recurrence (the tracker's own stabilization questions)
     are unledgered
 next_test: >-
-  The tracker's standing question made operational: a corrupt-authority or
-  failed-support case (the corpus names "corrupt authority or rebellious
-  lower members" as untested) read with the failure taxonomy stated in
-  advance — the falsifier must classify it as broken exchange rather than
-  force it into ordered form. Golden-calf-adjacent material is the nearest
-  in-corpus candidate.
+  The owed corrupt-authority and rebellious-lower-members cases were
+  DISCHARGED run 33 (Samuel's sons; the perverse men of 1SA.10:27;
+  Thersites — all classified by the taxonomy without smoothing). Still
+  open for later cycles: the golden-calf material proper (EXO.32 as a
+  designed failure case remains unexercised as its own eval), Parts
+  IV-VI kingship/priesthood recurrence (unswept), and the graded
+  condition-strength question raised by the Iliad's thinner
+  qualification dimension (consolidation note).
 adversarial_audit:
   - date: 2026-06-09
     run: 9
@@ -141,6 +143,55 @@ adversarial_audit:
       failure taxonomy (refusal/murder, deception, corruption) must be
       applicable; liturgical-before-state honesty on tithing/anointing.
       Org chart and mafia hierarchy made the calibration rejections.
+  - date: 2026-06-11
+    run: 33
+    attack: >-
+      Staged in-case attacks from both directions. (a) Smoothing —
+      org-chart readings on both texts; "monarchy vindicated" on
+      1SA (8:7 overridden by events); "tithe = taxation" against the
+      taking-list. (b) Counter-smoothing — "might makes right" on the
+      scepter scene (authority reduced to the beating), and
+      "Thersites the hero" (the staged structure discarded to
+      moralize the scene).
+    outcome: >-
+      All rejected by named conditions; both smoothing directions
+      failed — the instrument classified disorder without resolving
+      it either way. New exhibits: the rising arm shown BY NEGATION
+      (1SA.10:27's refused gifts — a formal expectation visible in
+      its breach); the borrowed-token datum (Iliad l.38 — the
+      conferral-chain, not the holder, carries the exchange); the
+      office bound by deposited rule (1SA.10:25). The next_test's
+      corrupt-authority case discharged in-field (Samuel's sons);
+      rebellious-lower-members got data from both corpora in one run
+      (Thersites; the perverse men). Condition-3 thinness in the
+      Iliad recorded honestly (conferral + discrimination vs EXO.18's
+      triple criterion) — graded condition-strength flagged for the
+      consolidation.
+arbiter_rulings:
+  - date: 2026-06-11
+    run: 33
+    ruling: emerging -> stable
+    authority: standing board delegation (2026-06-10, recorded run 21); veto-windowed
+    rationale: >-
+      The charter bar is met, and with it Tier B completes. Biblical:
+      the institution of kingship (1SA.8-12, beyond orbit — both arms
+      by formal act; qualification in deposited rule and testimonial
+      audit; the full failure taxonomy native to the field, including
+      the warned INVERSION of the exchange, with the text's own
+      tithe/taking distinction doing condition 5's work; the
+      rejected-Me tension held unresolved per the corpus's
+      preserved-tension discipline). Participatory: Iliad Book 2 (the
+      scepter's recited conferral-genealogy as legitimacy of a
+      different kind from force — proven by force's failure in the
+      same scene; support collapsed and re-formed; Thersites
+      classified; the people's grief left standing). Falsifier
+      attacked run 9 (management-consulting/mafia pass) and exercised
+      in both cases; council disagreements (jurisdiction vs insight;
+      royal priesthood; ch026 hypothesis; ch025 ethics) preserved
+      untouched. Scope limits carried: kingship/priesthood development
+      in Parts IV-VI stays unledgered (tracker_debt); the run-9
+      tier ruling is unaffected. Seventeenth stable; all seven
+      Tier-B primitives now at or past the bar.
 ```
 
 ## Controls

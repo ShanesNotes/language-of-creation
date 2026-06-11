@@ -7,6 +7,29 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+36. **[veto window] Run 33 — authority-power stable (seventeenth); TIER B
+   COMPLETE.** 1SA.8-12 kingship (anointing down; rising arm shown by
+   negation — 10:27's refused gifts; the office bound by deposited rule,
+   10:25; full failure taxonomy native to the field; the text's own
+   tithe-vs-taking distinction; the rejected-Me tension held, not resolved)
+   + Iliad Book 2 (the scepter's recited conferral-genealogy; force fails
+   where the token works; the borrowed-token datum; Thersites classified
+   with the people's grief left standing). Both smoothing directions
+   defeated. All seven Tier-B primitives now stable; with Tier A complete
+   since run 26, every Tier A/B primitive has met the bar. **BOARD
+   DECISION RIPENS:** the next consolidation (verdict-shape taxonomy
+   check; quarantine-pattern promotion to named control; graded
+   condition-strength note) and the P5/P6 threshold — see run-33 RUNLOG
+   next-run options. Board may veto the ruling. **COMMIT COMMAND (board,
+   host-side):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   python language/derived/regenerate.py
+   git add -A
+   git commit -m "Run 33: authority-power stable (1SA kingship + Iliad scepter) - TIER B COMPLETE"
+   ```
+   (derived regen owed — primitives/ touched run 33)
+
 35. **[veto window] Run 32 — quality-quantity stable (sixteenth); Tier B 6/7.**
    Better-sayings (PRO.15:16-17; 17:1 — the trade-off in the wisdom voice;
    four-cell structure defeats the monotone calibration; GEN.4:7-style
@@ -25,6 +48,7 @@ Close items by recording the decision inline; runs fold decisions in.
    git commit -m "Run 32: quality-quantity stable (better-sayings + Republic metals); owed calibrations discharged"
    ```
    (derived regen owed — primitives/ touched run 32)
+   → CLOSED 2026-06-11: board committed as `106f868`.
 
 34. **[veto window] Run 31 — spatial-syntax stable (fifteenth); Tier B 5/7.**
    Queen of Sheba (1KI.10 OSB — matter to the center, the Name carried back;

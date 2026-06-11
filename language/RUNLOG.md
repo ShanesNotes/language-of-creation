@@ -18,6 +18,62 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-11 — Run 33 (P4 slice 17: authority-power pair — TIER B COMPLETION)
+
+**Slice declared.** Pass P4-evals; the last emerging B-primitive.
+Scope: the `authority-power-exchange` pair. Biblical: the institution
+of kingship (1SA.8-12, beyond the ledger's Exodus/Genesis/Leviticus
+orbit) — anointing down (10:1) and organized support up, with the
+rising arm staged positively AND negatively in adjacent verses (10:26
+hearts-inspired companions / 10:27 gifts refused), the office bound by
+a written rule placed before the Lord (10:25), and the full failure
+taxonomy native to the field: corruption (Samuel's bribe-taking sons,
+8:3), refused support (10:27), and the warned INVERSION of the
+exchange (8:11-18's taking-list — the royal tenth as extraction, which
+the text itself distinguishes from the Levitical tithe: condition 5
+dramatized in-corpus). The next_test's corrupt-authority case is
+thereby exercised in-field. Participatory: Iliad Book 2 — the
+Zeus-descended scepter as legitimacy-token (its genealogy recited at
+the assembly), the army's rout as collapsed support, Thersites as the
+rebellious lower member, and the restoration performed BY the token
+(Ulysses "received from him his ancestral, imperishable staff" and
+regathers the host; "one king to whom the son of Saturn has given the
+sceptre"). Intended gate: both cases exercised with foils rejected by
+named controls; disorder classified, never smoothed; if the bar is
+met, Tier B closes and the consolidation question goes to the board.
+
+**Closed. TIER B COMPLETE — seventeen stable; every Tier A/B primitive
+at or past the bar.** Both texts carried the exchange and its failure
+modes natively. The Samuel field gave three exhibits the ledger lacked:
+the rising arm proven BY NEGATION (10:27's refused gifts — a formal
+expectation visible in its breach), the office bound by deposited rule
+(10:25 — the custom of the king written and placed before the Lord),
+and condition 5 performed by the corpus itself (the warned royal tenth
+to "eunuchs and servants" severed from the Levitical tithe by the text,
+not the instrument). The hardest discipline was holding 8:7: the demand
+is disorder ("they have rejected Me") even as God commands the
+institution and blesses Gilgal — both smoothing directions ("monarchy
+vindicated" / org-chart) were staged as foils and defeated. The Iliad
+contributed the borrowed-token datum: Ulysses restores the host with
+ANOTHER MAN'S scepter because the conferral-chain, not the holder,
+carries the exchange — and force's failure in the same scene exhibits
+condition 1's asymmetry as plot. Thersites and the perverse men give
+the rebellious-lower-member question data from both corpora in one run.
+Condition-3 thinness in the Iliad recorded honestly — graded
+condition-strength flagged for consolidation. **Next run (34) — board
+decision requested (queue item 36):** the natural options, in arbiter
+order of preference: (a) CONSOLIDATION run — second findings pass over
+cases 18-29 (taxonomy check: misread-and-corrected, strain-recorded,
+and by-negation forms are candidate shapes), promotion of the
+quarantine pattern to named control vocabulary in controls.md, the
+graded condition-strength note, and the C8-streak re-tally; then (b)
+the P5/P6 threshold question (portability pass vs packaging pass) goes
+to the board with the P5 queue already staged in FINDINGS §4. Tier C
+(2 primitives) remains emerging and unexercised — a (c) option, but
+the eval record is now rich enough that consolidation-first protects
+it. BOARD GATE FIRST: commit run 33 (queue item 36; derived regen
+owed).
+
 ## 2026-06-11 — Run 32 (P4 slice 16: quality-quantity pair + iron/clay exercise)
 
 **Slice declared.** Pass P4-evals; Tier-B endgame begins. Scope: (1)
