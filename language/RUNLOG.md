@@ -18,7 +18,48 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
-## 2026-06-11 — Run 41 (P6 slice 3: fresh-agent gate + MCP spec draft)
+## 2026-06-11 — Run 42 (P6 slice 4: closure review + v1 readiness)
+
+**Slice declared.** Per run 41's next-run line. Scope: (1) two
+completeness checks before any ruling — the 29 exercised cases
+validated against `schemas/eval-case.schema.yaml` (the schema was
+drafted FROM them run 40 but never run OVER them), and the §7.5
+Christological-aperture marker located and verified still open;
+(2) if clean, arbiter ruling on P6 closure (the sweep's five items
+are all exercised: schemas run 39, surface run 40, protocol in
+USING.md, MCP draft + fresh-agent gate run 41, index current);
+(3) the v1 readiness statement composed honestly against charter §7
+— gaps named with owners (arbiter-workable vs board-only), recorded
+in `audits/v1-readiness-run42.md`. Cycle accounting: P6 closure
+completes cycle 1; cycle 2 opens only on board direction with review
+feedback folded in (charter pass_cycle). Discipline: closure must not
+be inflated into "v1 shipped" — §7 is a conjunction and two arms are
+known-open (Tier C evals; board promotion).
+
+**Closed. Arbiter ruling: P6-packaging CLOSED — CYCLE 1 COMPLETE.**
+The two checks: (1) §7.5 aperture verified OPEN in the canonical
+layer (humanity-as-mediator overreach_risk + the 1CO.15:44-49
+deferred-resonance marker). (2) Case validation: frontmatter 38/38
+complete — but the run-40 schema misdescribed the record's dominant
+body convention (it required "Pass criteria" universally; 35 of 38
+files use the exercised-composed format where "What this case feeds
+back" carries that obligation). Amended to v0.2 describing BOTH
+conventions — the run-39 lesson applied to the run-40 artifact, and
+a calibration note for the loop: a schema drafted "from the record"
+in one run can still be wrong about the record; validation over the
+files is what makes it honest. With that amendment, every P6 sweep
+item is exercised and the P6 gate was met run 41. v1 readiness
+recorded in `audits/v1-readiness-run42.md`: §§7.1/7.4/7.5 MET,
+§7.2 PARTIAL (Tier C 0/2 — with the honest type problem named:
+what a transfer eval MEANS for a method primitive needs a ruling
+before cases are designed), §7.3 OPEN (board-only promotion;
+§7.3 wording note flagged). Standing debts inventoried with owners.
+**Next run (43): CYCLE 2 OPENS ON BOARD DIRECTION** — the loop
+pauses composition until the board picks the opening (arbiter's
+recommendation, in order: Tier C eval-type ruling + first case;
+mediator-wording consolidation; then deepen-vs-build). The charter
+cycle is traversed once; review feedback folds in here. BOARD GATE:
+commit run 42 (queue item 45; no regen — primitives/ untouched).
 
 **Slice declared.** Per run 40's next-run line. Scope: (1) the
 charter P6 gate exercised — a FRESH agent (clean-context subagent,

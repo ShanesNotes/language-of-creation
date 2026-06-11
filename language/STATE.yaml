@@ -5,13 +5,13 @@ governance:
   board: shane                        # veto over everything; promoted; §1/§2-upper amendments
   arbiter: claude                     # rulings, optimize-and-implement, emerging->stable at bar
   since: 2026-06-09
-cycle: 1
+cycle: 1                              # COMPLETE at run 42 (P1->W1->P2->P3->P4->P5->P6 traversed once); cycle 2 opens on BOARD DIRECTION (charter pass_cycle: fold in review feedback)
 current_pass: P6-packaging
-current_pass_status: in_progress      # run 41 (slice 3) DONE: FRESH-AGENT GATE MET first attempt (sonnet-routed; audits/fresh-agent-gate-run41.md); mcp.md spec-drafted proposal-only; remaining: P6 closure review + v1 readiness (run 42)
-runs_completed: 41                    # run 41: charter P6 gate exercised and PASSED — clean-context agent given only language/ + unseen Cincinnatus text produced a correct shaped verdict (1+1b+1c) with pre-stated disciplines; reconstruction (Tier C) held as grading discipline; diagram-as-visual-grammar = open Tier-C packaging debt
-last_run: 2026-06-11 run 41 (P6 slice 3 — fresh-agent gate MET; MCP spec draft, no-verdict-endpoint architecture)
-review_queue_open: 1                  # item 44 (run 41 veto window); item 43 closed (090035b)
-commit_gate: OPEN                     # run 41 UNCOMMITTED — board commit required before run 42 (command in queue item 44); NO regen needed (primitives/ untouched)
+current_pass_status: CLOSED           # ruled closed run 42; v1 readiness: audits/v1-readiness-run42.md — §7.1/7.4/7.5 MET, §7.2 PARTIAL (Tier C 0/2, eval-type ruling needed first), §7.3 OPEN (board-only promotion)
+runs_completed: 42                    # run 42: P6 closure review — aperture verified open; 38/38 case frontmatter complete; eval-case schema corrected to v0.2 (two body conventions; 0.1 misdescribed 35 of 38); v1 tally + standing-debts inventory composed
+last_run: 2026-06-11 run 42 (P6 slice 4 — P6 ruled CLOSED; CYCLE 1 COMPLETE; loop pauses for board direction on cycle 2)
+review_queue_open: 1                  # item 45 (run 42 veto window); item 44 closed (e55c0ca)
+commit_gate: OPEN                     # run 42 UNCOMMITTED — board commit required (command in queue item 45); NO regen needed (primitives/ untouched); NEXT RUN AWAITS BOARD DIRECTION (cycle-2 opening choice)
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to

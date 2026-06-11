@@ -7,7 +7,11 @@
 # instrument perceives structure or only re-describes, and it must be able to
 # fail. A case that cannot fail is not a case.
 
-schema_version: 0.1   # 0.1 (Run 40): drafted from the exercised record;
+schema_version: 0.2   # 0.2 (Run 42): body sections corrected against the
+                      # actual record — TWO conventions exist (prospective
+                      # vs exercised-composed); 0.1 misdescribed 35 of 38
+                      # files by requiring "Pass criteria" universally
+                      # 0.1 (Run 40): drafted from the exercised record;
                       # carries the per-condition strength-marker ruling
 kind: eval-case
 
@@ -28,16 +32,28 @@ frontmatter:
       keep their original wording.
 
 body_sections:
-  required:
-    - Source            # the attested sentence/instance being read
-    - Candidate reading # the symbolic reading under evaluation
-    - Foils             # readings the instrument must REJECT, each with
-                        # why_rejected citing the control or falsifier arm
-    - Pass criteria     # what a correct application produces AND must not do
-  required_when_exercised:
-    - Exercised         # one addendum per exercise/re-judgment: run, the
-                        # arms walked, the verdict shape returned (see
-                        # USING.md §3), what was corrected or sharpened
+  # Two conventions exist in the record (run-42 validation finding); both
+  # are valid. A case is written in ONE of them:
+  prospective:          # designed before exercise (the 3 run-14/15 cases)
+    - Source
+    - Candidate reading (should PASS)
+    - Foils (must be REJECTED)   # each with why_rejected citing the control
+    - Pass criteria              # what a correct application produces
+    - Exercised                  # addendum added when run: arms walked,
+                                 # verdict shape (USING.md §3), corrections
+  exercised_composed:   # composed AS the exercise record (the dominant
+                        # convention, 35 of 38 files)
+    - Source
+    - Candidate reading (the instrument's actual result)
+    - Foils (must be REJECTED — and were)
+    - What this case feeds back  # replaces Pass criteria: the verdict
+                                 # shape, sharpened conditions, and what
+                                 # the ledger/tracker gains
+  rule: >-
+    Pass criteria and "What this case feeds back" are the same obligation
+    at different tenses: a case must state, somewhere, what correct
+    application produces and what would have failed. Re-judgments append
+    sections (e.g. "Re-judged (run N)") rather than rewriting the record.
   foil_minimum: >-
     At least one ARBITRARY foil (surface-feature decoy) and one NEAR-MISS
     foil (vague analogy or paraphrase — the subtle failure). Cases set in an

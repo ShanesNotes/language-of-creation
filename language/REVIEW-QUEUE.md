@@ -7,6 +7,29 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+45. **[veto window + BOARD DECISION] Run 42 — P6 RULED CLOSED; CYCLE 1
+   COMPLETE; v1 two arms short.** Closure checks: §7.5 aperture verified
+   open in the canonical layer; case frontmatter 38/38; eval-case schema
+   corrected to v0.2 (the run-40 draft misdescribed 35 of 38 files'
+   body convention — the run-39 honesty lesson, applied to our own
+   artifact). v1 tally (`audits/v1-readiness-run42.md`): 7.1/7.4/7.5 MET;
+   7.2 PARTIAL — Tier C 0/2, and the TYPE question (what a transfer eval
+   means for a method primitive) needs an arbiter ruling before cases are
+   designed; 7.3 OPEN — board-only promotion of a core set (§7.3 wording
+   note flagged). **BOARD DECISIONS RIPEN:** (a) commit run 42 (command
+   below); (b) choose the cycle-2 opening — arbiter recommends: Tier C
+   eval-type ruling + first case, then mediator-wording consolidation,
+   then your deepen-vs-build call (more evals vs dev-lens/MCP builds per
+   the drafted specs); (c) optionally: promote a core set (§7.3) and close
+   the stale charter v0.2.3–0.2.4 veto windows (items 12, 15). The loop
+   PAUSES composition until (b). **COMMIT COMMAND (board, host-side — no
+   regen needed):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   git add -A
+   git commit -m "Run 42: P6 ruled closed - cycle 1 complete; v1 readiness tally; eval-case schema v0.2"
+   ```
+
 44. **[veto window] Run 41 — FRESH-AGENT GATE MET (charter P6 gate); MCP
    spec drafted.** (a) A clean-context sonnet subagent, given ONLY
    `language/` and an unseen Cincinnatus text (Livy 3.26–29, arbiter's
@@ -31,6 +54,7 @@ Close items by recording the decision inline; runs fold decisions in.
    git add -A
    git commit -m "Run 41: fresh-agent gate MET (Cincinnatus, shape 1+1b+1c); MCP spec draft proposal-only"
    ```
+   → CLOSED 2026-06-11: board committed as `e55c0ca`.
 
 43. **[veto window] Run 40 — P6 consumption surface: USING.md +
    eval-case schema; strength markers ruled.** (a) `language/USING.md`
