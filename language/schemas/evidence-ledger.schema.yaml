@@ -9,9 +9,26 @@
 # Scripture is cited here as the wellspring the operation learns to read -- the
 # primary attestation -- never as a dataset the operation is scored against.
 
-schema_version: 0.2   # 0.2 (Run 1): added council_disagreements (required),
+schema_version: 0.3   # 0.3 (Run 39): serialization note added — field types
+                      # describe SEMANTIC shape; canonical serialization is
+                      # YAML-shaped structured prose, not guaranteed-strict YAML
+                      # 0.2 (Run 1): added council_disagreements (required),
                       # adversarial_audit (required once attacked), tracker_debt
 kind: evidence-ledger
+
+serialization:        # honesty note (run 39, P6 schema validation)
+  rule: >-
+    The canonical ledger lives in a ```yaml fence and is YAML-SHAPED
+    STRUCTURED PROSE: top-level keys at column zero, with values that may be
+    lists or prose blocks legally containing ": ", em-dashes, and inline
+    "#" provenance comments. Only the three run-1 exemplar ledgers parse as
+    strict YAML; the sixteen ported ledgers do not, by construction, and
+    are NOT to be rewritten for machine convenience (run-37 ruling: fix
+    parsers, never canonical evidence). Field types below describe the
+    SEMANTIC shape a reader should find. Machine consumption goes through
+    language/derived/, where regenerate.py records ledger_parse_mode
+    ("strict" or "lenient-text") per primitive. Inline "#" comments inside
+    list values carry page/source provenance and are part of the record.
 
 required:
   - pageau_category_wording

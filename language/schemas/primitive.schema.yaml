@@ -9,7 +9,11 @@
 # grammar is a downstream, fallible instrument for reading both (PHASE-2-PLAN.md
 # 2.1).
 
-schema_version: 0.2   # 0.2 (Run 1): portability -> derived_portability, optional,
+schema_version: 0.3   # 0.3 (Run 39): maturity.stable wording aligned to the
+                      # charter §3 bar (>=1 biblical AND >=1 participatory eval;
+                      # the 0.2 wording predated the ratified charter and
+                      # understated it); evidence_ledger serialization note
+                      # 0.2 (Run 1): portability -> derived_portability, optional,
                       # AFTER controls, per ratified CHARTER.md §5; added
                       # council_disagreements + adversarial_audit ledger fields
 
@@ -69,10 +73,12 @@ fields:
         Tracked recurrence within the study's evidence base; not yet
         load-bearing across corpora.
       stable: >-
-        Recurs AND transfers to at least one participatory instance (a
-        non-biblical narrative or a built system) without collapsing into
-        (a) vague analogy or (b) mere paraphrase of its scriptural attestation;
-        council disagreements are recorded.
+        The charter §3 maturity-authority bar, objectively met: >=1 biblical
+        AND >=1 participatory transfer eval survived (a non-biblical
+        narrative or a built system) without collapsing into (a) vague
+        analogy or (b) mere paraphrase of its scriptural attestation;
+        council disagreements recorded; falsifier attacked. Ruled by the
+        arbiter under the board's standing delegation, veto-windowed.
       promoted: >-
         Lifted into a committed reusable artifact -- consumed by an eval, the
         dev-lens, or the MCP -- on the user's judgment.
@@ -90,6 +96,11 @@ fields:
   evidence_ledger:
     type: object
     conforms_to: evidence-ledger.schema.yaml
+    serialization: >-
+      YAML-shaped structured prose in a ```yaml fence — see the
+      serialization rule in evidence-ledger.schema.yaml (run 39). Strict
+      YAML is not required of canonical ledgers; machine consumption goes
+      through language/derived/.
 
   controls:
     type: object

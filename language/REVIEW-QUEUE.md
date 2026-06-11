@@ -7,6 +7,27 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+42. **[veto window] Run 39 — P6 schema validation: artifacts pass 19/19;
+   schemas amended to v0.3.** Programmatic validation over the correct
+   derived layer found ZERO artifact failures (required fields, enums,
+   sections, ledger fields, §5 placement all hold). Three instrument-side
+   fixes: (a) regenerate.py worktree mode now emits forward-slash paths —
+   the Windows regen had written OS-dependent separators into derived
+   `file` fields (determinism across hosts); (b) evidence-ledger.schema
+   v0.3 gains the serialization rule — canonical ledgers are YAML-shaped
+   structured prose, never to be rewritten for machine convenience (run-37
+   ruling now schema text); (c) primitive.schema v0.3 aligns
+   maturity.stable to the full charter §3 bar (the 0.2 wording predated
+   ratification and omitted the biblical arm). P6 debt noted: evals/cases
+   need a schema (next slice). Board may veto. **COMMIT COMMAND (board,
+   host-side — regen REQUIRED, must print "OK: 19 primitives"):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   python language/derived/regenerate.py
+   git add -A
+   git commit -m "Run 39: P6 schema validation - artifacts pass; schemas v0.3 (serialization honesty, charter-bar alignment); regenerate.py path determinism"
+   ```
+
 41. **[veto window] Run 38 — P5 RULED CLOSED; P6-packaging opened.**
    Closure sweep run over the first correct derived layer: all 19
    `derived_portability` blocks typed composed-inference; the record stands
@@ -24,6 +45,7 @@ Close items by recording the decision inline; runs fold decisions in.
    git add -A
    git commit -m "Run 38: P5 ruled closed (closure sweep over correct derived layer); P6-packaging opened"
    ```
+   → CLOSED 2026-06-11: board committed as `2255d42`.
 
 40. **[veto window] Run 37 — incident: derived layer was degraded from
    birth; parser fixed.** The item-39 regen aborted on the run-29 guard.

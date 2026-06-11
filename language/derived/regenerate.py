@@ -51,7 +51,10 @@ def list_primitive_files():
     if SOURCE == "head":
         names = [l for l in git("ls-tree", "-r", "--name-only", "HEAD", PRIM_DIR).splitlines()]
     else:
-        names = [os.path.join(PRIM_DIR, f) for f in os.listdir(os.path.join(ROOT, PRIM_DIR))]
+        # forward slashes always — os.path.join on Windows wrote OS-dependent
+        # separators into the derived 'file' fields (run-39 finding): derived
+        # output must be identical regardless of the host that generated it
+        names = [f"{PRIM_DIR}/{f}" for f in os.listdir(os.path.join(ROOT, PRIM_DIR))]
     return sorted(n for n in names if n.endswith(".md")
                   and not n.endswith("attestations.md") and not n.endswith("README.md"))
 

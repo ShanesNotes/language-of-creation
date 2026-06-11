@@ -18,7 +18,60 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
-## 2026-06-11 — Run 38 (P5 slice 3: closure review)
+## 2026-06-11 — Run 39 (P6 slice 1: schema validation)
+
+**Slice declared.** P6 opens per run 38's closure ruling. Scope:
+(1) all 19 primitives validated against `schemas/primitive.schema.yaml`
+and `schemas/evidence-ledger.schema.yaml` — programmatic checks over
+the correct derived layer (required frontmatter fields and enums;
+required sections; the seven required ledger fields plus
+adversarial_audit, which is required for all 19 since all carry
+attacked controls; evidence_type values within the enum;
+derived_portability placement AFTER controls per charter §5);
+(2) the live question named at declaration: do the schemas DESCRIBE
+the 16 lenient-text ledgers as they actually are, or do they promise
+machine-typed YAML the canonical files never were? Schema amendments
+(serialization-honesty note; any drift between the schema's maturity
+ladder wording and the charter §3 bar) are in-scope — the schemas are
+instrument, not evidence; (3) index.yaml verified current against the
+STATE matrix. Gate: zero unexplained validation failures; every
+schema claim either true of the artifacts or amended to be true.
+
+**Closed. Gate MET — the artifacts passed; the schemas needed the
+amending.** Programmatic validation over the derived layer: 19/19
+carry all required frontmatter fields with valid enums, all required
+sections, all eight required ledger fields (adversarial_audit
+required for all since all are attacked), evidence_type values all
+within the enum, derived_portability typed and placed after Controls,
+ids match filenames. THREE findings, all instrument-side:
+(1) DETERMINISM — the Windows host regen wrote OS-dependent path
+separators into the derived `file` fields (`primitives\foo.md`);
+regenerate.py now builds forward-slash paths in worktree mode, so
+derived output is host-independent (regen owed). (2) SCHEMA HONESTY —
+evidence-ledger.schema implied machine-typed strict YAML; v0.3 adds
+the serialization rule: canonical ledgers are YAML-shaped structured
+prose (inline # provenance comments are part of the record), strict
+parse is true only of the three exemplars, machine consumption goes
+through derived/ with ledger_parse_mode recorded; the run-37 ruling
+(fix parsers, never canonical evidence) is now schema text.
+(3) DRIFT — primitive.schema's maturity.stable wording predated the
+ratified charter and understated the bar (participatory only); v0.3
+states the full §3 bar including the biblical arm and the delegation
+mechanics. Also noted: two validator bugs of the arbiter's own
+(heredoc-mangled strip set; separator-naive path check) briefly
+indicted clean artifacts — the run-37 lesson again, from the other
+side: verify the verifier before indicting the artifact. index.yaml
+verified current. P6 DEBT (next slice): evals/cases have no schema —
+the case frontmatter (id, primitive, instance_type,
+controls_exercised, status, outcome) is consistent and should get
+one. **Next run (40): P6 slice 2 — consumption surface.** The
+doc-use guide and reading protocol as a structured procedure
+(grammar.md "How primitives compose" made operational, FINDINGS
+verdict shapes folded in); decide per-condition strength markers;
+draft the eval-case schema; MCP spec stays proposal-only (charter
+§1). The fresh-agent gate (P6's own) comes after the surface exists.
+BOARD GATE FIRST: commit run 39 (queue item 42; regen REQUIRED —
+regenerate.py changed; derived file fields will normalize).
 
 **Slice declared.** Per run 37's next-run line. Scope: (1) staircase
 candidate status check — has a blind second vertical-pedagogy

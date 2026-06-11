@@ -7,11 +7,11 @@ governance:
   since: 2026-06-09
 cycle: 1
 current_pass: P6-packaging
-current_pass_status: ruled-open       # P5 ruled CLOSED run 38 (gate met claim-by-claim: 1 graduated portable test, 1 eval-graduated system claim, all else quarantined with reasons); P6 first slice = run 39 (schema validation; lenient-text ledgers are the live question)
-runs_completed: 38                    # run 38: P5 closure review — sweep of all 19 derived_portability blocks over the first correct derived layer; staircase candidate stays quarantined (waiting condition travels to cycle 2, not forced)
-last_run: 2026-06-11 run 38 (P5 slice 3 — closure review; arbiter ruled P5 CLOSED, P6-packaging opened)
-review_queue_open: 1                  # item 41 (run 38 veto window); item 40 closed (e3007d7 — first correct derived layer)
-commit_gate: OPEN                     # run 38 UNCOMMITTED — board commit required before run 39 (command in queue item 41); NO regen needed (primitives/ untouched)
+current_pass_status: in_progress      # run 39 (slice 1, schema validation) DONE: artifacts passed 19/19; schemas amended to v0.3 (serialization honesty; charter-bar alignment); next slice: consumption surface + eval-case schema
+runs_completed: 39                    # run 39: programmatic validation over derived layer — zero artifact failures; 3 instrument-side findings fixed (path determinism in regenerate.py; ledger serialization note; maturity.stable drift)
+last_run: 2026-06-11 run 39 (P6 slice 1 — schema validation; schemas v0.3; regenerate.py path normalization)
+review_queue_open: 1                  # item 42 (run 39 veto window); item 41 closed (2255d42)
+commit_gate: OPEN                     # run 39 UNCOMMITTED — board commit required before run 40 (command in queue item 42); regen REQUIRED (regenerate.py changed — derived file fields normalize to forward slashes)
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to
