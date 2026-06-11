@@ -7,11 +7,11 @@ governance:
   since: 2026-06-09
 cycle: 1
 current_pass: P6-packaging
-current_pass_status: in_progress      # run 40 (slice 2, consumption surface) DONE: USING.md + eval-case schema + strength-marker ruling + index load_order; remaining: fresh-agent gate + MCP spec draft (slice 3, run 41)
-runs_completed: 40                    # run 40: consumption surface composed — USING.md (operational protocol, verdict-shape interface), schemas/eval-case.schema.yaml (drafted from the 29-case record; strength markers ruled), FINDINGS §5 decision marked
-last_run: 2026-06-11 run 40 (P6 slice 2 — consumption surface; USING.md born; eval-case schema 0.1)
-review_queue_open: 1                  # item 43 (run 40 veto window); item 42 closed (9decade)
-commit_gate: OPEN                     # run 40 UNCOMMITTED — board commit required before run 41 (command in queue item 43); NO regen needed (primitives/ untouched)
+current_pass_status: in_progress      # run 41 (slice 3) DONE: FRESH-AGENT GATE MET first attempt (sonnet-routed; audits/fresh-agent-gate-run41.md); mcp.md spec-drafted proposal-only; remaining: P6 closure review + v1 readiness (run 42)
+runs_completed: 41                    # run 41: charter P6 gate exercised and PASSED — clean-context agent given only language/ + unseen Cincinnatus text produced a correct shaped verdict (1+1b+1c) with pre-stated disciplines; reconstruction (Tier C) held as grading discipline; diagram-as-visual-grammar = open Tier-C packaging debt
+last_run: 2026-06-11 run 41 (P6 slice 3 — fresh-agent gate MET; MCP spec draft, no-verdict-endpoint architecture)
+review_queue_open: 1                  # item 44 (run 41 veto window); item 43 closed (090035b)
+commit_gate: OPEN                     # run 41 UNCOMMITTED — board commit required before run 42 (command in queue item 44); NO regen needed (primitives/ untouched)
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to

@@ -18,7 +18,63 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
-## 2026-06-11 — Run 40 (P6 slice 2: consumption surface)
+## 2026-06-11 — Run 41 (P6 slice 3: fresh-agent gate + MCP spec draft)
+
+**Slice declared.** Per run 40's next-run line. Scope: (1) the
+charter P6 gate exercised — a FRESH agent (clean-context subagent,
+sonnet-routed: the gate tests the docs, not the lead model's
+capability) is given only `language/` and one unseen text, with the
+instruction to load index.yaml and follow its load_order; it must
+return a shaped verdict with pre-stated disciplines. Text chosen:
+Cincinnatus (Livy 3.26–29), neutral factual account composed for the
+gate (provenance debt flagged: arbiter's paraphrase, not a verbatim
+translation) — chosen because it contains a real candidate instance,
+a tempting flattening (the humility moral), and in-text non-instance
+material; the agent is NOT told which primitive applies (operation
+selection is part of the procedure under test). (2) The lead model
+grades against USING.md §2–3 and exercises
+`language-of-creation-reconstruction` (Tier C) as the grading
+discipline — the gate record goes to `audits/`. (3) `applications/
+mcp.md` drafted, proposal-only per charter §1: surfaces candidates
+with falsifier checklists attached, no verdict endpoint, judgment
+confirms. Gate: the fresh agent's output is gradeable against
+USING.md without leniency; doc gaps it exposes are the slice's real
+product either way.
+
+**Closed. THE FRESH-AGENT GATE IS MET — first attempt,
+sonnet-routed.** The agent followed the load order, found the
+polarity in the text's own language (the toga as pivot-object — an
+observation the gate designer had not pre-staged), named operations
+rather than resemblance (mediator primary, authority-power
+structural, four-scales correctly scoped to two attested scales),
+pre-stated all three disciplines including a correctly-resolved C9
+check that distinguished precedent-eligibility from import-sourcing,
+walked every arm honestly (the liturgical arm "not in play; no false
+claim made"), used the run-40 strength markers exactly as ruled, and
+returned shape 1 + 1b + 1c with resistance recorded and the
+root-ground limit cited. Its self-audit caught the Livy-precedent
+contamination risk unprompted and answered it with four text-specific
+observations. Grading record: `audits/fresh-agent-gate-run41.md`.
+Tier C: `language-of-creation-reconstruction` exercised as the
+grading discipline and held; `diagram-as-visual-grammar` remains the
+open Tier-C packaging debt (text-only gate could not exercise it).
+ONE doc gap: the mediator falsifier's "knowledge of God / higher
+principle embodied" wording invites over-conservative reduced
+markings in participatory cases — clarification queued for the next
+consolidation (touches primitives/, deliberately not made this run).
+`applications/mcp.md` rewritten from stub to PROPOSAL-ONLY spec
+draft: no tool returns a verdict (architecture, not policy); six
+draft tools over derived/; numerical confidence banned; build order
+gated on replaying this same fresh-agent gate with the tool in the
+loop. **Next run (42): P6 closure review + v1 readiness.** P6's
+sweep items all now exercised (schemas run 39; surface run 40; gate
++ MCP draft run 41; index current). Against charter §7, name what
+remains for v1 honestly: Tier C transfer evals (both method
+primitives sit at 0+0; §7.2 says "each"), the diagram packaging
+debt, board promotion of a core set (§7.3, board-only), the
+Christological-aperture check (§7.5). The closure ruling and the v1
+gap list are the same document. BOARD GATE FIRST: commit run 41
+(queue item 44; no regen — primitives/ untouched).
 
 **Slice declared.** Per run 39's next-run line. Scope: (1) the
 doc-use guide and reading protocol composed as `language/USING.md` —

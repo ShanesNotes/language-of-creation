@@ -7,6 +7,31 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+44. **[veto window] Run 41 — FRESH-AGENT GATE MET (charter P6 gate); MCP
+   spec drafted.** (a) A clean-context sonnet subagent, given ONLY
+   `language/` and an unseen Cincinnatus text (Livy 3.26–29, arbiter's
+   neutral paraphrase — provenance debt flagged), followed index.yaml's
+   load order and produced a correct shaped verdict (1 + 1b + 1c):
+   operations named not resembled, all three disciplines pre-stated (its
+   C9 check correctly distinguished precedent-eligibility from
+   import-sourcing), every falsifier arm walked honestly, run-40 strength
+   markers used as ruled, root-ground limit cited, self-audit caught the
+   Livy-precedent risk unprompted. Grading: `audits/fresh-agent-gate-
+   run41.md`. One doc gap queued for next consolidation (mediator
+   falsifier's participatory-register product wording). (b)
+   `applications/mcp.md` rewritten stub → proposal-only spec: NO verdict
+   endpoint by architecture; six draft tools over derived/; confidence
+   scores banned; build gated on replaying this gate with the tool in the
+   loop. (c) Tier C: reconstruction exercised as grading discipline, held;
+   diagram-as-visual-grammar = open packaging debt. Board may veto.
+   **COMMIT COMMAND (board, host-side — no regen needed, primitives/
+   untouched):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   git add -A
+   git commit -m "Run 41: fresh-agent gate MET (Cincinnatus, shape 1+1b+1c); MCP spec draft proposal-only"
+   ```
+
 43. **[veto window] Run 40 — P6 consumption surface: USING.md +
    eval-case schema; strength markers ruled.** (a) `language/USING.md`
    composed: C0 verbatim first, six-step operational reading procedure with
@@ -27,6 +52,7 @@ Close items by recording the decision inline; runs fold decisions in.
    git add -A
    git commit -m "Run 40: P6 consumption surface - USING.md, eval-case schema 0.1, strength-marker ruling, index load_order"
    ```
+   → CLOSED 2026-06-11: board committed as `090035b`.
 
 42. **[veto window] Run 39 — P6 schema validation: artifacts pass 19/19;
    schemas amended to v0.3.** Programmatic validation over the correct
