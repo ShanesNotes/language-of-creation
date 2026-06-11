@@ -6,12 +6,12 @@ governance:
   arbiter: claude                     # rulings, optimize-and-implement, emerging->stable at bar
   since: 2026-06-09
 cycle: 1
-current_pass: P5-portability
-current_pass_status: in_progress      # run 36: dev-lens conditions revisit DONE (spec/telemetry claim reaffirmed enriched-only; microcosm + meta-cognitive dev claims quarantined); remaining P5 queue: staircase candidate (waiting blind second instance — do not force)
-runs_completed: 37                    # run 37 (incident): regenerate.py lenient ledger fallback — 16 ported ledgers were never valid strict YAML; derived layer was degraded from birth (run-29 "repair" ran the pre-guard script); parser fixed, validated 19/19 in isolation
-last_run: 2026-06-11 run 37 (incident slice — derived-layer parser fixed; ruling: fix the parser, never hand-edit 16 canonical ledgers for a tooling defect)
-review_queue_open: 1                  # item 40 (run 37 veto window); item 39 closed (e230520, regen half rolled forward)
-commit_gate: OPEN                     # run 37 UNCOMMITTED — board commit required before run 38 (command in queue item 40); the regen in that command clears the runs 30-36 derived debt and MUST print "OK: 19 primitives"
+current_pass: P6-packaging
+current_pass_status: ruled-open       # P5 ruled CLOSED run 38 (gate met claim-by-claim: 1 graduated portable test, 1 eval-graduated system claim, all else quarantined with reasons); P6 first slice = run 39 (schema validation; lenient-text ledgers are the live question)
+runs_completed: 38                    # run 38: P5 closure review — sweep of all 19 derived_portability blocks over the first correct derived layer; staircase candidate stays quarantined (waiting condition travels to cycle 2, not forced)
+last_run: 2026-06-11 run 38 (P5 slice 3 — closure review; arbiter ruled P5 CLOSED, P6-packaging opened)
+review_queue_open: 1                  # item 41 (run 38 veto window); item 40 closed (e3007d7 — first correct derived layer)
+commit_gate: OPEN                     # run 38 UNCOMMITTED — board commit required before run 39 (command in queue item 41); NO regen needed (primitives/ untouched)
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to
@@ -29,7 +29,7 @@ promotion_review_pending: []          # delegation active; rulings issue as bars
 derived_layer:
   path: language/derived/
   regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
-  note: DEGRADED FROM BIRTH + STALE (run-37 diagnosis) — 16 ported ledgers were never valid strict YAML; every committed derived layer carries ledger_parse_ok false for them, and no regen has succeeded since the run-29 guard landed (meta.json at 9d9de25). regenerate.py now has a deterministic lenient fallback (run 37, validated 19/19 isolated); the item-40 host-side regen produces the first correct derived layer. Standing rule — rerun after any primitives/ change; regen must print "OK: 19 primitives"; NEVER run in-sandbox (stale-read corruption risk — run 37 reconfirmed: a freshly edited file copied through the mount arrived truncated).
+  note: CURRENT and CORRECT as of e3007d7 (first time in project history) — regenerated host-side from worktree at generation HEAD e230520; 19/19 parse (3 strict, 16 lenient-text; modes tallied in meta.json). The run-37 lenient fallback is the standing parse path for the ported ledgers. Standing rule — rerun after any primitives/ change; regen must print "OK: 19 primitives"; NEVER run in-sandbox (stale-read corruption risk — run 37 reconfirmed: a freshly edited file copied through the mount arrived truncated).
 w1_status: CLOSED (run 11) — remaining per-tracker unledgered-chapter sweeps are a standing, resumable worklist (sonnet-routed)
 authorized_passes:
   W1-tracker-update: after P1-evidence completes (board 2026-06-09; charter v0.2.3)

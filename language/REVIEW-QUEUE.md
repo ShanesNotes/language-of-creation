@@ -7,6 +7,24 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+41. **[veto window] Run 38 — P5 RULED CLOSED; P6-packaging opened.**
+   Closure sweep run over the first correct derived layer: all 19
+   `derived_portability` blocks typed composed-inference; the record stands
+   at ONE graduated portable test (name-direction, run 35), ONE
+   eval-graduated system claim (spec/telemetry enriched-only, runs 15/36),
+   everything else quarantined with falsifier condition-gates named.
+   Staircase candidate NOT forced — stays a quarantined resonance, waiting
+   condition travels to cycle 2. Charter P5 gate objectively met. P6 opens
+   run 39 with schema validation (live question: does the schema describe
+   the 16 lenient-text ledgers as they actually are?). Board may veto the
+   closure or the opening. **COMMIT COMMAND (board, host-side — no regen
+   needed, primitives/ untouched):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   git add -A
+   git commit -m "Run 38: P5 ruled closed (closure sweep over correct derived layer); P6-packaging opened"
+   ```
+
 40. **[veto window] Run 37 — incident: derived layer was degraded from
    birth; parser fixed.** The item-39 regen aborted on the run-29 guard.
    Diagnosis (isolated /tmp test, no repo writes): 16 of 19 ledgers — every
@@ -31,6 +49,9 @@ Close items by recording the decision inline; runs fold decisions in.
    git add -A
    git commit -m "Run 37: regenerate.py lenient ledger fallback - derived layer regenerated correctly for the first time (clears runs 30-36 debt)"
    ```
+   → CLOSED 2026-06-11: board committed as `e3007d7`; regen succeeded on
+   host (meta.json: 3 strict + 16 lenient-text at generation HEAD e230520).
+   First correct derived layer in the project's history.
 
 39. **[veto window] Run 36 — dev-lens conditions composed; stale-derived
    debt found.** (a) `applications/dev-lens.md` rewritten from pre-eval stub

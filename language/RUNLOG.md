@@ -18,7 +18,51 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
-## 2026-06-11 — Run 37 (incident slice: derived-layer parser failure)
+## 2026-06-11 — Run 38 (P5 slice 3: closure review)
+
+**Slice declared.** Per run 37's next-run line. Scope: (1) staircase
+candidate status check — has a blind second vertical-pedagogy
+instance surfaced in runs 26–37? (2) the closure sweep: every
+`derived_portability` block across the 19 primitives audited against
+the eval record using the NEW correctly-parsed derived layer — the
+charter P5 gate ("portability claims that survive no transfer eval
+stay quarantined") must hold claim-by-claim, not by impression;
+(3) if the gate holds, arbiter ruling on P5 closure (run-34 P4
+precedent: closure rulings are arbiter calls under
+optimize-and-implement, veto-windowed) and staging of P6-packaging.
+Discipline stated in advance: the staircase candidate must NOT be
+force-graduated to tidy the pass — a waiting candidate is compatible
+with closure (it stays a quarantined resonance; P5-style graduating
+evals remain available in later cycles, exactly as P4-style eval
+cases did after P4 closed).
+
+**Closed. Arbiter ruling: P5-portability CLOSED.** The sweep (run
+over the first correct derived layer — itself the proof that the
+run-37 fix serves consumption) found the gate met claim-by-claim:
+all 19 `derived_portability` blocks typed as composed inference;
+ONE graduated portable test (name-direction, four-scales ledger,
+run 35); ONE eval-graduated system claim
+(spec/telemetry-with-mediator, enriched form only, runs 15/36);
+every other system claim quarantined with its falsifier
+condition-gates named in the block; resonances logged in ledgers
+only per the run-34 rule. The staircase candidate stays a
+quarantined resonance — no blind second vertical-pedagogy instance
+surfaced in runs 26–37, and it was not forced; its waiting condition
+travels into cycle 2. Charter P5 gate ("portability claims that
+survive no transfer eval stay quarantined") objectively satisfied.
+**P6-packaging is OPEN** (charter cycle order). What resisted:
+nothing — but note the sweep's texture: the quarantine wording across
+16 ported blocks is uniform and gate-citing, evidence the P1
+composition already anticipated this pass. **Next run (39): P6
+slice 1 — schema validation.** All artifacts validated against
+`schemas/*`; the lenient-text ledgers are the live question (does the
+schema describe what the 16 ported ledgers actually are?); index.yaml
+verified current. Carried P6 decisions: per-condition strength
+markers in verdict records (FINDINGS §5); the fresh-agent gate must
+include correct reading of lenient-mode ledgers; Tier C's two
+method-primitives get exercised against P6's own packaging work
+(run-34 cycle-plan rationale). BOARD GATE FIRST: commit run 38
+(queue item 41; no regen needed — primitives/ untouched).
 
 **Slice declared.** Board ran the item-39 regen; it aborted on the
 run-29 fail-loud guard. Diagnosis (isolated /tmp run against HEAD
