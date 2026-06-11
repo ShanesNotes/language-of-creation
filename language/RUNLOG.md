@@ -18,7 +18,58 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
-## 2026-06-11 — Run 36 (P5 slice 2: dev-lens conditions revisit)
+## 2026-06-11 — Run 37 (incident slice: derived-layer parser failure)
+
+**Slice declared.** Board ran the item-39 regen; it aborted on the
+run-29 fail-loud guard. Diagnosis (isolated /tmp run against HEAD
+blobs — no in-sandbox writes to the repo): 16 of 19 ledgers fail
+STRICT YAML parse — every ported primitive; only the three run-1
+exemplars pass. The committed derived layer at HEAD carries
+`ledger_parse_ok: false` for the same 16, meaning the run-29 "repair"
+(d52e31d) was itself silently degraded — it fixed PyYAML but ran the
+PRE-guard script, which recorded the parse failures instead of
+aborting. The derived layer has therefore been degraded since it was
+born, and un-regenerable since the guard landed. Root cause: the
+ported ledger format is YAML-shaped prose — list items legally
+contain ": " and em-dashes that break block parsing (the script's own
+line-124 comment anticipated exactly this). Ruling (arbiter,
+optimize-and-implement): fix the PARSER, not the 16 canonical
+ledgers — hand-editing evidence files for a tooling defect inverts
+the authority chain. Patch: strict YAML first; on failure a
+deterministic lenient fallback (top-level keys split at column 0,
+values kept as RAW TEXT — no interpretation, no quoting repairs;
+text in, text out per provenance rule b), `ledger_parse_mode` recorded
+per primitive, fail-loud retained when a ledger yields nothing.
+Gate: all 19 primitives parse in an isolated test before the board is
+handed the regen command.
+
+**Closed.** What changed: `regenerate.py` gains `lenient_ledger_split`
+(strict YAML first; deterministic column-0 key split with raw-text
+values on failure; `ledger_parse_mode` per primitive, tallied in
+meta.json; scripture index now always from the raw fence — identical
+across modes; `chapter_sources` guard fixed to require a real list,
+preventing string-iteration in lenient mode). Gate MET: isolated /tmp
+run against current sources parses 19/19 (3 strict, 16 lenient-text);
+four-scales `portable_tests` extracted whole; graph 114 edges;
+scripture index 135 refs. What resisted: (a) the mount reconfirmed
+run-23's lesson in a new form — the freshly edited script COPIED
+through the mount arrived truncated mid-line; the test copy had to be
+reconstructed from the host-side Read; (b) a first verification probe
+matched the wrong jsonl record (substring hit on a `related` list) and
+briefly indicted the parser — worth remembering: verify with exact-id
+matches. Incident lineage now fully understood: run 28 regen degraded
+(no PyYAML), run 29 "repair" still degraded (pre-guard script recorded
+16 parse failures silently), runs 30-35 commit commands could not have
+succeeded (guard aborts), run 36's gate check finally surfaced it.
+**Next run (38): back to P5's tail** — the staircase candidate still
+waits for its blind second instance (do not force); if none, weigh
+ruling P5 CLOSED (gate now true: every portability claim
+eval-graduated or quarantined with reasons) and opening P6-packaging.
+P6 note carried forward: decide per-condition strength markers in
+verdict records (FINDINGS §5), and the fresh-agent gate should now
+include reading the LENIENT-mode ledgers correctly. BOARD GATE FIRST:
+commit run 37 (queue item 40) — the regen MUST print "OK: 19
+primitives"; if it aborts, the parser fix did not reach the host file.
 
 **Slice declared.** Per run 35's next-run line. Scope: (1) gate check
 recorded — run 35 committed `cdfa8fe`, but the owed derived regens for

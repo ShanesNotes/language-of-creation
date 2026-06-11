@@ -7,6 +7,31 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+40. **[veto window] Run 37 — incident: derived layer was degraded from
+   birth; parser fixed.** The item-39 regen aborted on the run-29 guard.
+   Diagnosis (isolated /tmp test, no repo writes): 16 of 19 ledgers — every
+   ported primitive — fail STRICT YAML parse; only the three run-1
+   exemplars pass. The committed derived layer at HEAD carries
+   `ledger_parse_ok: false` for the same 16: the run-29 "repair" ran the
+   pre-guard script and recorded the failures silently. Root cause: ported
+   ledgers are YAML-shaped prose (list items legally contain ": " and
+   em-dashes). Arbiter ruling (optimize-and-implement): fix the PARSER, not
+   the 16 canonical evidence files. `regenerate.py` gains a deterministic
+   lenient fallback — strict YAML first; on failure, top-level keys split at
+   column 0 with values kept as raw text (no interpretation; provenance
+   rule b); `ledger_parse_mode` recorded per primitive and tallied in
+   meta.json; fail-loud retained for ledgers yielding nothing. VALIDATED in
+   isolation: 19/19 parse (3 strict, 16 lenient-text), four-scales
+   `portable_tests` extracted, graph 114 edges, scripture index 135 refs.
+   Board may veto. **COMMIT COMMAND (board, host-side — regen MUST print
+   "OK: 19 primitives" before the commit):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   python language/derived/regenerate.py
+   git add -A
+   git commit -m "Run 37: regenerate.py lenient ledger fallback - derived layer regenerated correctly for the first time (clears runs 30-36 debt)"
+   ```
+
 39. **[veto window] Run 36 — dev-lens conditions composed; stale-derived
    debt found.** (a) `applications/dev-lens.md` rewritten from pre-eval stub
    to conditions ledger: spec/telemetry claim reaffirmed ENRICHED-ONLY
@@ -28,6 +53,10 @@ Close items by recording the decision inline; runs fold decisions in.
    (derived regen owed — primitives/ touched runs 30-33, 35, 36; the script
    fails loud if PyYAML is missing — if it aborts, `pip install pyyaml` and
    rerun before committing)
+   → CLOSED 2026-06-11: board committed as `e230520`. The regen half
+   ABORTED on the run-29 guard (16 ledgers fail strict YAML — a defect
+   present since the derived layer was born, not a run-36 regression);
+   diagnosed and fixed as run 37, debt rolled into item 40's command.
 
 38. **[veto window] Run 35 — P5 opened; name-direction GRADUATED (first
    charter-§5 graduation).** Designed system case

@@ -8,10 +8,10 @@ governance:
 cycle: 1
 current_pass: P5-portability
 current_pass_status: in_progress      # run 36: dev-lens conditions revisit DONE (spec/telemetry claim reaffirmed enriched-only; microcosm + meta-cognitive dev claims quarantined); remaining P5 queue: staircase candidate (waiting blind second instance — do not force)
-runs_completed: 36                    # run 36: dev-lens.md rewritten to carry the run-15 survival's conditions (it was the pre-eval stub); lowering-raising derived_portability upgraded; C9-mirror (reader-side import) finding logged for next consolidation
-last_run: 2026-06-11 run 36 (P5 slice 2 — dev-lens conditions composed; bare spec=heaven equation corrected to conditional reading; compiler-jargon "lowering" quarantined as verbal coincidence)
-review_queue_open: 1                  # item 39 (run 36 veto window); item 38 closed (cdfa8fe) with stale-derived finding
-commit_gate: OPEN                     # run 36 UNCOMMITTED — board commit required before run 37 (command in queue item 39); DERIVED REGEN OWED for runs 30-33, 35, 36 (run-36 gate check found meta.json stale at 9d9de25 — the per-run regen commands were not being run)
+runs_completed: 37                    # run 37 (incident): regenerate.py lenient ledger fallback — 16 ported ledgers were never valid strict YAML; derived layer was degraded from birth (run-29 "repair" ran the pre-guard script); parser fixed, validated 19/19 in isolation
+last_run: 2026-06-11 run 37 (incident slice — derived-layer parser fixed; ruling: fix the parser, never hand-edit 16 canonical ledgers for a tooling defect)
+review_queue_open: 1                  # item 40 (run 37 veto window); item 39 closed (e230520, regen half rolled forward)
+commit_gate: OPEN                     # run 37 UNCOMMITTED — board commit required before run 38 (command in queue item 40); the regen in that command clears the runs 30-36 derived debt and MUST print "OK: 19 primitives"
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to
@@ -29,7 +29,7 @@ promotion_review_pending: []          # delegation active; rulings issue as bars
 derived_layer:
   path: language/derived/
   regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
-  note: STALE — run-36 gate check found meta.json generated at HEAD 9d9de25 (run-29 repair); primitives/ changes from runs 30-33, 35, 36 are NOT reflected. The per-run commit commands included the regen but it was not being run. One host-side regen (item 39 command) clears the whole debt. Standing rule — rerun after any primitives/ change; NEVER run in-sandbox (stale-read corruption risk).
+  note: DEGRADED FROM BIRTH + STALE (run-37 diagnosis) — 16 ported ledgers were never valid strict YAML; every committed derived layer carries ledger_parse_ok false for them, and no regen has succeeded since the run-29 guard landed (meta.json at 9d9de25). regenerate.py now has a deterministic lenient fallback (run 37, validated 19/19 isolated); the item-40 host-side regen produces the first correct derived layer. Standing rule — rerun after any primitives/ change; regen must print "OK: 19 primitives"; NEVER run in-sandbox (stale-read corruption risk — run 37 reconfirmed: a freshly edited file copied through the mount arrived truncated).
 w1_status: CLOSED (run 11) — remaining per-tracker unledgered-chapter sweeps are a standing, resumable worklist (sonnet-routed)
 authorized_passes:
   W1-tracker-update: after P1-evidence completes (board 2026-06-09; charter v0.2.3)

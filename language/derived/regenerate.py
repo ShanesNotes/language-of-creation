@@ -90,21 +90,45 @@ def parse_sections(body):
     return sections
 
 
+def lenient_ledger_split(raw):
+    """Deterministic fallback (run 37 incident): the ported ledgers are
+    YAML-shaped prose — list items legally contain ": " and em-dashes that
+    break strict block parsing. Split on top-level keys (column 0) and keep
+    each value as RAW TEXT. No interpretation, no quoting repairs — text in,
+    text out (provenance rule b). Returns None if no top-level keys found."""
+    out, cur, buf = {}, None, []
+    for line in raw.splitlines():
+        m = re.match(r"^([A-Za-z_][A-Za-z0-9_]*):\s*(.*)$", line)
+        if m:
+            if cur is not None:
+                out[cur] = "\n".join(buf).strip()
+            cur, buf = m.group(1), ([m.group(2)] if m.group(2) else [])
+        elif cur is not None:
+            buf.append(line)
+    if cur is not None:
+        out[cur] = "\n".join(buf).strip()
+    return out or None
+
+
 def parse_ledger(sections):
+    """Returns (parsed, raw, mode); mode is 'strict' (real YAML mapping),
+    'lenient-text' (top-level keys, raw-text values), or None (no fence /
+    nothing parseable — the fail-loud guard fires downstream)."""
     for name, text in sections.items():
         if name.lower().startswith("evidence ledger"):
             m = re.search(r"```yaml\n(.*?)```", text, re.S)
             if not m:
-                return None, None
+                return None, None, None
             raw = m.group(1)
-            parsed = None
-            if yaml:
-                try:
-                    parsed = yaml.safe_load(raw)
-                except yaml.YAMLError:
-                    parsed = None
-            return parsed, raw
-    return None, None
+            try:
+                parsed = yaml.safe_load(raw)
+                if isinstance(parsed, dict):
+                    return parsed, raw, "strict"
+            except yaml.YAMLError:
+                pass
+            parsed = lenient_ledger_split(raw)
+            return parsed, raw, ("lenient-text" if parsed else None)
+    return None, None, None
 
 
 def main():
@@ -117,13 +141,13 @@ def main():
             continue
         fm, body = parse_frontmatter(text)
         sections = parse_sections(body)
-        ledger, ledger_raw = parse_ledger(sections)
+        ledger, ledger_raw, ledger_mode = parse_ledger(sections)
         pid = fm.get("id") or os.path.basename(path)[:-3]
 
         # regex fallbacks: structured fields recoverable even when the full
         # ledger YAML fails strict parse (prose hedges legally contain ": ")
         chapter_sources = sorted(set(re.findall(r"council-synthesis-[\w\-]+", ledger_raw or "")))
-        if ledger and isinstance(ledger, dict) and ledger.get("chapter_sources"):
+        if ledger and isinstance(ledger, dict) and isinstance(ledger.get("chapter_sources"), list):
             chapter_sources = [str(c).split()[0] for c in ledger["chapter_sources"]]
         rec = {
             "id": pid,
@@ -141,7 +165,8 @@ def main():
             "sections": sections,
             "ledger": ledger,
             "ledger_parse_ok": ledger is not None,
-            "ledger_raw": None if ledger is not None else ledger_raw,
+            "ledger_parse_mode": ledger_mode,
+            "ledger_raw": None if ledger_mode == "strict" else ledger_raw,
         }
         records.append(rec)
         nodes.append({"id": pid, "layer": rec["layer"], "tier": rec["tier"],
@@ -150,8 +175,9 @@ def main():
             edges.append({"from": pid, "to": r, "type": "related"})
         for a in rec["attestations"] or []:
             edges.append({"from": a, "to": pid, "type": "attests"})
-        for ref in sorted(set(SCRIPTURE_RE.findall(ledger_raw or "") if ledger is None
-                              else SCRIPTURE_RE.findall(yaml.safe_dump(ledger) if yaml else ""))):
+        # scripture index always from the raw fence text — complete and
+        # identical across parse modes (run 37)
+        for ref in rec["scripture_refs"]:
             scripture.setdefault(ref, []).append(pid)
 
     # Fail-loud guard (run 29): a record with an unparsed ledger means a
@@ -178,6 +204,9 @@ def main():
                   f, ensure_ascii=False, sort_keys=True, indent=1)
 
     head = git("rev-parse", "HEAD").strip()
+    modes = {}
+    for r in records:
+        modes[r["ledger_parse_mode"]] = modes.get(r["ledger_parse_mode"], 0) + 1
     with open(os.path.join(OUT_DIR, "meta.json"), "w", encoding="utf-8") as f:
         json.dump({
             "generated_from": f"{PRIM_DIR}/*.md ({SOURCE})",
@@ -185,6 +214,7 @@ def main():
             "git_head_at_generation": head,
             "source_mode": SOURCE,
             "primitive_count": len(records),
+            "ledger_parse_modes": modes,
             "regeneration_rule": "any run that touches primitives/ reruns this script; derived files are never hand-edited (charter v0.2.4, provenance rule b)",
         }, f, ensure_ascii=False, sort_keys=True, indent=1)
 
