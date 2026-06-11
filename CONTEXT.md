@@ -3,7 +3,7 @@ artifact: domain_context
 status: active
 phase: 2
 supersedes_phase: 1
-updated: 2026-06-08
+updated: 2026-06-10
 ---
 
 # Context
@@ -15,9 +15,9 @@ updated: 2026-06-08
 disciplined **grammar for reading** the Language of Creation — broad enough to
 recognize the same patterns in Scripture, other narratives, and built systems.
 
-The charter and reorganization spec is `PHASE-2-PLAN.md`. The working surface is
-`language/`. The study's findings in `wiki/` are the evidence base every
-primitive cites.
+Live governance is `language/CHARTER.md` (supersedes `PHASE-2-PLAN.md` for ops).
+The working surface is `language/`. Machine-readable state: `language/STATE.yaml`.
+The study's findings in `wiki/` are the evidence base every primitive cites.
 
 ## The non-negotiable hierarchy
 
@@ -85,13 +85,13 @@ working_surface: language/            # the grammar (schemas, primitives, contro
 evidence_base: [wiki/, agent_wikis/]  # cited by primitives; never imported wholesale
 source_substrate: [corpus/, sources/] # source-private Scripture + Pageau
 archived_machinery: archive/phase-1-study/   # study pipeline, study skills, method ADRs 0001-0003
-direction_docs: [README.md, CONTEXT.md, AGENTS.md, PHASE-2-PLAN.md]
-project_memory: omx_wiki/             # development memory; phase-2-decisions.md is current
+direction_docs: [CLAUDE.md, README.md, CONTEXT.md, AGENTS.md, language/CHARTER.md]
+project_memory: omx_wiki/             # development memory; live Phase 2 state in language/STATE.yaml
 ```
 
-## First task
+## Current pass (run 27)
 
-Execute `PHASE-2-PLAN.md` §4: the moves (§3.1–3.3), scaffold `language/`, write
-the exemplar primitives with real evidence ledgers from `wiki/`, and seed
-`evals/cases/` with one biblical, one non-biblical, and one system case. The
-first pass is complete when those exist and pass review.
+Phase 2 scaffold and P1-evidence are **complete** (19/19 primitives composed).
+**Tier A complete** (10/10 stable). Pass **P4-evals** active: 17 cases exercised,
+`evals/FINDINGS.md` composed. Next: Tier B coverage (`spiritual-material-dimensions`
+pair; quality-quantity merge ruling first). See `language/RUNLOG.md`.

@@ -4,11 +4,11 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 9
+generated_by: arbiter, run 27 (cleanup refresh)
 derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py)
-charter_version_note: 0.2.3 (W1-tracker-update authorized, runs after P1)
-generated_date: 2026-06-09
-charter_version: 0.2.2
+charter_version_note: 0.2.4 (derived layer + W1 closed)
+generated_date: 2026-06-10
+charter_version: 0.2.4
 regeneration_rule: any run that touches primitives/ must refresh this index
 
 invariants:   # wrong-at-the-root checks; full text in controls.md (C0) and CHARTER.md §2
@@ -39,7 +39,7 @@ primitives:
     file: primitives/creation-as-language.md
     layer: alphabet
     tier: A
-    maturity: stable        # ruled run 24 (delegation); evals 1+1 (PSA.18, Enuma Elish-discrimination); Babel resistance test outstanding
+    maturity: stable        # ruled run 24 (delegation); evals 1+1 (PSA.18, Enuma Elish-discrimination); Babel resistance discharged run 25
     status: worked
     ledger: composed (run 4)
     controls: attacked (run 4)
@@ -366,9 +366,9 @@ attestations_tier_d:   # instances, not vocabulary — primitives/attestations.m
    cherubim-as-knowledge-throne]
 
 evals:
-  biblical-red-sea-microcosm: {file: evals/cases/biblical-red-sea-microcosm.md, kind: biblical, status: drafted-v0}
-  nonbiblical-platos-cave-metacognition: {file: evals/cases/nonbiblical-platos-cave-metacognition.md, kind: participatory-narrative, status: drafted-v0}
-  system-build-runtime-lowering-raising: {file: evals/cases/system-build-runtime-lowering-raising.md, kind: participatory-system, status: drafted-v0}
+  biblical-red-sea-microcosm: {file: evals/cases/biblical-red-sea-microcosm.md, kind: biblical, status: exercised-run-15, outcome: transfer-survived}
+  nonbiblical-platos-cave-metacognition: {file: evals/cases/nonbiblical-platos-cave-metacognition.md, kind: participatory-narrative, status: exercised-run-15, outcome: transfer-survived}
+  system-build-runtime-lowering-raising: {file: evals/cases/system-build-runtime-lowering-raising.md, kind: participatory-system, status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
   biblical-firmament-lights-light-darkness: {file: evals/cases/biblical-firmament-lights-light-darkness.md, kind: biblical, status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {file: evals/cases/participatory-prometheus-lowering-raising.md, kind: participatory-narrative, status: exercised-run-14, outcome: transfer-survived}
   biblical-gen3-knowledge-register: {file: evals/cases/biblical-gen3-knowledge-register.md, kind: biblical, status: exercised-run-16, outcome: register-discipline-held}
@@ -380,6 +380,17 @@ evals:
   participatory-oedipus-light-darkness: {file: evals/cases/participatory-oedipus-light-darkness.md, kind: participatory-narrative, status: exercised-run-20, outcome: survived-as-discrimination}
   participatory-shield-of-achilles-microcosm: {file: evals/cases/participatory-shield-of-achilles-microcosm.md, kind: participatory-narrative, status: exercised-run-21, outcome: transfer-survived}
   biblical-carmel-lowering-raising: {file: evals/cases/biblical-carmel-lowering-raising.md, kind: biblical, status: exercised-run-22, outcome: transfer-survived}
+  participatory-antigone-symbol: {file: evals/cases/participatory-antigone-symbol.md, kind: participatory-narrative, status: exercised-run-23, outcome: transfer-survived}
+  biblical-samuel-shiloh-mediator: {file: evals/cases/biblical-samuel-shiloh-mediator.md, kind: biblical, status: exercised-run-23, outcome: transfer-survived}
+  participatory-numa-mediator: {file: evals/cases/participatory-numa-mediator.md, kind: participatory-narrative, status: exercised-run-23, outcome: graded-transfer-survived}
+  biblical-ethiopian-eunuch-metacognition: {file: evals/cases/biblical-ethiopian-eunuch-metacognition.md, kind: biblical, status: exercised-run-23, outcome: transfer-survived}
+  biblical-pharaohs-dreams-symbol: {file: evals/cases/biblical-pharaohs-dreams-symbol.md, kind: biblical, status: exercised-run-24, outcome: transfer-survived}
+  biblical-psalm18-creation-as-language: {file: evals/cases/biblical-psalm18-creation-as-language.md, kind: biblical, status: exercised-run-24, outcome: transfer-survived}
+  participatory-enuma-elish-creation-as-language: {file: evals/cases/participatory-enuma-elish-creation-as-language.md, kind: participatory-narrative, status: exercised-run-24, outcome: survived-as-discrimination}
+  biblical-babel-resistance-creation-as-language: {file: evals/cases/biblical-babel-resistance-creation-as-language.md, kind: biblical, status: exercised-run-25, outcome: resistance-confirmed-qualification-composed}
+  participatory-boethius-knowledge-union: {file: evals/cases/participatory-boethius-knowledge-union.md, kind: participatory-narrative, status: exercised-run-25, outcome: transfer-survived}
+  biblical-proverbs30-linguistic-rules: {file: evals/cases/biblical-proverbs30-linguistic-rules.md, kind: biblical, status: exercised-run-26, outcome: transfer-survived}
+  participatory-aesop-ants-linguistic-rules: {file: evals/cases/participatory-aesop-ants-linguistic-rules.md, kind: participatory-narrative, status: exercised-run-26, outcome: transfer-survived-as-separation}
 
 consumers:
   dev-lens: {file: applications/dev-lens.md, status: deferred}

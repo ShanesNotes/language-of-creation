@@ -13,11 +13,19 @@ corpus/pageau/chapters/**/images/
 /captures/
 
 # Karpathy-style study wiki for Pageau/Scripture learning.
-# Commit council source pages because they are chapter gates and user/agent
-# intellectual history; keep concept/entity/question/index/log workshop local.
+# Council source pages are committed (chapter gates). Concept trackers,
+# questions, index, and log are also committed (W1 tracker pass, run 10+).
+# The blanket ignore below is legacy; only sources/ is strictly required.
 /wiki/*
 !/wiki/sources/
 !/wiki/sources/**
+!/wiki/concepts/
+!/wiki/concepts/**
+!/wiki/questions/
+!/wiki/questions/**
+!/wiki/SCHEMA.md
+!/wiki/index.md
+!/wiki/log.md
 
 # agent_wikis/ is committed (unlike captures/). It holds the historical record
 # of independent first-pass agent encounters for council study. These are
@@ -31,3 +39,11 @@ corpus/pageau/chapters/**/images/
 __pycache__/
 *.pyc
 .DS_Store
+
+# IDE / agent runtime (not project artifacts)
+mcps/
+desktop.ini
+.claude/
+.codex/
+.grok/
+.scratch/

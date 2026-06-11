@@ -16,23 +16,30 @@ Scripture (primary), and other narratives and built systems (by participation).
 
 If any file here drifts toward calling this vocabulary "the language," or treats
 Scripture as a corpus/dataset, it is wrong at the root. See `controls.md` C0 and
-`PHASE-2-PLAN.md` 2.1.
+`CHARTER.md` §2 and `controls.md` C0.
 
 ## Layout
 
 ```
 language/
   README.md            # this file
-  grammar.md           # the alphabet -> vocabulary -> grammar -> sentence spine; how primitives compose
+  CHARTER.md           # canonical governance (rules + run protocol)
+  STATE.yaml           # machine-readable state (pass, primitives, commit gate)
+  RUNLOG.md            # one entry per run (newest first)
+  REVIEW-QUEUE.md      # board oversight surface (≤7 open items)
+  index.yaml           # agent entry point — primitives, evals, load_order
+  grammar.md           # alphabet -> vocabulary -> grammar -> sentence spine
   controls.md          # active guardrails you RUN (C0 hierarchy guard first)
   schemas/
-    primitive.schema.yaml        # structure of a primitive
-    evidence-ledger.schema.yaml  # the ledger every primitive carries
-  primitives/          # one file per primitive (Tiers A-C); README.md = inventory
-    attestations.md    # Tier D instances, linked up to operations
+    primitive.schema.yaml
+    evidence-ledger.schema.yaml
+  primitives/          # 19 Tier A-C primitives; README.md = inventory
+    attestations.md    # Tier D instances
   evals/
-    README.md          # discrimination tests: does it perceive or re-describe?
-    cases/             # biblical (faithfulness) + non-biblical & system (transfer)
+    README.md          # discrimination tests
+    FINDINGS.md        # cross-case findings (composed inference, not evidence)
+    cases/             # 25 biblical + participatory + system cases
+  derived/             # agent-native JSON layer (regenerate.py; never hand-edit)
   applications/
     dev-lens.md        # consumer: read/build software (deferred)
     mcp.md             # consumer: agent perception tool (deferred)
@@ -53,9 +60,12 @@ language/
   without collapsing into analogy or paraphrase — then the user's judgment
   promotes it. Never automatic.
 
-## State (first pass)
+## State (run 27)
 
-Worked exemplars: `meta-cognitive-reading`, `lowering-meaning-raising-matter`,
-`microcosm-re-presentation`. Everything else in `primitives/` is a stub to port.
-Eval set seeds one biblical, one non-biblical, and one system case. The evidence
-base lives in `../wiki/` and is cited, never imported wholesale.
+**P1 complete:** all 19 Tier A–C primitives composed with attacked falsifiers.
+**Tier A complete:** 10/10 stable. **11 stable** total (includes
+four-scales-of-humanity). **P4-evals** active: 17 cases exercised;
+`evals/FINDINGS.md` composed (verdict shapes, participation gradient).
+**7 emerging** Tier B/C primitives remain. Derived layer current through run 26
+(`e01b17c`). Live matrix: `STATE.yaml`. Evidence base: `../wiki/` (cited, never
+imported wholesale).

@@ -42,15 +42,17 @@ meta-arbiter (rulings with recorded rationale; optimize-and-implement;
   with the lead model; ~3 primitives per slice; targeted greps over full
   re-reads.
 
-## Current state (2026-06-09, end of Run 3b)
+## Current state (2026-06-10, end of Run 27)
 
-Phase 2, pass P1-evidence in progress. Three exemplar primitives
-(lowering-meaning-raising-matter, meta-cognitive-reading,
-microcosm-re-presentation) are audited, corrected, attack-recorded. 16 stubs
-remain to port at ~3/run from `wiki/concepts/` + cited syntheses, schema 0.2,
-using the corrected lowering-meaning-raising-matter as template and the Run 1
-failure signature as prohibitions (no superlatives; hedges verbatim;
-council_disagreements required; ranges only as councils opened; operational
-falsifiers with calibration cases; derived_portability after Controls).
-Next slice: alphabet trio — creation-as-language, heaven-earth-cosmological-
-categories, light-darkness-process-of-knowledge.
+Phase 2, pass **P4-evals** in progress. **P1 complete** (19/19 primitives
+composed); **Tier A complete** (10/10 stable); **11 stable** total including
+four-scales-of-humanity. Seventeen eval cases exercised; `evals/FINDINGS.md`
+composed (verdict-shape taxonomy, participation gradient, C8 resolution, P5
+queue — consolidation only, P5 not opened). Derived layer current through run
+26 (`e01b17c`); run 27 did not touch `primitives/`. `commit_gate` CLOSED
+(run 27 at `9c6c4b1`).
+
+**Next run (28):** Tier B coverage — open with the quality-quantity merge
+ruling (P3 flag), then `spiritual-material-dimensions` pair. See RUNLOG top
+entry and `spiritual-material-dimensions.md` / `quality-quantity-trade-off.md`
+ledgers.

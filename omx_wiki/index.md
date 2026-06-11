@@ -1,6 +1,9 @@
 # Wiki Index
 
 > 35 pages | Last updated: 2026-06-01T21:26:12.254Z
+>
+> **Phase 2 live state** lives in `language/STATE.yaml` and `language/CHARTER.md`,
+> not here. This wiki is project-development memory from Phase 1.
 
 ## architecture
 

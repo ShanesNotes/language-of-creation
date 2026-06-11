@@ -1,17 +1,18 @@
 ---
 artifact: phase_transition_plan
-status: proposed
+status: executed
 phase: 2
 supersedes_phase: 1
 created: 2026-06-08
-note: Planning artifact only. No reorg executed. Intended to be run locally.
+executed: 2026-06-09
+note: Historical charter. Live governance is language/CHARTER.md (ratified v0.2.4).
 ---
 
 # Phase 2 Plan — Composing the Language of Creation
 
-> **Status:** planning document. Phase 1 (the study) is complete. This is the
-> charter and reorganization spec for Phase 2. Nothing here has been executed.
-> Run the reorg locally; when you do, formalize the transition as `ADR-0004`.
+> **Status:** executed (reorg committed `4ccf577`; ADR-0004 ratified). This
+> document is the historical spec. For live rules and run protocol, use
+> `language/CHARTER.md`. For current state, use `language/STATE.yaml`.
 
 ---
 

@@ -8,7 +8,8 @@ perceived into a portable instrument — a perception discipline of operations a
 relations, **not** a dictionary of symbols.
 
 The working surface is `language/`. The evidence base is `wiki/` (cited, never
-imported wholesale). Read `PHASE-2-PLAN.md` and `CONTEXT.md` first.
+imported wholesale). Boot: `language/CHARTER.md` → `language/STATE.yaml` →
+`language/index.yaml`. See `CLAUDE.md` for the token-lean sequence.
 
 ## The one guardrail that matters most
 
@@ -62,15 +63,16 @@ status-tagged.
 
 ## Generic project-agent conventions (retained)
 
-- **Issue tracker** — local markdown under `.scratch/<feature-slug>/`. See
-  `docs/agents/issue-tracker.md`.
+- **Issue tracker** — local markdown under `archive/phase-1-bootstrap/` or ad-hoc
+  scratch (gitignored). See `docs/agents/issue-tracker.md`.
 - **Triage labels** — `needs-triage`, `needs-info`, `ready-for-agent`,
   `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
-- **Domain docs** — read `CONTEXT.md` and relevant `docs/adr/` before
-  architecture, diagnosis, or planning work. See `docs/agents/domain.md`.
+- **Domain docs** — read `CONTEXT.md` and relevant ADRs before architecture work.
+  Phase 2 ADR: `docs/adr/0004-phase-2-language-composition.md`. Phase 1 ADRs
+  0001–0003: `archive/phase-1-study/docs/adr/`. See `docs/agents/domain.md`.
 
-## First task
+## Current pass (run 27)
 
-Execute `PHASE-2-PLAN.md` §4 (scaffold `language/`, write exemplar primitives with
-real ledgers, seed the eval set). The exemplars are the template for porting the
-remaining concept stubs in `language/primitives/`.
+P4-evals in progress. P1 complete (19/19 composed); Tier A complete (10/10
+stable). Next slice: Tier B coverage — quality-quantity merge ruling, then
+`spiritual-material-dimensions` pair. See `language/RUNLOG.md` top entry.

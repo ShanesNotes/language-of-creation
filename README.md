@@ -28,17 +28,19 @@ corpus among many." This is the single failure mode that matters
 | `agent_wikis/` | Phase 1 first-pass agent journals (evidence). |
 | `corpus/`, `sources/` | Source-private substrate (Scripture mirror, Pageau extraction). |
 | `archive/phase-1-study/` | The study **machinery** (extraction/council pipeline, study skills, method ADRs) — archived, not loaded by default. |
-| `PHASE-2-PLAN.md` | The Phase 2 charter + reorg spec. |
-| `CONTEXT.md`, `AGENTS.md` | Phase 2 direction + agent contract. |
+| `language/CHARTER.md` | **Live governance** — rules and run protocol (supersedes plan docs). |
+| `language/STATE.yaml` | Machine-readable Phase 2 state (pass, primitives, commit gate). |
+| `PHASE-2-PLAN.md` | Historical Phase 2 charter + reorg spec (executed; see ADR-0004). |
+| `CONTEXT.md`, `AGENTS.md`, `CLAUDE.md` | Domain context + agent boot chain. |
 
 ## Status
 
 - **Phase 1 (the study): complete.** 84 Pageau chapters + Introduction read by a
-  three-agent council; 84 council syntheses, ~27 concept trackers — everything
-  deliberately left `emerging`.
-- **Phase 2 (now): composing the grammar.** First pass scaffolds `language/`,
-  writes three worked exemplar primitives, and seeds the eval set across
-  biblical, non-biblical, and system cases. See `PHASE-2-PLAN.md` §4.
+  three-agent council; 84 council syntheses, ~27 concept trackers.
+- **Phase 2 (now): P4-evals in progress** (run 27). P1 complete — 19/19 primitives
+  composed; **Tier A complete** (10/10 stable); 11 stable total; 17 eval cases
+  exercised; `evals/FINDINGS.md` composed. Next: Tier B coverage. Agents boot
+  via `CLAUDE.md` → `language/CHARTER.md` → `language/STATE.yaml`.
 
 ## Reading it
 

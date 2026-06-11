@@ -7,11 +7,11 @@ governance:
   since: 2026-06-09
 cycle: 1
 current_pass: P4-evals
-current_pass_status: in_progress      # opened run 14; 2 cases exercised; W1 closed run 11; P2 closed run 12; P3 core closed run 13
+current_pass_status: in_progress      # P4-evals active; 17 cases exercised; FINDINGS layer composed run 27; W1/P2/P3 closed
 runs_completed: 27                    # run 27: P4 consolidation — evals/FINDINGS.md composed (verdict shapes, gradient, C8, P5 queue); no primitives touched
-last_run: 2026-06-10 run 27 (findings layer composed from 17 exercised cases; P5 worklist staged without opening P5; derived NOT stale — primitives/ untouched this run)
-review_queue_open: 1                  # item 30
-commit_gate: OPEN                     # run 27 work uncommitted — board commits before run 28 (command in queue item 30)
+last_run: 2026-06-10 run 27 (findings layer composed from 17 exercised cases; P5 worklist staged without opening P5; committed 9c6c4b1)
+review_queue_open: 0                  # queue cleared run 27 close
+commit_gate: CLOSED                   # run 27 committed 9c6c4b1 — clear for run 28
 # gate note: run 23 = 9b180d3; run 24 = 5096b77; run 25 = e9a7c8b; run 26 = 7a6c80e; derived = e01b17c
 # gate note: run 21 committed as bb8c3dd; run 22 as 20bda60
 # ops note (run 23): sandbox mount served truncated stale reads of committed files
@@ -80,11 +80,4 @@ eval_cases:
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}
 
-blockers:
-  - run 27 commit pending (board: commit command in queue item 30); no run 28
-    until committed
-  - derived regenerate still pending (python env issue on host; see queue
-    item 26 and meta.json git_head_at_generation); re-run
-    `python3 language/derived/regenerate.py --source head` (or equivalent
-    working python) AFTER the run-24 commit, then the two git commands —
-    one regeneration then covers runs 15-24.
+blockers: []
