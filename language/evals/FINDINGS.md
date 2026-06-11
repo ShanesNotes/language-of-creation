@@ -7,6 +7,9 @@
 > every claim cites case ids; regenerate the citations whenever cases
 > are added (`generated_from: evals/cases/*.md, status: exercised`).
 > Composed run 27 from the seventeen cases exercised runs 14–26.
+> **Second pass run 34** folding in the twelve cases of runs 28–33
+> (twenty-nine exercised total); §§1, 2, 3, 4, 5 updated in place,
+> each addition marked (run 34).
 
 ## 1. The instrument returns shaped verdicts, not booleans
 
@@ -64,6 +67,32 @@ They are what the charter's "discipline-shaped core" looks like in
 output. The verdict vocabulary should be treated as part of the
 instrument's interface from P6 onward.
 
+**Second-pass check (run 34).** Twelve new cases (runs 28–33), all
+landing in shape 1 — **no eighth shape appeared**, so the taxonomy is
+SETTLED for P6 purposes (the §5 condition from run 27 is met). But the
+passes are not flat: three recurring **sub-modes** of shape 1 are now
+named, each attested at least twice:
+
+- **1a. Trap held** — the case stages available-but-illegitimate
+  support and refuses it: `participatory-timaeus-spiritual-material`
+  (the up/down defeater pre-stated and worked),
+  `biblical-sheba-spatial-syntax` (the Hebrew variant not imported),
+  with `biblical-ethiopian-eunuch-metacognition` as precedent. Shape
+  5's restraint extended into the EVIDENTIAL register: the discipline
+  of refusing evidence, not just refusing readings.
+- **1b. Strain-recorded pass** — a condition is met at lower
+  resolution than its anchor and the thinness is logged, not smoothed:
+  `participatory-aeneid-spatial-syntax` (the mobile center),
+  `participatory-iliad2-sceptre-authority-power` (the thin
+  qualification dimension). Shape 2's grading extended from artifacts
+  to CONDITIONS — see the graded condition-strength note (controls.md
+  C9 commentary).
+- **1c. By-negation evidence** — a falsifier arm is proven by its
+  marked breach in the text:
+  `biblical-saul-kingship-authority-power` (the refused gifts prove
+  the rising arm is formal), `participatory-nekyia-odyssey-axis` (the
+  exchange clause exhibited by the memorial oar's lack of one).
+
 ## 2. The participation gradient
 
 Off-corpus survivals do not cluster; they arrange on a gradient, and
@@ -86,6 +115,17 @@ fractures AND in its deliberate makings — and the gradient's two ends
 illuminate each other: the wrought microcosm and the broken exchange
 are recognized by the same arms.
 
+**(run 34)** The ordered-makings end thickened considerably: the bound
+cosmos (`participatory-timaeus-spiritual-material`), the axiomatic
+system (`system-euclid-elements-wisdom-triad`), the city-in-speech
+with its legislated trade-off
+(`participatory-republic-metals-quality-quantity`), the carried rites
+(`participatory-aeneid-spatial-syntax`). And one field now exhibits
+the WHOLE gradient internally:
+`biblical-saul-kingship-authority-power` stages ordered exchange,
+corruption, refusal, and warned inversion in five chapters — the
+gradient as a single text's own anatomy.
+
 ## 3. The C8 pattern, resolved
 
 From run 14 to run 23, every exercised case found its non-instance
@@ -102,6 +142,23 @@ these patterns DO repeatedly stage their own counterfeits — the
 contrast is in the artifacts more often than chance suggests. Carried
 as an observation for P5, not a law.
 
+**Re-tally (run 34).** All twelve new cases found their non-instance
+in or beside the text: the sea panel (PSA.103), the weighing scene
+(Timaeus), the freewill offerers (Bezalel), the Problems (Euclid),
+Absalom's Hand (in-corpus, Ornan), the memorial oar (nekyia), the
+Tarshish fleet (Sheba), Crete (Aeneid), PRO.15:19 (better-sayings),
+the oligarchic hoarder (Republic), the donkeys errand (Saul),
+Thersites (Iliad). Running total: 28 of 29, with
+`biblical-psalm18-creation-as-language` the lone designed exception.
+Two strengthenings of the observation's FORM: the source can perform
+the discrimination itself — the two-oars contrast
+(`participatory-nekyia-odyssey-axis`) and, strongest, the
+misread-and-corrected pole (`participatory-aeneid-spatial-syntax`:
+the characters misapply the syntax and the text's own
+identity-objects fix it). Still an observation, not a law — but at
+28/29 it is the record's most consistent regularity, and P5 should
+treat it as a candidate finding about participatory texts as such.
+
 ## 4. P5 queue — portability candidates awaiting transfer evals
 
 Per charter §5, none of these are composed as analogies here; each is
@@ -114,13 +171,42 @@ listed with the eval it must survive to graduate:
 | the ant as cross-corpus wisdom-instance | `biblical-proverbs30-linguistic-rules` + `participatory-aesop-ants-linguistic-rules` | none — likely stays a logged resonance (single creature, two texts) |
 | dev-lens readings (build/runtime, spec/code) | `system-build-runtime-lowering-raising` (enriched form survived conditionally) | the P5 pass proper; conditions recorded in `applications/dev-lens.md` |
 
+**(run 34) Queue updates.** The import-source quarantine LEAVES this
+queue — it was never portability but a control, and after three worked
+uses (Timaeus, Euclid, Republic) it is promoted to controls.md as
+**C9**. Name-direction gained a fourth-corpus resonance (Absalom's
+self-named Hand, `biblical-ornan-threshing-floor-axis`) — its
+designed system-type case remains the graduating eval and is now the
+ripest P5 opening move. New resonances LOGGED IN LEDGERS ONLY (not
+queued): the borrowed-token datum (Iliad 2), teachability as a
+knowing-product test (EXO.35:34 + Euclid's done-vs-proved), the
+four-cell structure (better-sayings), the blocked-road junction
+(1CH.21:29-30).
+
 ## 5. Open methodological debts (for the next consolidation)
 
-- The inform/cover–express/support recurrence tally (ch005 flag) —
-  still untallied across the ledgers.
+- ~~The inform/cover–express/support recurrence tally (ch005 flag)~~
+  **CLOSED run 34.** Tallied by targeted grep: ledger recurrence is
+  modest (heaven-earth falsifier core; knowledge-union ledger; the
+  heaven-earth wiki tracker), but the pair's real life is as the
+  instrument's standard REJECTION vocabulary — it is how
+  `participatory-theogony-heaven-earth` (cover-that-smothers),
+  `participatory-enuma-elish-creation-as-language`
+  (cover-that-guards), and `system-euclid-elements-wisdom-triad` (the
+  no-polarity rejection) discriminate false polarities. Finding: the
+  function-pair earned its place as discrimination vocabulary more
+  than as positive attestation — worth stating in P6's reading
+  protocol.
 - The "how many facts are enough" threshold — PRO.30 gave a genre
-  datum ("three... and a fourth"); still an open calibration
+  datum ("three... and a fourth"); the four-cell observation
+  (`biblical-better-sayings-quality-quantity`, run 34 note) gives a
+  structural floor for two-gradient claims; still a calibration
   parameter, not a number.
-- Verdict-shape names should be checked against the next five cases:
-  if an eighth shape appears, the taxonomy is still growing and P6
-  packaging should wait for it to settle.
+- ~~Verdict-shape settling~~ **MET run 34.** Twelve further cases, no
+  eighth shape (three sub-modes of shape 1 named in §1). P6 packaging
+  is no longer blocked by taxonomy growth.
+- NEW (run 34): graded condition-strength — a transfer can meet a
+  falsifier condition at lower resolution than its biblical anchor
+  (sub-mode 1b). P6 should decide whether verdict records carry a
+  per-condition strength marker, and P5 should watch whether thin
+  conditions correlate with later failures.

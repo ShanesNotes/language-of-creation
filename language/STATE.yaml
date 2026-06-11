@@ -6,12 +6,12 @@ governance:
   arbiter: claude                     # rulings, optimize-and-implement, emerging->stable at bar
   since: 2026-06-09
 cycle: 1
-current_pass: P4-evals
-current_pass_status: in_progress      # P4-evals: 29 cases exercised; TIER A AND TIER B BOTH COMPLETE (17 stable); consolidation question ripe for board
-runs_completed: 33                    # run 33: authority-power pair (1SA.8-12 kingship + Iliad 2 scepter) + stable ruling — seventeenth; TIER B COMPLETE
-last_run: 2026-06-11 run 33 (authority-power-exchange ruled stable; both smoothing directions defeated; rising-arm-by-negation + borrowed-token exhibits; corrupt-authority next_test discharged)
-review_queue_open: 1                  # item 36 (run 33 veto window); items 31-35 closed (9d9de25, 3b4e9b5, 3f51e9c, b676749, 106f868)
-commit_gate: OPEN                     # run 33 UNCOMMITTED — board commit required before run 34 (command in queue item 36); derived regen owed (primitives/ touched)
+current_pass: P5-portability
+current_pass_status: not_started      # P4-evals RULED CLOSED run 34 (gate met: every Tier A/B primitive >=1 biblical + >=1 participatory; 29 cases; 17 stable); P5 opens run 35 — name-direction designed system case is the staged opening move (FINDINGS §4)
+runs_completed: 34                    # run 34: consolidation II — FINDINGS second pass (taxonomy settled, 3 sub-modes named; C8 28/29); controls.md C9 (import-source quarantine); inform/cover tally closed; P4 closure ruling
+last_run: 2026-06-11 run 34 (P4 CLOSED; C9 promoted from three worked uses; graded condition-strength noted; Tier C stays emerging into P6/cycle-2 horizon with rationale)
+review_queue_open: 1                  # item 37 (run 34 veto window); items 31-36 closed (latest: 53eede3)
+commit_gate: OPEN                     # run 34 UNCOMMITTED — board commit required before run 35 (command in queue item 37); NO derived regen needed (primitives/ untouched run 34)
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to

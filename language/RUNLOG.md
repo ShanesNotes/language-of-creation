@@ -18,6 +18,55 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-11 — Run 34 (P4 consolidation II + P4 closure ruling)
+
+**Slice declared.** Board approved the arbiter's recommendation.
+Scope: (1) FINDINGS.md second pass — the twelve cases of runs 28-33
+folded in: taxonomy check (candidate sub-modes: trap/defeater held,
+strain-recorded pass, misread-and-corrected non-instance), C8-streak
+re-tally, participation-gradient additions, P5-queue refresh; (2)
+controls.md gains **C9 — the import-source quarantine**, promoted from
+three worked uses (Timaeus/elements run 28, Euclid/axiom run 29,
+Republic/metals run 32) with provenance cited, plus the graded
+condition-strength note; (3) the owed inform/cover recurrence tally
+(FINDINGS §5 debt) run as a targeted grep; (4) **P4 closure ruling**
+— the pass gate ("every Tier A/B primitive read against >=1 biblical
+and >=1 participatory case") is objectively met at 29 exercised cases
+and 17 stable primitives; arbiter rules P4 CLOSED and P5-portability
+next per the charter's cycle order, veto-windowed; Tier C's two
+method-primitives stay emerging into the P6/cycle-2 horizon, recorded
+with rationale. Gate: every new finding cites case ids; C9 carries
+generated_from provenance; the closure ruling cites the charter gate
+verbatim.
+
+**Closed. P4 RULED CLOSED** (gate met verbatim: "evals/cases/ grown
+until every Tier A/B primitive is read against >=1 biblical and >=1
+participatory case; transfer failures recorded" — 29 cases, 17 stable,
+failures and strains on the record). The consolidation's main result is
+negative in the best way: twelve further cases produced NO eighth
+verdict shape — the taxonomy run 27 said to wait for has settled, and
+P6's packaging blocker is gone. What grew instead was resolution within
+the pass shape: three named sub-modes (trap held — the discipline of
+refusing available evidence; strain-recorded — grading extended from
+artifacts to conditions; by-negation — falsifier arms proven by marked
+breach). C8 re-tallied at 28 of 29: texts that carry these patterns
+stage their own counterfeits with remarkable consistency, now including
+the source performing the correction itself (Crete). The quarantine
+pattern was promoted to C9 with provenance — the instrument's first
+control composed entirely FROM its own eval record. The inform/cover
+debt closed with an inversion worth keeping: the pair earned its place
+as rejection vocabulary, not positive attestation. Tier C stays
+emerging by design: both method-primitives are quality-gates that P6
+will exercise against real packaging work. **Next run (35): P5 OPENS**
+— per the staged queue (FINDINGS §4): (1) the name-direction criterion's
+designed system-type case (four-case attested; the graduating eval);
+(2) then the dev-lens conditions from `applications/dev-lens.md`
+revisited under C9 and the graded-strength discipline; (3) the Π→Θ
+staircase candidate waits for a blind second instance. Charter §5
+discipline governs: every portability claim eval-gated, quarantined
+until it survives. BOARD GATE FIRST: commit run 34 (queue item 37; no
+derived regen needed).
+
 ## 2026-06-11 — Run 33 (P4 slice 17: authority-power pair — TIER B COMPLETION)
 
 **Slice declared.** Pass P4-evals; the last emerging B-primitive.

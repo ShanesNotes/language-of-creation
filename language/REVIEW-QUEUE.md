@@ -7,6 +7,29 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+37. **[veto window] Run 34 — consolidation II; P4 RULED CLOSED.**
+   (a) FINDINGS.md second pass over the twelve run-28-33 cases: NO eighth
+   verdict shape (taxonomy settled — P6's blocker removed); three sub-modes
+   of the pass shape named (trap held / strain-recorded / by-negation);
+   C8 re-tally 28 of 29 in-text non-instances; inform/cover tally closed
+   (the pair lives as discrimination vocabulary). (b) controls.md gains
+   **C9 — import-source quarantine**, promoted from three worked uses with
+   generated_from provenance, plus the graded condition-strength
+   commentary. (c) **Arbiter ruling: P4-evals CLOSED** — the charter gate
+   ("every Tier A/B primitive is read against >=1 biblical and >=1
+   participatory case") is objectively met; P5-portability is next per the
+   charter cycle, opening run 35 with the name-direction designed
+   system-type case (FINDINGS §4). Tier C's two method-primitives stay
+   emerging: they are the instrument's own quality-gates and are best
+   exercised against P6's packaging work, recorded as cycle-plan rationale.
+   Board may veto any part. **COMMIT COMMAND (board, host-side — no derived
+   regen needed, primitives/ untouched):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   git add -A
+   git commit -m "Run 34: consolidation II - FINDINGS second pass, controls C9, P4 ruled closed"
+   ```
+
 36. **[veto window] Run 33 — authority-power stable (seventeenth); TIER B
    COMPLETE.** 1SA.8-12 kingship (anointing down; rising arm shown by
    negation — 10:27's refused gifts; the office bound by deposited rule,
@@ -29,6 +52,7 @@ Close items by recording the decision inline; runs fold decisions in.
    git commit -m "Run 33: authority-power stable (1SA kingship + Iliad scepter) - TIER B COMPLETE"
    ```
    (derived regen owed — primitives/ touched run 33)
+   → CLOSED 2026-06-11: board committed as `53eede3`.
 
 35. **[veto window] Run 32 — quality-quantity stable (sixteenth); Tier B 6/7.**
    Better-sayings (PRO.15:16-17; 17:1 — the trade-off in the wisdom voice;
