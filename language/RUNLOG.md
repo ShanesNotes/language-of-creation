@@ -18,6 +18,54 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-11 — Run 30 (P4 slice 14: ladder-pillar axis pair)
+
+**Slice declared.** Pass P4-evals; run 29's Tier-B continuation. Scope:
+the `ladder-pillar-axis-of-space` pair. Biblical: Araunah's threshing
+floor (1CH.21:15–22:1, beyond the ledger's all-Genesis/Exodus orbit) —
+junction reached by directed movement, vertical traffic attested in the
+scene (the angel between earth and heaven; fire answering), two-way
+exchange staged (purchase + offering raised; fire + plague-stay
+lowered), with Absalom's self-pillar (2SA.18:18) as the in-corpus
+exchange-less landmark the falsifier must reject. Participatory: the
+Odyssey nekyia — the trench at Ocean's edge as junction within the
+homeward journey, libations down, shades up, vow of future offering;
+Elpenor's planted oar as the text's own no-exchange contrast. Both
+cases honor narrowness (no cognate substitution: floor and trench are
+read by the falsifier's conditions, never declared "Bethel cognates")
+and leave moral residue standing (census guilt; the unburied
+companion). Haiku extracts sources; composition and rulings stay with
+the lead. Intended gate: both cases exercised with foils rejected by
+named controls; the false-ascent (Babel) and forward decline cases
+stay owed, recorded in next_test.
+
+**Closed.** Both survived, and both texts did discrimination work the
+instrument didn't have to invent. Chronicles gave the strongest datum:
+all five falsifier conditions held in a scene with NO cognate furniture
+— no ladder, pillar, or stone — which is the first controlled
+affirmative on the tracker's recurrence question (the pattern carried
+by conditions, not objects), plus a new structural find: the junction
+opens where the sanctioned road is blocked (21:29-30, David barred from
+Gibeon by the angel's sword). The Odyssey performed the landmark/axis
+discrimination itself: Elpenor's memorial oar (cairn, stone, no
+exchange) against the prophecy's oar planted WITH sacrifice at a
+journey's appointed end (l.2053) — one poem, one object-type, the
+falsifier's exchange clause exhibited both ways. Absalom's Hand
+(2SA.18:18) joins the calibration set as the corpus's own exchange-less
+self-pillar. The cognate question stayed CLOSED under deliberate
+pressure (both cases staged the import foil); the nekyia's
+vow-on-return echo of GEN.28 is quarantined as resonance.
+Ladder-pillar-axis ruled STABLE (fourteenth; veto-windowed, queue item
+33). Haiku handled extraction; one Explore agent returned an empty
+report (its findings were re-extracted in-session at trivial cost —
+note for routing: extraction agents must be told to put content IN the
+final message). **Next run (31): Tier B continues** — three emerging
+B-primitives left: `spatial-syntax-horizontal-geography` (nearest
+neighbor to this run's field; Babel standing pressure case named in its
+falsifier), `quality-quantity-trade-off` (pair pre-designed in
+next_test), `authority-power-exchange`. BOARD GATE FIRST: commit run 30
+(queue item 33; derived regen owed).
+
 ## 2026-06-11 — Run 29 (P4 slice 13: wisdom-understanding-knowledge pair)
 
 **Slice declared.** Pass P4-evals; run 28's preferred next-run option.

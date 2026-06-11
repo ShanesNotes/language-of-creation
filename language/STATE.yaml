@@ -7,11 +7,11 @@ governance:
   since: 2026-06-09
 cycle: 1
 current_pass: P4-evals
-current_pass_status: in_progress      # P4-evals active; 21 cases exercised; Tier B coverage: 3 of 7 B-primitives at bar; W1/P2/P3 closed
-runs_completed: 29                    # run 29: w-u-k pair (Bezalel + Euclid system case) + stable ruling; W1 tracker debts landed (sonnet); regenerate.py fail-loud guard
-last_run: 2026-06-11 run 29 (wisdom-understanding-knowledge ruled stable — thirteenth; quarantine pattern's second worked use; derived-degradation incident closed with guard)
-review_queue_open: 1                  # item 32 (run 29 veto window); item 31 closed (committed 9d9de25)
-commit_gate: OPEN                     # run 29 UNCOMMITTED — board commit required before run 30 (command in queue item 32); derived regen owed (primitives/ touched)
+current_pass_status: in_progress      # P4-evals active; 23 cases exercised; Tier B: 4 of 7 B-primitives stable; W1/P2/P3 closed
+runs_completed: 30                    # run 30: ladder-pillar pair (Ornan floor + Odyssey nekyia) + stable ruling — fourteenth stable
+last_run: 2026-06-11 run 30 (ladder-pillar-axis ruled stable; recurrence question's first controlled affirmative — five conditions held with no cognate furniture; two-oars in-text discrimination)
+review_queue_open: 1                  # item 33 (run 30 veto window); items 31-32 closed (9d9de25, 3b4e9b5)
+commit_gate: OPEN                     # run 30 UNCOMMITTED — board commit required before run 31 (command in queue item 33); derived regen owed (primitives/ touched)
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to
@@ -51,7 +51,7 @@ primitives:
   light-darkness-process-of-knowledge: {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 21, board-confirmed
   spiritual-material-dimensions:     {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 28 (delegation); PSA.103 garment-parallel + Timaeus (import-quarantine; up/down defeater worked)
   spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  ladder-pillar-axis-of-space:       {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  ladder-pillar-axis-of-space:       {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 30 (delegation); Ornan floor (angel between earth and heaven) + nekyia (two-oars contrast); cognate question stays closed
   quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # merge flag DISCHARGED run 28 (kept separate; ch021 historical-descent register found+landed); own eval pair unblocked
   four-scales-of-humanity:           {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 2, participatory: 1}}  # stable (run 18); Daniel stone case adds biblical depth (run 19)
   wisdom-understanding-knowledge:    {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 29 (delegation); Bezalel home-territory blueprint defeat + Euclid system case (participatory slot filled by system type per C4)
@@ -86,6 +86,8 @@ eval_cases:
   participatory-timaeus-spiritual-material: {status: exercised-run-28, outcome: transfer-survived, note: import-source quarantine held (element overlap = non-evidence); up/down denial worked as pre-stated defeater — kind not position}
   biblical-bezalel-wisdom-triad:     {status: exercised-run-29, outcome: transfer-survived, note: blueprint foil defeated in home territory (EXO.25-30 adjacency); teachability (35:34) as new condition-4 exhibit; skill/perception oscillation carried}
   system-euclid-elements-wisdom-triad: {status: exercised-run-29, outcome: transfer-survived, note: axiom-simile quarantine (run-28 pattern, second use); Problem/Theorem done-vs-proved as in-text condition-4 sort; two-pole reduction declined per next_test}
+  biblical-ornan-threshing-floor-axis: {status: exercised-run-30, outcome: transfer-survived, note: all five conditions with no cognate furniture; junction opens where the Gibeon road is blocked (21:29-30); Absalom's Hand as in-corpus exchange-less pillar}
+  participatory-nekyia-odyssey-axis: {status: exercised-run-30, outcome: transfer-survived, note: two-oars contrast — the poem distinguishes memorial from exchange-site itself; vow-on-return resonance QUARANTINED (cognate question stays closed)}
   system-build-runtime-lowering-raising: {status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}

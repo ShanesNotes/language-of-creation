@@ -3,7 +3,7 @@ id: ladder-pillar-axis-of-space
 title: Ladder / Pillar — Axis of Space
 layer: grammar
 tier: B
-maturity: emerging
+maturity: stable        # ruled run 30 under standing delegation; rationale in arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/ladder-pillar-axis-of-space.md
   - ../../wiki/concepts/spatial-syntax-horizontal-geography.md
@@ -102,10 +102,11 @@ tracker_debt:
 next_test: >-
   The parts-i-iii question carried: whether ch31+ links or distinguishes
   ladder, pillar, tree, mountain, gate, temple, center — unledgered.
-  Falsifier exercise: a vertical-marker scene with no exchange (a
-  monument, a boundary stone) — the reading must decline the axis claim;
-  and a false-ascent case (Babel's tower is the corpus's named candidate)
-  read with the ordered/disordered distinction stated in advance.
+  The no-exchange decline was exercised IN-TEXT run 30 (Absalom's
+  pillar; Elpenor's memorial oar — both declined); still owed: the
+  false-ascent case (Babel's tower, the corpus's named candidate) read
+  with the ordered/disordered distinction stated in advance, and a
+  designed WHOLE-SCENE decline case.
 adversarial_audit:
   - date: 2026-06-09
     run: 7
@@ -123,6 +124,52 @@ adversarial_audit:
       linkage (tree/mountain/gate) stays unavailable until the corpus
       links it. Obelisk/skyscraper and generic world-tree made the
       calibration rejections.
+  - date: 2026-06-11
+    run: 30
+    attack: >-
+      Two staged in-case attacks. (a) Cognate-import — the nekyia case
+      invited "the trench is Jacob's pillar in Greek dress" (the very
+      identification condition 4 forbids), and the Ornan case invited
+      complete-temple-theology (the Bethel calibration transposed to
+      Chronicles). (b) Class-membership flattening — axis-mundi pit
+      universalism and a necromancy-decode ("wherever the dead are
+      consulted") run against the nekyia to test whether theme could
+      substitute for conditions.
+    outcome: >-
+      All rejected by the named conditions. Both texts also supplied
+      exchange-less calibration objects sharper than the run-7
+      obelisk: Absalom's self-pillar (2SA.18:18 — no junction, no
+      exchange, self-taken name) and Elpenor's memorial oar — which
+      the Odyssey itself contrasts with the prophecy's planted oar
+      WITH sacrifice (l.2053): the landmark/axis discrimination
+      performed by the source. New structural datum from Chronicles:
+      the junction opens where the sanctioned road is blocked
+      (1CH.21:29-30).
+arbiter_rulings:
+  - date: 2026-06-11
+    run: 30
+    ruling: emerging -> stable
+    authority: standing board delegation (2026-06-10, recorded run 21); veto-windowed
+    rationale: >-
+      The charter bar is met. Biblical: Ornan's threshing floor
+      (1CH.21:15-22:1 — beyond the all-Genesis orbit; junction,
+      two-way exchange, and the corpus's most literal traffic wording
+      "between earth and heaven," with census guilt left standing).
+      Participatory: the Odyssey nekyia (trench-junction within the
+      homeward voyage; libations down, vow of future offering up,
+      ghosts trooping up from Erebus; Elpenor's grief preserved).
+      Falsifier attacked run 7 (axis-mundi pass) and exercised in both
+      cases; council disagreements (ladder-as-tree; moral status of
+      the transfer; triple primary-frame) preserved untouched — the
+      cognate question in particular stays CLOSED: neither case
+      identifies its site with Bethel, and the nekyia's vow-on-return
+      resonance is quarantined as observation. Scope limits carried:
+      the ledger's direct evidence base remains single-chapter
+      (ch030); the W1 sweep of ch31+ cognate-linkage chapters stays
+      owed (tracker_debt), and this ruling does not extend the
+      primitive past its ledgered field. Notably, the recurrence
+      question now has its first controlled affirmative: all five
+      conditions held in a text with no cognate furniture at all.
 ```
 
 ## Controls

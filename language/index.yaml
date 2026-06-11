@@ -4,8 +4,8 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 29 (w-u-k stable; fail-loud guard on regenerate.py)
-derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 29; board runs it host-side with PyYAML)
+generated_by: arbiter, run 30 (ladder-pillar-axis stable — fourteenth)
+derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 30; board runs it host-side with PyYAML)
 charter_version_note: 0.2.4 (derived layer + W1 closed)
 generated_date: 2026-06-11
 charter_version: 0.2.4
@@ -240,10 +240,10 @@ primitives:
     file: primitives/ladder-pillar-axis-of-space.md
     layer: grammar
     tier: B
-    maturity: emerging
+    maturity: stable        # ruled run 30 (delegation); evals 1+1 (Ornan floor, Odyssey nekyia); cognate question stays closed
     status: worked
     ledger: composed (run 7)
-    controls: attacked (run 7)
+    controls: attacked (run 7; cognate-import + flattening attacks run 30)
     falsifier_core: >-
       ALL necessary: axis at a junction WITHIN a horizontal journey (a
       freestanding vertical object fails); two-way exchange staged
@@ -395,6 +395,8 @@ evals:
   participatory-timaeus-spiritual-material: {file: evals/cases/participatory-timaeus-spiritual-material.md, kind: participatory-narrative, status: exercised-run-28, outcome: transfer-survived}
   biblical-bezalel-wisdom-triad: {file: evals/cases/biblical-bezalel-wisdom-triad.md, kind: biblical, status: exercised-run-29, outcome: transfer-survived}
   system-euclid-elements-wisdom-triad: {file: evals/cases/system-euclid-elements-wisdom-triad.md, kind: participatory-system, status: exercised-run-29, outcome: transfer-survived}
+  biblical-ornan-threshing-floor-axis: {file: evals/cases/biblical-ornan-threshing-floor-axis.md, kind: biblical, status: exercised-run-30, outcome: transfer-survived}
+  participatory-nekyia-odyssey-axis: {file: evals/cases/participatory-nekyia-odyssey-axis.md, kind: participatory-narrative, status: exercised-run-30, outcome: transfer-survived}
 
 consumers:
   dev-lens: {file: applications/dev-lens.md, status: deferred}

@@ -7,6 +7,26 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+33. **[veto window] Run 30 — ladder-pillar-axis stable (fourteenth).**
+   Ornan's threshing floor (1CH.21:15-22:1 — junction, two-way exchange,
+   "the angel of the Lord standing between earth and heaven"; census guilt
+   left standing; junction opens where the Gibeon road is blocked) + the
+   Odyssey nekyia (trench at Ocean's edge; libations down, ghosts up, vow
+   of future offering; the poem's own two-oars contrast — Elpenor's
+   memorial oar vs the prophecy's oar-with-sacrifice — performs the
+   landmark/axis discrimination). Cognate question stays CLOSED: neither
+   case identifies its site with Bethel; the nekyia's vow-on-return
+   resonance is quarantined. First controlled affirmative on the tracker's
+   recurrence question: five conditions held with no cognate furniture.
+   Board may veto the ruling. **COMMIT COMMAND (board, host-side):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   python language/derived/regenerate.py
+   git add -A
+   git commit -m "Run 30: ladder-pillar-axis stable (Ornan floor + Odyssey nekyia)"
+   ```
+   (derived regen owed — primitives/ touched run 30)
+
 32. **[veto window] Run 29 — w-u-k stable (thirteenth); incident closed.**
    (a) `wisdom-understanding-knowledge` ruled **stable** under standing
    delegation: Bezalel (EXO.31/35-36 — blueprint foil defeated in its home
@@ -28,6 +48,8 @@ Close items by recording the decision inline; runs fold decisions in.
    git commit -m "Run 29: w-u-k stable (Bezalel + Euclid); W1 tracker debts landed; regenerate.py fail-loud guard"
    ```
    (derived regen owed — primitives/ touched run 29)
+   → CLOSED 2026-06-11: board committed as `3b4e9b5` (derived regenerated
+   under the new guard).
 
 ## Closed
 
