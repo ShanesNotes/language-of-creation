@@ -3,7 +3,7 @@ id: symbol-as-fact-embodying-higher-truth
 title: Symbol as Fact Embodying Higher Truth
 layer: vocabulary
 tier: A
-maturity: emerging
+maturity: stable        # ruled run 24 under standing delegation; rationale in arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/symbol-as-fact-embodying-higher-truth.md
   - ../../wiki/concepts/linguistic-rules-of-symbolism.md
@@ -133,6 +133,29 @@ next_test: >-
   one association-only decode of the same passage. P4 participatory case:
   an artifact whose meaning IS arbitrary convention (a logo, a flag) — the
   falsifier must reject it.
+arbiter_rulings:
+  - date: 2026-06-10
+    run: 24
+    ruling: emerging -> stable
+    authority: standing board delegation (2026-06-10, recorded run 21); veto-windowed
+    rationale: >-
+      Charter bar objectively met: ledger composed (run 5) with the four
+      council disagreements preserved; falsifier attacked at composition
+      (brand-logo calibration) and exercised twice off-ledger; >=1
+      participatory transfer survived (Antigone, run 23 - the demanded
+      conventional-meaning rejection found staged inside the text); >=1
+      biblical transfer survived (Pharaoh's dreams GEN.41, run 24 - the
+      next_test's Daniel-2-shaped case, coexistence control exercised
+      beyond its anchor, association-only decodes rejected). The ruling
+      raises the falsifier's authority, not the primitive's reach.
+    scope_limits: >-
+      (a) the sign/miracle/type boundary and the typology question stay
+      parked (not used to define the term); (b) the p.284 master-diagram
+      reading remains inspected-but-untranscribed with its over-unifying
+      caution; (c) serpent=time stays reconstructed-vocabulary dependent,
+      never local wording; (d) ch084's closing-confidence overreach risk
+      stands - stable does not license treating details as decoded;
+      (e) stable -> promoted remains board-only.
 adversarial_audit:
   - date: 2026-06-09
     run: 5

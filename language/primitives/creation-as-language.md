@@ -3,7 +3,7 @@ id: creation-as-language
 title: Creation as Language (root axiom)
 layer: alphabet
 tier: A
-maturity: emerging
+maturity: stable        # ruled run 24 under standing delegation; rationale in arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/creation-as-language.md
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md
@@ -141,6 +141,32 @@ next_test: >-
   chapter fills the cosmic-law slot, and whether the axiom can license a
   reading of a fresh passage only THROUGH the vocabulary primitives without
   direct fact-to-meaning decoding.
+arbiter_rulings:
+  - date: 2026-06-10
+    run: 24
+    ruling: emerging -> stable
+    authority: standing board delegation (2026-06-10, recorded run 21); veto-windowed
+    rationale: >-
+      Charter bar objectively met: ledger composed (run 4) with the four
+      council disagreements preserved (analogy-vs-ontology carried as a
+      live question, not resolved); falsifier attacked at composition
+      (conspiracy-decoder calibration) and exercised twice; >=1 biblical
+      transfer survived (PSA.18 LXX, run 24 - the axiom found as the
+      psalm's own two-panel architecture, read only through attested
+      operations per the secondary next_test); >=1 participatory transfer
+      survived (Enuma Elish, run 24 - survived as discrimination, C0
+      holding under the comparative-religion flattening). The root axiom
+      reaching stable means the falsifier's licensing discipline is
+      attested, NOT that the ontology question is settled.
+    scope_limits: >-
+      (a) the analogy-vs-ontology question remains open and carried;
+      (b) the Babel resistance test (ch020 directive, primary next_test)
+      remains OUTSTANDING - flagged for a near slice, and this ruling is
+      explicitly revisitable if Babel strains the communal form;
+      (c) the cosmic-law slot (ch006) stays unfilled; (d) tracker ends at
+      ch026 - chapters 27-84 unledgered for this concept; (e) JOH.1 and
+      PSA.32 stay parked resonances, never evidence; (f) stable ->
+      promoted remains board-only.
 adversarial_audit:
   - date: 2026-06-09
     run: 4

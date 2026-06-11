@@ -18,6 +18,55 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-10 — Run 24 (P4 slice 9: symbol biblical; creation-as-language pair)
+
+**Slice declared.** Per run 23's next-run line: (a)
+`symbol-as-fact-embodying-higher-truth` biblical slot — the
+Daniel-2-shaped case its `next_test` names (explicit local
+interpretation + symbolic reading coexisting; an association-only
+decode rejected); candidate GEN.41 (Pharaoh's dreams — beyond ledger
+orbit, Joseph's interpretation explicit in-text). (b)
+`creation-as-language` pair — last Tier-A alphabet gap, both slots
+open; biblical candidate PSA.19 pending orbit check; participatory from
+the archive. Knowledge-union participatory only if budget allows
+(unlikely — second run this session). Gate: cases exercised against
+attacked falsifiers; paraphrase fails; this slice also tests the C8
+streak — at least one case should use a text supplying NO internal
+non-instance, per run 23's selection-bias flag.
+
+**Closed.** Three cases, three survivals, two rulings — **nine stable,
+coverage 22/34, and the Tier-A alphabet is closed** (all three alphabet
+primitives plus the grammar anchor and the core vocabulary now stable).
+GEN.41 discharged symbol's next_test whole: the coexistence control got
+its first exercise beyond the Daniel anchor, and the strongest moment was
+internal — the dream's no-trace detail (41:21) resurfacing inside
+Joseph's own interpretation as "the plenty will be forgotten" (41:30),
+which is condition 3 (derived-not-imposed) witnessed by the text itself.
+PSA.18 ran the designed C8-streak test and the streak broke as hoped: the
+case survived with no in-text contrast, working its non-instance from
+external material (the catalog superscription; PSA.118's acrostic), so
+the run-14-23 streak was at least partly case-selection, not instrument
+bias — both modes now attested. Enuma Elish put C0 under its heaviest
+load (the comparative-religion flattening) and the guard held by
+discriminating, not censoring: word-pattern read where it is
+(naming-as-being; the garment test enthroning the proven word), the
+corpse-cosmos and guarded sea kept different in kind, and a third
+cover-type (guards — beside informs/smothers) fed to heaven-earth's
+tracker debt. Ruling caution recorded: creation-as-language reached
+stable with its primary next_test (Babel resistance, ch020 directive)
+still unrun — the ruling carries an explicit revisitable clause and the
+queue item invites a veto if the board prefers holding the axiom until
+Babel runs. What resisted: nothing failed, but the Enuma Elish
+heaven-earth arm returned STRAINED rather than clean — the strain was
+the finding, and the instrument needs more strained-pass vocabulary;
+consider a P5 note on verdict shapes (pass / graded / discrimination /
+strained / declined). **Next run:** P4 slice 10 — the Babel resistance
+test (GEN.11 against creation-as-language's communal form — overdue and
+now promotion-relevant); knowledge-union participatory (its biblical
+slot is filled); linguistic-rules pair if budget allows. BOARD GATE
+FIRST: commit run 24 (queue item 27); derived regenerate (queue 26)
+covers runs 15-24 once it lands.
+
 ## 2026-06-10 — Run 23 (P4 slice 8: symbol via Antigone; mediator pair; meta-cognitive biblical)
 
 **Slice declared.** Inherited from run 21/22's next-run line and the prior

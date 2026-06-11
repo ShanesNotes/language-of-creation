@@ -8,10 +8,11 @@ governance:
 cycle: 1
 current_pass: P4-evals
 current_pass_status: in_progress      # opened run 14; 2 cases exercised; W1 closed run 11; P2 closed run 12; P3 core closed run 13
-runs_completed: 23                    # run 23: P4 slice 8 — four cases, all survived; mediator + meta-cognitive STABLE (7 stable)
-last_run: 2026-06-10 run 23 (Antigone, Samuel, Numa-graded, Ethiopian eunuch all SURVIVED; humanity-as-mediator + meta-cognitive-reading ruled stable under delegation; run-22 RUNLOG entry reconstructed)
-review_queue_open: 1                  # item 26
-commit_gate: OPEN                     # run 23 work uncommitted — board commits before run 24 (command in queue item 26)
+runs_completed: 24                    # run 24: P4 slice 9 — three cases survived; symbol + creation-as-language STABLE (9 stable; ALL Tier-A alphabet stable)
+last_run: 2026-06-10 run 24 (GEN.41 Daniel-2-shaped coexistence case; PSA.18 two-panel; Enuma Elish survived-as-discrimination; symbol + creation-as-language ruled stable under delegation)
+review_queue_open: 2                  # items 26 (derived regenerate pending), 27
+commit_gate: OPEN                     # run 24 work uncommitted — board commits before run 25 (command in queue item 27)
+# gate note: run 23 committed as 9b180d3; derived regenerate still pending (queue 26)
 # gate note: run 21 committed as bb8c3dd; run 22 as 20bda60
 # ops note (run 23): sandbox mount served truncated stale reads of committed files
 # (RUNLOG seen as 664 bytes vs 42951 at HEAD) — git diff from sandbox is NOT
@@ -22,7 +23,7 @@ promotion_review_pending: []          # delegation active; rulings issue as bars
 derived_layer:
   path: language/derived/
   regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
-  note: regenerate after the run-23 commit (command in queue item 26) — runs 15-23 primitive edits post-date the last regeneration; NEVER run in-sandbox (stale-read corruption risk, ops note above)
+  note: regenerate after the run-23 commit (9b180d3). Board ran the sequence; "nothing to commit" because the python3 used was the non-functional MS Store alias (on-disk meta still at 00ef049). Re-run with working python + ` --source head` required. NEVER run in-sandbox.
 w1_status: CLOSED (run 11) — remaining per-tracker unledgered-chapter sweeps are a standing, resumable worklist (sonnet-routed)
 authorized_passes:
   W1-tracker-update: after P1-evidence completes (board 2026-06-09; charter v0.2.3)
@@ -35,12 +36,12 @@ primitives:
   lowering-meaning-raising-matter:   {tier: A, maturity: STABLE, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 2}}  # ruled stable run 22 (delegation); first v0 exemplar to stable; Carmel beyond-orbit case
   meta-cognitive-reading:            {tier: A, maturity: STABLE, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 23 (delegation); eunuch ACT.8 + cave (debt discharged run 16; grc layer closed run 17)
   microcosm-re-presentation:         {tier: A, maturity: STABLE, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 21 (first ruling under standing delegation); shield case = first ordered participatory survival
-  creation-as-language:              {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  creation-as-language:              {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 24 (delegation); PSA.18 + Enuma Elish discrimination; Babel resistance test outstanding (ruling revisitable)
   heaven-earth-cosmological-categories: {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 20, board-confirmed; scope limits in ledger ruling
   knowledge-as-heaven-earth-union:   {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 0}}  # GEN.3 register case: discipline held (run 16)
   humanity-as-mediator:              {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 23 (delegation); Samuel 1SA.1-3 + Numa graded verdict
   linguistic-rules-of-symbolism:     {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  symbol-as-fact-embodying-higher-truth: {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 1}}  # Antigone survived (run 23); biblical slot open — next: Daniel-2-shaped case per next_test
+  symbol-as-fact-embodying-higher-truth: {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 24 (delegation); GEN.41 coexistence-off-anchor + Antigone
   light-darkness-process-of-knowledge: {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 21, board-confirmed
   spiritual-material-dimensions:     {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
@@ -68,10 +69,18 @@ eval_cases:
   biblical-samuel-shiloh-mediator:   {status: exercised-run-23, outcome: transfer-survived, note: knowledge product attested both sides (knew / not knowing); Eli's sons as in-text non-instance}
   participatory-numa-mediator:       {status: exercised-run-23, outcome: graded-transfer-survived, note: feigned Egeria channel carried not smoothed; Tullus/Elicius as in-text non-instance}
   biblical-ethiopian-eunuch-metacognition: {status: exercised-run-23, outcome: transfer-survived, note: defeater pre-stated and survived; detective calibration held; Simon Magus in-chapter contrast}
+  biblical-pharaohs-dreams-symbol:   {status: exercised-run-24, outcome: transfer-survived, note: coexistence control exercised beyond Daniel anchor; association-only decodes rejected}
+  biblical-psalm18-creation-as-language: {status: exercised-run-24, outcome: transfer-survived, note: C8-streak test — survived with NO in-text contrast; two-panel architecture load-bearing}
+  participatory-enuma-elish-creation-as-language: {status: exercised-run-24, outcome: survived-as-discrimination, note: C0 held under comparative-religion flattening; third cover-type (guards) fed to heaven-earth tracker debt}
   system-build-runtime-lowering-raising: {status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}
 
 blockers:
-  - run 23 commit pending (board: commit command in queue item 26); no run 24
+  - run 24 commit pending (board: commit command in queue item 27); no run 25
     until committed
+  - derived regenerate still pending (python env issue on host; see queue
+    item 26 and meta.json git_head_at_generation); re-run
+    `python3 language/derived/regenerate.py --source head` (or equivalent
+    working python) AFTER the run-24 commit, then the two git commands —
+    one regeneration then covers runs 15-24.

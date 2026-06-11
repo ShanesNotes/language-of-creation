@@ -7,6 +7,40 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+27. **[veto window] Run 24 — the alphabet closes; nine stable.** Three
+   cases, three survivals, two promotions under your delegation. (a)
+   **Pharaoh's dreams** (GEN.41, OSB): the Daniel-2-shaped case symbol's
+   next_test demanded — Joseph's explicit interpretation kept sovereign,
+   the symbolic reading working THROUGH it (the no-trace detail of 41:21
+   returning as "all the plenty will be forgotten" in 41:30); Hathor and
+   numerological decodes rejected as the required association-only
+   foils. Symbol bar met → **ruled stable**. (b) **Psalm 18 LXX** — the
+   axiom staged as the psalm's own two-panel architecture (cosmic speech
+   beside verbal law, bridged by heat/light), read only through attested
+   operations; ALSO the designed C8-streak test: it survived with no
+   in-text contrast, weakening the selection-bias worry from run 23.
+   (c) **Enuma Elish** (King, local archive): survived as
+   discrimination — naming-as-being and the garment word-test read where
+   they are, while the corpse-cosmos and guarded sea kept the difference
+   in kind explicit; the comparative-religion flattening rejected
+   without denying participation. Creation-as-language bar met →
+   **ruled stable** — with the Babel resistance test still OUTSTANDING
+   and the ruling explicitly revisitable if Babel strains the communal
+   form (scope limit b in its ledger ruling; veto if you'd rather hold
+   the axiom at emerging until Babel runs). **Nine stable — all five
+   Tier-A alphabet/grammar anchors among them. Coverage: 22 of 34.**
+   Finding fed to tracker debt: a third cover-type for heaven-earth
+   (informs / smothers / GUARDS). **Commit before run 25** (then the
+   still-pending derived regenerate covers runs 15-24 in one pass):
+
+       git add -A
+       git commit -m "Run 24: GEN.41/PSA.18/Enuma-Elish cases; symbol + creation-as-language stable; alphabet closed"
+       git push
+       python language/derived/regenerate.py --source head
+       git add -A
+       git commit -m "derived: regenerate from committed HEAD (runs 15-24)"
+       git push
+
 26. **[veto window] Run 23 — four survivals, two promotions; seven stable.**
    Antigone (participatory symbol), Samuel at Shiloh (biblical mediator),
    Numa (participatory mediator, graded), Ethiopian eunuch (biblical
@@ -22,6 +56,13 @@ Close items by recording the decision inline; runs fold decisions in.
        git add -A
        git commit -m "derived: regenerate from committed HEAD (runs 15-23)"
        git push
+
+   → SOURCES COMMITTED as 9b180d3 (pushed). Derived step attempted on host
+     immediately after but "nothing to commit" (python3 invocation had no
+     effect — Microsoft Store alias placeholder; on-disk meta.json still
+     points at ancient 00ef049). Re-run with a real Python 3 + PyYAML
+     (preferably `python ... --source head`) required before the derived
+     commit. Veto window stands board-reversible as always.
 
 ## Closed (runs 21–22)
 
