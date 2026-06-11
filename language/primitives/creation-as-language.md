@@ -133,14 +133,23 @@ tracker_debt:
   - "the cosmological equivalents of alphabet, vocabulary, and grammar are not
     yet identified" — the cosmic-law slot named at ch006 was never closed
   - "Babel-like common speech remains a necessary future resistance test"
-    (ch020 directive) — never executed
+    (ch020 directive) — DISCHARGED run 25
+    (evals/cases/biblical-babel-resistance-creation-as-language.md);
+    qualification recorded below and in the falsifier calibrations
+communal_form_qualification: >-
+  (Composed run 25, from the Babel resistance test.) Communal speech is a
+  medium, not a good: its participation in creation-language runs by the
+  direction of the name (received, descending = covenantal body; self-made +
+  grasping ascent = Babel). Creation-language differentiates-and-gathers
+  (separations, kinds); Babel-language unifies by flattening (brick for
+  stone). The disordered power is real (GEN.11:6) — potency misdirected,
+  not impotence. One-speech unity ordered toward a self-made name is the
+  communal NON-INSTANCE of this axiom.
 next_test: >-
-  The Babel resistance test (GEN.11:1-9, opened at ch029 but not run against
-  this tracker): common discourse forming a false unity should strain or
-  qualify the communal form of the axiom. Secondary: whether any later-ledger
-  chapter fills the cosmic-law slot, and whether the axiom can license a
-  reading of a fresh passage only THROUGH the vocabulary primitives without
-  direct fact-to-meaning decoding.
+  (Babel discharged run 25.) Remaining: whether any later-ledger chapter
+  (27-84, unledgered here) fills the cosmic-law slot named at ch006; and
+  the W1-style sweep of this tracker against Parts IV-VI. The
+  fresh-passage-through-vocabulary test was discharged run 24 (PSA.18).
 arbiter_rulings:
   - date: 2026-06-10
     run: 24
@@ -162,7 +171,10 @@ arbiter_rulings:
       (a) the analogy-vs-ontology question remains open and carried;
       (b) the Babel resistance test (ch020 directive, primary next_test)
       remains OUTSTANDING - flagged for a near slice, and this ruling is
-      explicitly revisitable if Babel strains the communal form;
+      explicitly revisitable if Babel strains the communal form
+      [RESOLVED run 25: the test ran; the communal form strained as
+      predicted and survives qualified (communal_form_qualification);
+      the ruling stands];
       (c) the cosmic-law slot (ch006) stays unfilled; (d) tracker ends at
       ch026 - chapters 27-84 unledgered for this concept; (e) JOH.1 and
       PSA.32 stay parked resonances, never evidence; (f) stable ->
@@ -209,7 +221,10 @@ adversarial_audit:
   the falsifier must reject: assigning meanings to EXO.26's blue loops and
   gold clasps (no council source decodes them; the analogy licenses structure,
   not detail); a numerological or everything-connects decode (fails 2 and 3);
-  John 1 used as if it were Pageau-cited evidence (parked resonance only).
+  John 1 used as if it were Pageau-cited evidence (parked resonance only);
+  Babel's one-speech unity read as the axiom succeeding at communal scale
+  (run 25 resistance test — fails the communal_form_qualification: name
+  self-made, unity by flattening).
 
 ## derived_portability (composed inference — non-evidential; charter §5)
 

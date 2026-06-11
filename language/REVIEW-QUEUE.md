@@ -7,6 +7,41 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+28. **[veto window] Run 25 — Babel finally runs; ten stable.** (a) The
+   **Babel resistance test** — the ch020 council directive carried as
+   debt since Phase 1, made promotion-relevant by run 24's revisitable
+   clause — ran and behaved exactly as the councils predicted: the
+   UNQUALIFIED communal form fails against GEN.11 (one speech, real
+   power — "they will not fail," heaven's own testimony — ordered toward
+   a self-made name), so the axiom's communal form now carries a
+   composed qualification in its ledger: communal speech is a medium,
+   participation runs by the direction of the name;
+   creation-language differentiates-and-gathers, Babel-language unifies
+   by flattening (brick for stone); the disordered power is real, not
+   impotent. The arrangement find: the doubled formula — human "Come,
+   let us" answered by divine "Come, let Us" — two communal speeches
+   staged in the same words. **The run-24 ruling stands, its
+   revisitable clause resolved.** (b) **Boethius** (Consolation Book I,
+   local archive): knowledge-union's participatory slot — the union's
+   vertical structure worn as a garment (the Π→Θ staircase); both arms
+   explicit (graded remedies descend; elicited answers and the "divine
+   spark" rise); the Muses expelled as the text's own one-armed
+   counterfeit ("sweet poison" vs medicine). Bar met (with the GEN.3
+   register case per the run-19 control-held precedent) →
+   **knowledge-union ruled stable** — with the Fall register explicitly
+   NOT settled (scope limit a). **Ten stable. Coverage: 25 of 34.**
+   Linguistic-rules pair deferred to run 26 per budget discipline.
+   **Commit before run 26** (derived regenerate from item 26 still
+   pending — one pass now covers runs 15-25):
+
+       git add -A
+       git commit -m "Run 25: Babel resistance discharged - axiom qualified; Boethius case; knowledge-union stable"
+       git push
+       python language/derived/regenerate.py --source head
+       git add -A
+       git commit -m "derived: regenerate from committed HEAD (runs 15-25)"
+       git push
+
 27. **[veto window] Run 24 — the alphabet closes; nine stable.** Three
    cases, three survivals, two promotions under your delegation. (a)
    **Pharaoh's dreams** (GEN.41, OSB): the Daniel-2-shaped case symbol's
@@ -40,6 +75,10 @@ Close items by recording the decision inline; runs fold decisions in.
        git add -A
        git commit -m "derived: regenerate from committed HEAD (runs 15-24)"
        git push
+
+   → CLOSED 2026-06-10: board committed as 5096b77. Derived regenerate
+   still pending (no derived commit at run-25 open) — remains tracked in
+   item 26; the run-25 command block repeats it.
 
 26. **[veto window] Run 23 — four survivals, two promotions; seven stable.**
    Antigone (participatory symbol), Samuel at Shiloh (biblical mediator),

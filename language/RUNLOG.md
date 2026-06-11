@@ -18,6 +18,57 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-10 — Run 25 (P4 slice 10: Babel resistance test; knowledge-union participatory)
+
+**Slice declared.** Per run 24's next-run line: (a) the **Babel
+resistance test** — GEN.11:1-9 against creation-as-language's communal
+form (ch020 directive, the primitive's primary next_test, unrun since
+Phase 1; now promotion-relevant since the run-24 ruling carries a
+revisitable clause keyed to exactly this test). Expected shape:
+resistance/qualification, not transfer — the communal form should be
+STRAINED or QUALIFIED by one-speech unity ordered toward a self-made
+name. (b) `knowledge-as-heaven-earth-union` participatory slot (biblical
+filled run 16). Linguistic-rules pair deferred to run 26 — third run
+this session, budget discipline. Gate: the Babel outcome must be a
+composed qualification recorded in the axiom's ledger (not a pass/fail
+paraphrase); the participatory case exercised against the attacked
+falsifier with foils.
+
+**Closed.** The oldest debt in the instrument is paid: the Babel
+resistance test, directed by the ch020 council and carried untouched
+through the entire Phase 2 loop, ran against GEN.11 and produced
+exactly what a resistance test should — not a pass, not a failure, but
+a QUALIFICATION the axiom now wears in its ledger
+(communal_form_qualification): communal speech is a medium; its
+participation runs by the direction of the name; creation-language
+differentiates-and-gathers where Babel-language unifies by flattening;
+and the disordered power is real (GEN.11:6 is heaven's testimony, not
+irony). The arrangement find was local and unforced: the OSB stages two
+communal speeches in the same formula — "Come, let us make bricks...
+let us make a name" answered by "Come, let Us go down." The run-24
+stable ruling's revisitable clause is resolved in place; the falsifier
+gains the communal calibration rejection. Boethius then filled
+knowledge-union's participatory slot with the most literal vertical
+structure yet found off-corpus — the union's staircase WORN (Π hem, Θ
+crown, steps between), both arms explicit in the text's method (graded
+remedies down; elicited answers and the kindling ember up), and the
+falsifier's one-armed counterfeit staged and expelled by the text
+itself (the Muses' "sweet poison" against medicine). Bar met via the
+run-19 control-held precedent (GEN.3 register case) →
+**knowledge-as-heaven-earth-union ruled stable**, with the Fall
+register loudly unresolved (scope limit a). **Ten stable; coverage
+25/34.** What resisted: nothing this run, but two debts now lead the
+ledger-hygiene list — the inform/cover recurrence tally (ch005 flag,
+still untallied) and the P5 verdict-shape note (now six shapes: pass,
+graded, discrimination, strained, declined, resistance/qualification).
+**Next run:** P4 slice 11 — linguistic-rules-of-symbolism pair
+(deferred twice now; both slots open) and wisdom-understanding-
+knowledge participatory if budget allows; alternatively open the P5
+composed notes if the board prefers consolidation over coverage —
+board's call, flagged in queue item 28. BOARD GATE FIRST: commit run
+25 (queue item 28); derived regenerate (item 26) still pending and now
+covers runs 15-25.
+
 ## 2026-06-10 — Run 24 (P4 slice 9: symbol biblical; creation-as-language pair)
 
 **Slice declared.** Per run 23's next-run line: (a)

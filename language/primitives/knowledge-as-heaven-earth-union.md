@@ -3,7 +3,7 @@ id: knowledge-as-heaven-earth-union
 title: Knowledge as Heaven–Earth Union
 layer: vocabulary
 tier: A
-maturity: emerging
+maturity: stable        # ruled run 25 under standing delegation; rationale in arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/knowledge-as-heaven-earth-union.md
   - ../../wiki/concepts/heaven-earth-cosmological-categories.md
@@ -160,6 +160,30 @@ next_test: >-
   criteria, or whether the positive definition silently absorbs it. The
   natural case is GEN.3:1-7 read with the register named in advance and the
   union conditions checked arm by arm.
+arbiter_rulings:
+  - date: 2026-06-10
+    run: 25
+    ruling: emerging -> stable
+    authority: standing board delegation (2026-06-10, recorded run 21); veto-windowed
+    rationale: >-
+      Charter bar met: ledger composed (run 5), disagreements preserved
+      (including the open Fall relation); falsifier attacked at composition
+      (thermometer/database calibrations) and exercised twice; biblical
+      slot filled run 16 (GEN.3:1-7 register case - register-discipline-
+      held, counted per the control-held precedent set when heaven-earth's
+      bar was ruled at run 19/20); participatory filled run 25 (Boethius,
+      Consolation Book I - both arms staged explicitly, the one-armed
+      counterfeit expelled by the text itself). The ruling raises the
+      falsifier's authority - emphatically including condition 4's refusal
+      to resolve the Fall register.
+    scope_limits: >-
+      (a) the Fall-knowledge relation remains the open question (ch005,
+      held across the corpus) - stable does NOT settle it; (b) the
+      centrality claim (ch011) is not yet a universal key; (c) ch028's
+      cognitive-structure overreach caution stands; (d) Adam-as-scientist
+      stays analogical; (e) inform/cover-express/support recurrence tally
+      (ch005 flag) still untallied - W1-style debt; (f) stable -> promoted
+      remains board-only.
 adversarial_audit:
   - date: 2026-06-09
     run: 5

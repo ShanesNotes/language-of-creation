@@ -8,11 +8,11 @@ governance:
 cycle: 1
 current_pass: P4-evals
 current_pass_status: in_progress      # opened run 14; 2 cases exercised; W1 closed run 11; P2 closed run 12; P3 core closed run 13
-runs_completed: 24                    # run 24: P4 slice 9 — three cases survived; symbol + creation-as-language STABLE (9 stable; ALL Tier-A alphabet stable)
-last_run: 2026-06-10 run 24 (GEN.41 Daniel-2-shaped coexistence case; PSA.18 two-panel; Enuma Elish survived-as-discrimination; symbol + creation-as-language ruled stable under delegation)
-review_queue_open: 2                  # items 26 (derived regenerate pending), 27
-commit_gate: OPEN                     # run 24 work uncommitted — board commits before run 25 (command in queue item 27)
-# gate note: run 23 committed as 9b180d3; derived regenerate still pending (queue 26)
+runs_completed: 25                    # run 25: Babel resistance DISCHARGED (axiom qualified, ruling stands); Boethius case; knowledge-union STABLE (10 stable)
+last_run: 2026-06-10 run 25 (Babel resistance test run after 16 chapters of debt — communal form qualified, run-24 revisitable clause resolved; Boethius survived; knowledge-as-heaven-earth-union ruled stable under delegation)
+review_queue_open: 2                  # items 26 (derived regenerate pending), 28
+commit_gate: OPEN                     # run 25 work uncommitted — board commits before run 26 (command in queue item 28)
+# gate note: run 23 committed as 9b180d3; run 24 as 5096b77; derived regenerate still pending (queue 26)
 # gate note: run 21 committed as bb8c3dd; run 22 as 20bda60
 # ops note (run 23): sandbox mount served truncated stale reads of committed files
 # (RUNLOG seen as 664 bytes vs 42951 at HEAD) — git diff from sandbox is NOT
@@ -38,7 +38,7 @@ primitives:
   microcosm-re-presentation:         {tier: A, maturity: STABLE, ledger: audited, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 21 (first ruling under standing delegation); shield case = first ordered participatory survival
   creation-as-language:              {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 24 (delegation); PSA.18 + Enuma Elish discrimination; Babel resistance test outstanding (ruling revisitable)
   heaven-earth-cosmological-categories: {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 20, board-confirmed; scope limits in ledger ruling
-  knowledge-as-heaven-earth-union:   {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 0}}  # GEN.3 register case: discipline held (run 16)
+  knowledge-as-heaven-earth-union:   {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 25 (delegation); GEN.3 register-held + Boethius; Fall register stays OPEN
   humanity-as-mediator:              {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 23 (delegation); Samuel 1SA.1-3 + Numa graded verdict
   linguistic-rules-of-symbolism:     {tier: A, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   symbol-as-fact-embodying-higher-truth: {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 24 (delegation); GEN.41 coexistence-off-anchor + Antigone
@@ -72,12 +72,14 @@ eval_cases:
   biblical-pharaohs-dreams-symbol:   {status: exercised-run-24, outcome: transfer-survived, note: coexistence control exercised beyond Daniel anchor; association-only decodes rejected}
   biblical-psalm18-creation-as-language: {status: exercised-run-24, outcome: transfer-survived, note: C8-streak test — survived with NO in-text contrast; two-panel architecture load-bearing}
   participatory-enuma-elish-creation-as-language: {status: exercised-run-24, outcome: survived-as-discrimination, note: C0 held under comparative-religion flattening; third cover-type (guards) fed to heaven-earth tracker debt}
+  biblical-babel-resistance-creation-as-language: {status: exercised-run-25, outcome: resistance-confirmed-qualification-composed, note: ch020 directive discharged; communal_form_qualification in ledger; run-24 revisitable clause resolved}
+  participatory-boethius-knowledge-union: {status: exercised-run-25, outcome: transfer-survived, note: both arms staged; Muses expelled as the one-armed counterfeit; Pi-Theta staircase = off-corpus twin of ch013 tree/Y (resonance, not evidence)}
   system-build-runtime-lowering-raising: {status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}
 
 blockers:
-  - run 24 commit pending (board: commit command in queue item 27); no run 25
+  - run 25 commit pending (board: commit command in queue item 28); no run 26
     until committed
   - derived regenerate still pending (python env issue on host; see queue
     item 26 and meta.json git_head_at_generation); re-run
