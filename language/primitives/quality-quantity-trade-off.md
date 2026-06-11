@@ -3,7 +3,7 @@ id: quality-quantity-trade-off
 title: Quality / Quantity Trade-off
 layer: grammar
 tier: B
-maturity: emerging
+maturity: stable        # ruled run 32 under standing delegation; rationale in arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/quality-quantity-trade-off.md
   - ../../wiki/concepts/spiritual-material-dimensions.md
@@ -136,16 +136,21 @@ tracker_debt:
     beyond ch012/ch021/ch044; ch044's "raw quantity" integrated by
     counting is a DIFFERENT sense — logged as watch item, not register)
 next_test: >-
-  The iron/clay feet question is PARTIALLY advanced (run 28): ch021
-  quotes Daniel's own interpretation ("partly clay and iron, will be a
-  divided kingdom, strong and partly broken") — the mixture is
-  interpreted by the text itself, and Pageau's gloss reads the
-  succession's gradient without separately theorizing the mixture; what
-  remains open is whether mixed-material-at-the-bottom qualifies the
-  trade-off's shape. In-corpus falsifier exercise still owed on exactly
-  that. P4 case owed: a vertical structure where quality and quantity do
-  NOT trade off (mass-produced excellence) — the reading must decline
-  rather than force the pattern.
+  BOTH OWED ITEMS DISCHARGED run 32. (a) Iron/clay exercised in-ledger:
+  read against ch021's own coherence wording ("gradually become less
+  coherent as they grow"), the mixed feet QUALIFY the trade-off rather
+  than break it — the bottom extreme exhibits coherence-loss as
+  SELF-division (Daniel's own gloss: "a divided kingdom, strong and
+  partly broken"): maximal commonness/hardness coinciding with the loss
+  even of internal cohesion. Not ad hoc, because ch021's coherence
+  vocabulary predicts it; recorded as accommodation-with-content. The
+  remaining residue: Pageau himself never theorizes the mixture (ch012
+  "does not yet interpret" it) — the qualification is the instrument's,
+  marked as such. (b) The mass-produced-excellence decline calibration
+  was staged as a foil in the Republic case and correctly DECLINED.
+  Still open for later cycles: whether the phrase recurs in Parts IV-VI
+  proper (unswept), and the evaluative register offered by the
+  better-sayings case (tracker's call).
 adversarial_audit:
   - date: 2026-06-09
     run: 7
@@ -164,6 +169,28 @@ adversarial_audit:
       (each end pays for what it has); the GEN.4:7 block made explicit.
       Diamond/water and hierarchy-explains-Cain made the calibration
       rejections.
+  - date: 2026-06-11
+    run: 32
+    attack: >-
+      Three staged in-case attacks plus the owed calibrations. (a)
+      Monotone collapses from both directions — ascetic inversion
+      ("little is always better") on the better-sayings; class
+      naturalism on the Republic. (b) Utility-pricing — quality
+      dragged onto the price scale (the diamond/water rejection
+      re-armed). (c) Metal-decoder laundering — Plato's
+      gold/silver/brass/iron offered as cross-confirmation of
+      Daniel's metals (quarantine pattern, third use). Plus the two
+      owed exercises: iron/clay (in-ledger) and mass-produced
+      excellence (decline calibration).
+    outcome: >-
+      All foils rejected by named conditions. The four-cell
+      observation emerged from the better-sayings (cross-combination
+      rankings are only constructible over two distinct gradients —
+      a portable condition-2 test); the Republic supplied the
+      record's strongest each-end-pays exhibit (the trade-off
+      LEGISLATED: the gold-souled alone may not touch gold, and the
+      city falls when they do). Iron/clay: accommodation-with-content
+      (see next_test). Mass-produced excellence: correctly declined.
 arbiter_rulings:
   - date: 2026-06-11
     run: 28
@@ -193,6 +220,30 @@ arbiter_rulings:
       deferred. Consequence: quality-quantity's own P4 eval pair is
       unblocked as future work; the historical-descent register enters
       the ledger carrying the council's divine-interruption hedge.
+  - date: 2026-06-11
+    run: 32
+    ruling: emerging -> stable
+    authority: standing board delegation (2026-06-10, recorded run 21); veto-windowed
+    rationale: >-
+      The charter bar is met. Biblical: the better-sayings
+      (PRO.15:16-17; 17:1 OSB, beyond orbit — both gradients in the
+      genre's own wording, the monotone-ranking calibration met by the
+      four-cell structure, GEN.4:7-style humility held as a standing
+      use-limit). Participatory: Republic metals with the guardians'
+      property law (the trade-off legislated and the city staked on
+      it; metal-content overlap with DAN.2 quarantined — third use of
+      the pattern; myth/argument distinction kept visible). Falsifier
+      attacked run 7 (economics pass) and exercised in both cases;
+      both owed next_test items discharged this run (iron/clay:
+      accommodation-with-content; mass-produced excellence: correctly
+      declined). Council disagreements and hedges preserved: the four
+      possible-registers stay hedged, the evaluative register is
+      OFFERED to the tracker rather than adopted, the ch021
+      divine-interruption hedge stands, and Pageau's non-treatment of
+      the mixture is marked (the iron/clay qualification is the
+      instrument's, not his). Scope limit carried: Parts IV-VI
+      phrase-recurrence stays unswept; the ruling does not extend the
+      primitive past its ledgered field.
 ```
 
 ## Controls

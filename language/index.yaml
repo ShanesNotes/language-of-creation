@@ -4,8 +4,8 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 31 (spatial-syntax stable — fifteenth)
-derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 31; board runs it host-side with PyYAML)
+generated_by: arbiter, run 32 (quality-quantity stable — sixteenth; Tier B 6/7)
+derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 32; board runs it host-side with PyYAML)
 charter_version_note: 0.2.4 (derived layer + W1 closed)
 generated_date: 2026-06-11
 charter_version: 0.2.4
@@ -257,10 +257,10 @@ primitives:
     file: primitives/quality-quantity-trade-off.md
     layer: grammar
     tier: B
-    maturity: emerging
+    maturity: stable        # ruled run 32 (delegation); evals 1+1 (better-sayings, Republic metals); iron/clay + decline calibrations discharged
     status: worked
     ledger: composed (run 7)
-    controls: attacked (run 7)
+    controls: attacked (run 7; monotone/pricing/metal-decoder attacks run 32)
     p3_note: merge flag DISCHARGED run 28 — kept separate on ch021 recurrence (historical-descent register); see arbiter_rulings in the primitive file
     falsifier_core: >-
       ALL necessary: both gradients in local language with the quality-side
@@ -399,6 +399,8 @@ evals:
   participatory-nekyia-odyssey-axis: {file: evals/cases/participatory-nekyia-odyssey-axis.md, kind: participatory-narrative, status: exercised-run-30, outcome: transfer-survived}
   biblical-sheba-spatial-syntax: {file: evals/cases/biblical-sheba-spatial-syntax.md, kind: biblical, status: exercised-run-31, outcome: transfer-survived}
   participatory-aeneid-spatial-syntax: {file: evals/cases/participatory-aeneid-spatial-syntax.md, kind: participatory-narrative, status: exercised-run-31, outcome: transfer-survived-strain-recorded}
+  biblical-better-sayings-quality-quantity: {file: evals/cases/biblical-better-sayings-quality-quantity.md, kind: biblical, status: exercised-run-32, outcome: transfer-survived}
+  participatory-republic-metals-quality-quantity: {file: evals/cases/participatory-republic-metals-quality-quantity.md, kind: participatory-narrative, status: exercised-run-32, outcome: transfer-survived}
 
 consumers:
   dev-lens: {file: applications/dev-lens.md, status: deferred}

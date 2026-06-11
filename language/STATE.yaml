@@ -7,11 +7,11 @@ governance:
   since: 2026-06-09
 cycle: 1
 current_pass: P4-evals
-current_pass_status: in_progress      # P4-evals active; 25 cases exercised; Tier B: 5 of 7 B-primitives stable (q-q + authority-power remain); W1/P2/P3 closed
-runs_completed: 31                    # run 31: spatial-syntax pair (Sheba + Aeneid) + stable ruling — fifteenth stable
-last_run: 2026-06-11 run 31 (spatial-syntax ruled stable; recension trap held — OSB-only evidence; Crete as misread-and-corrected non-instance; mobile-center strain recorded)
-review_queue_open: 1                  # item 34 (run 31 veto window); items 31-33 closed (9d9de25, 3b4e9b5, 3f51e9c)
-commit_gate: OPEN                     # run 31 UNCOMMITTED — board commit required before run 32 (command in queue item 34); derived regen owed (primitives/ touched)
+current_pass_status: in_progress      # P4-evals active; 27 cases exercised; Tier B: 6 of 7 stable — ONLY authority-power-exchange remains
+runs_completed: 32                    # run 32: q-q pair (better-sayings + Republic metals) + stable ruling — sixteenth; both owed next_test items discharged
+last_run: 2026-06-11 run 32 (quality-quantity ruled stable; iron/clay accommodation-with-content; mass-produced-excellence declined; quarantine pattern third use — ripe for naming)
+review_queue_open: 1                  # item 35 (run 32 veto window); items 31-34 closed (9d9de25, 3b4e9b5, 3f51e9c, b676749)
+commit_gate: OPEN                     # run 32 UNCOMMITTED — board commit required before run 33 (command in queue item 35); derived regen owed (primitives/ touched)
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to
@@ -52,7 +52,7 @@ primitives:
   spiritual-material-dimensions:     {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 28 (delegation); PSA.103 garment-parallel + Timaeus (import-quarantine; up/down defeater worked)
   spatial-syntax-horizontal-geography: {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 31 (delegation); Sheba (recension trap held) + Aeneid (Crete misread-corrected; mobile-center strain recorded)
   ladder-pillar-axis-of-space:       {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 30 (delegation); Ornan floor (angel between earth and heaven) + nekyia (two-oars contrast); cognate question stays closed
-  quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # merge flag DISCHARGED run 28 (kept separate; ch021 historical-descent register found+landed); own eval pair unblocked
+  quality-quantity-trade-off:        {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 32 (delegation); better-sayings four-cell + Republic legislated trade-off; iron/clay + decline calibrations discharged
   four-scales-of-humanity:           {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 2, participatory: 1}}  # stable (run 18); Daniel stone case adds biblical depth (run 19)
   wisdom-understanding-knowledge:    {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 29 (delegation); Bezalel home-territory blueprint defeat + Euclid system case (participatory slot filled by system type per C4)
   authority-power-exchange:          {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # ruled Tier-B primitive (run 9); removed from Tier-D attestations
@@ -90,6 +90,8 @@ eval_cases:
   participatory-nekyia-odyssey-axis: {status: exercised-run-30, outcome: transfer-survived, note: two-oars contrast — the poem distinguishes memorial from exchange-site itself; vow-on-return resonance QUARANTINED (cognate question stays closed)}
   biblical-sheba-spatial-syntax:     {status: exercised-run-31, outcome: transfer-survived, note: recension trap held (Hebrew horses-from-Egypt NOT imported); Tarshish fleet declined as recurring-route non-instance; 10:10 feeds center-vocation tension}
   participatory-aeneid-spatial-syntax: {status: exercised-run-31, outcome: transfer-survived-strain-recorded, note: Crete as misread-and-corrected in-text non-instance; mobile center (penates-bearer) recorded as condition-3 strain, Numa precedent applied}
+  biblical-better-sayings-quality-quantity: {status: exercised-run-32, outcome: transfer-survived, note: four-cell observation (cross-combination ranking needs two distinct gradients); evaluative register OFFERED to tracker, hedged; PRO.15:19 declined adjacent}
+  participatory-republic-metals-quality-quantity: {status: exercised-run-32, outcome: transfer-survived, note: trade-off LEGISLATED (guardians' gold-ban; Book 8 fall); DAN.2 metal-content quarantined (third use); mass-produced-excellence decline calibration discharged in-foil}
   system-build-runtime-lowering-raising: {status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}

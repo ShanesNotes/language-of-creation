@@ -7,6 +7,25 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+35. **[veto window] Run 32 — quality-quantity stable (sixteenth); Tier B 6/7.**
+   Better-sayings (PRO.15:16-17; 17:1 — the trade-off in the wisdom voice;
+   four-cell structure defeats the monotone calibration; GEN.4:7-style
+   use-limit held) + Republic metals (the trade-off LEGISLATED: the
+   gold-souled alone may not touch gold, and the city falls when they do;
+   DAN.2 metal-content QUARANTINED, third use of the pattern — now ripe for
+   naming as control vocabulary). Both owed next_test items discharged:
+   iron/clay = accommodation-with-content (qualification marked as the
+   instrument's, not Pageau's); mass-produced excellence = correctly
+   declined. Run 28's keep-separate merge ruling now carries eval weight.
+   Board may veto the ruling. **COMMIT COMMAND (board, host-side):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   python language/derived/regenerate.py
+   git add -A
+   git commit -m "Run 32: quality-quantity stable (better-sayings + Republic metals); owed calibrations discharged"
+   ```
+   (derived regen owed — primitives/ touched run 32)
+
 34. **[veto window] Run 31 — spatial-syntax stable (fifteenth); Tier B 5/7.**
    Queen of Sheba (1KI.10 OSB — matter to the center, the Name carried back;
    the center's own accumulation under DEU.17:16-17; Tarshish fleet declined;
@@ -24,6 +43,7 @@ Close items by recording the decision inline; runs fold decisions in.
    git commit -m "Run 31: spatial-syntax stable (Sheba + Aeneid)"
    ```
    (derived regen owed — primitives/ touched run 31)
+   → CLOSED 2026-06-11: board committed as `b676749`.
 
 33. **[veto window] Run 30 — ladder-pillar-axis stable (fourteenth).**
    Ornan's threshing floor (1CH.21:15-22:1 — junction, two-way exchange,

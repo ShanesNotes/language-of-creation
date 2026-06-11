@@ -18,6 +18,61 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-11 — Run 32 (P4 slice 16: quality-quantity pair + iron/clay exercise)
+
+**Slice declared.** Pass P4-evals; Tier-B endgame begins. Scope: (1)
+the `quality-quantity-trade-off` pair, unblocked by run 28's merge
+ruling. Biblical: the better-sayings (PRO.15:16-17 + 17:1 OSB, beyond
+orbit) — both gradients in the genre's own wording (small
+portion/great treasures; fear-of-the-Lord/hostility), the trade-off in
+its evaluative register, with the monotone-ranking calibration met
+head-on (the sayings rank COMBINATIONS, constructible only if the
+gradients are distinct). Participatory: Plato's Republic metals WITH
+the guardians' property ban — the trade-off enforced in the text's own
+words ("not wanting money but having the true riches in their own
+nature"; the city falls when gold-souls acquire gold, Book 8) — under
+a THIRD use of the quarantine pattern: the gold/silver/brass/iron
+content overlap with DAN.2 is non-evidence (parallel tradition; the
+ch012 calibration already refuses metal-as-code); structure only. The
+owed mass-produced-excellence DECLINE calibration is staged as a foil.
+(2) The ledger's owed iron/clay in-corpus exercise, run against
+ch021's own coherence wording and recorded in the ledger. Intended
+gate: both cases exercised, foils rejected by named controls; the
+iron/clay outcome recorded as accommodate/qualify/break with reasons.
+
+**Closed.** Quality-quantity ruled STABLE (sixteenth; Tier B 6/7 —
+only authority-power-exchange remains). The primitive run 28 saved
+from the merge now holds its own weight, and the pair sharpened
+condition 2 from both sides. The better-sayings met the
+monotone-ranking calibration head-on with the four-cell observation:
+"better little-with-fear than much-without" ranks COMBINATIONS, a form
+constructible only over two distinct gradients — one gradient wearing
+two labels cannot generate it (portable condition-2 test, recorded as
+observation). The Republic gave the record's strongest each-end-pays
+exhibit: a text that LEGISLATES the trade-off — "they alone of all the
+citizens may not touch or handle silver or gold" — and stakes its
+city's survival on the payment (Book 8's fall begins when the
+gold-souled acquire gold). Both owed next_test items discharged:
+iron/clay read against ch021's coherence wording (the mixed feet
+QUALIFY — the bottom extreme loses even self-cohesion; "a divided
+kingdom, strong and partly broken" — accommodation-with-content, with
+Pageau's own non-treatment of the mixture honestly marked), and the
+mass-produced-excellence decline staged as a foil and correctly
+declined. The quarantine pattern hit its THIRD use (elements, axiom,
+metals) — flagged ripe for naming as control vocabulary. **Next run
+(33): Tier B completion** — `authority-power-exchange` pair (the last
+emerging B-primitive; its falsifier is the richest in the set — both
+arms by formal act, failure taxonomy, liturgical-before-state honesty
+— so case selection should look for texts staging formal
+appointment/anointing WITH organized support upward; the in-corpus
+EXO.32 calf and Jacob's deception are its named disorder controls).
+After run 33, Tier B is COMPLETE and the consolidation ripens:
+verdict-shape taxonomy check over the new cases (two strain/graded
+forms and a misread-and-corrected non-instance are candidates), the
+quarantine pattern's promotion, and the P5/P6 threshold question goes
+to the board. BOARD GATE FIRST: commit run 32 (queue item 35; derived
+regen owed).
+
 ## 2026-06-11 — Run 31 (P4 slice 15: spatial-syntax pair)
 
 **Slice declared.** Pass P4-evals; Tier-B continuation per run 30.
