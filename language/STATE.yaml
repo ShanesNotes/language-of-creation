@@ -8,11 +8,11 @@ governance:
 cycle: 1
 current_pass: P4-evals
 current_pass_status: in_progress      # opened run 14; 2 cases exercised; W1 closed run 11; P2 closed run 12; P3 core closed run 13
-runs_completed: 26                    # run 26: linguistic-rules pair lands whole; STABLE (11 stable; ALL Tier-A primitives stable)
-last_run: 2026-06-10 run 26 (PRO.30 numerical sayings — rule exhibited in-text; Aesop forced two-principle separation per next_test; linguistic-rules ruled stable under delegation; Tier A complete)
-review_queue_open: 2                  # items 26 (derived regenerate pending), 29
-commit_gate: OPEN                     # run 26 work uncommitted — board commits before run 27 (command in queue item 29)
-# gate note: run 23 committed as 9b180d3; run 24 as 5096b77; run 25 as e9a7c8b; derived regenerate still pending (queue 26)
+runs_completed: 27                    # run 27: P4 consolidation — evals/FINDINGS.md composed (verdict shapes, gradient, C8, P5 queue); no primitives touched
+last_run: 2026-06-10 run 27 (findings layer composed from 17 exercised cases; P5 worklist staged without opening P5; derived NOT stale — primitives/ untouched this run)
+review_queue_open: 1                  # item 30
+commit_gate: OPEN                     # run 27 work uncommitted — board commits before run 28 (command in queue item 30)
+# gate note: run 23 = 9b180d3; run 24 = 5096b77; run 25 = e9a7c8b; run 26 = 7a6c80e; derived = e01b17c
 # gate note: run 21 committed as bb8c3dd; run 22 as 20bda60
 # ops note (run 23): sandbox mount served truncated stale reads of committed files
 # (RUNLOG seen as 664 bytes vs 42951 at HEAD) — git diff from sandbox is NOT
@@ -23,7 +23,7 @@ promotion_review_pending: []          # delegation active; rulings issue as bars
 derived_layer:
   path: language/derived/
   regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
-  note: regenerate after the run-23 commit (9b180d3). Board ran the sequence; "nothing to commit" because the python3 used was the non-functional MS Store alias (on-disk meta still at 00ef049). Re-run with working python + ` --source head` required. NEVER run in-sandbox.
+  note: CURRENT as of e01b17c — regenerated 2026-06-10 on host (real Python 3.12 + PyYAML) from HEAD 7a6c80e; covers runs 10-26. Standing rule — rerun after any primitives/ change; NEVER run in-sandbox (stale-read corruption risk).
 w1_status: CLOSED (run 11) — remaining per-tracker unledgered-chapter sweeps are a standing, resumable worklist (sonnet-routed)
 authorized_passes:
   W1-tracker-update: after P1-evidence completes (board 2026-06-09; charter v0.2.3)
@@ -81,7 +81,7 @@ eval_cases:
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}
 
 blockers:
-  - run 26 commit pending (board: commit command in queue item 29); no run 27
+  - run 27 commit pending (board: commit command in queue item 30); no run 28
     until committed
   - derived regenerate still pending (python env issue on host; see queue
     item 26 and meta.json git_head_at_generation); re-run

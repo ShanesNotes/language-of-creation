@@ -18,6 +18,49 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-10 — Run 27 (P4 consolidation: the findings layer)
+
+**Slice declared.** Board approved both forks ("ok with you doing both
+options — no prio on run order"); arbiter takes consolidation first
+(this session composed eleven of the seventeen cases — the findings are
+cheapest to compose while that context is live; Tier B coverage boots
+clean in a fresh session). Scope: compose `evals/FINDINGS.md` — the
+cross-case findings layer, generated FROM the exercised case record
+with provenance (provenance rule b): (1) the verdict-shape taxonomy
+(seven shapes, each citing its cases); (2) the participation-gradient
+finding; (3) the C8 pattern and its run-24 resolution. Charter §5
+compliance, stated in advance: this is P4 consolidation, NOT the
+opening of P5 — portability candidates (staircase~tree/Y, the ant
+recurrence, the name-direction criterion's generalization) are QUEUED
+for P5 with their eval requirements, not composed as analogies. Gate:
+every finding cites case ids; nothing in the file is citable as
+evidence; the file says so itself.
+
+**Closed.** `evals/FINDINGS.md` composed; `evals/README.md` gains a
+pointer. The taxonomy came out at seven shapes, and writing it down
+sharpened the anti-decoder claim into something checkable: shapes 2-7
+(graded, discrimination, declined, held, qualification, separation)
+are OUTPUTS A LOOKUP CANNOT PRODUCE — the instrument's
+discipline-shape is now legible in its verdict record, not just
+asserted in its charter. The participation gradient consolidated runs
+14-26 into one finding (ordered makings and honest fractures
+recognized by the same arms), the C8 worry closed with its residue
+honestly kept (texts that carry these patterns stage their own
+counterfeits more than chance suggests — observation, not law), and
+the P5 queue staged four candidates each with its graduating eval —
+name-direction is ripest (four cases attested; needs one designed
+system-type case). Charter §5 held: no analogies composed, P5 not
+opened. No primitives touched, so index and derived stay current —
+the cheapest close of the loop so far. **Next run (28): Tier B
+coverage** — `spiritual-material-dimensions` pair, which carries the
+quality-quantity merge question (P3 flag, run 13): the merge ruling
+should be taken BEFORE composing quality-quantity's own cases, so
+run 28 opens with that ruling (merge or keep), then works the
+spiritual-material pair under whichever structure results. A fresh
+session boots clean from CLAUDE.md; everything it needs is in this
+entry, queue item 30, and the two primitives' ledgers. BOARD GATE
+FIRST: commit run 27 (queue item 30).
+
 ## 2026-06-10 — Run 26 (P4 slice 11: linguistic-rules pair — TIER A COMPLETE)
 
 **Declared + closed** (run 25's primary next-run option taken; board's

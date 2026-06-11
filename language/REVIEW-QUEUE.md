@@ -7,6 +7,29 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+30. **[veto window] Run 27 — the findings layer.** Both forks approved;
+   consolidation taken first (the eleven cases this session composed
+   were cheapest to consolidate while live in context; Tier B boots
+   clean next session). New file: `language/evals/FINDINGS.md` —
+   composed inference OVER the seventeen-case record, never citable as
+   evidence, every claim citing case ids. Contents: (1) the
+   **verdict-shape taxonomy** — seven shapes (pass, graded,
+   discrimination, declined, held, qualification, separation), each
+   impossible for a symbol→meaning lookup; proposed as interface
+   vocabulary at P6; (2) the **participation gradient** — ordered
+   makings ↔ mixed ↔ honest fractures ↔ different-in-kind, recognized
+   by the same arms; (3) the **C8 pattern resolved** — both modes
+   attested, residue kept as observation; (4) the **P5 queue** — four
+   portability candidates each listed with the eval it must survive
+   (name-direction is the ripest: four cases attested, needs one
+   designed system-type case). Charter §5 held: P5 NOT opened; no
+   analogies composed. No primitives touched — derived layer stays
+   current. Review surface: the one new file. **Commit before run 28:**
+
+       git add -A
+       git commit -m "Run 27: evals/FINDINGS.md - verdict shapes, participation gradient, C8 resolved, P5 queue"
+       git push
+
 29. **[veto window] Run 26 — Tier A complete; eleven stable.** The
    twice-deferred linguistic-rules pair lands whole. (a) **PRO.30
    numerical sayings** (OSB): the rule exhibited inside the text —
@@ -40,6 +63,13 @@ Close items by recording the decision inline; runs fold decisions in.
        git add -A
        git commit -m "derived: regenerate from committed HEAD (runs 15-26)"
        git push
+
+   → CLOSED 2026-06-10: board committed run 26 as 7a6c80e, then ran the
+   derived regenerate with real Python 3.12 + PyYAML — committed as
+   e01b17c. Verified: meta.json at 7a6c80e; 11 stable in
+   primitives.jsonl. **The item-26 derived debt is fully cleared.**
+   The next-run fork (Tier B coverage vs P5 consolidation) remains open
+   for the board's call.
 
 28. **[veto window] Run 25 — Babel finally runs; ten stable.** (a) The
    **Babel resistance test** — the ch020 council directive carried as
@@ -139,6 +169,10 @@ Close items by recording the decision inline; runs fold decisions in.
      points at ancient 00ef049). Re-run with a real Python 3 + PyYAML
      (preferably `python ... --source head`) required before the derived
      commit. Veto window stands board-reversible as always.
+
+   → CLOSED 2026-06-10: derived regenerated on host (Python 3.12.10 +
+   PyYAML 6.0.3) from HEAD 7a6c80e; committed as e01b17c. meta.json
+   verified current; the 00ef049 staleness is resolved.
 
 ## Closed (runs 21–22)
 

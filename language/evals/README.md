@@ -55,3 +55,11 @@ controls_exercised: # which controls.md checks this case stresses
 
 A case **passes** when the instrument accepts the candidate reading *for the right
 structural reasons* and rejects every foil *by citing the control that fires*.
+
+## Findings layer
+
+Cross-case findings (verdict-shape taxonomy, participation gradient, the C8
+pattern, the P5 candidate queue) live in `FINDINGS.md` — composed inference
+over this case record, never citable as evidence (charter §5 discipline).
+Passing verdicts are richer than booleans; see the seven shapes there before
+writing a new case, and flag any case whose outcome fits none of them.
