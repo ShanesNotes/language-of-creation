@@ -7,11 +7,11 @@ governance:
   since: 2026-06-09
 cycle: 1
 current_pass: P5-portability
-current_pass_status: in_progress      # opened run 35; name-direction criterion GRADUATED (first §5 graduation); remaining P5 queue: dev-lens conditions revisit under C9, staircase candidate (waiting blind second instance)
-runs_completed: 35                    # run 35: name-direction graduating eval (DNS/DNSSEC designed system case) survived; portable_tests entry born in four-scales ledger
-last_run: 2026-06-11 run 35 (P5 slice 1 — name-direction graduated with root-ground limit and communal-scope clause; second clean system-type survival; RFC provenance debt flagged)
-review_queue_open: 1                  # item 38 (run 35 veto window); items 31-37 closed (latest: 0663ba8)
-commit_gate: OPEN                     # run 35 UNCOMMITTED — board commit required before run 36 (command in queue item 38); derived regen owed (primitives/ touched: four-scales portable_tests)
+current_pass_status: in_progress      # run 36: dev-lens conditions revisit DONE (spec/telemetry claim reaffirmed enriched-only; microcosm + meta-cognitive dev claims quarantined); remaining P5 queue: staircase candidate (waiting blind second instance — do not force)
+runs_completed: 36                    # run 36: dev-lens.md rewritten to carry the run-15 survival's conditions (it was the pre-eval stub); lowering-raising derived_portability upgraded; C9-mirror (reader-side import) finding logged for next consolidation
+last_run: 2026-06-11 run 36 (P5 slice 2 — dev-lens conditions composed; bare spec=heaven equation corrected to conditional reading; compiler-jargon "lowering" quarantined as verbal coincidence)
+review_queue_open: 1                  # item 39 (run 36 veto window); item 38 closed (cdfa8fe) with stale-derived finding
+commit_gate: OPEN                     # run 36 UNCOMMITTED — board commit required before run 37 (command in queue item 39); DERIVED REGEN OWED for runs 30-33, 35, 36 (run-36 gate check found meta.json stale at 9d9de25 — the per-run regen commands were not being run)
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to
@@ -29,7 +29,7 @@ promotion_review_pending: []          # delegation active; rulings issue as bars
 derived_layer:
   path: language/derived/
   regenerate: python3 language/derived/regenerate.py   # rerun after any primitives/ change
-  note: CURRENT as of e01b17c — regenerated 2026-06-10 on host (real Python 3.12 + PyYAML) from HEAD 7a6c80e; covers runs 10-26. Standing rule — rerun after any primitives/ change; NEVER run in-sandbox (stale-read corruption risk).
+  note: STALE — run-36 gate check found meta.json generated at HEAD 9d9de25 (run-29 repair); primitives/ changes from runs 30-33, 35, 36 are NOT reflected. The per-run commit commands included the regen but it was not being run. One host-side regen (item 39 command) clears the whole debt. Standing rule — rerun after any primitives/ change; NEVER run in-sandbox (stale-read corruption risk).
 w1_status: CLOSED (run 11) — remaining per-tracker unledgered-chapter sweeps are a standing, resumable worklist (sonnet-routed)
 authorized_passes:
   W1-tracker-update: after P1-evidence completes (board 2026-06-09; charter v0.2.3)
@@ -95,7 +95,7 @@ eval_cases:
   biblical-saul-kingship-authority-power: {status: exercised-run-33, outcome: transfer-survived, note: rising arm shown by negation (10:27 refused gifts); full failure taxonomy native (corruption/refusal/inversion); tithe-vs-taking distinction made by the text; 8:7 tension held}
   participatory-iliad2-sceptre-authority-power: {status: exercised-run-33, outcome: transfer-survived, note: borrowed-token datum (conferral-chain carries, not holder); force fails where token works; Thersites classified, grief left standing; condition-3 thinness recorded}
   system-dns-trust-chain-name-direction: {status: exercised-run-35, outcome: transfer-survived, note: name-direction GRADUATING eval (charter §5); communal-scope clause sharpened; root-ground limit recorded and travels with the criterion; RFC provenance debt flagged}
-  system-build-runtime-lowering-raising: {status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
+  system-build-runtime-lowering-raising: {status: exercised-run-15 re-judged-run-36, outcome: v0-pass-defeated; enriched-survival-reaffirmed-run-36, note: "conditions sharpened and carried in applications/dev-lens.md; mediator condition strength-marked (1b); teachability probe added to arm 4; compiler-jargon overlap quarantined (C9 mirror)"}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}
 

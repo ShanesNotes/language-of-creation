@@ -197,11 +197,17 @@ adversarial_audit:
 Narrative: an account where abstract intent is given concrete embodiment
 *while* raw material is refined toward significance — a command becoming deeds;
 a god's word becoming a thing as an offering rises in answer. Both directions,
-reciprocal, with a mediator. System (quarantined): the spec-lowered /
-telemetry-raised reading is deferred to `applications/dev-lens.md` and a P4/P5
-transfer eval — note the falsifier above currently *rejects* bare feedback
-loops, so any surviving system case must exhibit mediator, asymmetry of kind,
-and knowledge-product, not mere bidirectional flow.
+reciprocal, with a mediator. System (eval-graduated, enriched form ONLY): the
+spec-lowered / telemetry-raised reading survived
+`system-build-runtime-lowering-raising` (run 15) and was re-judged against the
+seventeen stable falsifiers in run 36 — survival reaffirmed under five
+conditions carried in `applications/dev-lens.md`: structural direction
+evidence (compiler-jargon "lowering" quarantined as verbal coincidence, C9
+mirror), human mediator (strength marker: role, not office — sub-mode 1b),
+normative/factual asymmetry of kind, teachable knowledge-product (run-29
+probe), disorder classifiable by stated criteria (NUM.11 / GEN.27 shapes).
+"Feedback loops are lowering/raising" remains defeated; autonomous loops fail
+by design.
 
 ## Attestations (Tier D — instances, not vocabulary)
 

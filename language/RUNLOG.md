@@ -18,7 +18,58 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
-## 2026-06-11 — Run 35 (P5 slice 1: name-direction graduating eval)
+## 2026-06-11 — Run 36 (P5 slice 2: dev-lens conditions revisit)
+
+**Slice declared.** Per run 35's next-run line. Scope: (1) gate check
+recorded — run 35 committed `cdfa8fe`, but the owed derived regens for
+runs 30–33 and 35 never ran (`meta.json` at `9d9de25`); debt rolled
+into this run's commit command. (2) `applications/dev-lens.md` re-read
+under C9 and the graded condition-strength note — the file is found to
+be the PRE-EVAL stub: it still asserts the bare `spec = heaven` /
+`code = earth` equation and does NOT carry the run-15 enriched-survival
+conditions FINDINGS §4 claims it records. (3) The conditional survival
+(`system-build-runtime-lowering-raising`) re-judged against the
+seventeen stable falsifiers; the unevaled microcosm and meta-cognitive
+dev claims re-judged against THEIR stable falsifiers. Disciplines
+stated in advance: C9's mirror case is the live risk here — software
+is not the import-source of any primitive's wording (Pageau never
+wrote about code), but it IS the reader's native frame, and compiler
+jargon shares the literal word "lowering" with the primitive; verbal
+overlap is non-evidence by construction, only structure may transfer.
+Gate: claims that survive no transfer eval stay quarantined with
+reasons (charter P5 gate); only the eval-survived claim may be
+upgraded, and only in its enriched form.
+
+**Closed.** What changed: `applications/dev-lens.md` rewritten from
+pre-eval stub to conditions ledger — the `spec = heaven` equation
+corrected to conditional reading (the stable heaven-earth falsifier's
+no-frame-translation arm rejects the identity form); the spec/telemetry
+claim REAFFIRMED enriched-only against the seventeen stable falsifiers,
+with three sharpenings: the C9-MIRROR quarantine (software is the
+READER'S native frame — compiler jargon's literal "lowering" is verbal
+coincidence, non-evidence by construction), a strength marker on the
+mediator condition (role occupancy, not consecrated office — sub-mode
+1b, logged not smoothed), and the teachability probe on the
+knowledge-product arm (run 29's EXO.35:34 / done-vs-proved test).
+The two unevaled dev claims stayed QUARANTINED with reasons: microcosm
+(no system eval exists; "most dev-portable" ranking withdrawn as
+vibes), meta-cognitive (presumptively rejected by the
+merely-contains-a-knower arm — monitoring is not self-audit).
+`lowering-meaning-raising-matter` derived_portability upgraded
+(primitives/ touched → regen owed). What resisted: nothing broke, but
+the gate check found REAL DEBT — the derived regens for runs 30–33 and
+35 never ran (meta.json at 9d9de25); one host-side regen clears it,
+folded into item 39's command. Finding for the next consolidation:
+whether C9 deserves a reader-side clause (the mirror case is now
+worked once). **Next run (37): P5 continues or closes** — the
+remaining queue is one item: the Π→Θ staircase candidate, which WAITS
+for a blind second vertical-pedagogy instance and must not be forced.
+If no such instance has surfaced, the arbiter should weigh ruling
+P5 CLOSED (gate: every portability claim either eval-graduated or
+quarantined with reasons — now true) and opening P6-packaging, whose
+taxonomy blocker run 34 already removed. BOARD GATE FIRST: commit
+run 36 (queue item 39; the rolled-up derived regen is REQUIRED — it
+clears six runs of debt).
 
 **Slice declared.** Pass P5-portability opens per run 34's closure
 ruling. Scope: the name-direction criterion's graduating eval

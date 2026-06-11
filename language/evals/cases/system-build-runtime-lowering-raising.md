@@ -107,3 +107,18 @@ enriched form (mediator + asymmetry + knowledge-product + disorder
 criteria), never as "feedback loops are lowering/raising."
 Lowering/raising participatory-system count → recorded alongside the
 Prometheus narrative case.
+
+## Re-judged (run 36, P5 slice 2) — survival reaffirmed, conditions sharpened
+
+The conditional survival was re-judged against the seventeen stable
+falsifiers and the consolidated controls (C8 template, C9, graded
+condition-strength). Outcome: **reaffirmed, enriched form only**, with
+three sharpenings, all carried in `applications/dev-lens.md`:
+(1) reader-side import quarantine (C9 mirror) — compiler jargon's literal
+"lowering" is verbal coincidence, non-evidence by construction; direction
+evidence must be the concreteness/compactness gradients; (2) arm 2's
+mediator condition carries a strength marker (sub-mode 1b): role
+occupancy, not consecrated office, relative to the ch027 anchor; (3) arm
+4 gains the teachability probe from the stable record (EXO.35:34 +
+Euclid done-vs-proved, run 29) — raised understanding must be
+articulable, not dashboard throughput. The bare-loop defeat stands.

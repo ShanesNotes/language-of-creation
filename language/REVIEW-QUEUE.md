@@ -7,6 +7,28 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+39. **[veto window] Run 36 — dev-lens conditions composed; stale-derived
+   debt found.** (a) `applications/dev-lens.md` rewritten from pre-eval stub
+   to conditions ledger: spec/telemetry claim reaffirmed ENRICHED-ONLY
+   against the seventeen stable falsifiers (C9-mirror quarantine on compiler
+   jargon; mediator strength-marked 1b; teachability probe added); the
+   `spec = heaven` equation corrected to conditional reading; microcosm and
+   meta-cognitive dev claims quarantined with graduating evals named.
+   (b) `lowering-meaning-raising-matter` derived_portability upgraded to the
+   eval-graduated form. (c) GATE-CHECK FINDING: the owed derived regens for
+   runs 30–33 and 35 never ran (meta.json still at `9d9de25`) — the regen
+   below is REQUIRED and clears six runs of debt in one pass. Board may veto
+   any part. **COMMIT COMMAND (board, host-side):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   python language/derived/regenerate.py
+   git add -A
+   git commit -m "Run 36: dev-lens conditions composed (spec/telemetry reaffirmed enriched-only); derived regen debt cleared (runs 30-36)"
+   ```
+   (derived regen owed — primitives/ touched runs 30-33, 35, 36; the script
+   fails loud if PyYAML is missing — if it aborts, `pip install pyyaml` and
+   rerun before committing)
+
 38. **[veto window] Run 35 — P5 opened; name-direction GRADUATED (first
    charter-§5 graduation).** Designed system case
    `system-dns-trust-chain-name-direction`: the criterion did independent
@@ -27,6 +49,12 @@ Close items by recording the decision inline; runs fold decisions in.
    git commit -m "Run 35: P5 opens - name-direction criterion graduates (DNS/DNSSEC designed case)"
    ```
    (derived regen owed — four-scales touched)
+   → CLOSED 2026-06-11: board committed as `cdfa8fe`. **NOTE (run 36 gate
+   check): the owed derived regen did NOT land** — `derived/meta.json` still
+   shows generation at HEAD `9d9de25` (the run-29 repair); regens owed for
+   runs 30–33 and 35 are all outstanding. Debt rolled into item 39's commit
+   command. The fail-loud guard means a silent degrade is impossible; the
+   script simply was not run.
 
 37. **[veto window] Run 34 — consolidation II; P4 RULED CLOSED.**
    (a) FINDINGS.md second pass over the twelve run-28-33 cases: NO eighth

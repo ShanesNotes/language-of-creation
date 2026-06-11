@@ -4,8 +4,8 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 35 (P5 opened; name-direction criterion graduated — four-scales gains portable_tests)
-derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 35; board runs it host-side with PyYAML)
+generated_by: arbiter, run 36 (P5 slice 2 — dev-lens conditions composed; lowering-raising derived_portability upgraded to eval-graduated form)
+derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED for runs 30-33, 35, 36: meta.json found stale at 9d9de25 by run-36 gate check; board runs it host-side with PyYAML)
 charter_version_note: 0.2.4 (derived layer + W1 closed)
 generated_date: 2026-06-11
 charter_version: 0.2.4
@@ -368,7 +368,7 @@ attestations_tier_d:   # instances, not vocabulary — primitives/attestations.m
 evals:
   biblical-red-sea-microcosm: {file: evals/cases/biblical-red-sea-microcosm.md, kind: biblical, status: exercised-run-15, outcome: transfer-survived}
   nonbiblical-platos-cave-metacognition: {file: evals/cases/nonbiblical-platos-cave-metacognition.md, kind: participatory-narrative, status: exercised-run-15, outcome: transfer-survived}
-  system-build-runtime-lowering-raising: {file: evals/cases/system-build-runtime-lowering-raising.md, kind: participatory-system, status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
+  system-build-runtime-lowering-raising: {file: evals/cases/system-build-runtime-lowering-raising.md, kind: participatory-system, status: exercised-run-15 re-judged-run-36, outcome: v0-pass-defeated; enriched-survival-reaffirmed-run-36 (conditions sharpened, carried in applications/dev-lens.md)}
   biblical-firmament-lights-light-darkness: {file: evals/cases/biblical-firmament-lights-light-darkness.md, kind: biblical, status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {file: evals/cases/participatory-prometheus-lowering-raising.md, kind: participatory-narrative, status: exercised-run-14, outcome: transfer-survived}
   biblical-gen3-knowledge-register: {file: evals/cases/biblical-gen3-knowledge-register.md, kind: biblical, status: exercised-run-16, outcome: register-discipline-held}
@@ -406,7 +406,7 @@ evals:
   system-dns-trust-chain-name-direction: {file: evals/cases/system-dns-trust-chain-name-direction.md, kind: participatory-system, status: exercised-run-35, outcome: transfer-survived, note: name-direction graduating eval}
 
 consumers:
-  dev-lens: {file: applications/dev-lens.md, status: deferred}
+  dev-lens: {file: applications/dev-lens.md, status: conditions-composed (run 36) — spec/telemetry claim eval-graduated in enriched form; microcosm + meta-cognitive dev claims quarantined with graduating evals named; build itself still deferred}
   mcp: {file: applications/mcp.md, status: deferred}
 
 known_inconsistencies:   # arbiter-flagged
