@@ -7,11 +7,11 @@ governance:
   since: 2026-06-09
 cycle: 1
 current_pass: P4-evals
-current_pass_status: in_progress      # P4-evals active; 17 cases exercised; FINDINGS layer composed run 27; W1/P2/P3 closed
-runs_completed: 27                    # run 27: P4 consolidation — evals/FINDINGS.md composed (verdict shapes, gradient, C8, P5 queue); no primitives touched
-last_run: 2026-06-10 run 27 (findings layer composed from 17 exercised cases; P5 worklist staged without opening P5; committed 9c6c4b1)
-review_queue_open: 0                  # queue cleared run 27 close
-commit_gate: CLOSED                   # run 27 committed 9c6c4b1 — clear for run 28
+current_pass_status: in_progress      # P4-evals active; 19 cases exercised; Tier B coverage begun run 28 (spiritual-material pair); W1/P2/P3 closed
+runs_completed: 28                    # run 28: q-q merge ruling (KEPT SEPARATE on ch021 recurrence) + spiritual-material pair (PSA.103, Timaeus) + stable ruling
+last_run: 2026-06-11 run 28 (merge flag discharged; spiritual-material-dimensions ruled stable — twelfth stable; ch021 historical-descent register landed in q-q ledger)
+review_queue_open: 1                  # item 31 (run 28 veto window)
+commit_gate: OPEN                     # run 28 UNCOMMITTED — board commit required before run 29 (command in queue item 31); derived regen owed (primitives/ touched)
 # gate note: run 23 = 9b180d3; run 24 = 5096b77; run 25 = e9a7c8b; run 26 = 7a6c80e; derived = e01b17c
 # gate note: run 21 committed as bb8c3dd; run 22 as 20bda60
 # ops note (run 23): sandbox mount served truncated stale reads of committed files
@@ -43,10 +43,10 @@ primitives:
   linguistic-rules-of-symbolism:     {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 26 (delegation); PRO.30 + Aesop separation; Tier A COMPLETE
   symbol-as-fact-embodying-higher-truth: {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 24 (delegation); GEN.41 coexistence-off-anchor + Antigone
   light-darkness-process-of-knowledge: {tier: A, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 21, board-confirmed
-  spiritual-material-dimensions:     {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  spiritual-material-dimensions:     {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 28 (delegation); PSA.103 garment-parallel + Timaeus (import-quarantine; up/down defeater worked)
   spatial-syntax-horizontal-geography: {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   ladder-pillar-axis-of-space:       {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
-  quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # P3 merge candidate -> spiritual-material-dimensions
+  quality-quantity-trade-off:        {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # merge flag DISCHARGED run 28 (kept separate; ch021 historical-descent register found+landed); own eval pair unblocked
   four-scales-of-humanity:           {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 2, participatory: 1}}  # stable (run 18); Daniel stone case adds biblical depth (run 19)
   wisdom-understanding-knowledge:    {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
   authority-power-exchange:          {tier: B, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}  # ruled Tier-B primitive (run 9); removed from Tier-D attestations
@@ -76,6 +76,8 @@ eval_cases:
   participatory-boethius-knowledge-union: {status: exercised-run-25, outcome: transfer-survived, note: both arms staged; Muses expelled as the one-armed counterfeit; Pi-Theta staircase = off-corpus twin of ch013 tree/Y (resonance, not evidence)}
   biblical-proverbs30-linguistic-rules: {status: exercised-run-26, outcome: transfer-survived, note: rule exhibited in-text; enigma confession staged; adjacent collections refuse each other's facts}
   participatory-aesop-ants-linguistic-rules: {status: exercised-run-26, outcome: transfer-survived-as-separation, note: next_test's forced two-principle discrimination; derived cut from imported on one text; ant recurrence with PRO.30 noted as resonance}
+  biblical-psalm103-spiritual-material: {status: exercised-run-28, outcome: transfer-survived, note: garment-parallel at both poles (vv.2/6); brighten/strengthen at the human middle; sea panel declined in-text}
+  participatory-timaeus-spiritual-material: {status: exercised-run-28, outcome: transfer-survived, note: import-source quarantine held (element overlap = non-evidence); up/down denial worked as pre-stated defeater — kind not position}
   system-build-runtime-lowering-raising: {status: exercised-run-15, outcome: v0-pass-defeated; enriched-reading-survived-conditionally}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}

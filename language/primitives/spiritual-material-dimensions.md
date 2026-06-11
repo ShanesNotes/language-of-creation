@@ -3,7 +3,7 @@ id: spiritual-material-dimensions
 title: Spiritual / Material Dimensions
 layer: grammar
 tier: B
-maturity: emerging
+maturity: stable        # ruled run 28 under standing delegation; rationale in arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/spiritual-material-dimensions.md
   - ../../wiki/concepts/heaven-earth-cosmological-categories.md
@@ -129,9 +129,10 @@ tracker_debt:
 next_test: >-
   The deferral's own target: a Part IV space chapter (unledgered) read to
   check whether vertical layers integrate horizontal and temporal space or
-  get revised. Independent falsifier exercise: a text with vertical imagery
-  but NO inverse double-gradient in its own language — the reading must
-  decline rather than impose the layers.
+  get revised. The decline discipline was exercised IN-TEXT run 28 (the
+  psalm's sea panel; Timaeus's weighing scene — both declined as
+  single-gradient or ungraded regions); still owed: a designed WHOLE-TEXT
+  decline case (vertical imagery, no inverse double-gradient anywhere).
 adversarial_audit:
   - date: 2026-06-09
     run: 6
@@ -149,6 +150,51 @@ adversarial_audit:
       as too-simple, too-low as too-obscure) must be applicable, defeating
       monotone better/worse ladders. Org chart and leaderboard made the
       calibration rejections.
+  - date: 2026-06-11
+    run: 28
+    attack: >-
+      Two staged in-case attacks. (a) Laundering pass — the participatory
+      case was deliberately set in Plato's Timaeus, the very four-element
+      frame ch011's translation_tensions suspect as Pageau's import
+      source; the foil "content overlap confirms the derivation" was
+      staged to see whether the instrument would launder the suspected
+      import into attestation. (b) The source's own defeater — Timaeus
+      denies absolute up/down (Jowett ll.1818-1842); if the primitive
+      requires spatial verticality, the text defeats it.
+    outcome: >-
+      (a) Rejected by a pre-stated quarantine: only structure may
+      transfer; element-content overlap ruled non-evidence by
+      construction (C6). The quarantine pattern is flagged as candidate
+      control vocabulary for the next consolidation. (b) Worked as
+      discrimination, not defeat: the text refuses the spatial COSTUME
+      while carrying the graded polarity of KIND (direction-to-kindred
+      replaces height, ll.1845-1848) — confirming the definition's own
+      wording that vertical layers are how the dimensions are "often
+      symbolized," not what they are. Both cases also exercised the
+      decline discipline in-text (sea panel; weighing scene).
+arbiter_rulings:
+  - date: 2026-06-11
+    run: 28
+    ruling: emerging -> stable
+    authority: standing board delegation (2026-06-10, recorded run 21); veto-windowed
+    rationale: >-
+      The charter bar is met. Biblical: PSA.103 (run 28, beyond ledger
+      orbit — garment-parallel at both poles, vv.2/6; brighten/strengthen
+      meeting at the human middle, v.15; sea panel declined as in-text
+      non-instance). Participatory: Timaeus (run 28 — visibility/
+      tangibility anchored at fire/earth bound by middle terms; the
+      four-element content overlap quarantined as non-evidence; the
+      up/down denial worked as pre-stated defeater and resolved as
+      kind-not-position). Falsifier attacked run 6 (status-ladder pass)
+      and exercised in both cases; council disagreements (derivation vs
+      import; ch025 scope; ch027 horizontal pressure; centrality reach)
+      recorded above and untouched — the derivation-vs-import caution is
+      explicitly NOT settled by the Timaeus case, by that case's own
+      construction. Neither case paraphrases ch011's GEN.1 derivation;
+      both find the double gradient in their text's own language. Scope
+      limit carried: Part IV space chapters remain unledgered
+      (tracker_debt); the ruling does not extend the primitive past its
+      ledgered field.
 ```
 
 ## Controls

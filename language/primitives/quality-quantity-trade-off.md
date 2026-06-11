@@ -28,9 +28,13 @@ ch011's inverse corporeality/brightness relation. The trade-off structure
 is the operational heart: concentration of quality comes *with* loss of
 quantity/reach, and breadth comes *with* loss of concentration — neither
 end is simply better (the dimensions primitive's extremes check applies).
-The evidence base holds **one explicit naming** (ch012, Daniel's metals);
-the corpus offers four *possible* further registers, each hedged by its
-council: wisdom-as-seed concentration (ch013, "may be an analogy rather
+The evidence base holds **one explicit naming** (ch012, Daniel's metals)
+and **one structural recurrence in a new register** (ch021, found run 28:
+empire succession as historical descent — kingdoms "can only increase in
+corporeality at the price of their spiritual coherence," Pageau's own
+trade-off wording operating temporally, not just spatially); the corpus
+offers four further *possible* registers, each hedged by its council:
+wisdom-as-seed concentration (ch013, "may be an analogy rather
 than a direct repetition"), manna as concentrated information (ch016,
 "does not yet repeat the exact quality/quantity phrase"),
 authority/power (ch024, "should not become a general theory of hierarchy
@@ -54,8 +58,16 @@ pageau_category_wording:
     institutional register of quality/quantity")
   - spiritual, animal, vegetable, mineral hierarchy (ch025 - sensitive,
     GEN.4:7 control)
+  - empires that succeed it can only increase in corporeality at the
+    price of their spiritual coherence; later kingdoms stronger, harder,
+    larger, less coherent (ch021 - the historical-descent register;
+    found run 28)
+  - head as source of breath and language, made from the brightest and
+    rarest of metals; lower levels power and support, harder and more
+    common (ch021 - the gradient operating on body parts)
 chapter_sources:
   - council-synthesis-ch012     # anchor: the trade-off named on Daniel's metals
+  - council-synthesis-ch021     # historical-descent register; council: "the quality/quantity trade-off returns historically" (added run 28)
   - council-synthesis-ch013     # possible recurrence: seed/expansion (analogy hedge)
   - council-synthesis-ch016     # possible recurrence: manna concentration (phrase-absence hedge)
   - council-synthesis-ch024     # possible institutional register (hierarchy-risk hedge)
@@ -98,7 +110,12 @@ overreach_risk: >-
 council_disagreements:
   - tracker independence — the tracker itself holds open whether this is a
     separate concept or a facet of spiritual-material-dimensions; carried
-    to P3 rather than resolved here.
+    to P3 rather than resolved here. [RESOLVED run 28 — see arbiter_rulings]
+  - ch021 descent caution — the council: "the 'history as descent' reading
+    is plausible inside Pageau's quality/quantity frame, but Daniel's own
+    movement includes divine interruption and replacement, not only
+    decline" — the historical register must never erase the stone; carried
+    as a standing hedge on the new register.
   - ch025 sensitivity — Codex's resistance audit: GEN.4:7 "matters because
     Cain's problem involves sin and right division, not only the vertical
     rank of animal over vegetable"; the local narrative's "anger, fallen
@@ -110,17 +127,25 @@ council_disagreements:
     checks) keep the anointing/tithing pattern "promising but less locally
     controlled."
 tracker_debt:
-  - tracker last updated 2026-05-27; ends at ch025 — whether the
-    quality/quantity phrase ever recurs verbatim (the tracker's first
-    stabilization question) is unledgered for Parts IV-VI
-  - the iron/clay feet question was never taken up
+  - the ch021 council directive ("watch historical descent as a new
+    register of the same trade-off") landed in THIS ledger run 28; the
+    wiki tracker itself (last updated 2026-05-27, ends at ch025) still
+    lacks ch021 — standing W1 worklist item, sonnet-routed
+  - whether the phrase recurs in Parts IV-VI proper remains unswept
+    (run 28's corpus grep found no "quality...quantity" co-occurrence
+    beyond ch012/ch021/ch044; ch044's "raw quantity" integrated by
+    counting is a DIFFERENT sense — logged as watch item, not register)
 next_test: >-
-  The tracker's own first question: does the phrase recur in unledgered
-  chapters? In-corpus falsifier exercise: the iron/clay feet — mixed
-  material at the bottom — read to see whether the trade-off accommodates,
-  qualifies, or breaks on it. P4 case: a vertical structure where quality
-  and quantity do NOT trade off (mass-produced excellence) — the reading
-  must decline rather than force the pattern.
+  The iron/clay feet question is PARTIALLY advanced (run 28): ch021
+  quotes Daniel's own interpretation ("partly clay and iron, will be a
+  divided kingdom, strong and partly broken") — the mixture is
+  interpreted by the text itself, and Pageau's gloss reads the
+  succession's gradient without separately theorizing the mixture; what
+  remains open is whether mixed-material-at-the-bottom qualifies the
+  trade-off's shape. In-corpus falsifier exercise still owed on exactly
+  that. P4 case owed: a vertical structure where quality and quantity do
+  NOT trade off (mass-produced excellence) — the reading must decline
+  rather than force the pattern.
 adversarial_audit:
   - date: 2026-06-09
     run: 7
@@ -139,6 +164,35 @@ adversarial_audit:
       (each end pays for what it has); the GEN.4:7 block made explicit.
       Diamond/water and hierarchy-explains-Cain made the calibration
       rejections.
+arbiter_rulings:
+  - date: 2026-06-11
+    run: 28
+    dispute: P3 merge flag (run 13) — merge into
+      spiritual-material-dimensions if recurrence stays thin; run 27
+      scheduled the ruling ahead of any quality-quantity eval spend
+    ruling: KEPT SEPARATE — merge condition fails on evidence
+    authority: arbiter (charter §2.5); veto-windowed
+    rationale: >-
+      Ruled on a targeted corpus grep, not on the tracker's horizon. The
+      trade-off recurs at ch021 in Pageau's own voice with genuine
+      each-end-pays semantics ("empires... can only increase in
+      corporeality at the price of their spiritual coherence") — and the
+      recurrence is not a repetition of ch012's layer-description but a
+      NEW register: the trade-off operating temporally across empire
+      succession (the council: "the quality/quantity trade-off has now
+      entered history"). The ch021 synthesis carried a standing directive
+      ("watch historical descent as a new register of the same
+      trade-off") that never landed in any ledger — found and landed this
+      run. Run-13's keep-separate rationale (Pageau's own category naming
+      at ch012 per the C6 wording rule; distinct trade-off semantics —
+      each end pays — vs the dimensions' co-varying gradients; the
+      GEN.4:7 explanatory-humility control and institutional register
+      links that a merge would bury) stands, now positively reinforced:
+      a primitive that recurs in a second register under its own wording
+      is not a facet. The cycle-2 revisit clause is DISCHARGED, not
+      deferred. Consequence: quality-quantity's own P4 eval pair is
+      unblocked as future work; the historical-descent register enters
+      the ledger carrying the council's divine-interruption hedge.
 ```
 
 ## Controls
@@ -180,5 +234,6 @@ not this grammar.
 
 It is a structural property of layered fields, not an operation a reading
 performs: it conditions how lowering/raising and authority/power behave
-across layers. Tier B; flagged to P3 as a possible merge into
-spiritual-material-dimensions if recurrence stays thin.
+across layers. Tier B. The P3 merge flag (possible merge into
+spiritual-material-dimensions) was RESOLVED run 28: kept separate on
+ch021's recurrence-in-a-new-register; see `arbiter_rulings`.

@@ -18,7 +18,57 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
-## 2026-06-10 — Run 27 (P4 consolidation: the findings layer)
+## 2026-06-11 — Run 28 (P4 slice 12: merge ruling + spiritual-material pair)
+
+**Slice declared.** Pass P4-evals, per run 27's next-run line. Scope, in
+order: (1) the quality-quantity merge ruling (P3 flag, run 13) — taken on
+actual evidence: a targeted corpus grep for whether Pageau's
+quality/quantity wording recurs beyond ch012's orbit (the tracker's own
+first stabilization question, answerable cheaply before any eval spend);
+(2) the `spiritual-material-dimensions` pair — one biblical case
+(PSA.103 OSB — light-as-garment, layered cosmos, central provision) and
+one participatory case (Plato, Timaeus 31b–32c — visibility/tangibility
+anchored at fire/earth, bound by middle terms), the participatory case
+carrying an explicit quarantine on the four-element content overlap
+(ch011's derivation-vs-import caution runs THROUGH this text; structure
+may transfer, content overlap is never confirmation). Board attached the
+classics archive for source verification. Intended gate: both cases
+exercised with foils rejected by named controls; neither case paraphrases
+ch011's GEN.1 derivation; merge ruling recorded with rationale either way.
+
+**Closed.** The cheap grep settled the merge question better than fourteen
+runs of waiting: the trade-off recurs at ch021 in Pageau's OWN wording —
+empires "can only increase in corporeality at the price of their spiritual
+coherence" — a register (historical descent) the ch021 council explicitly
+directed the tracker to watch and which never landed anywhere. Ruling:
+KEPT SEPARATE, revisit clause discharged on evidence; the register landed
+in the q-q ledger with the council's divine-interruption hedge; the
+iron/clay question advanced (Daniel's own text interprets the mixture);
+wiki tracker update remains W1 worklist. The pair then both survived.
+PSA.103's find: the psalm stages the inverse relation by PARALLEL WORDING
+— light as garment above (v2), the deep as garment below (v6), same
+covering function at opposite gradient-ends — and the brightness
+vocabulary reappears at the human middle ("brighten his face with oil...
+bread strengthens man's heart," v15), with the sea panel declined as
+in-text non-instance. Timaeus was chosen AS an attack: it is the very
+four-element frame ch011 suspects as import source, so the case
+quarantined content-overlap as non-evidence by construction (laundering
+foil staged and rejected), and the text's own up/down denial (ll.1818-42)
+was pre-stated as defeater — resolved as discrimination: the gradient is
+of KIND, not position; the frame itself carries the structure while
+refusing the spatial costume. Spiritual-material-dimensions ruled STABLE
+(twelfth; both rulings veto-windowed, queue item 31). What resisted: the
+derivation-vs-import disagreement is deliberately NOT settled — the case
+construction makes it unsettleable from that text, which is the honest
+shape. **Next run (29): Tier B coverage continues** — preferred:
+`wisdom-understanding-knowledge` pair (Boethius staircase already
+neighbors it; pick off-corpus texts, not Boethius again), or
+`quality-quantity-trade-off`'s now-unblocked pair (the mass-produced-
+excellence decline case is pre-designed in its next_test). Either boots
+clean from this entry + the primitive's ledger. New candidate control
+vocabulary for next consolidation: the import-source quarantine pattern.
+BOARD GATE FIRST: commit run 28 (queue item 31; derived regen owed —
+primitives/ touched).
 
 **Slice declared.** Board approved both forks ("ok with you doing both
 options — no prio on run order"); arbiter takes consolidation first

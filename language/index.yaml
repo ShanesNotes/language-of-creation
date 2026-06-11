@@ -4,10 +4,10 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 27 (cleanup refresh)
-derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py)
+generated_by: arbiter, run 28 (spiritual-material stable; q-q merge flag discharged)
+derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 28; board runs it host-side)
 charter_version_note: 0.2.4 (derived layer + W1 closed)
-generated_date: 2026-06-10
+generated_date: 2026-06-11
 charter_version: 0.2.4
 regeneration_rule: any run that touches primitives/ must refresh this index
 
@@ -261,7 +261,7 @@ primitives:
     status: worked
     ledger: composed (run 7)
     controls: attacked (run 7)
-    p3_note: possible merge into spiritual-material-dimensions if recurrence stays thin (tracker's own question, carried)
+    p3_note: merge flag DISCHARGED run 28 — kept separate on ch021 recurrence (historical-descent register); see arbiter_rulings in the primitive file
     falsifier_core: >-
       ALL necessary: both gradients in local language with the quality-side
       of the meaning/brightness kind (price/prestige fails); genuine
@@ -292,10 +292,10 @@ primitives:
     file: primitives/spiritual-material-dimensions.md
     layer: grammar
     tier: B
-    maturity: emerging
+    maturity: stable        # ruled run 28 (delegation); evals 1+1 (PSA.103, Timaeus); derivation-vs-import caution stays live by case construction
     status: worked
     ledger: composed (run 6)
-    controls: attacked (run 6)
+    controls: attacked (run 6; laundering + up/down attacks run 28)
     falsifier_core: >-
       ALL necessary: two distinct gradients inversely related in the
       material's own language (one gradient wearing two labels fails); both
@@ -391,6 +391,8 @@ evals:
   participatory-boethius-knowledge-union: {file: evals/cases/participatory-boethius-knowledge-union.md, kind: participatory-narrative, status: exercised-run-25, outcome: transfer-survived}
   biblical-proverbs30-linguistic-rules: {file: evals/cases/biblical-proverbs30-linguistic-rules.md, kind: biblical, status: exercised-run-26, outcome: transfer-survived}
   participatory-aesop-ants-linguistic-rules: {file: evals/cases/participatory-aesop-ants-linguistic-rules.md, kind: participatory-narrative, status: exercised-run-26, outcome: transfer-survived-as-separation}
+  biblical-psalm103-spiritual-material: {file: evals/cases/biblical-psalm103-spiritual-material.md, kind: biblical, status: exercised-run-28, outcome: transfer-survived}
+  participatory-timaeus-spiritual-material: {file: evals/cases/participatory-timaeus-spiritual-material.md, kind: participatory-narrative, status: exercised-run-28, outcome: transfer-survived}
 
 consumers:
   dev-lens: {file: applications/dev-lens.md, status: deferred}
@@ -411,6 +413,11 @@ p3_rulings:
     would bury the GEN.4:7 explanatory-humility control and institutional
     register links. Condition - if resumed W1 sweeps or P4 evals find no
     recurrence beyond ch012's orbit, cycle-2 revisits the merge.
+    [DISCHARGED run 28 - merge condition fails on evidence: ch021 recurrence
+    in a new register ("at the price of their spiritual coherence" -
+    historical descent); keep-separate now positively evidenced; revisit
+    clause closed, not deferred. Ruling in quality-quantity-trade-off.md
+    arbiter_rulings.]
   - controls.md C6 aligned to charter v0.2.0 provenance rule (was a stale
     Phase-1 blanket ban); C8 falsifier template added (asymmetry-of-kind /
     named product / named non-instance) from the five-run finding.

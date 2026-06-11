@@ -7,7 +7,25 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
-*(none — queue cleared 2026-06-10 after run 27 close)*
+31. **[veto window] Run 28 — merge flag discharged; twelfth stable.**
+   (a) Quality-quantity merge ruling: KEPT SEPARATE — run 28's corpus grep
+   found the trade-off recurring at ch021 in Pageau's own voice ("empires...
+   can only increase in corporeality at the price of their spiritual
+   coherence"), a NEW register (historical descent) the ch021 council flagged
+   but no ledger ever landed; the run-13 revisit clause is discharged, not
+   deferred. (b) `spiritual-material-dimensions` ruled **stable** under
+   standing delegation: PSA.103 (garment-parallel at both poles; sea panel
+   declined in-text) + Timaeus (four-element content overlap QUARANTINED as
+   non-evidence — the import-suspect frame cannot confirm the derivation; the
+   up/down denial worked as pre-stated defeater, resolved kind-not-position).
+   Board may veto either ruling. **COMMIT COMMAND (board, host-side):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   python language/derived/regenerate.py
+   git add -A
+   git commit -m "Run 28: q-q merge flag discharged (ch021 register); spiritual-material stable (PSA.103 + Timaeus pair)"
+   ```
+   (derived regen owed — primitives/ touched; never run in-sandbox)
 
 ## Closed
 
