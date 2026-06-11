@@ -18,6 +18,59 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-11 — Run 31 (P4 slice 15: spatial-syntax pair)
+
+**Slice declared.** Pass P4-evals; Tier-B continuation per run 30.
+Scope: the `spatial-syntax-horizontal-geography` pair. Biblical: the
+Queen of Sheba chapter (Kingdoms; beyond the ledger's
+Genesis/Exodus/Isaiah orbit) — the south-pole function in the
+narrative's own language, exhibited BOTH ways in one chapter: the
+ordered exchange (southern wealth brought to the center; wisdom
+received there) and the center's own disordered southward acquisition
+(horses from Egypt against the DEU.17:16 control) — condition 2's
+double valence and condition 5's non-instance candidate in-text.
+Participatory: the Aeneid's geography in the poem's own idiom — the
+penates carried as identity-objects, the Delos oracle's kin-language
+("seek your ancient mother"), Carthage as provision-and-entanglement
+(double valence), Italy as seed/identity destination; Mercury's rebuke
+as the identity-forgetting marker. Hard guards stated in advance:
+story-world scope only (condition 4); function over direction — the
+case claims pole-FUNCTIONS in each text's own acquisition/identity
+language, never a compass code (the corpus's north/south wording is
+NOT exported to Mediterranean geography; what transfers is the
+functional syntax, not the directions). Haiku extracts sources with
+findings required IN the final message (run-30 routing lesson).
+Intended gate: both cases exercised with foils rejected by named
+controls; Babel resistance case stays owed (next_test).
+
+**Closed.** Both survived; spatial-syntax ruled STABLE (fifteenth; Tier
+B now 5 of 7). The run's discipline-test was the recension trap, and it
+held: the OSB/LXX chapter LACKS the Hebrew's "horses from Egypt," and
+the reading stood on OSB wording alone (gold multiplied; fortifying "so
+none of the people should rule over him"; DEU.17:16-17 as the standing
+control) — the Hebrew variant recorded as translation tension, never
+imported to strengthen the case. Finds: 10:10 gives the center-vocation
+tension a narrative datum from a FOREIGN voice (judgment-and-
+righteousness named by Sheba); the Tarshish fleet is the first
+recurring-route non-instance. The Aeneid produced the record's first
+misread-and-corrected non-instance — the Trojans misapply the
+identity-syntax at Crete and the penates themselves redirect ("Search
+Italy; for Jove denies thee Crete") — flagged for the verdict-shape
+watch at the next consolidation, along with the mobile-center strain
+(condition 3 met by a bearer-with-rites, the center constituted by
+arrival — Numa precedent applied for survived-with-strain). Story-world
+scope held under deliberate modern-map pressure on both texts. Haiku
+extraction agents keep summarizing instead of reporting (second
+occurrence) — line numbers were returned and quotes pulled in-session;
+acceptable cost, but the Explore-agent prompt pattern needs a fix
+before heavier use. **Next run (32): Tier B endgame** — two emerging
+B-primitives left: `quality-quantity-trade-off` (pair pre-designed in
+its next_test: iron/clay in-corpus exercise + mass-produced-excellence
+decline case) and `authority-power-exchange`. After those, Tier B is
+complete and the P5/P6 consolidation question (FINDINGS §5's taxonomy
+check; the twice-used quarantine pattern as named control) ripens.
+BOARD GATE FIRST: commit run 31 (queue item 34; derived regen owed).
+
 ## 2026-06-11 — Run 30 (P4 slice 14: ladder-pillar axis pair)
 
 **Slice declared.** Pass P4-evals; run 29's Tier-B continuation. Scope:

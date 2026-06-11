@@ -4,8 +4,8 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 30 (ladder-pillar-axis stable — fourteenth)
-derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 30; board runs it host-side with PyYAML)
+generated_by: arbiter, run 31 (spatial-syntax stable — fifteenth)
+derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED: primitives/ touched run 31; board runs it host-side with PyYAML)
 charter_version_note: 0.2.4 (derived layer + W1 closed)
 generated_date: 2026-06-11
 charter_version: 0.2.4
@@ -275,10 +275,10 @@ primitives:
     file: primitives/spatial-syntax-horizontal-geography.md
     layer: grammar
     tier: B
-    maturity: emerging
+    maturity: stable        # ruled run 31 (delegation); evals 1+1 (Sheba, Aeneid strain-recorded); story-world scope held under modern-map pressure
     status: worked
     ledger: composed (run 7)
-    controls: attacked (run 7)
+    controls: attacked (run 7; compass-export + modern-map + recension-trap attacks run 31)
     falsifier_core: >-
       ALL necessary: pole-function evidenced in the narrative's own
       acquisition/identity language (direction alone fails); double valence
@@ -397,6 +397,8 @@ evals:
   system-euclid-elements-wisdom-triad: {file: evals/cases/system-euclid-elements-wisdom-triad.md, kind: participatory-system, status: exercised-run-29, outcome: transfer-survived}
   biblical-ornan-threshing-floor-axis: {file: evals/cases/biblical-ornan-threshing-floor-axis.md, kind: biblical, status: exercised-run-30, outcome: transfer-survived}
   participatory-nekyia-odyssey-axis: {file: evals/cases/participatory-nekyia-odyssey-axis.md, kind: participatory-narrative, status: exercised-run-30, outcome: transfer-survived}
+  biblical-sheba-spatial-syntax: {file: evals/cases/biblical-sheba-spatial-syntax.md, kind: biblical, status: exercised-run-31, outcome: transfer-survived}
+  participatory-aeneid-spatial-syntax: {file: evals/cases/participatory-aeneid-spatial-syntax.md, kind: participatory-narrative, status: exercised-run-31, outcome: transfer-survived-strain-recorded}
 
 consumers:
   dev-lens: {file: applications/dev-lens.md, status: deferred}

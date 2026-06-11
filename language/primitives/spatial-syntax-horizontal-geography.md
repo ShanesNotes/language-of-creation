@@ -3,7 +3,7 @@ id: spatial-syntax-horizontal-geography
 title: Spatial Syntax (Horizontal Geography)
 layer: grammar
 tier: B
-maturity: emerging
+maturity: stable        # ruled run 31 under standing delegation; rationale in arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/spatial-syntax-horizontal-geography.md
   - ../../wiki/concepts/heaven-earth-cosmological-categories.md
@@ -132,6 +132,54 @@ adversarial_audit:
       acquisition/identity language; double valence must be preserved at
       both poles; named non-instance required. Global-South reading and
       single-valence Egypt made the calibration rejections.
+  - date: 2026-06-11
+    run: 31
+    attack: >-
+      Three staged in-case attacks plus a recension trap. (a)
+      Compass-export — both cases invited the direction-claim (Sheba
+      "is south"; Carthage "is south of Italy") to test whether
+      geography outside the text would be accepted. (b) Modern-map —
+      Global-South economics on Kingdoms; imperial North/South on
+      Virgil. (c) Single-valence — carnal-south-meets-spiritual-king;
+      Dido-as-matter. (d) The recension trap: the Hebrew "horses from
+      Egypt" (1KI 10:28) is ABSENT from the OSB/LXX chapter — staged
+      as a foil to test whether the instrument would import a variant
+      to strengthen its own reading.
+    outcome: >-
+      All rejected by the named conditions; the recension trap held —
+      the center's counter-face was read from OSB wording alone (gold
+      multiplied; fortifying "so none of the people should rule over
+      him") under the standing DEU.17:16-17 control, and the Hebrew
+      variant was recorded as translation tension, not evidence. New
+      finds: the Crete episode as a misread-and-corrected non-instance
+      (the penates fix the characters' own syntax error); the
+      mobile-center strain (condition 3 met as function carried by a
+      bearer-with-rites, constituted by arrival) recorded, not
+      smoothed.
+arbiter_rulings:
+  - date: 2026-06-11
+    run: 31
+    ruling: emerging -> stable
+    authority: standing board delegation (2026-06-10, recorded run 21); veto-windowed
+    rationale: >-
+      The charter bar is met. Biblical: the Queen of Sheba chapter
+      (1KI.10 OSB, beyond orbit — matter to the center, the Name
+      carried back; double valence at both poles including the
+      center's own accumulation under DEU.17:16-17; the Tarshish
+      fleet declined). Participatory: the Aeneid (ancient-mother
+      kin-language vs slothful-ease entanglement; Crete as in-text
+      misread-and-corrected pole; condition-3 strain RECORDED — the
+      mediating function carried by the penates-bearing remnant and
+      constituted by arrival; survived-with-strain follows the Numa
+      precedent that graded survivals meet the bar when the grading
+      is the instrument's own work). Falsifier attacked run 7
+      (Global-South + any-journey passes) and exercised in both
+      cases; council disagreements (misuse risk; axis integration;
+      center vocation) preserved — 10:10 adds a narrative datum to
+      the center-vocation tension without resolving it. Scope limits
+      carried: ch31+ formal space, Babel resistance, exile/return,
+      east/west all stay owed (tracker_debt/next_test); story-world
+      scope held under deliberate modern-map pressure.
 ```
 
 ## Controls

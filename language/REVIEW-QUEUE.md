@@ -7,6 +7,24 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+34. **[veto window] Run 31 — spatial-syntax stable (fifteenth); Tier B 5/7.**
+   Queen of Sheba (1KI.10 OSB — matter to the center, the Name carried back;
+   the center's own accumulation under DEU.17:16-17; Tarshish fleet declined;
+   RECENSION TRAP HELD: the Hebrew "horses from Egypt" is absent from
+   OSB/LXX and was NOT imported) + the Aeneid (ancient-mother kin-language
+   vs slothful-ease; Crete as misread-and-corrected in-text non-instance —
+   the penates fix the characters' own syntax error; mobile-center strain
+   recorded under the Numa precedent). Story-world scope held under
+   deliberate modern-map pressure. Board may veto the ruling.
+   **COMMIT COMMAND (board, host-side):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   python language/derived/regenerate.py
+   git add -A
+   git commit -m "Run 31: spatial-syntax stable (Sheba + Aeneid)"
+   ```
+   (derived regen owed — primitives/ touched run 31)
+
 33. **[veto window] Run 30 — ladder-pillar-axis stable (fourteenth).**
    Ornan's threshing floor (1CH.21:15-22:1 — junction, two-way exchange,
    "the angel of the Lord standing between earth and heaven"; census guilt
@@ -26,6 +44,7 @@ Close items by recording the decision inline; runs fold decisions in.
    git commit -m "Run 30: ladder-pillar-axis stable (Ornan floor + Odyssey nekyia)"
    ```
    (derived regen owed — primitives/ touched run 30)
+   → CLOSED 2026-06-11: board committed as `3f51e9c`.
 
 32. **[veto window] Run 29 — w-u-k stable (thirteenth); incident closed.**
    (a) `wisdom-understanding-knowledge` ruled **stable** under standing
