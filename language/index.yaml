@@ -4,8 +4,8 @@
 # An agent consuming this lens loads THIS file first, then only what the job
 # needs. Regenerate whenever primitives change (provenance rule b).
 generated_from: language/primitives/*.md frontmatter + STATE.yaml
-generated_by: arbiter, run 40 (P6 slice 2 — consumption surface: USING.md + schemas/eval-case.schema.yaml; load_order updated)
-derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED for runs 30-33, 35, 36: meta.json found stale at 9d9de25 by run-36 gate check; board runs it host-side with PyYAML)
+generated_by: arbiter, run 43 (cycle 2 opens — Tier C eval-type ruling; first Tier C case; mediator falsifier register clarification)
+derived_layer: language/derived/ (primitives.jsonl, graph.json, scripture-index.json; regenerate.py — REGEN OWED run 43: primitives/ touched (reconstruction ledger + mediator falsifier); board runs it host-side, must print "OK: 19 primitives")
 charter_version_note: 0.2.4 (derived layer + W1 closed)
 generated_date: 2026-06-11
 charter_version: 0.2.4
@@ -109,7 +109,9 @@ primitives:
     falsifier_core: >-
       ALL necessary: poles are the heaven/earth polarity, not any two
       parties; both arms active (receives/bears downward AND raises upward);
-      product is knowledge of God / higher principle embodied; mediator
+      product is knowledge of God / higher principle embodied (the second
+      arm IS the participatory-register anchor — full strength there, run
+      43); mediator
       distinct from both poles; disorder readable by corpus markers (murder,
       calf, deception), never smoothed. Rejects: middle manager; API gateway;
       EXO.32 as successful mediation.
@@ -343,10 +345,10 @@ primitives:
     file: primitives/language-of-creation-reconstruction.md
     layer: grammar
     tier: C
-    maturity: emerging
+    maturity: emerging      # biblical arm 1/1 (run 43, PRO.4 false-friend case); participatory arm owed before the bar
     status: worked
     ledger: composed (run 8)
-    controls: attacked (run 8)
+    controls: attacked (run 8; exercised as transfer discrimination run 43 under the eval-type ruling)
     falsifier_core: >-
       A reconstruction is illegitimate unless: derivation trail from the
       cosmological categories shown; four anchors present (Pageau wording,
@@ -404,10 +406,11 @@ evals:
   biblical-saul-kingship-authority-power: {file: evals/cases/biblical-saul-kingship-authority-power.md, kind: biblical, status: exercised-run-33, outcome: transfer-survived}
   participatory-iliad2-sceptre-authority-power: {file: evals/cases/participatory-iliad2-sceptre-authority-power.md, kind: participatory-narrative, status: exercised-run-33, outcome: transfer-survived}
   system-dns-trust-chain-name-direction: {file: evals/cases/system-dns-trust-chain-name-direction.md, kind: participatory-system, status: exercised-run-35, outcome: transfer-survived, note: name-direction graduating eval}
+  biblical-proverbs4-false-friend-reconstruction: {file: evals/cases/biblical-proverbs4-false-friend-reconstruction.md, kind: biblical, status: exercised-run-43, outcome: transfer-survived, note: first Tier C case under the run-43 method-primitive eval-type ruling}
 
 consumers:
   dev-lens: {file: applications/dev-lens.md, status: conditions-composed (run 36) — spec/telemetry claim eval-graduated in enriched form; microcosm + meta-cognitive dev claims quarantined with graduating evals named; build itself still deferred}
-  mcp: {file: applications/mcp.md, status: spec-drafted (run 41) — proposal-only per charter §1; no verdict endpoint by architecture; build deferred, order in file}
+  mcp: {file: applications/mcp.md, status: spec-drafted (run 41) — proposal-only per charter §1; no verdict endpoint by architecture; DEEPEN-FIRST ruled run 43 (board-delegated) — build deferred until §7.2 met, rationale in file}
 
 known_inconsistencies:   # arbiter-flagged
   - "[RESOLVED run 9] id-collision - authority-power-exchange ruled a Tier-B

@@ -7,7 +7,10 @@
 # instrument perceives structure or only re-describes, and it must be able to
 # fail. A case that cannot fail is not a case.
 
-schema_version: 0.2   # 0.2 (Run 42): body sections corrected against the
+schema_version: 0.3   # 0.3 (Run 43): method-primitive (Tier C) case-type
+                      # note added per the run-43 eval-type ruling
+                      # (evals/README.md) — no structural change
+                      # 0.2 (Run 42): body sections corrected against the
                       # actual record — TWO conventions exist (prospective
                       # vs exercised-composed); 0.1 misdescribed 35 of 38
                       # files by requiring "Pass criteria" universally
@@ -84,6 +87,14 @@ disciplines:
       conditions (the run-34 watch item); they are NEVER grounds to relax an
       arm, and a reading carried entirely on reduced-strength conditions is
       presumed a near-miss until ruled otherwise.
+
+method_primitive_cases: >-
+  Tier C (method) primitives are audited per the run-43 eval-type ruling
+  (evals/README.md): the case stages claims/readings the method must
+  discriminate; instance_type records the register of the material AUDITED
+  (biblical | participatory-narrative | participatory-system | visual
+  artifact under diagram-as-visual-grammar). Foil minimums apply unchanged;
+  the falsifier's own calibration rejects may not be re-staged as foils.
 
 pass_rule: >-
   A case passes when the instrument accepts the candidate reading for the

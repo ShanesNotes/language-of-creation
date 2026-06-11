@@ -18,6 +18,59 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-11 — Run 43 (CYCLE 2 OPENS: Tier C eval-type ruling + first case; consolidation; deepen-vs-build)
+
+**Slice declared.** Board direction received 2026-06-11 (closes queue item
+45(b)): adopt the arbiter's recommended order — (1) Tier C eval-type
+ruling, (2) first Tier C case, (3) mediator-wording consolidation, (4) the
+deepen-vs-build call delegated to the arbiter. Run 42 committed `affbc9f`
+(gate clear). Pass: **P4-evals, cycle 2** (the §7.2 gap is eval work; the
+charter cycle repeats deeper). Scope: (a) arbiter ruling on what a
+biblical/participatory transfer eval MEANS for a method primitive
+(v1-readiness §7.2 type problem) — recorded in evals/README.md with
+rationale, schema noted; (b) first case under the ruling:
+`language-of-creation-reconstruction` exercised in biblical register on a
+fresh field (the ledger's own next_test — a false-friend term through the
+four-anchor discipline), foils staged per schema minimums; (c) the run-41
+doc gap consolidated (mediator falsifier participatory-register product
+wording) — touches primitives/, regen owed; (d) deepen-vs-build ruled with
+rationale recorded. Intended gate: the case must be able to fail and must
+not replay the falsifier's own calibration rejects; the ruling must leave
+the charter §3 stable bar intact, reinterpreting register only.
+
+**Closed.** All four board-directed items landed. (1) The eval-type
+ruling (evals/README.md; schema v0.3 note): a Tier C transfer eval
+exercises the method ON claims/readings it must *discriminate* —
+biblical/participatory map to the audited material's register; the
+falsifier's own calibration rejects are barred as foils; the run-41 gate
+is the register template but counts toward nothing. (2) First Tier C
+case exercised under it: `biblical-proverbs4-false-friend-reconstruction`
+— 'light' (the ledger's own next_test) through the full four-anchor
+discipline at PRO.4:18-19, a field fresh to the light/darkness orbit
+(tracker ends at ch028, Proverbs unapplied; PRO.3 book-adjacency
+disclosed). Transfer-survived, shape 1, no reduced conditions: the
+legitimate exercise was genuinely failable (the circularity guard named
+the texts that would have forced a decline), and all four new violations
+— coined-term jargon, depth-feel validation, the radiant-energy
+false-friend smuggle, the C9-mirror word-overlap — were caught by the
+named condition. Reconstruction's biblical arm: 1/1. What resisted:
+nothing structural; the honest strain is that a method-register case is
+graded by the lead model exercising the method, so the participatory-arm
+case should consider a clean-context grader (run-41 pattern) to keep the
+discrimination evidence independent. (3) Mediator falsifier condition
+(3) register-clarified (wording only; ruling recorded in the ledger;
+index falsifier_core updated) — primitives/ touched, REGEN REQUIRED.
+(4) Deepen-vs-build RULED: deepen-first, build deferred until §7.2 is
+met; rationale recorded in applications/mcp.md (the run-41 gate proves
+the doc surface suffices; the evals' marginal value is v1 itself; the
+diagram case the eval path needs doubles as the build path's discipline
+test). **Next run (44): diagram-as-visual-grammar first case, VISUAL
+register per the ruling** — staging material: the part-ii priority-six
+transcripts (its own next_test); design the case so the falsifier must
+catch a NEW staged violation (no ch023 p.74 replay). Then run 45:
+reconstruction's participatory arm (consider a clean-context grader).
+BOARD GATE: commit run 43 with regen (queue item 46).
+
 ## 2026-06-11 — Run 42 (P6 slice 4: closure review + v1 readiness)
 
 **Slice declared.** Per run 41's next-run line. Scope: (1) two

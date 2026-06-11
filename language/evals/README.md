@@ -36,6 +36,44 @@ The set spans three instance types, and the spread is the point:
 A primitive earns `stable` only after it passes a transfer case (non-biblical or
 system) without falling into (a) or (b).
 
+## Method-primitive (Tier C) eval-type — ARBITER RULING, run 43
+
+The two Tier C primitives are *methods*: they do not read texts, they audit
+readings and claims. "Read an unseen text against the reconstruction method"
+is therefore a category error, and the §7.2 bar needed a type ruling before
+Tier C cases could be designed (v1-readiness-run42.md). Ruled:
+
+1. **What a Tier C case is.** The method is exercised ON candidate material
+   in its operating register: a set of claims/readings it must
+   *discriminate* — at least one legitimate exercise that should PASS its
+   falsifier, plus the schema's foil minimums staged as violations the
+   falsifier must CATCH. The discrimination is the transfer.
+2. **What biblical/participatory mean here.** The arms map to the register
+   of the material *audited*, not of the method: **biblical** = the audited
+   claims concern a biblical passage; **participatory** = they concern a
+   participatory text or artifact (for `diagram-as-visual-grammar`, a
+   visual artifact). The charter §3 stable bar is otherwise unchanged.
+3. **Anti-paraphrase, method form.** The audited material must lie beyond
+   the method's derivation orbit (fresh passage, fresh claims), and the
+   falsifier's own calibration rejects ("vessel-logic," the ch023 p.74
+   phantom) may NOT be re-staged as foils — catching a memorized reject
+   demonstrates recall, not discrimination. New violations only.
+4. **The case must be able to fail.** The legitimate exercise pre-states
+   what would have counted against it (the method's own circularity guard,
+   turned on the case); a case whose PASS candidate could not have failed
+   an arm is not a case.
+5. **Precedent boundary.** The run-41 fresh-agent gate is the worked
+   *template of register* (a method exercised ON a reading, falsifier
+   held) but is NOT a transfer eval: it audited the instrument's own gate
+   procedure — packaging register, in-house material. It counts toward
+   nothing in the §7.2 tally.
+
+*Rationale:* this operationalizes the v1-readiness candidate without
+weakening the bar — the same two-register discipline, the same foil
+minimums, the same able-to-fail requirement, applied at the type the Tier C
+primitives actually have. Recorded here because this file owns the case
+taxonomy; schema note at `schemas/eval-case.schema.yaml` v0.3.
+
 ## Case format
 
 Each `cases/*.md` carries:

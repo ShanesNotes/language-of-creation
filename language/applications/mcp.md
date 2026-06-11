@@ -66,5 +66,17 @@ only to shorten the noticing, never the judging.
    rubric as run 41).
 3. `run_case` last — it touches the exercised record and must stay replay-only.
 
-Sequencing vs dev-lens remains the board's open call (`PHASE-2-PLAN.md` 5);
-nothing above depends on it.
+**Sequencing — ARBITER RULING, run 43 (board delegated the deepen-vs-build
+call 2026-06-11; veto-windowed).** DEEPEN FIRST: the build stays deferred
+until charter §7.2 is fully met (Tier C 2/2). Rationale: (a) v1 is a
+conjunction and Tier C evals are its only arbiter-workable open arm — two
+eval slices close it; (b) the run-41 gate proved the doc surface already
+suffices without tooling, so the tools' marginal value is noticing-speed
+while the evals' marginal value is v1 itself; (c) this spec already gates
+`propose_readings` on a gate replay — one replay after §7.2 closes is
+cheaper than interleaving; (d) the diagram-as-visual-grammar case the eval
+path requires doubles as the discipline test any visual tooling inherits,
+so deepening de-risks building. When the build opens: step 1 above
+(read-only tools over `derived/`) precedes dev-lens procedure work —
+dev-lens's remaining claims are quarantined pending graduating evals, so
+its path forward is also evals.

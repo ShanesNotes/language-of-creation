@@ -188,6 +188,17 @@ arbiter_rulings:
       exhaustive; (d) the graded character of the Numa survival is part of
       the evidence — the falsifier discriminates channels, it does not
       certify whole figures; (e) stable -> promoted remains board-only.
+  - date: 2026-06-11
+    run: 43
+    ruling: falsifier condition (3) register clarification (wording only)
+    rationale: >-
+      The run-41 fresh-agent gate found the product wording "knowledge of
+      God / a higher principle embodied" invited a conservative reduced
+      marking on participatory material even where the second arm was met
+      at full strength. Clarified in the falsifier text: the second arm is
+      the participatory-register anchor. No condition added, removed, or
+      relaxed; the run-41 agent's conservative instinct under ambiguity is
+      affirmed as correct at the time.
 adversarial_audit:
   - date: 2026-06-09
     run: 5
@@ -222,7 +233,12 @@ adversarial_audit:
   "he receives from above and bears downward... mediator rather than mere
   sovereign"); (3) the product is **knowledge of God / a higher principle
   embodied** — transmission with no knowing product (routing, relaying)
-  fails; (4) the mediator remains **distinct from both poles** — a reading
+  fails — *register clarification (run 43, consolidating the run-41 gate
+  finding): the "a higher principle embodied" arm IS the
+  participatory-register anchor; a participatory reading whose product is
+  a genuinely embodied higher principle meets this condition at FULL
+  strength, not reduced — the reduced marker remains for products met at
+  lower resolution within their own register*; (4) the mediator remains **distinct from both poles** — a reading
   that flattens the figure into the upper pole (sovereign head) or lower
   pole (mere member) fails; (5) **disorder is readable** — the reading
   states what failed mediation looks like in this material (the corpus

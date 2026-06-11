@@ -131,11 +131,26 @@ tracker_debt:
     remain open and are partially answered by this instrument's own
     existence — W1 should note that in the tracker
 next_test: >-
-  The tracker's closing question is now live: which false-friend term
-  first — time, space, matter, light, water? A P4-grade exercise: run one
-  term through the full four-anchor discipline against a fresh passage
-  and record whether the falsifier's discrimination conditions hold
-  outside the corpus the method was derived from.
+  [PARTIALLY DISCHARGED run 43 — 'light' exercised at PRO.4:18-19
+  (biblical-proverbs4-false-friend-reconstruction): all five falsifier
+  conditions held, four staged violations caught; time, space, matter,
+  water remain available fields.] Remaining before the charter bar: ONE
+  participatory-register case under the run-43 eval-type ruling — the
+  method audits a reconstruction-type claim about a participatory text
+  (e.g., a recovered term-of-art in an off-corpus tradition), with the
+  same foil minimums and no calibration-reject reuse.
+arbiter_rulings:
+  - run: 43
+    ruling: >-
+      Eval-type for method primitives RULED (full text and rationale in
+      evals/README.md; v1-readiness §7.2 type problem closed): a Tier C
+      transfer eval exercises the method ON claims/readings it must
+      discriminate; biblical/participatory map to the register of the
+      audited material; calibration rejects barred as foils; the run-41
+      gate is the register template but counts toward nothing. First case
+      exercised same run (transfer-survived, no reduced conditions).
+      Biblical arm 1/1; maturity stays emerging until the participatory
+      arm fills.
 adversarial_audit:
   - date: 2026-06-09
     run: 8

@@ -5,13 +5,13 @@ governance:
   board: shane                        # veto over everything; promoted; §1/§2-upper amendments
   arbiter: claude                     # rulings, optimize-and-implement, emerging->stable at bar
   since: 2026-06-09
-cycle: 1                              # COMPLETE at run 42 (P1->W1->P2->P3->P4->P5->P6 traversed once); cycle 2 opens on BOARD DIRECTION (charter pass_cycle: fold in review feedback)
-current_pass: P6-packaging
-current_pass_status: CLOSED           # ruled closed run 42; v1 readiness: audits/v1-readiness-run42.md — §7.1/7.4/7.5 MET, §7.2 PARTIAL (Tier C 0/2, eval-type ruling needed first), §7.3 OPEN (board-only promotion)
-runs_completed: 42                    # run 42: P6 closure review — aperture verified open; 38/38 case frontmatter complete; eval-case schema corrected to v0.2 (two body conventions; 0.1 misdescribed 35 of 38); v1 tally + standing-debts inventory composed
-last_run: 2026-06-11 run 42 (P6 slice 4 — P6 ruled CLOSED; CYCLE 1 COMPLETE; loop pauses for board direction on cycle 2)
-review_queue_open: 1                  # item 45 (run 42 veto window); item 44 closed (e55c0ca)
-commit_gate: OPEN                     # run 42 UNCOMMITTED — board commit required (command in queue item 45); NO regen needed (primitives/ untouched); NEXT RUN AWAITS BOARD DIRECTION (cycle-2 opening choice)
+cycle: 2                              # OPENED run 43 on board direction (2026-06-11): arbiter's recommended order adopted — Tier C eval-type ruling + first case; mediator consolidation; deepen-vs-build delegated to arbiter
+current_pass: P4-evals                # cycle 2 — the §7.2 gap is eval work
+current_pass_status: OPEN             # Tier C 1/2 arms started: reconstruction biblical arm filled run 43; reconstruction participatory arm + both diagram-as-visual-grammar arms remain
+runs_completed: 43                    # run 43: eval-type ruling for method primitives (evals/README.md); first Tier C case (PRO.4:18-19 false-friend 'light', transfer-survived); mediator falsifier register clarification; deepen-vs-build RULED deepen-first (applications/mcp.md)
+last_run: 2026-06-11 run 43 (cycle 2 opens — Tier C eval-type ruling + first case; consolidation; deepen-first ruling)
+review_queue_open: 1                  # item 46 (run 43 veto window); item 45 closed (run 42 committed affbc9f; board chose opening (b))
+commit_gate: OPEN                     # run 43 UNCOMMITTED — board commit required (command in queue item 46); regen REQUIRED (primitives/ touched: reconstruction ledger + mediator falsifier); next run (44): diagram-as-visual-grammar first case (visual register per the run-43 ruling)
 # ops note (run 29): the run-28 host-side derived regen ran WITHOUT PyYAML and
 # silently degraded (graph edges empty; tier/maturity null; ledger_parse_ok
 # false) — degraded derived committed at 9d9de25. Repair command issued to
@@ -56,7 +56,7 @@ primitives:
   four-scales-of-humanity:           {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 2, participatory: 1}}  # stable (run 18); Daniel stone case adds biblical depth (run 19)
   wisdom-understanding-knowledge:    {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 29 (delegation); Bezalel home-territory blueprint defeat + Euclid system case (participatory slot filled by system type per C4)
   authority-power-exchange:          {tier: B, maturity: STABLE, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 1}}  # ruled stable run 33 (delegation) — TIER B COMPLETE; 1SA kingship + Iliad scepter; ruled Tier-B primitive run 9
-  language-of-creation-reconstruction: {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
+  language-of-creation-reconstruction: {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 1, participatory: 0}}  # biblical arm filled run 43 (PRO.4 false-friend case under the run-43 eval-type ruling); participatory arm owed before the bar
   diagram-as-visual-grammar:         {tier: C, maturity: emerging, ledger: composed, controls: attacked, evals: {biblical: 0, participatory: 0}}
 
 eval_cases:
@@ -95,6 +95,7 @@ eval_cases:
   biblical-saul-kingship-authority-power: {status: exercised-run-33, outcome: transfer-survived, note: rising arm shown by negation (10:27 refused gifts); full failure taxonomy native (corruption/refusal/inversion); tithe-vs-taking distinction made by the text; 8:7 tension held}
   participatory-iliad2-sceptre-authority-power: {status: exercised-run-33, outcome: transfer-survived, note: borrowed-token datum (conferral-chain carries, not holder); force fails where token works; Thersites classified, grief left standing; condition-3 thinness recorded}
   system-dns-trust-chain-name-direction: {status: exercised-run-35, outcome: transfer-survived, note: name-direction GRADUATING eval (charter §5); communal-scope clause sharpened; root-ground limit recorded and travels with the criterion; RFC provenance debt flagged}
+  biblical-proverbs4-false-friend-reconstruction: {status: exercised-run-43, outcome: transfer-survived, note: FIRST TIER C CASE under the run-43 eval-type ruling; 'light' through the four-anchor discipline at PRO.4:18-19; four staged violations caught by named conditions; no reduced-strength conditions}
   system-build-runtime-lowering-raising: {status: exercised-run-15 re-judged-run-36, outcome: v0-pass-defeated; enriched-survival-reaffirmed-run-36, note: "conditions sharpened and carried in applications/dev-lens.md; mediator condition strength-marked (1b); teachability probe added to arm 4; compiler-jargon overlap quarantined (C9 mirror)"}
   biblical-firmament-lights-light-darkness: {status: exercised-run-14, outcome: correctly-declined}
   participatory-prometheus-lowering-raising: {status: exercised-run-14, outcome: transfer-survived}

@@ -7,6 +7,32 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+46. **[veto window] Run 43 — CYCLE 2 OPENED; Tier C eval-type RULED + first
+   case survived; mediator wording consolidated; deepen-first RULED.**
+   (a) Eval-type ruling for method primitives (evals/README.md; schema
+   v0.3 note): a Tier C transfer eval exercises the method ON
+   claims/readings it must discriminate; biblical/participatory = register
+   of the audited material; calibration rejects barred as foils; run-41
+   gate = register template, counts toward nothing. (b) First Tier C case
+   `biblical-proverbs4-false-friend-reconstruction` exercised:
+   'light' (the ledger's own next_test) through the four-anchor discipline
+   at PRO.4:18-19 — transfer-survived, no reduced conditions; four new
+   violations caught by named conditions; reconstruction biblical arm 1/1.
+   (c) Mediator falsifier condition (3) register clarification (wording
+   only; run-41 gate finding) — primitives/ touched, REGEN REQUIRED.
+   (d) Deepen-vs-build (board-delegated): RULED DEEPEN-FIRST — build
+   deferred until §7.2 met; rationale in applications/mcp.md. Next run
+   (44): diagram-as-visual-grammar first case, visual register (part-ii
+   priority-six transcripts as staging material). Board may veto any part.
+   **COMMIT COMMAND (board, host-side — regen REQUIRED, must print
+   "OK: 19 primitives"):**
+   ```
+   cd C:\Users\Shane\language-of-creation
+   python language/derived/regenerate.py
+   git add -A
+   git commit -m "Run 43: cycle 2 opens - Tier C eval-type ruling + first case (PRO.4 false-friend); mediator register clarification; deepen-first ruling"
+   ```
+
 45. **[veto window + BOARD DECISION] Run 42 — P6 RULED CLOSED; CYCLE 1
    COMPLETE; v1 two arms short.** Closure checks: §7.5 aperture verified
    open in the canonical layer; case frontmatter 38/38; eval-case schema
@@ -29,6 +55,10 @@ Close items by recording the decision inline; runs fold decisions in.
    git add -A
    git commit -m "Run 42: P6 ruled closed - cycle 1 complete; v1 readiness tally; eval-case schema v0.2"
    ```
+   → CLOSED 2026-06-11: (a) board committed run 42 as `affbc9f`; (b) board
+   chose the cycle-2 opening per the arbiter's recommended order (run 43
+   executes it); (c) promotion + stale veto windows (items 12, 15) remain
+   open board options, unexercised.
 
 44. **[veto window] Run 41 — FRESH-AGENT GATE MET (charter P6 gate); MCP
    spec drafted.** (a) A clean-context sonnet subagent, given ONLY
