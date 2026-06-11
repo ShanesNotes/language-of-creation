@@ -18,6 +18,35 @@ Risk note: this recreates Run-3's uncommitted-exposure window; mitigations
 are small slices, no broad fan-outs, and full file-closure at every run
 boundary.
 
+## 2026-06-10 — Run 26 (P4 slice 11: linguistic-rules pair — TIER A COMPLETE)
+
+**Declared + closed** (run 25's primary next-run option taken; board's
+"proceed" without a consolidation call read as the declared default).
+The twice-deferred pair landed whole, and both cases turned out to be
+texts that EXHIBIT the rule rather than merely permit it. PRO.30's
+numerical sayings are the rule in genre form: "three... and a fourth"
+as native collection-threshold, derivation on the surface of the
+wording ("not strong, YET they prepare"), the enigma discipline staged
+as the speaker's own confession before application, and — the find —
+adjacent collections that refuse each other's facts, which is
+condition 3's discrimination performed by the passage itself. Aesop's
+Ants and Grasshopper ran the next_test exactly as designed: one text,
+two candidate principles (derived provision-in-season vs imported
+class-polemic), the falsifier separating them on four of five
+conditions — the first case whose product is a SEPARATION, a new
+verdict shape (the seventh). Unplanned cross-corpus find: both cases
+share the ant ("prepare provisions in the summer" / "drying grain
+collected in the summertime") — resonance recorded, not evidence.
+**linguistic-rules-of-symbolism ruled stable (eleventh). ALL TEN
+TIER-A PRIMITIVES ARE NOW STABLE — Tier A is complete.** Coverage
+27/34; remaining emerging: seven Tier B/C. **Next run:** the fork is
+the board's (queue 29): (a) Tier B coverage (spiritual-material pair
++ the quality-quantity merge question it carries), or (b) open the P5
+composed notes — verdict shapes (seven now), participation gradient,
+the C8 pattern — consolidation may be the higher-value move with
+Tier A closed. BOARD GATE FIRST: commit run 26 (queue item 29);
+derived regenerate (item 26) now covers runs 15-26.
+
 ## 2026-06-10 — Run 25 (P4 slice 10: Babel resistance test; knowledge-union participatory)
 
 **Slice declared.** Per run 24's next-run line: (a) the **Babel

@@ -7,6 +7,40 @@ Close items by recording the decision inline; runs fold decisions in.
 
 ## Open
 
+29. **[veto window] Run 26 — Tier A complete; eleven stable.** The
+   twice-deferred linguistic-rules pair lands whole. (a) **PRO.30
+   numerical sayings** (OSB): the rule exhibited inside the text —
+   "three things... and a fourth" as the genre's own
+   collection-threshold; derivation on the surface ("not strong, YET
+   they prepare"); the enigma discipline staged in the speaker's own
+   confession ("I cannot understand... I do not know") before the
+   application; adjacent collections (small-wise vs unbearable
+   inversions) refusing each other's facts = in-text discrimination.
+   (b) **Aesop, The Ants and the Grasshopper** (Townsend, local
+   archive): the next_test's designed test run as designed — one text,
+   two candidate principles (derived provision-in-season vs imported
+   class-polemic), and the falsifier SEPARATED them on four of five
+   conditions; first case whose product is a separation rather than a
+   verdict. Unplanned find: the two cases share the ant across corpora
+   ("they prepare provisions in the summer" / "drying grain collected
+   in the summertime") — recorded as resonance, not evidence. Bar met →
+   **linguistic-rules ruled stable. With it, ALL ten Tier-A primitives
+   are stable — Tier A is complete.** Coverage: 27 of 34. Remaining
+   emerging: 7 Tier B/C. Next-run fork is yours: push Tier B coverage,
+   or open the P5 composed notes (verdict shapes now number seven;
+   participation-gradient findings accumulating) — consolidation may
+   now be the higher-value move with Tier A closed. **Commit before
+   run 27** (derived regenerate from item 26 STILL pending — runs
+   15-26 now):
+
+       git add -A
+       git commit -m "Run 26: PRO.30 + Aesop separation case; linguistic-rules stable; TIER A COMPLETE"
+       git push
+       python language/derived/regenerate.py --source head
+       git add -A
+       git commit -m "derived: regenerate from committed HEAD (runs 15-26)"
+       git push
+
 28. **[veto window] Run 25 — Babel finally runs; ten stable.** (a) The
    **Babel resistance test** — the ch020 council directive carried as
    debt since Phase 1, made promotion-relevant by run 24's revisitable
@@ -41,6 +75,9 @@ Close items by recording the decision inline; runs fold decisions in.
        git add -A
        git commit -m "derived: regenerate from committed HEAD (runs 15-25)"
        git push
+
+   → CLOSED 2026-06-10: board committed as e9a7c8b. Derived regenerate
+   still pending — tracked in item 26; repeated in item 29.
 
 27. **[veto window] Run 24 — the alphabet closes; nine stable.** Three
    cases, three survivals, two promotions under your delegation. (a)

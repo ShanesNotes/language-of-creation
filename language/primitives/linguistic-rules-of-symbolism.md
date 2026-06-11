@@ -3,7 +3,7 @@ id: linguistic-rules-of-symbolism
 title: Linguistic Rules of Symbolism (Generalization / Specialization)
 layer: vocabulary
 tier: A
-maturity: emerging
+maturity: stable        # ruled run 26 under standing delegation; rationale in arbiter_rulings
 source_concepts:
   - ../../wiki/concepts/linguistic-rules-of-symbolism.md
   - ../../wiki/concepts/symbol-as-fact-embodying-higher-truth.md
@@ -121,6 +121,30 @@ next_test: >-
   on lion-bull (held unsolved until ch028 supplied the principle from
   adjacent patterns rather than imported association). A P4 case should
   force the same discrimination on a non-biblical text.
+arbiter_rulings:
+  - date: 2026-06-10
+    run: 26
+    ruling: emerging -> stable
+    authority: standing board delegation (2026-06-10, recorded run 21); veto-windowed
+    rationale: >-
+      Charter bar met: ledger composed (run 6) with disagreements
+      preserved (evidence status, operation longevity, threshold);
+      falsifier attacked at composition (horoscope calibration) and
+      exercised twice; biblical transfer survived (PRO.30 numerical
+      sayings, run 26 - the rule exhibited in-text, enigma confession
+      staged); participatory transfer survived (Aesop's Ants and
+      Grasshopper, run 26 - the next_test's forced two-principle
+      discrimination run as designed; the falsifier separated derived
+      from imported on one text). The ruling raises the falsifier's
+      authority, not the rules' reach.
+    scope_limits: >-
+      (a) the threshold question ("how many facts are enough") remains
+      an open calibration parameter - PRO.30's "three... and a fourth"
+      is a datum, not a rule; (b) whether the named operations recur in
+      Parts IV-VI is still unledgered (tracker debt); (c) the universal
+      scope claim about ancient stories/myths/laws stays parked;
+      (d) the temple detail-decoding boundary (ch026) stands;
+      (e) stable -> promoted remains board-only.
 adversarial_audit:
   - date: 2026-06-09
     run: 6
