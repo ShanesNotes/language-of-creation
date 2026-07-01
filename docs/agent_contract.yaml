@@ -15,6 +15,16 @@ source_policy:
     - prior_symbolic_graph_annotations
     - prior_chapter_analyses
     - orthodox_witness_layer
+    - orthodox_witness_interpretive_layer
+  post_phase1_source_prep:
+    - orthodox_witness_archive_sources_orthodox
+  orthodox_witness_source_prep_excludes:
+    - old_pageau_symbolic_maps
+    - old_chapter_analyses
+    - graph_import
+    - embeddings
+    - r1_extraction_outputs
+    - production_retrieval_registration
 custody:
   mode: private_remote_versioned
   publication_boundary: private_repository_only

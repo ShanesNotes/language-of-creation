@@ -16,13 +16,22 @@ Hard exclusions for Phase 1:
 
 - Do not import old Pageau symbolic maps, verse indexes, embeddings, graph annotations, per-chapter analyses, or polarity/operation/scale schemas.
 - Do not use prior symbolic categories as governing schema unless they re-emerge from fresh sequential reading.
-- Do not add Orthodox witness/commentary yet. That layer begins after the initial Pageau+Scripture method stabilizes.
+- Do not use Orthodox witness/commentary as a Phase 1 governing interpretive layer. Isolated source-prep is allowed under ADR-0005 after Pageau council synthesis completion.
 
 Allowed Phase 1 sources:
 
 - `sources/scripture/osb_markdown/` local-only Scripture mirror.
 - `sources/pageau/language-of-creation.pdf` local-only PDF.
 - `sources/pageau/chapter_boundaries.json` neutral source-location metadata only.
+
+Allowed post-Phase-1 source prep:
+
+- `sources/orthodox/` source-private Orthodox witness archive: patristics, received texts, liturgical/reference material, OSB study companions, and iconography provenance work.
+- `corpus/orthodox/` generated manifest-first navigation indexes.
+
+Still excluded from source prep:
+
+- old Pageau symbolic maps, old chapter analyses, embeddings, graph/DuckDB artifacts, R1 extraction outputs, and production retrieval/chunking artifacts.
 
 ## Documentation style
 
@@ -69,7 +78,7 @@ Study posture:
 - Treat Pageau as dense sequential focus and Scripture as curiosity-led local exploration. Scripture branches should be anchored in actual local text, opened by a Pageau trigger, expanded only while they sharpen the live question, recorded with exact local references, and then returned to Pageau; do not use a fixed verse quota or rely on pretrained recall.
 - Use `wiki/` as the Karpathy-style study wiki, `omx_wiki/` as project-development memory, `agent_wikis/{agent_id}/` as isolated first-pass agent journals, and `captures/pageau/loose/` as scribe-owned structured distillation after council synthesis. Within `wiki/`, council source pages under `wiki/sources/` are committed because they are chapter gates; concept/entity/question/index/log workshop files stay local.
 - In council mode, each agent writes an agent-specific first-pass journal before reading other agents' notes or creating cross-agent synthesis.
-- Current focus is encountering Pageau and the Language of Creation; MCP/product design is deferred.
+- Current focus is maturing Pageau study artifacts and preparing the Orthodox witness source archive; MCP/product design is deferred.
 - After independent first-pass journals exist, the user designates the scribe for that chapter; use `loc-council-synthesis` to write shared study synthesis to `wiki/sources/council-synthesis-chNNN.md`; preserve first-pass journals. Agents must not self-designate as the council voice.
 - Independent agents must not write `captures/pageau/loose/chNNN.json`; the council scribe owns that single file after synthesis to prevent last-writer-wins.
 - Chapter progression is user-initiated. The prior chapter council synthesis source page in `wiki/sources/` is the normal completion signal; a valid prior capture is accepted only for backward compatibility.
@@ -100,5 +109,6 @@ Hard boundaries:
 
 - Do not import old symbolic schemas, maps, verse indexes, embeddings, graphs, or old chapter analyses.
 - Do not force a symbolic vocabulary from early impressions.
+- Do not turn `sources/orthodox/` into graph, embedding, R1 extraction, or automatic interpretation output without a later governed workflow.
 - Do not publish raw source dumps, long quotations, or source-private full text.
 - Do not publish this repository publicly; private-remote versioned substrate is governed by `docs/adr/0004-private-versioned-substrate.md`.

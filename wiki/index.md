@@ -1,6 +1,6 @@
 # LOC Study Wiki Index
 
-> Karpathy-style study wiki for Pageau + Scripture learning. Last updated: 2026-06-08.
+> Karpathy-style study wiki for Pageau + Scripture learning. Last updated: 2026-06-26.
 > Read `SCHEMA.md` first.
 
 ## Sources
@@ -191,39 +191,39 @@
 
 - [[authority-power-exchange]] — Emerging tracker for authority descending into distributed communal power.
 - [[cherubim-as-knowledge-throne]] — Emerging tracker for cherubim as supports, guardians, throne/mounts, and tetramorphic image of divine knowledge.
+- [[creation-as-language]] — Emerging tracker for creation as divine language ordered into meaning.
 - [[dentrocentric-perspective]] — Emerging tracker for Pageau's tree/garden-centered recovery stance.
 - [[diagram-as-visual-grammar]] — Emerging tracker for Pageau's diagrams as visual argument.
-- [[four-scales-of-humanity]] — Emerging tracker for Pageau's cosmic/individual/communal/intercommunal scale framework.
 - [[feeding-the-spiritual]] — Emerging tracker for material support making spiritual reality tangible.
+- [[four-scales-of-humanity]] — Emerging tracker for Pageau's cosmic/individual/communal/intercommunal scale framework.
 - [[genealogy-as-embedded-microcosm]] — Emerging tracker for Adamic genealogy as nested microcosm.
 - [[heaven-earth-cosmological-categories]] — Emerging tracker for heaven/earth as upper/lower cosmic categories.
 - [[humanity-as-mediator]] — Emerging tracker for humanity/Adam as mediator between heaven and earth for knowledge of God in creation.
 - [[knowledge-as-heaven-earth-union]] — Emerging tracker for knowledge as the joining of heaven and earth.
 - [[ladder-pillar-axis-of-space]] — Emerging tracker for Jacob's ladder/pillar as the axis of space.
-- [[law-as-materialized-identity]] — Emerging tracker for Mosaic Law as materialized divine identity through legal branching and deeds.
 - [[language-of-creation-reconstruction]] — Emerging tracker for Pageau's reconstructed biblical language method.
+- [[law-as-materialized-identity]] — Emerging tracker for Mosaic Law as materialized divine identity through legal branching and deeds.
 - [[light-darkness-process-of-knowledge]] — Emerging tracker for ancient light/darkness as roles in the process of knowledge.
-- [[lowering-meaning-raising-matter]] — Emerging tracker for materialization of meaning from above and refinement of matter from below.
 - [[linguistic-rules-of-symbolism]] — Emerging tracker for generalization/specialization as Pageau's rules of symbol formation.
-- [[microcosm-re-presentation]] — Emerging tracker for embedded re-presentations of cosmic principles.
+- [[lowering-meaning-raising-matter]] — Emerging tracker for materialization of meaning from above and refinement of matter from below.
 - [[meta-cognitive-reading]] — Emerging tracker for Scripture as account of knowing/perception.
+- [[microcosm-re-presentation]] — Emerging tracker for embedded re-presentations of cosmic principles.
 - [[naming-animals-hosting-angels]] — Emerging tracker for Pageau's summary of humanity's cosmic mediator role.
 - [[quality-quantity-trade-off]] — Emerging tracker for Pageau's vertical trade-off between quality and quantity.
-- [[spiritual-material-dimensions]] — Emerging tracker for Pageau's vertical-space account of spiritual/material dimensions.
+- [[sexuality-as-microcosm]] — Emerging tracker for Pageau's reproduction-only male/female microcosm claim.
 - [[spatial-syntax-horizontal-geography]] — Emerging tracker for north/south/center geography as horizontal heaven-earth syntax.
+- [[spiritual-material-dimensions]] — Emerging tracker for Pageau's vertical-space account of spiritual/material dimensions.
 - [[symbol-as-fact-embodying-higher-truth]] — Emerging tracker for symbol as fact and higher truth held together.
 - [[temple-as-body-hosting-breath]] — Emerging tracker for sanctuary/temple as body hosting divine breath and voice.
-- [[sexuality-as-microcosm]] — Emerging tracker for Pageau's reproduction-only male/female microcosm claim.
 - [[wisdom-understanding-knowledge]] — Emerging tracker for Pageau's wisdom/understanding/knowledge articulation of heaven-earth union.
-- [[creation-as-language]] — Emerging tracker for creation as divine language ordered into meaning.
 
 ## Entities
 
 ## Questions
 
-- [[evidence-threshold-for-reconstructed-language]] — Working guardrail for testing reconstructed terms in Part II.
-- [[humanity-image-mediation]] — Open question for how far Chapter 14's humanity/image mediator claim should extend.
 - [[cosmic-tree-space]] — Open question for Pageau's deferred cosmic tree / space claim.
 - [[daniel-stone-mountain]] — Open question for omitted Daniel 2 sequel material after the statue.
+- [[evidence-threshold-for-reconstructed-language]] — Working guardrail for testing reconstructed terms in Part II.
+- [[humanity-image-mediation]] — Open question for how far Chapter 14's humanity/image mediator claim should extend.
 - [[lion-bull-opposition]] — Substantially answered-with-controls question for Pageau's deferred cherubim dichotomy.
 - [[opposites-support-knowledge]] — Open question for Pageau's claim that opposites best support knowledge.

@@ -13,6 +13,11 @@ corpus/pageau/chapters/**/images/
 # prior-chapter council synthesis (see ADR-0003), not a fixed chapter checkpoint.
 /captures/
 
+# Local generated / temp / probe artifacts (not core tracked source)
+game-seed/
+corpus/orthodox/
+sources/orthodox/
+
 # Karpathy-style study wiki — versioned in private remote (ADR-0004).
 /wiki/*
 !/wiki/**
@@ -22,8 +27,11 @@ corpus/pageau/chapters/**/images/
 # core project artifacts, not private notes. See agent_wikis/README.md.
 # agent_wikis/ subdirs are created per agent (codex, claude, grok, ...)
 
-# Local/runtime state (selected .omx artifacts are versioned in private remote)
-.omx/
+# Runtime-only OMX state; keep durable artifacts/plans/ultragoal tracked (ADR-0004)
+.omx/state/
+.omx/logs/
+.omx/tmp/
+.omx/metrics.json
 .omx-config.local.json
 .claude/scheduled_tasks.lock
 __pycache__/

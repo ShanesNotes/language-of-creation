@@ -17,8 +17,12 @@ updated: 2026-06-11
 included:
   scripture: Orthodox canon mirror from prior archive canonical substrate
   pageau: source-private PDF plus neutral text/page extraction
-excluded_until_later:
-  orthodox_witness_layer: [study_notes, footnotes, Fathers, liturgy, iconography]
+post_phase1_source_prep:
+  orthodox_witness_archive: isolated source-private archive under sources/orthodox/
+  contents: [patristics, received_texts, liturgical_texts, prayers, OSB_study_companions, iconography_provenance_work]
+governed_later:
+  orthodox_witness_interpretive_integration: witness material may inform study only through an explicit later workflow
+excluded:
   old_symbolic_artifacts: [maps, verse_index, embeddings, graph, old chapter analyses]
 ```
 
@@ -29,6 +33,8 @@ clean_room:
   meaning: New workspace that may copy approved source custody files but must not inherit old symbolic schemas.
 source_private:
   meaning: Local full-text/source material present for agent work but excluded from git publication.
+orthodox_witness_source_prep:
+  meaning: Source-private second-order Orthodox material prepared for future study under sources/orthodox without graph import, embeddings, R1 extraction, symbolic schema import, or automatic interpretive use.
 neutral_extraction:
   meaning: Text/page/image preservation without symbolic interpretation.
 loose_capture:
@@ -159,6 +165,19 @@ future_product_direction: mcp_like_interface_for_matured_patterns_after_learning
 future_mcp_goal: agent_perception_tool_not_content_database
 current_focus: studying_and_encountering_pageau_and_the_language_of_creation
 mcp_focus: deferred_not_current_work
+orthodox_witness_source_prep:
+  status: active_source_infrastructure
+  adr: docs/adr/0005-orthodox-witness-source-prep.md
+  source_root: sources/orthodox
+  index_root: corpus/orthodox
+  imported_from: /home/ark/orthodoxphronema
+  source_ref: e64fe2b666ab3c7572abcaf7b6703d111d1c69b9
+  lanes: [patristics, received_texts, classics_witnesses, legacy_fathers, reference, osb_study, iconography]
+  excludes: [old_pageau_symbolic_maps, old_chapter_analyses, embeddings, graph, duckdb, r1_outputs, raw_downloads]
+  validate:
+    - python3 tools/build_orthodox_source_index.py
+    - PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py
+    - PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox
 study_mode: dialogic_chapter_by_chapter_walkthrough_with_user
 council_study_mode:
   agents: [codex, claude, grok]
@@ -237,5 +256,5 @@ phase1_study_status:
     - loose_capture_scaffolding
     - pageau_study_protocol_crystallization
     - future_mcp_product_direction
-    - orthodox_witness_layer
+    - governed_orthodox_witness_interpretive_integration
 ```
