@@ -20,6 +20,9 @@ Files:
   martyrdom, and soldier language.
 - `prepared_witness_routes.jsonl` - curated reading routes into prepared local
   source bodies for David, martyr warfare, and military-authority material.
+- `patristic_excerpt_routes.jsonl` - fine-grained local routes into indirect
+  patristic excerpt witnesses, especially Basil material preserved by John of
+  Damascus and Peter of Damaskos.
 - `body_witness_review.jsonl` - rights-aware review ledger for body-text
   candidates not yet safe to ingest, plus local excerpt witnesses.
 - `liturgical_source_campaign.jsonl` - Synaxis, Menaion, and service-text

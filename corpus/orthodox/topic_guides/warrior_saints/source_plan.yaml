@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "ruler_warrior_recognition_committed_and_pushed"
+status: "patristic_excerpt_routes_committed_and_pushed"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -197,6 +197,24 @@ chunks:
       - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
       - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
     commit_message: "Add ruler warrior saint recognition routes"
+
+  - chunk_id: "warrior-saints-011"
+    title: "Fine-grained patristic excerpt routes"
+    status: "committed_and_pushed"
+    deliverables:
+      - "Exact local route rows for Basil Forty Martyrs testimony preserved by John of Damascus."
+      - "Exact local route row for Basil on the beginning of the Psalms as reported by John of Damascus."
+      - "Exact local route row for Peter of Damaskos citing Basil on one of the Forty Martyrs."
+      - "corpus/orthodox/topic_guides/warrior_saints/patristic_excerpt_routes.jsonl"
+    blockers:
+      - "These rows are indirect excerpt/reception routes, not full direct Basil source bodies."
+      - "Do not use the Peter of Damaskos row outside its user-rights-approved local manifest boundary."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add patristic excerpt warrior saint routes"
 
 remote_publish_note:
   requested_policy: "Commit and push after each chunk."
