@@ -13,6 +13,7 @@ sequence: 483
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.483]]
 
 The answer, that by the law of nature men were from the beginning liable to judgment and punishment.
 

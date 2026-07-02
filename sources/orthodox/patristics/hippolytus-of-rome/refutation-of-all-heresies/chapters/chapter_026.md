@@ -15,6 +15,7 @@ sequence: 26
 ---
 
 # Further Use Made of the System of the Phrygians; Mode of Celebrating the Mysteries; The Mystery of the “Great Mother;” These Mysteries Have a Joint Object of Worship with the Naasseni; The Naasseni Allegorize the Scriptural Account of the Garden of Eden; The Allegory Applied to the Life of Jesus.
+[[Hippol.refutation-of-all-heresies.26]]
 
 Chapter IV.—Further Use Made of the System of the Phrygians; Mode of Celebrating the Mysteries; The Mystery of the “Great Mother;” These Mysteries Have a Joint Object of Worship with the Naasseni; The Naasseni Allegorize the Scriptural Account of the Garden of Eden; The Allegory Applied to the Life of Jesus.
 

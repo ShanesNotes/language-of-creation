@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. Under any circumstances I should have gladly seen the good lads, on
+[[BasilG.letters-selected.260:1]] 1. Under any circumstances I should have gladly seen the good lads, on
 account of both a steadiness of character beyond their years, and their
 near relationship to your excellency, which might have led me to expect
 something remarkable in them. And, when I saw them approaching me with
@@ -35,7 +35,7 @@ on the writer himself.
 
 ### Section 2
 
-2. You have asked for a solution of that famous passage which is
+[[BasilG.letters-selected.260:2]] 2. You have asked for a solution of that famous passage which is
 everywhere interpreted in different senses, "Whosoever slayeth Cain
 will exact vengeance for seven sins." [3145] Your question shews that
 you have yourself carefully observed the charge of Paul to Timothy,
@@ -60,7 +60,7 @@ reading the passage.
 
 ### Section 3
 
-3. But readers, gifted with greater curiosity, are naturally inclined
+[[BasilG.letters-selected.260:3]] 3. But readers, gifted with greater curiosity, are naturally inclined
 to probe into the question further. How, they ask, can justice be
 satisfied seven times? And what are the vengeances? Are they for
 seven sins committed? Or is the sin committed once and are there seven
@@ -118,7 +118,7 @@ criminal suffered a sevenfold torment.
 
 ### Section 4
 
-4. The seven sins of Cain have been enumerated in what has been
+[[BasilG.letters-selected.260:4]] 4. The seven sins of Cain have been enumerated in what has been
 already said. Now I ask if the punishments inflicted on him were
 seven, and I state as follows. The Lord enquired Where is Abel thy
 brother?' not because he wished for information, but in order to give
@@ -177,7 +177,7 @@ everlasting life, and some to shame and everlasting contempt." [3153]
 
 ### Section 5
 
-5. Your next question is of a kindred character, concerning the words
+[[BasilG.letters-selected.260:5]] 5. Your next question is of a kindred character, concerning the words
 of Lamech to his wives; "I have slain a man to my wounding, and a young
 man to my hurt: if Cain shall be avenged sevenfold, truly Lamech
 seventy and sevenfold." [3154] Some suppose that Cain was slain by
@@ -213,7 +213,7 @@ man hear a wise word he will commend it, and add unto it." [3158]
 
 ### Section 6
 
-6. About the words of Simeon to Mary, there is no obscurity or variety
+[[BasilG.letters-selected.260:6]] 6. About the words of Simeon to Mary, there is no obscurity or variety
 of interpretation. "And Simeon blessed them, and said unto Mary His
 mother, Behold, this Child is set for the fall and rising again of many
 in Israel; and for a sign which shall be spoken against; (yea, a sword
@@ -229,7 +229,7 @@ shall pierce through Mary's heart.
 
 ### Section 7
 
-7. My view is, that the Lord is for falling and rising again, not
+[[BasilG.letters-selected.260:7]] 7. My view is, that the Lord is for falling and rising again, not
 because some fall and others rise again, but because in us the worst
 falls and the better is set up. The advent [3160] of the Lord is
 destructive of our bodily affections and it rouses the proper qualities
@@ -250,7 +250,7 @@ perfection. In this sense he is for the fall and rising again of many.
 
 ### Section 8
 
-8. For a sign that shall be spoken against. By a sign, we properly
+[[BasilG.letters-selected.260:8]] 8. For a sign that shall be spoken against. By a sign, we properly
 understand in Scripture a cross. Moses, it is said, set the serpent
 "upon a pole." [3162] That is upon a cross. Or else a sign [3163] is
 indicative of something strange and obscure seen by the simple but
@@ -266,7 +266,7 @@ that shall be spoken against.
 
 ### Section 9
 
-9. By a sword is meant the word which tries and judges our thoughts,
+[[BasilG.letters-selected.260:9]] 9. By a sword is meant the word which tries and judges our thoughts,
 which pierces even to the dividing asunder of soul and spirit and of
 the joints and marrow, and is a discerner of our thoughts. [3164] Now
 every soul in the hour of the Passion was subjected, as it were, to a

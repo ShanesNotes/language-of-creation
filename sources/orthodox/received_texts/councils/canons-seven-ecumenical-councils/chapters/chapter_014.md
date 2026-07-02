@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 # Excursus on the Chorepiscopi.
+[[Received.canons-seven-ecumenical-councils.14]]
 
 Excursus on the Chorepiscopi.
 

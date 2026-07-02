@@ -12,6 +12,7 @@ sequence: 57
 ---
 
 # Concerning the properties of the two Natures.
+[[JohnDm.exposition-of-the-orthodox-faith.57]]
 
 Chapter XIII.—Concerning the properties of the two Natures.
 

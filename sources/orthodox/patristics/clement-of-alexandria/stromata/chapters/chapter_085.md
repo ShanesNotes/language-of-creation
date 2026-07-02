@@ -13,6 +13,7 @@ sequence: 85
 ---
 
 # Chapter XII.—The True Gnostic is Beneficent, Continent, and Despises Worldly Things.
+[[ClemA.stromata.85]]
 
 Let these things, then, be so. And such being the attitude of the Gnostic towards the body and the soul—towards his neighbours, whether it be a domestic, or a lawful enemy, or whosoever—he is found equal and like. For he does not “despise his brother,” who, according to the divine law, is of the same father and mother. Certainly he relieves the afflicted, helping him with consolations, encouragements, and the necessaries of life; giving to all that need, though not similarly, but justly, according to desert; furthermore, to him who persecutes and hates, even if he need it; caring little for those who say to him that he has given out of fear, if it is not out of fear that he does so, but to give help. For how much more are those, who towards their enemies are devoid of love of money, and are haters of evil, animated with love to those who belong to them?
 

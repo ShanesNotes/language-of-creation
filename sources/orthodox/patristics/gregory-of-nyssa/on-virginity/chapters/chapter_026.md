@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # Chapter XXII
+[[GrgNy.on-virginity.26]]
 
 Chapter XXII.
 

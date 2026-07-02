@@ -12,6 +12,7 @@ sequence: 30
 ---
 
 # Virgins Being Martyrs First Among the Companions of Christ.
+[[Meth.banquet-of-the-ten-virgins.30]]
 
 Chapter III.—Virgins Being Martyrs First Among the Companions of Christ.
 

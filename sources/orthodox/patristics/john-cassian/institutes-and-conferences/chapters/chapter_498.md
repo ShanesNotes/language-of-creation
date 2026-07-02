@@ -12,6 +12,7 @@ sequence: 498
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.498]]
 
 Of Prayer.
 

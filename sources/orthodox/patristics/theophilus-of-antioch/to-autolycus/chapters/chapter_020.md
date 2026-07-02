@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # Chapter VII.—Fabulous Heathen Genealogies.
+[[TheophAnt.to-autolycus.20]]
 
 Why need I recount the Greek fables,—of Pluto, king of darkness, of Neptune descending beneath the sea, and embracing Melanippe and begetting a cannibal son,—or the many tales your writers have woven into their tragedies concerning the sons of Jupiter, and whose pedigree they register because they were born men, and not gods? And the comic poet Aristophanes, in the play called “The Birds,” having taken upon him to handle the subject of the Creation, said that in the beginning the world was produced from an egg, saying:—
 

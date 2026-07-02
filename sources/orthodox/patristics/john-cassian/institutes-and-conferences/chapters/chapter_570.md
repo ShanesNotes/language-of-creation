@@ -13,6 +13,7 @@ sequence: 570
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.570]]
 
 How God makes trial of the strength of man’s will by means of his temptations.
 

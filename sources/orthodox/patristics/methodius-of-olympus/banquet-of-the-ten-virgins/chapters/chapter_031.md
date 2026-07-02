@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # How Each One Ought to Prepare Himself for the Future Resurrection.
+[[Meth.banquet-of-the-ten-virgins.31]]
 
 Chapter III.—How Each One Ought to Prepare Himself for the Future Resurrection.
 

@@ -12,6 +12,7 @@ sequence: 21
 ---
 
 # On Lent, I.
+[[LeoG.selected-sermons.21]]
 
 Sermon XXXIX.
 

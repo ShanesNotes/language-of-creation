@@ -12,6 +12,7 @@ sequence: 71
 ---
 
 # Homily XXXV
+[[JohnChr.homilies-on-romans-and-corinthians.71]]
 
 Homily XXXV.
 

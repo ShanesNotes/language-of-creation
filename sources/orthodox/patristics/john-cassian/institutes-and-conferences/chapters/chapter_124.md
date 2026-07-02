@@ -13,6 +13,7 @@ sequence: 124
 ---
 
 #### Chapter XXXIV.
+[[JohnCas.institutes-and-conferences.124]]
 
 Of the saying of the same old man, through which he taught by what efforts a monk can acquire a knowledge of the Scriptures.
 

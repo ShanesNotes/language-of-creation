@@ -13,6 +13,7 @@ sequence: 115
 ---
 
 # Titus 2:2-5
+[[JohnChr.pauline-epistle-homilies.115]]
 
 Homily IV.
 

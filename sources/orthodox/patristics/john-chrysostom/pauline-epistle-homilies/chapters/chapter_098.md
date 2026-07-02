@@ -13,6 +13,7 @@ sequence: 98
 ---
 
 # 1 Timothy 6:2-7
+[[JohnChr.pauline-epistle-homilies.98]]
 
 Homily XVII.
 

@@ -12,6 +12,7 @@ sequence: 307
 ---
 
 # Libanius to Basil.
+[[BasilG.letters-supplement.307]]
 
 Letter CCCLIV.
 

@@ -12,6 +12,7 @@ sequence: 79
 ---
 
 # The Answer of Felix, Jader, Polianus, and the Rest of the Martyrs, to Cyprian.
+[[CypC.epistles.79]]
 
 Epistle LXXIX.
 

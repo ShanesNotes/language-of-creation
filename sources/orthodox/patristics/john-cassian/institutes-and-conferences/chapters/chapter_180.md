@@ -13,6 +13,7 @@ sequence: 180
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.180]]
 
 How the Old Law would root out anger not only from the actions but from the thoughts.
 

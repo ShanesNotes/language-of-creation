@@ -16,6 +16,7 @@ sequence: 88
 ---
 
 # Then he again mentions S. Peter's word, “made,” and the passage in the Epistle to the Hebrews, which says that Jesus was made by God “an Apostle and High Priest”: and, after giving a sufficient answer to the charges brought against him by Eunomius, shows that Eunomius himself supports Basil's arguments, and says that the Only-begotten Son, when He had put on the flesh, became Lord.
+[[GrgNy.against-eunomius.88]]
 
 §2. Then he again mentions S. Peter’s word, “made,” and the passage in the Epistle to the Hebrews, which says that Jesus was made by God “an Apostle and High Priest”: and, after giving a sufficient answer to the charges brought against him by Eunomius, shows that Eunomius himself supports Basil’s arguments, and says that the Only-begotten Son, when He had put on the flesh, became Lord.
 

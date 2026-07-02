@@ -21,6 +21,7 @@ sequence: 98
 ---
 
 # The eighth book very notably overthrows the blasphemy of the heretics who say that the Only-begotten came from nothing, and that there was a time when He was not, and shows the Son to be no new being, but from everlasting, from His having said to Moses, “I am He that is,” and to Manoah, “Why askest thou My name? It also is wonderful”;--moreover David also says to God, “Thou art the same, and Thy years shall not fail;” and furthermore Isaiah says, “I am God, the first, and hereafter am I:” and the Evangelist, “He was in the beginning, and was with God, and was God:”--and that He has neither beginning nor end: --and he proves that those who say that He is new and comes from nothing are idolaters. And herein he very finely interprets “the brightness of the glory, and the express image of the Person.”
+[[GrgNy.against-eunomius.98]]
 
 Book VIII.
 

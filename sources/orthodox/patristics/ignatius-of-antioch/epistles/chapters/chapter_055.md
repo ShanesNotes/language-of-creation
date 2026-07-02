@@ -12,6 +12,7 @@ sequence: 55
 ---
 
 ### Chapter I.—As a prisoner, I hope to see you.
+[[IgnAnt.epistles.55]]
 
 Through prayer to God I have obtained the privilege of seeing your most worthy faces, and have even been granted more than I requested; for I hope as a prisoner in Christ Jesus to salute you, if indeed it be the will of God that I be thought worthy of attaining unto the end. For the beginning has been well ordered, if I may obtain grace to cling to my lot without hindrance unto the end. For I am afraid of your love, lest it should do me an injury. For it is easy for you to accomplish what you please; but it is difficult for me to attain to God, if ye spare me.
 

@@ -12,6 +12,7 @@ sequence: 21
 ---
 
 # The Allegory of the Trees Demanding a King, in the Book of Judges, Explained.
+[[Meth.banquet-of-the-ten-virgins.21]]
 
 Chapter II.—The Allegory of the Trees Demanding a King, in the Book of Judges, Explained.
 

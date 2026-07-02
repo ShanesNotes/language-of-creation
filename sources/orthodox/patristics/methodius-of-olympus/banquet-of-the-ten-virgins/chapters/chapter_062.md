@@ -12,6 +12,7 @@ sequence: 62
 ---
 
 # The Works of Christ, Proper to God and to Man, the Works of Him Who is One.
+[[Meth.banquet-of-the-ten-virgins.62]]
 
 Chapter VII.—The Works of Christ, Proper to God and to Man, the Works of Him Who is One.
 

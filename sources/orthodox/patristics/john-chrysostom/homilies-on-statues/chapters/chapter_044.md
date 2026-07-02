@@ -12,6 +12,7 @@ sequence: 44
 ---
 
 # To Castus, Valerius, Diophantus, Cyriacus, Presbyters of Antioch.
+[[JohnChr.homilies-on-statues.44]]
 
 The following letter is added as a specimen, out of a very large number, of the natural, almost playful style, and tone of warm affection, in which Chrysostom wrote to his intimate friends. All his extant letters were written during his exile, and therefore there is much repetition in their contents, and great general similarity of character.
 

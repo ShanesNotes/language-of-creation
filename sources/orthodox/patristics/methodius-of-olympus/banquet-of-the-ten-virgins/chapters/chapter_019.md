@@ -12,6 +12,7 @@ sequence: 19
 ---
 
 # The Interpretation of that Passage of the Canticles.
+[[Meth.banquet-of-the-ten-virgins.19]]
 
 Chapter II.—The Interpretation of that Passage of the Canticles.
 

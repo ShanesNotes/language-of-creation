@@ -13,6 +13,7 @@ sequence: 39
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.39]]
 
 How no change was made by the Elders in the ancient system of Psalms when the Mattin office was instituted.
 

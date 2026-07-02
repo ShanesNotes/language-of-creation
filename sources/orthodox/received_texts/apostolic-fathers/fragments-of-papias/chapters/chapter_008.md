@@ -12,5 +12,6 @@ sequence: 8
 ---
 
 ### VIII.
+[[Received.fragments-of-papias.8]]
 
 With regard to the inspiration of the book (Revelation), we deem it superfluous to add another word; for the blessed Gregory Theologus and Cyril, and even men of still older date, Papias, Irenæus, Methodius, and Hippolytus, bore entirely satisfactory testimony to it.

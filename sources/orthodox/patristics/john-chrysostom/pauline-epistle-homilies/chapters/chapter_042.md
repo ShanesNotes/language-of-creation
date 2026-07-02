@@ -13,6 +13,7 @@ sequence: 42
 ---
 
 # Philippians 2:5-11
+[[JohnChr.pauline-epistle-homilies.42]]
 
 Homily VII.
 

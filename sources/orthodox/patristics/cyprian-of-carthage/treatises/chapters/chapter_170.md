@@ -13,6 +13,6 @@ sequence: 170
 
 # That a brother must not be deceived.
 
-88. That a brother must not be deceived.
+[[CypC.treatises.170:1]] 88. That a brother must not be deceived.
 
 In the first Epistle of Paul to the Thessalonians: “That a man do not deceive his brother in a matter, because God is the avenger for all these.”

@@ -12,6 +12,7 @@ sequence: 74
 ---
 
 # Theory of the Size of the Heavenly Bodies in Accordance with Numerical Harmonies.
+[[Hippol.refutation-of-all-heresies.74]]
 
 Chapter XI.—Theory of the Size of the Heavenly Bodies in Accordance with Numerical Harmonies.
 

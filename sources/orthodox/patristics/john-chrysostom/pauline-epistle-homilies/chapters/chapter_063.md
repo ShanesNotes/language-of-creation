@@ -13,6 +13,7 @@ sequence: 63
 ---
 
 # Colossians 4:12,13
+[[JohnChr.pauline-epistle-homilies.63]]
 
 Homily XII.
 

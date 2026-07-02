@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # Heresies Hitherto Refuted; Opinions of the Docetæ.
+[[Hippol.refutation-of-all-heresies.7]]
 
 Chapter I.—Heresies Hitherto Refuted; Opinions of the Docetæ.
 

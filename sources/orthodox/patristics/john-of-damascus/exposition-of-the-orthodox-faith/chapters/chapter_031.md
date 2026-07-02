@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # Concerning Imagination.
+[[JohnDm.exposition-of-the-orthodox-faith.31]]
 
 Chapter XVII.—Concerning Imagination.
 

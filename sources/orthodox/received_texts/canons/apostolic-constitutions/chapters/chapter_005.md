@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 #### Sec. II.—On the Character and Teaching of the Bishop.
+[[Received.apostolic-constitutions.5]]
 
 On which account let him also be void of anger; for Wisdom says: “Anger destroys even the prudent.” Let him also be merciful, of a generous and loving temper; for our Lord says: “By this shall all men know that ye are my disciples, if ye love one another.” Let him be also ready to give, a lover of the widow and the stranger; ready to serve, and minister, and attend; resolute in his duty; and let him know who is the most worthy of his assistance.
 

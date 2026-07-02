@@ -13,6 +13,7 @@ sequence: 259
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.259]]
 
 The case of the thief and of David, and of our call in order to illustrate the grace of God.
 

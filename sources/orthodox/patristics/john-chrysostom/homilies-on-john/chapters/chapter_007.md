@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # John 1.9
+[[JohnChr.homilies-on-john.7]]
 
 Homily VII.
 

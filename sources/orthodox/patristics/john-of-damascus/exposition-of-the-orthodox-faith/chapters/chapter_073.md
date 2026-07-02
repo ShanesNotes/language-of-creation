@@ -12,6 +12,7 @@ sequence: 73
 ---
 
 # Concerning the Descent to Hades.
+[[JohnDm.exposition-of-the-orthodox-faith.73]]
 
 Chapter XXIX.—Concerning the Descent to Hades.
 

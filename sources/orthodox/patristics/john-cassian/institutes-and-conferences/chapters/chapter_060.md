@@ -14,6 +14,7 @@ sequence: 60
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.60]]
 
 How, even if a large sum of money is amassed by the labour of each, still no one may venture to exceed the moderate limit of what is appointed as adequate.
 

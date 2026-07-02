@@ -12,6 +12,7 @@ sequence: 374
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.374]]
 
 Of the lukewarmness of eunuchs.
 

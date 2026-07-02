@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 22
 
-22. Let us now investigate what are our common conceptions concerning
+[[BasilG.de-spiritu-sancto.9:1]] 22. Let us now investigate what are our common conceptions concerning
 the Spirit, as well those which have been gathered by us from Holy
 Scripture concerning It as those which we have received from the
 unwritten tradition of the Fathers. First of all we ask, who on
@@ -63,7 +63,7 @@ It, according to the capacity, not of Its power, but of their nature.
 
 ### Section 23
 
-23. Now the Spirit is not brought into intimate association with the
+[[BasilG.de-spiritu-sancto.9:2]] 23. Now the Spirit is not brought into intimate association with the
 soul by local approximation. How indeed could there be a corporeal
 approach to the incorporeal? This association results from the
 withdrawal of the passions which, coming afterwards gradually on the

@@ -13,5 +13,6 @@ sequence: 21
 ---
 
 # 21. Another.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.21]]
 
 For from you sounded out the word of the Lord not only in Macedonia and Achaia, but in every place your faith to Godward is gone forth. Lo again he makes mention that their faith was Godward, while Christ too saith, He that believeth in Me hath everlasting Life: and the word of the Lord he calls the preaching of Him.

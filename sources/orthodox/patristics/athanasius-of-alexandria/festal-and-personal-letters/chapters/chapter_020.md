@@ -14,6 +14,7 @@ sequence: 20
 ---
 
 # (For 355.) From the twenty-seventh Festal Letter of Athanasius, Bishop of Alexandria and Confessor; of which the commencement is, 'Again the season of the day of the living Passover.'
+[[AthanG.festal-and-personal-letters.20]]
 
 From Letter XXVII.—(For 355.) From the twenty-seventh Festal Letter of Athanasius, Bishop of Alexandria and Confessor; of which the commencement is, ‘Again the season of the day of the living Passover.’
 

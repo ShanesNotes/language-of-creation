@@ -13,6 +13,7 @@ sequence: 473
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.473]]
 
 Of the fact that opposing powers turn the attack, which they aim at men, even against each other.
 

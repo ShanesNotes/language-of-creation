@@ -12,6 +12,7 @@ sequence: 37
 ---
 
 # Treatise XXXIX
+[[IsaacS.mystic-treatises.37]]
 
 HELPFUL ADVICE BASED ON LOVE
 

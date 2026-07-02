@@ -13,6 +13,7 @@ sequence: 624
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.624]]
 
 Of those who pretend to patience but excite their brethren to anger by their silence.
 

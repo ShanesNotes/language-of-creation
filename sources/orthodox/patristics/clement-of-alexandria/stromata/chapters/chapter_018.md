@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 ## The Stromata, or Miscellanies.
+[[ClemA.stromata.18]]
 
 ### Book III.
 

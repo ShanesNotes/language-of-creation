@@ -13,6 +13,7 @@ sequence: 173
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.173]]
 
 Instances from the life of the blessed David in which anger was rightly felt.
 

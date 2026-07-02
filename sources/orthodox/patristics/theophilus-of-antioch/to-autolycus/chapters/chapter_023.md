@@ -12,6 +12,7 @@ sequence: 23
 ---
 
 # Chapter VIII.— Opinions Concerning Providence.
+[[TheophAnt.to-autolycus.23]]
 
 And why should I recount further the vast array of such names and genealogies? So that all the authors and poets, and those called philosophers, are wholly deceived; and so, too, are they who give heed to them. For they plentifully composed fables and foolish stories about their gods, and did not exhibit them as gods, but as men, and men, too, of whom some were drunken, and others fornicators and murderers. But also concerning the origin of the world, they uttered contradictory and absurd opinions. First, some of them, as we before explained, maintained that the world is uncreated. And those that said it was uncreated and self-producing contradicted those who propounded that it was created. For by conjecture and human conception they spoke, and not knowing the truth. And others, again, said that there was a providence, and destroyed the positions of the former writers. Aratus, indeed, says:—
 

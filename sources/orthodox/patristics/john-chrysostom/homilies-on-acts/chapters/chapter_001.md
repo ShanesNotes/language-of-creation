@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # A Commentary on the Acts of the Apostles
+[[JohnChr.homilies-on-acts.1]]
 
 a commentary
 

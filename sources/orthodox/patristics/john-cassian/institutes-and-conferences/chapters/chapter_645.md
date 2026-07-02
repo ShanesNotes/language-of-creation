@@ -13,6 +13,7 @@ sequence: 645
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.645]]
 
 Our question about our fear of the oath which we gave in the monastery in Syria.
 

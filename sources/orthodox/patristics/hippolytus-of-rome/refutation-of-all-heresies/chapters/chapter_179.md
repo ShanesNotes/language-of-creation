@@ -12,6 +12,7 @@ sequence: 179
 ---
 
 # The Sadducees.
+[[Hippol.refutation-of-all-heresies.179]]
 
 Chapter XXIV.—The Sadducees.
 

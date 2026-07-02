@@ -13,6 +13,7 @@ sequence: 169
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.169]]
 
 In what sense we should understand the passions and human arts which are ascribed to the unchanging and incorporeal God.
 

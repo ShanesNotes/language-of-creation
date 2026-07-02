@@ -12,6 +12,7 @@ sequence: 29
 ---
 
 # The Same Endeavour and Effort After Virginity, with a Different Result.
+[[Meth.banquet-of-the-ten-virgins.29]]
 
 Chapter III.—The Same Endeavour and Effort After Virginity, with a Different Result.
 

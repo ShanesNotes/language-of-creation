@@ -13,6 +13,7 @@ sequence: 708
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.708]]
 
 The answer showing how far we ought to preserve the recollection of previous actions.
 

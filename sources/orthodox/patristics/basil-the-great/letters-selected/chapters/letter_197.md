@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. The gifts of the Lord are ever great and many; in greatness beyond
+[[BasilG.letters-selected.197:1]] 1. The gifts of the Lord are ever great and many; in greatness beyond
 measure, in number incalculable. To those who are not insensible of
 His mercy one of the greatest of these gifts is that of which I am now
 availing myself, the opportunity allowed us, far apart in place though
@@ -55,7 +55,7 @@ are far apart.
 
 ### Section 2
 
-2. By your earnestness and zeal in the matter of the blessed bishop
+[[BasilG.letters-selected.197:2]] 2. By your earnestness and zeal in the matter of the blessed bishop
 Dionysius you testify all your love to the Lord, your honour for your
 predecessors, and your zeal for the faith. For our disposition towards
 our faithful fellow-servants is referred to the Lord Whom they have

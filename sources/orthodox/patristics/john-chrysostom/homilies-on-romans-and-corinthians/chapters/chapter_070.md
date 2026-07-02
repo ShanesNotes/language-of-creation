@@ -12,6 +12,7 @@ sequence: 70
 ---
 
 # Homily XXXIV
+[[JohnChr.homilies-on-romans-and-corinthians.70]]
 
 Homily XXXIV.
 

@@ -13,6 +13,7 @@ sequence: 364
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.364]]
 
 Of the value of the conflict which the Apostle makes to consist in the strife between the flesh and the spirit.
 

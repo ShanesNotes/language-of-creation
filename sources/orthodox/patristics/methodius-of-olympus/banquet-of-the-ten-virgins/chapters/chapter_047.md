@@ -13,6 +13,7 @@ sequence: 47
 ---
 
 # The Woman Who Brings Forth, to Whom the Dragon is Opposed, the Church; Her Adornment and Grace.
+[[Meth.banquet-of-the-ten-virgins.47]]
 
 Chapter V.—The Woman Who Brings Forth, to Whom the Dragon is Opposed, the Church; Her Adornment and Grace.
 

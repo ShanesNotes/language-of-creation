@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 16
 
-16. But their contention is that to use the phrase "with him" is
+[[BasilG.de-spiritu-sancto.7:1]] 16. But their contention is that to use the phrase "with him" is
 altogether strange and unusual, while "through him" is at once most
 familiar in Holy Scripture, and very common in the language of the
 brotherhood. [817] What is our answer to this? We say, Blessed are

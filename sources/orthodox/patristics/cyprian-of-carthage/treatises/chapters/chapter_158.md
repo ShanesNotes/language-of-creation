@@ -13,6 +13,6 @@ sequence: 158
 
 # That an elder must not be rashly accused.
 
-76. That an elder must not be rashly accused.
+[[CypC.treatises.158:1]] 76. That an elder must not be rashly accused.
 
 In the first to Timothy: “Against an elder receive not an accusation.”

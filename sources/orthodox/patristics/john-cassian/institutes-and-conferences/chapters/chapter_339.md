@@ -13,6 +13,7 @@ sequence: 339
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.339]]
 
 How the first of these calls is of no use to a sluggard, and the last is no hindrance to one who is in earnest.
 

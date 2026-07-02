@@ -14,6 +14,7 @@ sequence: 108
 ---
 
 # Simon Interprets His System by the Mythological Representation of Helen of Troy; Gives an Account of Himself in Connection with the Trojan Heroine; Immorality of His Followers; Simon's View of Christ; The Simonists' Apology for Their Vice.
+[[Hippol.refutation-of-all-heresies.108]]
 
 Chapter XIV.—Simon Interprets His System by the Mythological Representation of Helen of Troy; Gives an Account of Himself in Connection with the Trojan Heroine; Immorality of His Followers; Simon’s View of Christ; The Simonists’ Apology for Their Vice.
 

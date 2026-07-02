@@ -12,6 +12,7 @@ sequence: 229
 ---
 
 # Use of the Foregoing Discussions.
+[[Hippol.refutation-of-all-heresies.229]]
 
 Chapter XLV.—Use of the Foregoing Discussions.
 

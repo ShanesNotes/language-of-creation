@@ -12,6 +12,7 @@ sequence: 279
 ---
 
 #### Chapter XXXI.
+[[JohnCas.institutes-and-conferences.279]]
 
 How we can overcome pride and attain perfection.
 

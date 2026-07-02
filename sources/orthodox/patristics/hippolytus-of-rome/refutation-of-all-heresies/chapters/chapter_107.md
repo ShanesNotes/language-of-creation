@@ -13,6 +13,7 @@ sequence: 107
 ---
 
 # The System of the Sethians; Their Triad of Infinite Principles; Their Heresy Explained; Their Interpretation of the Incarnation.
+[[Hippol.refutation-of-all-heresies.107]]
 
 Chapter XIV.—The System of the Sethians; Their Triad of Infinite Principles; Their Heresy Explained; Their Interpretation of the Incarnation.
 

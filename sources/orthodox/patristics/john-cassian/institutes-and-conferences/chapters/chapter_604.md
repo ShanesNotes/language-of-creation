@@ -13,6 +13,7 @@ sequence: 604
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.604]]
 
 How uprightness of life is of more importance than the working of miracles.
 

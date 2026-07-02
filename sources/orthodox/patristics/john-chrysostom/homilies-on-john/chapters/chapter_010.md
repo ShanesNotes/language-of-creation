@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 # John 1.11
+[[JohnChr.homilies-on-john.10]]
 
 Homily X.
 

@@ -12,6 +12,7 @@ sequence: 187
 ---
 
 # Valentinus' Explanation of the Existence of Christ and the Spirit.
+[[Hippol.refutation-of-all-heresies.187]]
 
 Chapter XXVI.—Valentinus’ Explanation of the Existence of Christ and the Spirit.
 

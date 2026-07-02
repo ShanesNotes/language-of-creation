@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # Chapter V.—Behaviour in the Baths.
+[[ClemA.the-instructor.16]]
 
 And of what sort are their baths? Houses skilfully constructed, compact, portable, transparent, covered with fine linen. And gold-plated chairs, and silver ones, too, and ten thousand vessels of gold and silver, some for drinking, some for eating, some for bathing, are carried about with them. Besides these, there are even braziers of coals; for they have arrived at such a pitch of self-indulgence, that they sup and get drunk while bathing. And articles of silver with which they make a show, they ostentatiously set out in the baths, and thus display perchance their wealth out of excessive pride, but chiefly the capricious ignorance, through which they brand effeminate men, who have been vanquished by women; proving at least that they themselves cannot meet and cannot sweat without a multitude of vessels, although poor women who have no display equally enjoy their baths. The dirt of wealth, then, has an abundant covering of censure. With this, as with a bait, they hook the miserable creatures that gape at the glitter of gold. For dazzling thus those fond of display, they artfully try to win the admiration of their lovers, who after a little insult them naked. They will scarce strip before their own husbands affecting a plausible pretence of modesty; but any others who wish, may see them at home shut up naked in their baths. For there they are not ashamed to strip before spectators, as if exposing their persons for sale. But Hesiod advises
 

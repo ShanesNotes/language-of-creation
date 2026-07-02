@@ -14,6 +14,7 @@ sequence: 72
 ---
 
 # He convicts Eunomius of having used of the Only-begotten terms applicable to the existence of the earth, and thus shows that his intention is to prove the Son to be a being mutable and created.
+[[GrgNy.against-eunomius.72]]
 
 §2. He convicts Eunomius of having used of the Only-begotten terms applicable to the existence of the earth, and thus shows that his intention is to prove the Son to be a being mutable and created.
 

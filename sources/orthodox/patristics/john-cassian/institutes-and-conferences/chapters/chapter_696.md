@@ -12,6 +12,7 @@ sequence: 696
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.696]]
 
 The answer telling how a solitary can discover his faults.
 

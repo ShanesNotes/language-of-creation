@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 31
 
-31. But even if some are baptized unto the Spirit, it is not, it is
+[[BasilG.de-spiritu-sancto.14:1]] 31. But even if some are baptized unto the Spirit, it is not, it is
 urged, on this account right for the Spirit to be ranked with God.
 Some "were baptized unto Moses in the cloud and in the sea." [971]
 And it is admitted that faith even before now has been put in men; for
@@ -69,7 +69,7 @@ passions by the "mortification" of our "members." [983]
 
 ### Section 32
 
-32. What then? Because they were typically baptized unto Moses, is
+[[BasilG.de-spiritu-sancto.14:2]] 32. What then? Because they were typically baptized unto Moses, is
 the grace of baptism therefore small? Were it so, and if we were in
 each case to prejudice the dignity of our privileges by comparing them
 with their types, not even one of these privileges could be reckoned
@@ -97,7 +97,7 @@ reality, that of shadow and figures with substantial existence?
 
 ### Section 33
 
-33. But belief in Moses not only does not show our belief in the
+[[BasilG.de-spiritu-sancto.14:3]] 33. But belief in Moses not only does not show our belief in the
 Spirit to be worthless, but, if we adopt our opponents' line of
 argument, it rather weakens our confession in the God of the universe.
 "The people," it is written, "believed the Lord and his servant Moses."

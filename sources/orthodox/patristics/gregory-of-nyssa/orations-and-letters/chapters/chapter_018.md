@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 # To Adelphius the Lawyer.
+[[GrgNy.orations-and-letters.18]]
 
 Letter XV.—To Adelphius the Lawyer.
 

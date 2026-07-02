@@ -13,6 +13,7 @@ sequence: 7
 ---
 
 # Evil, then consists essentially in the choice of what is lower in preference to what is higher.
+[[AthanG.against-the-heathen.7]]
 
 §5. Evil, then consists essentially in the choice of what is lower in preference to what is higher.
 

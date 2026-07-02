@@ -12,6 +12,7 @@ sequence: 52
 ---
 
 # Treatise LIV
+[[IsaacS.mystic-treatises.52]]
 
 OTHER EXPLANATIONS CONCERNING MAGGENANUTHA J )
 

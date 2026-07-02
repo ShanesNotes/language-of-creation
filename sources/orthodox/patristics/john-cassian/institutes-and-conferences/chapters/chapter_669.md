@@ -13,6 +13,7 @@ sequence: 669
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.669]]
 
 The words of Abbot Piamun, how monks who were novices ought to be taught by the example of their elders.
 

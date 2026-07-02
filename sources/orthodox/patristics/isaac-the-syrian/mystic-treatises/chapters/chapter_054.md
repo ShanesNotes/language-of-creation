@@ -12,6 +12,7 @@ sequence: 54
 ---
 
 # Treatise LVI
+[[IsaacS.mystic-treatises.54]]
 
 396 BEAUTIFUL CONSIDERATIONS ') CONCERNING THE
 

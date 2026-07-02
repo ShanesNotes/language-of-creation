@@ -13,6 +13,7 @@ sequence: 252
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.252]]
 
 How by reason of pride Lucifer was turned from an archangel into a devil.
 

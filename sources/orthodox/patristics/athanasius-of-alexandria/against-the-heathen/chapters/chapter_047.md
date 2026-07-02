@@ -12,6 +12,7 @@ sequence: 47
 ---
 
 # Three similes to illustrate the Word's relation to the Universe.
+[[AthanG.against-the-heathen.47]]
 
 §43. Three similes to illustrate the Word’s relation to the Universe.
 

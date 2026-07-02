@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 # On the Feast of the Nativity, VI.
+[[LeoG.selected-sermons.14]]
 
 Sermon XXVI.
 

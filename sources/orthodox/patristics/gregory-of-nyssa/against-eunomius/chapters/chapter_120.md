@@ -13,6 +13,7 @@ sequence: 120
 ---
 
 # This twelfth book gives a notable interpretation of the words of the Lord to Mary, “Touch Me not, for I am not yet ascended to My Father.”
+[[GrgNy.against-eunomius.120]]
 
 Book XII.
 

@@ -13,6 +13,7 @@ sequence: 43
 ---
 
 # How those who use food intemperately and those who use it sparingly are to be admonished.
+[[GrgDial.book-of-pastoral-rule.43]]
 
 Chapter XIX.
 

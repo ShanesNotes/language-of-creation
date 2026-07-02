@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # Chapter VIII.
+[[AnatAlx.paschal-canon.8]]
 
 VIII.
 

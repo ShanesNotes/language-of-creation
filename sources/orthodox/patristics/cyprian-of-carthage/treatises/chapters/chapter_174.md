@@ -13,6 +13,6 @@ sequence: 174
 
 # That not everything is to be done which is lawful.
 
-92. That not everything is to be done which is lawful.
+[[CypC.treatises.174:1]] 92. That not everything is to be done which is lawful.
 
 Paul, in the first Epistle to the Corinthians: “All things are lawful, but all things are not expedient: all things are lawful, but all things edify not.”

@@ -14,6 +14,7 @@ sequence: 42
 ---
 
 # The Mind Clearer When Cleansed from Sin; The Ornaments of the Mind and the Order of Virtue; Charity Deep and Full; Chastity the Last Ornament of All; The Very Use of Matrimony to Be Restrained.
+[[Meth.banquet-of-the-ten-virgins.42]]
 
 Chapter IV.—The Mind Clearer When Cleansed from Sin; The Ornaments of the Mind and the Order of Virtue; Charity Deep and Full; Chastity the Last Ornament of All; The Very Use of Matrimony to Be Restrained.
 

@@ -15,4 +15,4 @@ sequence: 24
 
 From the Third Book.
 
-13. Life is begotten of life in the same way as the river has flowed forth from the spring, and the brilliant light is ignited from the inextinguishable light.
+[[DionAlx.extant-fragments.24:1]] 13. Life is begotten of life in the same way as the river has flowed forth from the spring, and the brilliant light is ignited from the inextinguishable light.

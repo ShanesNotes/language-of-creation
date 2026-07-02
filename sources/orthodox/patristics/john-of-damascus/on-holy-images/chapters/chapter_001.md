@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # Part I: Apologia of St John Damascene Against Those Who Decry Holy Images
+[[JohnDm.on-holy-images.1]]
 
 ## Apologia Of St John Damascene Against Those Who Decry Holy Images
 

@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # The Third Theological Oration. On the Son.
+[[GrgNa.theological-orations.3]]
 
 Oration XXIX.
 

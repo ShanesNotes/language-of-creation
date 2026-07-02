@@ -58,29 +58,29 @@ raw_files:
   bytes: 3002
 cleaned_files:
 - path: chapters/chapter_001.md
-  sha256: c04b6a5d494dfea5edcc2af8738a4f2a9653997523b3220b874e6c0f5e4f7287
+  sha256: f6bd9cbb8770ea9e1cc98c246bcfe78554c0f3f226c971af96765af3bcd789b5
 - path: chapters/chapter_002.md
-  sha256: d6ffe815684b309815dc27d725ccafa4014cf5f5037891038ce237eef5a77bd3
+  sha256: b9d5c71a2127ff8a3e04617b95bf82a5d5856ab62d6992736530d39e5296b5c3
 - path: chapters/chapter_003.md
-  sha256: add6179c49334b69024c9181fd9b7ac536cdf31a452cba8129842fd167037598
+  sha256: fbc5e574ed50146a96cd0e3b6a91beb3415e843ba472d36912280f93050a9209
 - path: chapters/chapter_004.md
-  sha256: e96c2972f94a4723ffb5231209eba0130ce6a9845883a9b98fa7d017fc6b13c1
+  sha256: a64a6db06d5eea4cb5240b45399d490419e67d49fc96a43a43320bd4b50fcf28
 - path: chapters/chapter_005.md
-  sha256: 8fe411350f16946b4e463c3d43ef1a31458dbb54246c8e40e149a6a1600d612a
+  sha256: 8cf0962cd1be6577bc8e99751fbbce65e66c3cb116af1040c7075472c6d07a95
 - path: chapters/chapter_006.md
-  sha256: c484d70b054416b4f41201f5a40b12d01e5eb18cf9c28df38e4b610daddb56ad
+  sha256: 2f36fc119d3f1cc14d297d7648f20dce36c2424fee14caf3ca9033a6f3d931b7
 - path: chapters/chapter_007.md
-  sha256: b3ae5be0f8b17a4ca269d37b4b1e2bad544c55f077f0afbb3eb5910fe62bef3a
+  sha256: 0a7b66418e95e6eecdaa9078d36cf113507c3f5e5a55f9975924831dde2c59c6
 - path: chapters/chapter_008.md
-  sha256: f9669c63953a9d33a2ec4be0a2cf128e5212f74aaaff5ba381dec8f395bdca84
+  sha256: 3f961af78ac4c08dcdddc81028cf6cceed618791886b8ab0cc07986f77cc0c7b
 - path: chapters/chapter_009.md
-  sha256: 1a278d5d214f48f0ac8f304766fd2f8cc8b0a0b1f56102bb95e5f6a0c64210bd
+  sha256: 752b22b0516b6edb3d3324e03efea8048f4b559eff01cef78a86d272e8492a4e
 - path: chapters/chapter_010.md
-  sha256: 7a7b230ab3fdec6d30bce2fc195ef4d43083be94343f16581160f88893957ca3
+  sha256: b8d3f25133bc450eb50c87397542e8d2f13b34480510f83b28a54f9d6968a98d
 - path: chapters/chapter_011.md
-  sha256: bc643f6b1cce10a0468f56f15f0d2dd729f0dd8915dd9029771da9bcd10c45a9
+  sha256: 4e9723406dfce454b752c9c69284020250ead25124b97233d2efc19c036b3264
 - path: chapters/chapter_012.md
-  sha256: eb8fb9b49a6b94e83885270b4f5964bddf9f0855d58cd0d059615f453291b486
+  sha256: 16ddffd63a9116639605f7d2c238a429d13dd31f04b1935c5930174002d1264f
 - path: notes.md
   sha256: df72953460a7102d5dff180f1ea5e16643d8c423a242f1643a8eceaafd746a16
 cleanup_status: cleaned
@@ -91,6 +91,7 @@ cleanup_operations:
 - markdown_normalized
 - manifest_added
 - g015_source_depth_page_set_anchor_recorded
+- citation_anchors_added
 notes_policy: translator/editor notes separated
 notes_extracted: true
 repo_status: prepared_not_ingested

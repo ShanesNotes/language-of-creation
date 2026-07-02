@@ -12,6 +12,7 @@ sequence: 208
 ---
 
 # Secundus' System of Æons; Epiphanes; Ptolemæus.
+[[Hippol.refutation-of-all-heresies.208]]
 
 Chapter XXXIII.—Secundus’ System of Æons; Epiphanes; Ptolemæus.
 

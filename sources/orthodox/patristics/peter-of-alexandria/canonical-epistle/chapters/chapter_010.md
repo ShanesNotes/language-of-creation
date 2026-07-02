@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 # Canon X.
+[[PetAlx.canonical-epistle.10]]
 
 Canon X.
 

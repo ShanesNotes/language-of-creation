@@ -13,6 +13,7 @@ sequence: 78
 ---
 
 #### Chapter XXXII.
+[[JohnCas.institutes-and-conferences.78]]
 
 The charge which the same Abbot Pinufius gave to a brother whom he admitted into his monastery in our presence.
 

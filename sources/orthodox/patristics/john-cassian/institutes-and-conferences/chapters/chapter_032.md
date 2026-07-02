@@ -13,6 +13,7 @@ sequence: 32
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.32]]
 
 How they do not kneel from the evening of Saturday till the evening of Sunday.
 

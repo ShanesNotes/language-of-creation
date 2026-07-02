@@ -13,6 +13,7 @@ sequence: 106
 ---
 
 # 2 Timothy 2:20,21
+[[JohnChr.pauline-epistle-homilies.106]]
 
 Homily VI.
 

@@ -13,6 +13,7 @@ sequence: 651
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.651]]
 
 The answer that Scripture truth is not to be altered on account of an offence given to the weak.
 

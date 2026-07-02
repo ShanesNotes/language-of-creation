@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # The same subject continued.
+[[AthanG.against-the-heathen.41]]
 
 §37. The same subject continued.
 

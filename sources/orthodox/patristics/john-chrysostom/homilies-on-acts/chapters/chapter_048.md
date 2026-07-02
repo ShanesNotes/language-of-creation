@@ -12,6 +12,7 @@ sequence: 48
 ---
 
 # Homily XLVII on Acts xxi. 39, 40.
+[[JohnChr.homilies-on-acts.48]]
 
 Homily XLVII.
 

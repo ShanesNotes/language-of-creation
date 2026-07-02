@@ -13,6 +13,7 @@ sequence: 773
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.773]]
 
 That although we acknowledge that we cannot be without sin, yet still we ought not to suspend ourselves from the Lord’s Communion.
 

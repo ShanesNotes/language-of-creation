@@ -13,6 +13,7 @@ sequence: 55
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.55]]
 
 The reason why the juniors are enjoined not to keep back any of their thoughts from the senior.
 

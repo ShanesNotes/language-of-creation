@@ -12,6 +12,7 @@ sequence: 104
 ---
 
 # Canon IX.
+[[Received.canons-seven-ecumenical-councils.104]]
 
 Canon IX.
 

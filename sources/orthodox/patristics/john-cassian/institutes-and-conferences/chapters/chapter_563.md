@@ -12,6 +12,7 @@ sequence: 563
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.563]]
 
 Of the main purpose of God and His daily Providence.
 

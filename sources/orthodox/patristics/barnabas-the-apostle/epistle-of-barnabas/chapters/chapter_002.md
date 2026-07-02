@@ -13,6 +13,7 @@ sequence: 2
 ---
 
 ### Chapter I.—After the salutation, the writer declares that he would communicate to his brethren something of that which he had himself received.
+[[Barn.epistle-of-barnabas.2]]
 
 All hail, ye sons and daughters, in the name of our Lord Jesus Christ, who loved us in peace.
 

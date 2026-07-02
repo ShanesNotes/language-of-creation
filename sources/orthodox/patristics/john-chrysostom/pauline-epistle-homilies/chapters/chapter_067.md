@@ -13,6 +13,7 @@ sequence: 67
 ---
 
 # 1 Thessalonians 2:9-12
+[[JohnChr.pauline-epistle-homilies.67]]
 
 Homily III.
 

@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # Treatise XXVII
+[[IsaacS.mystic-treatises.26]]
 
 195 IN HOW MANY DIFFERENT WAYS THE SIGHT OF INCORPOREAL BEINGS IS RECEIVED BY
 

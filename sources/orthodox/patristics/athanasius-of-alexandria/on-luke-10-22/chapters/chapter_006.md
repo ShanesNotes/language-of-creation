@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # The same text further explained.
+[[AthanG.on-luke-10-22.6]]
 
 §5. The same text further explained.
 

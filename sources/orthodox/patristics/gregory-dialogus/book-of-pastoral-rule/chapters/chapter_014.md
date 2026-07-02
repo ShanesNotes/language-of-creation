@@ -13,6 +13,7 @@ sequence: 14
 ---
 
 # That the ruler should be a near neighbour to every one in compassion, and exalted above all in contemplation.
+[[GrgDial.book-of-pastoral-rule.14]]
 
 Chapter V.
 

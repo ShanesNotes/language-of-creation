@@ -12,6 +12,7 @@ sequence: 111
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.111]]
 
 Of the inward peace of a monk, and of spiritual abstinence.
 

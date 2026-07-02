@@ -12,6 +12,7 @@ sequence: 350
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.350]]
 
 That faith itself must be given us by the Lord.
 

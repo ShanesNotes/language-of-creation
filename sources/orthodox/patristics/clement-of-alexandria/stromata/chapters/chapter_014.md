@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 # Chapter II.—The Son the Ruler and Saviour of All.
+[[ClemA.stromata.14]]
 
 To know God is, then, the first step of faith; then, through confidence in the teaching of the Saviour, to consider the doing of wrong in any way as not suitable to the knowledge of God.
 

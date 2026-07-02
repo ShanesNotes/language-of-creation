@@ -12,6 +12,7 @@ sequence: 62
 ---
 
 # Sect of the Elchasaites; Hippolytus' Opposition to It.
+[[Hippol.refutation-of-all-heresies.62]]
 
 Chapter VIII.—Sect of the Elchasaites; Hippolytus’ Opposition to It.
 

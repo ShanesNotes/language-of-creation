@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 4
 
-4. The petty exactitude of these men about syllables and words is not,
+[[BasilG.de-spiritu-sancto.2:1]] 4. The petty exactitude of these men about syllables and words is not,
 as might be supposed, simple and straightforward; nor is the mischief
 to which it tends a small one. There is involved a deep and covert
 design against true religion. Their pertinacious contention is to show

@@ -12,6 +12,7 @@ sequence: 185
 ---
 
 # Canon XC.
+[[Received.canons-seven-ecumenical-councils.185]]
 
 Canon XC.
 

@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 ## EARLY LITURGIES.
+[[Liturg.divine-liturgy-of-st-james.1]]
 
 ### The Divine Liturgy of James the Holy Apostle and Brother of the Lord.
 

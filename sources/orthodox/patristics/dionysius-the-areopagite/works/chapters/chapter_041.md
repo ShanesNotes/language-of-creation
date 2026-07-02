@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 ### CAPUT XI.
+[[DionAr.works.41]]
 
 For what reason all the Heavenly Beings, in common, are called Heavenly Powers.
 

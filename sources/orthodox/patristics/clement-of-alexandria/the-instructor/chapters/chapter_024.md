@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # Chapter VIII.—On the Use of Ointments and Crowns.
+[[ClemA.the-instructor.24]]
 
 The use of crowns and ointments is not necessary for us; for it impels to pleasures and indulgences, especially on the approach of night. I know that the woman brought to the sacred supper “an alabaster box of ointment,” and anointed the feet of the Lord, and refreshed Him; and I know that the ancient kings of the Hebrews were crowned with gold and precious stones. But the woman not having yet received the Word (for she was still a sinner), honoured the Lord with what she thought the most precious thing in her possession—the ointment; and with the ornament of her person, with her hair, she wiped off the superfluous ointment, while she expended on the Lord tears of repentance: “wherefore her sins are forgiven.”
 

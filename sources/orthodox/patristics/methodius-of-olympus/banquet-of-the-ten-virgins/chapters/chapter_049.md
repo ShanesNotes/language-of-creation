@@ -12,6 +12,7 @@ sequence: 49
 ---
 
 # The Vow of Chastity, and Its Rites in the Law; Vines, Christ, and the Devil.
+[[Meth.banquet-of-the-ten-virgins.49]]
 
 Chapter V.—The Vow of Chastity, and Its Rites in the Law; Vines, Christ, and the Devil.
 

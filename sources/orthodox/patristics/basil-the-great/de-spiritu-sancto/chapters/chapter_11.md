@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 27
 
-27. "Who hath woe? Who hath sorrow?" [939] For whom is distress and
+[[BasilG.de-spiritu-sancto.11:1]] 27. "Who hath woe? Who hath sorrow?" [939] For whom is distress and
 darkness? For whom eternal doom? Is it not for the transgressors?
 For them that deny the faith? And what is the proof of their denial?
 Is it not that they have set at naught their own confessions? And when
@@ -59,7 +59,7 @@ call upon the Father, save by the Spirit of adoption.
 
 ### Section 9
 
-9. In this passage in St. Basil "God" is the reading of three mss. at
+[[BasilG.de-spiritu-sancto.11:2]] 9. In this passage in St. Basil "God" is the reading of three mss. at
 Paris, that at Moscow, that at the Bodleian, and that at Vienna. "Son"
 is read by Regius III., Regius I., Regius IV., and Regius V. in Paris,
 the three last being all of the 14th century, the one in the British

@@ -12,6 +12,7 @@ sequence: 91
 ---
 
 # Excursus on the Later History of Canon XXVIII.
+[[Received.canons-seven-ecumenical-councils.91]]
 
 Excursus on the Later History of Canon XXVIII.
 

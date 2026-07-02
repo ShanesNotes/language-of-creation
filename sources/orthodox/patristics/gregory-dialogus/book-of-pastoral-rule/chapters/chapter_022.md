@@ -13,6 +13,7 @@ sequence: 22
 ---
 
 # That sometimes some laudably desire the office of preaching, while others, as laudably, are drawn to it by compulsion.
+[[GrgDial.book-of-pastoral-rule.22]]
 
 Chapter VII.
 

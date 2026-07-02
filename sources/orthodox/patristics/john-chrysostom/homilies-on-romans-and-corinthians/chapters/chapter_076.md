@@ -12,6 +12,7 @@ sequence: 76
 ---
 
 # Homily XL
+[[JohnChr.homilies-on-romans-and-corinthians.76]]
 
 Homily XL.
 

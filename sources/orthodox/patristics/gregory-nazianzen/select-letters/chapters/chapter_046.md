@@ -12,6 +12,7 @@ sequence: 46
 ---
 
 # Letter XLII.
+[[GrgNa.select-letters.46]]
 
 §3. To Eusebius Bishop of Samosata.
 

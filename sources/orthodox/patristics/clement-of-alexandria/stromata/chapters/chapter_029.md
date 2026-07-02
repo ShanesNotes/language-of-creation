@@ -12,6 +12,7 @@ sequence: 29
 ---
 
 # Chapter IV.—The Heathens Made Gods Like Themselves, Whence Springs All Superstition.
+[[ClemA.stromata.29]]
 
 Now, as the Greeks represent the gods as possessing human forms, so also do they as possessing human passions. And as each of them depict their forms similar to themselves, as Xenophanes says, “Ethiopians as black and apes, the Thracians ruddy and tawny;” so also they assimilate their souls to those who form them: the Barbarians, for instance, who make them savage and wild; and the Greeks, who make them more civilized, yet subject to passion.
 

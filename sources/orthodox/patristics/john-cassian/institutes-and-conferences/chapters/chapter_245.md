@@ -13,6 +13,7 @@ sequence: 245
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.245]]
 
 How faults cannot be cured unless their roots and causes have been discovered.
 

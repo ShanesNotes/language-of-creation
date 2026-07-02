@@ -12,6 +12,7 @@ sequence: 99
 ---
 
 # Concerning the Antichrist.
+[[JohnDm.exposition-of-the-orthodox-faith.99]]
 
 Chapter XXVI.—Concerning the Antichrist.
 

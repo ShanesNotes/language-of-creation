@@ -13,6 +13,7 @@ sequence: 118
 ---
 
 # Chapter XVIII—The Distinction Between Clean and Unclean Animals in the Law Symbolical of the Distinction Between the Church, and Jews, and Heretics.
+[[ClemA.stromata.118]]
 
 After showing a little peep-hole to those who love to contemplate the Church from the law of sacrifices respecting clean and unclean animals (inasmuch as thus the common Jews and the heretics are distinguished mystically from the divine Church), let us bring the discourse to a close.
 

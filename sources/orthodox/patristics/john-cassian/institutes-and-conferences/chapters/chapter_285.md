@@ -13,6 +13,7 @@ sequence: 285
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.285]]
 
 Of the question of Abbot Moses, who asked what was the goal and what the end of the monk.
 

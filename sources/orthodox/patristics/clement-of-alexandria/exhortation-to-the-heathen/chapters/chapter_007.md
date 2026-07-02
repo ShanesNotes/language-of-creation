@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # Chapter VII.—The Poets Also Bear Testimony to the Truth.
+[[ClemA.exhortation-to-the-heathen.7]]
 
 Let poetry also approach to us (for philosophy alone will not suffice): poetry which is wholly occupied with falsehood—which scarcely will make confession of the truth, but will rather own to God its deviations into fable. Let whoever of those poets chooses advance first. Aratus considers that the power of God pervades all things:—
 

@@ -12,6 +12,7 @@ sequence: 205
 ---
 
 # Canon VII.
+[[Received.canons-seven-ecumenical-councils.205]]
 
 Canon VII.
 

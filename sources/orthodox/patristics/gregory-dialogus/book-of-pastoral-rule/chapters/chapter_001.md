@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # Prologue.
+[[GrgDial.book-of-pastoral-rule.1]]
 
 The Book of Pastoral Rule
 

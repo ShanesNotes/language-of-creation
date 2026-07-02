@@ -12,6 +12,7 @@ sequence: 530
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.530]]
 
 What constitutes our end and perfect bliss.
 

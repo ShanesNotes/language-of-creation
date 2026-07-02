@@ -12,6 +12,7 @@ sequence: 54
 ---
 
 # The Sethians.
+[[Hippol.refutation-of-all-heresies.54]]
 
 Chapter VII.—The Sethians.
 

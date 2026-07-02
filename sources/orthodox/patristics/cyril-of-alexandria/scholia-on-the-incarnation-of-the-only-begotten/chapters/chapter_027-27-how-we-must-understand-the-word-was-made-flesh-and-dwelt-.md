@@ -14,6 +14,7 @@ sequence: 27
 ---
 
 # 27. How we must understand The Word was made Flesh and dwelt in us, and how the Word is sent which is God, and how the Body is said to be His own.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.27]]
 
 The blessed Paul makes mention that the Only-Begotten Word of God took hold of Abraham's seed and also that He partook of flesh and blood as we. We remember too the voice of John, for he says, And the Word was made Flesh and dwelt in us. Was it therefore the aim of these men, being spiritual, to teach that the Word of God suffers change, or that it is right that He should undergo the mutation which belongs rather to the creature? so that that too which He was not, He should haply either come to of His own will, or another against His will drive Him into another nature? God forbid: for He remains the Same, excluding from His Nature every change, unknowing to suffer a shadow of turning: for That Supreme and Heavenly Nature is ever fixed in Its own.
 

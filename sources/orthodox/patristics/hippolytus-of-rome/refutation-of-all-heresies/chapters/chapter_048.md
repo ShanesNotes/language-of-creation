@@ -13,6 +13,7 @@ sequence: 48
 ---
 
 # Prodigies of the Astrologers; System of the Astronomers; Chaldean Doctrine of Circles; Distances of the Heavenly Bodies.
+[[Hippol.refutation-of-all-heresies.48]]
 
 Chapter VIII.—Prodigies of the Astrologers; System of the Astronomers; Chaldean Doctrine of Circles; Distances of the Heavenly Bodies.
 

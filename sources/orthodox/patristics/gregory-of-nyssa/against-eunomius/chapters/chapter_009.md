@@ -13,6 +13,7 @@ sequence: 9
 ---
 
 # A notice of Aetius, Eunomius' master in heresy, and of Eunomius himself, describing the origin and avocations of each.
+[[GrgNy.against-eunomius.9]]
 
 §6. A notice of Aetius, Eunomius’ master in heresy, and of Eunomius himself, describing the origin and avocations of each.
 

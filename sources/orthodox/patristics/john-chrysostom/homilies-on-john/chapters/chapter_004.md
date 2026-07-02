@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # John 1.1
+[[JohnChr.homilies-on-john.4]]
 
 Homily IV.
 

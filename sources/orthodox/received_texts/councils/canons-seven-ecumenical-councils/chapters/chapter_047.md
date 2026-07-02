@@ -12,6 +12,7 @@ sequence: 47
 ---
 
 # Excursus on the Conciliabulum of John of Antioch.
+[[Received.canons-seven-ecumenical-councils.47]]
 
 Excursus on the Conciliabulum of John of Antioch.
 

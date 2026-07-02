@@ -12,6 +12,7 @@ sequence: 723
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.723]]
 
 How he fled to a monastery when his wife would not consent.
 

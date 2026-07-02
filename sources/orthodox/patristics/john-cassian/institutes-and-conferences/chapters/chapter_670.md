@@ -12,6 +12,7 @@ sequence: 670
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.670]]
 
 How the juniors ought not to discuss the orders of the seniors.
 

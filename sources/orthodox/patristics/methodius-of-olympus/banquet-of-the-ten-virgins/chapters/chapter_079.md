@@ -12,6 +12,7 @@ sequence: 79
 ---
 
 # The Doctrine of Paul Concerning Virginity Explained.
+[[Meth.banquet-of-the-ten-virgins.79]]
 
 Chapter XIII.—The Doctrine of Paul Concerning Virginity Explained.
 

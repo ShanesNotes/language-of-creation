@@ -13,6 +13,7 @@ sequence: 79
 ---
 
 # 2 Thessalonians 2:6-9
+[[JohnChr.pauline-epistle-homilies.79]]
 
 Homily IV.
 

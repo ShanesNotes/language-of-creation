@@ -13,6 +13,7 @@ sequence: 568
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.568]]
 
 That a good will should not always be attributed to grace, nor always to man himself.
 

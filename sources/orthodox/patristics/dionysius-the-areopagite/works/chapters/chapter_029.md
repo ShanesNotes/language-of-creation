@@ -13,6 +13,7 @@ sequence: 29
 ---
 
 # Letter X. To John, Theologos, Apostle and Evangelist, imprisoned in the Isle of Patmos.
+[[DionAr.works.29]]
 
 LETTER X. To John, Theologos, Apostle and Evangelist, imprisoned in the Isle of Patmos.
 

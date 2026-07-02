@@ -22,7 +22,7 @@ faith.
 
 ### Section 1
 
-1. I have often been astonished at your feeling towards me as you do,
+[[BasilG.letters-selected.8:1]] 1. I have often been astonished at your feeling towards me as you do,
 and how it comes about that an individual so small and insignificant,
 and having, may be, very little that is lovable about him, should have
 so won your allegiance. You remind me of the claims of friendship and
@@ -48,7 +48,7 @@ contemplation. Such is my present situation.
 
 ### Section 2
 
-2. Friends godly and well beloved, do, I implore you, beware of the
+[[BasilG.letters-selected.8:2]] 2. Friends godly and well beloved, do, I implore you, beware of the
 shepherds of the Philistines; let them not choke your wills unawares;
 let them not befoul the purity of your knowledge of the faith. This is
 ever their object, not to teach simple souls lessons drawn from Holy
@@ -99,7 +99,7 @@ creature is hallowed in proportion to its virtue.
 
 ### Section 3
 
-3. We in accordance with the true doctrine speak of the Son as neither
+[[BasilG.letters-selected.8:3]] 3. We in accordance with the true doctrine speak of the Son as neither
 like, [1787] nor unlike [1788] the Father. Each of these terms is
 equally impossible, for like and unlike are predicated in relation to
 quality, and the divine is free from quality. We, on the contrary,
@@ -156,7 +156,7 @@ advance in the other, heeding the theology but neglecting the oeconomy,
 
 ### Section 4
 
-4. Now let us examine, and to the best of our ability explain, the
+[[BasilG.letters-selected.8:4]] 4. Now let us examine, and to the best of our ability explain, the
 meaning of the words of Holy Scripture, which our opponents seize and
 wrest to their own sense, and urge against us for the destruction of
 the glory of the Only-begotten. First of all take the words "I live
@@ -184,7 +184,7 @@ says. [1811]
 
 ### Section 5
 
-5. And again, "My Father is greater than I." [1812] This passage is
+[[BasilG.letters-selected.8:5]] 5. And again, "My Father is greater than I." [1812] This passage is
 also employed by the ungrateful creatures, the brood of the evil one.
 I believe that even from this passage the consubstantiality of the Son
 with the Father is set forth. For I know that comparisons may properly
@@ -216,7 +216,7 @@ the sick.
 
 ### Section 6
 
-6. It is on thy account that He knows not the hour and the day of
+[[BasilG.letters-selected.8:6]] 6. It is on thy account that He knows not the hour and the day of
 judgment. Yet nothing is beyond the ken of the real Wisdom, for "all
 things were made by Him;" [1818] and even among men no one is ignorant
 of what he has made. But this is His dispensation [1819] because of
@@ -242,7 +242,7 @@ since they whom we are eager to entertain are friends and brothers.
 
 ### Section 7
 
-7. Our Saviour's holy disciples, after getting beyond the limits of
+[[BasilG.letters-selected.8:7]] 7. Our Saviour's holy disciples, after getting beyond the limits of
 human thought, and then being purified by the word, [1823] are
 enquiring about the end, and longing to know the ultimate blessedness
 which our Lord declared to be unknown to His angels and to Himself. He
@@ -313,7 +313,7 @@ uncircumcised men, whose weapons are the wisdom of folly. [1834]
 
 ### Section 8
 
-8. Again, as is said through Solomon the Wise in the Proverbs, "He was
+[[BasilG.letters-selected.8:8]] 8. Again, as is said through Solomon the Wise in the Proverbs, "He was
 created;" and He is named "Beginning of ways" [1835] of good news,
 which lead us to the kingdom of heaven. He is not in essence and
 substance a creature, but is made a "way" according to the oeconomy.
@@ -338,7 +338,7 @@ own, taking upon Him our sufferings in His fellowship with us.
 
 ### Section 9
 
-9. But another passage is also seized by those who are fighting
+[[BasilG.letters-selected.8:9]] 9. But another passage is also seized by those who are fighting
 against God to the perversion of their hearers: I mean the words "The
 Son can do nothing of Himself." [1842] To me this saying too seems
 distinctly declaratory of the Son's being of the same nature as the
@@ -357,7 +357,7 @@ substance with the Father.
 
 ### Section 10
 
-10. This examination of the passages before us is, so far as my
+[[BasilG.letters-selected.8:10]] 10. This examination of the passages before us is, so far as my
 ability goes, sufficient. Now let us turn the discussion on those who
 attack the Holy Spirit, and cast down every high thing of their
 intellect that exalts itself against the knowledge of God. [1843] You
@@ -393,7 +393,7 @@ consubstantial with the Father and the Son?
 
 ### Section 11
 
-11. If we ought to advance our argument yet further, and turn our
+[[BasilG.letters-selected.8:11]] 11. If we ought to advance our argument yet further, and turn our
 inspection to higher themes, let us contemplate the divine nature of
 the Holy Spirit specially from the following point of view. In
 Scripture we find mention of three creations. The first is the
@@ -440,7 +440,7 @@ same nature as the Father and the Son.
 
 ### Section 12
 
-12. So much must suffice for the present on the subject of the
+[[BasilG.letters-selected.8:12]] 12. So much must suffice for the present on the subject of the
 adorable and holy Trinity. It is not now possible to extend the
 enquiry about it further. Do ye take seeds from a humble person like
 me, and cultivate the ripe ear for yourselves, for, as you know, in

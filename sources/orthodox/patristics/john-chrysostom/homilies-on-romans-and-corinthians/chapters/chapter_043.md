@@ -12,6 +12,7 @@ sequence: 43
 ---
 
 # Homily VII
+[[JohnChr.homilies-on-romans-and-corinthians.43]]
 
 Homily VII.
 

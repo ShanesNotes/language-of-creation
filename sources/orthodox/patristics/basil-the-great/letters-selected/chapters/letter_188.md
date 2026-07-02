@@ -17,6 +17,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 ---
 
 # Letter CLXXXVIII — (Canonica Prima.)
+[[BasilG.letters-selected.188]]
 
 To Amphilochius, concerning the Canons. [2612]
 "Even a fool," it is said, "when he asks questions," is counted wise.

@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # John 2.23
+[[JohnChr.homilies-on-john.24]]
 
 Homily XXIV.
 

@@ -12,6 +12,7 @@ sequence: 74
 ---
 
 # Homily XXXVIII
+[[JohnChr.homilies-on-romans-and-corinthians.74]]
 
 Homily XXXVIII.
 

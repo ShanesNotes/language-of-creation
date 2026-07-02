@@ -13,6 +13,7 @@ sequence: 2
 ---
 
 # How one who has in due order arrived at a place of rule ought to demean himself in it.
+[[GrgDial.book-of-pastoral-rule.2]]
 
 Part II.
 

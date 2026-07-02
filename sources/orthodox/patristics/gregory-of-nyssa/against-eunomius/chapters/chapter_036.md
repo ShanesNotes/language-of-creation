@@ -13,6 +13,7 @@ sequence: 36
 ---
 
 # He declares falsely that 'the manner of the generation is to be known from the intrinsic worth of the generator'.
+[[GrgNy.against-eunomius.36]]
 
 §33. He declares falsely that ‘the manner of the generation is to be known from the intrinsic worth of the generator’.
 

@@ -14,6 +14,7 @@ sequence: 19
 ---
 
 # Examination of the meaning of 'subjection:' in that he says that the nature of the Holy Spirit is subject to that of the Father and the Son. It is shewn that the Holy Spirit is of an equal, not inferior, rank to the Father and the Son.
+[[GrgNy.against-eunomius.19]]
 
 §16. Examination of the meaning of ‘subjection:’ in that he says that the nature of the Holy Spirit is subject to that of the Father and the Son. It is shewn that the Holy Spirit is of an equal, not inferior, rank to the Father and the Son.
 

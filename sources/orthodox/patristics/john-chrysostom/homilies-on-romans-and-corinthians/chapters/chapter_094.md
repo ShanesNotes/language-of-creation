@@ -12,6 +12,7 @@ sequence: 94
 ---
 
 # Homily XIII
+[[JohnChr.homilies-on-romans-and-corinthians.94]]
 
 Homily XIII.
 

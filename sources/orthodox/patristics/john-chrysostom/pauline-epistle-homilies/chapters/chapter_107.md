@@ -13,6 +13,7 @@ sequence: 107
 ---
 
 # 2 Timothy 3:1-7
+[[JohnChr.pauline-epistle-homilies.107]]
 
 Homily VII.
 

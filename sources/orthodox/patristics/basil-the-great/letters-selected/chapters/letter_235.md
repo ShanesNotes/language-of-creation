@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. Which is first in order, knowledge or faith? I reply that
+[[BasilG.letters-selected.235:1]] 1. Which is first in order, knowledge or faith? I reply that
 generally, in the case of disciples, faith precedes knowledge. But, in
 our teaching, if any one asserts knowledge to come before faith, I make
 no objection; understanding knowledge so far as is within the bounds of
@@ -39,7 +39,7 @@ this faith by worship.
 
 ### Section 2
 
-2. But the word knowledge has many meanings, and so those who make
+[[BasilG.letters-selected.235:2]] 2. But the word knowledge has many meanings, and so those who make
 sport of simpler minds, and like to make themselves remarkable by
 astounding statements (just like jugglers who get the balls out of
 sight before men's very eyes), hastily included everything in their
@@ -71,7 +71,7 @@ essence I do not know myself.
 
 ### Section 3
 
-3. Let them tell me in what sense Paul says, "Now we know in part";
+[[BasilG.letters-selected.235:3]] 3. Let them tell me in what sense Paul says, "Now we know in part";
 essence? No. This is absurd; for God is without parts. But do we
 know the whole essence? How then "When that which is perfect is come,
 then that which is in part shall be done away." [2964] Why are

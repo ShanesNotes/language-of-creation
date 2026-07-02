@@ -14,6 +14,7 @@ sequence: 63
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.63]]
 
 Of those who introduced the plan that the holy Lessons should be read in the Cœnobia while the brethren are eating, and of the strict silence which is kept among the Egyptians.
 

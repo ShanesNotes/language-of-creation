@@ -14,6 +14,7 @@ sequence: 78
 ---
 
 # He proceeds to show that there is no “variance” in the essence of the Father and the Son: wherein he expounds many forms of variation and harmony, and explains the “form,” the “seal,” and the “express image.”
+[[GrgNy.against-eunomius.78]]
 
 §8. He proceeds to show that there is no “variance” in the essence of the Father and the Son: wherein he expounds many forms of variation and harmony, and explains the “form,” the “seal,” and the “express image.”
 

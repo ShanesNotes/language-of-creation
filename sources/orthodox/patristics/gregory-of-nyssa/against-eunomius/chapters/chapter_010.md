@@ -13,6 +13,7 @@ sequence: 10
 ---
 
 # Eunomius himself proves that the confession of faith which He made was not impeached.
+[[GrgNy.against-eunomius.10]]
 
 §7. Eunomius himself proves that the confession of faith which He made was not impeached.
 

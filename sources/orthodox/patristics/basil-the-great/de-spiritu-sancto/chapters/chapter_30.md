@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 76
 
-76. To what then shall I liken our present condition? It may be
+[[BasilG.de-spiritu-sancto.30:1]] 76. To what then shall I liken our present condition? It may be
 compared, I think, to some naval battle which has arisen out of time
 old quarrels, and is fought by men who cherish a deadly hate against
 one another, of long experience in naval warfare, and eager for the
@@ -55,7 +55,7 @@ the deep.
 
 ### Section 77
 
-77. Turn now I beg you from this figurative description to the unhappy
+[[BasilG.de-spiritu-sancto.30:2]] 77. Turn now I beg you from this figurative description to the unhappy
 reality. Did it not at one time [1341] appear that the Arian schism,
 after its separation into a sect opposed to the Church of God, stood
 itself alone in hostile array? But when the attitude of our foes
@@ -122,7 +122,7 @@ orders to other people, as it is to obey any one else.
 
 ### Section 78
 
-78. So, since no human voice is strong enough to be heard in such a
+[[BasilG.de-spiritu-sancto.30:3]] 78. So, since no human voice is strong enough to be heard in such a
 disturbance, I reckon silence more profitable than speech, for if there
 is any truth in the words of the Preacher, "The words of wise men are
 heard in quiet," [1352] in the present condition of things any
@@ -154,7 +154,7 @@ our most savage warfare is with our own people.
 
 ### Section 79
 
-79. For all these reasons I ought to have kept silence, but I was
+[[BasilG.de-spiritu-sancto.30:4]] 79. For all these reasons I ought to have kept silence, but I was
 drawn in the other direction by love, which "seeketh not her own,"
 and circumstance. I was taught too by the children at Babylon, [1358]
 that, when there is no one to support the cause of true religion, we
@@ -214,9 +214,9 @@ Germanicia into Italy," i.e. the "Macrostich," or "Lengthy Creed,"
 rejected at Milan in 346. 5. The 1st Creed of Sirmium; i.e. the
 Macrostich with 26 additional clauses, 351. 6. The 2d Sirmian Creed.
 The "manifesto;" called by Athanasius (De Synod. 28) "the blasphemy,"
-357. 7. The 3d Sirmian, or "dated Creed," in the consulship of Flavius
+[[BasilG.de-spiritu-sancto.30:5]] 357. 7. The 3d Sirmian, or "dated Creed," in the consulship of Flavius
 Eusebius and Hypatius, May 22d, 359. 8. The Acacian Creed of Seleucia,
-359. 9. The Creed of Ariminum adopted at Constantinople, as revised at
+[[BasilG.de-spiritu-sancto.30:6]] 359. 9. The Creed of Ariminum adopted at Constantinople, as revised at
 Nike.
 
 called by the Ben. Editors Regius Secundus, they read for pneumatos

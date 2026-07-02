@@ -12,6 +12,7 @@ sequence: 137
 ---
 
 # Source of Marcionism; Empedocles Reasserted as the Suggester of the Heresy.
+[[Hippol.refutation-of-all-heresies.137]]
 
 Chapter XVIII.—Source of Marcionism; Empedocles Reasserted as the Suggester of the Heresy.
 

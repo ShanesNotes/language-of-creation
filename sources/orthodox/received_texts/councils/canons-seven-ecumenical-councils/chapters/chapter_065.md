@@ -12,6 +12,7 @@ sequence: 65
 ---
 
 # Canon III.
+[[Received.canons-seven-ecumenical-councils.65]]
 
 Canon III.
 

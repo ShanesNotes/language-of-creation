@@ -12,6 +12,7 @@ sequence: 79
 ---
 
 # Homily XLIII
+[[JohnChr.homilies-on-romans-and-corinthians.79]]
 
 Homily XLIII.
 

@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Canon I.
+[[DionAlx.extant-fragments.4]]
 
 V.—The Epistle to Bishop Basilides.
 

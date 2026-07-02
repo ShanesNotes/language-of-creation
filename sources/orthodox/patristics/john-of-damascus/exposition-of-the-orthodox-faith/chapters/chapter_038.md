@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 # Concerning what is Voluntary and what is Involuntary.
+[[JohnDm.exposition-of-the-orthodox-faith.38]]
 
 Chapter XXIV.—Concerning what is Voluntary and what is Involuntary.
 

@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # On the Holy Spirit.
+[[GrgNy.short-dogmatic-treatises.1]]
 
 On the Holy Spirit.
 

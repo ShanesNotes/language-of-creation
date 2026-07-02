@@ -13,6 +13,7 @@ sequence: 492
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.492]]
 
 Of the vision which a certain Elder saw concerning the restless work of a brother.
 

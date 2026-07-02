@@ -14,6 +14,7 @@ sequence: 53
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.53]]
 
 The reason why those who are admitted to a monastery are not permitted to mix at once with the congregation of the brethren, but are first committed to the guest house.
 

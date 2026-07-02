@@ -12,6 +12,7 @@ sequence: 98
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.98]]
 
 How food should be taken with regard to the aim at perfect continence.
 

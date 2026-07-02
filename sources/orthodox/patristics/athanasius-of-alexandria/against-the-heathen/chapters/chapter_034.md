@@ -14,6 +14,7 @@ sequence: 34
 ---
 
 # Proof of the existence of the rational soul. (1) Difference of man from the brutes. (2) Man's power of objective thought. Thought is to sense as the musician to his instrument. The phenomena of dreams bear this out.
+[[AthanG.against-the-heathen.34]]
 
 §31. Proof of the existence of the rational soul. (1) Difference of man from the brutes. (2) Man’s power of objective thought. Thought is to sense as the musician to his instrument. The phenomena of dreams bear this out.
 

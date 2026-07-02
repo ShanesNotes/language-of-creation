@@ -13,6 +13,7 @@ sequence: 640
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.640]]
 
 The explanation of Abbot Germanus why we wanted to stay in Egypt, and were drawn back to Syria.
 

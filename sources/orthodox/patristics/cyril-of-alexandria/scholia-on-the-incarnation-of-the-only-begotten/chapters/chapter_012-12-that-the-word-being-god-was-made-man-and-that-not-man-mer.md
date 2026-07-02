@@ -14,6 +14,7 @@ sequence: 12
 ---
 
 # 12. That the Word being God was made Man, and that not man merely honoured with bare connection was called to equal Dignity or Authority with God the Word, as some suppose.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.12]]
 
 The Divine Paul says that great is the Mystery of godliness. And this is true, for the Word was manifested in the flesh, since He is God; justified in Spirit, for in no wise is He seen to be holden by our infirmities, albeit for us made Man, for He did no sin; seen moreover of angels, for neither were they ignorant of His generation after the Flesh; He was preached moreover unto the Gentiles, as God made Man; and thus believed on in the world. And this the Divine Paul proved thus writing, Wherefore remember that ye being in time past Gentiles in the flesh who are called Uncircumcision by that which is called the Circumcision in the flesh made by hands, that at that time ye were without Christ, aliened from the commonwealth of Israel, and strangers from the covenants of promise, having no hope and without God in the world. The Gentiles were therefore without God in the world, when they were without Christ; but when they acknowledged Him to be truly and by Nature God, themselves too were acknowledged by Him confessing the faith. And He was received up into glory, Divine glory that is; for blessed David sings, God is gone up in joy. For He went up verily with Body, not in bare Godhead, for God was Incarnate.
 

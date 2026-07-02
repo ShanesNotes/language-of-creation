@@ -12,6 +12,7 @@ sequence: 208
 ---
 
 # To Eusebius, bishop of Samosata.
+[[BasilG.letters-supplement.208]]
 
 Letter CCXLI.
 

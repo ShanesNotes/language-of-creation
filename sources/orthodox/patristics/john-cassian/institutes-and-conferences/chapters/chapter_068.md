@@ -13,6 +13,7 @@ sequence: 68
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.68]]
 
 The system of the Egyptians, which is appointed for the daily service of the brethren.
 

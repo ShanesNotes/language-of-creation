@@ -12,6 +12,7 @@ sequence: 48
 ---
 
 ### CAPUT III.
+[[DionAr.works.48]]
 
 I. Concerning things accomplished in the Synaxis.
 

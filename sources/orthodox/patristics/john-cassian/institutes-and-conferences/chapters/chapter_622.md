@@ -13,6 +13,7 @@ sequence: 622
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.622]]
 
 How it is that, if our brother has any grudge against us, the gifts of our prayers are rejected by the Lord.
 

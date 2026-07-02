@@ -12,6 +12,7 @@ sequence: 97
 ---
 
 # Xenophanes; His Scepticism; His Notions of God and Nature; Believes in a Flood.
+[[Hippol.refutation-of-all-heresies.97]]
 
 Chapter XII.—Xenophanes; His Scepticism; His Notions of God and Nature; Believes in a Flood.
 

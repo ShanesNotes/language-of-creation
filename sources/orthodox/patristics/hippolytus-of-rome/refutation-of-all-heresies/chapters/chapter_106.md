@@ -13,6 +13,7 @@ sequence: 106
 ---
 
 # Quibbles of the Numerical Theorists; The Art of the Frontispicists (Physiognomy); Connection of This Art with Astrology; Type of Those Born Under Aries.
+[[Hippol.refutation-of-all-heresies.106]]
 
 Chapter XV.—Quibbles of the Numerical Theorists; The Art of the Frontispicists (Physiognomy); Connection of This Art with Astrology; Type of Those Born Under Aries.
 

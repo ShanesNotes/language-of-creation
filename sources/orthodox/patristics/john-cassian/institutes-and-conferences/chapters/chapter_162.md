@@ -12,6 +12,7 @@ sequence: 162
 ---
 
 #### Chapter XXIX.
+[[JohnCas.institutes-and-conferences.162]]
 
 How a monk can retain his poverty.
 

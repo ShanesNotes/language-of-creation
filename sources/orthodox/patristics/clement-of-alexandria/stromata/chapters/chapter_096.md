@@ -12,6 +12,7 @@ sequence: 96
 ---
 
 # Chapter XIV.—Degrees of Glory in Heaven.
+[[ClemA.stromata.96]]
 
 Such, according to David, “rest in the holy hill of God,” in the Church far on high, in which are gathered the philosophers of God, “who are Israelites indeed, who are pure in heart, in whom there is no guile;” who do not remain in the seventh seat, the place of rest, but are promoted, through the active beneficence of the divine likeness, to the heritage of beneficence which is the eighth grade; devoting themselves to the pure vision of insatiable contemplation.
 

@@ -12,6 +12,7 @@ sequence: 66
 ---
 
 # Treatise LXIX
+[[IsaacS.mystic-treatises.66]]
 
 479 HOW THE INTELLIGENT HAVE TO DWELL IN
 

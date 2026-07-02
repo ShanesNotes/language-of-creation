@@ -13,6 +13,7 @@ sequence: 634
 ---
 
 #### Chapter XXVIII.
+[[JohnCas.institutes-and-conferences.634]]
 
 How friendships entered upon by conspiracy cannot be lasting ones.
 

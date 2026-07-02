@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # To Eusebius, Archbishop of Cæsarea.
+[[GrgNa.select-letters.15]]
 
 Ep. XVII. To Eusebius, Archbishop of Cæsarea.
 

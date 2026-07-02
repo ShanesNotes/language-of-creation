@@ -13,6 +13,7 @@ sequence: 525
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.525]]
 
 Of the custom which is kept up in the Province of Egypt for signifying the time of Easter.
 

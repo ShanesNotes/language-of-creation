@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. To our right godly and holy brethren who are ministering in Italy
+[[BasilG.letters-selected.92:1]] 1. To our right godly and holy brethren who are ministering in Italy
 and Gaul, bishops of like mind with us, we, Meletius, [2310] Eusebius,
 Paul, Anthimus, [2316] Theodotus, [2317] Bithus, [2318] Abraamius,
 Abraamius, [2321] Libanius, Thalassius, Joseph, Boethus, Iatrius,
@@ -52,7 +52,7 @@ occupations, or any other human interests.
 
 ### Section 2
 
-2. It is not only one Church which is in peril, nor yet two or three
+[[BasilG.letters-selected.92:2]] 2. It is not only one Church which is in peril, nor yet two or three
 which have fallen under this terrible storm. The mischief of this
 heresy spreads almost from the borders of Illyricum to the Thebaid.
 Its bad seeds were first sown by the infamous Arius; they then took
@@ -97,7 +97,7 @@ from the Lord.
 
 ### Section 3
 
-3. What lamentation can match these woes? What springs of tears are
+[[BasilG.letters-selected.92:3]] 3. What lamentation can match these woes? What springs of tears are
 sufficient for them? While, then, some men do seem to stand, while yet
 a trace of the old state of things is left, before utter shipwreck
 comes upon the Churches, hasten to us, hasten to us now, true brothers,

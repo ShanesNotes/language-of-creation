@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # A Refutation of This Dogma on the Ground of Familiar Human Analogies.
+[[DionAlx.extant-fragments.6]]
 
 II. A Refutation of This Dogma on the Ground of Familiar Human Analogies.
 

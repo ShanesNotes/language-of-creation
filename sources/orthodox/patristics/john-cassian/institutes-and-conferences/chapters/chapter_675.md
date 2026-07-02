@@ -12,6 +12,7 @@ sequence: 675
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.675]]
 
 Of a fourth sort of monks.
 

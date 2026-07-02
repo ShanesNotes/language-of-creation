@@ -14,6 +14,7 @@ sequence: 47
 ---
 
 # The second book declares the Incarnation of God the Word, and the faith delivered by the Lord to His disciples, and asserts that the heretics who endeavour to overthrow this faith and devise other additional names are of their father the devil.
+[[GrgNy.against-eunomius.47]]
 
 Book II.
 

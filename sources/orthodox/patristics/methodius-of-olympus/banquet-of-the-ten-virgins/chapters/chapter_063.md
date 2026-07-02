@@ -13,6 +13,7 @@ sequence: 63
 ---
 
 # The Child of the Woman in the Apocalypse Not Christ, But the Faithful Who are Born in the Laver.
+[[Meth.banquet-of-the-ten-virgins.63]]
 
 Chapter VII.—The Child of the Woman in the Apocalypse Not Christ, But the Faithful Who are Born in the Laver.
 

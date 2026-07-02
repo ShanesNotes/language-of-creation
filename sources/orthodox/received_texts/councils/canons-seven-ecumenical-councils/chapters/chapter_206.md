@@ -12,6 +12,7 @@ sequence: 206
 ---
 
 # Canon VIII.
+[[Received.canons-seven-ecumenical-councils.206]]
 
 Canon VIII.
 

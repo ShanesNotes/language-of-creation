@@ -12,6 +12,7 @@ sequence: 73
 ---
 
 # John 13.36
+[[JohnChr.homilies-on-john.73]]
 
 Homily LXXIII.
 

@@ -13,6 +13,7 @@ sequence: 15
 ---
 
 # (For 346.) Coss. Augustus Constantius IV, Constans III; Præf. the same Nestorius; Indict. iv; Easter-day iii Kal. Apr., iv Pharmuthi; Moon 21; Æra Dioclet. 62.
+[[AthanG.festal-and-personal-letters.15]]
 
 Letter XVIII.—(For 346.) Coss. Augustus Constantius IV, Constans III; Præf. the same Nestorius; Indict. iv; Easter-day iii Kal. Apr., iv Pharmuthi; Moon 21; Æra Dioclet. 62.
 

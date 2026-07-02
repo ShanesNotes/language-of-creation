@@ -12,6 +12,7 @@ sequence: 391
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.391]]
 
 How vainglory may be useful to us.
 

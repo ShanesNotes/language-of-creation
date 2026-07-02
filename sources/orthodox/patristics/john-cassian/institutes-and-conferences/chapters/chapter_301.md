@@ -12,6 +12,7 @@ sequence: 301
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.301]]
 
 Comparison of a soul and a millstone.
 

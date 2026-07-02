@@ -13,6 +13,7 @@ sequence: 12
 ---
 
 # Chapter X. Of the modification in the observances which may be permitted in accordance with the character of the climate or the custom of the district.
+[[JohnCas.institutes-and-conferences.12]]
 
 Chapter X.
 

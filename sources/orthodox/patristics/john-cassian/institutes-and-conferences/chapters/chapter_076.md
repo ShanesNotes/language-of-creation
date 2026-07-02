@@ -14,6 +14,7 @@ sequence: 76
 ---
 
 #### Chapter XXX.
+[[JohnCas.institutes-and-conferences.76]]
 
 Of the humility of Abbot Pinufius, who left a very famous Cœnobium over which he presided as Presbyter, and out of the love of subjection sought a distant monastery where he could be received as a novice.
 

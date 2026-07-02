@@ -13,6 +13,7 @@ sequence: 16
 ---
 
 # Of those who are able to profit others by virtuous example in supreme rule, but fly from it in pursuit of their own ease.
+[[GrgDial.book-of-pastoral-rule.16]]
 
 Chapter V.
 

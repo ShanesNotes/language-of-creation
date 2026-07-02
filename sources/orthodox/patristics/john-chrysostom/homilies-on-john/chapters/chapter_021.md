@@ -12,6 +12,7 @@ sequence: 21
 ---
 
 # John 1.49,50
+[[JohnChr.homilies-on-john.21]]
 
 Homily XXI.
 

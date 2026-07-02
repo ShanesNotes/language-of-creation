@@ -12,6 +12,7 @@ sequence: 76
 ---
 
 # John 14.31; 15.1
+[[JohnChr.homilies-on-john.76]]
 
 Homily LXXVI.
 

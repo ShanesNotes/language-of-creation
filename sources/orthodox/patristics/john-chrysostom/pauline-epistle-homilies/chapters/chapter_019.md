@@ -13,6 +13,7 @@ sequence: 19
 ---
 
 # Ephesians 4:4
+[[JohnChr.pauline-epistle-homilies.19]]
 
 Homily X.
 

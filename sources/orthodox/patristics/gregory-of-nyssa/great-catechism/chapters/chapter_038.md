@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 # Chapter XXXV
+[[GrgNy.great-catechism.38]]
 
 Chapter XXXV.
 

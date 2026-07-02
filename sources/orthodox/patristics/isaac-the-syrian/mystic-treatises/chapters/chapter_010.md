@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 # Treatise XI
+[[IsaacS.mystic-treatises.10]]
 
 WHEREBY THE BEAUTY OF SOLITARY LIFE IS TO
 

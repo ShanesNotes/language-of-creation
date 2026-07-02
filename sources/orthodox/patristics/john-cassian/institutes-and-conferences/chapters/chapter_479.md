@@ -13,6 +13,7 @@ sequence: 479
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.479]]
 
 Of the fact that devils cannot prevail at all against men unless they have first secured possession of their minds.
 

@@ -13,6 +13,7 @@ sequence: 17
 ---
 
 # Ephesians 4:1,2
+[[JohnChr.pauline-epistle-homilies.17]]
 
 Homily VIII.
 

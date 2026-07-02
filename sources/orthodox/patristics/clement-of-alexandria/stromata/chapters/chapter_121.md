@@ -12,6 +12,7 @@ sequence: 121
 ---
 
 # Chapter XX.—A Good Wife.
+[[ClemA.stromata.121]]
 
 The woman who, with propriety, loves her husband, Euripides describes, while admonishing,—
 

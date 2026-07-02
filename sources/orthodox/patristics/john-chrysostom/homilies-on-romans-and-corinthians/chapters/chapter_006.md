@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # Homily III on Rom. i. 18.
+[[JohnChr.homilies-on-romans-and-corinthians.6]]
 
 Homily III.
 

@@ -12,5 +12,6 @@ sequence: 3
 ---
 
 ### III.
+[[Received.fragments-of-papias.3]]
 
 Judas walked about in this world a sad example of impiety; for his body having swollen to such an extent that he could not pass where a chariot could pass easily, he was crushed by the chariot, so that his bowels gushed out.

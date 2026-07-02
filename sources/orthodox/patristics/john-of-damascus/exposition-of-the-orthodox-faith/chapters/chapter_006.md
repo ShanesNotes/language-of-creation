@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # Concerning the Word and the Son of God: a reasoned proof.
+[[JohnDm.exposition-of-the-orthodox-faith.6]]
 
 Chapter VI.—Concerning the Word and the Son of God: a reasoned proof.
 

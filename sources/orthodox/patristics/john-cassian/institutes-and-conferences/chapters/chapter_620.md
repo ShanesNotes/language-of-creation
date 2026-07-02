@@ -12,6 +12,7 @@ sequence: 620
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.620]]
 
 On the different grades of love.
 

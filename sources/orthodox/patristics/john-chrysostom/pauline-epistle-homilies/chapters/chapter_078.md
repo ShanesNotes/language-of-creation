@@ -13,6 +13,7 @@ sequence: 78
 ---
 
 # 2 Thessalonians 1:9,10
+[[JohnChr.pauline-epistle-homilies.78]]
 
 Homily III.
 

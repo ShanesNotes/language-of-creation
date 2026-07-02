@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 ### CAPUT V.
+[[DionAr.works.5]]
 
 Concerning Being—in which also concerning Exemplars.
 

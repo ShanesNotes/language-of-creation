@@ -12,6 +12,7 @@ sequence: 150
 ---
 
 # Canon LV.
+[[Received.canons-seven-ecumenical-councils.150]]
 
 Canon LV.
 

@@ -12,6 +12,7 @@ sequence: 169
 ---
 
 # Canon LXXIV.
+[[Received.canons-seven-ecumenical-councils.169]]
 
 Canon LXXIV.
 

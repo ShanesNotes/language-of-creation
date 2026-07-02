@@ -12,6 +12,7 @@ sequence: 70
 ---
 
 # Canon VIII.
+[[Received.canons-seven-ecumenical-councils.70]]
 
 Canon VIII.
 

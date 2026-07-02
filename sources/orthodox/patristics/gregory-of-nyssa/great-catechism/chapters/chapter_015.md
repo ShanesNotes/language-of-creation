@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # Chapter XII
+[[GrgNy.great-catechism.15]]
 
 Chapter XII.
 

@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # To Basil.
+[[GrgNa.select-letters.26]]
 
 Ep. L. To Basil.
 

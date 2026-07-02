@@ -12,6 +12,7 @@ sequence: 79
 ---
 
 # Elchasai's Mode of Administering Baptism; Formularies.
+[[Hippol.refutation-of-all-heresies.79]]
 
 Chapter X.—Elchasai’s Mode of Administering Baptism; Formularies.
 

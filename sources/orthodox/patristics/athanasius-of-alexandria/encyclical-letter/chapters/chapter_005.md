@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # Outrages on Good Friday and Easter Day, 339.
+[[AthanG.encyclical-letter.5]]
 
 §4. Outrages on Good Friday and Easter Day, 339.
 

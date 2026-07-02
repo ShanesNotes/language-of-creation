@@ -13,6 +13,7 @@ sequence: 93
 ---
 
 # 1 Timothy 4:1-3
+[[JohnChr.pauline-epistle-homilies.93]]
 
 Homily XII.
 

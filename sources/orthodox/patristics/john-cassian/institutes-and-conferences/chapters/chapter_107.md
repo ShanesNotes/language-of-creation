@@ -13,6 +13,7 @@ sequence: 107
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.107]]
 
 That the foundation and basis of the spiritual combat must be laid in the struggle against gluttony.
 

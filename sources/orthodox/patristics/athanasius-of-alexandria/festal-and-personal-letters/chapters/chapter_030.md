@@ -13,6 +13,7 @@ sequence: 30
 ---
 
 # (For 372.) And again, from the forty-fourth Letter, of which the commencement is, 'All that our Lord and Saviour Jesus Christ did instead of us and for us.'
+[[AthanG.festal-and-personal-letters.30]]
 
 From Letter XLIV.—(For 372.) And again, from the forty-fourth Letter, of which the commencement is, ‘All that our Lord and Saviour Jesus Christ did instead of us and for us.’
 

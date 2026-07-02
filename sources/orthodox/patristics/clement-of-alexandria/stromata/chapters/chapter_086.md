@@ -12,6 +12,7 @@ sequence: 86
 ---
 
 # Chapter XIII.—All Sects of Philosophy Contain a Germ of Truth.
+[[ClemA.stromata.86]]
 
 Since, therefore, truth is one (for falsehood has ten thousand by-paths); just as the Bacchantes tore asunder the limbs of Pentheus, so the sects both of barbarian and Hellenic philosophy have done with truth, and each vaunts as the whole truth the portion which has fallen to its lot. But all, in my opinion, are illuminated by the dawn of Light. Let all, therefore, both Greeks and barbarians, who have aspired after the truth,—both those who possess not a little, and those who have any portion,—produce whatever they have of the word of truth.
 

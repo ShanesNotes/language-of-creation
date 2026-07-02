@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # To Athanasius, father of Athanasius bishop of Ancyra.
+[[BasilG.letters-supplement.20]]
 
 Letter XXIV.
 

@@ -13,6 +13,7 @@ sequence: 1
 ---
 
 # Opening Fragment
+[[CyrAl.against-the-synousiasts-fragments.1]]
 
 A long discourse has already been made by us.
 

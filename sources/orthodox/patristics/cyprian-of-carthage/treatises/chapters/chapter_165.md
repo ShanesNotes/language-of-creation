@@ -13,6 +13,6 @@ sequence: 165
 
 # That a tuft of hair is not to be worn on the head.
 
-83. That a tuft of hair is not to be worn on the head.
+[[CypC.treatises.165:1]] 83. That a tuft of hair is not to be worn on the head.
 
 In Leviticus: “Ye shall not make a tuft from the hair of your head.”

@@ -13,7 +13,7 @@ sequence: 32
 
 # Letter of Constantius to the Ethiopians against Frumentius.
 
-31. Letter of Constantius to the Ethiopians against Frumentius.
+[[AthanG.apology-to-the-emperor-constantius.32:1]] 31. Letter of Constantius to the Ethiopians against Frumentius.
 
 The following is the letter which was written to the Princes of Auxumis respecting Frumentius, Bishop of that place.
 

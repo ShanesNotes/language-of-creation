@@ -12,6 +12,7 @@ sequence: 202
 ---
 
 # Canon IV.
+[[Received.canons-seven-ecumenical-councils.202]]
 
 Canon IV.
 

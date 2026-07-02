@@ -17,6 +17,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 ---
 
 # Letter CCLVI — To the very well beloved and reverend brethren the presbyters Acacius,
+[[BasilG.letters-selected.256]]
 
 Aetius, Paulus, and Silvanus; the deacons Silvinus and Lucius, and the
 rest of the brethren the monks, Basil, the bishop. [3124]

@@ -13,6 +13,7 @@ sequence: 1
 ---
 
 # That Christ Is One
+[[CyrAl.that-christ-is-one.1]]
 
 A. There shall no satiety of holy teachings ever come to them who are truly sound in mind and who have gathered the life-giving knowledge into their understanding. For it is written, Not by bread alone shall a man live but by every word that goeth forth through the mouth of God. For the mind's nourishment and spiritual bread which stayeth man's heart, as is sung in the book of Psalms, is the word which is from God.
 

@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 #### Sec. I.—On Helping the Poor.
+[[Received.apostolic-constitutions.14]]
 
 I. When any Christian becomes an orphan, whether it be a young man or a maid, it is good that some one of the brethren who is without a child should take the young man, and esteem him in the place of a son; and he that has a son about the same age, and that is marriageable, should marry the maid to him: for they which do so perform a great work, and become fathers to the orphans, and shall receive the reward of this charity from the Lord God. But if any one that walks in the way of man-pleasing is rich, and therefore is ashamed of orphans, the Father of orphans and Judge of widows will make provision for the orphans, but himself shall have such an heir as will spend what he has spared; and it shall happen to him according as it is said: “What things the holy people have not eaten, those shall the Assyrians eat.” As also Isaiah says: “Your land, strangers devour it in your presence.”
 

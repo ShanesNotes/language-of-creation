@@ -12,6 +12,7 @@ sequence: 62
 ---
 
 # Treatise LXIV
+[[IsaacS.mystic-treatises.62]]
 
 ON THE MANY VARYING STATES WHICH CLING TO THE MIND AND ARE PURIFIED BY PRAYER
 

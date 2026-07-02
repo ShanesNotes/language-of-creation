@@ -12,6 +12,7 @@ sequence: 21
 ---
 
 # Concerning light, fire, the luminaries, sun, moon and stars.
+[[JohnDm.exposition-of-the-orthodox-faith.21]]
 
 Chapter VII.—Concerning light, fire, the luminaries, sun, moon and stars.
 

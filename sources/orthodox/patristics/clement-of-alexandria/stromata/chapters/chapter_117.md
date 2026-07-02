@@ -12,6 +12,7 @@ sequence: 117
 ---
 
 # Chapter XVIII.—The Use of Philosophy to the Gnostic.
+[[ClemA.stromata.117]]
 
 Now our Gnostic always occupies himself with the things of highest importance. But if at any time he has leisure and time for relaxation from what is of prime consequence, he applies himself to Hellenic philosophy in preference to other recreation, feasting on it as a kind of dessert at supper. Not that he neglects what is superior; but that he takes this in addition, as long as proper, for the reasons I mentioned above. But those who give their mind to the unnecessary and superfluous points of philosophy, and addict themselves to wrangling sophisms alone, abandon what is necessary and most essential, pursuing plainly the shadows of words.
 

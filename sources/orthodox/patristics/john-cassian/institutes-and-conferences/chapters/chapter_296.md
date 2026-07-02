@@ -13,6 +13,7 @@ sequence: 296
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.296]]
 
 The answer concerning the direction of the heart towards and concerning the kingdom of God and the kingdom of the devil.
 

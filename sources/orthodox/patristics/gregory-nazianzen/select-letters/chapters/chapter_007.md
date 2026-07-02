@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # To Basil His Comrade.
+[[GrgNa.select-letters.7]]
 
 Division II.
 

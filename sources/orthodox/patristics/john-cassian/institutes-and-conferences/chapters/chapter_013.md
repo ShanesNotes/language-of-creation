@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.13]]
 
 Of the Spiritual Girdle and its Mystical Meaning.
 

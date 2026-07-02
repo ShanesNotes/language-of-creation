@@ -12,6 +12,7 @@ sequence: 94
 ---
 
 # The Montanists; Priscilla and Maximilla Their Prophetesses; Some of Them Noetians.
+[[Hippol.refutation-of-all-heresies.94]]
 
 Chapter XII.—The Montanists; Priscilla and Maximilla Their Prophetesses; Some of Them Noetians.
 

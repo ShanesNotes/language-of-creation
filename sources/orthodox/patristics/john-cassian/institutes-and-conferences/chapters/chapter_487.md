@@ -12,6 +12,7 @@ sequence: 487
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.487]]
 
 Introduction to the Conference.
 

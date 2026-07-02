@@ -34,7 +34,7 @@ raw_files:
   bytes: 476
 cleaned_files:
 - path: chapters/chapter_001.md
-  sha256: 91d0a89da0837a563518eddd50267e63f7b7d05339b6f0f618e8c2d6808d5449
+  sha256: faf1e6c99d3d257a6ea64f5fc77a8aefc6822179cb4fac7d47ffc1dfb4f2218f
 - path: notes.md
   sha256: 3f3937a047f9d642d4b861c63fa65db68ee94979f14d40a380503a4a709f337f
 cleanup_status: cleaned
@@ -44,6 +44,7 @@ cleanup_operations:
 - notes_separated
 - markdown_normalized
 - manifest_added
+- citation_anchors_added
 notes_policy: translator/editor notes separated
 notes_extracted: true
 repo_status: prepared_not_ingested

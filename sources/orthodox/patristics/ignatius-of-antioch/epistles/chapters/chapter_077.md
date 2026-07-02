@@ -12,6 +12,7 @@ sequence: 77
 ---
 
 ## The Epistle of Ignatius to the Smyrnæans Shorter and Longer Versions.
+[[IgnAnt.epistles.77]]
 
 Ignatius, who is also called Theophorus, to the Church of God the Father, and of the beloved Jesus Christ, which has through mercy obtained every kind of gift, which is filled with faith and love, and is deficient in no gift, most worthy of God, and adorned with holiness: the Church which is at Smyrna, in Asia, wishes abundance of happiness, through the immaculate Spirit and word of God.
 

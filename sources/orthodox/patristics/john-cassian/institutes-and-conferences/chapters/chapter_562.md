@@ -12,6 +12,7 @@ sequence: 562
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.562]]
 
 That without the grace of God we cannot make any diligent efforts.
 

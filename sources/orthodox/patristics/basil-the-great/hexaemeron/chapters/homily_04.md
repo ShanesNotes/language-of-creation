@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. There are towns where the inhabitants, from dawn to eve, feast
+[[BasilG.hexaemeron.4:1]] 1. There are towns where the inhabitants, from dawn to eve, feast
 their eyes on the tricks of innumerable conjurors. They are never
 tired of hearing dissolute songs which cause much impurity to spring up
 in their souls, and they are often called happy, because they neglect
@@ -55,7 +55,7 @@ I have just read will show you.
 
 ### Section 2
 
-2. "And God said, Let the waters under the heaven be gathered together
+[[BasilG.hexaemeron.4:2]] 2. "And God said, Let the waters under the heaven be gathered together
 unto one place, and let the dry land appear, and it was so." And the
 water which was under the heaven gathered together unto one place; "And
 God called the dry land earth and the gathering together of the waters
@@ -97,7 +97,7 @@ into equal parts.
 
 ### Section 3
 
-3. "Let the waters be gathered together." It was ordered that it
+[[BasilG.hexaemeron.4:3]] 3. "Let the waters be gathered together." It was ordered that it
 should be the natural property of water to flow, and in obedience to
 this order, the waters are never weary in their course. In speaking
 thus, I have only in view the flowing property of waters. Some flow of
@@ -143,7 +143,7 @@ disperse.
 
 ### Section 4
 
-4. To say that the waters were gathered in one place indicates that
+[[BasilG.hexaemeron.4:4]] 4. To say that the waters were gathered in one place indicates that
 previously they were scattered in many places. The mountains,
 intersected by deep ravines, accumulated water in their valleys, when
 from every direction the waters betook themselves to the one gathering
@@ -207,7 +207,7 @@ my argument has diverted me.
 
 ### Section 5
 
-5. And God said: "Let the waters be gathered together unto one place
+[[BasilG.hexaemeron.4:5]] 5. And God said: "Let the waters be gathered together unto one place
 and let the dry land appear." He did not say let the earth appear, so
 as not to show itself again without form, mud-like, and in combination
 with the water, nor yet endued with proper form and virtue. At the
@@ -272,7 +272,7 @@ characteristic of the earth whereby to designate it.
 
 ### Section 6
 
-6. "And God saw that it was good." [1534] Scripture does not merely
+[[BasilG.hexaemeron.4:6]] 6. "And God saw that it was good." [1534] Scripture does not merely
 wish to say that a pleasing aspect of the sea presented itself to God.
 It is not with eyes that the Creator views the beauty of His works. He
 contemplates them in His ineffable wisdom. A fair sight is the sea all
@@ -301,7 +301,7 @@ the sources of the sea.
 
 ### Section 7
 
-7. Thus, in the eyes of God, the sea is good, because it makes the
+[[BasilG.hexaemeron.4:7]] 7. Thus, in the eyes of God, the sea is good, because it makes the
 under current of moisture in the depths of the earth. It is good
 again, because from all sides it receives the rivers without exceeding
 its limits. It is good, because it is the origin and source of the

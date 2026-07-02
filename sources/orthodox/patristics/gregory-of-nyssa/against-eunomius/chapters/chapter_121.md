@@ -16,6 +16,7 @@ sequence: 121
 ---
 
 # Then referring to the blasphemy of Eunomius, which had been refuted by the great Basil, where he banished the Only-begotten God to the realm of darkness, and the apology or explanation which Eunomius puts forth for his blasphemy, he shows that his present blasphemy is rendered by his apology worse than his previous one; and herein he very ably discourses of the “true” and the “unapproachable” Light.
+[[GrgNy.against-eunomius.121]]
 
 §2. Then referring to the blasphemy of Eunomius, which had been refuted by the great Basil, where he banished the Only-begotten God to the realm of darkness, and the apology or explanation which Eunomius puts forth for his blasphemy, he shows that his present blasphemy is rendered by his apology worse than his previous one; and herein he very ably discourses of the “true” and the “unapproachable” Light.
 

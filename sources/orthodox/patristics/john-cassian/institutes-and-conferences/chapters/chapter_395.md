@@ -14,6 +14,7 @@ sequence: 395
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.395]]
 
 Of the meaning of the seven nations of whose lands Israel took possession, and the reason why they are sometimes spoken of as “seven,” and sometimes as “many.”
 

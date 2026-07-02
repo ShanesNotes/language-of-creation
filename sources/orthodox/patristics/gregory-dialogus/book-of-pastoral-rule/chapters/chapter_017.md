@@ -13,6 +13,7 @@ sequence: 17
 ---
 
 # That the ruler should be, through humility, a companion of good livers, but, through the zeal of righteousness, rigid against the vices of evildoers.
+[[GrgDial.book-of-pastoral-rule.17]]
 
 Chapter VI.
 

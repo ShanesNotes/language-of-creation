@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 5
 
-5. They have, however, been led into this error by their close study
+[[BasilG.de-spiritu-sancto.3:1]] 5. They have, however, been led into this error by their close study
 of heathen writers, who have respectively applied the terms "of whom"
 and "through whom" to things which are by nature distinct. These
 writers suppose that by the term "of whom" or "of which" the matter is
@@ -70,11 +70,11 @@ quiddity (Form): to ti en einai. 2. The necessitating conditions
 or stimulator of change (Efficient): he ti proton ekinese. 4. That
 for the sake of which (Final Cause or End): to tinos heneka. Grote's
 Aristotle, I. 354. The four Aristotelian causes are thus: 1. Formal.
-2. Material. 3. Efficient. 4. Final. cf. Arist. Analyt. Post. II.
+[[BasilG.de-spiritu-sancto.3:2]] 2. Material. 3. Efficient. 4. Final. cf. Arist. Analyt. Post. II.
 xi., Metaph. I. iii., and Phys. II. iii. The six causes of Basil may
 be referred to the four of Aristotle as follows: Aristotle. 1. to ti
 en einai 2. to ex hou ginetai ti 3. he arche tes metaboles he prote
-4. to hou heneka Basil. 1. kath' ho: i.e., the form or idea
+[[BasilG.de-spiritu-sancto.3:3]] 4. to hou heneka Basil. 1. kath' ho: i.e., the form or idea
 according to which a thing is made. 2. ex hou: i.e., the matter out
 of which it is made. 3. huph' hou: i.e., the agent, using means. di'
 hou: i.e. the means. 4. di' ho: i.e., the end. en ho, or sine quâ

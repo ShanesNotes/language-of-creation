@@ -13,6 +13,7 @@ sequence: 90
 ---
 
 # Mention of the Heretic Colarbasus; Alliance Between Heresy and the Pythagorean Philosophy.
+[[Hippol.refutation-of-all-heresies.90]]
 
 Chapter XIII.—Mention of the Heretic Colarbasus; Alliance Between Heresy and the Pythagorean Philosophy.
 

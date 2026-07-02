@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # The Confessors to Cyprian.
+[[CypC.epistles.16]]
 
 Epistle XVI.
 

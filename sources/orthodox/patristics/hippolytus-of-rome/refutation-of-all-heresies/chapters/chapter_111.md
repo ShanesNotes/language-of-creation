@@ -12,6 +12,7 @@ sequence: 111
 ---
 
 # Tatian.
+[[Hippol.refutation-of-all-heresies.111]]
 
 Chapter XIV.—Tatian.
 

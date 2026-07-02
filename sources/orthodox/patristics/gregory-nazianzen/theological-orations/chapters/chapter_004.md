@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # The Fourth Theological Oration, Which is the Second Concerning the Son.
+[[GrgNa.theological-orations.4]]
 
 Oration XXX.
 

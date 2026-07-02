@@ -12,6 +12,7 @@ sequence: 185
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.185]]
 
 Of the way in which auger should be banished according to the gospel.
 

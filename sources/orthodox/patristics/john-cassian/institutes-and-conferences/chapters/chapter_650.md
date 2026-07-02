@@ -13,6 +13,7 @@ sequence: 650
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.650]]
 
 A question whether it can be without sin that our knowledge affords to weak brethren an opportunity for lying.
 

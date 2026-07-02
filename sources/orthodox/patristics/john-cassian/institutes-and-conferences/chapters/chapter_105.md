@@ -12,6 +12,7 @@ sequence: 105
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.105]]
 
 How a monk must always be eager to preserve his purity of heart.
 

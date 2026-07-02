@@ -13,6 +13,7 @@ sequence: 351
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.351]]
 
 That temperateness and the endurance of temptations must be given to us by the Lord.
 

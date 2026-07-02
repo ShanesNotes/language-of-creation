@@ -12,6 +12,7 @@ sequence: 706
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.706]]
 
 Of the method of penitence and the proof of pardon.
 

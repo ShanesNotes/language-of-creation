@@ -12,6 +12,7 @@ sequence: 28
 ---
 
 # Aristotle's General Idea.
+[[Hippol.refutation-of-all-heresies.28]]
 
 Chapter IV.—Aristotle’s General Idea.
 

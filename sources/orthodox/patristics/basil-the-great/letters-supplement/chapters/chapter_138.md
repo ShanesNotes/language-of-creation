@@ -12,6 +12,7 @@ sequence: 138
 ---
 
 # To Victor the Ex-Consul.
+[[BasilG.letters-supplement.138]]
 
 Letter CLIII.
 

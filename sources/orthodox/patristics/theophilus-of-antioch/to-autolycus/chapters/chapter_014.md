@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 # Chapter V.—Opinions of Homer and Hesiod Concerning the Gods.
+[[TheophAnt.to-autolycus.14]]
 
 So that the opinion of your philosophers and authors is discordant; for while the former have propounded the foregoing opinions, the poet Homer is found explaining the origin not only of the world, but also of the gods, on quite another hypothesis. For he says somewhere:—
 

@@ -13,6 +13,7 @@ sequence: 229
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.229]]
 
 How our seventh combat is against the spirit of vainglory, and what its nature.
 

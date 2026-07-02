@@ -12,6 +12,7 @@ sequence: 518
 ---
 
 #### Chapter XXXII.
+[[JohnCas.institutes-and-conferences.518]]
 
 Of the proof of prayer being heard.
 

@@ -12,6 +12,7 @@ sequence: 272
 ---
 
 #### Chapter XXIV.
+[[JohnCas.institutes-and-conferences.272]]
 
 Who are attacked by spiritual and who by carnal pride.
 

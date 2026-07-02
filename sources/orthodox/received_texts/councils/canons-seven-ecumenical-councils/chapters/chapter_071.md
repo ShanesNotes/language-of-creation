@@ -12,6 +12,7 @@ sequence: 71
 ---
 
 # Canon IX.
+[[Received.canons-seven-ecumenical-councils.71]]
 
 Canon IX.
 

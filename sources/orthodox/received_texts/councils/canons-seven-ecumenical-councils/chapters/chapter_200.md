@@ -12,6 +12,7 @@ sequence: 200
 ---
 
 # Canon II.
+[[Received.canons-seven-ecumenical-councils.200]]
 
 Canon II.
 

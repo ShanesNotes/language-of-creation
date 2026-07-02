@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 # The moon's age set forth in the Julian Calendar.
+[[AnatAlx.paschal-canon.13]]
 
 XIII.
 

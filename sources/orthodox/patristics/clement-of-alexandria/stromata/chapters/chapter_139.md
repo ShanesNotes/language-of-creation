@@ -13,6 +13,7 @@ sequence: 139
 ---
 
 # Chapter XXVII.—The Law, Even in Correcting and Punishing, Aims at the Good of Men.
+[[ClemA.stromata.139]]
 
 Let no, one then, run down law, as if, on account of the penalty, it were not beautiful and good. For shall he who drives away bodily disease appear a benefactor; and shall not he who attempts to deliver the soul from iniquity, as much more appear a friend, as the soul is a more precious thing than the body? Besides, for the sake of bodily health we submit to incisions, and cauterizations, and medicinal draughts; and he who administers them is called saviour and healer, even though amputating parts, not from grudge or ill-will towards the patient, but as the principles of the art prescribe, so that the sound parts may not perish along with them, and no one accuses the physician’s art of wickedness; and shall we not similarly submit, for the soul’s sake, to either banishment, or punishment, or bonds, provided only from unrighteousness we shall attain to righteousness?
 

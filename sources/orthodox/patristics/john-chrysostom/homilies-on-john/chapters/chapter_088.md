@@ -12,6 +12,7 @@ sequence: 88
 ---
 
 # John 21.15
+[[JohnChr.homilies-on-john.88]]
 
 Homily LXXXVIII.
 

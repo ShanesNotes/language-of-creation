@@ -13,6 +13,7 @@ sequence: 53
 ---
 
 # How they are to be admonished who lament sins of deed, and those who lament only sins of thought.
+[[GrgDial.book-of-pastoral-rule.53]]
 
 Chapter XXIX.
 

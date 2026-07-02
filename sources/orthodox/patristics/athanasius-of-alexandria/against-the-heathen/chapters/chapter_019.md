@@ -13,6 +13,7 @@ sequence: 19
 ---
 
 # The truth probably is, that the scandalous tales are true, while the divine attributes ascribed to them are due to the flattery of the poets.
+[[AthanG.against-the-heathen.19]]
 
 §17. The truth probably is, that the scandalous tales are true, while the divine attributes ascribed to them are due to the flattery of the poets.
 

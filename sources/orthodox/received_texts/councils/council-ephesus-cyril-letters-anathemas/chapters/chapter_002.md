@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # The Epistle of Cyril to Nestorius with the XII. Anathematisms.
+[[Received.council-ephesus-cyril-letters-anathemas.2]]
 
 The Epistle of Cyril to Nestorius with the XII. Anathematisms.
 

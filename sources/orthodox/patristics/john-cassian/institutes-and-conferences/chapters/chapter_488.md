@@ -12,6 +12,7 @@ sequence: 488
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.488]]
 
 The words of Abbot Isaac on the nature of prayer.
 

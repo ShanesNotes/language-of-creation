@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 46
 
- (46) When did people begin to abandon the worship of idols, unless it
+[[AthanG.on-the-incarnation.8:1]]  (46) When did people begin to abandon the worship of idols, unless it
  were since the very Word of God came among men? When have oracles
  ceased and become void of meaning, among the Greeks and everywhere,
  except since the Savior has revealed Himself on earth? When did those
@@ -54,7 +54,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 47
 
- (47) Again, in former times every place was full of the fraud of the
+[[AthanG.on-the-incarnation.8:2]]  (47) Again, in former times every place was full of the fraud of the
  oracles, and the utterances of those at Delphi and Dordona and in
  Boeotia and Lycia and Libya and Egypt and those of the Kabiri and the
  Pythoness were considered marvelous by the minds of men. But now, since
@@ -88,7 +88,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 48
 
- (48) These things which we have said are no mere words: they are
+[[AthanG.on-the-incarnation.8:3]]  (48) These things which we have said are no mere words: they are
  attested by actual experience. Anyone who likes may see the proof of
  glory in the virgins of Christ, and in the young men who practice
  chastity as part of their religion, and in the assurance of immortality
@@ -138,7 +138,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 49
 
- (49) What man that ever was, for instance, formed a body for himself
+[[AthanG.on-the-incarnation.8:4]]  (49) What man that ever was, for instance, formed a body for himself
  from a virgin only? Or what man ever healed so many diseases as the
  common Lord of all? Who restored that which was lacking in man's nature
  or made one blind from birth to see? Aesculapius was deified by the
@@ -172,7 +172,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 50
 
- (50) Many before Him have been kings and tyrants of the earth, history
+[[AthanG.on-the-incarnation.8:5]]  (50) Many before Him have been kings and tyrants of the earth, history
  tells also of many among the Chaldeans and Egyptians and Indians who
  were wise men and magicians. But which of those, I do not say after his
  death, but while yet in this life, was ever able so far to prevail as
@@ -211,7 +211,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 51
 
- (51) Again, who among men, either after his death or while yet living,
+[[AthanG.on-the-incarnation.8:6]]  (51) Again, who among men, either after his death or while yet living,
  taught about virginity and did not account this virtue impossible for
  human beings? But Christ our Savior and King of all has so prevailed
  with His teaching on this subject that even children not yet of lawful
@@ -244,7 +244,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 52
 
- (52) Who, then, is He Who has done these things and has united in peace
+[[AthanG.on-the-incarnation.8:7]]  (52) Who, then, is He Who has done these things and has united in peace
  those who hated each other, save the beloved Son of the Father, the
  common Savior of all, Jesus Christ, Who by His own love underwent all
  things for our salvation? Even from the beginning, moreover, this peace
@@ -278,7 +278,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 53
 
- (53) And here is another proof of the Godhead of the Savior, which is
+[[AthanG.on-the-incarnation.8:8]]  (53) And here is another proof of the Godhead of the Savior, which is
  indeed utterly amazing. What mere man or magician or tyrant or king was
  ever able by himself to do so much? Did anyone ever fight against the
  whole system of idol-worship and the whole host of demons and all magic
@@ -310,7 +310,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 54
 
- (54) As, then, he who desires to see God Who by nature is invisible and
+[[AthanG.on-the-incarnation.8:9]]  (54) As, then, he who desires to see God Who by nature is invisible and
  not to be beheld, may yet perceive and know Him through His works, so
  too let him who does not see Christ with his understanding at least
  consider Him in His bodily works and test whether they be of man or
@@ -344,7 +344,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 55
 
- (55) The substance of what we have said so far may be summarized as
+[[AthanG.on-the-incarnation.8:10]]  (55) The substance of what we have said so far may be summarized as
  follows. Since the Savior came to dwell among us, not only does
  idolatry no longer increase, but it is getting less and gradually
  ceasing to be. Similarly, not only does the wisdom of the Greeks no

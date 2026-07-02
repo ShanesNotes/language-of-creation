@@ -12,6 +12,7 @@ sequence: 85
 ---
 
 # The “Great Archon” Of Basilides.
+[[Hippol.refutation-of-all-heresies.85]]
 
 Chapter XI.—The “Great Archon” Of Basilides.
 

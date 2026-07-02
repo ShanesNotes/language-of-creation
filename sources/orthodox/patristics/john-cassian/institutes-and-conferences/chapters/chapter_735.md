@@ -13,6 +13,7 @@ sequence: 735
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.735]]
 
 A question whether the relaxation of the fast is not prejudicial to the chastity of the body.
 

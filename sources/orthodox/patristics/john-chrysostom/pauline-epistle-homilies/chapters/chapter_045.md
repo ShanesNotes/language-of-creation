@@ -13,6 +13,7 @@ sequence: 45
 ---
 
 # Philippians 3:1-3
+[[JohnChr.pauline-epistle-homilies.45]]
 
 Homily X.
 

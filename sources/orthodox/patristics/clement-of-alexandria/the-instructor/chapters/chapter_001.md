@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # Chapter I. The Office of the Instructor.
+[[ClemA.the-instructor.1]]
 
 As there are these three things in the case of man, habits, actions, and passions; habits are the department appropriated by hortatory discourse the guide to piety, which, like the ship’s keel, is laid beneath for the building up of faith; in which, rejoicing exceedingly, and abjuring our old opinions, through salvation we renew our youth, singing with the hymning prophecy, “How good is God to Israel, to such as are upright in heart!” All actions, again, are the province of preceptive discourse; while persuasive discourse applies itself to heal the passions. It is, however, one and the self-same word which rescues man from the custom of this world in which he has been reared, and trains him up in the one salvation of faith in God.
 

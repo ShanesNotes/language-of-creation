@@ -11,6 +11,8 @@ no_ingestion_performed: true
 sequence: 3
 ---
 
+[[GrgThau.acknowledged-writings.3]]
+
 Canonical Epistle.
 
 Canon I.

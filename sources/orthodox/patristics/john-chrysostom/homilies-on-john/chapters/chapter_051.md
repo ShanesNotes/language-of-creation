@@ -12,6 +12,7 @@ sequence: 51
 ---
 
 # John 7.37,38
+[[JohnChr.homilies-on-john.51]]
 
 Homily LI.
 

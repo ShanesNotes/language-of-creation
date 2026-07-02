@@ -13,6 +13,7 @@ sequence: 626
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.626]]
 
 Of the feigned patience of some who offer the other cheek to be smitten.
 

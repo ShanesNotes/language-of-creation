@@ -13,6 +13,7 @@ sequence: 372
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.372]]
 
 Of the value of the lust of the flesh against the spirit in our case.
 

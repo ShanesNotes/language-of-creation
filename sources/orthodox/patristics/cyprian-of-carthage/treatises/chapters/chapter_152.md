@@ -13,6 +13,6 @@ sequence: 152
 
 # That we must obey parents.
 
-70. That we must obey parents.
+[[CypC.treatises.152:1]] 70. That we must obey parents.
 
 In the Epistle of Paul to the Ephesians: “Children, be obedient to your parents: for this is right. Honour thy father and thy mother (which is the first command with promise), that it may be well with thee, and thou mayest be long-lived on the earth.”

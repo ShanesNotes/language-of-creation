@@ -12,6 +12,7 @@ sequence: 257
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.257]]
 
 How we too may overcome pride.
 

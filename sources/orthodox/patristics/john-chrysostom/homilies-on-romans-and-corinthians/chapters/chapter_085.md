@@ -12,6 +12,7 @@ sequence: 85
 ---
 
 # Homily IV
+[[JohnChr.homilies-on-romans-and-corinthians.85]]
 
 Homily IV.
 

@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # On the Holy Trinity, and of the Godhead of the Holy Spirit.
+[[GrgNy.short-dogmatic-treatises.2]]
 
 On the Holy Trinity, and of the Godhead of the Holy Spirit.
 

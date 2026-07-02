@@ -13,6 +13,7 @@ sequence: 60
 ---
 
 # Colossians 3:16,17
+[[JohnChr.pauline-epistle-homilies.60]]
 
 Homily IX.
 

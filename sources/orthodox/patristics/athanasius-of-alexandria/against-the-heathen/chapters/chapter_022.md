@@ -13,6 +13,7 @@ sequence: 22
 ---
 
 # But where does this supposed virtue of the image reside? in the material, or in the form, or in the maker's skill? Untenability of all these views.
+[[AthanG.against-the-heathen.22]]
 
 §20. But where does this supposed virtue of the image reside? in the material, or in the form, or in the maker’s skill? Untenability of all these views.
 

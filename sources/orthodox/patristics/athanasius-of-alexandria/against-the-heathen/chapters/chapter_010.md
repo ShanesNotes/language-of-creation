@@ -14,6 +14,7 @@ sequence: 10
 ---
 
 # The origin of idolatry is similar. The soul, materialised by forgetting God, and engrossed in earthly things, makes them into gods. The race of men descends into a hopeless depth of delusion and superstition.
+[[AthanG.against-the-heathen.10]]
 
 §8. The origin of idolatry is similar. The soul, materialised by forgetting God, and engrossed in earthly things, makes them into gods. The race of men descends into a hopeless depth of delusion and superstition.
 

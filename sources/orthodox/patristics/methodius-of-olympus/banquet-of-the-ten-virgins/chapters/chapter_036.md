@@ -13,6 +13,7 @@ sequence: 36
 ---
 
 # Some Things Here Hard and Too Slightly Treated, and Apparently Not Sufficiently Brought Out According to the Rule of Theology.
+[[Meth.banquet-of-the-ten-virgins.36]]
 
 Chapter IV.—Some Things Here Hard and Too Slightly Treated, and Apparently Not Sufficiently Brought Out According to the Rule of Theology.
 

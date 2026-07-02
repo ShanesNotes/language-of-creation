@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # The Ophites the Grand Source of Heresy.
+[[Hippol.refutation-of-all-heresies.41]]
 
 Chapter VI.—The Ophites the Grand Source of Heresy.
 

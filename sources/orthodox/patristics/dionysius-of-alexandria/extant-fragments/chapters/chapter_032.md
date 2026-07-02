@@ -15,4 +15,4 @@ sequence: 32
 
 The Conclusion of the Entire Treatise.
 
-16. In accordance with all these things, the form, moreover, and rule being received from the elders who have lived before us, we also, with a voice in accordance with them, will both acquit ourselves of thanks to you, and of the letter which we are now writing. And to God the Father, and His Son our Lord Jesus Christ, with the Holy Spirit, be glory and dominion for ever and ever. Amen.
+[[DionAlx.extant-fragments.32:1]] 16. In accordance with all these things, the form, moreover, and rule being received from the elders who have lived before us, we also, with a voice in accordance with them, will both acquit ourselves of thanks to you, and of the letter which we are now writing. And to God the Father, and His Son our Lord Jesus Christ, with the Holy Spirit, be glory and dominion for ever and ever. Amen.

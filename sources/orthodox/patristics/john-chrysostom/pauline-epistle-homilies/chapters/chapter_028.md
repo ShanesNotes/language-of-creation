@@ -13,6 +13,7 @@ sequence: 28
 ---
 
 # Ephesians 5:15,16,17
+[[JohnChr.pauline-epistle-homilies.28]]
 
 Homily XIX.
 

@@ -13,6 +13,7 @@ sequence: 213
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.213]]
 
 That he preached and taught men to work not only by his example, but also by his words.
 

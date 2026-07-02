@@ -13,6 +13,7 @@ sequence: 67
 ---
 
 # He discusses the incomprehensibility of the Divine essence, and the saying to the woman of Samaria, “Ye worship ye know not what.“
+[[GrgNy.against-eunomius.67]]
 
 §5. He discusses the incomprehensibility of the Divine essence, and the saying to the woman of Samaria, “Ye worship ye know not what.”
 

@@ -15,6 +15,7 @@ sequence: 76
 ---
 
 # The Woman with the Male Child in the Wilderness the Church; The Wilderness Belongs to Virgins and Saints; The Perfection of Numbers and Mysteries; The Equality and Perfection of the Number Six; The Number Six Related to Christ; From This Number, Too, the Creation and Harmony of the World Completed.
+[[Meth.banquet-of-the-ten-virgins.76]]
 
 Chapter XI.—The Woman with the Male Child in the Wilderness the Church; The Wilderness Belongs to Virgins and Saints; The Perfection of Numbers and Mysteries; The Equality and Perfection of the Number Six; The Number Six Related to Christ; From This Number, Too, the Creation and Harmony of the World Completed.
 

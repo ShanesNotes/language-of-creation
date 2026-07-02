@@ -12,6 +12,7 @@ sequence: 19
 ---
 
 # Chapter VI.—The Christian Alone Rich.
+[[ClemA.the-instructor.19]]
 
 Riches are then to be partaken of rationally, bestowed lovingly, not sordidly, or pompously; nor is the love of the beautiful to be turned into self-love and ostentation; lest perchance some one say to us, “His horse, or land, or domestic, or gold, is worth fifteen talents; but the man himself is dear at three coppers.”
 

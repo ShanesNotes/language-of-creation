@@ -12,6 +12,7 @@ sequence: 46
 ---
 
 # The Peratæ.
+[[Hippol.refutation-of-all-heresies.46]]
 
 Chapter VI.—The Peratæ.
 

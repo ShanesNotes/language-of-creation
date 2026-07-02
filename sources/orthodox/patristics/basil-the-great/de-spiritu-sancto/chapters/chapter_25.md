@@ -24,7 +24,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 58
 
-58. It is, however, asked by our opponents, how it is that Scripture
+[[BasilG.de-spiritu-sancto.25:1]] 58. It is, however, asked by our opponents, how it is that Scripture
 nowhere describes the Spirit as glorified together with the Father and
 the Son, but carefully avoids the use of the expression "with the
 Spirit," while it everywhere prefers to ascribe glory "in Him" as being
@@ -52,7 +52,7 @@ such a privilege.
 
 ### Section 59
 
-59. As we find both expressions in use among the faithful, we use
+[[BasilG.de-spiritu-sancto.25:2]] 59. As we find both expressions in use among the faithful, we use
 both; in the belief that full glory is equally given to the Spirit by
 both. The mouths, however, of revilers of the truth may best be
 stopped by the preposition which, while it has the same meaning as that
@@ -104,7 +104,7 @@ Father and the Spirit from the Son, by intervals of time. [1227]
 
 ### Section 60
 
-60. As compared with "in," there is this difference, that while "with"
+[[BasilG.de-spiritu-sancto.25:3]] 60. As compared with "in," there is this difference, that while "with"
 sets forth the mutual conjunction of the parties associated,--as, for
 example, of those who sail with, or dwell with, or do anything else in
 common, "in" shews their relation to that matter in which they happen

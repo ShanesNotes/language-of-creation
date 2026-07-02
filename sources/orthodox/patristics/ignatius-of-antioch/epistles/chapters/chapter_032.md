@@ -12,6 +12,7 @@ sequence: 32
 ---
 
 ### Chapter VIII.—Caution against false doctrines.
+[[IgnAnt.epistles.32]]
 
 Be not deceived with strange doctrines, nor with old fables, which are unprofitable. For if we still live according to the Jewish law, we acknowledge that we have not received grace. For the divinest prophets lived according to Christ Jesus. On this account also they were persecuted, being inspired by His grace to fully convince the unbelieving that there is one God, who has manifested Himself by Jesus Christ His Son, who is His eternal Word, not proceeding forth from silence, and who in all things pleased Him that sent Him.
 

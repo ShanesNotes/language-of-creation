@@ -12,6 +12,7 @@ sequence: 652
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.652]]
 
 How the saints have profitably employed a lie like hellebore.
 

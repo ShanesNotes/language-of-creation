@@ -13,6 +13,7 @@ sequence: 24
 ---
 
 # An Ambiguous Passage of Scripture; Not Only the Faithful But Even Prelates Sometimes Illegitimate.
+[[Meth.banquet-of-the-ten-virgins.24]]
 
 Chapter III.—An Ambiguous Passage of Scripture; Not Only the Faithful But Even Prelates Sometimes Illegitimate.
 

@@ -12,6 +12,7 @@ sequence: 65
 ---
 
 # John 11.49,50
+[[JohnChr.homilies-on-john.65]]
 
 Homily LXV.
 

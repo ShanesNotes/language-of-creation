@@ -14,6 +14,7 @@ sequence: 482
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.482]]
 
 An objection, as to how an unlawful intermingling with the daughters of Cain could be charged against the line of Seth before the prohibition of the law.
 

@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # Comparison Instituted Between the First and Second Adam.
+[[Meth.banquet-of-the-ten-virgins.25]]
 
 Chapter III.—Comparison Instituted Between the First and Second Adam.
 

@@ -12,6 +12,7 @@ sequence: 601
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.601]]
 
 How the merits of each man should not be judged by his miracles.
 

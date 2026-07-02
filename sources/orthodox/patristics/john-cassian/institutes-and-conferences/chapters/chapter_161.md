@@ -13,6 +13,7 @@ sequence: 161
 ---
 
 #### Chapter XXVIII.
+[[JohnCas.institutes-and-conferences.161]]
 
 That the victory over covetousness can only be gained by stripping one’s self bare of everything.
 

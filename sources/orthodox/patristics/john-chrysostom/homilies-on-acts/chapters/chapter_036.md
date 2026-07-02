@@ -12,6 +12,7 @@ sequence: 36
 ---
 
 # Homily XXXV on Acts xvi. 13, 14.
+[[JohnChr.homilies-on-acts.36]]
 
 Homily XXXV.
 

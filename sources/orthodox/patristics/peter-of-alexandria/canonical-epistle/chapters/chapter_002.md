@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Canon II.
+[[PetAlx.canonical-epistle.2]]
 
 Canon II.
 

@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. May the Lord, Who has brought me prompt help in my afflictions,
+[[BasilG.letters-selected.213:1]] 1. May the Lord, Who has brought me prompt help in my afflictions,
 grant you the help of the refreshment wherewith you have refreshed me
 by writing to me, rewarding you for your consolation of my humble self
 with the real and great gladness of the Spirit. For I was indeed
@@ -47,7 +47,7 @@ heart, in the great day of the appearing of our Saviour Jesus Christ.
 
 ### Section 2
 
-2. Know then that I am expecting to be summoned by the wickedness of
+[[BasilG.letters-selected.213:2]] 2. Know then that I am expecting to be summoned by the wickedness of
 the heretics to the court, in the name of peace. Learn too that on
 being so informed, this bishop [2808] wrote to me to hasten to
 Mesopotamia, and, after assembling together those who in that country

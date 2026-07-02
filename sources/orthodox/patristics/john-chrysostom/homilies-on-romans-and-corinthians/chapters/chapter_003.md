@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # The Argument
+[[JohnChr.homilies-on-romans-and-corinthians.3]]
 
 homilies
 

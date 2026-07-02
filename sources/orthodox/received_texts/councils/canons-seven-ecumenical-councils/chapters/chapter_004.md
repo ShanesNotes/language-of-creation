@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Canon II.
+[[Received.canons-seven-ecumenical-councils.4]]
 
 Canon II.
 

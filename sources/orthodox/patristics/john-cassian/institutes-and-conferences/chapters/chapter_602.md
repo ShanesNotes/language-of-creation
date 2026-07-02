@@ -12,6 +12,7 @@ sequence: 602
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.602]]
 
 How the excellence of gifts consists not in miracles but in humility.
 

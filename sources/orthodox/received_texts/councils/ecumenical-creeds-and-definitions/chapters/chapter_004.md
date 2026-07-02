@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # The Definition of Faith of the Sixth Ecumenical Council
+[[Received.ecumenical-creeds-and-definitions.4]]
 
 The Definition of Faith.
 

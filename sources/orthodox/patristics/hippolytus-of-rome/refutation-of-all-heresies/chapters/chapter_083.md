@@ -15,6 +15,7 @@ sequence: 83
 ---
 
 # Why They Call Themselves Peratæ; Their Theory of Generation Supported by an Appeal to Antiquity; Their Interpretation of the Exodus of Israel; Their System of “The Serpent;” Deduced by Them from Scripture; This the Real Import of the Doctrines of the Astrologers.
+[[Hippol.refutation-of-all-heresies.83]]
 
 Chapter XI.—Why They Call Themselves Peratæ; Their Theory of Generation Supported by an Appeal to Antiquity; Their Interpretation of the Exodus of Israel; Their System of “The Serpent;” Deduced by Them from Scripture; This the Real Import of the Doctrines of the Astrologers.
 

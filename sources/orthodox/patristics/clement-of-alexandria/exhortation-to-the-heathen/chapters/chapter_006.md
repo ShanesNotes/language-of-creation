@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # Chapter VI.—By Divine Inspiration Philosophers Sometimes Hit on the Truth.
+[[ClemA.exhortation-to-the-heathen.6]]
 
 A great crowd of this description rushes on my mind, introducing, as it were, a terrifying apparition of strange demons, speaking of fabulous and monstrous shapes, in old wives’ talk. Far from enjoining men to listen to such tales are we, who avoid the practice of soothing our crying children, as the saying is, by telling them fabulous stories, being afraid of fostering in their minds the impiety professed by those who, though wise in their own conceit, have no more knowledge of the truth than infants. For why (in the name of truth!) do you make those who believe you subject to ruin and corruption, dire and irretrievable? Why, I beseech you, fill up life with idolatrous images, by feigning the winds, or the air, or fire, or earth, or stones, or stocks, or steel, or this universe, to be gods; and, prating loftily of the heavenly bodies in this much vaunted science of astrology, not astronomy, to those men who have truly wandered, talk of the wandering stars as gods? It is the Lord of the spirits, the Lord of the fire, the Maker of the universe, Him who lighted up the sun, that I long for. I seek after God, not the works of God. Whom shall I take as a helper in my inquiry? We do not, if you have no objection, wholly disown Plato. How, then, is God to be searched out, O Plato? “For both to find the Father and Maker of this universe is a work of difficulty; and having found Him, to declare Him fully, is impossible.”
 

@@ -13,6 +13,7 @@ sequence: 45
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.45]]
 
 Of the days on which, when supper is provided for the brethren, a Psalm is not said as they assemble for the meals as is usual at dinner.
 

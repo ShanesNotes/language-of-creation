@@ -13,6 +13,7 @@ sequence: 657
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.657]]
 
 An objection, that abstinence ought to be concealed, but that things that have been declined should not be received.
 

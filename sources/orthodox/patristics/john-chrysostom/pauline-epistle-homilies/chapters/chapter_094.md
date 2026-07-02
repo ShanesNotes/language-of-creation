@@ -13,6 +13,7 @@ sequence: 94
 ---
 
 # 1 Timothy 4:11-14
+[[JohnChr.pauline-epistle-homilies.94]]
 
 Homily XIII.
 

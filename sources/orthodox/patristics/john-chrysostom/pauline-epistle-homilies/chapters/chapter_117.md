@@ -13,6 +13,7 @@ sequence: 117
 ---
 
 # Titus 3:8-11
+[[JohnChr.pauline-epistle-homilies.117]]
 
 Homily VI.
 

@@ -12,6 +12,7 @@ sequence: 32
 ---
 
 # Letter VII.
+[[GrgNa.select-letters.32]]
 
 Division III.
 

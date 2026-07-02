@@ -13,6 +13,7 @@ sequence: 574
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.574]]
 
 The decision of the fathers that free will is not equal to save a man.
 

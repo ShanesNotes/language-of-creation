@@ -15,4 +15,4 @@ sequence: 28
 
 About the Middle of the Treatise.
 
-15. If, from the fact that there are three hypostases, they say that they are divided, there are three whether they like it or no, or else let them get rid of the divine Trinity altogether.
+[[DionAlx.extant-fragments.28:1]] 15. If, from the fact that there are three hypostases, they say that they are divided, there are three whether they like it or no, or else let them get rid of the divine Trinity altogether.

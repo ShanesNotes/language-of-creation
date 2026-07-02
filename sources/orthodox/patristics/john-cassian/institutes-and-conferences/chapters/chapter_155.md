@@ -12,6 +12,7 @@ sequence: 155
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.155]]
 
 That one who actually has no money may still be deemed covetous.
 

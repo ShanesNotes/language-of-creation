@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 ### CAPUT XII.
+[[DionAr.works.12]]
 
 Concerning Holy of Holies, King of Kings, Lord of Lords, God of Gods.
 

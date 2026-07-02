@@ -12,6 +12,7 @@ sequence: 448
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.448]]
 
 Of the diminished power of the devils.
 

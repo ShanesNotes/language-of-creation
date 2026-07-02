@@ -13,6 +13,7 @@ sequence: 501
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.501]]
 
 Whether these four kinds of prayers are necessary for everyone to offer all at once or separately and in turns.
 

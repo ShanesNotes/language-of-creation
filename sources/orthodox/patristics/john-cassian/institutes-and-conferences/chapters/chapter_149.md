@@ -13,6 +13,7 @@ sequence: 149
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.149]]
 
 Of the authority under which those shelter themselves who object to stripping themselves of their goods.
 

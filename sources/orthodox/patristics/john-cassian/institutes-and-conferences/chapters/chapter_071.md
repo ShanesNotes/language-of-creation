@@ -13,6 +13,7 @@ sequence: 71
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.71]]
 
 Of the unique vase of oil thrown away by Abbot John at his senior’s command.
 

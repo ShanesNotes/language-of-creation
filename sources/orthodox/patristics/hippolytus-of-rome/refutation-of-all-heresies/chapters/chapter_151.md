@@ -13,6 +13,7 @@ sequence: 151
 ---
 
 # The Heresy of Carpocrates; Wicked Doctrines Concerning Jesus Christ; Practise Magical Arts; Adopt a Metempsychosis.
+[[Hippol.refutation-of-all-heresies.151]]
 
 Chapter XX.—The Heresy of Carpocrates; Wicked Doctrines Concerning Jesus Christ; Practise Magical Arts; Adopt a Metempsychosis.
 

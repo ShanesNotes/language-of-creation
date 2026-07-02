@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # How the impudent and bashful are to be admonished.
+[[GrgDial.book-of-pastoral-rule.24]]
 
 Chapter VII.
 

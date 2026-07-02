@@ -12,6 +12,7 @@ sequence: 167
 ---
 
 # To Eustathius, bishop of Himmeria.
+[[BasilG.letters-supplement.167]]
 
 Letter CLXXXIV.
 

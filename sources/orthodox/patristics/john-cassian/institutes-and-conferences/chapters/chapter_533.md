@@ -12,6 +12,7 @@ sequence: 533
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.533]]
 
 Of the method of continual prayer.
 

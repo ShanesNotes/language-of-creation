@@ -12,6 +12,7 @@ sequence: 217
 ---
 
 # Imitation of an Earthquake.
+[[Hippol.refutation-of-all-heresies.217]]
 
 Chapter XXXIX.—Imitation of an Earthquake.
 

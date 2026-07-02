@@ -12,6 +12,7 @@ sequence: 56
 ---
 
 # John 9.1,2
+[[JohnChr.homilies-on-john.56]]
 
 Homily LVI.
 

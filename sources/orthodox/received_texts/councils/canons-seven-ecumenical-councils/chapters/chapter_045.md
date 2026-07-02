@@ -12,6 +12,7 @@ sequence: 45
 ---
 
 # Introduction.
+[[Received.canons-seven-ecumenical-councils.45]]
 
 The Canons of the Two Hundred Holy and Blessed Fathers Who Met at Ephesus.
 

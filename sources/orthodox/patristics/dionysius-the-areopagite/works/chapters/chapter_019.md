@@ -12,6 +12,7 @@ sequence: 19
 ---
 
 ### CAPUT V.
+[[DionAr.works.19]]
 
 That the pre-eminent Cause of every object of intelligible perception is none of the objects of intelligible perception.
 

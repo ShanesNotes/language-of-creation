@@ -12,6 +12,7 @@ sequence: 59
 ---
 
 # Concerning the energies in our Lord Jesus Christ.
+[[JohnDm.exposition-of-the-orthodox-faith.59]]
 
 Chapter XV.—Concerning the energies in our Lord Jesus Christ.
 

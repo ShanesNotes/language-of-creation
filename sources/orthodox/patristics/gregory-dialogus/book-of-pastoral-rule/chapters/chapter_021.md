@@ -12,6 +12,7 @@ sequence: 21
 ---
 
 # How the wise and the dull are to be admonished.
+[[GrgDial.book-of-pastoral-rule.21]]
 
 Chapter VI.
 

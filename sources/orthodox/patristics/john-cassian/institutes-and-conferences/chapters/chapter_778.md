@@ -12,6 +12,7 @@ sequence: 778
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.778]]
 
 What sorts of work should be chosen by solitaries.
 

@@ -12,6 +12,7 @@ sequence: 722
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.722]]
 
 How Theonas exhorted his wife that she too should make her renunciation.
 

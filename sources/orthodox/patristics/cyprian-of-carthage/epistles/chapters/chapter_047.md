@@ -12,6 +12,7 @@ sequence: 47
 ---
 
 # Cornelius to Cyprian, Concerning the Faction of Novatian with His Party.
+[[CypC.epistles.47]]
 
 Epistle XLVII.
 

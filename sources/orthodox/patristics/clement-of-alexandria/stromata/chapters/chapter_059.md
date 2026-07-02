@@ -12,6 +12,7 @@ sequence: 59
 ---
 
 # Chapter IX.—Human Knowledge Necessary for the Understanding of the Scriptures.
+[[ClemA.stromata.59]]
 
 Some, who think themselves naturally gifted, do not wish to touch either philosophy or logic; nay more, they do not wish to learn natural science. They demand bare faith alone, as if they wished, without bestowing any care on the vine, straightway to gather clusters from the first. Now the Lord is figuratively described as the vine, from which, with pains and the art of husbandry, according to the word, the fruit is to be gathered.
 

@@ -13,6 +13,7 @@ sequence: 490
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.490]]
 
 Of the lightness of the soul which may be compared to a wing or feather.
 

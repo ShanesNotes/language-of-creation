@@ -13,6 +13,7 @@ sequence: 77
 ---
 
 # Why it was the Son of God, and not the Father or the Spirit, that became man: and what having became man He achieved.
+[[JohnDm.exposition-of-the-orthodox-faith.77]]
 
 Chapter IV.—Why it was the Son of God, and not the Father or the Spirit, that became man: and what having became man He achieved.
 

@@ -13,6 +13,7 @@ sequence: 43
 ---
 
 # His unsuccessful attempt to be consistent with his own statements after Basil has confuted him.
+[[GrgNy.against-eunomius.43]]
 
 §40. His unsuccessful attempt to be consistent with his own statements after Basil has confuted him.
 

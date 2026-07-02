@@ -13,6 +13,6 @@ sequence: 192
 
 # That tale-bearers are accursed.
 
-110. That tale-bearers are accursed.
+[[CypC.treatises.192:1]] 110. That tale-bearers are accursed.
 
 In Ecclesiasticus, in Solomon: “The talebearer and the double-tongued is accursed; for he will disturb many who have peace.”

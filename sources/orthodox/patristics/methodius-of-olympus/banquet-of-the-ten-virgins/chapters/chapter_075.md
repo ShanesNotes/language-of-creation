@@ -12,6 +12,7 @@ sequence: 75
 ---
 
 # The Same Argument.
+[[Meth.banquet-of-the-ten-virgins.75]]
 
 Chapter XI.—The Same Argument.
 

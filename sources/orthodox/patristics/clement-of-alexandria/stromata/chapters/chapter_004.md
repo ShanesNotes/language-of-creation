@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Chapter I.—Order of Contents.
+[[ClemA.stromata.4]]
 
 It will follow, I think, that I should treat of martyrdom, and of who the perfect man is. With these points shall be included what follows in accordance with the demands of the points to be spoken about, and how both bond and free must equally philosophize, whether male or female in sex. And in the sequel, after finishing what is to be said on faith and inquiry, we shall set forth the department of symbols; so that, on cursorily concluding the discourse on ethics, we shall exhibit the advantage which has accrued to the Greeks from the barbarian philosophy. After which sketch, the brief explanation of the Scriptures both against the Greeks and against the Jews will be presented, and whatever points we were unable to embrace in the previous Miscellanies (through having respect necessarily to the multitude of matters), in accordance with the commencement of the poem, purposing to finish them in one commentary. In addition to these points, afterwards on completing the sketch, as far as we can in accordance with what we propose, we must give an account of the physical doctrines of the Greeks and of the barbarians, respecting elementary principles, as far as their opinions have reached us, and argue against the principal views excogitated by the philosophers.
 

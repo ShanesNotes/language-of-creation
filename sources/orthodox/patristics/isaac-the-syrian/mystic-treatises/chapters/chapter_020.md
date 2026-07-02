@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # Treatise XXI
+[[IsaacS.mystic-treatises.20]]
 
 ON THAT WHICH HAPPENS DURING PRAYER [UNTO THOSE WHO LIVE] IN SOLITUDE
 

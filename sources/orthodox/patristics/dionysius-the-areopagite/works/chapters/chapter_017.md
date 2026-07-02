@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 ### CAPUT III.
+[[DionAr.works.17]]
 
 What are the affirmative expressions respecting God, and what the negative.
 

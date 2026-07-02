@@ -13,6 +13,7 @@ sequence: 99
 ---
 
 # Chapter XV.—On the Different Kinds of Voluntary Actions, and the Sins Thence Proceeding.
+[[ClemA.stromata.99]]
 
 What is voluntary is either what is by desire, or what is by choice, or what is of intention. Closely allied to each other are these things—sin, mistake, crime. It is sin, for example, to live luxuriously and licentiously; a misfortune, to wound one’s friend in ignorance, taking him for an enemy; and crime, to violate graves or commit sacrilege. Sinning arises from being unable to determine what ought to be done, or being unable to do it; as doubtless one falls into a ditch either through not knowing, or through inability to leap across through feebleness of body. But application to the training of ourselves, and subjection to the commandments, is in our own power; with which if we will have nothing to do, by abandoning ourselves wholly to lust, we shall sin, nay rather, wrong our own soul. For the noted Laius says in the tragedy:—
 

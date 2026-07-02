@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # Without address. To some friends.
+[[BasilG.letters-supplement.8]]
 
 Letter XI.
 

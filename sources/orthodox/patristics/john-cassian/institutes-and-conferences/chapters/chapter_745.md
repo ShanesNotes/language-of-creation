@@ -13,6 +13,7 @@ sequence: 745
 ---
 
 #### Chapter XXXI.
+[[JohnCas.institutes-and-conferences.745]]
 
 A question, how we ought to understand the Apostle’s words: “Sin shall not have dominion over you.”
 

@@ -13,6 +13,7 @@ sequence: 529
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.529]]
 
 Of the reasons why Jesus Christ appears to each one of us either in His humility or in His glorified condition.
 

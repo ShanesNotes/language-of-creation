@@ -12,6 +12,7 @@ sequence: 109
 ---
 
 # Canon XIV.
+[[Received.canons-seven-ecumenical-councils.109]]
 
 Canon XIV.
 

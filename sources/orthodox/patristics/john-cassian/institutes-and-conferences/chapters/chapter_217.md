@@ -12,6 +12,7 @@ sequence: 217
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.217]]
 
 How kindness should be shown even to the idle and careless.
 

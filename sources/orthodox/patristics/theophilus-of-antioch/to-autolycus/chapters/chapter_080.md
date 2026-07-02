@@ -12,6 +12,7 @@ sequence: 80
 ---
 
 # Chapter XXXVI.—Prophecies of the Sibyl.
+[[TheophAnt.to-autolycus.80]]
 
 And the Sibyl, who was a prophetess among the Greeks and the other nations, in the beginning of her prophecy, reproaches the race of men, saying:—
 

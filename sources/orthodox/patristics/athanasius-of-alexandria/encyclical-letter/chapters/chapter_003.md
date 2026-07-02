@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Violent and Uncanonical Intrusion of Gregory.
+[[AthanG.encyclical-letter.3]]
 
 §2. Violent and Uncanonical Intrusion of Gregory.
 

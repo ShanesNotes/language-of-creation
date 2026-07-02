@@ -12,6 +12,7 @@ sequence: 132
 ---
 
 # Cerinthus.
+[[Hippol.refutation-of-all-heresies.132]]
 
 Chapter XVII.—Cerinthus.
 

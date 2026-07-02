@@ -12,6 +12,7 @@ sequence: 174
 ---
 
 # Noetus and Callistus.
+[[Hippol.refutation-of-all-heresies.174]]
 
 Chapter XXIII.—Noetus and Callistus.
 

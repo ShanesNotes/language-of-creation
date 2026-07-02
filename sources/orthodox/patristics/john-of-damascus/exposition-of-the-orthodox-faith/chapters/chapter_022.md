@@ -12,6 +12,7 @@ sequence: 22
 ---
 
 # Concerning air and winds.
+[[JohnDm.exposition-of-the-orthodox-faith.22]]
 
 Chapter VIII.—Concerning air and winds.
 

@@ -13,6 +13,7 @@ sequence: 725
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.725]]
 
 An inquiry why in Egypt they do not fast during all the fifty days (of Easter) nor bend their knees in prayer.
 

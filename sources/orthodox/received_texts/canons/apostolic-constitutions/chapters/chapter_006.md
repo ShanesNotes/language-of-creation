@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 #### Sec. III.—How the Bishop is to Treat the Innocent, the Guilty, and the Penitent.
+[[Received.apostolic-constitutions.6]]
 
 #### What Ought to Be the Character of the Initiated.
 

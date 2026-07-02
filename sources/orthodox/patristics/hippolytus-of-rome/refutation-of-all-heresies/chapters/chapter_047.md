@@ -13,6 +13,7 @@ sequence: 47
 ---
 
 # Anaximenes; His System of “An Infinite Air;” His Views of Astronomy and Natural Phenomena.
+[[Hippol.refutation-of-all-heresies.47]]
 
 Chapter VI.—Anaximenes; His System of “An Infinite Air;” His Views of Astronomy and Natural Phenomena.
 

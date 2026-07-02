@@ -14,6 +14,7 @@ sequence: 18
 ---
 
 # He does wrong in making the being of the Father alone proper and supreme, implying by his omission of the Son and the Spirit that theirs is improperly spoken of, and is inferior.
+[[GrgNy.against-eunomius.18]]
 
 §15. He does wrong in making the being of the Father alone proper and supreme, implying by his omission of the Son and the Spirit that theirs is improperly spoken of, and is inferior.
 

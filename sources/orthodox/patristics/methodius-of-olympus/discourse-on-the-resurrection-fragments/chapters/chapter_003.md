@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # The Second Discourse on the Resurrection.
+[[Meth.discourse-on-the-resurrection-fragments.3]]
 
 Part II.
 

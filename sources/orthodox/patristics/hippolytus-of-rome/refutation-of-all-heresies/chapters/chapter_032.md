@@ -12,6 +12,7 @@ sequence: 32
 ---
 
 # Zodiacal Influence; Origin of Sidereal Names.
+[[Hippol.refutation-of-all-heresies.32]]
 
 Chapter VI.—Zodiacal Influence; Origin of Sidereal Names.
 

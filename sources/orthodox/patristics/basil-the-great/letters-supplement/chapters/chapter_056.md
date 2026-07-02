@@ -12,6 +12,7 @@ sequence: 56
 ---
 
 # To Athanasius, bishop of Alexandria.
+[[BasilG.letters-supplement.56]]
 
 Letter LXVI.
 

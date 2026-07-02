@@ -24,7 +24,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 41
 
-41. What, however, they call sub-numeration, [1077] and in what sense
+[[BasilG.de-spiritu-sancto.17:1]] 41. What, however, they call sub-numeration, [1077] and in what sense
 they use this word, cannot even be imagined without difficulty. It is
 well known that it was imported into our language from the "wisdom of
 the world;" [1078] but a point for our present consideration will be
@@ -59,7 +59,7 @@ the importunity of our opponents makes silence impossible.
 
 ### Section 42
 
-42. What is it that they maintain? Look at the terms of their
+[[BasilG.de-spiritu-sancto.17:2]] 42. What is it that they maintain? Look at the terms of their
 imposture. "We assert that connumeration is appropriate to subjects of
 equal dignity, and sub-numeration to those which vary in the direction
 of inferiority." "Why," I rejoined, "do you say this? I fail to
@@ -89,7 +89,7 @@ and turn our argument to the main topic.
 
 ### Section 43
 
-43. Do you maintain that the Son is numbered under the Father, and the
+[[BasilG.de-spiritu-sancto.17:3]] 43. Do you maintain that the Son is numbered under the Father, and the
 Spirit under the Son, or do you confine your sub-numeration to the
 Spirit alone? If, on the other hand, you apply this sub-numeration
 also to the Son, you revive what is the same impious doctrine, the

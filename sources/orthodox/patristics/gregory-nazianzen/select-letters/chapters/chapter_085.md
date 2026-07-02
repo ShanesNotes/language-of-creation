@@ -12,6 +12,7 @@ sequence: 85
 ---
 
 # To Bosporius, Bishop of Colonia.
+[[GrgNa.select-letters.85]]
 
 Ep. CLIII. To Bosporius, Bishop of Colonia.
 

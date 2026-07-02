@@ -12,6 +12,7 @@ sequence: 101
 ---
 
 # Excursus on the Marriage of the Clergy.
+[[Received.canons-seven-ecumenical-councils.101]]
 
 Excursus on the Marriage of the Clergy.
 

@@ -12,6 +12,7 @@ sequence: 92
 ---
 
 # Fire a Primal Principle, According to Simon.
+[[Hippol.refutation-of-all-heresies.92]]
 
 Chapter XII.—Fire a Primal Principle, According to Simon.
 

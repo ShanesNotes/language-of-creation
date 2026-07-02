@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 # On the Lord's Ascension, II.
+[[LeoG.selected-sermons.38]]
 
 Sermon LXXIV.
 

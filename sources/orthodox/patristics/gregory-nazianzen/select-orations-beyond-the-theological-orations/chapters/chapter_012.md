@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # On the Arrival of the Egyptians.
+[[GrgNa.select-orations-beyond-the-theological-orations.12]]
 
 Oration XXXIV.
 

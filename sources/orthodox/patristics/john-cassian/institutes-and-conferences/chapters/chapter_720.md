@@ -13,6 +13,7 @@ sequence: 720
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.720]]
 
 How the grace of the gospel supports the weak so that they can obtain pardon, as it secures to the perfect the kingdom of God.
 

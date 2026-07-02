@@ -14,6 +14,7 @@ sequence: 16
 ---
 
 # Source of the Heresy of Noetus; Cleomenes His Disciple; Its Appearance at Rome During the Episcopates of Zephyrinus and Callistus; Noetianism Opposed at Rome by Hippolytus.
+[[Hippol.refutation-of-all-heresies.16]]
 
 Chapter II.—Source of the Heresy of Noetus; Cleomenes His Disciple; Its Appearance at Rome During the Episcopates of Zephyrinus and Callistus; Noetianism Opposed at Rome by Hippolytus.
 

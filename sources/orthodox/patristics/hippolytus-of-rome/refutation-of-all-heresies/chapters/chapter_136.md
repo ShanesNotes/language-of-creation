@@ -12,6 +12,7 @@ sequence: 136
 ---
 
 # Pythagoras' System of Numbers.
+[[Hippol.refutation-of-all-heresies.136]]
 
 Chapter XVIII.—Pythagoras’ System of Numbers.
 

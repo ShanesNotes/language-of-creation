@@ -14,6 +14,7 @@ sequence: 110
 ---
 
 # He then wonderfully displays the Eternal Life, which is Christ, to those who confess Him not, and applies to them the mournful lamentation of Jeremiah over Jehoiakim, as being closely allied to Montanus and Sabellius.
+[[GrgNy.against-eunomius.110]]
 
 §2. He then wonderfully displays the Eternal Life, which is Christ, to those who confess Him not, and applies to them the mournful lamentation of Jeremiah over Jehoiakim, as being closely allied to Montanus and Sabellius.
 

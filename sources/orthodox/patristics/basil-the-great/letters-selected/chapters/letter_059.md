@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. "I have long time holden my peace. Am I to hold my peace for ever?
+[[BasilG.letters-selected.59:1]] 1. "I have long time holden my peace. Am I to hold my peace for ever?
 hardest punishment of silence, by neither writing myself, nor receiving
 any statement from another? By holding fast to this stern
 determination up to the present time I am able to apply to myself the
@@ -47,7 +47,7 @@ the city for my sake. Do not on my account alienate yourself from it.
 
 ### Section 2
 
-2. If, then, there is any consolation in Christ, any fellowship of the
+[[BasilG.letters-selected.59:2]] 2. If, then, there is any consolation in Christ, any fellowship of the
 Spirit, any mercy and pity, fulfil my prayer. Put a stop to my
 depression. Let there be a beginning of brighter things for the
 future. Be yourself a leader to others in the road to all that is
@@ -69,7 +69,7 @@ offer in my own defence.
 
 ### Section 3
 
-3. As to what the Churches might say in their own behalf, perhaps it
+[[BasilG.letters-selected.59:3]] 3. As to what the Churches might say in their own behalf, perhaps it
 is better for me to be silent: they reap the result of our
 disagreement, and it is not to their gain. I am not speaking to
 indulge my grief but to put a stop to it. And your intelligence, I am

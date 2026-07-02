@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 61
 
-61. Now, short and simple as this utterance is, it appears to me, as I
+[[BasilG.de-spiritu-sancto.26:1]] 61. Now, short and simple as this utterance is, it appears to me, as I
 consider it, that its meanings are many and various. For of the senses
 in which "in" is used, we find that all help our conceptions of the
 Spirit. Form is said to be in Matter; Power to be in what is capable
@@ -72,7 +72,7 @@ Spirit, because we all "were baptized in one body into one spirit."
 
 ### Section 62
 
-62. It is an extraordinary statement, but it is none the less true,
+[[BasilG.de-spiritu-sancto.26:2]] 62. It is an extraordinary statement, but it is none the less true,
 that the Spirit is frequently spoken of as the place of them that are
 being sanctified, and it will become evident that even by this figure
 the Spirit, so far from being degraded, is rather glorified. For words
@@ -101,7 +101,7 @@ he speaketh mysteries, [1256] and again the Spirit speaks in him.
 
 ### Section 63
 
-63. In relation to the originate, [1258] then, the Spirit is said to
+[[BasilG.de-spiritu-sancto.26:3]] 63. In relation to the originate, [1258] then, the Spirit is said to
 be in them "in divers portions and in divers manners," [1259] while in
 relation to the Father and the Son it is more consistent with true
 religion to assert Him not to be in but to be with. For the grace
@@ -146,7 +146,7 @@ virtue.
 
 ### Section 64
 
-64. Another sense may however be given to the phrase, that just as the
+[[BasilG.de-spiritu-sancto.26:4]] 64. Another sense may however be given to the phrase, that just as the
 Father is seen in the Son, so is the Son in the Spirit. The "worship
 in the Spirit" suggests the idea of the operation of our intelligence
 being carried on in the light, as may be learned from the words spoken

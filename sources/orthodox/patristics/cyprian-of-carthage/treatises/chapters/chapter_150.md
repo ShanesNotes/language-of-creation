@@ -13,6 +13,6 @@ sequence: 150
 
 # That we must depart from him who lives irregularly and contrary to discipline.
 
-68. That we must depart from him who lives irregularly and contrary to discipline.
+[[CypC.treatises.150:1]] 68. That we must depart from him who lives irregularly and contrary to discipline.
 
 Paul to the Thessalonians: “But we have commanded you, in the name of Jesus Christ, that ye depart from all brethren who walk disorderly, and not according to the tradition which they have received from us.” Also in the forty-ninth Psalm: “If thou sawest a thief, at once thou rannest with him, and placedst thy portion with the adulterers.”

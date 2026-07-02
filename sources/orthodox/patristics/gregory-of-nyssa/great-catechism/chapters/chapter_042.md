@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 # Chapter XXXIX
+[[GrgNy.great-catechism.42]]
 
 Chapter XXXIX.
 

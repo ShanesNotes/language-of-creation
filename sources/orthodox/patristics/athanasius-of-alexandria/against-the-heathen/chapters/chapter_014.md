@@ -13,6 +13,7 @@ sequence: 14
 ---
 
 # Other shameful actions ascribed to heathen deities. All prove that they are but men of former times, and not even good men.
+[[AthanG.against-the-heathen.14]]
 
 §12. Other shameful actions ascribed to heathen deities. All prove that they are but men of former times, and not even good men.
 

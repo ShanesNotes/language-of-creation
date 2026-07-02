@@ -12,6 +12,7 @@ sequence: 522
 ---
 
 #### Chapter XXXVI.
+[[JohnCas.institutes-and-conferences.522]]
 
 Of the value of short and silent prayer.
 

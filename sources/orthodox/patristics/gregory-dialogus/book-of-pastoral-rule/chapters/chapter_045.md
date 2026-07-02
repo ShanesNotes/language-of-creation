@@ -13,6 +13,7 @@ sequence: 45
 ---
 
 # How those are to be admonished who desire not the things of others, but keep their own; and those who give of their own, yet seize on those of others.
+[[GrgDial.book-of-pastoral-rule.45]]
 
 Chapter XXI.
 

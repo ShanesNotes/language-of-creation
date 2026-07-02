@@ -12,6 +12,7 @@ sequence: 81
 ---
 
 # How the Only-begotten Son of God is called first-born.
+[[JohnDm.exposition-of-the-orthodox-faith.81]]
 
 Chapter VIII.—How the Only-begotten Son of God is called first-born.
 

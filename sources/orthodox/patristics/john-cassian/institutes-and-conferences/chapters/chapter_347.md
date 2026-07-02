@@ -12,6 +12,7 @@ sequence: 347
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.347]]
 
 That the ordering of our way comes from God.
 

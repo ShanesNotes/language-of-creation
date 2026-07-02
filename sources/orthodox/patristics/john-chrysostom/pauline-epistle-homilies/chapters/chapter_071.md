@@ -13,6 +13,7 @@ sequence: 71
 ---
 
 # 1 Thessalonians 4:13
+[[JohnChr.pauline-epistle-homilies.71]]
 
 Homily VII.
 

@@ -12,6 +12,7 @@ sequence: 57
 ---
 
 # Treatise LIX
+[[IsaacS.mystic-treatises.57]]
 
 A PROFITABLE DISCOURSE
 

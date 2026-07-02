@@ -13,6 +13,7 @@ sequence: 96
 ---
 
 # 1 Timothy 5:11-15
+[[JohnChr.pauline-epistle-homilies.96]]
 
 Homily XV.
 

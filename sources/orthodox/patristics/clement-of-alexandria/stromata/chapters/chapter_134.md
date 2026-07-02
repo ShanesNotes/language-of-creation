@@ -12,6 +12,7 @@ sequence: 134
 ---
 
 # Chapter XXIII.—On Marriage.
+[[ClemA.stromata.134]]
 
 Since pleasure and lust seem to fall under marriage, it must also be treated of. Marriage is the first conjunction of man and woman for the procreation of legitimate children. Accordingly Menander the comic poet says:—
 

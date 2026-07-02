@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # Chapter X.—The Exercises Suited to a Good Life.
+[[ClemA.the-instructor.31]]
 
 The gymnasium is sufficient for boys, even if a bath is within reach. And even for men to prefer gymnastic exercises by far to the baths, is perchance not bad, since they are in some respects conducive to the health of young men, and produce exertion—emulation to aim at not only a healthy habit of body, but courageousness of soul. When this is done without dragging a man away from better employments, it is pleasant, and not unprofitable. Nor are women to be deprived of bodily exercise. But they are not to be encouraged to engage in wrestling or running, but are to exercise themselves in spinning, and weaving, and superintending the cooking if necessary. And they are, with their own hand, to fetch from the store what we require. And it is no disgrace for them to apply themselves to the mill. Nor is it a reproach to a wife—housekeeper and helpmeet—to occupy herself in cooking, so that it may be palatable to her husband. And if she shake up the couch, reach drink to her husband when thirsty, set food on the table as neatly as possible, and so give herself exercise tending to sound health, the Instructor will approve of a woman like this, who “stretches forth her arms to useful tasks, rests her hands on the distaff, opens her hand to the poor, and extends her wrist to the beggar.”
 

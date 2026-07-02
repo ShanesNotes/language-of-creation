@@ -17,6 +17,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 ---
 
 # Letter CCXVII — To Amphilochius, the Canons. [2826]
+[[BasilG.letters-selected.217]]
 
 On my return from a long journey (for I have been into Pontus on
 ecclesiastical business, and to visit my relations) with my body weak

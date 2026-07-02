@@ -14,6 +14,7 @@ sequence: 93
 ---
 
 # He then declares that the close relation between names and things is immutable, and thereafter proceeds accordingly, in the most excellent manner, with his discourse concerning “generated” and “ungenerate.”
+[[GrgNy.against-eunomius.93]]
 
 §2. He then declares that the close relation between names and things is immutable, and thereafter proceeds accordingly, in the most excellent manner, with his discourse concerning “generated” and “ungenerate.”
 

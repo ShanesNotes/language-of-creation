@@ -12,6 +12,7 @@ sequence: 46
 ---
 
 # Canon I.
+[[Received.canons-seven-ecumenical-councils.46]]
 
 Canon I.
 

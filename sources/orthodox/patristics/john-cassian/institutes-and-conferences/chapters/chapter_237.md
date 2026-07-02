@@ -13,6 +13,7 @@ sequence: 237
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.237]]
 
 That vainglory is the more dangerous through being mixed up with virtues.
 

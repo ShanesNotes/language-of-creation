@@ -12,6 +12,7 @@ sequence: 517
 ---
 
 #### Chapter XXXI.
+[[JohnCas.institutes-and-conferences.517]]
 
 The opinion of Abbot Antony on the condition of prayer.
 

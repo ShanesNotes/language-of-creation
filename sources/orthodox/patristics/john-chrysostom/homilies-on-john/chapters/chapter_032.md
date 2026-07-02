@@ -12,6 +12,7 @@ sequence: 32
 ---
 
 # John 4.13,14
+[[JohnChr.homilies-on-john.32]]
 
 Homily XXXII.
 

@@ -13,6 +13,7 @@ sequence: 532
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.532]]
 
 The answer on the efficacy of understanding, which is gained by experience.
 

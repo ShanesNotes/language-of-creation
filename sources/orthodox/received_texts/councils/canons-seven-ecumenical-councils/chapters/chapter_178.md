@@ -12,6 +12,7 @@ sequence: 178
 ---
 
 # Canon LXXXIII.
+[[Received.canons-seven-ecumenical-councils.178]]
 
 Canon LXXXIII.
 

@@ -13,6 +13,7 @@ sequence: 91
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.91]]
 
 The transition from the Institutes of the monks to the struggle against the eight principal faults.
 

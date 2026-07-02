@@ -12,6 +12,7 @@ sequence: 71
 ---
 
 # Letter LXXXVIII.
+[[GrgNa.select-letters.71]]
 
 §6. To Nectarius Archbishop of Constantinople.
 

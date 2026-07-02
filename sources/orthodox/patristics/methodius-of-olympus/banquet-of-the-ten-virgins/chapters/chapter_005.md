@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # The Necessity of Praising Virtue, for Those Who Have the Power.
+[[Meth.banquet-of-the-ten-virgins.5]]
 
 Discourse IV.—Theopatra.
 

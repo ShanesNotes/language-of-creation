@@ -12,6 +12,7 @@ sequence: 59
 ---
 
 # John 9.34–36
+[[JohnChr.homilies-on-john.59]]
 
 Homily LIX.
 

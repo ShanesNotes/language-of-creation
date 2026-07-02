@@ -12,6 +12,7 @@ sequence: 240
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.240]]
 
 Several testimonies against vainglory.
 

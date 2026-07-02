@@ -12,6 +12,7 @@ sequence: 71
 ---
 
 # Chapter X.—The Gnostic Avails Himself of the Help of All Human Knowledge.
+[[ClemA.stromata.71]]
 
 For to him knowledge (gnosis) is the principal thing. Consequently, therefore, he applies to the subjects that are a training for knowledge, taking from each branch of study its contribution to the truth. Prosecuting, then, the proportion of harmonies in music; and in arithmetic noting the increasing and decreasing of numbers, and their relations to one another, and how the most of things fall under some proportion of numbers; studying geometry, which is abstract essence, he perceives a continuous distance, and an immutable essence which is different from these bodies. And by astronomy, again, raised from the earth in his mind, he is elevated along with heaven, and will revolve with its revolution; studying ever divine things, and their harmony with each other; from which Abraham starting, ascended to the knowledge of Him who created them. Further, the Gnostic will avail himself of dialectics, fixing on the distinction of genera into species, and will master the distinction of existences, till he come to what are primary and simple.
 

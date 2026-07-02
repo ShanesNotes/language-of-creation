@@ -13,6 +13,7 @@ sequence: 25
 ---
 
 # Ephesians 4:31,32
+[[JohnChr.pauline-epistle-homilies.25]]
 
 Homily XVI.
 

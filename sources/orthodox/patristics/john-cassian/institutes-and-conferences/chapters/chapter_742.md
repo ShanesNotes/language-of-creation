@@ -13,6 +13,7 @@ sequence: 742
 ---
 
 #### Chapter XXVIII.
+[[JohnCas.institutes-and-conferences.742]]
 
 Why it is called Quadragesima, when the fast is only kept for thirty-six days.
 

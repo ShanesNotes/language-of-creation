@@ -12,6 +12,7 @@ sequence: 168
 ---
 
 # The Druids; Progenitors of Their System.
+[[Hippol.refutation-of-all-heresies.168]]
 
 Chapter XXII.—The Druids; Progenitors of Their System.
 

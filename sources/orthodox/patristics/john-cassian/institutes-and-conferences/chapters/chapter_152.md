@@ -12,6 +12,7 @@ sequence: 152
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.152]]
 
 A saying of S. Basil, the Bishop, directed against Syncletius.
 

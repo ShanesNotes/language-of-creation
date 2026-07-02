@@ -13,6 +13,7 @@ sequence: 27
 ---
 
 # Chapter IV.—Divine Things Wrapped Up in Figures Both in the Sacred and in Heathen Writers.
+[[ClemA.stromata.27]]
 
 But since they will believe neither in what is good justly nor in knowledge unto salvation, we ourselves reckoning what they claim as belonging to us, because all things are God’s; and especially since what is good proceeded from us to the Greeks, let us handle those things as they are capable of hearing. For intelligence or rectitude this great crowd estimates not by truth, but by what they are delighted with. And they will be pleased not more with other things than with what is like themselves. For he who is still blind and dumb, not having understanding, or the undazzled and keen vision of the contemplative soul, which the Saviour confers, like the uninitiated at the mysteries, or the unmusical at dances, not being yet pure and worthy of the pure truth, but still discordant and disordered and material, must stand outside of the divine choir. “For we compare spiritual things with spiritual.” Wherefore, in accordance with the method of concealment, the truly sacred Word, truly divine and most necessary for us, deposited in the shrine of truth, was by the Egyptians indicated by what were called among them adyta, and by the Hebrews by the veil. Only the consecrated—that is, those devoted to God, circumcised in the desire of the passions for the sake of love to that which is alone divine—were allowed access to them. For Plato also thought it not lawful for “the impure to touch the pure.”
 

@@ -13,6 +13,7 @@ sequence: 144
 ---
 
 # The Heresy of Prepon; Follows Empedocles; Marcion Rejects the Generation of the Saviour.
+[[Hippol.refutation-of-all-heresies.144]]
 
 Chapter XIX.—The Heresy of Prepon; Follows Empedocles; Marcion Rejects the Generation of the Saviour.
 

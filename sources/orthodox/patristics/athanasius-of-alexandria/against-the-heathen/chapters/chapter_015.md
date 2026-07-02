@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # The folly of image worship and its dishonour to art.
+[[AthanG.against-the-heathen.15]]
 
 §13. The folly of image worship and its dishonour to art.
 

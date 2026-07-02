@@ -12,6 +12,7 @@ sequence: 178
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.178]]
 
 That we should not retain our anger even for an instant.
 

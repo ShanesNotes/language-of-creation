@@ -13,6 +13,7 @@ sequence: 370
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.370]]
 
 Of the advantage of the delay which results from the struggle between flesh and spirit.
 

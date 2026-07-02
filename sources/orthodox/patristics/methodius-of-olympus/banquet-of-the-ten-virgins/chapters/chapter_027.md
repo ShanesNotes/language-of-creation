@@ -13,6 +13,7 @@ sequence: 27
 ---
 
 # That Passage of David Explained; What the Harps Hung Upon the Willows Signify; The Willow a Symbol of Chastity; The Willows Watered by Streams.
+[[Meth.banquet-of-the-ten-virgins.27]]
 
 Chapter III.—That Passage of David Explained; What the Harps Hung Upon the Willows Signify; The Willow a Symbol of Chastity; The Willows Watered by Streams.
 

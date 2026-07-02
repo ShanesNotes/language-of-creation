@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 # The Unity of God shewn by the Harmony of the order of Nature.
+[[AthanG.against-the-heathen.42]]
 
 §38. The Unity of God shewn by the Harmony of the order of Nature.
 

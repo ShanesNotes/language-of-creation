@@ -12,6 +12,7 @@ sequence: 607
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.607]]
 
 What Abbot Joseph asked us in the first instance.
 

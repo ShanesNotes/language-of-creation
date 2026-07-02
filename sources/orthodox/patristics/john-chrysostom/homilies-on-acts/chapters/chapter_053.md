@@ -12,6 +12,7 @@ sequence: 53
 ---
 
 # Homily LII on Acts xxv. 23.
+[[JohnChr.homilies-on-acts.53]]
 
 Homily LII.
 

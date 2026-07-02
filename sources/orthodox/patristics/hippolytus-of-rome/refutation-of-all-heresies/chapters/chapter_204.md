@@ -12,6 +12,7 @@ sequence: 204
 ---
 
 # Further Doctrines of Valentinus Respecting the Æons; Reasons for the Incarnation.
+[[Hippol.refutation-of-all-heresies.204]]
 
 Chapter XXXI.—Further Doctrines of Valentinus Respecting the Æons; Reasons for the Incarnation.
 

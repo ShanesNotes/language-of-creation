@@ -12,6 +12,7 @@ sequence: 596
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.596]]
 
 Discourse of Abbot Nesteros on the threefold system of gifts.
 

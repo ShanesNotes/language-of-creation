@@ -12,6 +12,7 @@ sequence: 63
 ---
 
 # Simon Magus.
+[[Hippol.refutation-of-all-heresies.63]]
 
 Chapter VIII.—Simon Magus.
 

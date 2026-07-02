@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # Homily XIX on Acts viii. 26, 27.
+[[JohnChr.homilies-on-acts.20]]
 
 Homily XIX.
 

@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # To Eusebius.
+[[GrgNy.orations-and-letters.4]]
 
 Letters.
 

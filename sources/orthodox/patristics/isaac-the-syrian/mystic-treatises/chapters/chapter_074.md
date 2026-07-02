@@ -12,6 +12,7 @@ sequence: 74
 ---
 
 # Treatise LXXVII
+[[IsaacS.mystic-treatises.74]]
 
 THIS CHAPTER IS FULL OF LIFE
 

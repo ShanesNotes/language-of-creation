@@ -11,6 +11,8 @@ no_ingestion_performed: true
 sequence: 1
 ---
 
+[[GrgThau.acknowledged-writings.1]]
+
 A Declaration of Faith.
 
 ## A Declaration of Faith.

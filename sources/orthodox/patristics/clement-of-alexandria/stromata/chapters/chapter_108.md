@@ -12,6 +12,7 @@ sequence: 108
 ---
 
 # Chapter XVI.—Scripture the Criterion by Which Truth and Heresy are Distinguished.
+[[ClemA.stromata.108]]
 
 But those who are ready to toil in the most excellent pursuits, will not desist from the search after truth, till they get the demonstration from the Scriptures themselves.
 

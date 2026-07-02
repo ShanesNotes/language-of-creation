@@ -41,7 +41,7 @@ They however did not endure this, but became preachers, and evangelists; and whe
 
 And if in another place we find Him saying, “Go thy way, and declare the glory of God,”that is not contrary to this, but even highly in agreement herewith. For He instructs us to say nothing ourselves, concerning ourselves, but even to forbid them that would eulogise us: but if the glory be referred to God, then not only not to forbid, but to command men to do this.
 
-2. “And as they went out,” it is said, “behold, they brought unto Him a dumb man possessed with a devil.”
+[[JohnChr.homilies-on-matthew.32:1]] 2. “And as they went out,” it is said, “behold, they brought unto Him a dumb man possessed with a devil.”
 
 For the affliction was not natural, but the device of the evil spirit; wherefore also he needs others to bring him. For he could neither make entreaty himself, being speechless, nor supplicate others, when the evil spirit had bound his tongue, and together with his tongue had fettered his soul.
 
@@ -59,13 +59,13 @@ What can be more foolish than this? For in the first place, as He also saith fur
 
 But He doeth the contrary. For after these their insults and revilings,
 
-3. “He went about,” it is said, “all the cities and villages, teaching in their synagogues, and preaching the gospel of the kingdom, and healing every sickness and every disease.”
+[[JohnChr.homilies-on-matthew.32:2]] 3. “He went about,” it is said, “all the cities and villages, teaching in their synagogues, and preaching the gospel of the kingdom, and healing every sickness and every disease.”
 
 And so far from punishing them for their insensibility, He did not even simply rebuke them; at once both evincing His meekness, and so refuting the calumny; and at the same time minded also by the signs which followed to exhibit His proof more completely: and then to adduce also the refutation by words. He went about therefore both in cities, and in countries, and in their synagogues; instructing us to requite our calumniators, not with fresh calumnies, but with greater benefits. Since, if not for man’s sake, but God’s, thou doest good to thy fellow-servants; whatsoever they may do, leave not thou off doing them good, that thy reward may be greater; since he surely, who upon their calumny leaves off his doing good, signifies that for their praise’ sake, not for God’s sake, he applies himself to that kind of virtue.
 
 For this cause Christ, to teach us that of mere goodness He had entered on this, so far from waiting for the sick to come to Him, of Himself hastened unto them, bearing them two of the greatest blessings; one, the gospel of the kingdom; another, the perfect cure of all their diseases. And not a city did He overlook, not a village did He hasten by, but visited every place.
 
-4. And not even at this doth He stop, but He exhibits also another instance of His forethought. That is,
+[[JohnChr.homilies-on-matthew.32:3]] 4. And not even at this doth He stop, but He exhibits also another instance of His forethought. That is,
 
 “When He saw,” it is said, “the multitudes, He was moved with compassion on them, because they were troubled,and scattered abroad, as sheep having no shepherd. Then saith He unto His disciples, The harvest truly is plenteous, but the laborers are few, pray ye therefore the Lord of the harvest, that He will send forth laborers into His harvest.”
 
@@ -91,7 +91,7 @@ Still the Spirit was not yet given. For “there was not yet,” it saith, “a 
 
 And mark, I pray thee, also, how well timed was the mission. For not at the beginning did He send them; but when they had enjoyed sufficiently the advantage of following Him, and had seen a dead person raised, and the sea rebuked, and devils expelled, and a paralytic new-strung, and sins remitted, and a leper cleansed, and had received a sufficient proof of His power, both by deeds and words, then He sends them forth: and not to dangerous acts, for as yet there was no danger in Palestine, but they had only to stand against evil speakings. However, even of this He forewarns them, I mean of their perils; preparing them even before the time, and making them feel as in conflict by His continual predictions of that sort.
 
-5. Then, since He had mentioned to us two pairs of apostles, that of Peter, and that of John, and after those had pointed out the calling of Matthew, but had said nothing to us either of the calling or of the name of the other apostles; here of necessity He sets down the list of them, and their number, and makes known their names, saying thus:
+[[JohnChr.homilies-on-matthew.32:4]] 5. Then, since He had mentioned to us two pairs of apostles, that of Peter, and that of John, and after those had pointed out the calling of Matthew, but had said nothing to us either of the calling or of the name of the other apostles; here of necessity He sets down the list of them, and their number, and makes known their names, saying thus:
 
 “Now the names of the twelve apostles are these; first, Simon, who is called Peter.”
 
@@ -127,7 +127,7 @@ What manner of men were these? The fishermen, the publicans: for indeed four wer
 
 “For think not at all,” saith He, “because they insult me, and call me demoniac, that I hate them and turn away from them. Nay, as I sought earnestly to amend them in the first place, so keeping you away from all the rest, to them do I send you as teachers and physicians. And I not only forbid you to preach to others before these, but I do not suffer you so much as to touch upon the road that leads thither, nor to enter into such a city.” Because the Samaritans too are in a state of enmity with the Jews. And yet it was an easier thing to deal with them, for they were much more favorably disposed to the faith; but the case of these was more difficult. But for all this, He sends them on the harder task, indicating his guardian care of them, and stopping the mouths of the Jews, and preparing the way for the teaching of the apostles, that people might not hereafter blame them for “entering in to men uncircumcised,”and think they had a just cause for shunning and abhorring them. And he calls them “lost,” not “stray,” “sheep,” in every way contriving how to excuse them, and winning their mind to himself.
 
-6. “And as ye go,” saith He, “preach, saying, The kingdom of Heaven is at hand.”
+[[JohnChr.homilies-on-matthew.32:5]] 6. “And as ye go,” saith He, “preach, saying, The kingdom of Heaven is at hand.”
 
 Seest thou the greatness of their ministry? Seest thou the dignity of apostles? Of nothing that is the object of sense are they commanded to speak, nor such as Moses spake of, and the prophets before them, but of some new and strange things. For while the former preached no such things, but earth, and the good things in the earth, these preached the kingdom of Heaven, and whatever is there.
 
@@ -141,7 +141,7 @@ After this, to make them trustworthy, He saith,
 
 See how He provides for their conduct, and that no less than for their miracles, implying that the miracles without this are nothing. Thus He both quells their pride by saying, “Freely ye have received, freely give;” and takes order for their being clear of covetousness. Moreover, lest it should be thought their own work,and they be lifted up by the signs that were wrought, He saith, “freely ye have received.” “Ye bestow no favor on them that receive you, for not for a price did ye receive these things, nor after toil: for the grace is mine. In like manner therefore give ye to them also, for there is no finding a price worthy of them.”
 
-7. After this plucking up immediately the root of the evils, He saith,
+[[JohnChr.homilies-on-matthew.32:6]] 7. After this plucking up immediately the root of the evils, He saith,
 
 “Provide neither gold, nor silver, nor brass in your purses, nor scrip for your journey, neither two coats, neither shoes, nor yet a staff.”
 
@@ -157,7 +157,7 @@ Next, lest they should say, “whence then are we to obtain our necessary food?�
 
 After this, that they may not say, “Dost thou then command us to live by begging?” and be ashamed of this, He signifies the thing to be a debt, both by calling them “workmen,” and by terming what was given, “hire.” For “think not,” saith He, “because the labor is in words, that the benefit conferred by you is small; nay, for the thing hath much toil; and whatsoever they that are taught may give, it is not a free gift which they bestow, but a recompence which they render: “for the workman is worthy of his meat.” But this He said, not as declaring so much to be the worth of the apostles’ labors, far from it; God forbid: but as both making it a law for them to seek nothing more, and as convincing the givers, that what they do is not an act of liberality, but a debt.
 
-8. “And into whatsoever city or town ye shall enter, inquire who in it is worthy: and there abide till ye go thence.”
+[[JohnChr.homilies-on-matthew.32:7]] 8. “And into whatsoever city or town ye shall enter, inquire who in it is worthy: and there abide till ye go thence.”
 
 That is, “it follows not,” saith He, “from my saying, ‘The workman is worthy of his meat,’ that I have opened to you all men’s doors: but herein also do I require you to use much circumspection. For this will profit you both in respect of your credit, and for your very maintenance. For if he is worthy, he will surely give you food; more especially when ye ask nothing beyond mere necessaries.”
 
@@ -185,7 +185,7 @@ Since not by the signs only did He desire them to appear illustrious, but even b
 
 But if when we are in a strange country, and are going unto persons unknown to us, we must seek nothing more than our food for the day, much more when abiding at home.
 
-9. These things let us not hear only, but also imitate. For not of the apostles alone are they said, but also of the saints afterwards. Let us therefore become worthy to entertain them. For according to the disposition of the entertainers this peace both comes and flies away again. For not only on the courageous speaking of them that teach, but also on the worthiness of them that receive, doth this effect follow.
+[[JohnChr.homilies-on-matthew.32:8]] 9. These things let us not hear only, but also imitate. For not of the apostles alone are they said, but also of the saints afterwards. Let us therefore become worthy to entertain them. For according to the disposition of the entertainers this peace both comes and flies away again. For not only on the courageous speaking of them that teach, but also on the worthiness of them that receive, doth this effect follow.
 
 Neither let us account it a small loss, not to enjoy such peace. For this peace the prophet also from of old proclaims, saying, “How beautiful are the feet of them that bring good tidings of peace.” Then to explain the value thereof he added, “That bring good tidings of good things.”
 
@@ -201,7 +201,7 @@ For I indeed, though thou speak evil of me ten thousand times, give thee that pe
 
 For though I shake not off the dust, though I turn not away, what is threatened remains unchanged. For I indeed oftentimes pronounce peace to you, and will not cease from continually speaking it; and if, besides your insults, ye receive me not, even then I shake not off the dust; not that I am disobedient to our Lord, but that I vehemently burn for you. And besides, I have suffered nothing at all for you; I have neither come a long journey, nor with that garb and that voluntary poverty am I come (therefore we first blame ourselves), nor without shoes and a second coat; and perhaps this is why ye also fail of your part. However, this is not a sufficient plea for you; but while our condemnation is greater, to you it imparts no excuse.
 
-10. Then the houses were churches, but now the church is become a house. Then one might say nothing worldly in a house, now one may say nothing spiritual in a church, but even here ye bring in the business from the market place, and while God is discoursing, ye leave off listening in silence to His sayings, and bring in the contrary things, and make discord. And I would it were your own affairs, but now the things which are nothing to you, those ye both speak and hear.
+[[JohnChr.homilies-on-matthew.32:9]] 10. Then the houses were churches, but now the church is become a house. Then one might say nothing worldly in a house, now one may say nothing spiritual in a church, but even here ye bring in the business from the market place, and while God is discoursing, ye leave off listening in silence to His sayings, and bring in the contrary things, and make discord. And I would it were your own affairs, but now the things which are nothing to you, those ye both speak and hear.
 
 For this I lament, and will not cease lamenting. For I have no power to quit this house, but here we must needs remain until we depart from this present life. “Receive us”therefore, as Paul commanded. For his language in that place related not to a meal, but to the temper and mind. This we also seek of you, even love, that fervent and genuine affection. But if ye endure not even this, at least love yourselves, and lay aside your present remissness. This is sufficient for our consolation, if we see you approving yourselves, and becoming better men. So will I also myself show forth increased love, even “though the more abundantly I love you, the less I be loved.”
 
@@ -215,7 +215,7 @@ For neither are they our own words which we speak, since ye have no teacher at a
 
 We have partaken of a spiritual table, let us be partakers also of spiritual love. For if robbers, on partaking of salt, forget their character; what excuse shall we have, who are continually partaking of the Lord’s body, and do not imitate even their gentleness? And yet to many, not one table only, but even to be of one city, hath sufficed for friendship; but we, when we have the same city, and the same house, and table, and way, and door, and root, and life, and head, and the same shepherd, and king, and teacher, and judge, and maker, and father, and to whom all things are common; what indulgence can we deserve, if we be divided one from another?
 
-11. But the miracles, perhaps, are what ye seek after, such as they wrought when they entered in; the lepers cleansed, the devils driven out, and the dead raised? Nay, but this is the great indication of your high birth, and of your love, that ye should believe God without pledges. And in fact this, and one other thing, were the reasons why God made miracles to cease. I mean, that if when miracles are not performed, they that plume themselves on other advantages,—for instance, either on the word of wisdom, or on show of piety,—grow vainglorious, are puffed up, are separated one from another; did miracles also take place, how could there but be violent rendings? And that what I say is not mere conjecture, the Corinthians bear witness, who from this cause were divided into many parties.
+[[JohnChr.homilies-on-matthew.32:10]] 11. But the miracles, perhaps, are what ye seek after, such as they wrought when they entered in; the lepers cleansed, the devils driven out, and the dead raised? Nay, but this is the great indication of your high birth, and of your love, that ye should believe God without pledges. And in fact this, and one other thing, were the reasons why God made miracles to cease. I mean, that if when miracles are not performed, they that plume themselves on other advantages,—for instance, either on the word of wisdom, or on show of piety,—grow vainglorious, are puffed up, are separated one from another; did miracles also take place, how could there but be violent rendings? And that what I say is not mere conjecture, the Corinthians bear witness, who from this cause were divided into many parties.
 
 Do not thou therefore seek signs, but the soul’s health. Seek not to see one dead man raised; nay, for thou hast learnt that the whole world is arising. Seek not to see a blind man healed, but behold all now restored unto that better and more profitable sight; and do thou too learn to look chastely, and amend thine eye.
 

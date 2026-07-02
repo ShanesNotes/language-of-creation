@@ -12,6 +12,7 @@ sequence: 23
 ---
 
 # Homily XXII on Acts x. 1-4.
+[[JohnChr.homilies-on-acts.23]]
 
 Homily XXII.
 

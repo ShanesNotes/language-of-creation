@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # Hebrews 9.1–5
+[[JohnChr.homilies-on-hebrews.16]]
 
 Homily XV.
 

@@ -14,6 +14,7 @@ sequence: 49
 ---
 
 # Innocent, Bishop, to Presbyters and Deacons, and to All the Clergy and People of the Church of Constantinople, the Brethren Beloved Who Are Subject to the Bishop John, Greeting.
+[[JohnChr.homilies-on-statues.49]]
 
 innocent, bishop, to presbyters and deacons, and to all the clergy and people of the church of constantinople, the brethren beloved who are subject to the bishop john, greeting.
 

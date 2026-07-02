@@ -12,6 +12,7 @@ sequence: 48
 ---
 
 # To the Beloved Brother John, Innocent.
+[[JohnChr.homilies-on-statues.48]]
 
 to the beloved brother john, innocent.
 

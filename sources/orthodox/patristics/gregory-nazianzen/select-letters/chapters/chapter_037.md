@@ -12,6 +12,7 @@ sequence: 37
 ---
 
 # Letter I.
+[[GrgNa.select-letters.37]]
 
 §2. To S. Gregory of Nyssa.
 

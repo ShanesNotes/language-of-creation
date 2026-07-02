@@ -31,37 +31,37 @@ raw_files:
   bytes: 95028
 cleaned_files:
 - path: chapters/chapter_001.md
-  sha256: 0eba14f64f5ff33ec9ef3cd60e913a09704a4e70ff3e09f0a20ef634a51c69cd
+  sha256: 0c944aeea394e87e29687fc67e01f5525e838413ef2c8fdafffbd9c6797fd590
 - path: chapters/chapter_002.md
-  sha256: d3fd64171f37e0246728bc94ed65c65c75a9f1470e05731ed9dce1e954be83ca
+  sha256: b58b9d6f2b3617c0242ae1937515700c5eeb42e50e17c87672155188f6ef30f2
 - path: chapters/chapter_003.md
-  sha256: af9afa3bcbebc662e0fea628b3526fe4d06464ee52929f5df8a58ae725b9f9e6
+  sha256: 83b8ffa5ff40c3200faafe357584911fc5c8711961a2093e5e00a6724c0108f6
 - path: chapters/chapter_004.md
-  sha256: 4e0ed41a68c7c6613d15755358d181ab956b417333b394e4b5ed1a60c49c0b1e
+  sha256: c87db59f8948c528a1c9c27d980c2b6f9317996f4e562eed9840be84559d282f
 - path: chapters/chapter_005.md
-  sha256: fda9bc1bb8b7316b485918891653e052105afc6a4d9d23b57fa2b4d3ad790b24
+  sha256: 30a974af3cc25026991274b4790b4e32f4512afa59f2b0df84a6d215efe363a0
 - path: chapters/chapter_006.md
-  sha256: 9e0d9ae74f0c10662884b776f29a42e2283767a8fdcfd3a357e52568ab17f54a
+  sha256: 6bc2f65412e4271457b99d25835fb56f10aaf03d0c85c235e0bd5f217369331c
 - path: chapters/chapter_007.md
-  sha256: fe6869e83b7005a7994ffa53eb60bd8de78784ec06df9e3dabac784a21c964fa
+  sha256: 195e8a8d5649f2dd621bd999f0b72412e4512dd35bcfbc2174e667acadfada4f
 - path: chapters/chapter_008.md
-  sha256: 8ce96bda2d4eef2f408be94e9b1b8ed4a20fecfc2d7bcc18123b699c2a76bd5a
+  sha256: c129012fa6a58916aa2762c41cb876f45a586ca874ffa317c63b014416b56344
 - path: chapters/chapter_009.md
-  sha256: afc0b7298670269b3302d5adf32dfb57e14d2852af5d5e37bb67b64e21ca38d0
+  sha256: 3a4e74d0adc58cee3d102e7f548ad08d7f65c76d152ecccf43ef04c438f33452
 - path: chapters/chapter_010.md
-  sha256: 5c31aca2ecb4c9960f66974094af1509ceec0ad3aa696f91e8e2d125bd9928df
+  sha256: c73ccae5eb918315167c8395a1a08f2d87c0927c4fa115d1ca8d003ed96a425e
 - path: chapters/chapter_011.md
-  sha256: 933815c96100b702e002874b399d29d53c90fa5c00f3894bffa1f5065ec0c723
+  sha256: 66c47782435c365c53e1fc4b578ef0cd3e39e801a8ab1da4321c8fecaf986782
 - path: chapters/chapter_012.md
-  sha256: 6675766e57066a3bf8b30fe24c0809d88febca705165244d71172245c5831c18
+  sha256: 46fef6c58256c30376babd4dd6596c35059afa7bf2d9437b710a2621b68c88aa
 - path: chapters/chapter_013.md
-  sha256: b4f96f33c23ec454a7ea1d304b90b12dd4628245f63f5846f78aca9d819e07dc
+  sha256: f1909038ddae1600d664cfb0c9bb9101a48a0ab8bd3a308e43eeb3320cea8b24
 - path: chapters/chapter_014.md
-  sha256: 70173185a89379339340f1e79415964cda6151f30b5afb2ab4bfdbbede20540a
+  sha256: 9785aaeb6d1c0e48e849166d05e046f5ffe4f660ebf5130902fec4ac2c637f81
 - path: chapters/chapter_015.md
-  sha256: 4c3531bd19c3b846ceb38d1cb3ce1286dee4f0686916a97ee59efe4e638e2355
+  sha256: ebd52843ed85fe5d435b28f2abc228942cbcf16251e1d21d1fb695c20ea1a180
 - path: chapters/chapter_016.md
-  sha256: 1628a12de075cfb917c9475c1cc263f8f0fa741af05269e554b67652f46abb07
+  sha256: 3e693010038f7f5504141c4b51aa66a3fa5c2b064bdf82c4cae6ff5a009a64de
 - path: original/didache_greek.md
   sha256: 8296276890a2fc59bbc4a141db54a9c2da5b7cbea2103fd92b981286c042bd39
 - path: notes.md
@@ -75,6 +75,7 @@ cleanup_operations:
 - g009_original_language_sidecar
 - greek_wikisource_boilerplate_removed
 - original_language_markdown_normalized
+- citation_anchors_added
 notes_policy: source notes separated
 notes_extracted: true
 repo_status: prepared_not_ingested

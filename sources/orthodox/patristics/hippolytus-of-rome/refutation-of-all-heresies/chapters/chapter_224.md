@@ -12,6 +12,7 @@ sequence: 224
 ---
 
 # Marcus' Mystic Interpretation of the Alphabet.
+[[Hippol.refutation-of-all-heresies.224]]
 
 Chapter XLI.—Marcus’ Mystic Interpretation of the Alphabet.
 

@@ -12,6 +12,7 @@ sequence: 243
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.243]]
 
 How vainglory intoxicates the mind.
 

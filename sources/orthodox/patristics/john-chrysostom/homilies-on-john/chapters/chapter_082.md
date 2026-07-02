@@ -12,6 +12,7 @@ sequence: 82
 ---
 
 # John 17.14
+[[JohnChr.homilies-on-john.82]]
 
 Homily LXXXII.
 

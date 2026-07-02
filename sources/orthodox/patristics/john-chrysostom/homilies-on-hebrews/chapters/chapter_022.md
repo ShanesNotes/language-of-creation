@@ -12,6 +12,7 @@ sequence: 22
 ---
 
 # Hebrews 10.32–34
+[[JohnChr.homilies-on-hebrews.22]]
 
 Homily XXI.
 

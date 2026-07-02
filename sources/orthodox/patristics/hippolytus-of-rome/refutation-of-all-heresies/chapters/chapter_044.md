@@ -12,6 +12,7 @@ sequence: 44
 ---
 
 # Monoïmus' “Iota;” His Notion of the “Son of Man.”
+[[Hippol.refutation-of-all-heresies.44]]
 
 Chapter VI.—Monoïmus’ “Iota;” His Notion of the “Son of Man.”
 

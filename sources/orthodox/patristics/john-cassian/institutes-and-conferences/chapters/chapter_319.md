@@ -13,6 +13,7 @@ sequence: 319
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.319]]
 
 A confession of the modesty which made us ashamed to reveal our thoughts to the elders.
 

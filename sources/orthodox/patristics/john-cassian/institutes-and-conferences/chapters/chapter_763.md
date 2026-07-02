@@ -13,6 +13,7 @@ sequence: 763
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.763]]
 
 Explanation of the phrase: “For I delight in the law of God after the inner man,” etc.
 

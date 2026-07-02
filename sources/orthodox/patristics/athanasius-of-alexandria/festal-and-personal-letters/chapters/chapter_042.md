@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 # Letter to Rufinianus.
+[[AthanG.festal-and-personal-letters.42]]
 
 Letter LV.—Letter to Rufinianus.
 

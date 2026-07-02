@@ -13,6 +13,7 @@ sequence: 665
 ---
 
 #### Chapter XXX.
+[[JohnCas.institutes-and-conferences.665]]
 
 That no determination should be made on those things which concern the needs of the common life.
 

@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # Heraclitus; His Universal Dogmatism; His Theory of Flux; Other Systems.
+[[Hippol.refutation-of-all-heresies.31]]
 
 Chapter IV.—Heraclitus; His Universal Dogmatism; His Theory of Flux; Other Systems.
 

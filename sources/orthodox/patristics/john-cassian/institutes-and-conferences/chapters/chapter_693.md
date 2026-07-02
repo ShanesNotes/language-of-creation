@@ -12,6 +12,7 @@ sequence: 693
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.693]]
 
 Of true and complete perfection.
 

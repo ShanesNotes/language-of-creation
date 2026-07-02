@@ -12,6 +12,7 @@ sequence: 237
 ---
 
 # Symbol of the Creature; And of Spirit; And of the Different Orders of Animals.
+[[Hippol.refutation-of-all-heresies.237]]
 
 Chapter XLIX.—Symbol of the Creature; And of Spirit; And of the Different Orders of Animals.
 

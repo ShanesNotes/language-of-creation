@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. If, my true brother, you gladly suffer yourself to be advised by me
+[[BasilG.letters-selected.42:1]] 1. If, my true brother, you gladly suffer yourself to be advised by me
 as to what course of action you should pursue, specially in the points
 in which you have referred to me for advice, you will owe me your
 salvation. Many men have had the courage to enter upon the solitary
@@ -53,7 +53,7 @@ to-day. For it is said "I shall judge thee as I shall find thee."
 
 ### Section 2
 
-2. Vain then is the labour of the righteous man, and free from blame
+[[BasilG.letters-selected.42:2]] 2. Vain then is the labour of the righteous man, and free from blame
 is the way of the sinner, if a change befall, and the former turn from
 the better to the worse, and the latter from the worse to the better.
 So we hear from Ezekiel teaching as it were in the name of the Lord,
@@ -116,7 +116,7 @@ desires.
 
 ### Section 3
 
-3. You will not love your kinsfolk more than the Lord. "He that
+[[BasilG.letters-selected.42:3]] 3. You will not love your kinsfolk more than the Lord. "He that
 loveth," He says, "father, or mother, or brother, more than me, is not
 worthy of me." [2071] What is the meaning of the Lord's commandment?
 "He that taketh not up his cross and followeth after me, cannot be my
@@ -152,7 +152,7 @@ the acceptance of money.
 
 ### Section 4
 
-4. Shun pleasures; seek after continence; train your body to hard
+[[BasilG.letters-selected.42:4]] 4. Shun pleasures; seek after continence; train your body to hard
 work; accustom your soul to trials. Regarding the dissolution of soul
 and body as release from every evil, await that enjoyment of
 everlasting good things in which all the saints have part. Ever, as it
@@ -212,7 +212,7 @@ introduced to make a show of the patience of the poor.
 
 ### Section 5
 
-5. What good then do I get except the loss of my soul? For this
+[[BasilG.letters-selected.42:5]] 5. What good then do I get except the loss of my soul? For this
 reason I migrate to the hills like a bird. "I am escaped as a bird out
 of the snare of the fowlers." [2080] I am living, O evil thought, in
 the desert in which the Lord lived. Here is the oak of Mamre; here is

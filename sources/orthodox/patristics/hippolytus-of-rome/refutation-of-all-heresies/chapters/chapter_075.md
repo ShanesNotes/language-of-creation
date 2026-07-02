@@ -13,6 +13,7 @@ sequence: 75
 ---
 
 # The Peratic Heresy Nominally Different from Astrology, But Really the Same System Allegorized.
+[[Hippol.refutation-of-all-heresies.75]]
 
 Chapter X.—The Peratic Heresy Nominally Different from Astrology, But Really the Same System Allegorized.
 

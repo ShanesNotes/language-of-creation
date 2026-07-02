@@ -12,6 +12,7 @@ sequence: 231
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.231]]
 
 How many forms and shapes vainglory takes.
 

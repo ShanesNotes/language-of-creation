@@ -12,6 +12,7 @@ sequence: 190
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.190]]
 
 Of the care with which the malady of dejection must be healed.
 

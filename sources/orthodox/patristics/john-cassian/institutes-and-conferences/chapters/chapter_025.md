@@ -13,6 +13,7 @@ sequence: 25
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.25]]
 
 Of the system according to which the Psalms are said among the Egyptians.
 

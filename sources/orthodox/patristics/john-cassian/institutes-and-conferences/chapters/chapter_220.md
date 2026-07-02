@@ -13,6 +13,7 @@ sequence: 220
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.220]]
 
 That the Apostle wrought what he thought would be sufficient for him and for others who were with him.
 

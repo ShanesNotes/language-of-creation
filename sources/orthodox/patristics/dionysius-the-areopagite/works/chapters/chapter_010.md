@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 ### CAPUT X.
+[[DionAr.works.10]]
 
 Concerning Sovereign Lord, “Ancient of days” in which also, concerning Age and Time.
 

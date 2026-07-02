@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # The Apostolical Canons. Introduction.
+[[Received.apostolic-canons.1]]
 
 The Apostolical Canons.
 

@@ -13,6 +13,7 @@ sequence: 14
 ---
 
 # The Digressions of the Apostle Paul; The Character of His Doctrine: Nothing in It Contradictory; Condemnation of Origen, Who Wrongly Turns Everything into Allegory.
+[[Meth.banquet-of-the-ten-virgins.14]]
 
 Chapter II.—The Digressions of the Apostle Paul; The Character of His Doctrine: Nothing in It Contradictory; Condemnation of Origen, Who Wrongly Turns Everything into Allegory.
 

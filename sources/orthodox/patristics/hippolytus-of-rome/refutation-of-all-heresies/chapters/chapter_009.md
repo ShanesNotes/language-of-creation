@@ -12,6 +12,7 @@ sequence: 9
 ---
 
 # Recapitulation.
+[[Hippol.refutation-of-all-heresies.9]]
 
 Chapter I.—Recapitulation.
 

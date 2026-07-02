@@ -12,6 +12,7 @@ sequence: 28
 ---
 
 # On the Lord's Passion IV., delivered on Wednesday in Holy Week.
+[[LeoG.selected-sermons.28]]
 
 Sermon LV.
 

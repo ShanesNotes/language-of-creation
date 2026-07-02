@@ -12,6 +12,7 @@ sequence: 268
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.268]]
 
 Of one who for his blasphemy was given over to a most unclean spirit.
 

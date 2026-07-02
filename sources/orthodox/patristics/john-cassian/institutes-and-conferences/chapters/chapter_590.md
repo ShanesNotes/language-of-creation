@@ -13,6 +13,7 @@ sequence: 590
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.590]]
 
 An objection owing to the fact that many impure persons have knowledge while saints have not.
 

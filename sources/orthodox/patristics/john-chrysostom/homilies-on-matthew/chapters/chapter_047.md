@@ -51,7 +51,7 @@ And at times He calls this self-same thing both harvest and sowing, naming it wi
 
 And how saith He elsewhere, that “the righteous are caught up first?” Because they are indeed caught up first, but Christ being come, those others are given over to punishment, and then the former depart into the kingdom of heaven. For because they must be in heaven, but He Himself is to come and judge all men here; having passed sentence upon these, like some king He rises with His friends, leading them to that blessed portion. Seest thou that the punishment is twofold, first to be burnt up, and then to fall from that glory?
 
-2. But wherefore doth He still go on, when the others have withdrawn, to speak to these also in parables? They had become wiser by His sayings, so as even to understand. At any rate, to them He saith afterwards,
+[[JohnChr.homilies-on-matthew.47:1]] 2. But wherefore doth He still go on, when the others have withdrawn, to speak to these also in parables? They had become wiser by His sayings, so as even to understand. At any rate, to them He saith afterwards,
 
 “Have ye understood all these things? They say unto Him, Yea, Lord.” So completely, together with its other objects, did the parable effect this too, that it made them more clear sighted. What then saith He again?
 
@@ -65,7 +65,7 @@ Except thou sell all, thou buyest not; except thou have such a soul, anxious and
 
 And much as he that hath the pearl knows indeed himself that he is rich, but others know not, many times, that he is holding it in his hand (for there is no corporeal bulk); just so also with the gospel, they that have hold of it know that they are rich, but the unbelievers, not knowing of this treasure, are in ignorance also of our wealth.
 
-3. After this, that we may not be confident in the gospel merely preached, nor think that faith only suffices us for salvation, He utters also another, an awful parable. Which then is this? That of the net.
+[[JohnChr.homilies-on-matthew.47:2]] 3. After this, that we may not be confident in the gospel merely preached, nor think that faith only suffices us for salvation, He utters also another, an awful parable. Which then is this? That of the net.
 
 “For the kingdom of Heaven is like unto a net, that was cast into the sea, and gathered of every kind; which, when it was full, they drew to shore, and sat down, and gathered the good into vessels, but cast the bad away.”
 
@@ -77,7 +77,7 @@ And this parable He interprets without so much as being asked, but of His own mo
 
 Seest thou how many are the ways of destruction? By the rock, by the thorns, by the wayside, by the tares, by the net. Not without reason therefore did He say, “Broad is the way that leadeth to destruction, and many there be which go awayby it.”
 
-4. Having then uttered all this, and concluded His discourse in a tone to cause fear, and signified that these are the majority of cases (for He dwelt more on them). He saith,
+[[JohnChr.homilies-on-matthew.47:3]] 4. Having then uttered all this, and concluded His discourse in a tone to cause fear, and signified that these are the majority of cases (for He dwelt more on them). He saith,
 
 “Have ye understood all these things? They say unto Him, Yea, Lord.”
 
@@ -99,7 +99,7 @@ And if thou wilt see the eyes also, behold them exactly delineated with decency 
 
 And her mouth is wisdom and understanding, and the knowledge of spiritual hymns. And her heart, acquaintance with Scripture, and maintenance of sound doctrines, and benevolence, and kindness. And as without this last there is no living, so without that other is never any salvation. Yea, for from that all her excellencies have birth. She hath also for feet and hands the manifestations of her good works. She hath a soul too, godliness. She hath likewise a bosom of gold, and firmer than adamant, even fortitude; and all may be taken captive more easily than that bosom may be riven asunder. And the spirit that is in the brain and heart, is charity.
 
-5. Wilt thou that in her actual deeds also I show thee her image? Consider, I pray thee, this very evangelist: although we have not his whole life in writing, nevertheless even from a few facts one may see his image shine forth.
+[[JohnChr.homilies-on-matthew.47:4]] 5. Wilt thou that in her actual deeds also I show thee her image? Consider, I pray thee, this very evangelist: although we have not his whole life in writing, nevertheless even from a few facts one may see his image shine forth.
 
 First, as to his having been lowly and contrite, hear him, after his gospel, calling himself a publican; for his being also merciful, see him stripping himself of all and following Jesus; and as to his piety, it is evident from his doctrines. And his wisdom again it is easy to see from the gospel which he composed, and his charity(for he cared for the whole world); and the manifestation of his good works, from the throne on which he is to sit;and his courage too, “by his departing with joy from the presence of the council.”
 

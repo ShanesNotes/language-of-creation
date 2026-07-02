@@ -12,6 +12,7 @@ sequence: 192
 ---
 
 # Valentinus' Explanation of the Existence of Jesus; Power of Jesus Over Humanity.
+[[Hippol.refutation-of-all-heresies.192]]
 
 Chapter XXVII.—Valentinus’ Explanation of the Existence of Jesus; Power of Jesus Over Humanity.
 

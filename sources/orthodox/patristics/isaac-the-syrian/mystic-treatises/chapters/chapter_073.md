@@ -12,6 +12,7 @@ sequence: 73
 ---
 
 # Treatise LXXVI
+[[IsaacS.mystic-treatises.73]]
 
 52i SHORT SAYINGS
 

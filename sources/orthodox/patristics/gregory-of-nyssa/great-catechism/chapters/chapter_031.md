@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # Chapter XXVIII
+[[GrgNy.great-catechism.31]]
 
 Chapter XXVIII.
 

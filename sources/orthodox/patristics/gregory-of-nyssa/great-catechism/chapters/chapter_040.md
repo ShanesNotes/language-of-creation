@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # Chapter XXXVII
+[[GrgNy.great-catechism.40]]
 
 Chapter XXXVII.
 

@@ -12,6 +12,7 @@ sequence: 128
 ---
 
 # The Sethian Doctrines to Be Learned from the “Paraphrase of Seth.”
+[[Hippol.refutation-of-all-heresies.128]]
 
 Chapter XVII.—The Sethian Doctrines to Be Learned from the “Paraphrase of Seth.”
 

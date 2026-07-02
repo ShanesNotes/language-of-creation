@@ -17,6 +17,7 @@ sequence: 117
 ---
 
 # After this, fearing to extend his reply to great length, he passes by most of his adversary's statements as already refuted. But the remainder, for the sake of those who deem them of much force, he briefly summarizes, and refutes the blasphemy of Eunomius, who says of the Lord also that He is what animals and plants in all creation are, non-existent before their own generation; and so with the production of frogs; alas for the blasphemy!
+[[GrgNy.against-eunomius.117]]
 
 §4. After this, fearing to extend his reply to great length, he passes by most of his adversary’s statements as already refuted. But the remainder, for the sake of those who deem them of much force, he briefly summarizes, and refutes the blasphemy of Eunomius, who says of the Lord also that He is what animals and plants in all creation are, non-existent before their own generation; and so with the production of frogs; alas for the blasphemy!
 

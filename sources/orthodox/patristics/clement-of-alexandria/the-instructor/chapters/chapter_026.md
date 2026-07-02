@@ -13,6 +13,7 @@ sequence: 26
 ---
 
 # Chapter IX.—That It is the Prerogative of the Same Power to Be Beneficent and to Punish Justly. Also the Manner of the Instruction of the Logos.
+[[ClemA.the-instructor.26]]
 
 With all His power, therefore, the Instructor of humanity, the Divine Word, using all the resources of wisdom, devotes Himself to the saving of the children, admonishing, upbraiding, blaming, chiding, reproving, threatening, healing, promising, favouring; and as it were, by many reins, curbing the irrational impulses of humanity. To speak briefly, therefore, the Lord acts towards us as we do towards our children. “Hast thou children? correct them,” is the exhortation of the book of Wisdom, “and bend them from their youth. Hast thou daughters? attend to their body, and let not thy face brighten towards them,”—although we love our children exceedingly, both sons and daughters, above aught else whatever. For those who speak with a man merely to please him, have little love for him, seeing they do not pain him; while those that speak for his good, though they inflict pain for the time, do him good for ever after. It is not immediate pleasure, but future enjoyment, that the Lord has in view.
 

@@ -12,6 +12,7 @@ sequence: 100
 ---
 
 # Concerning the Resurrection.
+[[JohnDm.exposition-of-the-orthodox-faith.100]]
 
 Chapter XXVII.—Concerning the Resurrection.
 

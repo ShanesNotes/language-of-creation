@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # The Oration on Holy Baptism.
+[[GrgNa.select-orations-beyond-the-theological-orations.16]]
 
 Oration XL.
 

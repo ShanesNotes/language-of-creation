@@ -13,6 +13,7 @@ sequence: 15
 ---
 
 # The Lofty Mind and Constancy of the Sacred Virgins; The Introduction of Virgins into the Blessed Abodes Before Others.
+[[Meth.banquet-of-the-ten-virgins.15]]
 
 Chapter II.—The Lofty Mind and Constancy of the Sacred Virgins; The Introduction of Virgins into the Blessed Abodes Before Others.
 

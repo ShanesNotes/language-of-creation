@@ -13,6 +13,7 @@ sequence: 5
 ---
 
 # The decline of man from the above condition, owing to his absorption in material things.
+[[AthanG.against-the-heathen.5]]
 
 §3. The decline of man from the above condition, owing to his absorption in material things.
 

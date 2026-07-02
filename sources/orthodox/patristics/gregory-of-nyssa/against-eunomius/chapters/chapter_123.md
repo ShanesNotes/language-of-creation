@@ -18,6 +18,7 @@ sequence: 123
 ---
 
 # He then again charges Eunomius with having learnt his term ἀγεννησία from the hieroglyphic writings, and from the Egyptian mythology and idolatry, and with bringing in Anubis, Osiris, and Isis to the creed of Christians, and shows that, considered as admitting His sufferings of necessity and not voluntarily, the Only-begotten is entitled to no gratitude from men: and that fire has none for its warmth, nor water for its fluidity, as they do not refer their results to self-determining power, but to necessity of nature.
+[[GrgNy.against-eunomius.123]]
 
 §4. He then again charges Eunomius with having learnt his term ἀγεννησίαfrom the hieroglyphic writings, and from the Egyptian mythology and idolatry, and with bringing in Anubis, Osiris, and Isis to the creed of Christians, and shows that, considered as admitting His sufferings of necessity and not voluntarily, the Only-begotten is entitled to no gratitude from men: and that fire has none for its warmth, nor water for its fluidity, as they do not refer their results to self-determining power, but to necessity of nature.
 

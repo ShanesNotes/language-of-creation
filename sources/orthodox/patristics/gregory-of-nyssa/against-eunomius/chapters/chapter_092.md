@@ -17,6 +17,7 @@ sequence: 92
 ---
 
 # The seventh book shows from various statements made to the Corinthians and to the Hebrews, and from the words of the Lord, that the word “Lord” is not expressive of essence, according to Eunomius' exposition, but of dignity. and after many notable remarks concerning “the Spirit” and the Lord, he shows that Eunomius, from his own words, is found to argue in favour of orthodoxy, though without intending it, and to be struck by his own shafts.
+[[GrgNy.against-eunomius.92]]
 
 Book VII.
 

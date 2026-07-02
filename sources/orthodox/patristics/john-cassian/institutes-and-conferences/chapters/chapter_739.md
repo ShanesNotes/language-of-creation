@@ -13,6 +13,7 @@ sequence: 739
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.739]]
 
 The answer to the effect that the fast of Lent has reference to the tithe of the year.
 

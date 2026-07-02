@@ -12,6 +12,7 @@ sequence: 186
 ---
 
 # Futility of This Theory of Stellar Influence.
+[[Hippol.refutation-of-all-heresies.186]]
 
 Chapter XXVII.—Futility of This Theory of Stellar Influence.
 

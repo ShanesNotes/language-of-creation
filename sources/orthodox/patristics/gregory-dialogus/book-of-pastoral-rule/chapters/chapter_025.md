@@ -13,6 +13,7 @@ sequence: 25
 ---
 
 # Of those who covet pre-eminence, and seize on the language of the Apostle to serve the purpose of their own cupidity.
+[[GrgDial.book-of-pastoral-rule.25]]
 
 Chapter VIII.
 

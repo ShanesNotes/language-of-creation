@@ -14,6 +14,7 @@ sequence: 11
 ---
 
 # The various developments of idolatry: worship of the heavenly bodies, the elements, natural objects, fabulous creatures, personified lusts, men living and dead. The case of Antinous, and of the deified Emperors.
+[[AthanG.against-the-heathen.11]]
 
 §9. The various developments of idolatry: worship of the heavenly bodies, the elements, natural objects, fabulous creatures, personified lusts, men living and dead. The case of Antinous, and of the deified Emperors.
 

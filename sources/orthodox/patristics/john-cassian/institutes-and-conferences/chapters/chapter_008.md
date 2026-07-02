@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.8]]
 
 Of their Capes.
 

@@ -13,6 +13,7 @@ sequence: 56
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.56]]
 
 How thorough is the obedience of the juniors even in those things which are matters of common necessity.
 

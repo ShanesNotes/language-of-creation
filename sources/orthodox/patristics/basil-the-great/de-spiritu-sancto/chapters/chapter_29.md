@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 71
 
-71. In answer to the objection that the doxology in the form "with the
+[[BasilG.de-spiritu-sancto.29:1]] 71. In answer to the objection that the doxology in the form "with the
 Spirit" has no written authority, we maintain that if there is no other
 instance of that which is unwritten, then this must not be received.
 But if the greater number of our mysteries are admitted into our
@@ -64,7 +64,7 @@ least so far as the right sense of true religion is concerned.
 
 ### Section 72
 
-72. There is the famous Irenæus, [1313] and Clement of Rome; [1314]
+[[BasilG.de-spiritu-sancto.29:2]] 72. There is the famous Irenæus, [1313] and Clement of Rome; [1314]
 Dionysius of Rome, [1315] and, strange to say, Dionysius of Alexandria,
 in his second Letter to his namesake, on "Conviction and Defence," so
 concludes. I will give you his very words. "Following all these, we,
@@ -100,7 +100,7 @@ Spirit."
 
 ### Section 73
 
-73. Origen, too, in many of his expositions of the Psalms, we find
+[[BasilG.de-spiritu-sancto.29:3]] 73. Origen, too, in many of his expositions of the Psalms, we find
 using the form of doxology "with the Holy Ghost." The opinions which
 he held concerning the Spirit were not always and everywhere sound;
 nevertheless in many passages even he himself reverently recognises the
@@ -147,7 +147,7 @@ head I shall say no more.
 
 ### Section 74
 
-74. But where shall I rank the great Gregory, [1328] and the words
+[[BasilG.de-spiritu-sancto.29:4]] 74. But where shall I rank the great Gregory, [1328] and the words
 uttered by him? Shall we not place among Apostles and Prophets a man
 who walked by the same Spirit as they; [1329] who never through all his
 days diverged from the footprints of the saints; who maintained, as
@@ -202,7 +202,7 @@ word?
 
 ### Section 75
 
-75. How then can I be an innovator and creator of new terms, when I
+[[BasilG.de-spiritu-sancto.29:5]] 75. How then can I be an innovator and creator of new terms, when I
 adduce as originators and champions of the word whole nations, cities,
 custom going back beyond the memory of man, men who were pillars of the
 church and conspicuous for all knowledge and spiritual power? For this

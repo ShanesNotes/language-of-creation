@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # The Offering of Chastity a Great Gift.
+[[Meth.banquet-of-the-ten-virgins.6]]
 
 Discourse V.—Thallousa.
 

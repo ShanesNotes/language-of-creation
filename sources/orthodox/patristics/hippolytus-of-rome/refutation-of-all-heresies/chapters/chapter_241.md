@@ -14,6 +14,7 @@ sequence: 241
 ---
 
 # The Hebdomadarii; System of the Arithmeticians; Pressed into the Service of Heresy; Instances Of, in Simon and Valentinus; The Nature of the Universe Deducible from the Physiology of the Brain.
+[[Hippol.refutation-of-all-heresies.241]]
 
 Chapter LI.—The Hebdomadarii; System of the Arithmeticians; Pressed into the Service of Heresy; Instances Of, in Simon and Valentinus; The Nature of the Universe Deducible from the Physiology of the Brain.
 

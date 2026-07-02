@@ -12,6 +12,7 @@ sequence: 60
 ---
 
 # Note on the Messalians or Massalians.
+[[Received.canons-seven-ecumenical-councils.60]]
 
 Note on the Messalians or Massalians.
 

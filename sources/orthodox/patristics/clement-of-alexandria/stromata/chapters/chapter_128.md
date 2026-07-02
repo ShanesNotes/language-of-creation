@@ -12,6 +12,7 @@ sequence: 128
 ---
 
 # Chapter XXI.—Opinions of Various Philosophers on the Chief Good.
+[[ClemA.stromata.128]]
 
 Epicurus, in placing happiness in not being hungry, or thirsty, or cold, uttered that godlike word, saying impiously that he would fight in these points even with Father Jove; teaching, as if it were the case of pigs that live in filth and not that of rational philosophers, that happiness was victory. For of those that are ruled by pleasure are the Cyrenaics and Epicurus; for these expressly said that to live pleasantly was the chief end, and that pleasure was the only perfect good. Epicurus also says that the removal of pain is pleasure; and says that that is to be preferred, which first attracts from itself to itself, being, that is, wholly in motion. Dinomachus and Callipho said that the chief end was for one to do what he could for the attainment and enjoyment of pleasure; and Hieronymus the Peripatetic said the great end was to live unmolested, and that the only final good was happiness; and Diodorus likewise, who belonged to the same sect, pronounces the end to be to live undisturbed and well. Epicurus indeed, and the Cyrenaics, say that pleasure is the first duty; for it is for the sake of pleasure, they say, that virtue was introduced, and produced pleasure. According to the followers of Calliphon, virtue was introduced for the sake of pleasure, but that subsequently, on seeing its own beauty, it made itself equally prized with the first principle, that is, pleasure.
 

@@ -12,6 +12,7 @@ sequence: 51
 ---
 
 # To Diodorus (fragment).
+[[AthanG.festal-and-personal-letters.51]]
 
 Letter LXIV.—To Diodorus (fragment).
 

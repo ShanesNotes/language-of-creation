@@ -13,6 +13,7 @@ sequence: 35
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.35]]
 
 How among the Egyptians they apply themselves all day long to prayer and Psalm continually, with the addition of work, without distinction of hours.
 

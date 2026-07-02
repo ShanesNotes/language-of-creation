@@ -12,6 +12,7 @@ sequence: 28
 ---
 
 # Homily XXV on Rom. xiv. 1, 2.
+[[JohnChr.homilies-on-romans-and-corinthians.28]]
 
 Homily XXV.
 

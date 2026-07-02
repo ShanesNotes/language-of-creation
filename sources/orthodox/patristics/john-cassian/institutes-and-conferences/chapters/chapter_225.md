@@ -13,6 +13,7 @@ sequence: 225
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.225]]
 
 That idleness is the reason why there are not monasteries for monks in the West.
 

@@ -12,6 +12,7 @@ sequence: 333
 ---
 
 #### Chapter XXVI.
+[[JohnCas.institutes-and-conferences.333]]
 
 The answer how we should not exceed the proper measure of food.
 

@@ -15,6 +15,7 @@ sequence: 56
 ---
 
 # He explains the phrase “The Lord created Me,” and the argument about the origination of the Son, the deceptive character of Eunomius' reasoning, and the passage which says, “My glory will I not give to another,” examining them from different points of view.
+[[GrgNy.against-eunomius.56]]
 
 §10. He explains the phrase “The Lord created Me,” and the argument about the origination of the Son, the deceptive character of Eunomius’ reasoning, and the passage which says, “My glory will I not give to another,” examining them from different points of view.
 

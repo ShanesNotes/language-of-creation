@@ -14,6 +14,7 @@ sequence: 20
 ---
 
 # Heathen defence continued. (2) 'The gods are worshipped for having invented the Arts of Life.' But this is a human and natural, not a divine, achievement. And why, on this principle, are not all inventors deified?
+[[AthanG.against-the-heathen.20]]
 
 §18. Heathen defence continued. (2) ‘The gods are worshipped for having invented the Arts of Life.’ But this is a human and natural, not a divine, achievement. And why, on this principle, are not all inventors deified?
 

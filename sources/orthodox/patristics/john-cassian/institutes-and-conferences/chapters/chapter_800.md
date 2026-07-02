@@ -13,6 +13,7 @@ sequence: 800
 ---
 
 #### Chapter XXVI.
+[[JohnCas.institutes-and-conferences.800]]
 
 How the promise of an hundredfold in this life is made to those whose renunciation is perfect.
 

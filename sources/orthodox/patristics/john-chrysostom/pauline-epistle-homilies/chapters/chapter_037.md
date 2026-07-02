@@ -13,6 +13,7 @@ sequence: 37
 ---
 
 # Philippians 1:8-11
+[[JohnChr.pauline-epistle-homilies.37]]
 
 Homily II.
 

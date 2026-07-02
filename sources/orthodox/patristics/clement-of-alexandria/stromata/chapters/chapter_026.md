@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # Chapter IV.—The Praises of Martyrdom.
+[[ClemA.stromata.26]]
 
 Whence, as is reasonable, the gnostic, when galled, obeys easily, and gives up his body to him who asks; and, previously divesting himself of the affections of this carcase, not insulting the tempter, but rather, in my opinion, training him and convincing him,—
 

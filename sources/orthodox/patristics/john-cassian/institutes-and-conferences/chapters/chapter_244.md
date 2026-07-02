@@ -13,6 +13,7 @@ sequence: 244
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.244]]
 
 Of him whom the superior came upon and found in his cell, deluded by idle vainglory.
 

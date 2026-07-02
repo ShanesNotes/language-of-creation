@@ -16,6 +16,7 @@ sequence: 109
 ---
 
 # The tenth book discusses the unattainable and incomprehensible character of the enquiry into entities. And herein he strikingly sets forth the points concerning the nature and formation of the ant, and the passage in the Gospel, “I am the door” and “the way,” and also discusses the attribution and interpretation of the Divine names, and the episode of the children of Benjamin.
+[[GrgNy.against-eunomius.109]]
 
 Book X.
 

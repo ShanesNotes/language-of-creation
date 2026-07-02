@@ -12,6 +12,7 @@ sequence: 79
 ---
 
 # Concerning the question, when Christ was called.
+[[JohnDm.exposition-of-the-orthodox-faith.79]]
 
 Chapter VI.—Concerning the question, when Christ was called.
 

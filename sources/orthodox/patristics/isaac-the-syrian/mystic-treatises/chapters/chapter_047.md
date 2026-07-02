@@ -12,6 +12,7 @@ sequence: 47
 ---
 
 # Treatise XLIX
+[[IsaacS.mystic-treatises.47]]
 
 ON THE GLOOMY DARKNESS WHICH DURING
 

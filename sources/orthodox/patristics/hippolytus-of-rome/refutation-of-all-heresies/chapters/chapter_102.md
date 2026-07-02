@@ -12,6 +12,7 @@ sequence: 102
 ---
 
 # The Doctrines of the Encratites.
+[[Hippol.refutation-of-all-heresies.102]]
 
 Chapter XIII.—The Doctrines of the Encratites.
 

@@ -12,5 +12,6 @@ sequence: 23
 ---
 
 # Hymn XXII-XXXIV.
+[[EphS.select-works-hymns.23]]
 
 [XXII.–XXV. (wanting); XXVI. (only a fragment remains); XXVII.–XXXIV. (relate to Edessa and Carrhæ).]

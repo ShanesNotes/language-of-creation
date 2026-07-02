@@ -13,6 +13,7 @@ sequence: 167
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.167]]
 
 Of those who say that anger is not injurious, if we are angry with those who do wrong, since God Himself is said to be angry.
 

@@ -12,6 +12,7 @@ sequence: 122
 ---
 
 # Heresy of Valentinus; Derived from Plato and Pythagoras.
+[[Hippol.refutation-of-all-heresies.122]]
 
 Chapter XVI.—Heresy of Valentinus; Derived from Plato and Pythagoras.
 

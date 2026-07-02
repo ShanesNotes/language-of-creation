@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 24
 
-24. But we must proceed to attack our opponents, in the endeavour to
+[[BasilG.de-spiritu-sancto.10:1]] 24. But we must proceed to attack our opponents, in the endeavour to
 confute those "oppositions" advanced against us which are derived from
 "knowledge falsely so-called." [924]
 
@@ -51,7 +51,7 @@ blame on us for following the words of Scripture.
 
 ### Section 25
 
-25. But all the apparatus of war has been got ready against us; every
+[[BasilG.de-spiritu-sancto.10:2]] 25. But all the apparatus of war has been got ready against us; every
 intellectual missile is aimed at us; and now blasphemers' tongues shoot
 and hit and hit again, yet harder than Stephen of old was smitten by
 the killers of the Christ. [929] And do not let them succeed in
@@ -78,7 +78,7 @@ consider the points before us, as follows:
 
 ### Section 26
 
-26. Whence is it that we are Christians? Through our faith, would be
+[[BasilG.de-spiritu-sancto.10:3]] 26. Whence is it that we are Christians? Through our faith, would be
 the universal answer. And in what way are we saved? Plainly because
 we were regenerate through the grace given in our baptism. How else
 could we be? And after recognising that this salvation is established

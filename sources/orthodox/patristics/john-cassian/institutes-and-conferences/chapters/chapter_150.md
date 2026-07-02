@@ -12,6 +12,7 @@ sequence: 150
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.150]]
 
 Of the renunciation of the apostles and the primitive church.
 

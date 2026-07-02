@@ -12,6 +12,7 @@ sequence: 598
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.598]]
 
 Of a dead man raised to life by Abbot Macarius.
 

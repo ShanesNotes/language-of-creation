@@ -13,6 +13,7 @@ sequence: 80
 ---
 
 # 2 Thessalonians 3:3-5
+[[JohnChr.pauline-epistle-homilies.80]]
 
 Homily V.
 

@@ -15,6 +15,7 @@ sequence: 76
 ---
 
 # He then exposes argument about the “Generate,” and the “product of making,” and “product of creation,” and shows the impious nature of the language of Eunomius and Theognostus on the “immediate” and “undivided” character of the essence, and its “relation to its creator and maker.”
+[[GrgNy.against-eunomius.76]]
 
 §6. He then exposes argument about the “Generate,” and the “product of making,” and “product of creation,” and shows the impious nature of the language of Eunomius and Theognostus on the “immediate” and “undivided” character of the essence, and its “relation to its creator and maker.”
 

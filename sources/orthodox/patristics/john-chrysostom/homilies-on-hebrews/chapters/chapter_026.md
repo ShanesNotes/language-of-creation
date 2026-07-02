@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # Hebrews 11.17—19
+[[JohnChr.homilies-on-hebrews.26]]
 
 Homily XXV.
 

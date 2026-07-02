@@ -12,6 +12,7 @@ sequence: 114
 ---
 
 # Canon XIX.
+[[Received.canons-seven-ecumenical-councils.114]]
 
 Canon XIX.
 

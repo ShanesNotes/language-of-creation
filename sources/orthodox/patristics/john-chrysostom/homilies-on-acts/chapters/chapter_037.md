@@ -12,6 +12,7 @@ sequence: 37
 ---
 
 # Homily XXXVI on Acts xvi. 25, 26.
+[[JohnChr.homilies-on-acts.37]]
 
 Homily XXXVI.
 

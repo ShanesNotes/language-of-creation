@@ -12,6 +12,7 @@ sequence: 129
 ---
 
 # Origin of the Greek Philosophy.
+[[Hippol.refutation-of-all-heresies.129]]
 
 Chapter XVII.—Origin of the Greek Philosophy.
 

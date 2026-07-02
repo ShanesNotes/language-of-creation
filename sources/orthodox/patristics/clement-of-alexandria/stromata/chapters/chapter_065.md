@@ -12,6 +12,7 @@ sequence: 65
 ---
 
 # Chapter IX.—Those Who Teach Others, Ought to Excel in Virtues.
+[[ClemA.stromata.65]]
 
 The gnostic dignity is augmented and increased by him who has undertaken the first place in the teaching of others, and received the dispensation by word and deed of the greatest good on earth, by which he mediates contact and fellowship with the Divinity. And as those who worship terrestrial things pray to them as if they heard, confirming compacts before them; so, in men who are living images, the true majesty of the Word is received by the trustworthy teacher; and the beneficence exerted towards them is carried up to the Lord, after whose image he who is a true man by instruction creates and harmonizes, renewing to salvation the man who receives instruction. For as the Greeks called steel Ares, and wine Dionysus, on account of a certain relation; so the Gnostic considering the benefit of his neighbours as his own salvation, may be called a living image of the Lord, not as respects the peculiarity of form, but the symbol of power and similarity of preaching.
 

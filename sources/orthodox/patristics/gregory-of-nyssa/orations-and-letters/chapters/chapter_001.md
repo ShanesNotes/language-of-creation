@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # Funeral Oration on Meletius.
+[[GrgNy.orations-and-letters.1]]
 
 Funeral Oration on Meletius.
 

@@ -12,6 +12,7 @@ sequence: 21
 ---
 
 # Sketch of Aristotle's Philosophy.
+[[Hippol.refutation-of-all-heresies.21]]
 
 Chapter III.—Sketch of Aristotle’s Philosophy.
 

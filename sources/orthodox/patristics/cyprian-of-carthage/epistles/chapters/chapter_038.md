@@ -13,6 +13,7 @@ sequence: 38
 ---
 
 # The Letter of Caldonius, Herculanus, and Others, on the Excommunication of Felicissimus with His People.
+[[CypC.epistles.38]]
 
 Epistle XXXVIII.
 

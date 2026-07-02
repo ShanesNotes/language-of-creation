@@ -13,6 +13,7 @@ sequence: 212
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.212]]
 
 That for this reason the Apostle laboured with his own hands, that he might set us an example of work.
 

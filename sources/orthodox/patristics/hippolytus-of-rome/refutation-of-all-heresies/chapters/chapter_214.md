@@ -12,6 +12,7 @@ sequence: 214
 ---
 
 # The Heretical Practices of the Marcites in Regard of Baptism.
+[[Hippol.refutation-of-all-heresies.214]]
 
 Chapter XXXVI.—The Heretical Practices of the Marcites in Regard of Baptism.
 

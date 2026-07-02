@@ -13,6 +13,7 @@ sequence: 8
 ---
 
 # His peculiar caricature of the bishops, Eustathius of Armenia and Basil of Galatia, is not well drawn.
+[[GrgNy.against-eunomius.8]]
 
 §5. His peculiar caricature of the bishops, Eustathius of Armenia and Basil of Galatia, is not well drawn.
 

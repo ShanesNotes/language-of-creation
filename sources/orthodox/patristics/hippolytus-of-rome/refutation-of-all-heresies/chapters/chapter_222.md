@@ -12,6 +12,7 @@ sequence: 222
 ---
 
 # The Name of Christ Jesus.
+[[Hippol.refutation-of-all-heresies.222]]
 
 Chapter XL.—The Name of Christ Jesus.
 

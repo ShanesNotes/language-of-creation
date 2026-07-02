@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 # Letter LXXII.
+[[GrgNa.select-letters.38]]
 
 Ep. LXXII.
 

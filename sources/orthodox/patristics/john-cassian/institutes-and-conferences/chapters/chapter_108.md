@@ -13,6 +13,7 @@ sequence: 108
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.108]]
 
 Of the number of different conflicts and victories through which the blessed Apostle ascended to the crown of the highest combat.
 

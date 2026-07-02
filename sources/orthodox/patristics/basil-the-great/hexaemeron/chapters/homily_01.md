@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. It is right that any one beginning to narrate the formation of the
+[[BasilG.hexaemeron.1:1]] 1. It is right that any one beginning to narrate the formation of the
 world should begin with the good order which reigns in visible things.
 I am about to speak of the creation of heaven and earth, which was not
 spontaneous, as some have imagined, but drew its origin from God. What
@@ -68,7 +68,7 @@ those who are instructed by them.
 
 ### Section 2
 
-2. "In the beginning God created the heaven and the earth." [1369] I
+[[BasilG.hexaemeron.1:2]] 2. "In the beginning God created the heaven and the earth." [1369] I
 stop struck with admiration at this thought. What shall I first say?
 Where shall I begin my story? Shall I show forth the vanity of the
 Gentiles? Shall I exalt the truth of our faith? The philosophers of
@@ -115,7 +115,7 @@ created heaven and earth."
 
 ### Section 3
 
-3. Do not then imagine, O man! that the visible world is without a
+[[BasilG.hexaemeron.1:3]] 3. Do not then imagine, O man! that the visible world is without a
 beginning; and because the celestial bodies move in a circular course,
 and it is difficult for our senses to define the point where the circle
 begins, do not believe that bodies impelled by a circular movement are,
@@ -151,7 +151,7 @@ cause of the particular arrangement of all things. [1379]
 
 ### Section 4
 
-4. One day, doubtless, their terrible condemnation will be the greater
+[[BasilG.hexaemeron.1:4]] 4. One day, doubtless, their terrible condemnation will be the greater
 for all this worldly wisdom, since, seeing so clearly into vain
 sciences, they have wilfully shut their eyes to the knowledge of the
 truth. These men who measure the distances of the stars and describe
@@ -179,7 +179,7 @@ narrative these words--"In the beginning God created."
 
 ### Section 5
 
-5. It appears, indeed, that even before this world an order of things
+[[BasilG.hexaemeron.1:5]] 5. It appears, indeed, that even before this world an order of things
 say nothing, because it is too lofty a subject for men who are but
 beginners and are still babes in knowledge. The birth of the world was
 preceded by a condition of things suitable for the exercise of
@@ -231,7 +231,7 @@ laid up for us in the promises the beginning of all virtuous efforts.
 
 ### Section 6
 
-6. Such being the different senses of the word beginning, see if we
+[[BasilG.hexaemeron.1:6]] 6. Such being the different senses of the word beginning, see if we
 have not all the meanings here. You may know the epoch when the
 formation of this world began, it, ascending into the past, you
 endeavour to discover the first day. You will thus find what was the
@@ -267,7 +267,7 @@ points out of many.
 
 ### Section 7
 
-7. Among arts, some have in view production, some practice, others
+[[BasilG.hexaemeron.1:7]] 7. Among arts, some have in view production, some practice, others
 theory. [1391] The object of the last is the exercise of thought,
 that of the second, the motion of the body. Should it cease, all
 stops; nothing more is to be seen. Thus dancing and music have nothing
@@ -319,7 +319,7 @@ over in silence.
 
 ### Section 8
 
-8. "In the beginning God created the heaven and the earth." If we
+[[BasilG.hexaemeron.1:8]] 8. "In the beginning God created the heaven and the earth." If we
 were to wish to discover the essence of each of the beings which are
 offered for our contemplation, or come under our senses, we should be
 drawn away into long digressions, and the solution of the problem would
@@ -360,7 +360,7 @@ difficulty to say upon what the water itself rests.
 
 ### Section 9
 
-9. Do you suppose that a heavier body prevents the earth from falling
+[[BasilG.hexaemeron.1:9]] 9. Do you suppose that a heavier body prevents the earth from falling
 into the abyss? Then you must consider that this support needs itself
 a support to prevent it from falling. Can we imagine one? Our reason
 again demands yet another support, and thus we shall fall into the
@@ -390,7 +390,7 @@ for our hearers.
 
 ### Section 10
 
-10. There are inquirers into nature [1408] who with a great display of
+[[BasilG.hexaemeron.1:10]] 10. There are inquirers into nature [1408] who with a great display of
 words give reasons for the immobility of the earth. Placed, they say,
 in the middle of the universe and not being able to incline more to one
 side than the other because its centre is everywhere the same distance
@@ -421,7 +421,7 @@ us prefer the simplicity of faith to the demonstrations of reason.
 
 ### Section 11
 
-11. We might say the same thing of the heavens. With what a noise of
+[[BasilG.hexaemeron.1:11]] 11. We might say the same thing of the heavens. With what a noise of
 words the sages of this world have discussed their nature! Some have
 said that heaven is composed of four elements as being tangible and
 visible, and is made up of earth on account of its power of resistance,

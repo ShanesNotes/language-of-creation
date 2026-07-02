@@ -12,6 +12,7 @@ sequence: 82
 ---
 
 # Waste of Mental Energy in the Systems of the Astrologers.
+[[Hippol.refutation-of-all-heresies.82]]
 
 Chapter XII.—Waste of Mental Energy in the Systems of the Astrologers.
 

@@ -13,6 +13,7 @@ sequence: 11
 ---
 
 # Facts show that the terms of abuse which he has employed against Basil are more suitable for himself.
+[[GrgNy.against-eunomius.11]]
 
 §8. Facts show that the terms of abuse which he has employed against Basil are more suitable for himself.
 

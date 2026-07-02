@@ -12,6 +12,7 @@ sequence: 80
 ---
 
 # Basilides.
+[[Hippol.refutation-of-all-heresies.80]]
 
 Chapter X.—Basilides.
 

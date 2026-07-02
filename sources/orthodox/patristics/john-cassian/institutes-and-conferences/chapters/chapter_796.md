@@ -13,6 +13,7 @@ sequence: 796
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.796]]
 
 A question how we ought to understand what the gospel says “My yoke is easy and My burden is light.”
 

@@ -13,6 +13,7 @@ sequence: 33
 ---
 
 # Ephesians 6:14-17
+[[JohnChr.pauline-epistle-homilies.33]]
 
 Homily XXIV.
 

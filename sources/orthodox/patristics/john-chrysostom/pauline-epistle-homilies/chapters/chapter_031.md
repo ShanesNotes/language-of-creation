@@ -13,6 +13,7 @@ sequence: 31
 ---
 
 # Ephesians 6:5-8
+[[JohnChr.pauline-epistle-homilies.31]]
 
 Homily XXII.
 

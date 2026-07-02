@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # Second Letter to Monks.
+[[AthanG.festal-and-personal-letters.40]]
 
 Letter LIII.—Second Letter to Monks.
 

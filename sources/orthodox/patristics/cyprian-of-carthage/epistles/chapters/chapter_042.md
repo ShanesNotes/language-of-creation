@@ -13,6 +13,7 @@ sequence: 42
 ---
 
 # To the Same, on His Having Sent Letters to the Confessors Whom Novatian Had Seduced.
+[[CypC.epistles.42]]
 
 Epistle XLII.
 

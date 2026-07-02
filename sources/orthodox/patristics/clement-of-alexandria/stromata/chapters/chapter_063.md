@@ -12,6 +12,7 @@ sequence: 63
 ---
 
 # Chapter IX.—Reasons for Veiling the Truth in Symbols.
+[[ClemA.stromata.63]]
 
 But, as appears, I have, in my eagerness to establish my point, insensibly gone beyond what is requisite. For life would fail me to adduce the multitude of those who philosophize in a symbolical manner. For the sake, then, of memory and brevity, and of attracting to the truth, such are the Scriptures of the Barbarian philosophy.
 

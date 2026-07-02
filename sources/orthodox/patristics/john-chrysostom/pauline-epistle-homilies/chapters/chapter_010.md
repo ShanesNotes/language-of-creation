@@ -13,6 +13,7 @@ sequence: 10
 ---
 
 # Ephesians 1:1--2
+[[JohnChr.pauline-epistle-homilies.10]]
 
 Homily I.
 

@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # On his Birthday, II.: Delivered on the Anniversary of his Consecration.
+[[LeoG.selected-sermons.2]]
 
 Sermon II.
 

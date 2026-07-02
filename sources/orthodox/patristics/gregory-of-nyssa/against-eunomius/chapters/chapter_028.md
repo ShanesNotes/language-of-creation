@@ -13,6 +13,7 @@ sequence: 28
 ---
 
 # He who asserts that the Father is 'prior' to the Son with any thought of an interval must perforce allow that even the Father is not without beginning.
+[[GrgNy.against-eunomius.28]]
 
 §25. He who asserts that the Father is ‘prior’ to the Son with any thought of an interval must perforce allow that even the Father is not without beginning.
 

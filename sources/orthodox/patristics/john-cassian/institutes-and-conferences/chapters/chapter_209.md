@@ -12,6 +12,7 @@ sequence: 209
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.209]]
 
 Testimonies from the Apostle concerning the spirit of accidie.
 

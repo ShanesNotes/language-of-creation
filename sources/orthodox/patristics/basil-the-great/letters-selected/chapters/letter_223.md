@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. There is a time to keep silence and a time to speak, [2878] is the
+[[BasilG.letters-selected.223:1]] 1. There is a time to keep silence and a time to speak, [2878] is the
 saying of the Preacher. Time enough has been given to silence, and now
 the time has come to open my mouth for the publication of the truth
 concerning matters that are, up to now, unknown. The illustrious Job
@@ -67,7 +67,7 @@ us up quick, the water had drowned us." [2885]
 
 ### Section 2
 
-2. Much time had I spent in vanity, and had wasted nearly all my youth
+[[BasilG.letters-selected.223:2]] 2. Much time had I spent in vanity, and had wasted nearly all my youth
 in the vain labour which I underwent in acquiring the wisdom made
 foolish by God. Then once upon a time, like a man roused from deep
 sleep, I turned my eyes to the marvellous light of the truth of the
@@ -100,7 +100,7 @@ them.
 
 ### Section 3
 
-3. So when I beheld certain men in my own country striving to copy
+[[BasilG.letters-selected.223:3]] 3. So when I beheld certain men in my own country striving to copy
 their ways, I felt that I had found a help to my own salvation, and I
 took the things seen for proof of things unseen. And since the secrets
 in the hearts of each of us are unknown, I held lowliness of dress to
@@ -151,7 +151,7 @@ the judgment seat of Christ.
 
 ### Section 4
 
-4. I am charged with blasphemy against God. Yet it is impossible for
+[[BasilG.letters-selected.223:4]] 4. I am charged with blasphemy against God. Yet it is impossible for
 me to be convicted on the ground of any treatise concerning the Faith,
 which they urge against me, nor can I be charged on the ground of the
 utterances which I have from time to time delivered by word of mouth,
@@ -179,7 +179,7 @@ judgment, and that I hold those views?
 
 ### Section 5
 
-5. Ask yourself. How often did you visit me in my monastery on the
+[[BasilG.letters-selected.223:5]] 5. Ask yourself. How often did you visit me in my monastery on the
 Iris, when my very God-beloved brother Gregory was with me, following
 the same course of life as myself? Did you ever hear anything of the
 kind? Was there any appearance of such a thing, small or great? How
@@ -224,7 +224,7 @@ me how very easy it is for accusers to slip into slander.
 
 ### Section 6
 
-6. Even if they did come forward to accuse me, because they had been
+[[BasilG.letters-selected.223:6]] 6. Even if they did come forward to accuse me, because they had been
 deceived, and thought that I was associated with the writers of those
 words of Sabellius which they are carrying about, they were guilty of
 unpardonable conduct in straightway attacking and wounding me, when I
@@ -255,7 +255,7 @@ better witnesses than the very men who attack and accuse me.
 
 ### Section 7
 
-7. But the real reason of separation is not this letter. There is
+[[BasilG.letters-selected.223:7]] 7. But the real reason of separation is not this letter. There is
 another cause of alienation. I am ashamed to mention it; and I would
 have been for ever silent about it had not recent events compelled me
 to publish all their mind for the sake of the good of the mass of the

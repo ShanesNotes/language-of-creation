@@ -12,6 +12,7 @@ sequence: 77
 ---
 
 # Paul an Example to Widows, and to Those Who Do Not Live with Their Wives.
+[[Meth.banquet-of-the-ten-virgins.77]]
 
 Chapter XII.—Paul an Example to Widows, and to Those Who Do Not Live with Their Wives.
 

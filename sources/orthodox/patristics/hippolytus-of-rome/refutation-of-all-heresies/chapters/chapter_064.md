@@ -13,6 +13,7 @@ sequence: 64
 ---
 
 # Archelaus; System Akin to that of Anaxagoras; His Origin of the Earth and of Animals; Other Systems.
+[[Hippol.refutation-of-all-heresies.64]]
 
 Chapter VIII.—Archelaus; System Akin to that of Anaxagoras; His Origin of the Earth and of Animals; Other Systems.
 

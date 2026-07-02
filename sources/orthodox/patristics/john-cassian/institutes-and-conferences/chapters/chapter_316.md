@@ -12,6 +12,7 @@ sequence: 316
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.316]]
 
 A question about the acquirement of true discretion.
 

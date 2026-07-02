@@ -13,6 +13,7 @@ sequence: 216
 ---
 
 # Marcus' System Explained by Irenæus; Marcus' Vision; The Vision of Valentinus Revealing to Him His System.
+[[Hippol.refutation-of-all-heresies.216]]
 
 Chapter XXXVII.—Marcus’ System Explained by Irenæus; Marcus’ Vision; The Vision of Valentinus Revealing to Him His System.
 

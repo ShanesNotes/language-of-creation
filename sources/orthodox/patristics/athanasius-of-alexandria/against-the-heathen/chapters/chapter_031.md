@@ -13,6 +13,7 @@ sequence: 31
 ---
 
 # The balance of powers in Nature shews that it is not God, either collectively, or in parts.
+[[AthanG.against-the-heathen.31]]
 
 §29. The balance of powers in Nature shews that it is not God, either collectively, or in parts.
 

@@ -12,6 +12,7 @@ sequence: 199
 ---
 
 # The Doctrine of the Truth Continued.
+[[Hippol.refutation-of-all-heresies.199]]
 
 Chapter XXIX.—The Doctrine of the Truth Continued.
 

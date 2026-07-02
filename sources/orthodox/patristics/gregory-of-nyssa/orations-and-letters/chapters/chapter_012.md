@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # An Invitation.
+[[GrgNy.orations-and-letters.12]]
 
 Letter IX.—An Invitation.
 

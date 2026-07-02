@@ -13,6 +13,6 @@ sequence: 180
 
 # That the catechumen ought now no longer to sin.
 
-98. That the catechumen ought now no longer to sin.
+[[CypC.treatises.180:1]] 98. That the catechumen ought now no longer to sin.
 
 In the Epistle of Paul to the Romans: “Let us do evil until the good things come; whose condemnation is just.”

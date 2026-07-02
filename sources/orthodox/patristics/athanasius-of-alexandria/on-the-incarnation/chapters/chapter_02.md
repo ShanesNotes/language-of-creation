@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 6
 
- (6) We saw in the last chapter that, because death and corruption were
+[[AthanG.on-the-incarnation.2:1]]  (6) We saw in the last chapter that, because death and corruption were
  gaining ever firmer hold on them, the human race was in process of
  destruction. Man, who was created in God's image and in his possession
  of reason reflected the very Word Himself, was disappearing, and the
@@ -51,7 +51,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 7
 
- (7) Yet, true though this is, it is not the whole matter. As we have
+[[AthanG.on-the-incarnation.2:2]]  (7) Yet, true though this is, it is not the whole matter. As we have
  already noted, it was unthinkable that God, the Father of Truth, should
  go back upon His word regarding death in order to ensure our continued
  existence. He could not falsify Himself; what, then, was God to do? Was
@@ -79,7 +79,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 8
 
- (8) For this purpose, then, the incorporeal and incorruptible and
+[[AthanG.on-the-incarnation.2:3]]  (8) For this purpose, then, the incorporeal and incorruptible and
  immaterial Word of God entered our world. In one sense, indeed, He was
  not far from it before, for no part of creation had ever been without
  Him Who, while ever abiding in union with the Father, yet fills all
@@ -119,7 +119,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 9
 
- (9) The Word perceived that corruption could not be got rid of
+[[AthanG.on-the-incarnation.2:4]]  (9) The Word perceived that corruption could not be got rid of
  otherwise than through death; yet He Himself, as the Word, being
  immortal and the Father's Son, was such as could not die. For this
  reason, therefore, He assumed a body capable of death, in order that
@@ -151,7 +151,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 10
 
- (10) This great work was, indeed, supremely worthy of the goodness of
+[[AthanG.on-the-incarnation.2:5]]  (10) This great work was, indeed, supremely worthy of the goodness of
  God. A king who has founded a city, so far from neglecting it when
  through the carelessness of the inhabitants it is attacked by robbers,
  avenges it and saves it from destruction, having regard rather to his

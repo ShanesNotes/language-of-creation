@@ -12,6 +12,7 @@ sequence: 464
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.464]]
 
 Of the double sense in which Holy Scripture may be taken.
 

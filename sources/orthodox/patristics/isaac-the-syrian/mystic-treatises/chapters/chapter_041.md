@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # Treatise XLIII
+[[IsaacS.mystic-treatises.41]]
 
 PROFITABLE WORDS FULL OF SPIRITUAL WISDOM
 

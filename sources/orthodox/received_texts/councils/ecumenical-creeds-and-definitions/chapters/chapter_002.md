@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # The Holy Creed of the 150 Fathers
+[[Received.ecumenical-creeds-and-definitions.2]]
 
 The Holy Creed Which the 150 Holy Fathers Set Forth, Which is Consonant with the Holy and Great Synod of Nice.
 

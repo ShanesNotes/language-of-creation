@@ -12,6 +12,7 @@ sequence: 213
 ---
 
 # Illusive Appearance of the Moon.
+[[Hippol.refutation-of-all-heresies.213]]
 
 Chapter XXXVII.—Illusive Appearance of the Moon.
 

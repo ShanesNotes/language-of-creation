@@ -13,6 +13,7 @@ sequence: 40
 ---
 
 # Philippians 2:1-4
+[[JohnChr.pauline-epistle-homilies.40]]
 
 Homily V.
 

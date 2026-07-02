@@ -13,6 +13,7 @@ sequence: 697
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.697]]
 
 A question how a man can be cured who has entered on solitude without having his faults eradicated.
 

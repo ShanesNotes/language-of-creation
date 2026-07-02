@@ -12,6 +12,7 @@ sequence: 49
 ---
 
 # Concerning the number of the Natures.
+[[JohnDm.exposition-of-the-orthodox-faith.49]]
 
 Chapter V.—Concerning the number of the Natures.
 

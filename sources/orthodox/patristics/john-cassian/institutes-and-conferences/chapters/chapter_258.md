@@ -13,6 +13,7 @@ sequence: 258
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.258]]
 
 How no one can obtain perfect virtue and the promised bliss by his own strength alone.
 

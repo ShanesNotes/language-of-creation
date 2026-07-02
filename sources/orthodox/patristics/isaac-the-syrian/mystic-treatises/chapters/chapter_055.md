@@ -12,6 +12,7 @@ sequence: 55
 ---
 
 # Treatise LVII
+[[IsaacS.mystic-treatises.55]]
 
 HOW PATIENCE FOR THE SAKE OF THE LOVE OF GOD ACQUIRES HELP FROM GOD
 

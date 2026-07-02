@@ -13,6 +13,7 @@ sequence: 28
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.28]]
 
 Of the way in which they devote themselves in their cells equally to manual labour and to prayer.
 

@@ -12,6 +12,7 @@ sequence: 105
 ---
 
 # Canon X.
+[[Received.canons-seven-ecumenical-councils.105]]
 
 Canon X.
 

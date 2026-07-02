@@ -13,6 +13,7 @@ sequence: 46
 ---
 
 # Concerning the manner in which the Word was conceived, and concerning His divine incarnation.
+[[JohnDm.exposition-of-the-orthodox-faith.46]]
 
 Chapter II. —Concerning the manner in which the Word was conceived, and concerning His divine incarnation.
 

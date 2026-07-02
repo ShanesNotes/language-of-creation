@@ -12,6 +12,7 @@ sequence: 136
 ---
 
 # Canon XLI.
+[[Received.canons-seven-ecumenical-councils.136]]
 
 Canon XLI.
 

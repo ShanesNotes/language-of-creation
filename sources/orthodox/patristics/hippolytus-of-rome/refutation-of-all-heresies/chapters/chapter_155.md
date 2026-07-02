@@ -12,6 +12,7 @@ sequence: 155
 ---
 
 # Type of Those Born Under Scorpio.
+[[Hippol.refutation-of-all-heresies.155]]
 
 Chapter XXII.—Type of Those Born Under Scorpio.
 

@@ -12,6 +12,7 @@ sequence: 222
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.222]]
 
 Of a lazy brother who tried to persuade others to leave the monastery.
 

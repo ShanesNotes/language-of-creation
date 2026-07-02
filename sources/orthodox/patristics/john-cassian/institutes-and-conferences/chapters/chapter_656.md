@@ -14,6 +14,7 @@ sequence: 656
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.656]]
 
 Whether secret abstinence ought to be made known, without telling a lie about it, to those who ask, and whether what has once been declined may be taken in hand.
 

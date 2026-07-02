@@ -13,6 +13,7 @@ sequence: 406
 ---
 
 #### Chapter XXVII.
+[[JohnCas.institutes-and-conferences.406]]
 
 That our battles are not fought with our faults in the same order as that in which they stand in the list.
 

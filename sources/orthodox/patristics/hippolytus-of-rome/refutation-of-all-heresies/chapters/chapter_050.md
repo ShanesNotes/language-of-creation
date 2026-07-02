@@ -12,6 +12,7 @@ sequence: 50
 ---
 
 # Simon's System of a Threefold Emanation by Pairs.
+[[Hippol.refutation-of-all-heresies.50]]
 
 Chapter VII.—Simon’s System of a Threefold Emanation by Pairs.
 

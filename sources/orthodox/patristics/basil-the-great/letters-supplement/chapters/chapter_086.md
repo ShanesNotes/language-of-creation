@@ -12,6 +12,7 @@ sequence: 86
 ---
 
 # To the Senate of Tyana.
+[[BasilG.letters-supplement.86]]
 
 Letter XCVII.
 

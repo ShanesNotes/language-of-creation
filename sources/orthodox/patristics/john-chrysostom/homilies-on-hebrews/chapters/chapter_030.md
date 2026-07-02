@@ -12,6 +12,7 @@ sequence: 30
 ---
 
 # Hebrews 12.4—6
+[[JohnChr.homilies-on-hebrews.30]]
 
 Homily XXIX.
 

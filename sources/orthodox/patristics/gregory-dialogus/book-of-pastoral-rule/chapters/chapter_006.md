@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # What diversity there ought to be in the art of preaching.
+[[GrgDial.book-of-pastoral-rule.6]]
 
 Chapter I.
 

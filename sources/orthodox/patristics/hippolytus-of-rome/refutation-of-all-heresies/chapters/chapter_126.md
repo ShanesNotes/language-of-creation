@@ -14,6 +14,7 @@ sequence: 126
 ---
 
 # Plato; Threefold Classification of Principles; His Idea of God; Different Opinions Regarding His Theology and Psychology; His Eschatology and System of Metempsychosis; His Ethical Doctrines; Notions on the Free-Will Question.
+[[Hippol.refutation-of-all-heresies.126]]
 
 Chapter XVI.—Plato; Threefold Classification of Principles; His Idea of God; Different Opinions Regarding His Theology and Psychology; His Eschatology and System of Metempsychosis; His Ethical Doctrines; Notions on the Free-Will Question.
 

@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Outrages which took place at the time of Gregory's arrival.
+[[AthanG.encyclical-letter.4]]
 
 §3. Outrages which took place at the time of Gregory’s arrival.
 

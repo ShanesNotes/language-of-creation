@@ -12,6 +12,7 @@ sequence: 597
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.597]]
 
 Wherein one ought to admire the saints.
 

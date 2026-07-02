@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 # On the Feast of the Nativity, IV.
+[[LeoG.selected-sermons.13]]
 
 Sermon XXIV.
 

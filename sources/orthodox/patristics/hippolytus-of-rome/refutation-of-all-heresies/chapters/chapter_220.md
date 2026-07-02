@@ -12,6 +12,7 @@ sequence: 220
 ---
 
 # The Quaternion Exhibits “Truth.”
+[[Hippol.refutation-of-all-heresies.220]]
 
 Chapter XXXIX.—The Quaternion Exhibits “Truth.”
 

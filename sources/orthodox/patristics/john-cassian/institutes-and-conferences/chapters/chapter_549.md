@@ -13,6 +13,7 @@ sequence: 549
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.549]]
 
 How it is the perfection of love to pray for one’s enemies and by what signs we may recognize a mind that is not yet purified.
 

@@ -12,6 +12,7 @@ sequence: 22
 ---
 
 # Treatise XXIII
+[[IsaacS.mystic-treatises.22]]
 
 ON THE SPEECH OF TRUE KNOWLEDGE
 

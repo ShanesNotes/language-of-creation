@@ -12,6 +12,7 @@ sequence: 68
 ---
 
 # Basilides Adopts the Aristotelian Doctrine of “Nonentity.”
+[[Hippol.refutation-of-all-heresies.68]]
 
 Chapter IX.—Basilides Adopts the Aristotelian Doctrine of “Nonentity.”
 

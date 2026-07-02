@@ -13,6 +13,7 @@ sequence: 83
 ---
 
 # The Doctrine of Mathematicians Not Wholly to Be Despised, When They are Concerned About the Knowledge of the Stars; The Twelve Signs of the Zodiac Mythical Names.
+[[Meth.banquet-of-the-ten-virgins.83]]
 
 Chapter XIV.—The Doctrine of Mathematicians Not Wholly to Be Despised, When They are Concerned About the Knowledge of the Stars; The Twelve Signs of the Zodiac Mythical Names.
 

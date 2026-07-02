@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # On the Passion, XI.
+[[LeoG.selected-sermons.31]]
 
 Sermon LXII.
 

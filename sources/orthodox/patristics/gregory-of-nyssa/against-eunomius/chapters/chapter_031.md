@@ -13,6 +13,7 @@ sequence: 31
 ---
 
 # He falsely imagines that we can have an unalterable series of harmonious natures existing side by side.
+[[GrgNy.against-eunomius.31]]
 
 §28. He falsely imagines that we can have an unalterable series of harmonious natures existing side by side.
 

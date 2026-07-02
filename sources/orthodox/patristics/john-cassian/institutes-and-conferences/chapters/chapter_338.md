@@ -12,6 +12,7 @@ sequence: 338
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.338]]
 
 An explanation of the three callings.
 

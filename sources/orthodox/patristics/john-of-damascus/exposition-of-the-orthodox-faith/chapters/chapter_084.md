@@ -12,6 +12,7 @@ sequence: 84
 ---
 
 # Concerning the Cross and here further concerning Faith.
+[[JohnDm.exposition-of-the-orthodox-faith.84]]
 
 Chapter XI.—Concerning the Cross and here further concerning Faith.
 

@@ -13,6 +13,7 @@ sequence: 56
 ---
 
 # The Works of the Church, the Bringing Forth of Children in Baptism; The Moon in Baptism, the Full Moon of Christ's Passion.
+[[Meth.banquet-of-the-ten-virgins.56]]
 
 Chapter VI.—The Works of the Church, the Bringing Forth of Children in Baptism; The Moon in Baptism, the Full Moon of Christ’s Passion.
 

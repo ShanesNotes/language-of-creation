@@ -13,6 +13,7 @@ sequence: 7
 ---
 
 # That none should enter on a place of government who practise not in life what they have learnt by study.
+[[GrgDial.book-of-pastoral-rule.7]]
 
 Chapter II.
 

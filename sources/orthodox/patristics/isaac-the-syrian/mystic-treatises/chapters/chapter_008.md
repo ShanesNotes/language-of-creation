@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # Treatise IX
+[[IsaacS.mystic-treatises.8]]
 
 ON SINS [COMMITTED] INTENTIONALLY AND WITH EVIL WILL AND ON THOSE [COMMITTED] ACCI- DENTALLY
 

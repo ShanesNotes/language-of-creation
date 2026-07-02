@@ -14,6 +14,7 @@ sequence: 365
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.365]]
 
 A question, how it is that in the Apostle’s chapter, after he has spoken of the lusts of the flesh and spirit opposing one another, he adds a third thing; viz., man’s will.
 

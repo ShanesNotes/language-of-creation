@@ -12,6 +12,7 @@ sequence: 215
 ---
 
 # Illusive Appearance of the Stars.
+[[Hippol.refutation-of-all-heresies.215]]
 
 Chapter XXXVIII.—Illusive Appearance of the Stars.
 

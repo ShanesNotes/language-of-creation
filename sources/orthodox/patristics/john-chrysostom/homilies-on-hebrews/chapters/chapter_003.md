@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Hebrews 1.3
+[[JohnChr.homilies-on-hebrews.3]]
 
 Homily II.
 

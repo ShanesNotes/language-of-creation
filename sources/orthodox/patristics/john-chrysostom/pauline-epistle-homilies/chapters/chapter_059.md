@@ -13,6 +13,7 @@ sequence: 59
 ---
 
 # Colossians 3:5-7
+[[JohnChr.pauline-epistle-homilies.59]]
 
 Homily VIII.
 

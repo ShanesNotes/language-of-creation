@@ -12,6 +12,7 @@ sequence: 50
 ---
 
 # Treatise LII
+[[IsaacS.mystic-treatises.50]]
 
 SHORT SECTIONS ON A DIFFERENT SUBJECT
 

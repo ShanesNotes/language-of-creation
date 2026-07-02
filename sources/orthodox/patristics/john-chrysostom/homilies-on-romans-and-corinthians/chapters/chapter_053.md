@@ -12,6 +12,7 @@ sequence: 53
 ---
 
 # Homily XVII
+[[JohnChr.homilies-on-romans-and-corinthians.53]]
 
 Homily XVII.
 

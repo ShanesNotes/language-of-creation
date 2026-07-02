@@ -12,6 +12,7 @@ sequence: 19
 ---
 
 # On the Feast of the Epiphany, IV.
+[[LeoG.selected-sermons.19]]
 
 Sermon XXXIV.
 

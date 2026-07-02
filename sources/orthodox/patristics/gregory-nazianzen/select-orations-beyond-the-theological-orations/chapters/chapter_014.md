@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 # On the Theophany, or Birthday of Christ.
+[[GrgNa.select-orations-beyond-the-theological-orations.14]]
 
 Oration XXXVIII.
 

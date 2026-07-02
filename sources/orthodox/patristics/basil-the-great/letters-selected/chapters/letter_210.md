@@ -42,7 +42,7 @@ my own longing.
 
 ### Section 2
 
-2. Where then is the need of having recourse to dreams and of hiring
+[[BasilG.letters-selected.210:1]] 2. Where then is the need of having recourse to dreams and of hiring
 their interpreters, and making me matter for talk over the cups at
 public entertainments? Had slander been launched against me in any
 other quarter, I should have called you to witness to prove what I
@@ -79,7 +79,7 @@ you. Listen; and I will tell you.
 
 ### Section 3
 
-3. There is going on among you a movement ruinous to the faith,
+[[BasilG.letters-selected.210:2]] 3. There is going on among you a movement ruinous to the faith,
 disloyal to the apostolical and evangelical dogmas, disloyal too to the
 tradition of Gregory the truly great, [2772] and of his successors up
 to the blessed Musonius, whose teaching is still ringing in your ears.
@@ -110,7 +110,7 @@ the name is one, for it is not "in the names," but "in the name."
 
 ### Section 4
 
-4. I blush so to write to you, for the men thus guilty are of my own
+[[BasilG.letters-selected.210:3]] 4. I blush so to write to you, for the men thus guilty are of my own
 blood; [2780] and I groan for my own soul, in that, like boxers
 fighting two men at once, I can only give the truth its proper force by
 hitting with my proofs, and knocking down, the errors of doctrine on
@@ -151,7 +151,7 @@ my present testimony will clear me of guilt in the judgment day.
 
 ### Section 5
 
-5. They have already inserted these expressions in their own
+[[BasilG.letters-selected.210:4]] 5. They have already inserted these expressions in their own
 writings. They sent them first to the man of God, Meletius, [2783]
 bishop, and after receiving from him a suitable reply, like mothers of
 monsters, ashamed of their natural deformities, these men themselves
@@ -195,7 +195,7 @@ of the Son of God. They must give over uttering iniquity against God,
 
 ### Section 6
 
-6. I have felt compelled to write to you in these terms, that you may
+[[BasilG.letters-selected.210:5]] 6. I have felt compelled to write to you in these terms, that you may
 be on your guard against the mischief arising from bad teaching. If we
 may indeed liken pernicious teachings to poisonous drugs, as your
 dream-tellers have it, these doctrines are hemlock and monkshood, or

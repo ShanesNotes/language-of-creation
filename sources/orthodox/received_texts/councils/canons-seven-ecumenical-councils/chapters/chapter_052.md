@@ -12,6 +12,7 @@ sequence: 52
 ---
 
 # Canon V.
+[[Received.canons-seven-ecumenical-councils.52]]
 
 Canon V.
 

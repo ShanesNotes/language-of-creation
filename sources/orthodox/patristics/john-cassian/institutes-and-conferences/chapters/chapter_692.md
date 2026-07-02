@@ -12,6 +12,7 @@ sequence: 692
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.692]]
 
 The answer to the question proposed.
 

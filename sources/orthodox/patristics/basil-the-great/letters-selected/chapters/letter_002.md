@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. [I recognised your letter, as one recognises one's friends'
+[[BasilG.letters-selected.2:1]] 1. [I recognised your letter, as one recognises one's friends'
 children from their obvious likeness to their parents. Your saying
 that to describe the kind of place I live in, before letting you hear
 anything about how I live, would not go far towards persuading you to
@@ -46,7 +46,7 @@ himself and take up his cross, and follow me" [1744] --is this.]
 
 ### Section 2
 
-2. We must strive after a quiet mind. As well might the eye ascertain
+[[BasilG.letters-selected.2:2]] 2. We must strive after a quiet mind. As well might the eye ascertain
 an object put before it while it is wandering restless up and down and
 sideways, without fixing a steady gaze upon it, as a mind, distracted
 by a thousand worldly cares, be able clearly to apprehend the truth.
@@ -101,7 +101,7 @@ discharge all the duties of life.]
 
 ### Section 3
 
-3. The study of inspired Scripture is the chief way of finding our
+[[BasilG.letters-selected.2:3]] 3. The study of inspired Scripture is the chief way of finding our
 duty, for in it we find both instruction about conduct and the lives of
 blessed men, delivered in writing, as some breathing images of godly
 living, for the imitation of their good works. Hence, in whatever
@@ -132,7 +132,7 @@ by imitation.
 
 ### Section 4
 
-4. Prayers, too, after reading, find the soul fresher, and more
+[[BasilG.letters-selected.2:4]] 4. Prayers, too, after reading, find the soul fresher, and more
 vigorously stirred by love towards God. And that prayer is good which
 imprints a clear idea of God in the soul; and the having God
 established in self by means of memory is God's indwelling. Thus we
@@ -145,7 +145,7 @@ and passes his time in the pursuits that lead to virtue.]
 
 ### Section 5
 
-5. This, too, is a very important point to attend to,--knowledge how
+[[BasilG.letters-selected.2:5]] 5. This, too, is a very important point to attend to,--knowledge how
 to converse; to interrogate without over-earnestness; to answer without
 desire of display; not to interrupt a profitable speaker, or to desire
 ambitiously to put in a word of one's own; to be measured in speaking
@@ -169,7 +169,7 @@ with the seer who had convicted him. [1754]
 
 ### Section 6
 
-6. From the humble and submissive spirit comes an eye sorrowful and
+[[BasilG.letters-selected.2:6]] 6. From the humble and submissive spirit comes an eye sorrowful and
 downcast, appearance neglected, hair rough, dress dirty; [1755] so that
 the appearance which mourners take pains to present may appear our
 natural condition. The tunic should be fastened to the body by a

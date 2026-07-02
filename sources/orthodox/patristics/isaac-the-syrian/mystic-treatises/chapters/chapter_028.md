@@ -12,6 +12,7 @@ sequence: 28
 ---
 
 # Treatise XXIX
+[[IsaacS.mystic-treatises.28]]
 
 ON THK DIFFERENT EXCELLENT METHODS OF WISE PROVIDENCE IN EDUCATING PUPILS
 

@@ -15,6 +15,7 @@ sequence: 74
 ---
 
 # He proceeds again to discuss the impassibility of the Lord's generation; and the folly of Eunomius, who says that the generated essence involves the appellation of Son, and again, forgetting this, denies the relation of the Son to the Father: and herein he speaks of Circe and of the mandrake poison.
+[[GrgNy.against-eunomius.74]]
 
 §4. He proceeds again to discuss the impassibility of the Lord’s generation; and the folly of Eunomius, who says that the generated essence involves the appellation of Son, and again, forgetting this, denies the relation of the Son to the Father: and herein he speaks of Circe and of the mandrake poison.
 

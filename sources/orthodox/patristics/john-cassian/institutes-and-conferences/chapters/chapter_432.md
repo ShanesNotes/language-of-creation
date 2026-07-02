@@ -13,6 +13,7 @@ sequence: 432
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.432]]
 
 A question on the roving tendency of the mind and the attacks of spiritual wickedness.
 

@@ -12,6 +12,7 @@ sequence: 11
 ---
 
 #### Sec. VIII.—On the Duty of Working for a Livelihood.
+[[Received.apostolic-constitutions.11]]
 
 #### That a Christian Who Will Not Work Must Not Eat, as Peter and the Rest of the Apostles Were Fishermen, But Paul and Aquila Tentmakers, Jude the Son of James an Husbandman.
 

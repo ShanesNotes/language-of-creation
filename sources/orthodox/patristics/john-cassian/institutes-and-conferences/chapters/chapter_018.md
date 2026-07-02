@@ -13,6 +13,7 @@ sequence: 18
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.18]]
 
 How throughout the whole of Egypt and the Thebaid the number of Psalms is fixed at twelve.
 

@@ -12,6 +12,7 @@ sequence: 744
 ---
 
 #### Chapter XXX.
+[[JohnCas.institutes-and-conferences.744]]
 
 Of the origin and beginning of Lent.
 

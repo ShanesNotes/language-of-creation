@@ -14,6 +14,7 @@ sequence: 98
 ---
 
 # System of the Arithmeticians; Predictions Through Calculations; Numerical Roots; Transference of These Doctrines to Letters; Examples in Particular Names; Different Methods of Calculation; Prescience Possible by These.
+[[Hippol.refutation-of-all-heresies.98]]
 
 Chapter XIV.—System of the Arithmeticians; Predictions Through Calculations; Numerical Roots; Transference of These Doctrines to Letters; Examples in Particular Names; Different Methods of Calculation; Prescience Possible by These.
 

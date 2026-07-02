@@ -13,6 +13,7 @@ sequence: 10
 ---
 
 # Excursus on the Extent of the Jurisdiction of the Bishop of Rome Over the Suburbican Churches.
+[[Received.canons-seven-ecumenical-councils.10]]
 
 Excursus on the Extent of the Jurisdiction of the Bishop of Rome Over the Suburbican Churches.
 

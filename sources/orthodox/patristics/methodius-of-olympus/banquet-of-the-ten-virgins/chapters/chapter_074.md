@@ -14,6 +14,7 @@ sequence: 74
 ---
 
 # The Dragon, the Devil; The Stars Struck from Heaven by the Tail of the Dragon, Heretics; The Numbers of the Trinity, that Is, the Persons Numbered; Errors Concerning Them.
+[[Meth.banquet-of-the-ten-virgins.74]]
 
 Chapter X.—The Dragon, the Devil; The Stars Struck from Heaven by the Tail of the Dragon, Heretics; The Numbers of the Trinity, that Is, the Persons Numbered; Errors Concerning Them.
 

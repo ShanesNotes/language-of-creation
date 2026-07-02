@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Book III
+[[CyrAl.five-tomes-against-nestorius.3]]
 
 Great confessedly is the mystery of godliness, and marvelled at by the holy Angels themselves also, and hereto the most wise Paul confirms us saying, To the intent that now unto the principalities and powers in heavenly places might be known through the Church the manifold wisdom of God according to the eternal purpose which He purposed in our Lord Jesus Christ, in Whom we have boldness and access with confidence through faith. For wisdom verily, and that not human (how could it?) but Divine rather and deposited in certain ineffable depths and incomprehensibilities, is the Mystery of Christ. And the blessed David singeth, And He made darkness His secret place, around Him His pavilion dark water in clouds of the skies, palling darkness (I suppose) nought else save altogether the dim conception of ideas, falling like mist upon the eyes of the understanding.
 

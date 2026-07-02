@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # Treatise I
+[[IsaacS.mystic-treatises.1]]
 
 The fear of God is the foundation of excellence ; for excellence is said to be the offspring of faith. It is sown in a man's heart, when he allows his mind to confine the wandering impulses to continual meditation on the order of things to come, away from the distractions of the world. As to the foundation of 2 excellence, the first among its peculiar elements is the concen- tration of the self, by freeing it from practical things, upon the enlightened word of the straight and holy ways, the word that by the inspired Psalmist is called the teacher.
 

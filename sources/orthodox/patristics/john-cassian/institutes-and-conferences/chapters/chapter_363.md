@@ -12,6 +12,7 @@ sequence: 363
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.363]]
 
 How it is sometimes to our advantage to be left by God.
 

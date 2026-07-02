@@ -13,6 +13,7 @@ sequence: 769
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.769]]
 
 How all the saints have confessed with truth that they were unclean and sinful.
 

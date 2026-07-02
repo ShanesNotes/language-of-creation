@@ -12,6 +12,7 @@ sequence: 64
 ---
 
 # Chapter IX.—The Gnostic Free of All Perturbations of the Soul.
+[[ClemA.stromata.64]]
 
 The Gnostic is such, that he is subject only to the affections that exist for the maintenance of the body, such as hunger, thirst, and the like. But in the case of the Saviour, it were ludicrous [to suppose] that the body, as a body, demanded the necessary aids in order to its duration. For He ate, not for the sake of the body, which was kept together by a holy energy, but in order that it might not enter into the minds of those who were with Him to entertain a different opinion of Him; in like manner as certainly some afterwards supposed that He appeared in a phantasmal shape (δοκήσει). But He was entirely impassible (ἀπαθής); inaccessible to any movement of feeling—either pleasure or pain. While the apostles, having most gnostically mastered, through the Lord’s teaching, anger and fear, and lust, were not liable even to such of the movements of feeling, as seem good, courage, zeal, joy, desire, through a steady condition of mind, not changing a whit; but ever continuing unvarying in a state of training after the resurrection of the Lord.
 

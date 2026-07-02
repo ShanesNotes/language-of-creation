@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 # John 1.16
+[[JohnChr.homilies-on-john.14]]
 
 Homily XIV.
 

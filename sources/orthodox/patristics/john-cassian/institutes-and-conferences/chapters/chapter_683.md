@@ -12,6 +12,7 @@ sequence: 683
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.683]]
 
 On the perfection of patience.
 

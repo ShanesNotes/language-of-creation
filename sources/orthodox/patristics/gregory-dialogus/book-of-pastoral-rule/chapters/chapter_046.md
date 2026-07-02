@@ -12,6 +12,7 @@ sequence: 46
 ---
 
 # How those that are at variance and those that are at peace are to be admonished.
+[[GrgDial.book-of-pastoral-rule.46]]
 
 Chapter XXII.
 

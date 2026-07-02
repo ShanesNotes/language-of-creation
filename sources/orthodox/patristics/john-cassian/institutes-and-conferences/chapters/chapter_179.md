@@ -12,6 +12,7 @@ sequence: 179
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.179]]
 
 Of reconciliation with our brother.
 

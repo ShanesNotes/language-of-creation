@@ -12,6 +12,7 @@ sequence: 614
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.614]]
 
 On what grounds a dispute can arise among spiritual persons.
 

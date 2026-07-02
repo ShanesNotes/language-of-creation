@@ -12,6 +12,7 @@ sequence: 63
 ---
 
 # Concerning the theandric energy.
+[[JohnDm.exposition-of-the-orthodox-faith.63]]
 
 Chapter XIX.—Concerning the theandric energy.
 

@@ -12,6 +12,7 @@ sequence: 238
 ---
 
 # Their Cosmogony Framed According to These Mystic Doctrines of Letters.
+[[Hippol.refutation-of-all-heresies.238]]
 
 Chapter XLVIII.—Their Cosmogony Framed According to These Mystic Doctrines of Letters.
 

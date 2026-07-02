@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Epistle II: Against Those Saying the Son Is a Creature
+[[AthanG.letters-to-serapion-on-the-holy-spirit.2]]
 
 _Original Greek text recovered from the PG26 side of CatholicLibrary's synchronized public HTML. The modern English synchronization layer is retained only in raw provenance and is not promoted here._
 

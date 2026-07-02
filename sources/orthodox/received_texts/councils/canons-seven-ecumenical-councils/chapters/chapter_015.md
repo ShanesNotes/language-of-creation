@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # Canon IX.
+[[Received.canons-seven-ecumenical-councils.15]]
 
 Canon IX.
 

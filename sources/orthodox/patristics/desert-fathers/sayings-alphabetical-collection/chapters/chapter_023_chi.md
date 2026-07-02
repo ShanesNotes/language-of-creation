@@ -17,8 +17,8 @@ _Cleaned from the directly downloadable PDF text layer. Publisher front matter, 
 
 ## CHOMAS
 
-1. It was said of Abba Chomas that at the point of death he said to his sons, 'Do not dwell with heretics, and do not have anything to do with rulers, then your hands will not be opened to gather together, but open to give.'
+[[DesFa.sayings-alphabetical-collection.23:1]] 1. It was said of Abba Chomas that at the point of death he said to his sons, 'Do not dwell with heretics, and do not have anything to do with rulers, then your hands will not be opened to gather together, but open to give.'
 
 ## CHAEREMON
 
-1. They said that Abba Chaeremon's cave was forty miles from the church and ten miles from the marsh and water. So when he took his manual work to his cave, he took with him two goatskin bottles, one beside the other, and he sat there, leading a quiet life.
+[[DesFa.sayings-alphabetical-collection.23:2]] 1. They said that Abba Chaeremon's cave was forty miles from the church and ten miles from the marsh and water. So when he took his manual work to his cave, he took with him two goatskin bottles, one beside the other, and he sat there, leading a quiet life.

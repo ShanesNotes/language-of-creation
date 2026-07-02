@@ -12,6 +12,7 @@ sequence: 115
 ---
 
 # To Eusebius, bishop of Samosata.
+[[BasilG.letters-supplement.115]]
 
 Letter CXXVII.
 

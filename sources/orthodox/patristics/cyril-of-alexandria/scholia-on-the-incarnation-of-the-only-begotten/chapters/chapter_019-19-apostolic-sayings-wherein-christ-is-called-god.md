@@ -13,5 +13,6 @@ sequence: 19
 ---
 
 # 19. Apostolic sayings wherein Christ is called God.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.19]]
 
 Speaking of the Mystery Christward, he says, Which in other ages was not made known unto the sons of men, as it is now revealed unto His saints, unto whom God would make known what is the riches of the glory of this mystery among the Gentiles which is Christ in you the hope of glory, Whom we preach. If therefore He is God-clad and not truly God, how is Himself the riches of the glory of the Mystery which is proclaimed to the Gentiles? or how is God at all proclaimed?

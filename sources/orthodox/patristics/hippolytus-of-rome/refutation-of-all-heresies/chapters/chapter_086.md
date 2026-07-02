@@ -12,6 +12,7 @@ sequence: 86
 ---
 
 # The Quartodecimans.
+[[Hippol.refutation-of-all-heresies.86]]
 
 Chapter XI.—The Quartodecimans.
 

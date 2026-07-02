@@ -12,6 +12,7 @@ sequence: 45
 ---
 
 # Homily IX
+[[JohnChr.homilies-on-romans-and-corinthians.45]]
 
 Homily IX.
 

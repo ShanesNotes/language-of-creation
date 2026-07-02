@@ -12,6 +12,7 @@ sequence: 218
 ---
 
 # Marcus' System of Letters.
+[[Hippol.refutation-of-all-heresies.218]]
 
 Chapter XXXVIII.—Marcus’ System of Letters.
 

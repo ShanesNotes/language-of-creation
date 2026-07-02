@@ -12,6 +12,7 @@ sequence: 172
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.172]]
 
 Of the only case in which anger is useful to us.
 

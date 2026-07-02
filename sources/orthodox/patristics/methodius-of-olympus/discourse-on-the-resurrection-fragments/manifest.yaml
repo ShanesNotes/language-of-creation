@@ -44,13 +44,13 @@ raw_files:
   bytes: 1409
 cleaned_files:
 - path: chapters/chapter_001.md
-  sha256: 36fc39c7ab0a3701dea73eb5e4a89157f5951302802943247aa6f2597b6208b8
+  sha256: d22592610ee083a62b040cf7e0db79a5ddc3200156c41bd460e2db5680de34e6
 - path: chapters/chapter_002.md
-  sha256: e450301e45ec44a3a5b04cd69ff73ac4facbae2ccdcd3e52cf15c744a5bed729
+  sha256: ab7fc57a003a6a3089d6dd0d630805671e34832b389b430ad890d1bed0d8db73
 - path: chapters/chapter_003.md
-  sha256: b9f6d1dd00436a8cdc983205b0f1e36b078b1884ee4ef8d6ead1fd3054657e89
+  sha256: 894e208b7b22a594dbfb0dbf6567addfaf0a6125cbc70696c470f6e553d9bbc0
 - path: chapters/chapter_004.md
-  sha256: 3ae09100371e41f36e276c0a3261fa105aa9c6f224f68b723ce3df01a341565c
+  sha256: 43eec8e344fa8ead3efef374a58467bb4d75d6a08d6f79b06022569da6b28981
 - path: notes.md
   sha256: 13a7bf8e49e3b060e09d545889c6abf0e850a5fa69a49fbc02dc113083a1d4ef
 cleanup_status: cleaned
@@ -60,6 +60,7 @@ cleanup_operations:
 - notes_separated
 - markdown_normalized
 - manifest_added
+- citation_anchors_added
 notes_policy: translator/editor notes separated
 notes_extracted: true
 repo_status: prepared_not_ingested

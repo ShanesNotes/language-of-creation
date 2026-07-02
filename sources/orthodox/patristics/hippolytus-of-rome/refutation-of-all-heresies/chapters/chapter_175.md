@@ -13,6 +13,7 @@ sequence: 175
 ---
 
 # Hesiod; The Nine Muses; The Hesiodic Cosmogony; The Ancient Speculators, Materialists; Derivative Character of the Heresies from Heathen Philosophy.
+[[Hippol.refutation-of-all-heresies.175]]
 
 Chapter XXIII.—Hesiod; The Nine Muses; The Hesiodic Cosmogony; The Ancient Speculators, Materialists; Derivative Character of the Heresies from Heathen Philosophy.
 

@@ -13,6 +13,7 @@ sequence: 277
 ---
 
 #### Chapter XXIX.
+[[JohnCas.institutes-and-conferences.277]]
 
 The signs by which you can recognize the presence of carnal pride in a soul.
 

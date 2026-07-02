@@ -13,6 +13,7 @@ sequence: 54
 ---
 
 # He further very appositely expounds the meaning of the term “Only-Begotten,“ and of the term “First born,“ four times used by the Apostle.
+[[GrgNy.against-eunomius.54]]
 
 §8. He further very appositely expounds the meaning of the term “Only-Begotten,” and of the term “First born,” four times used by the Apostle.
 

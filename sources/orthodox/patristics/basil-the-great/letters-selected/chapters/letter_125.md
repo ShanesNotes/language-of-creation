@@ -22,7 +22,7 @@ Eustathius, bishop of Sebasteia. [2408]
 
 ### Section 1
 
-1. Both men whose minds have been preoccupied by a heterodox creed and
+[[BasilG.letters-selected.125:1]] 1. Both men whose minds have been preoccupied by a heterodox creed and
 now wish to change over to the congregation of the orthodox, and also
 those who are now for the first time desirous of being instructed in
 the doctrine of truth, must be taught the creed drawn up by the blessed
@@ -72,7 +72,7 @@ will now subjoin the actual creed as it was drawn up at Nicæa. [2412]
 
 ### Section 2
 
-2. pisteuomen eis hena Theon Patera pantokratora, panton horaton te
+[[BasilG.letters-selected.125:2]] 2. pisteuomen eis hena Theon Patera pantokratora, panton horaton te
 kai aoraton poieten; [poieten ouranou kai ges horaton te panton kai
 aoraton;]
 
@@ -113,7 +113,7 @@ the Anathemas.]
 
 ### Section 3
 
-3. Here then all points but one are satisfactorily and exactly
+[[BasilG.letters-selected.125:3]] 3. Here then all points but one are satisfactorily and exactly
 defined, some for the correction of what had been corrupted, some as a
 precaution against errors expected to arise. The doctrine of the
 Spirit, however, is merely mentioned, as needing no elaboration,

@@ -12,6 +12,7 @@ sequence: 660
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.660]]
 
 The evidence of Scripture on changes of determination.
 

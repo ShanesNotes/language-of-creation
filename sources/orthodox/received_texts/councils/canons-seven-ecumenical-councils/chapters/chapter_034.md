@@ -12,6 +12,7 @@ sequence: 34
 ---
 
 # Canon I.
+[[Received.canons-seven-ecumenical-councils.34]]
 
 Canons of the One Hundred and Fifty Fathers who assembled at Constantinople during the Consulate of those Illustrious Men, Flavius Eucherius and Flavius Evagrius on the VII of the Ides of July.
 

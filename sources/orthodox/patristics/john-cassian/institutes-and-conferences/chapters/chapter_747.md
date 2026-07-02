@@ -13,6 +13,7 @@ sequence: 747
 ---
 
 #### Chapter XXXIII.
+[[JohnCas.institutes-and-conferences.747]]
 
 Of the fact that the precepts of the gospel are milder than those of the law.
 

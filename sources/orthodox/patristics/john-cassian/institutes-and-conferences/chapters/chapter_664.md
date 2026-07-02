@@ -12,6 +12,7 @@ sequence: 664
 ---
 
 #### Chapter XXIX.
+[[JohnCas.institutes-and-conferences.664]]
 
 How we ought to do those things which are to be kept secret.
 

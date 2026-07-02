@@ -12,6 +12,7 @@ sequence: 63
 ---
 
 # That deep things ought not to be preached at all to weak souls.
+[[GrgDial.book-of-pastoral-rule.63]]
 
 Chapter XXXIX.
 

@@ -13,6 +13,7 @@ sequence: 44
 ---
 
 # Philippians 2:19-21
+[[JohnChr.pauline-epistle-homilies.44]]
 
 Homily IX.
 

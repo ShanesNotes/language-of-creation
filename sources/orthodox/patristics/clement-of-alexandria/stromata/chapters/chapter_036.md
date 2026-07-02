@@ -13,6 +13,7 @@ sequence: 36
 ---
 
 # Chapter V.—The Holy Soul a More Excellent Temple Than Any Edifice Built by Man.
+[[ClemA.stromata.36]]
 
 For is it not the case that rightly and truly we do not circumscribe in any place that which cannot be circumscribed; nor do we shut up in temples made with hands that which contains all things? What work of builders, and stonecutters, and mechanical art can be holy? Superior to these are not they who think that the air, and the enclosing space, or rather the whole world and the universe, are meet for the excellency of God?
 

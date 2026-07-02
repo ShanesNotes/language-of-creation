@@ -13,6 +13,7 @@ sequence: 125
 ---
 
 #### Chapter XXXV.
+[[JohnCas.institutes-and-conferences.125]]
 
 A rebuke of the same old man, when he had come to my cell in the middle of the night.
 

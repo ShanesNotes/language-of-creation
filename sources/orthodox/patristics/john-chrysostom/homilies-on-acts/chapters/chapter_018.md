@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 # Homily XVII on Acts vii. 35.
+[[JohnChr.homilies-on-acts.18]]
 
 Homily XVII.
 

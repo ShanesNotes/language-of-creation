@@ -12,6 +12,7 @@ sequence: 45
 ---
 
 # John 6.28—30
+[[JohnChr.homilies-on-john.45]]
 
 Homily XLV.
 

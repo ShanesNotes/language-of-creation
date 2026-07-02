@@ -12,6 +12,7 @@ sequence: 101
 ---
 
 # Further Explanation of the “Sonship.”
+[[Hippol.refutation-of-all-heresies.101]]
 
 Chapter XIII.—Further Explanation of the “Sonship.”
 

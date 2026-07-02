@@ -12,6 +12,7 @@ sequence: 104
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.104]]
 
 How gluttonous desires can be overcome.
 

@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # Chapter VIII
+[[GrgNy.on-virginity.12]]
 
 Chapter VIII.
 

@@ -12,6 +12,7 @@ sequence: 75
 ---
 
 # Homily XXXIX
+[[JohnChr.homilies-on-romans-and-corinthians.75]]
 
 Homily XXXIX.
 

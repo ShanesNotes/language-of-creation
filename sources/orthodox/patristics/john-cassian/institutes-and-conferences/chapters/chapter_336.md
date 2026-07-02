@@ -12,6 +12,7 @@ sequence: 336
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.336]]
 
 Of the discourse of the same old man, and our reply to it.
 

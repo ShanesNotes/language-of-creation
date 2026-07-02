@@ -13,6 +13,7 @@ sequence: 100
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.100]]
 
 That abstinence from food is not of itself sufficient for preservation of bodily and mental purity.
 

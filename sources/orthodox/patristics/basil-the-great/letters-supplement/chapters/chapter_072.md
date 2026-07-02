@@ -12,6 +12,7 @@ sequence: 72
 ---
 
 # To Athanasius, bishop of Alexandria.
+[[BasilG.letters-supplement.72]]
 
 Letter LXXXII.
 

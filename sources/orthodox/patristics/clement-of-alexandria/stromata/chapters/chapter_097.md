@@ -13,6 +13,7 @@ sequence: 97
 ---
 
 # Chapter XIV.—Description of the Gnostic Furnished by an Exposition of 1 Cor. vi. 1, Etc.
+[[ClemA.stromata.97]]
 
 Now, of what I may call the passionlessness which we attribute to the Gnostic (in which the perfection of the believer, “advancing by love, comes to a perfect man, to the measure of full stature,” by being assimilated to God, and by becoming truly angelic), many other testimonies from the Scripture, occur to me to adduce. But I think it better, on account of the length of the discourse, that such an honour should be devolved on those who wish to take pains, and leave it to them to elaborate the dogmas by the selection of Scriptures.
 

@@ -12,6 +12,7 @@ sequence: 428
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.428]]
 
 Our answer on the fickle character of our thoughts.
 

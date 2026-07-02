@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Canon I.
+[[Received.canons-seven-ecumenical-councils.2]]
 
 The Canons of the 318 Holy Fathers Assembled in the City of Nice, in Bithynia.
 

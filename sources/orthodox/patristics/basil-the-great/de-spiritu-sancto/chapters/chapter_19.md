@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 48
 
-48. "Be it so," it is rejoined, "but glory is by no means so
+[[BasilG.de-spiritu-sancto.19:1]] 48. "Be it so," it is rejoined, "but glory is by no means so
 absolutely due to the Spirit as to require His exaltation by us in
 doxologies." Whence then could we get demonstrations of the dignity of
 the Spirit, "passing all understanding," [1114] if His communion with
@@ -55,7 +55,7 @@ but they do not transcend His glory.
 
 ### Section 49
 
-49. And His operations, what are they? For majesty ineffable, and for
+[[BasilG.de-spiritu-sancto.19:2]] 49. And His operations, what are they? For majesty ineffable, and for
 numbers innumerable. How shall we form a conception of what extends
 beyond the ages? What were His operations before that creation whereof
 we can conceive? How great the grace which He conferred on creation?
@@ -112,7 +112,7 @@ all truth," [1141] do not misrepresent the meaning.
 
 ### Section 50
 
-50. But, it is said that "He maketh intercession for us." [1142] It
+[[BasilG.de-spiritu-sancto.19:3]] 50. But, it is said that "He maketh intercession for us." [1142] It
 follows then that, as the suppliant is inferior to the benefactor, so
 far is the Spirit inferior in dignity to God. But have you never heard
 concerning the Only-begotten that He "is at the right hand of God, who

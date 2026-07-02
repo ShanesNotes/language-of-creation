@@ -12,6 +12,7 @@ sequence: 181
 ---
 
 # Type of Those Born Under Pisces.
+[[Hippol.refutation-of-all-heresies.181]]
 
 Chapter XXVI.—Type of Those Born Under Pisces.
 

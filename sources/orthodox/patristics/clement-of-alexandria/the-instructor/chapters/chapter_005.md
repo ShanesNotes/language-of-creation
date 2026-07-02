@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # Chapter II.—On Drinking.
+[[ClemA.the-instructor.5]]
 
 “Use a little wine,” says the apostle to Timothy, who drank water, “for thy stomach’s sake;” most properly applying its aid as a strengthening tonic suitable to a sickly body enfeebled with watery humours; and specifying “a little,” lest the remedy should, on account of its quantity, unobserved, create the necessity of other treatment.
 

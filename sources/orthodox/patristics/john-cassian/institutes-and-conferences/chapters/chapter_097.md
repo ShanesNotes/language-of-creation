@@ -12,6 +12,7 @@ sequence: 97
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.97]]
 
 How bodily weakness need not interfere with purity of heart.
 

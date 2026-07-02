@@ -13,6 +13,7 @@ sequence: 50
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.50]]
 
 The reason why those who are received in the monastery are not allowed to bring anything in with them.
 

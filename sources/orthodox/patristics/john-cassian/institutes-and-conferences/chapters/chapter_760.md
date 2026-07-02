@@ -12,6 +12,7 @@ sequence: 760
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.760]]
 
 How it is given to but few to understand what sin is.
 

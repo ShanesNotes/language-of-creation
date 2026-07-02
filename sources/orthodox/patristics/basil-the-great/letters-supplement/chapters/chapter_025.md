@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # To the Church of Ancyra. Consolatory.
+[[BasilG.letters-supplement.25]]
 
 Letter XXIX.
 

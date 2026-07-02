@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # Treatise XXXII
+[[IsaacS.mystic-treatises.31]]
 
 2.6 ON THE AIM OF GUARDING THK HEART AND ON SUBTLE SPECULATION THAT LOOKS INTO THE
 

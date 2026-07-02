@@ -12,6 +12,7 @@ sequence: 223
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.223]]
 
 Different passages from the writings of Solomon against accidie.
 

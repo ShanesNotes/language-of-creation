@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 # Concerning the place of God: and that the Deity alone is uncircumscribed.
+[[JohnDm.exposition-of-the-orthodox-faith.13]]
 
 Chapter XIII.—Concerning the place of God: and that the Deity alone is uncircumscribed.
 

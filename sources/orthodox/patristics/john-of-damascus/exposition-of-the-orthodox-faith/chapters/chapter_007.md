@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # Concerning the Holy Spirit, a reasoned proof.
+[[JohnDm.exposition-of-the-orthodox-faith.7]]
 
 Chapter VII.—Concerning the Holy Spirit, a reasoned proof.
 

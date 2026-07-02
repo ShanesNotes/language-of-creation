@@ -13,6 +13,7 @@ sequence: 48
 ---
 
 # The Gifts of Virgins, Adorned with Which They are Presented to One Husband, Christ.
+[[Meth.banquet-of-the-ten-virgins.48]]
 
 Chapter V.—The Gifts of Virgins, Adorned with Which They are Presented to One Husband, Christ.
 

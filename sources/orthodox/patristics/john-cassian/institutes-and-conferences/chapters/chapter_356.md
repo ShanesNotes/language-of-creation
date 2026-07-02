@@ -13,6 +13,7 @@ sequence: 356
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.356]]
 
 The answer; viz., that our free will always has need of the help of the Lord.
 

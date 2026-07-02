@@ -13,6 +13,7 @@ sequence: 662
 ---
 
 #### Chapter XXVII.
+[[JohnCas.institutes-and-conferences.662]]
 
 A question whether the saying: “I have sworn and am purposed” is opposed to the view given above.
 

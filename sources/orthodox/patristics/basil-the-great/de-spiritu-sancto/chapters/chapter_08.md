@@ -24,7 +24,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 17
 
-17. When, then, the apostle "thanks God through Jesus Christ," [827]
+[[BasilG.de-spiritu-sancto.8:1]] 17. When, then, the apostle "thanks God through Jesus Christ," [827]
 and again says that "through Him" we have "received grace and
 apostleship for obedience to the faith among all nations," [828] or
 "through Him have access unto this grace wherein we stand and rejoice,"
@@ -77,7 +77,7 @@ His own proper dignity, and by the other His grace to usward.
 
 ### Section 18
 
-18. For "through Him" comes every succour to our souls, and it is in
+[[BasilG.de-spiritu-sancto.8:2]] 18. For "through Him" comes every succour to our souls, and it is in
 accordance with each kind of care that an appropriate title has been
 devised. So when He presents to Himself the blameless soul, not having
 spot or wrinkle, [859] like a pure maiden, He is called Bridegroom, but
@@ -127,7 +127,7 @@ Son."
 
 ### Section 19
 
-19. It will follow that we should next in order point out the
+[[BasilG.de-spiritu-sancto.8:3]] 19. It will follow that we should next in order point out the
 character of the provision of blessings bestowed on us by the Father
 "through him." Inasmuch as all created nature, both this visible world
 and all that is conceived of in the mind, cannot hold together without
@@ -192,7 +192,7 @@ fulfilment of the Father's will as Creator.
 
 ### Section 20
 
-20. When then He says, "I have not spoken of myself," [894] and again,
+[[BasilG.de-spiritu-sancto.8:4]] 20. When then He says, "I have not spoken of myself," [894] and again,
 "As the Father said unto me, so I speak," [895] and "The word which ye
 hear is not mine, but [the Father's] which sent me," [896] and in
 another place, "As the Father gave me commandment, even so I do," [897]
@@ -233,7 +233,7 @@ revert to the loftier themes of our discussion.
 
 ### Section 21
 
-21. "He that hath seen me hath seen the Father; [900] not the express
+[[BasilG.de-spiritu-sancto.8:5]] 21. "He that hath seen me hath seen the Father; [900] not the express
 image, nor yet the form, for the divine nature does not admit of
 combination; but the goodness of the will, which, being concurrent with
 the essence, is beheld as like and equal, or rather the same, in the

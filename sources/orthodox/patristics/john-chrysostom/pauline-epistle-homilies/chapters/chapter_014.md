@@ -13,6 +13,7 @@ sequence: 14
 ---
 
 # Ephesians 2:11,12
+[[JohnChr.pauline-epistle-homilies.14]]
 
 Homily V.
 

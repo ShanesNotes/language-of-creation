@@ -13,6 +13,7 @@ sequence: 117
 ---
 
 #### Chapter XXVII.
+[[JohnCas.institutes-and-conferences.117]]
 
 What the two Abbots Pæsius and John said of the fruits of their zeal.
 

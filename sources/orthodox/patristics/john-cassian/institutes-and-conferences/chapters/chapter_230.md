@@ -13,6 +13,7 @@ sequence: 230
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.230]]
 
 How vainglory attacks a monk not only on his carnal, but also on his spiritual side.
 

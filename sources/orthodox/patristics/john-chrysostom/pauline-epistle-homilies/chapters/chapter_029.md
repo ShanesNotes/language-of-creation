@@ -13,6 +13,7 @@ sequence: 29
 ---
 
 # Ephesians 5:22-24
+[[JohnChr.pauline-epistle-homilies.29]]
 
 Homily XX.
 

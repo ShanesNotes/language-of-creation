@@ -13,6 +13,7 @@ sequence: 57
 ---
 
 # Colossians 2:6,7
+[[JohnChr.pauline-epistle-homilies.57]]
 
 Homily VI.
 

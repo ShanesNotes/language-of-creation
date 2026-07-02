@@ -12,6 +12,7 @@ sequence: 43
 ---
 
 # Concerning Providence.
+[[JohnDm.exposition-of-the-orthodox-faith.43]]
 
 Chapter XXIX.—Concerning Providence.
 

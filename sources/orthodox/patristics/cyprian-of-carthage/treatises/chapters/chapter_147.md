@@ -13,6 +13,6 @@ sequence: 147
 
 # That all sins are put away in baptism.
 
-65. That all sins are put away in baptism.
+[[CypC.treatises.147:1]] 65. That all sins are put away in baptism.
 
 In the first Epistle of Paul to the Corinthians: “Neither fornicators, nor those who serve idols, nor adulterers, nor effeminate, nor the lusters after mankind, nor thieves, nor cheaters, nor drunkards, nor revilers, nor robbers, shall obtain the kingdom of God. And these things indeed ye were: but ye are washed, but ye are sanctified in the name of our Lord Jesus Christ, and in the Spirit of our God.”

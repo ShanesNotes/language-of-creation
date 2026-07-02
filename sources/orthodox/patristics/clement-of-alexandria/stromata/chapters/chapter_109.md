@@ -13,6 +13,7 @@ sequence: 109
 ---
 
 # Chapter XVII.—On the Saying of the Saviour, “All that Came Before Me Were Thieves and Robbers.”
+[[ClemA.stromata.109]]
 
 But, say they, it is written, “All who were before the Lord’s advent are thieves and robbers.” All, then, who are in the Word (for it is these that were previous to the incarnation of the Word) are understood generally. But the prophets, being sent and inspired by the Lord, were not thieves, but servants. The Scripture accordingly says, “Wisdom sent her servants, inviting with loud proclamation to a goblet of wine.”
 

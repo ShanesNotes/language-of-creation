@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 # Homily XXXVII on Acts xvii. 1, 2, 3.
+[[JohnChr.homilies-on-acts.38]]
 
 Homily XXXVII.
 

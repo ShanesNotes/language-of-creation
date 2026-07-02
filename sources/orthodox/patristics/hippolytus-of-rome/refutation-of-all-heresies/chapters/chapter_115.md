@@ -13,6 +13,7 @@ sequence: 115
 ---
 
 # Simon's Disciples Adopt the Mysteries; Simon Meets St. Peter at Rome; Account of Simon's Closing Years.
+[[Hippol.refutation-of-all-heresies.115]]
 
 Chapter XV.—Simon’s Disciples Adopt the Mysteries; Simon Meets St. Peter at Rome; Account of Simon’s Closing Years.
 

@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 #### Sec. III.—Commandments to Women.
+[[Received.apostolic-constitutions.3]]
 
 #### Concerning the Subjection of a Wife to Her Husband, and that She Must Be Loving and Modest.
 

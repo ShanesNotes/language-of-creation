@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # Prologue
+[[DesFa.sayings-alphabetical-collection.1]]
 
 _Cleaned from the directly downloadable PDF text layer. Publisher front matter, foreword, glossary, bibliography, indices, and separated biographical/editorial headnotes are documented outside the body chapters, not promoted here._
 

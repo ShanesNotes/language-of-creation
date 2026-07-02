@@ -14,6 +14,7 @@ sequence: 58
 ---
 
 # He thus proceeds to a magnificent discourse of the interpretation of “Mediator,” “Like,” “Ungenerate,” and “generate,” and of “The likeness and seal of the energy of the Almighty and of His Works.”
+[[GrgNy.against-eunomius.58]]
 
 §12. He thus proceeds to a magnificent discourse of the interpretation of “Mediator,” “Like,” “Ungenerate,” and “generate,” and of “The likeness and seal of the energy of the Almighty and of His Works.”
 

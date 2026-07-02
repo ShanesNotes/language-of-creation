@@ -12,6 +12,7 @@ sequence: 58
 ---
 
 # The Letter of the Synod to Pope Celestine.
+[[Received.canons-seven-ecumenical-councils.58]]
 
 The Letter of the Synod to Pope Celestine.
 

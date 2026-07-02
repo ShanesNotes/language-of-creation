@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Prologue.
+[[GrgNy.great-catechism.3]]
 
 Prologue.
 

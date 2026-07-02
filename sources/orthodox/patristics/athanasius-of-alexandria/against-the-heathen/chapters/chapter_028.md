@@ -12,6 +12,7 @@ sequence: 28
 ---
 
 # The moral corruptions of Paganism all admittedly originated with the gods.
+[[AthanG.against-the-heathen.28]]
 
 §26. The moral corruptions of Paganism all admittedly originated with the gods.
 

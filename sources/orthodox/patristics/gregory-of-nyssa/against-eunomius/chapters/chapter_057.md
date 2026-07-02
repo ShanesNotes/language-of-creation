@@ -14,6 +14,7 @@ sequence: 57
 ---
 
 # After expounding the high estate of the Almighty, the Eternity of the Son, and the phrase “being made obedient,” he shows the folly of Eunomius in his assertion that the Son did not acquire His sonship by obedience.
+[[GrgNy.against-eunomius.57]]
 
 §11. After expounding the high estate of the Almighty, the Eternity of the Son, and the phrase “being made obedient,” he shows the folly of Eunomius in his assertion that the Son did not acquire His sonship by obedience.
 

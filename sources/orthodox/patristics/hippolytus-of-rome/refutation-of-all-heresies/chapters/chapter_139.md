@@ -12,6 +12,7 @@ sequence: 139
 ---
 
 # The Ebionæans.
+[[Hippol.refutation-of-all-heresies.139]]
 
 Chapter XVIII.—The Ebionæans.
 

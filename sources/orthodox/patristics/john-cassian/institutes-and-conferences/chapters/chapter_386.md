@@ -13,6 +13,7 @@ sequence: 386
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.386]]
 
 How vainglory and pride can be consummated without any assistance from the body.
 

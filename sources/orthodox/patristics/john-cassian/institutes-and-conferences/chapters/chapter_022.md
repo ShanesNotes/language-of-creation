@@ -12,6 +12,7 @@ sequence: 22
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.22]]
 
 Of the Prayer which follows the Psalm.
 

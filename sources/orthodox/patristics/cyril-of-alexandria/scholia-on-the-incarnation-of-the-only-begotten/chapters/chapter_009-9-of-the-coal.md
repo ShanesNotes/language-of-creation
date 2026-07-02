@@ -13,6 +13,7 @@ sequence: 9
 ---
 
 # 9. Of the coal.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.9]]
 
 The Prophet Isaiah says, There was sent unto me one of the Seraphim and in his hand a live coal which he took with the tongs from off the altar and he said to me, Lo this touched thy lips and shall take away thine iniquities and purge thy sins. But we say that the live coal fulfils to us the type and image of the Incarnate Word, Who, if He touch our lips, i. e., when we confess the faith Him-ward, doth then both make us pure from every sin and free us from the pristine charges against us.
 

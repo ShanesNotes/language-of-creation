@@ -12,6 +12,7 @@ sequence: 53
 ---
 
 # In reply to the question whether there is Nature that has no Subsistence.
+[[JohnDm.exposition-of-the-orthodox-faith.53]]
 
 Chapter IX.—In reply to the question whether there is Nature that has no Subsistence.
 

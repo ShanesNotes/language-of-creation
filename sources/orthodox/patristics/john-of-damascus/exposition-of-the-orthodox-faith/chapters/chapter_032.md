@@ -12,6 +12,7 @@ sequence: 32
 ---
 
 # Concerning Sensation.
+[[JohnDm.exposition-of-the-orthodox-faith.32]]
 
 Chapter XVIII.—Concerning Sensation.
 

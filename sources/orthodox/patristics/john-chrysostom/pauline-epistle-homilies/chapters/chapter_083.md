@@ -13,6 +13,7 @@ sequence: 83
 ---
 
 # 1 Timothy 1:5-7
+[[JohnChr.pauline-epistle-homilies.83]]
 
 Homily II.
 

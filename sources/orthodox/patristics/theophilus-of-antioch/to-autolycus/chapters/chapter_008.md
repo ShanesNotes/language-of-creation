@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # Chapter III.—What Has Become of the Gods?
+[[TheophAnt.to-autolycus.8]]
 
 And of the gods of former times, if indeed they were begotten, the generation was sufficiently prolific. But now, where is their generation exhibited? For if of old they begot and were begotten, it is plain that even to the present time there should be gods begotten and born; or at least if it be not so, such a race will be reckoned impotent. For either they have waxed old, and on that account no longer beget, or they have died out and no longer exist. For if the gods were begotten, they ought to be born even until now, as men, too, are born; yea, much more numerous should the gods be than men, as the Sibyl says:—
 

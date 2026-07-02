@@ -12,6 +12,7 @@ sequence: 315
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.315]]
 
 Of the fall and deception of a monk of Mesopotamia.
 

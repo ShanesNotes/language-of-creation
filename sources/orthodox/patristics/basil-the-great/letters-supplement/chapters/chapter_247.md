@@ -12,6 +12,7 @@ sequence: 247
 ---
 
 # Without address. Excommunicatory.
+[[BasilG.letters-supplement.247]]
 
 Letter CCLXXXVIII.
 

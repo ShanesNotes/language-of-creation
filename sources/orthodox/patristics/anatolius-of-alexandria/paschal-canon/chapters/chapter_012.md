@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # Chapter XII.
+[[AnatAlx.paschal-canon.12]]
 
 XII.
 

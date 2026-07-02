@@ -13,6 +13,7 @@ sequence: 14
 ---
 
 # (For 345.) Coss. Amantius, Albinus; Præf. Nestorius of Gaza; Indict. iii; Easter-day, vii Id. Apr., xii Pharmuthi; Moon 19; Æra Dioclet. 61.
+[[AthanG.festal-and-personal-letters.14]]
 
 Letter XVII.—(For 345.) Coss. Amantius, Albinus; Præf. Nestorius of Gaza; Indict. iii; Easter-day, vii Id. Apr., xii Pharmuthi; Moon 19; Æra Dioclet. 61.
 

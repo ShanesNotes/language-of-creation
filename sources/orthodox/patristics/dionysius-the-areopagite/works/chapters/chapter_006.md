@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 ### CAPUT VI.
+[[DionAr.works.6]]
 
 Concerning Life.
 

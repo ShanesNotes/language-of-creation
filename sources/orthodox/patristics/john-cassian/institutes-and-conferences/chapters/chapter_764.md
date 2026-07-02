@@ -12,6 +12,7 @@ sequence: 764
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.764]]
 
 Of this also: “But we know that the law is spiritual,” etc.
 

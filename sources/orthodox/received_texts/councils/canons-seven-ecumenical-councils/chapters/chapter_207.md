@@ -12,6 +12,7 @@ sequence: 207
 ---
 
 # Canon IX.
+[[Received.canons-seven-ecumenical-councils.207]]
 
 Canon IX.
 

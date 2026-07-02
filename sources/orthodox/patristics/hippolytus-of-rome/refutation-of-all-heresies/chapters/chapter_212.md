@@ -12,6 +12,7 @@ sequence: 212
 ---
 
 # Further Acts of Jugglery on the Part of Marcus.
+[[Hippol.refutation-of-all-heresies.212]]
 
 Chapter XXXV.—Further Acts of Jugglery on the Part of Marcus.
 

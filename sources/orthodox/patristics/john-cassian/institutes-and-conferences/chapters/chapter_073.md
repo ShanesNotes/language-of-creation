@@ -14,6 +14,7 @@ sequence: 73
 ---
 
 #### Chapter XXVII.
+[[JohnCas.institutes-and-conferences.73]]
 
 Of the humility and obedience of Abbot Patermucius, which he did not hesitate to make perfect by throwing his little boy into the river at the command of his senior.
 

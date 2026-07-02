@@ -13,6 +13,7 @@ sequence: 531
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.531]]
 
 A question on the training in perfection by which we can arrive at perpetual recollection of God.
 

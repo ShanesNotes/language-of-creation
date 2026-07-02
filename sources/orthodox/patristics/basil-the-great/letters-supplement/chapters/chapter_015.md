@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # To Macarius and John.
+[[BasilG.letters-supplement.15]]
 
 Letter XVIII.
 

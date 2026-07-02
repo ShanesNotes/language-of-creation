@@ -12,6 +12,7 @@ sequence: 211
 ---
 
 # Mode of Managing an Apparition.
+[[Hippol.refutation-of-all-heresies.211]]
 
 Chapter XXXVI.—Mode of Managing an Apparition.
 

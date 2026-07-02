@@ -12,6 +12,7 @@ sequence: 497
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.497]]
 
 Of Supplications.
 

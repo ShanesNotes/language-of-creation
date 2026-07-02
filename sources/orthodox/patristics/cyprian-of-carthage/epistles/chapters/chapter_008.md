@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # To the Martyrs and Confessors.
+[[CypC.epistles.8]]
 
 Epistle VIII.
 

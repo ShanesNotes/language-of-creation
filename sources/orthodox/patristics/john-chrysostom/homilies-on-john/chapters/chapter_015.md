@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # John 1.18
+[[JohnChr.homilies-on-john.15]]
 
 Homily XV.
 

@@ -12,6 +12,7 @@ sequence: 698
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.698]]
 
 The answer on their remedies.
 

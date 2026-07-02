@@ -12,6 +12,7 @@ sequence: 637
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.637]]
 
 Of the anxiety of Abbot Germanus at the recollection of our promise.
 

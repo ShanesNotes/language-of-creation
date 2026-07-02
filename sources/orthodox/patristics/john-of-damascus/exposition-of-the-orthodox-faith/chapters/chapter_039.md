@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 # Concerning what is in our own power, that is, concerning Free-will.
+[[JohnDm.exposition-of-the-orthodox-faith.39]]
 
 Chapter XXV.—Concerning what is in our own power, that is, concerning Free-will.
 

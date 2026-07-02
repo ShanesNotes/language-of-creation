@@ -13,6 +13,7 @@ sequence: 23
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.23]]
 
 Of the characteristics of the prayer, the fuller treatment of which is reserved for the Conferences of the Elders.
 

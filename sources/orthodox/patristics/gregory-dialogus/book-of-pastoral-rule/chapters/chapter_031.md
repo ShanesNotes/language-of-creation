@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # What manner of man ought to come to rule.
+[[GrgDial.book-of-pastoral-rule.31]]
 
 Chapter X.
 

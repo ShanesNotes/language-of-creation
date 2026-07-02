@@ -12,6 +12,7 @@ sequence: 52
 ---
 
 # To the Church of Parnassus.
+[[BasilG.letters-supplement.52]]
 
 Letter LXII.
 

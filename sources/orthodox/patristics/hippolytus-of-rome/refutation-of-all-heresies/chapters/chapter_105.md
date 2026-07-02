@@ -12,6 +12,7 @@ sequence: 105
 ---
 
 # Ecphantus; His Scepticism; Tenet of Infinity.
+[[Hippol.refutation-of-all-heresies.105]]
 
 Chapter XIII.—Ecphantus; His Scepticism; Tenet of Infinity.
 

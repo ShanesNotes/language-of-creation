@@ -12,6 +12,7 @@ sequence: 154
 ---
 
 # Canon LIX.
+[[Received.canons-seven-ecumenical-councils.154]]
 
 Canon LIX.
 

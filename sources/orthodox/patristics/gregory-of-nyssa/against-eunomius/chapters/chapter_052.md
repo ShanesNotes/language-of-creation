@@ -13,6 +13,7 @@ sequence: 52
 ---
 
 # He then shows the unity of the Son with the Father and Eunomius' lack of understanding and knowledge in the Scriptures.
+[[GrgNy.against-eunomius.52]]
 
 §6. He then shows the unity of the Son with the Father and Eunomius’ lack of understanding and knowledge in the Scriptures.
 

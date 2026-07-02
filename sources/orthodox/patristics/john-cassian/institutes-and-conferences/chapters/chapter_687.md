@@ -12,6 +12,7 @@ sequence: 687
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.687]]
 
 Abbot John’s answer why he had left the desert.
 

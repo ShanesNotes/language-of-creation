@@ -12,6 +12,7 @@ sequence: 72
 ---
 
 # Concerning Corruption and Destruction.
+[[JohnDm.exposition-of-the-orthodox-faith.72]]
 
 Chapter XXVIII.—Concerning Corruption and Destruction.
 

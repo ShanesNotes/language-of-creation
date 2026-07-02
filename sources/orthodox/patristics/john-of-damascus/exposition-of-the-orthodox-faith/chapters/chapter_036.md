@@ -12,6 +12,7 @@ sequence: 36
 ---
 
 # Concerning Passion and Energy.
+[[JohnDm.exposition-of-the-orthodox-faith.36]]
 
 Chapter XXII.—Concerning Passion and Energy.
 

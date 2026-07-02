@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # How the joyful and the sad are to be admonished.
+[[GrgDial.book-of-pastoral-rule.12]]
 
 Chapter III.
 

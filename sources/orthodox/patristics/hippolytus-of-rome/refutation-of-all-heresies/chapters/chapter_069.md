@@ -12,6 +12,7 @@ sequence: 69
 ---
 
 # Tatian.
+[[Hippol.refutation-of-all-heresies.69]]
 
 Chapter IX.—Tatian.
 

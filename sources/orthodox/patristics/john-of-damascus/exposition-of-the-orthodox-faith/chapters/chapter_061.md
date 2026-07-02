@@ -12,6 +12,7 @@ sequence: 61
 ---
 
 # Concerning the deification of the nature of our Lord's flesh and of His will.
+[[JohnDm.exposition-of-the-orthodox-faith.61]]
 
 Chapter XVII.—Concerning the deification of the nature of our Lord’s flesh and of His will.
 

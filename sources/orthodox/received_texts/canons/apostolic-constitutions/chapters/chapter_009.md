@@ -13,6 +13,7 @@ sequence: 9
 ---
 
 #### Sec. VI.—The Disputes of the Faithful to Be Settled by the Decisions of the Bishop, and the Faithful to Be Reconciled.
+[[Received.apostolic-constitutions.9]]
 
 Do thou therefore, O bishop, together with thy subordinate clergy, endeavour rightly to divide the word of truth. For the Lord says: “If you walk cross-grained to me, I will walk cross-grained to you.” And elsewhere: “With the holy Thou wilt be holy, and with the perfect man Thou wilt be perfect, and with the froward Thou wilt be froward.” Walk therefore holily, that you may rather appear worthy of praise from the Lord than of complaint from the adversary.
 

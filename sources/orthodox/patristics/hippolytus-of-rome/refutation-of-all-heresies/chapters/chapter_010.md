@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 # Thales; His Physics and Theology; Founder of Greek Astronomy.
+[[Hippol.refutation-of-all-heresies.10]]
 
 Chapter I.—Thales; His Physics and Theology; Founder of Greek Astronomy.
 

@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. And God said "Let the earth bring forth the living creature after
+[[BasilG.hexaemeron.8:1]] 1. And God said "Let the earth bring forth the living creature after
 his kind, cattle and creeping things, and beast of the earth after his
 kind; and it was so." [1640] The command of God advanced step by step
 and earth thus received her adornment. Yesterday it was said, "Let the
@@ -85,7 +85,7 @@ waiting for fuel to set your heart ablaze!
 
 ### Section 2
 
-2. "Let the earth bring forth a living soul." Why did the earth
+[[BasilG.hexaemeron.8:2]] 2. "Let the earth bring forth a living soul." Why did the earth
 produce a living soul? so that you may make a difference between the
 soul of cattle and that of man. You will soon learn how the human soul
 was formed; hear now about the soul of creatures devoid of reason.
@@ -145,7 +145,7 @@ its flight, which grazes the earth, fulfils the function of feet.
 
 ### Section 3
 
-3. There are also innumerable kinds of birds. If we review them all,
+[[BasilG.hexaemeron.8:3]] 3. There are also innumerable kinds of birds. If we review them all,
 as we have partly done the fish, we shall find that under one name, the
 creatures which fly differ infinitely in size, form and colour; that in
 their life, their actions and their manners, they present a variety
@@ -187,7 +187,7 @@ lending perfidious help to the huntsmen to seize their prey. [1656]
 
 ### Section 4
 
-4. What a variety, I have said, in the actions and lives of flying
+[[BasilG.hexaemeron.8:4]] 4. What a variety, I have said, in the actions and lives of flying
 creatures. Some of these unreasoning creatures even have a government,
 if the feature of government is to make the activity of all the
 individuals centre in one common end. This may be observed in bees.
@@ -240,7 +240,7 @@ securely keep the liquid honey. [1662]
 
 ### Section 5
 
-5. How shall we make an exact review of all the peculiarities of the
+[[BasilG.hexaemeron.8:5]] 5. How shall we make an exact review of all the peculiarities of the
 life of birds? During the night cranes keep watch in turn; some sleep,
 others make the rounds and procure a quiet slumber for their
 companions. After having finished his duty, the sentry utters a cry,
@@ -304,7 +304,7 @@ commanded in the midst of winter to be calm.
 
 ### Section 6
 
-6. It is said that the turtle-dove, once separated from her mate, does
+[[BasilG.hexaemeron.8:6]] 6. It is said that the turtle-dove, once separated from her mate, does
 not contract a new union, but remains in widowhood, in remembrance of
 her first alliance. [1668] Listen, O women! What veneration for
 widowhood, even in these creatures devoid of reason, how they prefer it
@@ -341,7 +341,7 @@ believing in the marvellous. [1671]
 
 ### Section 7
 
-7. "Let the waters bring forth the moving creatures that have life,
+[[BasilG.hexaemeron.8:7]] 7. "Let the waters bring forth the moving creatures that have life,
 and fowl that may fly above the earth in the open firmament of
 heaven." They received the command to fly above the earth because
 earth provides them with nourishment. "In the firmament of heaven,"
@@ -422,7 +422,7 @@ take the food hidden at the bottom of the water. [1681]
 
 ### Section 8
 
-8. If we simply read the words of Scripture we find only a few short
+[[BasilG.hexaemeron.8:8]] 8. If we simply read the words of Scripture we find only a few short
 syllables. "Let the waters bring forth fowl that may fly above the
 earth in the open firmament of heaven," but if we enquire into the
 meaning of these words, then the great wonder of the wisdom of the
@@ -511,7 +511,7 @@ hekaste dunamis alogos eis ten holen zoen tou pantos." Cudworth, i.
 
 genomen kourete koros te, Thamnos t' oionos te kai ein hali ellopos
 ichthus cf. Diog. Laert. viii. 78, and Plutarch, D Solert. An. ii.
-964. Whether the "faba Pythagoræ cognata" of Hor., Sat. ii. 6, 63,
+[[BasilG.hexaemeron.8:9]] 964. Whether the "faba Pythagoræ cognata" of Hor., Sat. ii. 6, 63,
 implies the transmigration of the soul into it is doubtful. cf. Juv.,
 Sat. xv. 153. Anaximander thought that human beings were originally
 generated from fish. Plut., Symp. viii. 8.
@@ -582,7 +582,7 @@ inopia est luti, madefactæ multa aqua pennis pulverem spargunt." Plin.
 x. 49. cf. Arist., Hist. An. ix. 10.
 
 pullorum oculis illa medentes." Plin. viii. 41. cf. Ælian, H.A. iii.
-25. Chelidonia is swallowwort or celandine.
+[[BasilG.hexaemeron.8:10]] 25. Chelidonia is swallowwort or celandine.
 
 per eos et navigabili, Siculo maxime. Plin. x. 47. cf. Arist., H.A.
 v. 8, 9, and Ælian, H. N. i. 36. So Theoc. vii. 57: Ch' halkuones

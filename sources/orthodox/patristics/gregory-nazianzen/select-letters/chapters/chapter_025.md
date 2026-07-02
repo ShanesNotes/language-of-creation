@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # To Basil. (The Praises of Quiet.)
+[[GrgNa.select-letters.25]]
 
 Ep. XLIX. To Basil. (The Praises of Quiet.)
 

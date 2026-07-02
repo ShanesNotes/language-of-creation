@@ -14,6 +14,7 @@ sequence: 47
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.47]]
 
 Of the training of those who renounce this world, and of the way in which those are taught among the monks of Tabenna and the Egyptians who are received into the monasteries.
 

@@ -12,6 +12,7 @@ sequence: 33
 ---
 
 # Chapter XXX
+[[GrgNy.great-catechism.33]]
 
 Chapter XXX.
 

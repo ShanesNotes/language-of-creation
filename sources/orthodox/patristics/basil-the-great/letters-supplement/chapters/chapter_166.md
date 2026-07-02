@@ -12,6 +12,7 @@ sequence: 166
 ---
 
 # To the Senate of Samosata.
+[[BasilG.letters-supplement.166]]
 
 Letter CLXXXIII.
 

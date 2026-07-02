@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. At the shows in the circus the spectator must join in the efforts
+[[BasilG.hexaemeron.6:1]] 1. At the shows in the circus the spectator must join in the efforts
 of the athletes. This the laws of the show indicate, for they
 prescribe that all should have the head uncovered when present at the
 stadium. The object of this, in my opinion, is that each one there
@@ -81,7 +81,7 @@ the sinner not to enjoy the true light!
 
 ### Section 2
 
-2. "And God said, Let there be lights in the firmament of the heaven
+[[BasilG.hexaemeron.6:2]] 2. "And God said, Let there be lights in the firmament of the heaven
 to give light upon the earth, and to divide the day from the night."
 the day had been distinguished from the night, then had appeared the
 firmament and the dry element. The water had been gathered into the
@@ -124,7 +124,7 @@ shining in the heavens.
 
 ### Section 3
 
-3. And let no one suppose it to be a thing incredible that the
+[[BasilG.hexaemeron.6:3]] 3. And let no one suppose it to be a thing incredible that the
 brightness of the light is one thing, and the body which is its
 material vehicle is another. First, in all composite things, we
 distinguish substance susceptible of quality, and the quality which it
@@ -195,7 +195,7 @@ equal parts.
 
 ### Section 4
 
-4. "And let them be for signs, and for seasons, and for days and
+[[BasilG.hexaemeron.6:4]] 4. "And let them be for signs, and for seasons, and for days and
 years." [1577] The signs which the luminaries give are necessary to
 human life. In fact what useful observations will long experience make
 us discover, if we ask without undue curiosity! What signs of rain, of
@@ -238,7 +238,7 @@ all things.
 
 ### Section 5
 
-5. But those who overstep the borders, [1582] making the words of
+[[BasilG.hexaemeron.6:5]] 5. But those who overstep the borders, [1582] making the words of
 Scripture their apology for the art of casting nativities, pretend that
 our lives depend upon the motion of the heavenly bodies, and that thus
 the Chaldæans read in the planets that which will happen to us. [1583]
@@ -292,7 +292,7 @@ future, are supremely ridiculous.
 
 ### Section 6
 
-6. But what effects are produced? Such an one will have curly hair
+[[BasilG.hexaemeron.6:6]] 6. But what effects are produced? Such an one will have curly hair
 and bright eyes, because he is born under the Ram; such is the
 appearance of a ram. He will have noble feelings; because the Ram is
 born to command. He will be liberal and fertile in resources, because
@@ -324,7 +324,7 @@ passes through without trouble, carrying the weak tissue away with it.
 
 ### Section 7
 
-7. They do not, however, stop here; even our acts, where each one
+[[BasilG.hexaemeron.6:7]] 7. They do not, however, stop here; even our acts, where each one
 feels his will ruling, I mean, the practice of virtue or of vice,
 depend, according to them, on the influence of celestial bodies. It
 would be ridiculous seriously to refute such an error, but, as it holds
@@ -381,7 +381,7 @@ us to make attacks without limit against these unhappy men.
 
 ### Section 8
 
-8. Let us return to the words which follow. "Let them be for signs
+[[BasilG.hexaemeron.6:8]] 8. Let us return to the words which follow. "Let them be for signs
 and for seasons and for days and years." [1586] We have spoken about
 signs. By times, we understand the succession of seasons, winter,
 spring, summer and autumn, which we see follow each other in so regular
@@ -442,7 +442,7 @@ its normal progress.
 
 ### Section 9
 
-9. "And God made two great lights." [1593] The word "great," if, for
+[[BasilG.hexaemeron.6:9]] 9. "And God made two great lights." [1593] The word "great," if, for
 example we say it of the heaven of the earth or of the sea, may have an
 absolute sense; but ordinarily it has only a relative meaning, as a
 great horse, or a great ox. It is not that these animals are of an
@@ -498,7 +498,7 @@ infinitely greater than it appears.
 
 ### Section 10
 
-10. See again another evident proof of its greatness. Although the
+[[BasilG.hexaemeron.6:10]] 10. See again another evident proof of its greatness. Although the
 heaven may be full of stars without number, the light contributed by
 them all could not disperse the gloom of night. The sun alone, from
 the time that it appeared on the horizon, while it was still expected
@@ -555,7 +555,7 @@ power to make all nature thus participate in her changes.
 
 ### Section 11
 
-11. On its variations depends also the condition of the air, as is
+[[BasilG.hexaemeron.6:11]] 11. On its variations depends also the condition of the air, as is
 proved by sudden disturbances which often come after the new moon, in
 the midst of a calm and of a stillness in the winds, to agitate the
 clouds and to hurl them against each other; as the flux and reflux in
@@ -629,7 +629,7 @@ exceptional cases.
 sermo datur: et propter malos auditores bonis doctoribus sermo
 subtrahitur.
 
-177. cf. also Cic., De nat. Deor. ii. 38: Quis enim hunc hominem
+[[BasilG.hexaemeron.6:12]] 177. cf. also Cic., De nat. Deor. ii. 38: Quis enim hunc hominem
 dixerit, qui tam certos coeli motus, tam ratos astrorum ordines, tamque
 omnia ister se connexa et apta viderit, neget in his ullam inesse
 rationem, eaque casu fieri dicat, quæ quanto consilio gerantur, nullo
@@ -696,7 +696,7 @@ meizon, diakopsan oichesthai. Solon, in Diog. Laert. ii. 1.
 
 live north and south of the tropics, while those who live in the
 tropics cast a shadow sometimes north, sometimes south, vide Strabo ii.
-5. § 43. It was "incredible" to Herodotus that Necho's Phoenician
+[[BasilG.hexaemeron.6:13]] 5. § 43. It was "incredible" to Herodotus that Necho's Phoenician
 mariners, in their circumnavigation of Africa, had "the sun on their
 right hand." Her. iv. 42.
 
@@ -704,7 +704,7 @@ venistis in orbem, Umbras mirati nemorum non ire sinistras.
 
 quinque millibus stadiorum, solstitii die medio nullam umbram jaci;
 puteumque ejus experimenti gratia factum, totum illuminari." Pliny ii.
-75. cf. Lucan., Phars. 507, "atque umbras nunquam flectente Syene."
+[[BasilG.hexaemeron.6:14]] 75. cf. Lucan., Phars. 507, "atque umbras nunquam flectente Syene."
 
 
 

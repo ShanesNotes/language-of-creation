@@ -13,6 +13,7 @@ sequence: 68
 ---
 
 # 1 Thessalonians 3:5-8
+[[JohnChr.pauline-epistle-homilies.68]]
 
 Homily IV.
 

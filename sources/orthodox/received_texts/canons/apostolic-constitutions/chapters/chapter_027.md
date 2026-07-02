@@ -12,6 +12,7 @@ sequence: 27
 ---
 
 #### Sec. III.—On the Instruction of Catechumens, and Their Initiation into Baptism.
+[[Received.apostolic-constitutions.27]]
 
 Now, after what manner those ought to live that are initiated into Christ, and what thanksgivings they ought to send up to God through Christ, has been said in the foregoing directions. But it is reasonable not to leave even those who are not yet initiated without assistance.
 

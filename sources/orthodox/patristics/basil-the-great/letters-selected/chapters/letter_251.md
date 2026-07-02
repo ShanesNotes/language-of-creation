@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. My occupations are very numerous, and my mind is full of many
+[[BasilG.letters-selected.251:1]] 1. My occupations are very numerous, and my mind is full of many
 anxious cares, but I have never forgotten you, my dear friends, ever
 praying my God for your constancy in the faith, wherein ye stand and
 have your boasting in the hope of the glory of God. Truly nowadays it
@@ -42,7 +42,7 @@ they are found to have themselves confessed and subscribed.
 
 ### Section 2
 
-2. Their presenting you with their own signatures for an accusation
+[[BasilG.letters-selected.251:2]] 2. Their presenting you with their own signatures for an accusation
 against me is not the only contradiction into which they have fallen.
 They were unanimously deposed by the bishops assembled at
 Constantinople. [3100] They refused to accept this deposition and
@@ -61,7 +61,7 @@ to fill their places, and others actually promoted by them.
 
 ### Section 3
 
-3. Now let those who charge me with unsound doctrine tell me in what
+[[BasilG.letters-selected.251:3]] 3. Now let those who charge me with unsound doctrine tell me in what
 way the men whose deposition they refused to accept were heretical.
 Let them tell me in what way those promoted by them, and holding the
 same views as their fathers, are orthodox. If Euippius was orthodox,
@@ -103,7 +103,7 @@ longer trick the simple-minded. So much for them and theirs.
 
 ### Section 4
 
-4. I, however, brethren beloved, small and insignificant as I am, but
+[[BasilG.letters-selected.251:4]] 4. I, however, brethren beloved, small and insignificant as I am, but
 remaining ever by God's grace the same, have never changed with the
 changes of the world. My creed has not varied at Seleucia, at
 Constantinople, at Zela, [3109] at Lampsacus, and at Rome. My present
@@ -130,7 +130,7 @@ Lord Jesus Christ, when He shall come to give to every one according to
 his conduct.
 
 
-304. Now Yogounes, i.e. Agios 'Ioannes.
+[[BasilG.letters-selected.251:5]] 304. Now Yogounes, i.e. Agios 'Ioannes.
 
 
 

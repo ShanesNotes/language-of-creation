@@ -13,6 +13,7 @@ sequence: 35
 ---
 
 # (3) The body cannot originate such phenomena; and in fact the action of the rational soul is seen in its over-ruling the instincts of the bodily organs.
+[[AthanG.against-the-heathen.35]]
 
 §32. (3) The body cannot originate such phenomena; and in fact the action of the rational soul is seen in its over-ruling the instincts of the bodily organs.
 

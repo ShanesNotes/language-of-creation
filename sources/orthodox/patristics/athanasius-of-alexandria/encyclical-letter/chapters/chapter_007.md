@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # All the above illegalities were carried on in the interest of Arianism.
+[[AthanG.encyclical-letter.7]]
 
 §6. All the above illegalities were carried on in the interest of Arianism.
 

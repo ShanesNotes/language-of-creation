@@ -19,6 +19,7 @@ sequence: 102
 ---
 
 # Then, after showing that the Person of the Only-begotten and Maker of things has no beginning, as have the things that were made by Him, as Eunomius says, but that the Only-begotten is without beginning and eternal, and has no community, either of essence or of names, with the creation, but is co-existent with the Father from everlasting, being, as the all-excellent Wisdom says, “the beginning and end and midst of the times,” and after making many observations on the Godhead and eternity of the Only-begotten, and also concerning souls and angels, and life and death, he concludes the book.
+[[GrgNy.against-eunomius.102]]
 
 §5. Then, after showing that the Person of the Only-begotten and Maker of things has no beginning, as have the things that were made by Him, as Eunomius says, but that the Only-begotten is without beginning and eternal, and has no community, either of essence or of names, with the creation, but is co-existent with the Father from everlasting, being, as the all-excellent Wisdom says, “the beginning and end and midst of the times,” and after making many observations on the Godhead and eternity of the Only-begotten, and also concerning souls and angels, and life and death, he concludes the book.
 

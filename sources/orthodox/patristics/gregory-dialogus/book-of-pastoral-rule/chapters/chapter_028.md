@@ -13,6 +13,7 @@ sequence: 28
 ---
 
 # That the mind of those who wish for pre-eminence for the most part flatters itself with a feigned promise of good works.
+[[GrgDial.book-of-pastoral-rule.28]]
 
 Chapter IX.
 

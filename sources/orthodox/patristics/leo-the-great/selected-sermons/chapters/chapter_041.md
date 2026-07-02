@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # On the Whitsuntide Fast, I.
+[[LeoG.selected-sermons.41]]
 
 Sermon LXXVIII.
 

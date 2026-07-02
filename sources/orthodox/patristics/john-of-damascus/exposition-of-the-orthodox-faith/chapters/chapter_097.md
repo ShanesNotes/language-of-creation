@@ -12,6 +12,7 @@ sequence: 97
 ---
 
 # Concerning Virginity.
+[[JohnDm.exposition-of-the-orthodox-faith.97]]
 
 Chapter XXIV.—Concerning Virginity.
 

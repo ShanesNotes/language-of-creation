@@ -13,6 +13,7 @@ sequence: 414
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.414]]
 
 A question whether the man who causes the death of a good man is guilty, if the good man is the gainer by his death.
 

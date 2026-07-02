@@ -13,6 +13,7 @@ sequence: 4
 ---
 
 # Evil no part of the essential nature of things. The original creation and constitution of man in grace and in the knowledge of God.
+[[AthanG.against-the-heathen.4]]
 
 §2. Evil no part of the essential nature of things. The original creation and constitution of man in grace and in the knowledge of God.
 

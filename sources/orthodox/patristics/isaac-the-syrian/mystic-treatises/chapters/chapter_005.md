@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # Treatise VI
+[[IsaacS.mystic-treatises.5]]
 
 81 The fact that a man may fall into accidental faults, proves the weakness of his nature, namely that our nature necessarily is liable to such things. It has not seemed crood unto God that it would be profitable for him that he should be wholly exalted above this [weakness], before his nature arrived at the second creation. The fact of his being subject to chance, is profitable for the subjugation of the mind. But the constant [falling into faults] causes audacity.
 

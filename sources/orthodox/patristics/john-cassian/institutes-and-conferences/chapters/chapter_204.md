@@ -13,6 +13,7 @@ sequence: 204
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.204]]
 
 A description of accidie, and the way in which it creeps over the heart of a monk, and the injury it inflicts on the soul.
 

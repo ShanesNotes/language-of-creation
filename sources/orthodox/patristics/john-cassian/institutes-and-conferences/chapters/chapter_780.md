@@ -12,6 +12,7 @@ sequence: 780
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.780]]
 
 A comparison showing how a monk ought to keep guard over his thoughts.
 

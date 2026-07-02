@@ -12,6 +12,7 @@ sequence: 324
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.324]]
 
 On excessive fasts and vigils.
 

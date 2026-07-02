@@ -12,6 +12,7 @@ sequence: 27
 ---
 
 # Chap. IX.—On Sleep.
+[[ClemA.the-instructor.27]]
 
 How, in due course, we are to go to sleep, in remembrance of the precepts of temperance, we must now say. For after the repast, having given thanks to God for our participation in our enjoyments, and for the [happy] passing of the day, our talk must be turned to sleep. Magnificence of bed-clothes, gold-embroidered carpets, and smooth carpets worked with gold, and long fine robes of purple, and costly fleecy cloaks, and manufactured rugs of purple, and mantles of thick pile, and couches softer than sleep, are to be banished.
 

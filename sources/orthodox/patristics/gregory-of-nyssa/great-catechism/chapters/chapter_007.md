@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # Chapter IV
+[[GrgNy.great-catechism.7]]
 
 Chapter IV.
 

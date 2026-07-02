@@ -12,6 +12,7 @@ sequence: 50
 ---
 
 # Doctrine of Scripture on the subject of Part 3.
+[[AthanG.against-the-heathen.50]]
 
 §46. Doctrine of Scripture on the subject of Part 3.
 

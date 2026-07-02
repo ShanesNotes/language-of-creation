@@ -13,6 +13,7 @@ sequence: 48
 ---
 
 # Philippians 3:18-21
+[[JohnChr.pauline-epistle-homilies.48]]
 
 Homily XIII.
 

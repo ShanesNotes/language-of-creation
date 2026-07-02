@@ -12,6 +12,7 @@ sequence: 90
 ---
 
 # Homily IX
+[[JohnChr.homilies-on-romans-and-corinthians.90]]
 
 Homily IX.
 

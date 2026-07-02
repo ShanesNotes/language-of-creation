@@ -12,6 +12,7 @@ sequence: 226
 ---
 
 # His System Applied to Explain Our Lord's Life and Death.
+[[Hippol.refutation-of-all-heresies.226]]
 
 Chapter XLII.—His System Applied to Explain Our Lord’s Life and Death.
 

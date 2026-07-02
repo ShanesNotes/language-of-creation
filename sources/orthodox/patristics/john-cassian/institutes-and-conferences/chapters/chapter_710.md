@@ -12,6 +12,7 @@ sequence: 710
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.710]]
 
 How valuable to the perfect is the forgetfulness of sin.
 

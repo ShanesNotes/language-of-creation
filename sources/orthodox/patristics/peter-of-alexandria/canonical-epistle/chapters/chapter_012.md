@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # Canon XII.
+[[PetAlx.canonical-epistle.12]]
 
 Canon XII.
 

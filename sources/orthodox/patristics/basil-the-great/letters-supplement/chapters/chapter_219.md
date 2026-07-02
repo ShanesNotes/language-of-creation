@@ -14,6 +14,7 @@ sequence: 219
 ---
 
 # To the very well beloved and reverend brethren the presbyters Acacius, Aetius, Paulus, and Silvanus; the deacons Silvinus and Lucius, and the rest of the brethren the monks, Basil, the bishop.
+[[BasilG.letters-supplement.219]]
 
 Letter CCLVI.
 

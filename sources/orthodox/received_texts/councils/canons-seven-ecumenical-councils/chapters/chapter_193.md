@@ -12,6 +12,7 @@ sequence: 193
 ---
 
 # Canon XCVIII.
+[[Received.canons-seven-ecumenical-councils.193]]
 
 Canon XCVIII.
 

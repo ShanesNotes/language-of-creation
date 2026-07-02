@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Treatise II
+[[IsaacS.mystic-treatises.2]]
 
 ii Gratefulness on the part of the recipient spurs on the giver to bestow gifts larger than before. He who embezzles petty things is also false and fraudulent concerning things of im- portance.
 

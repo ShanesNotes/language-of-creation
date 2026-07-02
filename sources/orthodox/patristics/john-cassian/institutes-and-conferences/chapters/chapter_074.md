@@ -14,6 +14,7 @@ sequence: 74
 ---
 
 #### Chapter XXVIII.
+[[JohnCas.institutes-and-conferences.74]]
 
 How it was revealed to the Abbot concerning Patermucius that he had done the deed of Abraham; and how when the same Abbot died, Patermucius succeeded to the charge of the monastery.
 

@@ -13,6 +13,7 @@ sequence: 331
 ---
 
 #### Chapter XXIV.
+[[JohnCas.institutes-and-conferences.331]]
 
 Of the difficulty of uniformity in eating; and of the gluttony of brother Benjamin.
 

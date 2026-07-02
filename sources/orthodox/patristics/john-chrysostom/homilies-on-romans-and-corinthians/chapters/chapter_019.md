@@ -12,6 +12,7 @@ sequence: 19
 ---
 
 # Homily XVI on Rom. ix. 1.
+[[JohnChr.homilies-on-romans-and-corinthians.19]]
 
 Homily XVI.
 

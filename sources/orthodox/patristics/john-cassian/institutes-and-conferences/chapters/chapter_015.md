@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.15]]
 
 Of the Canonical System of the Nocturnal Prayers and Psalms.
 

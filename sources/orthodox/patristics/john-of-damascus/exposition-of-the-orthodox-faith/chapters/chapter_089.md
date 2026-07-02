@@ -12,6 +12,7 @@ sequence: 89
 ---
 
 # Concerning Images.
+[[JohnDm.exposition-of-the-orthodox-faith.89]]
 
 Chapter XVI.—Concerning Images.
 

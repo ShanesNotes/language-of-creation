@@ -12,6 +12,7 @@ sequence: 80
 ---
 
 # Canon XVIII.
+[[Received.canons-seven-ecumenical-councils.80]]
 
 Canon XVIII.
 

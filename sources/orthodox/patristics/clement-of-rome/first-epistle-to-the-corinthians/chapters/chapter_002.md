@@ -13,6 +13,7 @@ sequence: 2
 ---
 
 ### Chapter I.—The salutation. Praise of the Corinthians before the breaking forth of schism among them.
+[[ClemR.first-epistle-to-the-corinthians.2]]
 
 The Church of God which sojourns at Rome, to the Church of God sojourning at Corinth, to them that are called and sanctified by the will of God, through our Lord Jesus Christ: Grace unto you, and peace, from Almighty God through Jesus Christ, be multiplied.
 

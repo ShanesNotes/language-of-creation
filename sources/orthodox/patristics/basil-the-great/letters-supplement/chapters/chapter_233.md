@@ -12,6 +12,7 @@ sequence: 233
 ---
 
 # To Himerius, the master.
+[[BasilG.letters-supplement.233]]
 
 Letter CCLXXIV.
 

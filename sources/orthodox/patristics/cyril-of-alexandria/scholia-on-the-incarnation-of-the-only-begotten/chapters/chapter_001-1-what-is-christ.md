@@ -13,6 +13,7 @@ sequence: 1
 ---
 
 # 1. What is Christ?
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.1]]
 
 The name Christ hath neither the force of a definition, nor does it denote the essence of any of what kind it is, as for example a man or a horse or an ox, but it rather makes declaration of a thing wrought. For some of them of old were anointed with oil, as then pleased God, and the anointing was a token to them of kingdom: Prophets too were spiritually anointed with the Holy Ghost, so as thence too to be named christs (and the blessed David sings in the Person of God and says, Touch not Mine anointed and do My Prophets no harm: the Prophet Habuccuc too says, Thou wentest forth for the salvation of Thy people, to save Thy christs): but in regard of Christ the Saviour of all we say that an anointing took place, yet neither symbolic, as though done with oil, nor as for the grace of Prophet's office, nor yet that which is understood as in destination for the achievement of ought, such as we say took place in the case of Cyrus, who reigned over the Persians and Medes, for he led an army against the land of the Babylonians, God Almighty over all instigating him thereto. For it was said, Thus saith the Lord to Cyrus My christ, whose right hand I held. Albeit the man was an idolater, he was called christ, by reason of being as it were anointed king by the decree from above and fore-ordained by God to mightily subdue the land of the Babylonians:----but this rather do we say.
 

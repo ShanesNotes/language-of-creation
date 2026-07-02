@@ -12,6 +12,7 @@ sequence: 37
 ---
 
 # On the Lord's Ascension, I.
+[[LeoG.selected-sermons.37]]
 
 Sermon LXXIII.
 

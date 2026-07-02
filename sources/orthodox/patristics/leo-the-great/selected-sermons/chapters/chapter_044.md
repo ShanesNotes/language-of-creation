@@ -12,6 +12,7 @@ sequence: 44
 ---
 
 # On the Feast of S. Laurence the Martyr (Aug. 10).
+[[LeoG.selected-sermons.44]]
 
 Sermon LXXXV.
 

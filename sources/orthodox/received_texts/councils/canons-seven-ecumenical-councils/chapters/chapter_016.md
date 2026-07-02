@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # Canon X.
+[[Received.canons-seven-ecumenical-councils.16]]
 
 Canon X.
 

@@ -12,6 +12,7 @@ sequence: 96
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.96]]
 
 That the mind is not intoxicated by wine alone.
 

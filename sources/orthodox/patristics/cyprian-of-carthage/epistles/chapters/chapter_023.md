@@ -13,6 +13,7 @@ sequence: 23
 ---
 
 # To the Clergy, on the Letters Sent to Rome, and About the Appointment of Saturus as Reader, and Optatus as Sub-Deacon. A.D. 250.
+[[CypC.epistles.23]]
 
 Epistle XXIII.
 

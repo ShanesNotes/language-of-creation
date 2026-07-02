@@ -13,6 +13,7 @@ sequence: 2
 ---
 
 # Concerning things utterable and things unutterable, and things knowable and thing unknowable.
+[[JohnDm.exposition-of-the-orthodox-faith.2]]
 
 Chapter II.—Concerning things utterable and things unutterable, and things knowable and thing unknowable.
 

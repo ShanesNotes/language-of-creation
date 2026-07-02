@@ -13,6 +13,7 @@ sequence: 655
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.655]]
 
 How even Apostles thought that a lie was often useful and the truth injurious.
 

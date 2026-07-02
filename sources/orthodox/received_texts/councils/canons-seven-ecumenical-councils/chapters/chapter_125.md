@@ -12,6 +12,7 @@ sequence: 125
 ---
 
 # Canon XXX.
+[[Received.canons-seven-ecumenical-councils.125]]
 
 Canon XXX.
 

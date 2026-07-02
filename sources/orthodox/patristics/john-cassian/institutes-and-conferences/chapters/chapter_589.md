@@ -12,6 +12,7 @@ sequence: 589
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.589]]
 
 How an unclean soul can neither give nor receive spiritual knowledge.
 

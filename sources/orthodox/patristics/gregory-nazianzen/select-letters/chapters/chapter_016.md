@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # Letter XVIII. To Eusebius of Cæsarea.
+[[GrgNa.select-letters.16]]
 
 Ep. XVIII. To Eusebius of Cæsarea.
 

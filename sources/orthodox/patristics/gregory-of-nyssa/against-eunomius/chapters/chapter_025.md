@@ -13,6 +13,7 @@ sequence: 25
 ---
 
 # He has no right to assert a greater and less in the Divine being. A systematic statement of the teaching of the Church.
+[[GrgNy.against-eunomius.25]]
 
 §22. He has no right to assert a greater and less in the Divine being. A systematic statement of the teaching of the Church.
 

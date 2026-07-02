@@ -12,6 +12,7 @@ sequence: 317
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.317]]
 
 The answer how true discretion may be gained.
 

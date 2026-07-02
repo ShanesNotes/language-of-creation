@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # Hebrews 12.11–13
+[[JohnChr.homilies-on-hebrews.31]]
 
 Homily XXX.
 

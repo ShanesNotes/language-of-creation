@@ -13,6 +13,6 @@ sequence: 52
 
 # That brethren ought to support one another.
 
-9. That brethren ought to support one another.
+[[CypC.treatises.52:1]] 9. That brethren ought to support one another.
 
 To the Galatians: “Each one having others in consideration, lest ye also should be tempted. Bear ye one another’s burdens, and so ye shall fulfil the law of Christ.”

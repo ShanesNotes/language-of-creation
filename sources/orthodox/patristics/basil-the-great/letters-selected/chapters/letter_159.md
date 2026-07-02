@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. You may well imagine what pleasure the letter of your excellencies
+[[BasilG.letters-selected.159:1]] 1. You may well imagine what pleasure the letter of your excellencies
 gave me, if only from its very contents. What, indeed, could give
 greater gratification to one who prays ever to be in communication with
 them who fear the Lord, and to share their blessings, than a letter of
@@ -41,7 +41,7 @@ that I may walk in their footsteps.
 
 ### Section 2
 
-2. But since the question now raised by those who are always
+[[BasilG.letters-selected.159:2]] 2. But since the question now raised by those who are always
 endeavouring to introduce novelties, but passed over in silence by the
 men of old, because the doctrine was never gainsaid, has remained
 without full explanation (I mean that which concerns the Holy Ghost) I

@@ -18,6 +18,7 @@ sequence: 94
 ---
 
 # Thereafter he discusses the divergence of names and of things, speaking, of that which is ungenerate as without a cause, and of that which is non-existent, as the Scindapsus, Minotaur, Blityri, Cyclops, Scylla, which never were generated at all, and shows that things which are essentially different, are mutually destructive, as fire of water, and the rest in their several relations. But in the case of the Father and the Son, as the essence is common, and the properties reciprocally interchangeable, no injury results to the Nature.
+[[GrgNy.against-eunomius.94]]
 
 §3. Thereafter he discusses the divergence of names and of things, speaking, of that which is ungenerate as without a cause, and of that which is non-existent, as the Scindapsus, Minotaur, Blityri, Cyclops, Scylla, which never were generated at all, and shows that things which are essentially different, are mutually destructive, as fire of water, and the rest in their several relations. But in the case of the Father and the Son, as the essence is common, and the properties reciprocally interchangeable, no injury results to the Nature.
 

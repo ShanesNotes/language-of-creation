@@ -13,6 +13,7 @@ sequence: 7
 ---
 
 # The Excellence of the Abiding Glory of Virginity; The Soul Made in the Image of the Image of God, that is of His Son; The Devil a Suitor for the Soul.
+[[Meth.banquet-of-the-ten-virgins.7]]
 
 Discourse VI.—Agathe.
 

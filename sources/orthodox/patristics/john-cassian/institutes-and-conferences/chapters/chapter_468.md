@@ -12,6 +12,7 @@ sequence: 468
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.468]]
 
 Of the fall of the devil and the angels.
 

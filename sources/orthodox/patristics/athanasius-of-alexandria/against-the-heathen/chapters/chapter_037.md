@@ -15,6 +15,7 @@ sequence: 37
 ---
 
 # §34. The soul, then, if only it get rid of the stains of sin is able to know God directly, its own rational nature imaging back the Word of God, after whose image it was created. But even if it cannot pierce the cloud which sin draws over its vision, it is confronted by the witness of creation to God.
+[[AthanG.against-the-heathen.37]]
 
 §34. The soul, then, if only it get rid of the stains of sin is able to know God directly, its own rational nature imaging back the Word of God, after whose image it was created. But even if it cannot pierce the cloud which sin draws over its vision, it is confronted by the witness of creation to God.
 

@@ -12,6 +12,7 @@ sequence: 195
 ---
 
 # The Valentinian Origin of the Creation.
+[[Hippol.refutation-of-all-heresies.195]]
 
 Chapter XXVIII.—The Valentinian Origin of the Creation.
 

@@ -13,6 +13,7 @@ sequence: 405
 ---
 
 #### Chapter XXVI.
+[[JohnCas.institutes-and-conferences.405]]
 
 How when we have got the better of the passion of gluttony we must take pains to gain all the other virtues.
 

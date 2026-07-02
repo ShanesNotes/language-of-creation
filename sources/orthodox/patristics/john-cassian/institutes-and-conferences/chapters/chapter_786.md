@@ -12,6 +12,7 @@ sequence: 786
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.786]]
 
 Of the value of work and the harm of idleness.
 

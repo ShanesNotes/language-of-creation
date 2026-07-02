@@ -13,6 +13,6 @@ sequence: 167
 
 # That we must rise when a bishop or a presbyter comes.
 
-85. That we must rise when a bishop or a presbyter comes.
+[[CypC.treatises.167:1]] 85. That we must rise when a bishop or a presbyter comes.
 
 In Leviticus: “Thou shalt rise up before the face of the elder, and shall honour the person of the presbyter.”

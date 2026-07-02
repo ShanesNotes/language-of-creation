@@ -12,6 +12,7 @@ sequence: 34
 ---
 
 # To the Church of Alexandria on the same occasion.
+[[AthanG.festal-and-personal-letters.34]]
 
 Letter XLVII.—To the Church of Alexandria on the same occasion.
 

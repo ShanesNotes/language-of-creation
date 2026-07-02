@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 56
 
- (56) Here, then, Macarius, is our offering to you who love Christ, a
+[[AthanG.on-the-incarnation.9:1]]  (56) Here, then, Macarius, is our offering to you who love Christ, a
  brief statement of the faith of Christ and of the manifestation of His
  Godhead to us. This will give you a beginning, and you must go on to
  prove its truth by the study of the Scriptures. They were written and
@@ -47,7 +47,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 57
 
- (57) But for the searching and right understanding of the Scriptures
+[[AthanG.on-the-incarnation.9:2]]  (57) But for the searching and right understanding of the Scriptures
  there is need of a good life and a pure soul, and for Christian virtue
  to guide the mind to grasp, so far as human nature can, the truth
  concerning God the Word. One cannot possibly understand the teaching of

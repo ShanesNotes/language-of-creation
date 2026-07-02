@@ -12,6 +12,7 @@ sequence: 43
 ---
 
 # Substance, According to Aristotle; The Predicates.
+[[Hippol.refutation-of-all-heresies.43]]
 
 Chapter VI.—Substance, According to Aristotle; The Predicates.
 

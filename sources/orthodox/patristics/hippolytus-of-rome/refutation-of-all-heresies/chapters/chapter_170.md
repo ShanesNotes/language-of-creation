@@ -12,6 +12,7 @@ sequence: 170
 ---
 
 # Subsequent Heresies Deducible from the System of Justinus.
+[[Hippol.refutation-of-all-heresies.170]]
 
 Chapter XXIII.—Subsequent Heresies Deducible from the System of Justinus.
 

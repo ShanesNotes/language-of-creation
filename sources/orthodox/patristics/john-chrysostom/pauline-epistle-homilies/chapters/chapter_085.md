@@ -13,6 +13,7 @@ sequence: 85
 ---
 
 # 1 Timothy 1:15,16
+[[JohnChr.pauline-epistle-homilies.85]]
 
 Homily IV.
 

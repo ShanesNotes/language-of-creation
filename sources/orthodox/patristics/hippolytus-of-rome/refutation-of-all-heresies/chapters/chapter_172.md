@@ -12,6 +12,7 @@ sequence: 172
 ---
 
 # The Heresy of Theodotus.
+[[Hippol.refutation-of-all-heresies.172]]
 
 Chapter XXIII.—The Heresy of Theodotus.
 

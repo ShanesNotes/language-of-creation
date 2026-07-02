@@ -13,6 +13,7 @@ sequence: 617
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.617]]
 
 How it is impossible for one who trusts to his own judgment to escape being deceived by the devil’s illusions.
 

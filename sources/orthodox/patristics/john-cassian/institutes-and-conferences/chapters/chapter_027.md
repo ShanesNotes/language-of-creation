@@ -13,6 +13,7 @@ sequence: 27
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.27]]
 
 The reason why they are not allowed to go to sleep after the night service.
 

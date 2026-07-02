@@ -12,6 +12,7 @@ sequence: 83
 ---
 
 # Homily II
+[[JohnChr.homilies-on-romans-and-corinthians.83]]
 
 Homily II.
 

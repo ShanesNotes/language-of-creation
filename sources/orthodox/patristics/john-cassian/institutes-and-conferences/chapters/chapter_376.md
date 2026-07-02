@@ -12,6 +12,7 @@ sequence: 376
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.376]]
 
 The answer concerning the threefold condition of souls.
 

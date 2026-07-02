@@ -12,6 +12,7 @@ sequence: 34
 ---
 
 # To the Same, About the Ordination of Numidicus as Presbyter.
+[[CypC.epistles.34]]
 
 Epistle XXXIV.
 

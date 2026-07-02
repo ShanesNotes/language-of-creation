@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # To Eusebius, Bishop of Samosata.
+[[BasilG.letters-supplement.40]]
 
 Letter XLVIII.
 

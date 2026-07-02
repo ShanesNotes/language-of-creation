@@ -12,6 +12,7 @@ sequence: 142
 ---
 
 # The Justinian Heresy Unfolded in the “Book of Baruch.”
+[[Hippol.refutation-of-all-heresies.142]]
 
 Chapter XIX.—The Justinian Heresy Unfolded in the “Book of Baruch.”
 

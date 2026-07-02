@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Chapter IV.
+[[AnatAlx.paschal-canon.4]]
 
 IV.
 

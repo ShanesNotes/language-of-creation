@@ -13,6 +13,7 @@ sequence: 118
 ---
 
 #### Chapter XXVIII.
+[[JohnCas.institutes-and-conferences.118]]
 
 The lesson and example which Abbot John when dying left to his disciples.
 

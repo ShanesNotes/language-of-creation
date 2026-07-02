@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Canon IV.
+[[PetAlx.canonical-epistle.4]]
 
 Canon IV.
 

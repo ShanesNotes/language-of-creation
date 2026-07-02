@@ -12,6 +12,7 @@ sequence: 85
 ---
 
 # Canon XXIII.
+[[Received.canons-seven-ecumenical-councils.85]]
 
 Canon XXIII.
 

@@ -12,6 +12,7 @@ sequence: 214
 ---
 
 # Canon XVI.
+[[Received.canons-seven-ecumenical-councils.214]]
 
 Canon XVI.
 

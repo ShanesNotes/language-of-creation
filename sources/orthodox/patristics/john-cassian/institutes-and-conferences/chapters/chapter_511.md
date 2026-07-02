@@ -12,6 +12,7 @@ sequence: 511
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.511]]
 
 Of the character of the sublimer prayer.
 

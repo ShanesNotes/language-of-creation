@@ -13,6 +13,7 @@ sequence: 196
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.196]]
 
 That if we have improved our character it is possible for us to get on with everybody.
 

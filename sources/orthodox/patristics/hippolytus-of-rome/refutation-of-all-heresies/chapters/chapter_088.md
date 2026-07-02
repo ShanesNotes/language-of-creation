@@ -12,6 +12,7 @@ sequence: 88
 ---
 
 # Justinus.
+[[Hippol.refutation-of-all-heresies.88]]
 
 Chapter XI.—Justinus.
 

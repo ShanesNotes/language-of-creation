@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # Homily XXIV on Acts x. 44, 46.
+[[JohnChr.homilies-on-acts.25]]
 
 Homily XXIV.
 

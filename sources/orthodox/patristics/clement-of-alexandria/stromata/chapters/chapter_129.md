@@ -12,6 +12,7 @@ sequence: 129
 ---
 
 # Chapter XXIII.—The Same Subject Continued.
+[[ClemA.stromata.129]]
 
 For it is not suitable to the nature of the thing itself, that they should apprehend in the truly gnostic manner the truth, that all things which were created for our use are good; as, for example, marriage and procreation, when used in moderation; and that it is better than good to become free of passion, and virtuous by assimilation to the divine. But in the case of external things, agreeable or disagreeable, from some they abstain, from others not. But in those things from which they abstain from disgust, they plainly find fault with the creature and the Creator; and though in appearance they walk faithfully, the opinion they maintain is impious. That command, “Thou shall not lust,” needs neither the necessity arising from fear, which compels to keep from things that are pleasant; nor the reward, which by promise persuades to restrain the impulses of passion.
 

@@ -12,6 +12,7 @@ sequence: 233
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.233]]
 
 A comparison which shows the nature of vainglory.
 

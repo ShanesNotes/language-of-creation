@@ -12,6 +12,7 @@ sequence: 297
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.297]]
 
 Of the continuance of the soul.
 

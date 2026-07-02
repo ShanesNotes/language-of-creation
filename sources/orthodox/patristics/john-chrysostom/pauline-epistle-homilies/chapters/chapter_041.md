@@ -13,6 +13,7 @@ sequence: 41
 ---
 
 # Philippians 2:5-8
+[[JohnChr.pauline-epistle-homilies.41]]
 
 Homily VI.
 

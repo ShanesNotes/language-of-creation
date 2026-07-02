@@ -13,6 +13,7 @@ sequence: 148
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.148]]
 
 Of the difference between one who renounces the world badly and one who does not renounce it at all.
 

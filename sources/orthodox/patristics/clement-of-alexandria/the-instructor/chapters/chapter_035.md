@@ -13,6 +13,7 @@ sequence: 35
 ---
 
 # Chapter XII.—The Instructor Characterized by the Severity and Benignity of Paternal Affection.
+[[ClemA.the-instructor.35]]
 
 Having now accomplished those things, it were a fitting sequel that our instructor Jesus should draw for us the model of the true life, and train humanity in Christ.
 

@@ -12,6 +12,7 @@ sequence: 66
 ---
 
 # Chapter IX.—On the Different Kinds of Cause.
+[[ClemA.stromata.66]]
 
 Of Causes, some are Procatarctic and some Synectic, some Co-operating, some Causes sine quâ non.
 

@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 55
 
-55. Furthermore man is "crowned with glory and honour," [1188] and
+[[BasilG.de-spiritu-sancto.24:1]] 55. Furthermore man is "crowned with glory and honour," [1188] and
 "glory, honour and peace" are laid up by promise "to every man that
 worketh good." [1189] There is moreover a special and peculiar glory
 for Israelites "to whom," it is said "pertaineth the adoption and the
@@ -70,7 +70,7 @@ now more immediately before us.
 
 ### Section 56
 
-56. Let us then examine the points one by one. He is good by nature,
+[[BasilG.de-spiritu-sancto.24:2]] 56. Let us then examine the points one by one. He is good by nature,
 in the same way as the Father is good, and the Son is good; the
 creature on the other hand shares in goodness by choosing the good. He
 knows "The deep things of God;" [1202] the creature receives the
@@ -93,7 +93,7 @@ creature?
 
 ### Section 57
 
-57. Now it is urged that the Spirit is in us as a gift from God, and
+[[BasilG.de-spiritu-sancto.24:3]] 57. Now it is urged that the Spirit is in us as a gift from God, and
 that the gift is not reverenced with the same honour as that which is
 attributed to the giver. The Spirit is a gift of God, but a gift of
 life, for the law of "the Spirit of life," it is said, "hath made" us

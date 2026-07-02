@@ -13,6 +13,7 @@ sequence: 53
 ---
 
 # Chapter VIII.—The Vagaries of Basilides and Valentinus as to Fear Being the Cause of Things.
+[[ClemA.stromata.53]]
 
 Here the followers of Basilides, interpreting this expression, say, “that the Prince, having heard the speech of the Spirit, who was being ministered to, was struck with amazement both with the voice and the vision, having had glad tidings beyond his hopes announced to him; and that his amazement was called fear, which became the origin of wisdom, which distinguishes classes, and discriminates, and perfects, and restores. For not the world alone, but also the election, He that is over all has set apart and sent forth.”
 

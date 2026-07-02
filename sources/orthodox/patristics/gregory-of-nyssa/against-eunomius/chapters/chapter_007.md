@@ -13,6 +13,7 @@ sequence: 7
 ---
 
 # Eunomius displays much folly and fine writing, but very little seriousness about vital points.
+[[GrgNy.against-eunomius.7]]
 
 §4. Eunomius displays much folly and fine writing, but very little seriousness about vital points.
 

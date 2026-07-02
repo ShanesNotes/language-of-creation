@@ -22,7 +22,7 @@ hupostasis.
 
 ### Section 1
 
-1. Many persons, in their study of the sacred dogmas, failing to
+[[BasilG.letters-selected.38:1]] 1. Many persons, in their study of the sacred dogmas, failing to
 distinguish between what is common in the essence or substance, and the
 meaning of the hypostases, arrive at the same notions, and think that
 it makes no difference whether ousia or hypostasis be spoken of. The
@@ -39,7 +39,7 @@ follows:
 
 ### Section 2
 
-2. Of all nouns the sense of some, which are predicated of subjects
+[[BasilG.letters-selected.38:2]] 2. Of all nouns the sense of some, which are predicated of subjects
 plural and numerically various, is more general; as for instance man.
 When we so say, we employ the noun to indicate the common nature, and
 do not confine our meaning to any one man in particular who is known by
@@ -73,7 +73,7 @@ another, even though in some points it be found to agree.
 
 ### Section 3
 
-3. My statement, then, is this. That which is spoken of in a special
+[[BasilG.letters-selected.38:3]] 3. My statement, then, is this. That which is spoken of in a special
 and peculiar manner is indicated by the name of the hypostasis.
 Suppose we say "a man." The indefinite meaning of the word strikes a
 certain vague sense upon the ears. The nature is indicated, but what
@@ -123,7 +123,7 @@ distinctly separated from that which is conceived of in common.
 
 ### Section 4
 
-4. Now the proper way to direct our investigation seems to me to be as
+[[BasilG.letters-selected.38:4]] 4. Now the proper way to direct our investigation seems to me to be as
 follows. We say that every good thing, which by God's providence
 befalls us, is an operation, of the Grace which worketh in us all
 things, as the apostle says, "But all these worketh that one and the
@@ -211,7 +211,7 @@ similar conditions of things.
 
 ### Section 5
 
-5. Yet receive what I say as at best a token and reflexion of the
+[[BasilG.letters-selected.38:5]] 5. Yet receive what I say as at best a token and reflexion of the
 truth; not as the actual truth itself. For it is not possible that
 there should be complete correspondence between what is seen in the
 tokens and the objects in reference to which the use of tokens is
@@ -271,7 +271,7 @@ hand is the several distinctive sign. [2041]
 
 ### Section 6
 
-6. It may however be thought that the account here given of the
+[[BasilG.letters-selected.38:6]] 6. It may however be thought that the account here given of the
 hypostasis does not tally with the sense of the Apostle's words, where
 he says concerning the Lord that He is "the brightness of His glory,
 and the express image of His person," [2042] for if we have taught
@@ -291,7 +291,7 @@ Only-begotten being denoted by the distinctive note of the Father.
 
 ### Section 7
 
-7. My opinion is, however, that in this passage the Apostle's argument
+[[BasilG.letters-selected.38:7]] 7. My opinion is, however, that in this passage the Apostle's argument
 is directed to a different end; and it is looking to this that he uses
 the terms "brightness of glory," and "express image of person."
 Whoever keeps this carefully in view will find nothing that clashes
@@ -342,7 +342,7 @@ should even name the Son without apprehending the Father. [2043]
 
 ### Section 8
 
-8. Since then, as says the Lord in the Gospels, [2044] he that hath
+[[BasilG.letters-selected.38:8]] 8. Since then, as says the Lord in the Gospels, [2044] he that hath
 seen the Son sees the Father also; on this account he says that the
 Only-begotten is the express image of His Father's person. That this
 may be made still plainer I will quote also other passages of the

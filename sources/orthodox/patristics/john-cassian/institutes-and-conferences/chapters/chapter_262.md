@@ -12,6 +12,7 @@ sequence: 262
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.262]]
 
 That the help of God is given to those who labour.
 

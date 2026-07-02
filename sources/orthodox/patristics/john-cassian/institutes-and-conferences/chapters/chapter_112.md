@@ -13,6 +13,7 @@ sequence: 112
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.112]]
 
 That we should for this reason practise bodily abstinence that we may by it attain to a spiritual fast.
 

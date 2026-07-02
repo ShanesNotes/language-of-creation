@@ -12,6 +12,7 @@ sequence: 57
 ---
 
 # John 9.6,7
+[[JohnChr.homilies-on-john.57]]
 
 Homily LVII.
 

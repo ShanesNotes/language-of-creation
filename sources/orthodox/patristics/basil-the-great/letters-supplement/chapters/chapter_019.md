@@ -12,6 +12,7 @@ sequence: 19
 ---
 
 # To a Solitary.
+[[BasilG.letters-supplement.19]]
 
 Letter XXIII.
 

@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Concerning the nature of Deity: that it is incomprehensible.
+[[JohnDm.exposition-of-the-orthodox-faith.4]]
 
 Chapter IV.—Concerning the nature of Deity: that it is incomprehensible.
 

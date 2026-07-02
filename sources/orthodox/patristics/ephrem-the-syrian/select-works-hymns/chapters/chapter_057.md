@@ -12,6 +12,7 @@ sequence: 57
 ---
 
 # Hymn VIII.
+[[EphS.select-works-hymns.57]]
 
 Hymn VIII.
 

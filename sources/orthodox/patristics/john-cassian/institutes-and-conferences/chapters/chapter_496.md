@@ -13,6 +13,7 @@ sequence: 496
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.496]]
 
 Of the order of the different kinds laid down with regard to the character of prayer.
 

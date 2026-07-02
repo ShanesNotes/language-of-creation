@@ -13,6 +13,7 @@ sequence: 64
 ---
 
 # The Church Intermediate Between the Shadows of the Law and the Realities of Heaven.
+[[Meth.banquet-of-the-ten-virgins.64]]
 
 Chapter VII.—The Church Intermediate Between the Shadows of the Law and the Realities of Heaven.
 

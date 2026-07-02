@@ -12,6 +12,7 @@ sequence: 93
 ---
 
 # That there are not two Kingdoms.
+[[JohnDm.exposition-of-the-orthodox-faith.93]]
 
 Chapter XX.—That there are not two Kingdoms.
 

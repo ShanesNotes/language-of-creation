@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 # The Author Goes on with the Interpretation of the Same Passage.
+[[Meth.banquet-of-the-ten-virgins.38]]
 
 Chapter IV.—The Author Goes on with the Interpretation of the Same Passage.
 

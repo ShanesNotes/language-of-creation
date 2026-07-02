@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # These doctrines of our Faith witnessed to and confirmed by Scripture passages.
+[[GrgNy.against-eunomius.26]]
 
 §23. These doctrines of our Faith witnessed to and confirmed by Scripture passages.
 

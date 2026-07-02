@@ -13,6 +13,7 @@ sequence: 183
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.183]]
 
 Of the zeal with which we should seek the desert, and of the things in which we make progress there.
 

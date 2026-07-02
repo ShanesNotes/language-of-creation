@@ -12,6 +12,7 @@ sequence: 36
 ---
 
 # Monoïmus; Man the Universe, According to Monoïmus; His System of the Monad.
+[[Hippol.refutation-of-all-heresies.36]]
 
 Chapter V.—Monoïmus; Man the Universe, According to Monoïmus; His System of the Monad.
 

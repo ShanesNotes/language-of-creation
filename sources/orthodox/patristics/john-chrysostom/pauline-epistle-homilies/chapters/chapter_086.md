@@ -13,6 +13,7 @@ sequence: 86
 ---
 
 # 1 Timothy 1:18,19
+[[JohnChr.pauline-epistle-homilies.86]]
 
 Homily V.
 

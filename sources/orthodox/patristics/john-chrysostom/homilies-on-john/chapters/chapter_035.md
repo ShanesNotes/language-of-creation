@@ -12,6 +12,7 @@ sequence: 35
 ---
 
 # John 4.40—43
+[[JohnChr.homilies-on-john.35]]
 
 Homily XXXV.
 

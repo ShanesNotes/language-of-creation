@@ -12,6 +12,7 @@ sequence: 120
 ---
 
 # Type of Those Born Under Gemini.
+[[Hippol.refutation-of-all-heresies.120]]
 
 Chapter XVII.—Type of Those Born Under Gemini.
 

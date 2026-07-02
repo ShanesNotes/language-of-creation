@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 ### CAPUT XII.
+[[DionAr.works.42]]
 
 Why the Hierarchs amongst men are called Angels.
 

@@ -12,6 +12,7 @@ sequence: 9
 ---
 
 ### CAPUT IX.
+[[DionAr.works.9]]
 
 Concerning great, small, same, different, similar, dissimilar, standing, movement, equality.
 

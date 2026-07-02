@@ -12,6 +12,7 @@ sequence: 76
 ---
 
 # Simon's Explanation of the First Two Books of Moses.
+[[Hippol.refutation-of-all-heresies.76]]
 
 Chapter X.—Simon’s Explanation of the First Two Books of Moses.
 

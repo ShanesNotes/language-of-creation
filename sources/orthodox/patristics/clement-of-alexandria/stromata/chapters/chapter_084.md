@@ -13,6 +13,7 @@ sequence: 84
 ---
 
 # Chapter XII.—Human Nature Possesses an Adaptation for Perfection; The Gnostic Alone Attains It.
+[[ClemA.stromata.84]]
 
 By which consideration is solved the question propounded to us by the heretics, Whether Adam was created perfect or imperfect? Well, if imperfect, how could the work of a perfect God—above all, that work being man—be imperfect? And if perfect, how did he transgress the commandments? For they shall hear from us that he was not perfect in his creation, but adapted to the reception of virtue. For it is of great importance in regard to virtue to be made fit for its attainment. And it is intended that we should be saved by ourselves. This, then, is the nature of the soul, to move of itself. Then, as we are rational, and philosophy being rational, we have some affinity with it. Now an aptitude is a movement towards virtue, not virtue itself. All, then, as I said, are naturally constituted for the acquisition of virtue.
 

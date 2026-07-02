@@ -12,6 +12,7 @@ sequence: 87
 ---
 
 # Homily VI
+[[JohnChr.homilies-on-romans-and-corinthians.87]]
 
 Homily VI.
 

@@ -12,6 +12,7 @@ sequence: 11
 ---
 
 # Concerning what is affirmed about God as though He had body.
+[[JohnDm.exposition-of-the-orthodox-faith.11]]
 
 Chapter XI.—Concerning what is affirmed about God as though He had body.
 

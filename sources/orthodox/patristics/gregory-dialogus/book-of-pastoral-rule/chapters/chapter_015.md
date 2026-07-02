@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # How subjects and prelates are to be admonished.
+[[GrgDial.book-of-pastoral-rule.15]]
 
 Chapter IV.
 

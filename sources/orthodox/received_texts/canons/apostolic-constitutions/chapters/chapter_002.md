@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 #### Sec. II.—Commandments to Men.
+[[Received.apostolic-constitutions.2]]
 
 #### Concerning the Adornment of Ourselves, and the Sin Which Arises from Thence.
 

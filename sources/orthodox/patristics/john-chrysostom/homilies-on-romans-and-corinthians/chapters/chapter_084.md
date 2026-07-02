@@ -12,6 +12,7 @@ sequence: 84
 ---
 
 # Homily III
+[[JohnChr.homilies-on-romans-and-corinthians.84]]
 
 Homily III.
 

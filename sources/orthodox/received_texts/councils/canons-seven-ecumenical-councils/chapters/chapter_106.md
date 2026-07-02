@@ -12,6 +12,7 @@ sequence: 106
 ---
 
 # Canon XI.
+[[Received.canons-seven-ecumenical-councils.106]]
 
 Canon XI.
 

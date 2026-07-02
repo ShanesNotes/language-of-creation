@@ -12,6 +12,7 @@ sequence: 226
 ---
 
 # To Barses, bishop of Edessa, in exile.
+[[BasilG.letters-supplement.226]]
 
 Letter CCLXVII.
 

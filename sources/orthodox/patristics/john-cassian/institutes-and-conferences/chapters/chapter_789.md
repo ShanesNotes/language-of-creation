@@ -12,6 +12,7 @@ sequence: 789
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.789]]
 
 The answer on the threefold movement of the soul.
 

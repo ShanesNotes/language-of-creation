@@ -13,6 +13,7 @@ sequence: 48
 ---
 
 # Gregory then makes an explanation at length touching the eternal Father, the Son, and the Holy Spirit.
+[[GrgNy.against-eunomius.48]]
 
 §2. Gregory then makes an explanation at length touching the eternal Father, the Son, and the Holy Spirit.
 

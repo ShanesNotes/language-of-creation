@@ -14,6 +14,7 @@ sequence: 1
 ---
 
 # That the Deity is incomprehensible, and that we ought not to pry into and meddle with the things which have not been delivered to us by the holy Prophets, and Apostles, and Evangelists.
+[[JohnDm.exposition-of-the-orthodox-faith.1]]
 
 An Exact Exposition of the Orthodox Faith.
 

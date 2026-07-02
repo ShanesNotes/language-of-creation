@@ -12,6 +12,7 @@ sequence: 35
 ---
 
 # How the simple and the crafty are to be admonished.
+[[GrgDial.book-of-pastoral-rule.35]]
 
 Chapter XI.
 

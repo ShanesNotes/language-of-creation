@@ -13,6 +13,7 @@ sequence: 332
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.332]]
 
 A question how is it possible always to observe one and the same measure.
 

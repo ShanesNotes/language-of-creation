@@ -13,6 +13,7 @@ sequence: 256
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.256]]
 
 How God has destroyed the pride of the devil by the virtue of humility, and various passages in proof of this.
 

@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # Concerning Man.
+[[JohnDm.exposition-of-the-orthodox-faith.26]]
 
 Chapter XII.—Concerning Man.
 

@@ -12,6 +12,7 @@ sequence: 152
 ---
 
 # The Tenets of the Esseni Concluded.
+[[Hippol.refutation-of-all-heresies.152]]
 
 Chapter XX.—The Tenets of the Esseni Concluded.
 

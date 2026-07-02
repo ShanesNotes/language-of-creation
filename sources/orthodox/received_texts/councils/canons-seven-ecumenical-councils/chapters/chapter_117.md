@@ -12,6 +12,7 @@ sequence: 117
 ---
 
 # Canon XXII.
+[[Received.canons-seven-ecumenical-councils.117]]
 
 Canon XXII.
 

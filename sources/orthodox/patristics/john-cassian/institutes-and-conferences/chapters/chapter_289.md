@@ -13,6 +13,7 @@ sequence: 289
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.289]]
 
 Of those who in renouncing the world, aim at perfection without love.
 

@@ -12,6 +12,7 @@ sequence: 60
 ---
 
 # Hymn XI. The Virgin Mother to Her Child.
+[[EphS.select-works-hymns.60]]
 
 Hymn XI.
 

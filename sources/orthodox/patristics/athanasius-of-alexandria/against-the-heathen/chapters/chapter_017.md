@@ -14,6 +14,7 @@ sequence: 17
 ---
 
 # The details about the gods conveyed in the representations of them by poets and artists shew that they are without life, and that they are not gods, nor even decent men and women.
+[[AthanG.against-the-heathen.17]]
 
 §15. The details about the gods conveyed in the representations of them by poets and artists shew that they are without life, and that they are not gods, nor even decent men and women.
 

@@ -13,6 +13,7 @@ sequence: 453
 ---
 
 #### Chapter XXVIII.
+[[JohnCas.institutes-and-conferences.453]]
 
 How we ought not to despise those who are delivered up to unclean spirits.
 

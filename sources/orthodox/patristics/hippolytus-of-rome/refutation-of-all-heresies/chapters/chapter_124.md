@@ -12,6 +12,7 @@ sequence: 124
 ---
 
 # The Tenets of the Esseni Continued.
+[[Hippol.refutation-of-all-heresies.124]]
 
 Chapter XVI.—The Tenets of the Esseni Continued.
 

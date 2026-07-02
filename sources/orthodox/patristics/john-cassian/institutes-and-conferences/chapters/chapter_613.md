@@ -12,6 +12,7 @@ sequence: 613
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.613]]
 
 How nothing should be put before love, or after anger.
 

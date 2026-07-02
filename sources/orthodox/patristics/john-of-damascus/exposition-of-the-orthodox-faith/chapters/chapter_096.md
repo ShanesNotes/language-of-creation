@@ -12,6 +12,7 @@ sequence: 96
 ---
 
 # Against the Jews on the question of the Sabbath.
+[[JohnDm.exposition-of-the-orthodox-faith.96]]
 
 Chapter XXIII.—Against the Jews on the question of the Sabbath.
 

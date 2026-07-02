@@ -13,6 +13,7 @@ sequence: 72
 ---
 
 #### Chapter XXVI.
+[[JohnCas.institutes-and-conferences.72]]
 
 How Abbot John obeyed his senior by trying to roll a huge stone, which a large number of men were unable to move.
 

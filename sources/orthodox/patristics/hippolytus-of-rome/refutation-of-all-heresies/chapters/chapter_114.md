@@ -14,6 +14,7 @@ sequence: 114
 ---
 
 # The Sethians Support Their Doctrines by an Allegorical Interpretation of Scripture; Their System Really Derived from Natural Philosophers and from the Orphic Rites; Adopt the Homeric Cosmogony.
+[[Hippol.refutation-of-all-heresies.114]]
 
 Chapter XV.—The Sethians Support Their Doctrines by an Allegorical Interpretation of Scripture; Their System Really Derived from Natural Philosophers and from the Orphic Rites; Adopt the Homeric Cosmogony.
 

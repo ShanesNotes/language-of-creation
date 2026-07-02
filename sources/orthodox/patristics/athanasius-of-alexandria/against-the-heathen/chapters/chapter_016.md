@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # Image worship condemned by Scripture.
+[[AthanG.against-the-heathen.16]]
 
 §14. Image worship condemned by Scripture.
 

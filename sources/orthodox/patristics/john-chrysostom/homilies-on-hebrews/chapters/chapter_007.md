@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # Hebrews 3.7–11
+[[JohnChr.homilies-on-hebrews.7]]
 
 Homily VI.
 

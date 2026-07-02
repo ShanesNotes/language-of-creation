@@ -13,6 +13,7 @@ sequence: 44
 ---
 
 # The rationality and order of the Universe proves that it is the work of the Reason or Word of God.
+[[AthanG.against-the-heathen.44]]
 
 §40. The rationality and order of the Universe proves that it is the work of the Reason or Word of God.
 

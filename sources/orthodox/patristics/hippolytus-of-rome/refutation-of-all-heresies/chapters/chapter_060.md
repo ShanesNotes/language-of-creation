@@ -13,6 +13,7 @@ sequence: 60
 ---
 
 # Basilides and Isidorus Allege Apostolic Sanction for Their Systems; They Really Follow Aristotle.
+[[Hippol.refutation-of-all-heresies.60]]
 
 Chapter VIII.—Basilides and Isidorus Allege Apostolic Sanction for Their Systems; They Really Follow Aristotle.
 

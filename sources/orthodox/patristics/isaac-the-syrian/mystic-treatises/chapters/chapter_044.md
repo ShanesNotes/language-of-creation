@@ -12,6 +12,7 @@ sequence: 44
 ---
 
 # Treatise XLVI
+[[IsaacS.mystic-treatises.44]]
 
 OTHER CONSIDERATIOx\S
 

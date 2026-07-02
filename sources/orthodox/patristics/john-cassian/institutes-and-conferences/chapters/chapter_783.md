@@ -13,6 +13,7 @@ sequence: 783
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.783]]
 
 That those need not fear the neighbourhood of their kinsfolk, who can emulate the mortification of Abbot Apollos.
 

@@ -12,6 +12,7 @@ sequence: 218
 ---
 
 # To Pelagius, bishop of the Syrian Laodicea.
+[[BasilG.letters-supplement.218]]
 
 Letter CCLIV.
 

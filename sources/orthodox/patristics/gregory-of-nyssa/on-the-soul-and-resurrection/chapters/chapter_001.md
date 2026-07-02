@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # On the Soul and the Resurrection.
+[[GrgNy.on-the-soul-and-resurrection.1]]
 
 On the Soul and the Resurrection.
 

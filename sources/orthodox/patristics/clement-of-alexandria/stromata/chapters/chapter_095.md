@@ -12,6 +12,7 @@ sequence: 95
 ---
 
 # Chapter XIV.—Greek Plagiarism from the Hebrews.
+[[ClemA.stromata.95]]
 
 Let us add in completion what follows, and exhibit now with greater clearness the plagiarism of the Greeks from the Barbarian philosophy.
 

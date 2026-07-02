@@ -12,6 +12,7 @@ sequence: 9
 ---
 
 # John 1.11
+[[JohnChr.homilies-on-john.9]]
 
 Homily IX.
 

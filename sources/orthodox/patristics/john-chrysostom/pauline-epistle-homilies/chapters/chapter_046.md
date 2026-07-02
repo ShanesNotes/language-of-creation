@@ -13,6 +13,7 @@ sequence: 46
 ---
 
 # Philippians 3:7-10
+[[JohnChr.pauline-epistle-homilies.46]]
 
 Homily XI.
 

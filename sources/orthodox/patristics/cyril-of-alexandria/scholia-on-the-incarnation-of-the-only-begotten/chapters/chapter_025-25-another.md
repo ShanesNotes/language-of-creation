@@ -13,6 +13,7 @@ sequence: 25
 ---
 
 # 25. Another.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.25]]
 
 It is written of Christ, But when He was at Jerusalem in the feast day many believed in His Name, when they saw the signs which He was doing, but Jesus Himself trusted not Himself to them, because He knew all men and because He needed not that any one should bear witness of a man, for Himself knew what was in man. If He were a God-clad man, how were not the many deceived who at Jerusalem believed on His Name? or how doth He Alone know the things which are in man when none else knoweth them? for God is said to have fashioned our hearts one by one. Or why doth He Alone forgive sins? for He saith, That the Son of Man hath power upon earth to forgive sins. Why is He Alone apart from others the Co-sessor of God the Father? why do the Angels worship Him Alone, and did He teach us to deem of the Father as our common Father which is in Heaven, but ascribeth Him in special manner to Himself?
 

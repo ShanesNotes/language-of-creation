@@ -13,6 +13,7 @@ sequence: 419
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.419]]
 
 How the upright man ought to be like a stamp not of wax but of hard steel.
 

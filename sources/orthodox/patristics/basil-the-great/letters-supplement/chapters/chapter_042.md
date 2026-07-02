@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 # To Bishop Bosporius.
+[[BasilG.letters-supplement.42]]
 
 Letter LI.
 

@@ -12,6 +12,7 @@ sequence: 100
 ---
 
 # His Doctrine of Emanation Further Expanded.
+[[Hippol.refutation-of-all-heresies.100]]
 
 Chapter XIII.—His Doctrine of Emanation Further Expanded.
 

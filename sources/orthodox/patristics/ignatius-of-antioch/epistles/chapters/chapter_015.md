@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 ### Chapter XIV.—Exhortations to faith and love.
+[[IgnAnt.epistles.15]]
 
 None of these things is hid from you, if ye perfectly possess that faith and love towards Christ Jesus which are the beginning and the end of life. For the beginning is faith, and the end is love. Now these two, being inseparably connected together, are of God, while all other things which are requisite for a holy life follow after them. No man [truly] making a profession of faith sinneth; nor does he that possesses love hate any one. The tree is made manifest by its fruit; so those that profess themselves to be Christians shall be recognised by their conduct. For there is not now a demand for mere profession, but that a man be found continuing in the power of faith to the end.
 

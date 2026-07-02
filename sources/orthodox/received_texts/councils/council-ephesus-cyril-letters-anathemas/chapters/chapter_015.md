@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # Anathematism X.
+[[Received.council-ephesus-cyril-letters-anathemas.15]]
 
 X.
 

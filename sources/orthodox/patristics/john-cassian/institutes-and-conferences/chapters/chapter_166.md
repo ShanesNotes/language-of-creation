@@ -13,6 +13,7 @@ sequence: 166
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.166]]
 
 How our fourth conflict is against the sin of anger, and how many evils this passion produces.
 

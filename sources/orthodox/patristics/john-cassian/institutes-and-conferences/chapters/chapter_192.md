@@ -12,6 +12,7 @@ sequence: 192
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.192]]
 
 Whence and in what way dejection arises.
 

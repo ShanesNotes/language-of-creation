@@ -12,6 +12,7 @@ sequence: 798
 ---
 
 #### Chapter XXIV.
+[[JohnCas.institutes-and-conferences.798]]
 
 Why the Lord’s yoke is felt grievous and His burden heavy.
 

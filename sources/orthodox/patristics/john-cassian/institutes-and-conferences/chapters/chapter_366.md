@@ -12,6 +12,7 @@ sequence: 366
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.366]]
 
 The answer on the understanding of one who asks rightly.
 

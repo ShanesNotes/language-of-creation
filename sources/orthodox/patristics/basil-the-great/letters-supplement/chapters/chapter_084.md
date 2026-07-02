@@ -12,6 +12,7 @@ sequence: 84
 ---
 
 # To Eusebius, bishop of Samosata.
+[[BasilG.letters-supplement.84]]
 
 Letter XCV.
 

@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Doctrines Concerning Æons; The Chaldean Astrology; Heresy Derivable from It.
+[[Hippol.refutation-of-all-heresies.3]]
 
 Chapter II.—Doctrines Concerning Æons; The Chaldean Astrology; Heresy Derivable from It.
 

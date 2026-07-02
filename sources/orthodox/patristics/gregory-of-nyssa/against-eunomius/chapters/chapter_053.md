@@ -16,6 +16,7 @@ sequence: 53
 ---
 
 # Gregory further shows that the Only-Begotten being begotten not only of the Father, but also impassibly of the Virgin by the Holy Ghost, does not divide the substance; seeing that neither is the nature of men divided or severed from the parents by being begotten, as is ingeniously demonstrated from the instances of Adam and Abraham.
+[[GrgNy.against-eunomius.53]]
 
 §7. Gregory further shows that the Only-Begotten being begotten not only of the Father, but also impassibly of the Virgin by the Holy Ghost, does not divide the substance; seeing that neither is the nature of men divided or severed from the parents by being begotten, as is ingeniously demonstrated from the instances of Adam and Abraham.
 

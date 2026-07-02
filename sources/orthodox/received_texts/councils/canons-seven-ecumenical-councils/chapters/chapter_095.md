@@ -12,6 +12,7 @@ sequence: 95
 ---
 
 # Canon I.
+[[Received.canons-seven-ecumenical-councils.95]]
 
 The Canons of the Council in Trullo.
 

@@ -12,6 +12,7 @@ sequence: 9
 ---
 
 # Concerning what is affirmed about God.
+[[JohnDm.exposition-of-the-orthodox-faith.9]]
 
 Chapter IX.—Concerning what is affirmed about God.
 

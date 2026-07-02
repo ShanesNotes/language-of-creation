@@ -13,6 +13,7 @@ sequence: 629
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.629]]
 
 How he is the strong and vigorous man, who yields to the will of another.
 

@@ -12,6 +12,7 @@ sequence: 59
 ---
 
 # Hymn X.
+[[EphS.select-works-hymns.59]]
 
 Hymn X.
 

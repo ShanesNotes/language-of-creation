@@ -12,6 +12,7 @@ sequence: 72
 ---
 
 # The Virgins Immediately After the Queen and Spouse.
+[[Meth.banquet-of-the-ten-virgins.72]]
 
 Chapter IX.—The Virgins Immediately After the Queen and Spouse.
 

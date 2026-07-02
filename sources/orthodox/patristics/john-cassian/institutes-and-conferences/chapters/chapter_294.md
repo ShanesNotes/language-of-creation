@@ -12,6 +12,7 @@ sequence: 294
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.294]]
 
 On the abiding character of love.
 

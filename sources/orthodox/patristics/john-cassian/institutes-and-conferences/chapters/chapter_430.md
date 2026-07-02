@@ -13,6 +13,7 @@ sequence: 430
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.430]]
 
 On the perfection of the soul, as drawn from the comparison of the Centurion in the gospel.
 

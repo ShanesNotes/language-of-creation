@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # Excursus on the Rise of the Patriarchate of Jerusalem.
+[[Received.canons-seven-ecumenical-councils.12]]
 
 Excursus on the Rise of the Patriarchate of Jerusalem.
 

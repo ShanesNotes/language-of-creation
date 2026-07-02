@@ -12,6 +12,7 @@ sequence: 58
 ---
 
 # Concerning the volitions and free-will of our Lord Jesus Christ.
+[[JohnDm.exposition-of-the-orthodox-faith.58]]
 
 Chapter XIV.—Concerning the volitions and free-will of our Lord Jesus Christ.
 

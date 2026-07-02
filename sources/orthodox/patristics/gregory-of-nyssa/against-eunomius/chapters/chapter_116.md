@@ -20,6 +20,7 @@ sequence: 116
 ---
 
 # He then exposes the ignorance of Eunomius, and the incoherence and absurdity of his arguments, in speaking of the Son as “the Angel of the Existent,” and as being as much below the Divine Nature as the Son is superior to the things created by Himself. And in this connection there is a noble and forcible counter-statement and an indignant refutation, showing that He Who gave the oracles to Moses is Himself the Existent, the Only-begotten Son, Who to the petition of Moses, “If Thou Thyself goest not with us, carry me not up hence,” said, “I will do this also that thou hast said”; Who is also called “Angel” both by Moses and Isaiah: wherein is cited the text, “Unto us a Child is born.”
+[[GrgNy.against-eunomius.116]]
 
 §3. He then exposes the ignorance of Eunomius, and the incoherence and absurdity of his arguments, in speaking of the Son as “the Angel of the Existent,” and as being as much below the Divine Nature as the Son is superior to the things created by Himself. And in this connection there is a noble and forcible counter-statement and an indignant refutation, showing that He Who gave the oracles to Moses is Himself the Existent, the Only-begotten Son, Who to the petition of Moses, “If Thou Thyself goest not with us, carry me not up hence,” said, “I will do this also that thou hast said”; Who is also called “Angel” both by Moses and Isaiah: wherein is cited the text, “Unto us a Child is born.”
 

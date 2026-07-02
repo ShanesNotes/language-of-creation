@@ -13,6 +13,7 @@ sequence: 64
 ---
 
 # He then once more excellently, appropriately, and clearly examines and expounds the passage, “The Lord Created Me.“
+[[GrgNy.against-eunomius.64]]
 
 §2. He then once more excellently, appropriately, and clearly examines and expounds the passage, “The Lord Created Me.”
 

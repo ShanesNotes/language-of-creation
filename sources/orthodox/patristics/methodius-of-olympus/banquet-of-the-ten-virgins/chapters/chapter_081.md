@@ -12,6 +12,7 @@ sequence: 81
 ---
 
 # Elucidations.
+[[Meth.banquet-of-the-ten-virgins.81]]
 
 Elucidations.
 

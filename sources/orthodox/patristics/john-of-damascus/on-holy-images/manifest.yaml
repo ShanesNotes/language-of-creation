@@ -50,11 +50,11 @@ raw_files:
   bytes: 260530
 cleaned_files:
 - path: chapters/chapter_001.md
-  sha256: fe99c93cece0acb8363a6d0e3f53d411c1bfb118da070499d10919db01673f78
+  sha256: 6b83e23e903f506de657b9f526f8d8892f4fde761983f05147386d8b276ca678
 - path: chapters/chapter_002.md
-  sha256: 294b8c771e390be608ba30e6d233bf2410ac467266052a0ae2089f30227472dd
+  sha256: a6b0ba8b292ce3096f5e5274e9fd28429e06fa3b7db3d6af28665841938ff510
 - path: chapters/chapter_003.md
-  sha256: aba8a27ccc5e52e98d6cbba227c6f6158ee43c015b03fdbb7e3e1a0504554942
+  sha256: 99218d7506618a9e38dc322b50636cfcdfc71f3cf2e32283a426fb43757b757f
 - path: notes.md
   sha256: b3d626bd73617f51e2faad27876e8b7dae0307c736070576f3e0c96bcc09f767
 cleanup_status: cleaned
@@ -67,6 +67,7 @@ cleanup_operations:
 - inline_gutenberg_reference_links_removed
 - markdown_normalized
 - manifest_refreshed
+- citation_anchors_added
 notes_policy: translator preface, source notices, and Project Gutenberg apparatus separated to notes;
   saint-authored apology body only in chapter files
 notes_extracted: true

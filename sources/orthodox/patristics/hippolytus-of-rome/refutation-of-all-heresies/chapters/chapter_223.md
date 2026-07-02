@@ -12,6 +12,7 @@ sequence: 223
 ---
 
 # The Fraud of the Foregoing Practices; Their Connection with Heresy.
+[[Hippol.refutation-of-all-heresies.223]]
 
 Chapter XLII.—The Fraud of the Foregoing Practices; Their Connection with Heresy.
 

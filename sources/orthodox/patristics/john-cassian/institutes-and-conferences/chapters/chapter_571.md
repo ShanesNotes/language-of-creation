@@ -12,6 +12,7 @@ sequence: 571
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.571]]
 
 Of the manifold grace of men’s calls.
 

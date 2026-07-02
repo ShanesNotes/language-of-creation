@@ -13,6 +13,7 @@ sequence: 485
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.485]]
 
 How this that is said of the devil in the gospel is to be understood; viz., that “he is a liar, and his father.”
 

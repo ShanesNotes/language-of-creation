@@ -12,6 +12,7 @@ sequence: 741
 ---
 
 #### Chapter XXVII.
+[[JohnCas.institutes-and-conferences.741]]
 
 Why Lent is kept by very many with a different number of days.
 

@@ -54,25 +54,25 @@ raw_files:
   bytes: 1749
 cleaned_files:
 - path: chapters/chapter_001.md
-  sha256: 0dd305c5f3e4840d0c001d0e9fac1835e8e181ef89a1c13ce8205abd669a94d9
+  sha256: 978cc3eba9a1938eeb53778c24010372b5226d1e0490be183b2daca30e938fa0
 - path: chapters/chapter_002.md
-  sha256: edb4ece28c13e5b1dd6d4244dd4665cc2a3124c46d16a4e69cd6db9c2af187f0
+  sha256: caa74315022a30a50bfbb0779aed1fcabf7bdacbd6660534de3f7721b6ba4966
 - path: chapters/chapter_003.md
-  sha256: 853424db07439642b67376979ac55fe472c92a3bf9a99bfa0c64c004934ca4d7
+  sha256: 265f3cd3b1db4241fe0fa46e6a80aea8156b7eecd3cf09d8291c41005235dccd
 - path: chapters/chapter_004.md
-  sha256: b8d4f11bccc0781c2010cb66bf694464e5cd44daf29115113cbf0d6d47120700
+  sha256: 3766d438d065c5ee3b880ef97c9dc069fae1c84f83f40cb50dc5c6597c458c7c
 - path: chapters/chapter_005.md
-  sha256: 2614dfeba89afd00c47fb7c9a4344264ed0015a0578caf30f4039258c4f51e9a
+  sha256: ce375f0f7a8294fc965930f79d6527387d8eeeb09fc299f5eef54b04e1909fb0
 - path: chapters/chapter_006.md
-  sha256: 437ce8e27ffb6c1943ced3d3e8d4f00b114ec11c5d8f2c499e659a54dc11e8b9
+  sha256: cb441e090da5fda63f0333ab7af6b5dd32757d7e4548062c365d2eb710d19a64
 - path: chapters/chapter_007.md
-  sha256: ad965a32070c1e4e3f400d3cc5438d3429ed5f34ae588cff8b4867530b2de26a
+  sha256: 3ecd00d2c9a113d642c68d868afc04b1a7e82480f39c5edf467ce89c3fd8f63c
 - path: chapters/chapter_008.md
-  sha256: d512824caaad1d2e54f98aed8759809e086b88c0ecf8025fb40e9eb063621ded
+  sha256: 3b032c83ea7e4dcbe949ff37ecfc319909670a8866e844dcfa98ccb8eea4e1ee
 - path: chapters/chapter_009.md
-  sha256: 624b583db837c54b1fd935271c93d598770338ef52e8894b2d4ffaf0fb253172
+  sha256: 1dd3a8f97ccc2abb6f95d9d580dc90ce4789f184f77739cd93833f59719d29eb
 - path: chapters/chapter_010.md
-  sha256: a17b8619b5148afc2d3c3099f28de945a4131dd7b2d530adde28837b616c6aa4
+  sha256: e5ad873443517172eddb725b7e135e7e5d6e715014c002d640b1dddbc4bca3f6
 - path: notes.md
   sha256: 14109c67d7e5bae867223b9d48e7b68f1aaf435338b8eba478bced1ba75c2f9b
 cleanup_status: cleaned
@@ -83,6 +83,7 @@ cleanup_operations:
 - markdown_normalized
 - manifest_added
 - g015_source_depth_page_set_anchor_recorded
+- citation_anchors_added
 notes_policy: translator/editor notes separated
 notes_extracted: true
 repo_status: prepared_not_ingested

@@ -14,6 +14,7 @@ sequence: 20
 ---
 
 # That the ruler relax not his care for the things that are within in his occupation among the things that are without, nor neglect to provide for the things that are without in his solicitude for the things that are within.
+[[GrgDial.book-of-pastoral-rule.20]]
 
 Chapter VII.
 

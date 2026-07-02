@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 # The Naasseni.
+[[Hippol.refutation-of-all-heresies.38]]
 
 Chapter V.—The Naasseni.
 

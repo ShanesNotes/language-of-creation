@@ -12,6 +12,7 @@ sequence: 155
 ---
 
 # Canon LX.
+[[Received.canons-seven-ecumenical-councils.155]]
 
 Canon LX.
 

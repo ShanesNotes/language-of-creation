@@ -12,6 +12,7 @@ sequence: 35
 ---
 
 # Concerning Conception and Articulation.
+[[JohnDm.exposition-of-the-orthodox-faith.35]]
 
 Chapter XXI.—Concerning Conception and Articulation.
 

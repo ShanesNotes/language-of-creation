@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # On the Feast of the Epiphany, VI.
+[[LeoG.selected-sermons.20]]
 
 Sermon XXXVI.
 

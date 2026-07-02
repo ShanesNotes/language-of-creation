@@ -12,6 +12,7 @@ sequence: 126
 ---
 
 # Canon XXXI.
+[[Received.canons-seven-ecumenical-councils.126]]
 
 Canon XXXI.
 

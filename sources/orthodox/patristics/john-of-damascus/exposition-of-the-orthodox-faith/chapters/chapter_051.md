@@ -12,6 +12,7 @@ sequence: 51
 ---
 
 # Concerning the one compound subsistence of God the Word.
+[[JohnDm.exposition-of-the-orthodox-faith.51]]
 
 Chapter VII.—Concerning the one compound subsistence of God the Word.
 

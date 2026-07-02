@@ -12,6 +12,7 @@ sequence: 194
 ---
 
 # Display of Different Eggs.
+[[Hippol.refutation-of-all-heresies.194]]
 
 Chapter XXIX.—Display of Different Eggs.
 

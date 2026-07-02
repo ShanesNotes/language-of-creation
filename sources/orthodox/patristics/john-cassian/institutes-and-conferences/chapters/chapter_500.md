@@ -12,6 +12,7 @@ sequence: 500
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.500]]
 
 Of Thanksgiving.
 

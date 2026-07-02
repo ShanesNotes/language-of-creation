@@ -14,6 +14,7 @@ sequence: 17
 ---
 
 # Pythagoras; His Cosmogony; Rules of His Sect; Discoverer of Physiognomy; His Philosophy of Numbers; His System of the Transmigration of Souls; Zaratas on Demons; Why Pythagoras Forbade the Eating of Beans; The Mode of Living Adopted by His Disciples.
+[[Hippol.refutation-of-all-heresies.17]]
 
 Chapter II.—Pythagoras; His Cosmogony; Rules of His Sect; Discoverer of Physiognomy; His Philosophy of Numbers; His System of the Transmigration of Souls; Zaratas on Demons; Why Pythagoras Forbade the Eating of Beans; The Mode of Living Adopted by His Disciples.
 

@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # John 3.5
+[[JohnChr.homilies-on-john.25]]
 
 Homily XXV.
 

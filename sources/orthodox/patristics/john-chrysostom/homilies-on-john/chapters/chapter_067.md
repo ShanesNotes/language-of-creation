@@ -12,6 +12,7 @@ sequence: 67
 ---
 
 # John 12.25,26
+[[JohnChr.homilies-on-john.67]]
 
 Homily LXVII.
 

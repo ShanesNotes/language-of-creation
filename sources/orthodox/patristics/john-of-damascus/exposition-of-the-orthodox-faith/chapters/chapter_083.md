@@ -12,6 +12,7 @@ sequence: 83
 ---
 
 # Concerning Faith.
+[[JohnDm.exposition-of-the-orthodox-faith.83]]
 
 Chapter X.—Concerning Faith.
 

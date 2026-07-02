@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 53
 
-53. Moreover the surpassing excellence of the nature of the Spirit is
+[[BasilG.de-spiritu-sancto.22:1]] 53. Moreover the surpassing excellence of the nature of the Spirit is
 to be learned not only from His having the same title as the Father and
 the Son, and sharing in their operations, but also from His being, like
 the Father and the Son, unapproachable in thought. For what our Lord

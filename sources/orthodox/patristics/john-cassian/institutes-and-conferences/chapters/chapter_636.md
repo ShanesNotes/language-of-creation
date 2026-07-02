@@ -12,6 +12,7 @@ sequence: 636
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.636]]
 
 Of the vigils which we endured.
 

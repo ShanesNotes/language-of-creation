@@ -13,6 +13,7 @@ sequence: 86
 ---
 
 #### Chapter XL.
+[[JohnCas.institutes-and-conferences.86]]
 
 That the monk should seek for examples of perfection not from many instances but from one or a very few.
 

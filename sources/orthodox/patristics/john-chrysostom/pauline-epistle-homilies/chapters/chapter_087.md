@@ -13,6 +13,7 @@ sequence: 87
 ---
 
 # 1 Timothy 2:1-4
+[[JohnChr.pauline-epistle-homilies.87]]
 
 Homily VI.
 

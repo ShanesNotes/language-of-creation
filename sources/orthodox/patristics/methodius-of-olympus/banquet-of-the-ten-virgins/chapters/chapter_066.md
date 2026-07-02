@@ -13,6 +13,7 @@ sequence: 66
 ---
 
 # The Bones and Flesh of Wisdom; The Side Out of Which the Spiritual Eve is Formed, the Holy Spirit; The Woman the Help-Meet of Adam; Virgins Betrothed to Christ.
+[[Meth.banquet-of-the-ten-virgins.66]]
 
 Chapter VIII.—The Bones and Flesh of Wisdom; The Side Out of Which the Spiritual Eve is Formed, the Holy Spirit; The Woman the Help-Meet of Adam; Virgins Betrothed to Christ.
 

@@ -12,6 +12,7 @@ sequence: 29
 ---
 
 # Canon XIX.
+[[Received.canons-seven-ecumenical-councils.29]]
 
 Canon XIX.
 

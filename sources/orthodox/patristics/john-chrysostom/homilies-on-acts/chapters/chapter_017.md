@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # Homily XVI on Acts vii. 6, 7.
+[[JohnChr.homilies-on-acts.17]]
 
 Homily XVI.
 

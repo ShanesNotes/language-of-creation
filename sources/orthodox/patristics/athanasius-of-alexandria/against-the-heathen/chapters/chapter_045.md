@@ -13,6 +13,7 @@ sequence: 45
 ---
 
 # The Presence of the Word in nature necessary, not only for its original Creation, but also for its permanence.
+[[AthanG.against-the-heathen.45]]
 
 §41. The Presence of the Word in nature necessary, not only for its original Creation, but also for its permanence.
 

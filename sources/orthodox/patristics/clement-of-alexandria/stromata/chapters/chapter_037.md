@@ -12,6 +12,7 @@ sequence: 37
 ---
 
 # Chapter V.—Application of Demonstration to Sceptical Suspense of Judgment.
+[[ClemA.stromata.37]]
 
 Now the same treatment which applies to demonstration applies also to the following question.
 

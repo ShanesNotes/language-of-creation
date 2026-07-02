@@ -12,6 +12,7 @@ sequence: 326
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.326]]
 
 Of the best plan for our daily food.
 

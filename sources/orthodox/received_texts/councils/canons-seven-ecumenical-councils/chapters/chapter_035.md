@@ -12,6 +12,7 @@ sequence: 35
 ---
 
 # Excursus on the Heresies Condemned in Canon I.
+[[Received.canons-seven-ecumenical-councils.35]]
 
 Excursus on the Heresies Condemned in Canon I.
 

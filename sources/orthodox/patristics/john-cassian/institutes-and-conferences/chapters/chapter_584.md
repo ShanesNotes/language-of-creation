@@ -12,6 +12,7 @@ sequence: 584
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.584]]
 
 How from practical knowledge we must proceed to spiritual.
 

@@ -12,6 +12,7 @@ sequence: 87
 ---
 
 # John 20.24,25
+[[JohnChr.homilies-on-john.87]]
 
 Homily LXXXVII.
 

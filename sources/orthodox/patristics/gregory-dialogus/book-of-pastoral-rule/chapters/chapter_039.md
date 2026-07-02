@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 # How the slothful and the hasty are to be admonished.
+[[GrgDial.book-of-pastoral-rule.39]]
 
 Chapter XV.
 

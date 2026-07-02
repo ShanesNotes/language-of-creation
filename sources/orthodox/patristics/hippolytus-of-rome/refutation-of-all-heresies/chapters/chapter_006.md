@@ -13,6 +13,7 @@ sequence: 6
 ---
 
 # Heresy Compared to (1) the Stormy Ocean, (2) the Rocks of the Sirens; Moral from Ulysses and the Sirens.
+[[Hippol.refutation-of-all-heresies.6]]
 
 Chapter I.—Heresy Compared to (1) the Stormy Ocean, (2) the Rocks of the Sirens; Moral from Ulysses and the Sirens.
 

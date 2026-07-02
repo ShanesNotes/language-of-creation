@@ -13,6 +13,7 @@ sequence: 254
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.254]]
 
 That the sin of pride is last in the actual order of the combat, but first in time and origin.
 

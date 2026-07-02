@@ -12,6 +12,7 @@ sequence: 145
 ---
 
 # Canon L.
+[[Received.canons-seven-ecumenical-councils.145]]
 
 Canon L.
 

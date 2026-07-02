@@ -12,6 +12,7 @@ sequence: 73
 ---
 
 # Parmenides; His Theory of “Unity;” His Eschatology.
+[[Hippol.refutation-of-all-heresies.73]]
 
 Chapter IX.—Parmenides; His Theory of “Unity;” His Eschatology.
 

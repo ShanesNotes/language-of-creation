@@ -12,6 +12,7 @@ sequence: 76
 ---
 
 # Treatise LXXIX
+[[IsaacS.mystic-treatises.76]]
 
 HOW THE HIDDEN IMPULSES VARY ALONG WITH THE VARIATION OF OUTWARD BEHAVIOUR
 

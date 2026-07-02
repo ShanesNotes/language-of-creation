@@ -12,6 +12,7 @@ sequence: 135
 ---
 
 # Chapter XXIV.—How Moses Discharged the Part of a Military Leader.
+[[ClemA.stromata.135]]
 
 Our Moses then is a prophet, a legislator, skilled in military tactics and strategy, a politician, a philosopher. And in what sense he was a prophet, shall be by and by told, when we come to treat of prophecy. Tactics belong to military command, and the ability to command an army is among the attributes of kingly rule. Legislation, again, is also one of the functions of the kingly office, as also judicial authority.
 

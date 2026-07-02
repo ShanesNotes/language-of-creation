@@ -12,6 +12,7 @@ sequence: 75
 ---
 
 # Canon XIII.
+[[Received.canons-seven-ecumenical-councils.75]]
 
 Canon XIII.
 

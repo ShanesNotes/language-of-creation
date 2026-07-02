@@ -13,6 +13,7 @@ sequence: 280
 ---
 
 #### Chapter XXXII.
+[[JohnCas.institutes-and-conferences.280]]
 
 How pride which is so destructive of all virtues can itself be destroyed by true humility.
 

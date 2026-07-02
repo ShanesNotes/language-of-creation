@@ -13,6 +13,7 @@ sequence: 37
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.37]]
 
 How the Mattin office was not appointed by an ancient tradition but was started in our own day for a definite reason.
 

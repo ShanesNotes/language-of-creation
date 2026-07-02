@@ -12,6 +12,7 @@ sequence: 275
 ---
 
 #### Chapter XXVII.
+[[JohnCas.institutes-and-conferences.275]]
 
 A description of the faults which spring from the evil of pride.
 

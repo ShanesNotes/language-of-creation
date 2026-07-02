@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Treatise IV
+[[IsaacS.mystic-treatises.3]]
 
 The soul that loves God [finds] its rest in God only.
 

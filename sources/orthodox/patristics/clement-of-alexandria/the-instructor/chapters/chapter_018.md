@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 # Chapter VI.—On Filthy Speaking.
+[[ClemA.the-instructor.18]]
 
 From filthy speaking we ourselves must entirely abstain, and stop the mouths of those who practice it by stern looks and averting the face, and by what we call making a mock of one: often also by a harsher mode of speech. “For what proceedeth out of the mouth,” He says, “defileth a man,”—shows him to be unclean, and heathenish, and untrained, and licentious, and not select, and proper, and honourable, and temperate.
 

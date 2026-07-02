@@ -12,6 +12,7 @@ sequence: 700
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.700]]
 
 The answer giving the proofs by which it can be recognized.
 

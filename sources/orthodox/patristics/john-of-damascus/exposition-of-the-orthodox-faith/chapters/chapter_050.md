@@ -13,6 +13,7 @@ sequence: 50
 ---
 
 # That in one of its subsistences the divine nature is united in its entirety to the human nature, in its entirety and not only part to part.
+[[JohnDm.exposition-of-the-orthodox-faith.50]]
 
 Chapter VI.—That in one of its subsistences the divine nature is united in its entirety to the human nature, in its entirety and not only part to part.
 

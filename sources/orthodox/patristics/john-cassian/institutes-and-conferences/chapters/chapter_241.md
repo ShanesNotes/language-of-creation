@@ -12,6 +12,7 @@ sequence: 241
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.241]]
 
 Of the ways in which vainglory attacks a monk.
 

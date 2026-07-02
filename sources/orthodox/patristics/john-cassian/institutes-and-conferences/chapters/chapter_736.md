@@ -12,6 +12,7 @@ sequence: 736
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.736]]
 
 The answer on the way to keep control over abstinence.
 

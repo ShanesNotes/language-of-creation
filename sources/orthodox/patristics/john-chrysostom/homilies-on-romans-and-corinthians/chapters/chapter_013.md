@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 # Homily X on Rom. v. 12.
+[[JohnChr.homilies-on-romans-and-corinthians.13]]
 
 Homily X.
 

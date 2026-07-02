@@ -12,6 +12,7 @@ sequence: 588
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.588]]
 
 Of the method by which we can remove the dross from our memory.
 

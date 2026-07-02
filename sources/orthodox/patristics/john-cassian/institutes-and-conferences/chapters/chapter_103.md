@@ -13,6 +13,7 @@ sequence: 103
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.103]]
 
 That we cannot enter the battle of the inner man unless we have been set free from the vice of gluttony.
 

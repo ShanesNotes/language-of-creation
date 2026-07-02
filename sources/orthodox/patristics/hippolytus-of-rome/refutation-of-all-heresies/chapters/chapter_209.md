@@ -13,6 +13,7 @@ sequence: 209
 ---
 
 # The Divination by a Cauldron; Illusion of Fiery Demons; Specimen of a Magical Invocation.
+[[Hippol.refutation-of-all-heresies.209]]
 
 Chapter XXXV.—The Divination by a Cauldron; Illusion of Fiery Demons; Specimen of a Magical Invocation.
 

@@ -13,6 +13,7 @@ sequence: 3
 ---
 
 # Sense in which, and end for which all things were delivered to the Incarnate Son.
+[[AthanG.on-luke-10-22.3]]
 
 §2. Sense in which, and end for which all things were delivered to the Incarnate Son.
 

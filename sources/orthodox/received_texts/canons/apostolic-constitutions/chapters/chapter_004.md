@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 #### Sec. I.—On Examining Candidates for the Episcopal Office.
+[[Received.apostolic-constitutions.4]]
 
 #### That a Bishop Must Be Well Instructed and Experienced in the Word.
 

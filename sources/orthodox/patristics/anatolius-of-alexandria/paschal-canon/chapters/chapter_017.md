@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # Chapter XVII.
+[[AnatAlx.paschal-canon.17]]
 
 XVII.
 

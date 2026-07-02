@@ -12,6 +12,7 @@ sequence: 30
 ---
 
 # On the Passion, VIII.: on Wednesday in Holy Week.
+[[LeoG.selected-sermons.30]]
 
 Sermon LIX.
 

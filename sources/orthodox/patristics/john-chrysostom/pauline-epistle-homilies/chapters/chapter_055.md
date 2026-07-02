@@ -13,6 +13,7 @@ sequence: 55
 ---
 
 # Colossians 1:21,22
+[[JohnChr.pauline-epistle-homilies.55]]
 
 Homily IV.
 

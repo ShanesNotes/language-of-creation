@@ -13,6 +13,7 @@ sequence: 445
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.445]]
 
 Of the fact that opposite powers are not of the same boldness, and that the occasions of temptation are not under their control.
 

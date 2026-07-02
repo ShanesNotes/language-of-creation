@@ -12,6 +12,7 @@ sequence: 435
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.435]]
 
 The answer how unclean spirits are united with human souls.
 

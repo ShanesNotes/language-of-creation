@@ -12,6 +12,7 @@ sequence: 329
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.329]]
 
 What is the usual limit both of abstinence and of partaking food.
 

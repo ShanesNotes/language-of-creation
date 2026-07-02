@@ -12,6 +12,7 @@ sequence: 75
 ---
 
 # John 14.15–17
+[[JohnChr.homilies-on-john.75]]
 
 Homily LXXV.
 

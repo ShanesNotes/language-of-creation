@@ -12,6 +12,7 @@ sequence: 299
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.299]]
 
 A question on the changing character of the thoughts.
 

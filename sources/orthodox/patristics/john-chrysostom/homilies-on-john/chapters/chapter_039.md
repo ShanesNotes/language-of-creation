@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 # John 5.23,24
+[[JohnChr.homilies-on-john.39]]
 
 Homily XXXIX.
 

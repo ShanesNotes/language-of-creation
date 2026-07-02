@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 # Caldonius to Cyprian.
+[[CypC.epistles.18]]
 
 Epistle XVIII.
 

@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # Appeal to the bishops of the whole Church to unite against Gregory.
+[[AthanG.encyclical-letter.8]]
 
 §7. Appeal to the bishops of the whole Church to unite against Gregory.
 

@@ -13,6 +13,7 @@ sequence: 74
 ---
 
 # 1 Thessalonians 5:12,13
+[[JohnChr.pauline-epistle-homilies.74]]
 
 Homily X.
 

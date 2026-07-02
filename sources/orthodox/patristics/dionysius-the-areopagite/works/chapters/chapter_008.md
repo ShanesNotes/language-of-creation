@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 ### CAPUT VIII.
+[[DionAr.works.8]]
 
 Concerning power, justice, preservation, redemption, in which also concerning inequality.
 

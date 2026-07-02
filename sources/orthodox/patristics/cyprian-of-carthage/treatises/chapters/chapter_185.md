@@ -13,6 +13,6 @@ sequence: 185
 
 # That we must abstain from much speaking.
 
-103. That we must abstain from much speaking.
+[[CypC.treatises.185:1]] 103. That we must abstain from much speaking.
 
 In Solomon: “Out of much speaking thou shalt not escape sin; but sparing thy lips, thou shalt be wise.”

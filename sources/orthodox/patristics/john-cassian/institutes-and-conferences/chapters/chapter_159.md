@@ -12,6 +12,7 @@ sequence: 159
 ---
 
 #### Chapter XXVI.
+[[JohnCas.institutes-and-conferences.159]]
 
 That covetousness brings upon the soul a spiritual leprosy.
 

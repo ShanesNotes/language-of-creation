@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # The Ophites the Progenitors of Subsequent Heresies.
+[[Hippol.refutation-of-all-heresies.5]]
 
 Chapter I.—The Ophites the Progenitors of Subsequent Heresies.
 

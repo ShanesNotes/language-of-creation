@@ -13,6 +13,7 @@ sequence: 527
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.527]]
 
 Of our return to Abbot Isaac and question concerning the error into which the aforesaid old man had fallen.
 

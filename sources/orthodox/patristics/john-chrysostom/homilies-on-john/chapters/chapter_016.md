@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # John 1.19
+[[JohnChr.homilies-on-john.16]]
 
 Homily XVI.
 

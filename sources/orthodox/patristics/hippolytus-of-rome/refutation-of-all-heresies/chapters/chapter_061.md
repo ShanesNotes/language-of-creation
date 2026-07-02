@@ -13,6 +13,7 @@ sequence: 61
 ---
 
 # Monoïmus Explains His Opinions in a Letter to Theophrastus; Where to Find God; His System Derived from Pythagoras.
+[[Hippol.refutation-of-all-heresies.61]]
 
 Chapter VIII.—Monoïmus Explains His Opinions in a Letter to Theophrastus; Where to Find God; His System Derived from Pythagoras.
 

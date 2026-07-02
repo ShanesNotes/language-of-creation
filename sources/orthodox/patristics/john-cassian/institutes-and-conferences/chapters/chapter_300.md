@@ -13,6 +13,7 @@ sequence: 300
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.300]]
 
 The answer what the mind can and what it cannot do with regard to the state of its thoughts.
 

@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 # John 1.35—37
+[[JohnChr.homilies-on-john.18]]
 
 Homily XVIII.
 

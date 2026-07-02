@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # On Infants' Early Deaths.
+[[GrgNy.minor-ascetical-and-moral-treatises.1]]
 
 On Infants’ Early Deaths.
 

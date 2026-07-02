@@ -13,6 +13,7 @@ sequence: 535
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.535]]
 
 A question as to how spiritual thoughts can be retained without losing them.
 

@@ -12,6 +12,7 @@ sequence: 29
 ---
 
 # On the Passion, VII.
+[[LeoG.selected-sermons.29]]
 
 Sermon LVIII.
 

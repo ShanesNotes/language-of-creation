@@ -12,6 +12,8 @@ no_ingestion_performed: true
 sequence: 7
 ---
 
+[[Received.apostolic-constitutions.7]]
+
 Let the bishop esteem such food and raiment sufficient as suits necessity and decency. Let him not make use of the Lord’s goods as another’s, but moderately; “for the labourer is worthy of his reward.” Let him not be luxurious in diet, or fond of idle furniture, but contented with so much alone as is necessary for his sustenance.
 
 #### Of First-Fruits and Tithes, and After What Manner the Bishop is Himself to Partake of Them, or to Distribute Them to Others.

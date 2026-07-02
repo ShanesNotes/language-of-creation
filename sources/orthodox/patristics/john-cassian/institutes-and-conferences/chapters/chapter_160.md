@@ -13,6 +13,7 @@ sequence: 160
 ---
 
 #### Chapter XXVII.
+[[JohnCas.institutes-and-conferences.160]]
 
 Scripture proofs by which one who is aiming at perfection is taught not to take back again what he has given up and renounced.
 

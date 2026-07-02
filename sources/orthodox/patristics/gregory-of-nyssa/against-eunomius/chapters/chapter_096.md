@@ -14,6 +14,7 @@ sequence: 96
 ---
 
 # After much discourse concerning the actually existent, and ungenerate and good, and upon the consubstantiality of the heavenly powers, showing the uncharted character of their essence, yet the difference of their ranks, he ends the book.
+[[GrgNy.against-eunomius.96]]
 
 §5. After much discourse concerning the actually existent, and ungenerate and good, and upon the consubstantiality of the heavenly powers, showing the uncharted character of their essence, yet the difference of their ranks, he ends the book.
 

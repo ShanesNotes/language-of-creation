@@ -12,6 +12,7 @@ sequence: 462
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.462]]
 
 Statements on the different kinds of spiritual wickednesses.
 

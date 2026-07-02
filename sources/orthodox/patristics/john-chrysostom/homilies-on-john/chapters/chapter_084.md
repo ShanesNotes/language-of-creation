@@ -12,6 +12,7 @@ sequence: 84
 ---
 
 # John 18.37
+[[JohnChr.homilies-on-john.84]]
 
 Homily LXXXIV.
 

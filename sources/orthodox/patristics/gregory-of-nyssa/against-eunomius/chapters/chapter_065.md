@@ -13,6 +13,7 @@ sequence: 65
 ---
 
 # He then shows, from the instance of Adam and Abel, and other examples, the absence of alienation of essence in the case of the “generate” and “ungenerate.”
+[[GrgNy.against-eunomius.65]]
 
 §3. He then shows, from the instance of Adam and Abel, and other examples, the absence of alienation of essence in the case of the “generate” and “ungenerate.”
 

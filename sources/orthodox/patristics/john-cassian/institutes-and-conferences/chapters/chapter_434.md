@@ -12,6 +12,7 @@ sequence: 434
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.434]]
 
 A question on the union of the soul with devils.
 

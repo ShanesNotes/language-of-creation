@@ -12,6 +12,7 @@ sequence: 195
 ---
 
 # Canon C.
+[[Received.canons-seven-ecumenical-councils.195]]
 
 Canon C.
 

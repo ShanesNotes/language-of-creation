@@ -14,6 +14,7 @@ sequence: 51
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.51]]
 
 The reason why those who give up the world, when they are received in the monasteries, must lay aside their own clothes and be clothed in others by the Abbot.
 

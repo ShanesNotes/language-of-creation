@@ -13,6 +13,7 @@ sequence: 94
 ---
 
 # The purpose for which God in His foreknowledge created persons who would sin and not repent.
+[[JohnDm.exposition-of-the-orthodox-faith.94]]
 
 Chapter XXI.—The purposefor which God in His foreknowledge created persons who would sin and not repent.
 

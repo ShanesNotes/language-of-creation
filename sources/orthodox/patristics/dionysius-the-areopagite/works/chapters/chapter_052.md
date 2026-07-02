@@ -12,6 +12,7 @@ sequence: 52
 ---
 
 ### CAPUT VII.
+[[DionAr.works.52]]
 
 I. Concerning things performed over those fallen asleep.
 

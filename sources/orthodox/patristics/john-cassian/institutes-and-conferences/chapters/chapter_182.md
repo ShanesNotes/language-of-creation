@@ -13,6 +13,7 @@ sequence: 182
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.182]]
 
 That the peace of our heart does not depend on another’s will, but lies in our own control.
 

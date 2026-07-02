@@ -13,6 +13,7 @@ sequence: 35
 ---
 
 # His dictum that 'the manner of the likeness must follow the manner of the generation' is unintelligible.
+[[GrgNy.against-eunomius.35]]
 
 §32. His dictum that ‘the manner of the likeness must follow the manner of the generation’ is unintelligible.
 

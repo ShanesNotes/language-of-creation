@@ -13,6 +13,7 @@ sequence: 130
 ---
 
 # Marcion; His Dualism; Derives His System from Empedocles; Sketch of the Doctrine of Empedocles.
+[[Hippol.refutation-of-all-heresies.130]]
 
 Chapter XVII.—Marcion; His Dualism; Derives His System from Empedocles; Sketch of the Doctrine of Empedocles.
 

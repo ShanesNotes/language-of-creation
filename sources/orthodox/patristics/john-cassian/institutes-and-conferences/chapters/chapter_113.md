@@ -12,6 +12,7 @@ sequence: 113
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.113]]
 
 What should be the character of the monk’s food.
 

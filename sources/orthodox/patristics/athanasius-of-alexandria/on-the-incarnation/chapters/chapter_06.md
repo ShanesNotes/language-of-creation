@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 33
 
- (33) We have dealt thus far with the Incarnation of our Savior, and
+[[AthanG.on-the-incarnation.6:1]]  (33) We have dealt thus far with the Incarnation of our Savior, and
  have found clear proof of the resurrection of His Body and His victory
  over death. Let us now go further and investigate the unbelief and the
  ridicule with which Jews and Gentiles respectively regard these same
@@ -57,7 +57,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 34
 
- (34) Moreover, the Scriptures are not silent even about His death. On
+[[AthanG.on-the-incarnation.6:2]]  (34) Moreover, the Scriptures are not silent even about His death. On
  the contrary, they refer to it with the utmost clearness. They have not
  feared to speak also of the cause of it. He endures it, they say, not
  for His own sake, but for the sake of bringing immortality and
@@ -90,7 +90,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 35
 
- (35) You have heard the prophecy of His death, and now, perhaps, you
+[[AthanG.on-the-incarnation.6:3]]  (35) You have heard the prophecy of His death, and now, perhaps, you
  want to know what indications there are about the cross. Even this is
  not passed over in silence: on the contrary, the sacred writers
  proclaim it with the utmost plainness. Moses foretells it first, and

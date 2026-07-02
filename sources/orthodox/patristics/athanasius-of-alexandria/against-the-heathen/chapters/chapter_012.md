@@ -13,6 +13,7 @@ sequence: 12
 ---
 
 # Similar human origin of the Greek gods, by decree of Theseus. The process by which mortals became deified.
+[[AthanG.against-the-heathen.12]]
 
 §10. Similar human origin of the Greek gods, by decree of Theseus. The process by which mortals became deified.
 

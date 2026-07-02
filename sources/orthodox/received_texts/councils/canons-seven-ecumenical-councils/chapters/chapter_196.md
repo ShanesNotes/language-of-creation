@@ -12,6 +12,7 @@ sequence: 196
 ---
 
 # Canon CI.
+[[Received.canons-seven-ecumenical-councils.196]]
 
 Canon CI.
 

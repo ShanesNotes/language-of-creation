@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # To Philemon, a Presbyter.
+[[DionAlx.extant-fragments.25]]
 
 Epistle VII.—To Philemon, a Presbyter.
 

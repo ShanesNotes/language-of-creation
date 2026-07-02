@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. I have already heard of the persecution in Alexandria and the rest
+[[BasilG.letters-selected.139:1]] 1. I have already heard of the persecution in Alexandria and the rest
 of Egypt, and, as might be expected, I am deeply affected. I have
 observed the ingenuity of the devil's mode of warfare. When he saw
 that the Church increased under the persecution of enemies and
@@ -69,7 +69,7 @@ shall be revealed in us." [2462]
 
 ### Section 2
 
-2. Had it but been possible for me to travel to you I should have
+[[BasilG.letters-selected.139:2]] 2. Had it but been possible for me to travel to you I should have
 liked nothing better than to meet you, that I might see and embrace
 Christ's athletes, and share your prayers and spiritual graces. But
 now my body is wasted by long sickness, so that I can scarcely even

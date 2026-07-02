@@ -13,6 +13,7 @@ sequence: 200
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.200]]
 
 That except that wholesome sorrow, which springs up in three ways, all sorrow and dejection should be resisted as hurtful.
 

@@ -13,6 +13,7 @@ sequence: 50
 ---
 
 # Philippians 4:10-14
+[[JohnChr.pauline-epistle-homilies.50]]
 
 Homily XV.
 

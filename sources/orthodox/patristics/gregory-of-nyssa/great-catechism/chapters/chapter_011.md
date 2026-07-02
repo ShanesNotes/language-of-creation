@@ -12,6 +12,7 @@ sequence: 11
 ---
 
 # Chapter VIII
+[[GrgNy.great-catechism.11]]
 
 Chapter VIII.
 

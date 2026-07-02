@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # Empedocles; His Twofold Cause; Tenet of Transmigration.
+[[Hippol.refutation-of-all-heresies.24]]
 
 Chapter III.—Empedocles; His Twofold Cause; Tenet of Transmigration.
 

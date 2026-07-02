@@ -13,6 +13,7 @@ sequence: 99
 ---
 
 # 1 Timothy 6:13-16
+[[JohnChr.pauline-epistle-homilies.99]]
 
 Homily XVIII.
 

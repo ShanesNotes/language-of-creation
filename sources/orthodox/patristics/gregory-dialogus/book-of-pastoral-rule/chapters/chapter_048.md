@@ -13,6 +13,7 @@ sequence: 48
 ---
 
 # How the rude in sacred learning, and those who are learned but not humble, are to be admonished.
+[[GrgDial.book-of-pastoral-rule.48]]
 
 Chapter XXIV.
 

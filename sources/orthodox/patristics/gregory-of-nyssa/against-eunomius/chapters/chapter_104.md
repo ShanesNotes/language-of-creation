@@ -17,6 +17,7 @@ sequence: 104
 ---
 
 # The ninth book declares that Eunomius' account of the Nature of God is, up to a certain point, well stated. Then in succession he mixes up with his own argument, on account of its affinity, the expression from Philo's writings, “God is before all other things, which are generated,” adding also the expression, “He has dominion over His own power.” Detesting the excessive absurdity, Gregory strikingly confutes it.
+[[GrgNy.against-eunomius.104]]
 
 Book IX.
 

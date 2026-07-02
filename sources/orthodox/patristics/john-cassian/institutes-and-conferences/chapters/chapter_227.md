@@ -13,6 +13,7 @@ sequence: 227
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.227]]
 
 The words of Abbot Moses which he said to me about the cure of accidie.
 

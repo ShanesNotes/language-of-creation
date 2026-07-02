@@ -12,6 +12,7 @@ sequence: 131
 ---
 
 # The Tenets of the Esseni Continued.
+[[Hippol.refutation-of-all-heresies.131]]
 
 Chapter XVII.—The Tenets of the Esseni Continued.
 

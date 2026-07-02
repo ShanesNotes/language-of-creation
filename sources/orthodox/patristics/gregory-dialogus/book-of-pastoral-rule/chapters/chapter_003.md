@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Prologue.
+[[GrgDial.book-of-pastoral-rule.3]]
 
 Part III.
 

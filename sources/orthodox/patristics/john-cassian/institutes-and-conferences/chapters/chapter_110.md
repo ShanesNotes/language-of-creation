@@ -13,6 +13,7 @@ sequence: 110
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.110]]
 
 How a monk should not overstep the proper hours for taking food, if he wants to proceed to the struggle of interior conflicts.
 

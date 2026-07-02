@@ -12,6 +12,7 @@ sequence: 341
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.341]]
 
 How we can attain perfection in each of these sorts of renunciations.
 

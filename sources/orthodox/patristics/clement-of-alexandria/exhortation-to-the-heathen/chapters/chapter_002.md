@@ -13,6 +13,7 @@ sequence: 2
 ---
 
 # Chapter II.—The Absurdity and Impiety of the Heathen Mysteries and Fables About the Birth and Death of Their Gods.
+[[ClemA.exhortation-to-the-heathen.2]]
 
 Explore not then too curiously the shrines of impiety, or the mouths of caverns full of monstrosity, or the Thesprotian caldron, or the Cirrhæan tripod, or the Dodonian copper. The Gerandryon, once regarded sacred in the midst of desert sands, and the oracle there gone to decay with the oak itself, consigned to the region of antiquated fables. The fountain of Castalia is silent, and the other fountain of Colophon; and, in like manner, all the rest of the springs of divination are dead, and stripped of their vainglory, although at a late date, are shown with their fabulous legends to have run dry. Recount to us also the useless oracles of that other kind of divination, or rather madness, the Clarian, the Pythian, the Didymæan, that of Amphiaraus, of Apollo, of Amphilochus; and if you will, couple with them the expounders of prodigies, the augurs, and the interpreters of dreams. And bring and place beside the Pythian those that divine by flour, and those that divine by barley, and the ventriloquists still held in honour by many. Let the secret shrines of the Egyptians and the necromancies of the Etruscans be consigned to darkness. Insane devices truly are they all of unbelieving men. Goats, too, have been confederates in this art of soothsaying, trained to divination; and crows taught by men to give oracular responses to men.
 

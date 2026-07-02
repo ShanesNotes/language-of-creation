@@ -13,6 +13,7 @@ sequence: 610
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.610]]
 
 A question whether anything that is really useful should be performed even against a brother’s wish.
 

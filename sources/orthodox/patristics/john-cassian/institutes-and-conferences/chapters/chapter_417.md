@@ -13,6 +13,7 @@ sequence: 417
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.417]]
 
 Of the excellence of the perfect man who is figuratively spoken of as ambidextrous.
 

@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 ### Chapter XVII.—Beware of false doctrines.
+[[IgnAnt.epistles.18]]
 
 For this end did the Lord suffer the ointment to be poured upon His head, that He might breathe immortality into His Church. Be not ye anointed with the bad odour of the doctrine of the prince of this world; let him not lead you away captive from the life which is set before you. And why are we not all prudent, since we have received the knowledge of God, which is Jesus Christ? Why do we foolishly perish, not recognising the gift which the Lord has of a truth sent to us?
 

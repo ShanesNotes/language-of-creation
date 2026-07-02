@@ -12,6 +12,7 @@ sequence: 216
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.216]]
 
 How manual labour prevents many faults.
 

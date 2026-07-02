@@ -12,6 +12,7 @@ sequence: 208
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.208]]
 
 How injurious are the effects of accidie.
 

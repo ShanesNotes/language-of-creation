@@ -12,6 +12,7 @@ sequence: 54
 ---
 
 # John 8.31,32
+[[JohnChr.homilies-on-john.54]]
 
 Homily LIV.
 

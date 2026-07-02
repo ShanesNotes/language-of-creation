@@ -12,6 +12,7 @@ sequence: 76
 ---
 
 # To the Governor.
+[[BasilG.letters-supplement.76]]
 
 Letter LXXXVI.
 

@@ -12,6 +12,7 @@ sequence: 190
 ---
 
 # Canon XCV.
+[[Received.canons-seven-ecumenical-councils.190]]
 
 Canon XCV.
 

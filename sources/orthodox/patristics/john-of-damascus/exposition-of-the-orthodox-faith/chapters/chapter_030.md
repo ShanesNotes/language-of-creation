@@ -12,6 +12,7 @@ sequence: 30
 ---
 
 # Concerning Anger.
+[[JohnDm.exposition-of-the-orthodox-faith.30]]
 
 Chapter XVI.—Concerning Anger.
 

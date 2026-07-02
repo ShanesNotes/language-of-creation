@@ -12,6 +12,7 @@ sequence: 110
 ---
 
 # Homily XXIX
+[[JohnChr.homilies-on-romans-and-corinthians.110]]
 
 Homily XXIX.
 

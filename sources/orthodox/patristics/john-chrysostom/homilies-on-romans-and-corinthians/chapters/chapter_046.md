@@ -12,6 +12,7 @@ sequence: 46
 ---
 
 # Homily X
+[[JohnChr.homilies-on-romans-and-corinthians.46]]
 
 Homily X.
 

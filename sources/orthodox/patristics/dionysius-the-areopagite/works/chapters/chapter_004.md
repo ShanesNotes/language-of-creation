@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 ### CAPUT IV.
+[[DionAr.works.4]]
 
 Concerning Good, Light, Beauty, Love, Ecstasy, Jealousy, and that the Evil is neither existent, nor from existent, nor in things being.
 

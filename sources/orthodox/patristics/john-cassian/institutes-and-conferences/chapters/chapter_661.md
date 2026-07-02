@@ -12,6 +12,7 @@ sequence: 661
 ---
 
 #### Chapter XXVI.
+[[JohnCas.institutes-and-conferences.661]]
 
 How saintly men cannot be hard and obstinate.
 

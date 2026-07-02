@@ -12,6 +12,7 @@ sequence: 157
 ---
 
 # Canon LXII.
+[[Received.canons-seven-ecumenical-councils.157]]
 
 Canon LXII.
 

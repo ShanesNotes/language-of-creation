@@ -12,6 +12,7 @@ sequence: 199
 ---
 
 # To the magistrates of Nicopolis.
+[[BasilG.letters-supplement.199]]
 
 Letter CCXXX.
 

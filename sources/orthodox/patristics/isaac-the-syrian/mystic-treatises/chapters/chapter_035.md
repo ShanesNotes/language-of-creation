@@ -12,6 +12,7 @@ sequence: 35
 ---
 
 # Treatise XXXVI
+[[IsaacS.mystic-treatises.35]]
 
 ON THE VARIOUS WAYS IN WHICH SATAN WARS
 

@@ -13,6 +13,7 @@ sequence: 17
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.17]]
 
 Of the observance of one uniform rule throughout the whole of Egypt, and of the election of those who are set over the brethren.
 

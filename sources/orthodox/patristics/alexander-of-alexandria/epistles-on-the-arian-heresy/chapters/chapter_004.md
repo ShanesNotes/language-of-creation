@@ -17,6 +17,6 @@ IV.—Epistle to Æglon, Bishop of Cynopolis, Against the Arians.
 
 From a letter of St. Alexander, bishop of Alexandria, to Æglon, bishop of Cynopolis, against the Arians.
 
-1. Natural will is the free faculty of every intelligent nature as having nothing involuntary which is in respect of its essence.
+[[AlexAlx.epistles-on-the-arian-heresy.4:1]] 1. Natural will is the free faculty of every intelligent nature as having nothing involuntary which is in respect of its essence.
 
-2. Natural operation is the innate motion of all substance. Natural operation is the substantial and notifying reason of every nature. Natural operation is the notifying virtue of every substance.
+[[AlexAlx.epistles-on-the-arian-heresy.4:2]] 2. Natural operation is the innate motion of all substance. Natural operation is the substantial and notifying reason of every nature. Natural operation is the notifying virtue of every substance.

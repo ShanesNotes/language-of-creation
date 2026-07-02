@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Summary.
+[[GrgNy.great-catechism.2]]
 
 The Great Catechism.
 

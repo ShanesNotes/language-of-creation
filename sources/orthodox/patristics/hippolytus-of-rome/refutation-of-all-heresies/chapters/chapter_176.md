@@ -12,6 +12,7 @@ sequence: 176
 ---
 
 # Type of Those Born Under Aquarius.
+[[Hippol.refutation-of-all-heresies.176]]
 
 Chapter XXV.—Type of Those Born Under Aquarius.
 

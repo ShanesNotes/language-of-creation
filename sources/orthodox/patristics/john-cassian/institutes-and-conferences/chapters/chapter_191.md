@@ -13,6 +13,7 @@ sequence: 191
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.191]]
 
 To what the soul may be compared which is a prey to the attacks of dejection.
 

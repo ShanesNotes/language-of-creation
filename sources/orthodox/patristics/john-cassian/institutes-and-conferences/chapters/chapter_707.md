@@ -13,6 +13,7 @@ sequence: 707
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.707]]
 
 A question whether our sins ought to be remembered out of contrition of heart.
 

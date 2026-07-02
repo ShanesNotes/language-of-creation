@@ -12,6 +12,7 @@ sequence: 168
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.168]]
 
 Of those things which are spoken of God anthropomorphically.
 

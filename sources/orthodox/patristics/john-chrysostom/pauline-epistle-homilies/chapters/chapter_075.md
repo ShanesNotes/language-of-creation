@@ -13,6 +13,7 @@ sequence: 75
 ---
 
 # 1 Thessalonians 5:19-22
+[[JohnChr.pauline-epistle-homilies.75]]
 
 Homily XI.
 

@@ -13,6 +13,6 @@ sequence: 101
 
 # That it is impossible to attain to the Father but by His Son Jesus Christ.
 
-24. That it is impossible to attain to the Father but by His Son Jesus Christ.
+[[CypC.treatises.101:1]] 24. That it is impossible to attain to the Father but by His Son Jesus Christ.
 
 In the Gospel according to John: “I am the way, the truth, and the life: no man cometh unto the Father, but by me.” Also in the same place: “I am the door: by me if any man enter in, he shall be saved.”

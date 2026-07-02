@@ -13,6 +13,7 @@ sequence: 88
 ---
 
 # 1 Timothy 2:2-4
+[[JohnChr.pauline-epistle-homilies.88]]
 
 Homily VII.
 

@@ -13,6 +13,7 @@ sequence: 103
 ---
 
 # 2 Timothy 1:13-18
+[[JohnChr.pauline-epistle-homilies.103]]
 
 Homily III.
 

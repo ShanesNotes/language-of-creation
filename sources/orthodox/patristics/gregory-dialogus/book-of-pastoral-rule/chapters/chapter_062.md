@@ -13,6 +13,7 @@ sequence: 62
 ---
 
 # That sometimes lighter vices are to be left alone, that more grievous ones may be removed.
+[[GrgDial.book-of-pastoral-rule.62]]
 
 Chapter XXXVIII.
 

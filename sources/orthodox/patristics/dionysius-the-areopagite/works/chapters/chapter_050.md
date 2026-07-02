@@ -12,6 +12,7 @@ sequence: 50
 ---
 
 ### CAPUT V.
+[[DionAr.works.50]]
 
 I. Concerning sacerdotal Consecrations.
 

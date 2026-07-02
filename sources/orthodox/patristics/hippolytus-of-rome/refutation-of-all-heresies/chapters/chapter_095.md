@@ -12,6 +12,7 @@ sequence: 95
 ---
 
 # The Heresy of the Elchasaites a Derivative One.
+[[Hippol.refutation-of-all-heresies.95]]
 
 Chapter XII.—The Heresy of the Elchasaites a Derivative One.
 

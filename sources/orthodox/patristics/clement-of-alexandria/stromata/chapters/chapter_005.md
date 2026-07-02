@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # Chap. I.—On Faith.
+[[ClemA.stromata.5]]
 
 Of the Gnostic so much has been cursorily, as it were, written. We proceed now to the sequel, and must again contemplate faith; for there are some that draw the distinction, that faith has reference to the Son, and knowledge to the Spirit. But it has escaped their notice that, in order to believe truly in the Son, we must believe that He is the Son, and that He came, and how, and for what, and respecting His passion; and we must know who is the Son of God. Now neither is knowledge without faith, nor faith without knowledge. Nor is the Father without the Son; for the Son is with the Father. And the Son is the true teacher respecting the Father; and that we may believe in the Son, we must know the Father, with whom also is the Son. Again, in order that we may know the Father, we must believe in the Son, that it is the Son of God who teaches; for from faith to knowledge by the Son is the Father. And the knowledge of the Son and Father, which is according to the gnostic rule—that which in reality is gnostic—is the attainment and comprehension of the truth by the truth.
 

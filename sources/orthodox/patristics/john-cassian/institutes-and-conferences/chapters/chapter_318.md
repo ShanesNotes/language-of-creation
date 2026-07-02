@@ -13,6 +13,7 @@ sequence: 318
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.318]]
 
 The words of Abbot Serapion on the decline of thoughts that are exposed to others, and also on the danger of self-confidence.
 

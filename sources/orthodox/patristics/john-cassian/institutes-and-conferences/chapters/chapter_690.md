@@ -12,6 +12,7 @@ sequence: 690
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.690]]
 
 Of the conveniences of the Cœnobium.
 

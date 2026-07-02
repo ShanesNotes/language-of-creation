@@ -12,6 +12,7 @@ sequence: 218
 ---
 
 # Canon XX.
+[[Received.canons-seven-ecumenical-councils.218]]
 
 Canon XX.
 

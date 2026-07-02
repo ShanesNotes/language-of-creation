@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. In the few words which have occupied us this morning we have found
+[[BasilG.hexaemeron.2:1]] 1. In the few words which have occupied us this morning we have found
 such a depth of thought that we despair of penetrating further. If
 such is the fore court of the sanctuary, if the portico of the temple
 is so grand and magnificent, if the splendour of its beauty thus
@@ -69,7 +69,7 @@ Scripture calls it "invisible."
 
 ### Section 2
 
-2. But the corrupters of the truth, who, incapable of submitting their
+[[BasilG.hexaemeron.2:2]] 2. But the corrupters of the truth, who, incapable of submitting their
 reason to Holy Scripture, distort at will the meaning of the Holy
 Scriptures, pretend that these words mean matter. For it is matter,
 they say, which from its nature is without form and invisible,--being
@@ -132,7 +132,7 @@ unutterable by man's voice.
 
 ### Section 3
 
-3. God created the heavens and the earth, but not only half;--He
+[[BasilG.hexaemeron.2:3]] 3. God created the heavens and the earth, but not only half;--He
 created all the heavens and all the earth, creating the essence with
 the form. For He is not an inventor of figures, but the Creator even
 of the essence of beings. Further let them tell us how the efficient
@@ -173,7 +173,7 @@ order to bring forth.
 
 ### Section 4
 
-4. "Darkness was upon the face of the deep." [1419] A new source for
+[[BasilG.hexaemeron.2:4]] 4. "Darkness was upon the face of the deep." [1419] A new source for
 fables and most impious imaginations if one distorts the sense of these
 words at the will of one's fancies. By "darkness" these wicked men do
 not understand what is meant in reality--air not illumined, the shadow
@@ -236,7 +236,7 @@ account of their falling away from good. [1426]
 
 ### Section 5
 
-5. Do not then go beyond yourself to seek for evil, and imagine that
+[[BasilG.hexaemeron.2:5]] 5. Do not then go beyond yourself to seek for evil, and imagine that
 there is an original nature of wickedness. Each of us, let us
 acknowledge it, is the first author of his own vice. Among the
 ordinary events of life, some come naturally, like old age and
@@ -301,7 +301,7 @@ darkness was upon the face of the deep.
 
 ### Section 6
 
-6. And the Spirit of God was borne upon the face of the waters. [1434]
+[[BasilG.hexaemeron.2:6]] 6. And the Spirit of God was borne upon the face of the waters. [1434]
 Does this spirit mean the diffusion of air? The sacred writer wishes
 to enumerate to you the elements of the world, to tell you that God
 created the heavens, the earth, water, and air and that the last was
@@ -329,7 +329,7 @@ Spirit took an active part in the creation of the world.
 
 ### Section 7
 
-7. And God said, Let there be light. [1438] The first word of God
+[[BasilG.hexaemeron.2:7]] 7. And God said, Let there be light. [1438] The first word of God
 created the nature of light; it made darkness vanish, dispelled gloom,
 illuminated the world, and gave to all beings at the same time a sweet
 and gracious aspect. The heavens, until then enveloped in darkness,
@@ -386,7 +386,7 @@ distance.
 
 ### Section 8
 
-8. "And God called the light Day and the darkness he called Night."
+[[BasilG.hexaemeron.2:8]] 8. "And God called the light Day and the darkness he called Night."
 air, when shining on our hemisphere, is day; and the shadow produced by
 its disappearance is night. But at that time it was not after the
 movement of the sun, but following this primitive light spread abroad
@@ -562,7 +562,7 @@ onomazomena, auta d' ekeina ouk an pote phamen ethegesai genesin
 allelon dexasthai.
 
 ou du moins dans l'ouvrage qui lui est attribué. (De Div. Nom. iv.
-18. Laur. Lyd. de mensib. ed. Roeth. 186, 28.)." Fialon. In the
+[[BasilG.hexaemeron.2:9]] 18. Laur. Lyd. de mensib. ed. Roeth. 186, 28.)." Fialon. In the
 Treatise referred to, peri Theion 'Onomaton, "evil" is said to be
 "nothing real and positive, but a defect, a negation only. Steresis
 ara esti to kakon, kai elleipsis, kai astheneia, kai asummetria."

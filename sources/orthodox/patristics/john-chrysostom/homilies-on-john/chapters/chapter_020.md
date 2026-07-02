@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # John 1.43,44
+[[JohnChr.homilies-on-john.20]]
 
 Homily XX.
 

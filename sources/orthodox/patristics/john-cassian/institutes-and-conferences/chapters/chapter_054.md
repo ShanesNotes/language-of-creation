@@ -13,6 +13,7 @@ sequence: 54
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.54]]
 
 Of the practices in which the juniors are first exercised that they may become proficient in overcoming all their desires.
 

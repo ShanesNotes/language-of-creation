@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # Chapter IV.—Faith the Foundation of All Knowledge.
+[[ClemA.stromata.25]]
 
 But we, who have heard by the Scriptures that self-determining choice and refusal have been given by the Lord to men, rest in the infallible criterion of faith, manifesting a willing spirit, since we have chosen life and believe God through His voice. And he who has believed the Word knows the matter to be true; for the Word is truth. But he who has disbelieved Him that speaks, has disbelieved God.
 

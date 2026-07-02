@@ -13,6 +13,7 @@ sequence: 266
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.266]]
 
 How we are protected by the grace of God not only in our natural condition, but also by His daily Providence.
 

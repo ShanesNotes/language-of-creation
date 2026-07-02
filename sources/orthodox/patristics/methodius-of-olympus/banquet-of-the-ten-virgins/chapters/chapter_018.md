@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 # The Parable of the Ten Virgins.
+[[Meth.banquet-of-the-ten-virgins.18]]
 
 Chapter II.—The Parable of the Ten Virgins.
 

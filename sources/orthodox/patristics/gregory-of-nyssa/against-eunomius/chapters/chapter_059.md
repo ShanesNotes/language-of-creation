@@ -14,6 +14,7 @@ sequence: 59
 ---
 
 # He expounds the passage of the Gospel, “The Father judgeth no man,” and further speaks of the assumption of man with body and soul wrought by the Lord, of the transgression of Adam, and of death and the resurrection of the dead.
+[[GrgNy.against-eunomius.59]]
 
 §13. He expounds the passage of the Gospel, “The Father judgeth no man,” and further speaks of the assumption of man with body and soul wrought by the Lord, of the transgression of Adam, and of death and the resurrection of the dead.
 

@@ -12,6 +12,7 @@ sequence: 163
 ---
 
 #### Chapter XXX.
+[[JohnCas.institutes-and-conferences.163]]
 
 The remedies against the disease of covetousness.
 

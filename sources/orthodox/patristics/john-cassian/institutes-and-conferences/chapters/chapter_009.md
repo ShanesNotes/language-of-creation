@@ -12,6 +12,7 @@ sequence: 9
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.9]]
 
 Of the Sheepskin and the Goatskin.
 

@@ -12,6 +12,7 @@ sequence: 109
 ---
 
 # Homily XXVIII
+[[JohnChr.homilies-on-romans-and-corinthians.109]]
 
 Homily XXVIII.
 

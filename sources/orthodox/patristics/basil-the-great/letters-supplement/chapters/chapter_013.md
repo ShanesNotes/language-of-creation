@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 # Against Eunomius the heretic.
+[[BasilG.letters-supplement.13]]
 
 Letter XVI.
 

@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # To Cledonius the Priest Against Apollinarius.
+[[GrgNa.select-letters.3]]
 
 To Cledonius the Priest Against Apollinarius. (Ep. CI.)
 

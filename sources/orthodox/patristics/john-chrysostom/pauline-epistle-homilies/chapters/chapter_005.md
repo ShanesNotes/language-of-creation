@@ -13,6 +13,7 @@ sequence: 5
 ---
 
 # Galatians 4:1-3
+[[JohnChr.pauline-epistle-homilies.5]]
 
 Chapter IV.
 

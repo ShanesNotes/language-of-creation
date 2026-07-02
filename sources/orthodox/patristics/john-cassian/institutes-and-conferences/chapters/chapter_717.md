@@ -12,6 +12,7 @@ sequence: 717
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.717]]
 
 Of the offering of tithes and firstfruits.
 

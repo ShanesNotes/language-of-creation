@@ -13,6 +13,7 @@ sequence: 18
 ---
 
 # Impossibility of Fixing the Horoscope; Failure of an Attempt to Do This at the Period of Birth.
+[[Hippol.refutation-of-all-heresies.18]]
 
 Chapter IV.—Impossibility of Fixing the Horoscope; Failure of an Attempt to Do This at the Period of Birth.
 

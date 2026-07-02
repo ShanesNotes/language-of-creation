@@ -12,6 +12,7 @@ sequence: 183
 ---
 
 # Canon LXXXVIII.
+[[Received.canons-seven-ecumenical-councils.183]]
 
 Canon LXXXVIII.
 

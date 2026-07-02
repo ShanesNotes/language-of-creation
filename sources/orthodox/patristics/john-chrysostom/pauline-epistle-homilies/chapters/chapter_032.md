@@ -13,6 +13,7 @@ sequence: 32
 ---
 
 # Ephesians 6:14
+[[JohnChr.pauline-epistle-homilies.32]]
 
 Homily XXIII.
 

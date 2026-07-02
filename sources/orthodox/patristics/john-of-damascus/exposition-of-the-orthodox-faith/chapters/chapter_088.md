@@ -12,6 +12,7 @@ sequence: 88
 ---
 
 # Concerning the honour due to the Saints and their remains.
+[[JohnDm.exposition-of-the-orthodox-faith.88]]
 
 Chapter XV.—Concerning the honour due to the Saints and their remains.
 

@@ -12,6 +12,7 @@ sequence: 790
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.790]]
 
 That the rational part of our soul is corrupt.
 

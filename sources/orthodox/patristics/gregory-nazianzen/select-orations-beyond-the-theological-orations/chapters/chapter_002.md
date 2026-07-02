@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # On Easter and His Reluctance.
+[[GrgNa.select-orations-beyond-the-theological-orations.2]]
 
 Gregory Nazianzen.
 

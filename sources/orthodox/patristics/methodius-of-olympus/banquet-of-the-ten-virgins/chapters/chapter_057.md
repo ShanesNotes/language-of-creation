@@ -12,6 +12,7 @@ sequence: 57
 ---
 
 # Virginity to Be Cultivated and Commended in Every Place and Time.
+[[Meth.banquet-of-the-ten-virgins.57]]
 
 Chapter VI.—Virginity to Be Cultivated and Commended in Every Place and Time.
 

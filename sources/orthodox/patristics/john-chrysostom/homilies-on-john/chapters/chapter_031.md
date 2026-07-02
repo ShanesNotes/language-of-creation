@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # John 3.35,36
+[[JohnChr.homilies-on-john.31]]
 
 Homily XXXI.
 

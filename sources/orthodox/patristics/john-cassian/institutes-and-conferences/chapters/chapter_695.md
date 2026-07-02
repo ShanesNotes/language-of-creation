@@ -13,6 +13,7 @@ sequence: 695
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.695]]
 
 A question how to cure those who have hastily left the congregation of the Cœnobium.
 

@@ -13,6 +13,7 @@ sequence: 43
 ---
 
 # The Law Useless for Salvation; The Last Law of Chastity Under the Figure of the Bramble.
+[[Meth.banquet-of-the-ten-virgins.43]]
 
 Chapter IV.—The Law Useless for Salvation; The Last Law of Chastity Under the Figure of the Bramble.
 

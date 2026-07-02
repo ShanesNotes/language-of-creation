@@ -13,6 +13,7 @@ sequence: 369
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.369]]
 
 What is our free will, which stands in between the lust of the flesh and the spirit.
 

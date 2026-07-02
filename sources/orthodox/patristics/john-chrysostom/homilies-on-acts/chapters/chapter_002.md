@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Homily I on Acts i. 1, 2.
+[[JohnChr.homilies-on-acts.2]]
 
 Homily I.
 

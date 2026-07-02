@@ -13,6 +13,7 @@ sequence: 89
 ---
 
 # 1 Timothy 2:8-10
+[[JohnChr.pauline-epistle-homilies.89]]
 
 Homily VIII.
 

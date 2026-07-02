@@ -12,6 +12,7 @@ sequence: 573
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.573]]
 
 Of the inscrutable providence of God.
 

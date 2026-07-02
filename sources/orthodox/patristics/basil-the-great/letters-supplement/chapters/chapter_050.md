@@ -12,6 +12,7 @@ sequence: 50
 ---
 
 # To Gregory his uncle.
+[[BasilG.letters-supplement.50]]
 
 Letter LX.
 

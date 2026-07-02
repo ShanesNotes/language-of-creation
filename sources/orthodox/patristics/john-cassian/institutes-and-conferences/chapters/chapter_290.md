@@ -12,6 +12,7 @@ sequence: 290
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.290]]
 
 How peace of mind should be sought.
 

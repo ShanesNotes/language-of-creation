@@ -12,6 +12,7 @@ sequence: 46
 ---
 
 # A Passage of Jeremiah Examined.
+[[Meth.banquet-of-the-ten-virgins.46]]
 
 Chapter V.—A Passage of Jeremiah Examined.
 

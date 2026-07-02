@@ -13,6 +13,7 @@ sequence: 5
 ---
 
 # The text John xvi. 15, shews clearly the essential relation of the Son to the Father.
+[[AthanG.on-luke-10-22.5]]
 
 §4. The text John xvi. 15, shews clearly the essential relation of the Son to the Father.
 

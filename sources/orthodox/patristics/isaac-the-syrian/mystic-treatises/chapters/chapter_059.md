@@ -12,6 +12,7 @@ sequence: 59
 ---
 
 # Treatise LXI
+[[IsaacS.mystic-treatises.59]]
 
 FOR WHICH CAUSES GOD ADMITS TEMPTATIONS TO HIS FRIENDS
 

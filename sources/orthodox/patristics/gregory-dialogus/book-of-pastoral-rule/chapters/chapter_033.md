@@ -12,6 +12,7 @@ sequence: 33
 ---
 
 # How the kindly-disposed and the envious are to be admonished.
+[[GrgDial.book-of-pastoral-rule.33]]
 
 Chapter X.
 

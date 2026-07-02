@@ -12,6 +12,7 @@ sequence: 47
 ---
 
 # How sowers of strifes and peacemakers are to be admonished.
+[[GrgDial.book-of-pastoral-rule.47]]
 
 Chapter XXIII.
 

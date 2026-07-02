@@ -13,6 +13,7 @@ sequence: 43
 ---
 
 # Chapter VI.—Prayers and Praise from a Pure Mind, Ceaselessly Offered, Far Better Than Sacrifices.
+[[ClemA.stromata.43]]
 
 As, then, God is not circumscribed by place, neither is ever represented by the form of a living creature; so neither has He similar passions, nor has He wants like the creatures, so as to desire sacrifice, from hunger, by way of food. Those creatures which are affected by passion are all mortal. And it is useless to bring food to one who is not nourished.
 

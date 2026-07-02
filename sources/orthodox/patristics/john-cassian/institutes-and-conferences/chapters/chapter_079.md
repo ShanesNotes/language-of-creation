@@ -15,6 +15,7 @@ sequence: 79
 ---
 
 #### Chapter XXXIII.
+[[JohnCas.institutes-and-conferences.79]]
 
 How it is that, just as a great reward is due to the monk who labours according to the regulations of the fathers, so likewise punishment must he inflicted on an idle one; and therefore no one should be admitted into a monastery too easily.
 

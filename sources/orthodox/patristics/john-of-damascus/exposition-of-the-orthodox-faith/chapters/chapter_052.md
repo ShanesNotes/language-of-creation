@@ -13,6 +13,7 @@ sequence: 52
 ---
 
 # In reply to those who ask whether the natures of the Lord are brought under a continuous or a discontinuous quantity.
+[[JohnDm.exposition-of-the-orthodox-faith.52]]
 
 Chapter VIII.—In reply to those who ask whether the natures of the Lord are brought under a continuous or a discontinuous quantity.
 

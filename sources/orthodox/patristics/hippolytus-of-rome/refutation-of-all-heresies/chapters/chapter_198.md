@@ -13,6 +13,7 @@ sequence: 198
 ---
 
 # The Other Valentinian Emanations in Conformity with the Pythagorean System of Numbers.
+[[Hippol.refutation-of-all-heresies.198]]
 
 Chapter XXIX.—The Other Valentinian Emanations in Conformity with the Pythagorean System of Numbers.
 

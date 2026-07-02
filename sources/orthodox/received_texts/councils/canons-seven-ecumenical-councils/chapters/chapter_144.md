@@ -12,6 +12,7 @@ sequence: 144
 ---
 
 # Canon XLIX.
+[[Received.canons-seven-ecumenical-councils.144]]
 
 Canon XLIX.
 

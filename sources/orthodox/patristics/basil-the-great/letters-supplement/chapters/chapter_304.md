@@ -12,6 +12,7 @@ sequence: 304
 ---
 
 # Basil to Libanius.
+[[BasilG.letters-supplement.304]]
 
 Letter CCCLI.
 

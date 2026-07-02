@@ -12,6 +12,7 @@ sequence: 23
 ---
 
 ### Chapter XXII.—Salutation.
+[[Received.martyrdom-of-polycarp.23]]
 
 We wish you, brethren, all happiness, while you walk according to the doctrine of the Gospel of Jesus Christ; with whom be glory to God the Father and the Holy Spirit, for the salvation of His holy elect, after whose example the blessed Polycarp suffered, following in whose steps may we too be found in the kingdom of Jesus Christ!
 

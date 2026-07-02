@@ -12,6 +12,7 @@ sequence: 715
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.715]]
 
 How Theonas came to Abbot John.
 

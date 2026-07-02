@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # Hebrews 2.5—7
+[[JohnChr.homilies-on-hebrews.5]]
 
 Homily IV.
 

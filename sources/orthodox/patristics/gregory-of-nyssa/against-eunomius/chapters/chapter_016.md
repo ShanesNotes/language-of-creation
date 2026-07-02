@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # Résumé of his dogmatic teaching. Objections to it in detail.
+[[GrgNy.against-eunomius.16]]
 
 §13. Résumé of his dogmatic teaching. Objections to it in detail.
 

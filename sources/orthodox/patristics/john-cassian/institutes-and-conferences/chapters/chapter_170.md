@@ -12,6 +12,7 @@ sequence: 170
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.170]]
 
 How calm a monk ought to be.
 

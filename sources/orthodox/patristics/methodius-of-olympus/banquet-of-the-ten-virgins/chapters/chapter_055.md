@@ -13,6 +13,7 @@ sequence: 55
 ---
 
 # The Whole Number of Spiritual Sheep; Man a Second Choir, After the Angels, to the Praise of God; The Parable of the Lost Sheep Explained.
+[[Meth.banquet-of-the-ten-virgins.55]]
 
 Chapter VI.—The Whole Number of Spiritual Sheep; Man a Second Choir, After the Angels, to the Praise of God; The Parable of the Lost Sheep Explained.
 

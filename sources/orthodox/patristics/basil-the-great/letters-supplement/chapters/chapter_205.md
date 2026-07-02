@@ -12,6 +12,7 @@ sequence: 205
 ---
 
 # To the presbyters of Nicopolis.
+[[BasilG.letters-supplement.205]]
 
 Letter CCXXXVIII.
 

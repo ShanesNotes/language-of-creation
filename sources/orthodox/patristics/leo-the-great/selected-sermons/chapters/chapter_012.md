@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # On the Feast of the Nativity, III.
+[[LeoG.selected-sermons.12]]
 
 Sermon XXIII.
 

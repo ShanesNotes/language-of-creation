@@ -13,6 +13,7 @@ sequence: 7
 ---
 
 # Chapter I.—The Gnostic a True Worshipper of God, and Unjustly Calumniated by Unbelievers as an Atheist.
+[[ClemA.stromata.7]]
 
 It is now time to show the Greeks that the Gnostic alone is truly pious; so that the philosophers, learning of what description the true Christian is, may condemn their own stupidity in rashly and inconsiderately persecuting the [Christian] name, and without reason calling those impious who know the true God. And clearer arguments must be employed, I reckon, with the philosophers, so that they may be able, from the exercise they have already had through their own training, to understand, although they have not yet shown themselves worthy to partake of the power of believing.
 

@@ -16,6 +16,7 @@ sequence: 95
 ---
 
 # He says that all things that are in creation have been named by man, if, as is the case, they are called differently by every nation, as also the appellation of “Ungenerate” is conferred by us: but that the proper appellation of the Divine essence itself which expresses the Divine Nature, either does not exist at all, or is unknown to us.
+[[GrgNy.against-eunomius.95]]
 
 §4. He says that all things that are in creation have been named by man, if, as is the case, they are called differently by every nation, as also the appellation of “Ungenerate” is conferred by us: but that the proper appellation of the Divine essence itself which expresses the Divine Nature, either does not exist at all, or is unknown to us.
 

@@ -12,6 +12,7 @@ sequence: 51
 ---
 
 # Chapter VII.—On the Causes of Doubt or Assent.
+[[ClemA.stromata.51]]
 
 The causes productive of scepticism are two things principally. One is the changefulness and instability of the human mind, whose nature it is to generate dissent, either that of one with another, or that of people with themselves. And the second is the discrepancy which is in things; which, as to be expected, is calculated to be productive of scepticism.
 

@@ -13,6 +13,7 @@ sequence: 16
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.16]]
 
 Of the difference of the number of Psalms appointed to be sung in all the provinces.
 

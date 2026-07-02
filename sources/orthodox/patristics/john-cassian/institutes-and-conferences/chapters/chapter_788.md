@@ -12,6 +12,7 @@ sequence: 788
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.788]]
 
 A question how such wrong notions can creep into us.
 

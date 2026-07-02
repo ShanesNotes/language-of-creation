@@ -12,6 +12,7 @@ sequence: 615
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.615]]
 
 How to get rid even of spiritual grounds of discord.
 

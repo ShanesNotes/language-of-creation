@@ -14,6 +14,7 @@ sequence: 57
 ---
 
 # How those are to be admonished who commit very small but frequent faults, and those who, while avoiding such as are very small, are sometimes plunged in such as are grievous.
+[[GrgDial.book-of-pastoral-rule.57]]
 
 Chapter XXXIII.
 

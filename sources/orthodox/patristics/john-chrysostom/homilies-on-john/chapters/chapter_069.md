@@ -12,6 +12,7 @@ sequence: 69
 ---
 
 # John 12.42,43
+[[JohnChr.homilies-on-john.69]]
 
 Homily LXIX.
 

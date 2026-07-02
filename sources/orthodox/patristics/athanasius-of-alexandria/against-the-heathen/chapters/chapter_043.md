@@ -12,6 +12,7 @@ sequence: 43
 ---
 
 # Impossibility of a plurality of Gods.
+[[AthanG.against-the-heathen.43]]
 
 §39. Impossibility of a plurality of Gods.
 

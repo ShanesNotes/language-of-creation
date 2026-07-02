@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 #### Sec. VII.—On Assembling in the Church.
+[[Received.apostolic-constitutions.10]]
 
 #### An Exact Description of a Church and the Clergy, and What Things in Particular Every One is to Do in the Solemn Assemblies of the Clergy and Laity For Religious Worship.
 

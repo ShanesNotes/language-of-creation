@@ -12,6 +12,7 @@ sequence: 262
 ---
 
 # To the Comes Privatarum.
+[[BasilG.letters-supplement.262]]
 
 Letter CCCIII.
 

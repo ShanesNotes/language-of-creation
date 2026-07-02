@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 65
 
-65. The word "in," say our opponents, "is exactly appropriate to the
+[[BasilG.de-spiritu-sancto.27:1]] 65. The word "in," say our opponents, "is exactly appropriate to the
 Spirit, and sufficient for every thought concerning Him. Why then,
 they ask, have we introduced this new phrase, saying, "with the Spirit"
 instead of "in the Holy Spirit," thus employing an expression which is
@@ -39,7 +39,7 @@ shew that it is in harmony with Scripture.
 
 ### Section 66
 
-66. [1268] Of the beliefs and practices whether generally accepted or
+[[BasilG.de-spiritu-sancto.27:2]] 66. [1268] Of the beliefs and practices whether generally accepted or
 publicly enjoined which are preserved in the Church [1269] some we
 possess derived from written teaching; others we have received
 delivered to us "in a mystery" [1270] by the tradition of the apostles;
@@ -129,7 +129,7 @@ kindness of our Creator were called back to heaven.
 
 ### Section 67
 
-67. Time will fail me if I attempt to recount the unwritten mysteries
+[[BasilG.de-spiritu-sancto.27:3]] 67. Time will fail me if I attempt to recount the unwritten mysteries
 of the Church. Of the rest I say nothing; but of the very confession
 of our faith in Father, Son, and Holy Ghost, what is the written
 source? If it be granted that, as we are baptized, so also under the
@@ -151,7 +151,7 @@ of the mystery?
 
 ### Section 68
 
-68. The force of both expressions has now been explained. I will
+[[BasilG.de-spiritu-sancto.27:4]] 68. The force of both expressions has now been explained. I will
 proceed to state once more wherein they agree and wherein they differ
 from one another;--not that they are opposed in mutual antagonism, but
 that each contributes its own meaning to true religion. The

@@ -12,6 +12,7 @@ sequence: 35
 ---
 
 # Human Generation, and the Work of God Therein Set Forth.
+[[Meth.banquet-of-the-ten-virgins.35]]
 
 Chapter IV.—Human Generation, and the Work of God Therein Set Forth.
 

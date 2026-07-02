@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # Fragments from the Lost Writings of Irenaeus
+[[Iren.fragments-from-lost-writings.1]]
 
 Fragments from the Lost Writings of Irenæus
 

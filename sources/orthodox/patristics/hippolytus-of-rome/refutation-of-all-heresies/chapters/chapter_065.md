@@ -12,6 +12,7 @@ sequence: 65
 ---
 
 # Theory of Stellar Motion and Distance in Accordance with Harmony.
+[[Hippol.refutation-of-all-heresies.65]]
 
 Chapter X.—Theory of Stellar Motion and Distance in Accordance with Harmony.
 

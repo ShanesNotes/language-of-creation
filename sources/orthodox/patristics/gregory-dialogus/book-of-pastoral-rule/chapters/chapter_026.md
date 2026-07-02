@@ -13,6 +13,7 @@ sequence: 26
 ---
 
 # That the ruler ought to be careful to understand how commonly vices pass themselves off as virtues.
+[[GrgDial.book-of-pastoral-rule.26]]
 
 Chapter IX.
 

@@ -12,6 +12,7 @@ sequence: 156
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.156]]
 
 An example drawn from the case of Judas.
 

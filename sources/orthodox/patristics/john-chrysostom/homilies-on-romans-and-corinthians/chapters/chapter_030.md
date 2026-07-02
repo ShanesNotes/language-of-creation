@@ -12,6 +12,7 @@ sequence: 30
 ---
 
 # Homily XXVII on Rom. xiv. 25-27.
+[[JohnChr.homilies-on-romans-and-corinthians.30]]
 
 Homily XXVII.
 

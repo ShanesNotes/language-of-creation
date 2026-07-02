@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 # To Gregory.
+[[BasilG.letters-supplement.39]]
 
 Letter XLVII.
 

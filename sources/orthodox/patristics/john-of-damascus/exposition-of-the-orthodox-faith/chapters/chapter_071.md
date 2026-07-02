@@ -14,6 +14,7 @@ sequence: 71
 ---
 
 # Concerning the fact that the divinity of the Word remained inseparable from the soul and the body, even at our Lord's death, and that His subsistence continued one.
+[[JohnDm.exposition-of-the-orthodox-faith.71]]
 
 Chapter XXVII.—Concerning the fact that the divinity of the Word remained inseparable from the soul and the body, even at our Lord’s death, and that His subsistence continued one.
 

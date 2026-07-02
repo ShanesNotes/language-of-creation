@@ -16,6 +16,7 @@ sequence: 60
 ---
 
 # He proceeds to discuss the views held by Eunomius, and by the Church, touching the Holy Spirit; and to show that the Father, the Son, and the Holy Ghost are not three Gods, but one God. He also discusses different senses of “Subjection,” and therein shows that the subjection of all things to the Son is the same as the subjection of the Son to the Father.
+[[GrgNy.against-eunomius.60]]
 
 §14. He proceeds to discuss the views held by Eunomius, and by the Church, touching the Holy Spirit; and to show that the Father, the Son, and the Holy Ghost are not three Gods, but one God. He also discusses different senses of “Subjection,” and therein shows that the subjection of all things to the Son is the same as the subjection of the Son to the Father.
 

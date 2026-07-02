@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # Chapter II.—The Necessity of Perspicuous Definition.
+[[ClemA.stromata.15]]
 
 What better or clearer method, for the commencement of instruction of this nature, can there be than discussion of the term advanced, so distinctly, that all who use the same language may follow it? Is the term for demonstration of such a kind as the word Blityri, which is a mere sound, signifying nothing? But how is it that neither does the philosopher, nor the orator,—no more does the judge,—adduce demonstration as a term that means nothing; nor is any of the contending parties ignorant of the fact, that the meaning does not exist?
 

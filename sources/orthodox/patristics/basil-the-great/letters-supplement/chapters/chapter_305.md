@@ -12,6 +12,7 @@ sequence: 305
 ---
 
 # Libanius to Basil.
+[[BasilG.letters-supplement.305]]
 
 Letter CCCLII.
 

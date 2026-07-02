@@ -17,6 +17,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 ---
 
 # Letter CXCIX — Canonica Secunda
+[[BasilG.letters-selected.199]]
 
 To Amphilochius, concerning the Canons.
 I wrote some time ago in reply to the questions of your reverence, but

@@ -13,6 +13,7 @@ sequence: 26
 ---
 
 # A Homily delivered on the Saturday before the Second Sunday in Lent--on the Transfiguration, S. Matt. xvii. 1-13.
+[[LeoG.selected-sermons.26]]
 
 Sermon LI.
 

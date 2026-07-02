@@ -13,6 +13,7 @@ sequence: 177
 ---
 
 # Valentinus Convicted of Plagiarisms from the Platonic and Pythagoric Philosophy; The Valentinian Theory of Emanation by Duads.
+[[Hippol.refutation-of-all-heresies.177]]
 
 Chapter XXIV.—Valentinus Convicted of Plagiarisms from the Platonic and Pythagoric Philosophy; The Valentinian Theory of Emanation by Duads.
 

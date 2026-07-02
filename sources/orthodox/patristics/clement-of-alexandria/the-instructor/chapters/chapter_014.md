@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 # Chapter V.—All Who Walk According to Truth are Children of God.
+[[ClemA.the-instructor.14]]
 
 That, then, Pædagogy is the training of children (παίδων ἀγωγή), is clear from the word itself. It remains for us to consider the children whom Scripture points to; then to give the pædagogue charge of them. We are the children. In many ways Scripture celebrates us, and describes us in manifold figures of speech, giving variety to the simplicity of the faith by diverse names. Accordingly, in the Gospel, “the Lord, standing on the shore, says to the disciples”—they happened to be fishing—“and called aloud, Children, have ye any meat?”—addressing those that were already in the position of disciples as children. “And they brought to Him,” it is said, “children, that He might put His hands on them and bless them; and when His disciples hindered them, Jesus said, Suffer the children, and forbid them not to come to Me, for of such is the kingdom of heaven.” What the expression means the Lord Himself shall declare, saying, “Except ye be converted, and become as little chidren, ye shall not enter into the kingdom of heaven;” not in that place speaking figuratively of regeneration, but setting before us, for our imitation, the simplicity that is in children.
 

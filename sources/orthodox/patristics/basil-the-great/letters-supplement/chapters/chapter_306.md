@@ -12,6 +12,7 @@ sequence: 306
 ---
 
 # Basil to Libanius.
+[[BasilG.letters-supplement.306]]
 
 Letter CCCLIII.
 

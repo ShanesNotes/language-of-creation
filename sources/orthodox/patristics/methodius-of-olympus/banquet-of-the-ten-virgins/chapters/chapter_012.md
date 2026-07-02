@@ -13,6 +13,7 @@ sequence: 12
 ---
 
 # Virginity a Plant from Heaven, Introduced Late; The Advancement of Mankind to Perfection, How Arranged.
+[[Meth.banquet-of-the-ten-virgins.12]]
 
 Chapter II.—Virginity a Plant from Heaven, Introduced Late; The Advancement of Mankind to Perfection, How Arranged.
 

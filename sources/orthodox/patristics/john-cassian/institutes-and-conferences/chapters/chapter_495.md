@@ -12,6 +12,7 @@ sequence: 495
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.495]]
 
 Of the fourfold nature of prayer.
 

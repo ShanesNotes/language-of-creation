@@ -12,6 +12,7 @@ sequence: 87
 ---
 
 # Precepts of Elchasai.
+[[Hippol.refutation-of-all-heresies.87]]
 
 Chapter XI.—Precepts of Elchasai.
 

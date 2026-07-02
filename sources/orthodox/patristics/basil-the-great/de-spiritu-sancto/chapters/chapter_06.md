@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 13
 
-13. Our opponents, while they thus artfully and perversely encounter
+[[BasilG.de-spiritu-sancto.6:1]] 13. Our opponents, while they thus artfully and perversely encounter
 our argument, cannot even have recourse to the plea of ignorance. It
 is obvious that they are annoyed with us for completing the doxology to
 the Only Begotten together with the Father, and for not separating the
@@ -50,7 +50,7 @@ ignorance might demand.
 
 ### Section 14
 
-14. Let us first ask them this question: In what sense do they say
+[[BasilG.de-spiritu-sancto.6:2]] 14. Let us first ask them this question: In what sense do they say
 that the Son is "after the Father;" later in time, or in order, or in
 dignity? But in time no one is so devoid of sense as to assert that
 the Maker of the ages [789] holds a second place, when no interval
@@ -88,7 +88,7 @@ Father.
 
 ### Section 15
 
-15. If they really conceive of a kind of degradation of the Son in
+[[BasilG.de-spiritu-sancto.6:3]] 15. If they really conceive of a kind of degradation of the Son in
 relation to the Father, as though He were in a lower place, so that the
 Father sits above, and the Son is thrust off to the next seat below,
 let them confess what they mean. We shall have no more to say. A

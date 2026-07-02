@@ -12,6 +12,7 @@ sequence: 202
 ---
 
 # The Author's Concluding Address.
+[[Hippol.refutation-of-all-heresies.202]]
 
 Chapter XXX.—The Author’s Concluding Address.
 

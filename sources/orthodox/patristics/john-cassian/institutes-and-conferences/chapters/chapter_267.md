@@ -13,6 +13,7 @@ sequence: 267
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.267]]
 
 How this faith concerning the grace of God was delivered to us by the ancient Fathers.
 

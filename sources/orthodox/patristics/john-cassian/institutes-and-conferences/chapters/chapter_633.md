@@ -12,6 +12,7 @@ sequence: 633
 ---
 
 #### Chapter XXVII.
+[[JohnCas.institutes-and-conferences.633]]
 
 How anger should be repressed.
 

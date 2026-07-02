@@ -12,6 +12,7 @@ sequence: 178
 ---
 
 # The Melchisedecians; The Nicolaitans.
+[[Hippol.refutation-of-all-heresies.178]]
 
 Chapter XXIV.—The Melchisedecians; The Nicolaitans.
 

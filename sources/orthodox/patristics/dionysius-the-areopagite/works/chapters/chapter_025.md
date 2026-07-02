@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # Letter VI. To Sopatros—Priest.
+[[DionAr.works.25]]
 
 LETTER VI. To Sopatros—Priest.
 

@@ -13,6 +13,7 @@ sequence: 91
 ---
 
 # 1 Timothy 3:1-4
+[[JohnChr.pauline-epistle-homilies.91]]
 
 Homily X.
 

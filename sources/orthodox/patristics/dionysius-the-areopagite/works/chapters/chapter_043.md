@@ -12,6 +12,7 @@ sequence: 43
 ---
 
 ### CAPUT XIII.
+[[DionAr.works.43]]
 
 For what reason the Prophet Isaiah is said to have been purified by the Seraphim.
 

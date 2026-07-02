@@ -13,6 +13,7 @@ sequence: 40
 ---
 
 # This the more striking, if we consider the opposing forces out of which this order is produced.
+[[AthanG.against-the-heathen.40]]
 
 §36. This the more striking, if we consider the opposing forces out of which this order is produced.
 

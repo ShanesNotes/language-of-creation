@@ -15,6 +15,7 @@ sequence: 63
 ---
 
 # This third book shows a third fall of Eunomius, as refuting himself, and sometimes saying that the Son is to be called Only-begotten in virtue of natural generation, and that Holy Scripture proves this from the first; at other times, that by reason of His being created He should not be called a Son, but a “product,” or “creature.”
+[[GrgNy.against-eunomius.63]]
 
 Book III.
 

@@ -12,6 +12,7 @@ sequence: 35
 ---
 
 # Chapter V.—The Greeks Had Some Knowledge of the True God.
+[[ClemA.stromata.35]]
 
 And that the men of highest repute among the Greeks knew God, not by positive knowledge, but by indirect expression, Peter says in the Preaching: “Know then that there is one God, who made the beginning of all things, and holds the power of the end; and is the Invisible, who sees all things; incapable of being contained, who contains all things; needing nothing, whom all things need, and by whom they are; incomprehensible, everlasting, unmade, who made all things by the ‘Word of His power,’ that is, according to the gnostic scripture, His Son.”
 

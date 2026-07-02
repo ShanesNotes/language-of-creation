@@ -12,6 +12,7 @@ sequence: 173
 ---
 
 # Another Sect of the Esseni: the Pharisees.
+[[Hippol.refutation-of-all-heresies.173]]
 
 Chapter XXIII.—Another Sect of the Esseni: the Pharisees.
 

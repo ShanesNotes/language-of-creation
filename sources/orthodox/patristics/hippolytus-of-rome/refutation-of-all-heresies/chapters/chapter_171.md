@@ -12,6 +12,7 @@ sequence: 171
 ---
 
 # Pythagoras' Astronomic System.
+[[Hippol.refutation-of-all-heresies.171]]
 
 Chapter XXIII.—Pythagoras’ Astronomic System.
 

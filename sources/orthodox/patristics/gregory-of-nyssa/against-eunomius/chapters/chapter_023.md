@@ -13,6 +13,7 @@ sequence: 23
 ---
 
 # He does wrong in assuming, to account for the existence of the Only-Begotten, an 'energy' that produced Christ's Person.
+[[GrgNy.against-eunomius.23]]
 
 §20. He does wrong in assuming, to account for the existence of the Only-Begotten, an ‘energy’ that produced Christ’s Person.
 

@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.20]]
 
 Of the Custom of having Twelve Prayers.
 

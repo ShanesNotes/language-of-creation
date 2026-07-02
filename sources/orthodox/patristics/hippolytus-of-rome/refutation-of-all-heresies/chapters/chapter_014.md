@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 # The System of Basilides Derived from Aristotle.
+[[Hippol.refutation-of-all-heresies.14]]
 
 Chapter II.—The System of Basilides Derived from Aristotle.
 

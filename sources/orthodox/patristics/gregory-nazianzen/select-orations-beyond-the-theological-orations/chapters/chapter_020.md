@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # The Second Oration on Easter.
+[[GrgNa.select-orations-beyond-the-theological-orations.20]]
 
 Oration XLV.
 

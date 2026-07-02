@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # The Homilies of St. John Chrysostom on Paul's Epistle to the Romans
+[[JohnChr.homilies-on-romans-and-corinthians.1]]
 
 the homilies of st. john chrysostom,
 

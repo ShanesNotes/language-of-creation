@@ -39,7 +39,7 @@ So did Christ at that time also, and did not discover Himself before they cried 
 
 This word removed their fear, and caused them to take confidence. For as they knew Him not by sight, because of His marvellous kind of motion, and because of the time, He makes Himself manifest by His voice.
 
-2. What then saith Peter, everywhere ardent, and ever starting forward before the rest?
+[[JohnChr.homilies-on-matthew.50:1]] 2. What then saith Peter, everywhere ardent, and ever starting forward before the rest?
 
 “Lord, if it be Thou,” saith he, “bid me come unto Thee on the water.”
 
@@ -81,7 +81,7 @@ For neither did they approach Him as before, dragging Him into their houses, and
 
 And the evangelist, implying also that at long intervals He visited the several neighborhoods, saith, “The men of that place took knowledge of Him, and sent out into the country round about, and brought unto Him them that were diseased.” But yet the interval, so far from abolishing their faith, made it even greater, and preserved it in vigor.
 
-3. Let us also then touch the hem of His garment, or rather, if we be willing, we have Him entire. For indeed His body is set before us now, not His garment only, but even His body; not for us to touch it only, but also to eat, and be filled. Let us now then draw near with faith, every one that hath an infirmity. For if they that touched the hem of His garment drew from Him so much virtue, how much more they that possess Him entire? Now to draw near with faith is not only to receive the offering, but also with a pure heart to touch it; to be so minded, as approaching Christ Himself. For what, if thou hear no voice? Yet thou seest Him laid out; or rather thou dost also hear His voice, while He is speaking by the evangelists.
+[[JohnChr.homilies-on-matthew.50:2]] 3. Let us also then touch the hem of His garment, or rather, if we be willing, we have Him entire. For indeed His body is set before us now, not His garment only, but even His body; not for us to touch it only, but also to eat, and be filled. Let us now then draw near with faith, every one that hath an infirmity. For if they that touched the hem of His garment drew from Him so much virtue, how much more they that possess Him entire? Now to draw near with faith is not only to receive the offering, but also with a pure heart to touch it; to be so minded, as approaching Christ Himself. For what, if thou hear no voice? Yet thou seest Him laid out; or rather thou dost also hear His voice, while He is speaking by the evangelists.
 
 Believe, therefore, that even now it is that supper, at which He Himself sat down. For this is in no respect different from that. For neither doth man make this and Himself the other; but both this and that is His own work. When therefore thou seest the priest delivering it unto thee, account not that it is the priest that doeth so, but that it is Christ’s hand that is stretched out.
 
@@ -97,7 +97,7 @@ Be not therefore ashamed of the cross: for these are our venerable things, these
 
 And if I say, He stretched out the heaven, He spread out the earth and the sea, He sent prophets and angels, I say nothing in comparison. For the sum of His benefits is this, that “He spared not His own Son,”in order to save His alienated servants.
 
-4. Let no Judas then approach this table, no Simon; nay, for both these perished through covetousness. Let us flee then from this gulf; neither let us account it enough for our salvation, if after we have stripped widows and orphans, we offer for this table a gold and jewelled cup. Nay, if thou desire to honor the sacrifice, offer thy soul, for which also it was slain; cause that to become golden; but if that remain worse than lead or potter’s clay, while the vessel is of gold, what is the profit?
+[[JohnChr.homilies-on-matthew.50:3]] 4. Let no Judas then approach this table, no Simon; nay, for both these perished through covetousness. Let us flee then from this gulf; neither let us account it enough for our salvation, if after we have stripped widows and orphans, we offer for this table a gold and jewelled cup. Nay, if thou desire to honor the sacrifice, offer thy soul, for which also it was slain; cause that to become golden; but if that remain worse than lead or potter’s clay, while the vessel is of gold, what is the profit?
 
 Let not this therefore be our aim, to offer golden vessels only, but to do so from honest earnings likewise. For these are of the sort that is more precious even than gold, these that are without injuriousness. For the church is not a gold foundry nor a workshop for silver, but an assembly of angels. Wherefore it is souls which we require, since in fact God accepts these for the souls’ sake.
 
@@ -115,7 +115,7 @@ For what is the profit, when His table indeed is full of golden cups, but He per
 
 Let this then be thy thought with regard to Christ also, when He is going about a wanderer, and a stranger, needing a roof to cover Him; and thou, neglecting to receive Him, deckest out a pavement, and walls, and capitals of columns, and hangest up silver chains by means of lamps,but Himself bound in prison thou wilt not even look upon.
 
-5. And these things I say, not forbidding munificence in these matters, but admonishing you to do those other works together with these, or rather even before these. Because for not having done these no one was ever blamed, but for those, hell is threatened, and unquenchable fire, and the punishment with evil spirits. Do not therefore while adorning His house overlook thy brother in distress, for he is more properly a temple than the other.
+[[JohnChr.homilies-on-matthew.50:4]] 5. And these things I say, not forbidding munificence in these matters, but admonishing you to do those other works together with these, or rather even before these. Because for not having done these no one was ever blamed, but for those, hell is threatened, and unquenchable fire, and the punishment with evil spirits. Do not therefore while adorning His house overlook thy brother in distress, for he is more properly a temple than the other.
 
 And whereas these thy stores will be subject to alienations both by unbelieving kings, and tyrants, and robbers; whatever thou mayest do for thy brother, being hungry, and a stranger, and naked, not even the devil will be able to despoil, but it will be laid up in an inviolable treasure.
 

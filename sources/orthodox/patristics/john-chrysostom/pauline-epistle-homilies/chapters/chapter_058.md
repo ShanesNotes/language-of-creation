@@ -13,6 +13,7 @@ sequence: 58
 ---
 
 # Colossians 2:16-19
+[[JohnChr.pauline-epistle-homilies.58]]
 
 Homily VII.
 

@@ -12,6 +12,7 @@ sequence: 34
 ---
 
 # Simon Appeals to Scripture in Support of His System.
+[[Hippol.refutation-of-all-heresies.34]]
 
 Chapter V.—Simon Appeals to Scripture in Support of His System.
 

@@ -12,6 +12,7 @@ sequence: 113
 ---
 
 # Chapter XVII.—The Tradition of the Church Prior to that of the Heresies.
+[[ClemA.stromata.113]]
 
 Those, then, that adhere to impious words, and dictate them to others, inasmuch as they do not make a right but a perverse use of the divine words, neither themselves enter into the kingdom of heaven, nor permit those whom they have deluded to attain the truth. But not having the key of entrance, but a false (and as the common phrase expresses it), a counterfeit key (ἀντικλεῖς), by which they do not enter in as we enter in, through the tradition of the Lord, by drawing aside the curtain; but bursting through the side-door, and digging clandestinely through the wall of the Church, and stepping over the truth, they constitute themselves the Mystagogues of the soul of the impious.
 

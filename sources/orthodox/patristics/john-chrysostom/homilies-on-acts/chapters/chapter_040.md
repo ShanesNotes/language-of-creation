@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # Homily XXXIX on Acts xvii. 32-34. xviii. 1.
+[[JohnChr.homilies-on-acts.40]]
 
 Homily XXXIX.
 

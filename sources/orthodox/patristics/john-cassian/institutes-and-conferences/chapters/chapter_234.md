@@ -13,6 +13,7 @@ sequence: 234
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.234]]
 
 That vainglory is not altogether got rid of by the advantages of solitude.
 

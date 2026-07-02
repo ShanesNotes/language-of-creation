@@ -13,6 +13,7 @@ sequence: 109
 ---
 
 # 2 Timothy 3:16,17
+[[JohnChr.pauline-epistle-homilies.109]]
 
 Homily IX.
 

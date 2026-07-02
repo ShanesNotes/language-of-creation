@@ -13,6 +13,7 @@ sequence: 3
 ---
 
 # On His Birthday, III: Delivered on the Anniversary of his Elevation to the Pontificate.
+[[LeoG.selected-sermons.3]]
 
 Sermon III.
 

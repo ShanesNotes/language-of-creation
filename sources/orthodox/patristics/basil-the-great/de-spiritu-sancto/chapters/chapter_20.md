@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 51
 
-51. He is not a slave, it is said; not a master, but free. Oh the
+[[BasilG.de-spiritu-sancto.20:1]] 51. He is not a slave, it is said; not a master, but free. Oh the
 terrible insensibility, the pitiable audacity, of them that maintain
 this! Shall I rather lament in them their ignorance or their
 blasphemy? They try to insult the doctrines that concern the divine

@@ -12,6 +12,7 @@ sequence: 46
 ---
 
 # Chapter VII.—The Utility of Fear. Objections Answered.
+[[ClemA.stromata.46]]
 
 Those, who denounce fear, assail the law; and if the law, plainly also God, who gave the law. For these three elements are of necessity presented in the subject on hand: the ruler, his administration, and the ruled. If, then, according to hypothesis, they abolish the law; then, by necessary consequence, each one who is led by lust, courting pleasure, must neglect what is right and despise the Deity, and fearlessly indulge in impiety and injustice together, having dashed away from the truth.
 

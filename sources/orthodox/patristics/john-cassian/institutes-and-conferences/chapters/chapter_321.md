@@ -12,6 +12,7 @@ sequence: 321
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.321]]
 
 Of the call of Samuel.
 

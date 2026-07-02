@@ -12,6 +12,7 @@ sequence: 250
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.250]]
 
 How there are two kinds of pride.
 

@@ -12,6 +12,7 @@ sequence: 60
 ---
 
 # The Mystery of the Vision of Zechariah.
+[[Meth.banquet-of-the-ten-virgins.60]]
 
 Chapter VI.—The Mystery of the Vision of Zechariah.
 

@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.38]]
 
 How they ought not to go back to bed again after the Mattin prayers.
 

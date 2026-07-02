@@ -13,6 +13,7 @@ sequence: 255
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.255]]
 
 That the evil of pride is so great that it rightly has even God Himself as its adversary.
 

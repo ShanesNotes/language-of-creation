@@ -12,6 +12,7 @@ sequence: 215
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.215]]
 
 Of his saying: “We have heard that some among you walk disorderly.”
 

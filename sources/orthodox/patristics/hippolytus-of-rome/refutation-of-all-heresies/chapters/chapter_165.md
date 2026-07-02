@@ -12,6 +12,7 @@ sequence: 165
 ---
 
 # Doctrine of the Ebionæans.
+[[Hippol.refutation-of-all-heresies.165]]
 
 Chapter XXII.—Doctrine of the Ebionæans.
 

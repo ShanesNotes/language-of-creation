@@ -12,6 +12,7 @@ sequence: 9
 ---
 
 # How the poor and the rich should be admonished.
+[[GrgDial.book-of-pastoral-rule.9]]
 
 Chapter II.
 

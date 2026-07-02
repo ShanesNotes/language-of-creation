@@ -12,6 +12,7 @@ sequence: 507
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.507]]
 
 Of our supersubstantial or daily bread.
 

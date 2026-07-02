@@ -12,6 +12,7 @@ sequence: 21
 ---
 
 # Excursus on the Communion of the Sick.
+[[Received.canons-seven-ecumenical-councils.21]]
 
 Excursus on the Communion of the Sick.
 

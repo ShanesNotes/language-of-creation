@@ -12,6 +12,7 @@ sequence: 44
 ---
 
 # Chapter VI.—Definitions, Genera, and Species.
+[[ClemA.stromata.44]]
 
 The introductions and sources of questions are about these points and in them.
 

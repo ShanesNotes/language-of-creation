@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # Homily V on Rom. i. 28.
+[[JohnChr.homilies-on-romans-and-corinthians.8]]
 
 Homily V.
 

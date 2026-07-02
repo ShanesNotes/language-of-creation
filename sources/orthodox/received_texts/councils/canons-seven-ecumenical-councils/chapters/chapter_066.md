@@ -12,6 +12,7 @@ sequence: 66
 ---
 
 # Canon IV.
+[[Received.canons-seven-ecumenical-councils.66]]
 
 Canon IV.
 

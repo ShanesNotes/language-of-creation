@@ -13,6 +13,7 @@ sequence: 103
 ---
 
 # Chapter XV.—The Objection to Join the Church on Account of the Diversity of Heresies Answered.
+[[ClemA.stromata.103]]
 
 Since it comes next to reply to the objections alleged against us by Greeks and Jews; and since, in some of the questions previously discussed, the sects also who adhere to other teaching give their help, it will be well first to clear away the obstacles before us, and then, prepared thus for the solution of the difficulties, to advance to the succeeding Miscellany.
 

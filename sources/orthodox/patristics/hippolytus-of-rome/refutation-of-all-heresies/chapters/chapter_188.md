@@ -12,6 +12,7 @@ sequence: 188
 ---
 
 # The Doctrines of Apelles; Philumene, His Prophetess.
+[[Hippol.refutation-of-all-heresies.188]]
 
 Chapter XXVI.—The Doctrines of Apelles; Philumene, His Prophetess.
 

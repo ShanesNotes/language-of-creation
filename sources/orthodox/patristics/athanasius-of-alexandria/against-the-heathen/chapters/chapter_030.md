@@ -13,6 +13,7 @@ sequence: 30
 ---
 
 # But neither can the cosmic organism be God. For that would make God consist of dissimilar parts, and subject Him to possible dissolution.
+[[AthanG.against-the-heathen.30]]
 
 §28. But neither can the cosmic organism be God. For that would make God consist of dissimilar parts, and subject Him to possible dissolution.
 

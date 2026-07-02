@@ -13,6 +13,7 @@ sequence: 21
 ---
 
 # Chapter III.—Plagiarism by the Greeks of the Miracles Related in the Sacred Books of the Hebrews.
+[[ClemA.stromata.21]]
 
 And now they are convicted not only of borrowing doctrines from the Barbarians, but also of relating as prodigies of Hellenic mythology the marvels found in our records, wrought through divine power from above, by those who led holy lives, while devoting attention to us. And we shall ask at them whether those things which they relate are true or false. But they will not say that they are false; for they will not with their will condemn themselves of the very great silliness of composing falsehoods, but of necessity admit them to be true. And how will the prodigies enacted by Moses and the other prophets any longer appear to them incredible? For the Almighty God, in His care for all men, turns some to salvation by commands, some by threats, some by miraculous signs, some by gentle promises.
 

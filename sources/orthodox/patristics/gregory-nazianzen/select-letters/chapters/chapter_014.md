@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 # To Eusebius, Bishop of Cæsarea.
+[[GrgNa.select-letters.14]]
 
 Ep. XVI. To Eusebius, Bishop of Cæsarea.
 

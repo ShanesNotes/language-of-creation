@@ -13,6 +13,7 @@ sequence: 20
 ---
 
 # Discussion as to the exact nature of the 'energies' which, this man declares, 'follow' the being of the Father and of the Son.
+[[GrgNy.against-eunomius.20]]
 
 §17. Discussion as to the exact nature of the ‘energies’ which, this man declares, ‘follow’ the being of the Father and of the Son.
 

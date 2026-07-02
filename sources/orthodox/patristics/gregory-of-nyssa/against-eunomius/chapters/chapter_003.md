@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # To his most pious brother Gregory. Peter greeting in the Lord.
+[[GrgNy.against-eunomius.3]]
 
 Letter II.
 

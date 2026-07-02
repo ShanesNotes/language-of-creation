@@ -13,6 +13,7 @@ sequence: 94
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.94]]
 
 The testimony of Abbot Antony in which he teaches that each virtue ought to be sought for from him who professes it in a special degree.
 

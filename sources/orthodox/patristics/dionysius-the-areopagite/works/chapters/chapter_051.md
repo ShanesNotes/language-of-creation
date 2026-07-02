@@ -12,6 +12,7 @@ sequence: 51
 ---
 
 ### CAPUT VI.
+[[DionAr.works.51]]
 
 I. Concerning the Ranks of the Initiated.
 

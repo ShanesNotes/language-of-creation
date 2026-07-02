@@ -12,6 +12,7 @@ sequence: 29
 ---
 
 # Hebrews 11.37,38
+[[JohnChr.homilies-on-hebrews.29]]
 
 Homily XXVIII.
 

@@ -12,5 +12,6 @@ sequence: 1
 ---
 
 ## The Encyclical Epistle of the Church at Smyrna Concerning the Martyrdom of the Holy Polycarp
+[[Received.martyrdom-of-polycarp.1]]
 
 The Church of God which sojourns at Smyrna, to the Church of God sojourning in Philomelium, and to all the congregations of the Holy and Catholic Church in every place: Mercy, peace, and love from God the Father, and our Lord Jesus Christ, be multiplied.

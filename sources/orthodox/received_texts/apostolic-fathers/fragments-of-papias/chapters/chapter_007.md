@@ -12,5 +12,6 @@ sequence: 7
 ---
 
 ### VII.
+[[Received.fragments-of-papias.7]]
 
 Papias thus speaks, word for word: To some of them [angels] He gave dominion over the arrangement of the world, and He commissioned them to exercise their dominion well. And he says, immediately after this: but it happened that their arrangement came to nothing.

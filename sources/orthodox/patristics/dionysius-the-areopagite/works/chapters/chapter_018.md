@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 ### CAPUT IV.
+[[DionAr.works.18]]
 
 That the pre-eminent Cause of every object of sensible perception is none of the objects of sensible perception.
 

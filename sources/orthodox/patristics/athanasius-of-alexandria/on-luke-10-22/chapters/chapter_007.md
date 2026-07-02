@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # The Trisagion wrongly explained by Arians. Its true significance.
+[[AthanG.on-luke-10-22.7]]
 
 §6. The Trisagion wrongly explained by Arians. Its true significance.
 

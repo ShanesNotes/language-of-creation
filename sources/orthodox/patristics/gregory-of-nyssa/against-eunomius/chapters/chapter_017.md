@@ -13,6 +13,7 @@ sequence: 17
 ---
 
 # He did wrong, when mentioning the Doctrines of Salvation, in adopting terms of his own choosing instead of the traditional terms Father, Son, and Holy Spirit.
+[[GrgNy.against-eunomius.17]]
 
 §14. He did wrong, when mentioning the Doctrines of Salvation, in adopting terms of his own choosing instead of the traditional terms Father, Son, and Holy Spirit.
 

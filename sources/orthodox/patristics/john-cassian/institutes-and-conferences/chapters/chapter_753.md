@@ -13,6 +13,7 @@ sequence: 753
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.753]]
 
 Discourse of Abbot Theonas on the Apostle’s words: “For I do not the good which I would.”
 

@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 26
 
- (26) Fitting indeed, then, and wholly consonant was the death on the
+[[AthanG.on-the-incarnation.5:1]]  (26) Fitting indeed, then, and wholly consonant was the death on the
  cross for us; and we can see how reasonable it was, and why it is that
  the salvation of the world could be accomplished in no other way. Even
  on the cross He did not hide Himself from sight; rather, He made all
@@ -49,7 +49,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 27
 
- (27) A very strong proof of this destruction of death and its conquest
+[[AthanG.on-the-incarnation.5:2]]  (27) A very strong proof of this destruction of death and its conquest
  by the cross is supplied by a present fact, namely this. All the
  disciples of Christ despise death; they take the offensive against it
  and, instead of fearing it, by the sign of the cross and by faith in
@@ -82,7 +82,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 28
 
- (28) Is this a slender proof of the impotence of death, do you think?
+[[AthanG.on-the-incarnation.5:3]]  (28) Is this a slender proof of the impotence of death, do you think?
  Or is it a slight indication of the Savior's victory over it, when boys
  and young girls who are in Christ look beyond this present life and
  train themselves to die? Every one is by nature afraid of death and of
@@ -113,7 +113,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 29
 
- (29) If, then, it is by the sign of the cross and by faith in Christ
+[[AthanG.on-the-incarnation.5:4]]  (29) If, then, it is by the sign of the cross and by faith in Christ
  that death is trampled underfoot, it is clear that it is Christ Himself
  and none other Who is the Archvictor over death and has robbed it of
  its power. Death used to be strong and terrible, but now, since the
@@ -149,7 +149,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 30
 
- (30) What we have said is, indeed, no small proof of the destruction of
+[[AthanG.on-the-incarnation.5:5]]  (30) What we have said is, indeed, no small proof of the destruction of
  death and of the fact that the cross of the Lord is the monument to His
  victory. But the resurrection of the body to immortality, which results
  henceforward from the work of Christ, the common Savior and true Life
@@ -190,7 +190,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 31
 
- (31) In a word, then, those who disbelieve in the resurrection have no
+[[AthanG.on-the-incarnation.5:6]]  (31) In a word, then, those who disbelieve in the resurrection have no
  support in facts, if their gods and evil spirits do not drive away the
  supposedly dead Christ. Rather, it is He Who convicts them of being
  dead. We are agreed that a dead person can do nothing: yet the Savior
@@ -229,7 +229,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 32
 
- (32) It is, indeed, in accordance with the nature of the invisible God
+[[AthanG.on-the-incarnation.5:7]]  (32) It is, indeed, in accordance with the nature of the invisible God
  that He should be thus known through His works; and those who doubt the
  Lord's resurrection because they do not now behold Him with their eyes,
  might as well deny the very laws of nature. They have ground for

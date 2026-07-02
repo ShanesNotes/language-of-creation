@@ -12,6 +12,7 @@ sequence: 199
 ---
 
 # Canon I.
+[[Received.canons-seven-ecumenical-councils.199]]
 
 The Canons of the Holy and Ecumenical Seventh Council.
 

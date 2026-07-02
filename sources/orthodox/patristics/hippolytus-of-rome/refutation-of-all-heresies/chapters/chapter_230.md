@@ -12,6 +12,7 @@ sequence: 230
 ---
 
 # Respecting the Generation of the Twenty-Four Letters.
+[[Hippol.refutation-of-all-heresies.230]]
 
 Chapter XLIV.—Respecting the Generation of the Twenty-Four Letters.
 

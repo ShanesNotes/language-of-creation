@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # To the Presbyters and Deacons About the Foregoing and the Following Letters.
+[[CypC.epistles.17]]
 
 Epistle XVII.
 

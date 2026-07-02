@@ -48,7 +48,7 @@ raw_files:
   role: raw_page_manifest
 cleaned_files:
 - path: chapters/chapter_001-that-christ-is-one.md
-  sha256: 95c5df10aad4d58bcc503fb1b4d5f9daad032fc99a931efa03ac252734876640
+  sha256: 8db02ed5de537378dd5f9ddffb8d92f0b020dbd4c389fd2671dd302f2eca7ed8
   role: patristic_body
 - path: notes.md
   sha256: 39774e601f45764a8438fc7cb5f602ba7305b92b3d82867b316d525cd41a0d1a
@@ -62,6 +62,7 @@ cleanup_operations:
 - page_markers_removed
 - markdown_normalized
 - manifest_added
+- citation_anchors_added
 notes_policy: source headers, editor/translator notes, footnotes, and page headings separated from patristic
   body
 notes_extracted: true

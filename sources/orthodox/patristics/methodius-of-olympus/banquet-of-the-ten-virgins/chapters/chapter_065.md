@@ -13,6 +13,7 @@ sequence: 65
 ---
 
 # The Virgins, the Righteous Ancients; The Church, the One Only Spouse, More Excellent Than the Others.
+[[Meth.banquet-of-the-ten-virgins.65]]
 
 Chapter VII.—The Virgins, the Righteous Ancients; The Church, the One Only Spouse, More Excellent Than the Others.
 

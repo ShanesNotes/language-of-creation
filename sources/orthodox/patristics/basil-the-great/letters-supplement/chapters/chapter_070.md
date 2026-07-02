@@ -12,6 +12,7 @@ sequence: 70
 ---
 
 # To Athanasius, bishop of Alexandria.
+[[BasilG.letters-supplement.70]]
 
 Letter LXXX.
 

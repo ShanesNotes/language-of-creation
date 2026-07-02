@@ -12,6 +12,7 @@ sequence: 73
 ---
 
 # The Doctrine of the Same Apostle Concerning Purity.
+[[Meth.banquet-of-the-ten-virgins.73]]
 
 Chapter X.—The Doctrine of the Same Apostle Concerning Purity.
 

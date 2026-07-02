@@ -13,6 +13,7 @@ sequence: 29
 ---
 
 # What the ruler's discrimination should be between correction and connivance, between fervour and gentleness.
+[[GrgDial.book-of-pastoral-rule.29]]
 
 Chapter X.
 

@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # Homily XV on Acts vi. 8.
+[[JohnChr.homilies-on-acts.16]]
 
 Homily XV.
 

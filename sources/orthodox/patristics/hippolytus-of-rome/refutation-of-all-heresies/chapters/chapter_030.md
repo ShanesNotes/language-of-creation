@@ -12,6 +12,7 @@ sequence: 30
 ---
 
 # An Account of the System of Heraclitus.
+[[Hippol.refutation-of-all-heresies.30]]
 
 Chapter IV.—An Account of the System of Heraclitus.
 

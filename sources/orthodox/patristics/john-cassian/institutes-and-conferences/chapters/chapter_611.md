@@ -13,6 +13,7 @@ sequence: 611
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.611]]
 
 The answer, how a lasting friendship can only exist among those who are perfect.
 

@@ -12,6 +12,7 @@ sequence: 35
 ---
 
 # Hebrews 13.17
+[[JohnChr.homilies-on-hebrews.35]]
 
 Homily XXXIV.
 

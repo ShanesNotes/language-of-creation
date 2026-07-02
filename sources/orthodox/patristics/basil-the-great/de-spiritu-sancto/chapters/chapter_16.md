@@ -24,7 +24,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 37
 
-37. Let us then revert to the point raised from the outset, that in
+[[BasilG.de-spiritu-sancto.16:1]] 37. Let us then revert to the point raised from the outset, that in
 all things the Holy Spirit is inseparable and wholly incapable of being
 parted from the Father and the Son. St. Paul, in the passage about the
 gift of tongues, writes to the Corinthians, "If ye all prophesy and
@@ -61,7 +61,7 @@ fountain and cause of the boons.
 
 ### Section 38
 
-38. Moreover, from the things created at the beginning may be learnt
+[[BasilG.de-spiritu-sancto.16:2]] 38. Moreover, from the things created at the beginning may be learnt
 the fellowship of the Spirit with the Father and the Son. The pure,
 intelligent, and supermundane powers are and are styled holy, because
 they have their holiness of the grace given by the Holy Spirit.
@@ -158,7 +158,7 @@ that flows from Him for the completion and perfection of their essence.
 
 ### Section 39
 
-39. But when we speak of the dispensations made for man by our great
+[[BasilG.de-spiritu-sancto.16:3]] 39. But when we speak of the dispensations made for man by our great
 God and Saviour Jesus Christ, [1055] who will gainsay their having been
 accomplished through the grace of the Spirit? Whether you wish to
 examine ancient evidence;--the blessings of the patriarchs, the succour
@@ -191,7 +191,7 @@ in accordance with the division of the gifts that are of the Spirit.
 
 ### Section 40
 
-40. Moreover by any one who carefully uses his reason it will be found
+[[BasilG.de-spiritu-sancto.16:4]] 40. Moreover by any one who carefully uses his reason it will be found
 that even at the moment of the expected appearance of the Lord from
 heaven the Holy Spirit will not, as some suppose, have no functions to
 discharge: on the contrary, even in the day of His revelation, in

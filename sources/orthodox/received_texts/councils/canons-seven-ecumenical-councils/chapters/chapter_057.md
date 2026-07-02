@@ -13,6 +13,7 @@ sequence: 57
 ---
 
 # The Letter of the Same Holy Synod of Ephesus, to the Sacred Synod in Pamphylia Concerning Eustathius Who Had Been Their Metropolitan.
+[[Received.canons-seven-ecumenical-councils.57]]
 
 The Letter of the Same Holy Synod of Ephesus, to the Sacred Synod in Pamphylia Concerning Eustathius Who Had Been Their Metropolitan.
 

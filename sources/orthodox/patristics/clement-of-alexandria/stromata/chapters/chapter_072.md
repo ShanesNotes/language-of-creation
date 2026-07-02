@@ -12,6 +12,7 @@ sequence: 72
 ---
 
 # Chapter X.—Steps to Perfection.
+[[ClemA.stromata.72]]
 
 For knowledge (gnosis), to speak generally, a perfecting of man as man, is consummated by acquaintance with divine things, in character, life, and word, accordant and conformable to itself and to the divine Word. For by it faith is perfected, inasmuch as it is solely by it that the believer becomes perfect. Faith is an internal good, and without searching for God, confesses His existence, and glorifies Him as existent. Whence by starting from this faith, and being developed by it, through the grace of God, the knowledge respecting Him is to be acquired as far as possible.
 

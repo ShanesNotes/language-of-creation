@@ -13,6 +13,7 @@ sequence: 23
 ---
 
 # Ephesians 4:25-27
+[[JohnChr.pauline-epistle-homilies.23]]
 
 Homily XIV.
 

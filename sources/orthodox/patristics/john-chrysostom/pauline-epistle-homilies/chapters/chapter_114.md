@@ -13,6 +13,7 @@ sequence: 114
 ---
 
 # Titus 1:12-14
+[[JohnChr.pauline-epistle-homilies.114]]
 
 Homily III.
 

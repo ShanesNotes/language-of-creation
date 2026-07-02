@@ -12,6 +12,7 @@ sequence: 709
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.709]]
 
 Of the various fruits of penitence.
 

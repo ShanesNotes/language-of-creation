@@ -13,6 +13,7 @@ sequence: 342
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.342]]
 
 Of our very own possessions in which the beauty of the soul is seen or its foulness.
 

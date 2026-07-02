@@ -13,6 +13,7 @@ sequence: 89
 ---
 
 #### Chapter XLIII.
+[[JohnCas.institutes-and-conferences.89]]
 
 Recapitulation of the explanation how a monk can mount up towards perfection.
 

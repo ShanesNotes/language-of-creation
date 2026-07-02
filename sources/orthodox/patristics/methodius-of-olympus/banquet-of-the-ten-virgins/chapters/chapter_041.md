@@ -14,6 +14,7 @@ sequence: 41
 ---
 
 # The Passage Explained; The Queens, the Holy Souls Before the Deluge; The Concubines, the Souls of the Prophets; The Divine Seed for Spiritual Offspring in the Books of the Prophets; The Nuptials of the Word in the Prophets as Though Clandestine.
+[[Meth.banquet-of-the-ten-virgins.41]]
 
 Chapter IV.—The Passage Explained; The Queens, the Holy Souls Before the Deluge; The Concubines, the Souls of the Prophets; The Divine Seed for Spiritual Offspring in the Books of the Prophets; The Nuptials of the Word in the Prophets as Though Clandestine.
 

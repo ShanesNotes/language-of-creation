@@ -12,6 +12,7 @@ sequence: 85
 ---
 
 # John 19.16–18
+[[JohnChr.homilies-on-john.85]]
 
 Homily LXXXV.
 

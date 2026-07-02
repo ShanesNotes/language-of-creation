@@ -13,6 +13,7 @@ sequence: 44
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.44]]
 
 Of the points in which the service held on Sunday differs from what is customary on other days.
 

@@ -12,6 +12,7 @@ sequence: 145
 ---
 
 # The Tenets of the Esseni Continued.
+[[Hippol.refutation-of-all-heresies.145]]
 
 Chapter XIX.—The Tenets of the Esseni Continued.
 

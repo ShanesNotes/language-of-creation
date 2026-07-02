@@ -12,6 +12,7 @@ sequence: 672
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.672]]
 
 Of the founders who originated the order of Cœnobites.
 

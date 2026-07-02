@@ -12,6 +12,7 @@ sequence: 119
 ---
 
 # Socrates; His Philosophy Reproduced by Plato.
+[[Hippol.refutation-of-all-heresies.119]]
 
 Chapter XV.—Socrates; His Philosophy Reproduced by Plato.
 

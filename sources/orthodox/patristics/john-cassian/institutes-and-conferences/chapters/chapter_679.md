@@ -12,6 +12,7 @@ sequence: 679
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.679]]
 
 A question how true patience can be gained.
 

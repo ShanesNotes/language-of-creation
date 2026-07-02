@@ -12,6 +12,7 @@ sequence: 9
 ---
 
 # On the Fast of the Ten Month, VIII.
+[[LeoG.selected-sermons.9]]
 
 Sermon XIX.
 

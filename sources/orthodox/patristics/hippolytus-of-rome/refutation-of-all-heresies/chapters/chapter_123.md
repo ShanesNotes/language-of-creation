@@ -12,6 +12,7 @@ sequence: 123
 ---
 
 # The System of Saturnilus.
+[[Hippol.refutation-of-all-heresies.123]]
 
 Chapter XVI.—The System of Saturnilus.
 

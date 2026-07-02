@@ -12,6 +12,7 @@ sequence: 59
 ---
 
 # Elucidations.
+[[Hippol.refutation-of-all-heresies.59]]
 
 Elucidations.
 

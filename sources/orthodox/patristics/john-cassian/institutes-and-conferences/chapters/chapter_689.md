@@ -12,6 +12,7 @@ sequence: 689
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.689]]
 
 Of the advantages of the desert.
 

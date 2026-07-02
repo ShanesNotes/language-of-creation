@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 # How the silent and the talkative are to be admonished.
+[[GrgDial.book-of-pastoral-rule.38]]
 
 Chapter XIV.
 

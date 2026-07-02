@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 # John 6.1,4
+[[JohnChr.homilies-on-john.42]]
 
 Homily XLII.
 

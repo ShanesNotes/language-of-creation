@@ -13,6 +13,7 @@ sequence: 49
 ---
 
 # Philippians 4:4-7
+[[JohnChr.pauline-epistle-homilies.49]]
 
 Homily XIV.
 

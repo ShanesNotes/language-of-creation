@@ -12,6 +12,7 @@ sequence: 68
 ---
 
 # Concerning our Lord's Praying.
+[[JohnDm.exposition-of-the-orthodox-faith.68]]
 
 Chapter XXIV.—Concerning our Lord’s Praying.
 

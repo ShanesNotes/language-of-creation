@@ -12,6 +12,7 @@ sequence: 313
 ---
 
 # Of the Holy Trinity, the Incarnation, the invocation of Saints, and their Images.
+[[BasilG.letters-supplement.313]]
 
 Letter CCCLX.
 

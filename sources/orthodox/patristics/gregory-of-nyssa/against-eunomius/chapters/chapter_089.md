@@ -16,6 +16,7 @@ sequence: 89
 ---
 
 # He then gives a notable explanation of the saying of the Lord to Philip, “He that hath seen Me hath seen the Father;” and herein he excellently discusses the suffering of the Lord in His love to man, and the impassibility, creative power, and providence of the Father, and the composite nature of men, and their resolution into the elements of which they were composed.
+[[GrgNy.against-eunomius.89]]
 
 §3. He then gives a notable explanation of the saying of the Lord to Philip, “He that hath seen Me hath seen the Father;” and herein he excellently discusses the suffering of the Lord in His love to man, and the impassibility, creative power, and providence of the Father, and the composite nature of men, and their resolution into the elements of which they were composed.
 

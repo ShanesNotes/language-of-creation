@@ -13,5 +13,6 @@ sequence: 22
 ---
 
 # 22. Another.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.22]]
 
 For yourselves know our entrance in unto you that it was not in vain, but after that we had suffered many things before and been reviled as ye know in Philippi, we were bold in our God to speak unto you the Gospel of God. Lo speaking in God, he made mention of the Gospel of God, who preaches Christ to the Gentiles.

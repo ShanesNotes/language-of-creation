@@ -12,6 +12,7 @@ sequence: 504
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.504]]
 
 Of the Lord’s Prayer.
 

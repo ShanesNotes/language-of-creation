@@ -12,6 +12,7 @@ sequence: 322
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.322]]
 
 Of the call of the Apostle Paul.
 

@@ -12,6 +12,7 @@ sequence: 64
 ---
 
 # Homily XXVIII
+[[JohnChr.homilies-on-romans-and-corinthians.64]]
 
 Homily XXVIII.
 

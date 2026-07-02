@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 # On Whitsuntide, I.
+[[LeoG.selected-sermons.39]]
 
 Sermon LXXV.
 

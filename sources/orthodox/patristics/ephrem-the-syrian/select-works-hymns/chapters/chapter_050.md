@@ -12,6 +12,7 @@ sequence: 50
 ---
 
 # Hymn I.
+[[EphS.select-works-hymns.50]]
 
 Hymns on the Nativity.
 

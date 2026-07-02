@@ -13,6 +13,7 @@ sequence: 116
 ---
 
 # Titus 2:11-14
+[[JohnChr.pauline-epistle-homilies.116]]
 
 Homily V.
 

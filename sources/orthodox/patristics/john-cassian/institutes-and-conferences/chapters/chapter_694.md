@@ -12,6 +12,7 @@ sequence: 694
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.694]]
 
 Of those who while still imperfect retire into the desert.
 

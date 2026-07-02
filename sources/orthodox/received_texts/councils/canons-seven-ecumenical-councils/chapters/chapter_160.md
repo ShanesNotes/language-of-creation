@@ -12,6 +12,7 @@ sequence: 160
 ---
 
 # Canon LXV.
+[[Received.canons-seven-ecumenical-councils.160]]
 
 Canon LXV.
 

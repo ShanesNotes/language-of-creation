@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # Hebrews 6.13—16
+[[JohnChr.homilies-on-hebrews.12]]
 
 Homily XI.
 

@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 ### Chapter XV.—Salutations.
+[[IgnAnt.epistles.39]]
 
 The Ephesians from Smyrna (whence I also write to you), who are here for the glory of God, as ye also are, who have in all things refreshed me, salute you, along with Polycarp, the bishop of the Smyrnæans. The rest of the Churches, in honour of Jesus Christ, also salute you. Fare ye well in the harmony of God, ye who have obtained the inseparable Spirit, who is Jesus Christ.
 

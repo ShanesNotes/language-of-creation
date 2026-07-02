@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 ### CAPUT IX.
+[[DionAr.works.39]]
 
 Concerning the Principalities, Archangels, and Angels, and concerning their last Hierarchy.
 

@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # System of the Astrologers; Sidereal Influence; Configuration of the Stars.
+[[Hippol.refutation-of-all-heresies.1]]
 
 Book IV.
 

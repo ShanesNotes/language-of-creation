@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 # Homily III
+[[JohnChr.homilies-on-romans-and-corinthians.39]]
 
 Homily III.
 

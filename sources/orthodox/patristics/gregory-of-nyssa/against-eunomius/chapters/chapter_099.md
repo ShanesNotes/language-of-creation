@@ -15,6 +15,7 @@ sequence: 99
 ---
 
 # He then discusses the “willing” of the Father concerning the generation of the Son, and shows that the object of that good will is from eternity, which is the Son, existing in the Father, and being closely related to the process of willing, as the ray to the flame, or the act of seeing to the eye.
+[[GrgNy.against-eunomius.99]]
 
 §2. He then discusses the “willing” of the Father concerning the generation of the Son, and shows that the object of that good will is from eternity, which is the Son, existing in the Father, and being closely related to the process of willing, as the ray to the flame, or the act of seeing to the eye.
 

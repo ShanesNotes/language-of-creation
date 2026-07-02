@@ -12,6 +12,7 @@ sequence: 344
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.344]]
 
 That none can become perfect merely through the first grade of renunciation.
 

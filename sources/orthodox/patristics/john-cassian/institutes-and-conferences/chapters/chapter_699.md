@@ -13,6 +13,7 @@ sequence: 699
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.699]]
 
 A question whether chastity ought to be ascertained just as the other feelings.
 

@@ -13,6 +13,7 @@ sequence: 33
 ---
 
 # The soul of man, being intellectual, can know God of itself, if it be true to its own nature.
+[[AthanG.against-the-heathen.33]]
 
 Part II.
 

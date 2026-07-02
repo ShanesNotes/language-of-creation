@@ -12,6 +12,7 @@ sequence: 95
 ---
 
 # To a soldier.
+[[BasilG.letters-supplement.95]]
 
 Letter CVI.
 

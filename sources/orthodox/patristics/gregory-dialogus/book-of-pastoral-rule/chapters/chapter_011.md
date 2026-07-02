@@ -12,6 +12,7 @@ sequence: 11
 ---
 
 # That the ruler should be discreet in keeping silence, profitable in speech.
+[[GrgDial.book-of-pastoral-rule.11]]
 
 Chapter IV.
 

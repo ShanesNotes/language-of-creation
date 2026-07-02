@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. I remember our old conversations with one another, and am forgetful
+[[BasilG.letters-selected.150:1]] 1. I remember our old conversations with one another, and am forgetful
 neither of what I said, nor of what you said. And now public life has
 no hold upon me. For although I am the same in heart and have not yet
 put off the old man, nevertheless, outwardly and by withdrawing myself
@@ -60,7 +60,7 @@ that I have told you.
 
 ### Section 2
 
-2. Since you have mentioned our bond, and have announced that you mean
+[[BasilG.letters-selected.150:2]] 2. Since you have mentioned our bond, and have announced that you mean
 to prosecute, you have made me laugh in this my dejection, because you
 are still an advocate and do not give up your shrewdness. I hold,
 unless, indeed, like an ignorant man, I am quite missing the truth,
@@ -85,7 +85,7 @@ which brings me under such a charge.
 
 ### Section 3
 
-3. I was lately at Cæsarea, in order to learn what was going on
+[[BasilG.letters-selected.150:3]] 3. I was lately at Cæsarea, in order to learn what was going on
 there. I was unwilling to remain in the city itself, and betook myself
 to the neighbouring hospital, that I might get there what information I
 wanted. According to his custom the very godly bishop visited it, and
@@ -116,7 +116,7 @@ deserving no pity on the ground of want.
 
 ### Section 4
 
-4. He was moreover the first to speak shortly, as befits the
+[[BasilG.letters-selected.150:4]] 4. He was moreover the first to speak shortly, as befits the
 importance of the subject, about some of the daily duties of life. As
 to this I should wish you to hear from himself, for it would not be
 right for me to weaken the force of his lessons. I would pray that we

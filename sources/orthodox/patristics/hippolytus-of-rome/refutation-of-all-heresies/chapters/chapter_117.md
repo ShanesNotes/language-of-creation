@@ -12,6 +12,7 @@ sequence: 117
 ---
 
 # The Tenets of the Esseni Continued.
+[[Hippol.refutation-of-all-heresies.117]]
 
 Chapter XV.—The Tenets of the Esseni Continued.
 

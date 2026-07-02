@@ -13,6 +13,7 @@ sequence: 33
 ---
 
 # 33. Another.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.33]]
 
 The Prophet Habaccuc says, O Lord, I have heard Thy hearing and feared, I have thought on Thy works and shuddered. In the midst of the two living creatures shalt Thou be known, in the coming of the times shalt Thou be shewn, while my soul was troubled, shalt Thou in anger remember mercy. God shall come from Teman, the Holy One from mount Paran. How shall He be known in the midst of the two living creatures? for when He had been born of a woman and had lived even unto the time of the Precious Cross, by the grace of God (as saith blessed Paul) did He by His Body taste death for every man. But since He was by Nature God, He rose again unto everlasting life. He therefore is known, Who for us endured the Precious Cross, in the midst of the two living creatures. And Himself says somewhere to the Jews, When ye have lifted up the son of man, then shall ye know that I am. But how, calling Him also God, does he fore-announce that He shall come from Teman and from mount Paran? Teman is interpreted South: for Christ was manifested, not from northern regions, but from the southern Judaea, wherein Bethlehem is.
 

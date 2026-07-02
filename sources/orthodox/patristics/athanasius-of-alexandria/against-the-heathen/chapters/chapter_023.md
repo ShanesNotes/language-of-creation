@@ -13,6 +13,7 @@ sequence: 23
 ---
 
 # The idea of communications through angels involves yet wilder inconsistency, nor does it, even if true, justify the worship of the image.
+[[AthanG.against-the-heathen.23]]
 
 §21. The idea of communications through angels involves yet wilder inconsistency, nor does it, even if true, justify the worship of the image.
 

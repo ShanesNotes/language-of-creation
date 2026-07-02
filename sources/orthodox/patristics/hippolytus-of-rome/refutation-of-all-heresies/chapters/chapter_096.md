@@ -12,6 +12,7 @@ sequence: 96
 ---
 
 # The Docetæ.
+[[Hippol.refutation-of-all-heresies.96]]
 
 Chapter XII.—The Docetæ.
 

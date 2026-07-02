@@ -12,6 +12,7 @@ sequence: 21
 ---
 
 # Letter II. To the same Gaius Therapeutes.
+[[DionAr.works.21]]
 
 LETTER II. To the same Gaius Therapeutes.
 

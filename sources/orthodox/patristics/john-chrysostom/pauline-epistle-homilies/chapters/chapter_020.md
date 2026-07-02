@@ -13,6 +13,7 @@ sequence: 20
 ---
 
 # Ephesians 4:4-7
+[[JohnChr.pauline-epistle-homilies.20]]
 
 Homily XI.
 

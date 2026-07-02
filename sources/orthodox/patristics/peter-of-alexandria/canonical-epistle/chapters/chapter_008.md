@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # Canon VIII.
+[[PetAlx.canonical-epistle.8]]
 
 Canon VIII.
 

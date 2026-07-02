@@ -12,6 +12,7 @@ sequence: 185
 ---
 
 # The Elchasaites.
+[[Hippol.refutation-of-all-heresies.185]]
 
 Chapter XXV.—The Elchasaites.
 

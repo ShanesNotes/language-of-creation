@@ -14,6 +14,7 @@ sequence: 781
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.781]]
 
 A question why the neighbourhood of our kinsfolk is considered to interfere with us, whereas it does not interfere in the case of those living in Egypt.
 

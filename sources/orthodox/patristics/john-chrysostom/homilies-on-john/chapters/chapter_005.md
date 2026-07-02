@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # John 1.3
+[[JohnChr.homilies-on-john.5]]
 
 Homily V.
 

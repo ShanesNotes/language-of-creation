@@ -12,6 +12,7 @@ sequence: 78
 ---
 
 # Letter LXXVII.
+[[GrgNa.select-letters.78]]
 
 §7. To Theodore, Bishop of Tyana.
 

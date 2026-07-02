@@ -12,6 +12,7 @@ sequence: 494
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.494]]
 
 Of the different characters of prayer.
 

@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 # Treatise XLIV
+[[IsaacS.mystic-treatises.42]]
 
 CONCERNING HOW MANY DEGREES KNOWLEDGE HAS AND CONGERNING THE DEGREES OF FAITH
 

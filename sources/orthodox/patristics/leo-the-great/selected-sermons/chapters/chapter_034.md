@@ -12,6 +12,7 @@ sequence: 34
 ---
 
 # On the Passion, XVII.: delivered on the Wednesday.
+[[LeoG.selected-sermons.34]]
 
 Sermon LXVIII.
 

@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # Several ways of controverting his quibbling syllogisms.
+[[GrgNy.against-eunomius.41]]
 
 §38. Several ways of controverting his quibbling syllogisms.
 

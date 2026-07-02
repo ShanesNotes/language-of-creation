@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 # Simon Magus.
+[[Hippol.refutation-of-all-heresies.13]]
 
 Chapter II.—Simon Magus.
 

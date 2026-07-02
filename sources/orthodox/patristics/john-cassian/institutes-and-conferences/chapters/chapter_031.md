@@ -13,6 +13,7 @@ sequence: 31
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.31]]
 
 How he who rouses them for prayer ought to call them at the usual time.
 

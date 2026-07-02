@@ -12,6 +12,7 @@ sequence: 748
 ---
 
 #### Chapter XXXIV.
+[[JohnCas.institutes-and-conferences.748]]
 
 How a man can be shown to be under grace.
 

@@ -12,6 +12,7 @@ sequence: 154
 ---
 
 # The Academics; Difference of Opinion Among Them.
+[[Hippol.refutation-of-all-heresies.154]]
 
 Chapter XX.—The Academics; Difference of Opinion Among Them.
 

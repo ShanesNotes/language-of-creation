@@ -12,6 +12,7 @@ sequence: 189
 ---
 
 # Conclusion to the Work Explained.
+[[Hippol.refutation-of-all-heresies.189]]
 
 Chapter XXVI.—Conclusion to the Work Explained.
 

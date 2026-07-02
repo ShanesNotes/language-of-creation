@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 ### CAPUT VIII.
+[[DionAr.works.38]]
 
 Concerning Lordships and Powers and Authorities, and concerning their middle Hierarchy.
 

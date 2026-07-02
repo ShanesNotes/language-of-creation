@@ -13,6 +13,7 @@ sequence: 51
 ---
 
 # Aristotle's Cosmogony; His “Psychology;” His “Entelecheia;” His Theology; His Ethics; Basilides Follows Aristotle.
+[[Hippol.refutation-of-all-heresies.51]]
 
 Chapter VII.—Aristotle’s Cosmogony; His “Psychology;” His “Entelecheia;” His Theology; His Ethics; Basilides Follows Aristotle.
 

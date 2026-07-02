@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. In all things we find that the providence exercised by our good God
+[[BasilG.letters-selected.265:1]] 1. In all things we find that the providence exercised by our good God
 over His Churches is mighty, and that thus the very things which seem
 to be gloomy, and do not turn out as we should like, are ordained for
 the advantage of most, in the hidden wisdom of God, and in the
@@ -48,7 +48,7 @@ omitted in my letter.
 
 ### Section 2
 
-2. I have been specially moved to desire union with you by the report
+[[BasilG.letters-selected.265:2]] 2. I have been specially moved to desire union with you by the report
 of the zeal of your reverences in the cause of orthodoxy. The
 constancy of your hearts has been stirred neither by multiplicity of
 books nor by variety of ingenious arguments. You have on the contrary,
@@ -114,7 +114,7 @@ be published abroad, and his repentance made known to his brethren.
 
 ### Section 3
 
-3. It is also desirable that I should remind your reverence about the
+[[BasilG.letters-selected.265:3]] 3. It is also desirable that I should remind your reverence about the
 followers of Marcellus, in order that you may decide nothing in their
 case rashly or inconsiderately. On account of his impious doctrines he
 has gone out from the Church. [3207] It is therefore necessary that

@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Preface to Homilies on Romans.
+[[JohnChr.homilies-on-romans-and-corinthians.2]]
 
 Preface to Homilies on Romans.
 

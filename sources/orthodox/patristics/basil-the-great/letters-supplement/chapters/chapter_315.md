@@ -12,6 +12,7 @@ sequence: 315
 ---
 
 # Basil to Urbicius the monk, concerning continency.
+[[BasilG.letters-supplement.315]]
 
 Letter CCCLXVI.
 

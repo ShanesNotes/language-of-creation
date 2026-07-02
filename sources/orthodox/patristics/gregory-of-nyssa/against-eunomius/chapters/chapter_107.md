@@ -15,6 +15,7 @@ sequence: 107
 ---
 
 # Then, having shown that Eunomius' calumny against the great Basil, that he called the Only-begotten “Ungenerate,” is false, and having again with much ingenuity discussed the eternity, being, and endlessness of the Only-begotten, and the creation of light and of darkness, he concludes the book.
+[[GrgNy.against-eunomius.107]]
 
 §4. Then, having shown that Eunomius’ calumny against the great Basil, that he called the Only-begotten “Ungenerate,” is false, and having again with much ingenuity discussed the eternity, being, and endlessness of the Only-begotten, and the creation of light and of darkness, he concludes the book.
 

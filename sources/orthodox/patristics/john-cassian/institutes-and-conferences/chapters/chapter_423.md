@@ -12,6 +12,7 @@ sequence: 423
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.423]]
 
 How even celestial powers above are capable of change.
 

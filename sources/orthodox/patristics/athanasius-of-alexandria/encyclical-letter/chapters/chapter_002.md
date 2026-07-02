@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Circular Letter.
+[[AthanG.encyclical-letter.2]]
 
 Circular Letter.
 

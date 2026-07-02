@@ -12,6 +12,7 @@ sequence: 45
 ---
 
 # On the Fast of the Seventh Month, III.
+[[LeoG.selected-sermons.45]]
 
 Sermon LXXXVIII.
 

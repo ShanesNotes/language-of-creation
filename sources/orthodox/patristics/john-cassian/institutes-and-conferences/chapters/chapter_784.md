@@ -13,6 +13,7 @@ sequence: 784
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.784]]
 
 A question whether it is bad for a monk to have his wants supplied by his kinsfolk.
 

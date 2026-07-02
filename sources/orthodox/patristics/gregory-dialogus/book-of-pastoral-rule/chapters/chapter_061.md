@@ -13,6 +13,7 @@ sequence: 61
 ---
 
 # Of the exhortation to be applied to one person, who labours under contrary passions.
+[[GrgDial.book-of-pastoral-rule.61]]
 
 Chapter XXXVII.
 

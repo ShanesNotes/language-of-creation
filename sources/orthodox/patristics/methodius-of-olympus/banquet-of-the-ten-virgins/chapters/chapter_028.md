@@ -12,6 +12,7 @@ sequence: 28
 ---
 
 # Far Best to Cultivate Virtue from Boyhood.
+[[Meth.banquet-of-the-ten-virgins.28]]
 
 Chapter III.—Far Best to Cultivate Virtue from Boyhood.
 

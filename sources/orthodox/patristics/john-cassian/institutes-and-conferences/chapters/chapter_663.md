@@ -13,6 +13,7 @@ sequence: 663
 ---
 
 #### Chapter XXVIII.
+[[JohnCas.institutes-and-conferences.663]]
 
 The answer telling in what cases the determination is to be kept fixedly, and in what cases it may be broken if need be.
 

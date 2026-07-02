@@ -13,6 +13,7 @@ sequence: 54
 ---
 
 # How those are to be admonished who abstain not from the sins which they bewail, and those who, abstaining from them, bewail them not.
+[[GrgDial.book-of-pastoral-rule.54]]
 
 Chapter XXX.
 

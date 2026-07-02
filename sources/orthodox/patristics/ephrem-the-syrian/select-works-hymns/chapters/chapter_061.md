@@ -12,6 +12,7 @@ sequence: 61
 ---
 
 # Hymn XII.
+[[EphS.select-works-hymns.61]]
 
 Hymn XII.
 

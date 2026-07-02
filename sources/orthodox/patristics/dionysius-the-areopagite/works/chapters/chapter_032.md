@@ -12,6 +12,7 @@ sequence: 32
 ---
 
 ### CAPUT II.
+[[DionAr.works.32]]
 
 That Divine and Heavenly things are appropriately revealed, even through dissimilar symbols.
 

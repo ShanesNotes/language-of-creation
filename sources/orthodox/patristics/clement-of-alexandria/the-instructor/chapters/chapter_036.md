@@ -12,6 +12,7 @@ sequence: 36
 ---
 
 # Chap. XII.—On Shoes.
+[[ClemA.the-instructor.36]]
 
 Women fond of display act in the same manner with regard to shoes, showing also in this matter great luxuriousness. Base, in truth, are those sandals on which golden ornaments are fastened; but they are thought worth having nails driven into the soles in winding rows. Many, too, carve on them amorous embraces, as if they would by their walk communicate to the earth harmonious movement, and impress on it the wantonness of their spirit. Farewell, therefore, must be bidden to gold-plated and jewelled mischievous devices of sandals, and Attic and Sicyonian half-boots, and Persian and Tyrrhenian buskins; and setting before us the right aim, as is the habit with our truth, we are bound to select what is in accordance with nature.
 

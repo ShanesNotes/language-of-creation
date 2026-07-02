@@ -12,6 +12,7 @@ sequence: 30
 ---
 
 # Letter XI. Dionysius to Apollophanes, Philosopher.
+[[DionAr.works.30]]
 
 LETTER XI. Dionysius to Apollophanes, Philosopher.
 

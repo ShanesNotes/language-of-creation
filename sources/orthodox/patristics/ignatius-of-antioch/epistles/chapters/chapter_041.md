@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 ### Chapter I.—Acknowledgment of their excellence.
+[[IgnAnt.epistles.41]]
 
 I know that ye possess an unblameable and sincere mind in patience, and that not only in present practice, but according to inherent nature, as Polybius your bishop has shown me, who has come to Smyrna by the will of God and Jesus Christ, and so sympathized in the joy which I, who am bound in Christ Jesus, possess, that I beheld your whole multitude in him. Having therefore received through him the testimony of your good-will, according to God, I gloried to find you, as I knew you were, the followers of God.
 

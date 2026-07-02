@@ -12,6 +12,7 @@ sequence: 22
 ---
 
 # Canon XIV.
+[[Received.canons-seven-ecumenical-councils.22]]
 
 Canon XIV.
 

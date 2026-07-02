@@ -13,6 +13,7 @@ sequence: 3
 ---
 
 # 3. What is Jesus.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.3]]
 
 By the force of the ideas whereby we are bound to speak of One Son of God, Christ and Emmanuel and Jesus are the Same, and this name too from the fact, for He shall save (it says) His people from their sins. For just as the name Emmanuel meant, that the Word of God through His Birth of a woman was made with us; and Christ again, that made Man. He is said to be anointed as we in human wise; so too Jesus, that He saved us His people, which specially proves Him to be truly God and by Nature Lord of all. For the creature is not said to belong to a mere man, but rather it will befit to say that all things are the Only-Begotten's even though He was made Man.
 

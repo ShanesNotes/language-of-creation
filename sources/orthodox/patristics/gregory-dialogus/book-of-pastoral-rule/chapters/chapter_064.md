@@ -12,6 +12,7 @@ sequence: 64
 ---
 
 # Of the work and the voice of preaching.
+[[GrgDial.book-of-pastoral-rule.64]]
 
 Chapter XL.
 

@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 28
 
-28. Let no one be misled by the fact of the apostle's frequently
+[[BasilG.de-spiritu-sancto.12:1]] 28. Let no one be misled by the fact of the apostle's frequently
 omitting the name of the Father and of the Holy Spirit when making
 mention of baptism, or on this account imagine that the invocation of
 the names is not observed. "As many of you," he says, "as were

@@ -13,6 +13,7 @@ sequence: 60
 ---
 
 # In reply to those who say “If man has two natures and two energies, Christ must be held to have three natures and as many energies.”
+[[JohnDm.exposition-of-the-orthodox-faith.60]]
 
 Chapter XVI.—In reply to those who say“If man has two natures and two energies, Christ must be held to have three natures and as many energies.”
 

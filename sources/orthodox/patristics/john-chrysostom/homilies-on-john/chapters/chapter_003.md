@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # John 1.1
+[[JohnChr.homilies-on-john.3]]
 
 Homily III.
 

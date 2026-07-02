@@ -12,6 +12,7 @@ sequence: 51
 ---
 
 # Excursus on Pelagianism.
+[[Received.canons-seven-ecumenical-councils.51]]
 
 Excursus on Pelagianism.
 

@@ -12,6 +12,7 @@ sequence: 57
 ---
 
 # Homily XXI
+[[JohnChr.homilies-on-romans-and-corinthians.57]]
 
 Homily XXI.
 

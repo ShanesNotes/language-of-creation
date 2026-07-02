@@ -13,6 +13,7 @@ sequence: 437
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.437]]
 
 The answer how it is that unclean spirits can lord it over those possessed.
 

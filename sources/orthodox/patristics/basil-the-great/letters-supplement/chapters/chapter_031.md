@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # Without address.
+[[BasilG.letters-supplement.31]]
 
 Letter XXXV.
 

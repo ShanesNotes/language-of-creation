@@ -13,6 +13,7 @@ sequence: 231
 ---
 
 # The Astrotheosophists; Aratus Imitated by the Heresiarchs; His System of the Disposition of the Stars.
+[[Hippol.refutation-of-all-heresies.231]]
 
 Chapter XLVI.—The Astrotheosophists; Aratus Imitated by the Heresiarchs; His System of the Disposition of the Stars.
 

@@ -13,6 +13,7 @@ sequence: 385
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.385]]
 
 Of the manner of the temptation in which our Lord was attacked by the devil.
 

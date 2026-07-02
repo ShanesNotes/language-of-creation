@@ -12,6 +12,7 @@ sequence: 70
 ---
 
 # The Dispensation of Grace in Paul the Apostle.
+[[Meth.banquet-of-the-ten-virgins.70]]
 
 Chapter IX.—The Dispensation of Grace in Paul the Apostle.
 

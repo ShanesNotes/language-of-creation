@@ -12,6 +12,7 @@ sequence: 247
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.247]]
 
 Remedies by which we can overcome vainglory.
 

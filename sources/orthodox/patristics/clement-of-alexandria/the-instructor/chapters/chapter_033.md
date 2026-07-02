@@ -12,6 +12,7 @@ sequence: 33
 ---
 
 # Chapter XI.—On Clothes.
+[[ClemA.the-instructor.33]]
 
 Wherefore neither are we to provide for ourselves costly clothing any more than variety of food. The Lord Himself, therefore, dividing His precepts into what relates to the body, the soul, and thirdly, external things, counsels us to provide external things on account of the body; and manages the body by the soul (ψυκή), and disciplines the soul, saying, “Take no thought for your life (ψυκῆ) what ye shall eat; nor yet for your body, what ye shall put on; for the life is more than meat, and the body more than raiment.” And He adds a plain example of instruction: “Consider the ravens: for they neither sow nor reap, which have neither storehouse nor barn; and God feedeth them.” “Are ye not better than the fowls?” Thus far as to food. Similarly He enjoins with respect to clothing, which belongs to the third division, that of things external, saying, “Consider the lilies, how they spin not, nor weave. But I say unto you, that not even Solomon was arrayed as one of these.”” And Solomon the king plumed himself exceedingly on his riches.
 

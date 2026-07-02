@@ -12,6 +12,7 @@ sequence: 200
 ---
 
 # Method of Poisoning Goats.
+[[Hippol.refutation-of-all-heresies.200]]
 
 Chapter XXXI.—Method of Poisoning Goats.
 

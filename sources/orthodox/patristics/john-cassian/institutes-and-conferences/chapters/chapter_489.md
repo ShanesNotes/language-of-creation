@@ -12,6 +12,7 @@ sequence: 489
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.489]]
 
 How pure and sincere prayer can be gained.
 

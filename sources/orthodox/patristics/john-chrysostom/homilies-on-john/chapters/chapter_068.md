@@ -12,6 +12,7 @@ sequence: 68
 ---
 
 # John 12.34
+[[JohnChr.homilies-on-john.68]]
 
 Homily LXVIII.
 

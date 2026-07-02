@@ -13,6 +13,7 @@ sequence: 291
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.291]]
 
 Of the main effort towards the contemplation of things and an illustration from the case of Martha and Mary.
 

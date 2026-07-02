@@ -13,6 +13,7 @@ sequence: 69
 ---
 
 # 1 Thessalonians 4:1-3
+[[JohnChr.pauline-epistle-homilies.69]]
 
 Homily V.
 

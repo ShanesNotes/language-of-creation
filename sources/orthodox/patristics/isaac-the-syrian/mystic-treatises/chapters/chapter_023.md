@@ -12,6 +12,7 @@ sequence: 23
 ---
 
 # Treatise XXIV
+[[IsaacS.mystic-treatises.23]]
 
 ON THE THINGS A BROTHER IS PROVIDED WITH IN HIS CELL
 

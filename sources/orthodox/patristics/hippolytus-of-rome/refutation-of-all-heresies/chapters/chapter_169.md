@@ -12,6 +12,7 @@ sequence: 169
 ---
 
 # Type of Those Born Under Capricorn.
+[[Hippol.refutation-of-all-heresies.169]]
 
 Chapter XXIV.—Type of Those Born Under Capricorn.
 

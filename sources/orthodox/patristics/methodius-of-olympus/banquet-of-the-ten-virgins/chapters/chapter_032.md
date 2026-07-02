@@ -13,6 +13,7 @@ sequence: 32
 ---
 
 # The Bramble and the Agnos the Symbol of Chastity; The Four Gospels, that Is, Teachings or Laws, Instructing to Salvation.
+[[Meth.banquet-of-the-ten-virgins.32]]
 
 Chapter III.—The Bramble and the Agnos the Symbol of Chastity; The Four Gospels, that Is, Teachings or Laws, Instructing to Salvation.
 

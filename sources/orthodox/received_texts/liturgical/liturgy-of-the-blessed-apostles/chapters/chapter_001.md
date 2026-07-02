@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 ### The Liturgy of the Blessed Apostles.
+[[Liturg.liturgy-of-the-blessed-apostles.1]]
 
 I.First: Glory to God in the highest, etc. Our Father which art in heaven.
 

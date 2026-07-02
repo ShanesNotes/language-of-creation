@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 19
 
- (19) All these things the Savior thought fit to do, so that,
+[[AthanG.on-the-incarnation.4:1]]  (19) All these things the Savior thought fit to do, so that,
  recognizing His bodily acts as works of God, men who were blind to His
  presence in creation might regain knowledge of the Father. For, as I
  said before, who that saw His authority over evil spirits and their
@@ -43,7 +43,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 20
 
- (20) We have dealt as far as circumstances and our own understanding
+[[AthanG.on-the-incarnation.4:2]]  (20) We have dealt as far as circumstances and our own understanding
  permit with the reason for His bodily manifestation. We have seen that
  to change the corruptible to incorruption was proper to none other than
  the Savior Himself, Who in the beginning made all things out of
@@ -83,7 +83,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 21
 
- (21) Have no fears then. Now that the common Savior of all has died on
+[[AthanG.on-the-incarnation.4:3]]  (21) Have no fears then. Now that the common Savior of all has died on
  our behalf, we who believe in Christ no longer die, as men died
  aforetime, in fulfillment of the threat of the law. That condemnation
  has come to an end; and now that, by the grace of the resurrection,
@@ -133,7 +133,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 22
 
- (22) Someone else might say, perhaps, that it would have been better
+[[AthanG.on-the-incarnation.4:4]]  (22) Someone else might say, perhaps, that it would have been better
  for the Lord to have avoided the designs of the Jews against Him, and
  so to have guarded His body from death altogether. But see how
  unfitting this also would have been for Him. Just as it would not have
@@ -167,7 +167,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 23
 
- (23) Then, again, suppose without any illness He had just concealed His
+[[AthanG.on-the-incarnation.4:5]]  (23) Then, again, suppose without any illness He had just concealed His
  body somewhere, and then suddenly reappeared and said that He had risen
  from the dead. He would have been regarded merely as a teller of tales,
  and because there was no witness of His death, nobody would believe His
@@ -194,7 +194,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 24
 
- (24) There are some other possible objections that must be answered.
+[[AthanG.on-the-incarnation.4:6]]  (24) There are some other possible objections that must be answered.
  Some might urge that, even granting the necessity of a public death for
  subsequent belief in the resurrection, it would surely have been better
  for Him to have arranged an honorable death for Himself, and so to have
@@ -227,7 +227,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 25
 
- (25) So much for the objections of those outside the Church. But if any
+[[AthanG.on-the-incarnation.4:7]]  (25) So much for the objections of those outside the Church. But if any
  honest Christian wants to know why He suffered death on the cross and
  not in some other way, we answer thus: in no other way was it expedient
  for us, indeed the Lord offered for our sakes the one death that was

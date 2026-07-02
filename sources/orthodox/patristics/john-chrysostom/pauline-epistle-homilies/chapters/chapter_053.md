@@ -13,6 +13,7 @@ sequence: 53
 ---
 
 # Colossians 1:9,10
+[[JohnChr.pauline-epistle-homilies.53]]
 
 Homily II.
 

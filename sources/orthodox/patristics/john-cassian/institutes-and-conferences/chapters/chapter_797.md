@@ -12,6 +12,7 @@ sequence: 797
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.797]]
 
 The answer with the explanation of the saying.
 

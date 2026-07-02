@@ -12,6 +12,7 @@ sequence: 84
 ---
 
 # Several Other Things Turned Against the Same Mathematicians.
+[[Meth.banquet-of-the-ten-virgins.84]]
 
 Chapter XVI.—Several Other Things Turned Against the Same Mathematicians.
 

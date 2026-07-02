@@ -12,6 +12,7 @@ sequence: 70
 ---
 
 # Elchasai Derived His System from Pythagoras; Practised Incantations.
+[[Hippol.refutation-of-all-heresies.70]]
 
 Chapter IX.—Elchasai Derived His System from Pythagoras; Practised Incantations.
 

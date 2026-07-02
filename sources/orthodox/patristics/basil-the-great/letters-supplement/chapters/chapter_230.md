@@ -12,6 +12,7 @@ sequence: 230
 ---
 
 # To Eusebius, my comrade, to recommend Cyriacus the presbyter.
+[[BasilG.letters-supplement.230]]
 
 Letter CCLXXI.
 

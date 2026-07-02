@@ -13,6 +13,7 @@ sequence: 349
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.349]]
 
 That the understanding, by means of which we can recognize God’s commands, and the performance of a good will are both gifts from the Lord.
 

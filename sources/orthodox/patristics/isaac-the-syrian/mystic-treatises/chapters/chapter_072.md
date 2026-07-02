@@ -12,6 +12,7 @@ sequence: 72
 ---
 
 # Treatise LXXV
+[[IsaacS.mystic-treatises.72]]
 
 ON HIDDEN STATES AND THE POWERS AND INFLUENCES WHICH ARE IN THEM
 

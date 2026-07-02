@@ -12,6 +12,7 @@ sequence: 86
 ---
 
 # To Theodore, Archbishop of Tyana.
+[[GrgNa.select-letters.86]]
 
 Ep. CLVII. To Theodore, Archbishop of Tyana.
 

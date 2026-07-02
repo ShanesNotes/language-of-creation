@@ -12,6 +12,7 @@ sequence: 98
 ---
 
 # Homily XVII
+[[JohnChr.homilies-on-romans-and-corinthians.98]]
 
 Homily XVII.
 

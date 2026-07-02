@@ -12,6 +12,7 @@ sequence: 52
 ---
 
 # John 7.45,46
+[[JohnChr.homilies-on-john.52]]
 
 Homily LII.
 

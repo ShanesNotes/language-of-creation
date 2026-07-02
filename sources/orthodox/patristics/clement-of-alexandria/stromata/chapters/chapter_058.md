@@ -12,6 +12,7 @@ sequence: 58
 ---
 
 # Chapter VIII.—The Method of Classifying Things and Names.
+[[ClemA.stromata.58]]
 
 In language there are three things:—Names, which are primarily the symbols of conceptions, and by consequence also of subjects. Second, there are Conceptions, which are the likenesses and impressions of the subjects. Whence in all, the conceptions are the same; in consequence of the same impression being produced by the subjects in all. But the names are not so, on account of the difference of languages. And thirdly, the Subject-matters by which the Conceptions are impressed in us.
 

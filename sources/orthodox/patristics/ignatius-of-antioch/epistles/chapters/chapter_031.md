@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 ### Chapter VII.—Do nothing without the bishop and presbyters.
+[[IgnAnt.epistles.31]]
 
 As therefore the Lord did nothing without the Father, being united to Him, neither by Himself nor by the apostles, so neither do ye anything without the bishop and presbyters. Neither endeavour that anything appear reasonable and proper to yourselves apart; but being come together into the same place, let there be one prayer, one supplication, one mind, one hope, in love and in joy undefiled. There is one Jesus Christ, than whom nothing is more excellent. Do ye therefore all run together as into one temple of God, as to one altar, as to one Jesus Christ, who came forth from one Father, and is with and has gone to one.
 

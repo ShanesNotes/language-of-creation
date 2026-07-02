@@ -46,7 +46,7 @@ were under the law, that we might receive the adoption of sons." [3173]
 
 ### Section 2
 
-2. If, then, the sojourn of the Lord in flesh has never taken place,
+[[BasilG.letters-selected.261:1]] 2. If, then, the sojourn of the Lord in flesh has never taken place,
 the Redeemer [3174] paid not the fine to death on our behalf, nor
 through Himself destroyed death's reign. For if what was reigned over
 by death was not that which was assumed by the Lord, death would not
@@ -74,7 +74,7 @@ these men who can only be pitied for bringing new troubles upon you.
 
 ### Section 3
 
-3. As to the statement that human feelings are transmitted to the
+[[BasilG.letters-selected.261:2]] 3. As to the statement that human feelings are transmitted to the
 actual Godhead, it is one made by men who preserve no order in their
 thoughts, and are ignorant that there is a distinction between the
 feelings of flesh, of flesh endowed with soul, and of soul using a
@@ -141,7 +141,7 @@ on § 66.
 
 
 
-869. "According to V. (Irenæus i. 7) our Lord's nature was fourfold:
+[[BasilG.letters-selected.261:3]] 869. "According to V. (Irenæus i. 7) our Lord's nature was fourfold:
 (1) He had a psuche or animal soul; (2) He had a pneuma or spiritual
 principle derived from Achamoth; (3) He had a body, but not a material
 body, but a heavenly one....(4) The pre-existent Saviour descended on

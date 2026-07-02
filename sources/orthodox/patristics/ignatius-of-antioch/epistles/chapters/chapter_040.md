@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 ## The Epistle of Ignatius to the Trallians Shorter and Longer Versions
+[[IgnAnt.epistles.40]]
 
 Ignatius, who is also called Theophorus, to the holy Church which is at Tralles, in Asia, beloved of God, the Father of Jesus Christ, elect, and worthy of God, possessing peace through the flesh, and blood, and passion of Jesus Christ, who is our hope, through our rising again to Him, which also I salute in its fulness, and in the apostolical character, and wish abundance of happiness.
 

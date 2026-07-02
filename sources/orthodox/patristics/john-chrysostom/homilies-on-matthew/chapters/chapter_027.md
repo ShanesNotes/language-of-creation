@@ -39,7 +39,7 @@ But with Christ it was not so, but all at once was ended: and so it befell this 
 
 And another thing together with these we may hence observe, that Christ grants the healing of some to the faith even of others. Since in this case too, others besought Him, as also in the instance of the centurion’s servant. And this grant He makes, when there is no unbelief in him that is to be healed, but either through disease he cannot come unto Him, or through ignorance imagines nothing great of Him, or because of His immature age.
 
-2. “When the even was come, they brought unto Him many that were possessed with devils: and He cast out the spirits from them with a word, and healed all that were sick: that it might be fulfilled which was spoken by the Prophet Esaias, that He took our infirmities, and bare our sicknesses.”
+[[JohnChr.homilies-on-matthew.27:1]] 2. “When the even was come, they brought unto Him many that were possessed with devils: and He cast out the spirits from them with a word, and healed all that were sick: that it might be fulfilled which was spoken by the Prophet Esaias, that He took our infirmities, and bare our sicknesses.”
 
 Seest thou the multitude, by this time growing in faith? For not even when the time pressed could they endure to depart, nor did they account it unseasonable to bring their sick to Him at eventide.
 
@@ -47,7 +47,7 @@ But mark, I pray thee, how great a multitude of persons healed the evangelists p
 
 How then doth the evangelist here apply it to diseases? Either as rehearsing the passage in the historical sense,or to show that most of our diseases arise from sins of the soul. For if the sum of all, death itself, hath its root and foundation from sin, much more the majority of our diseases also: since our very capability of suffering did itself originate there.
 
-3. “Now when Jesus saw great multitudes about Him, He gave commandment to depart unto the other side.”
+[[JohnChr.homilies-on-matthew.27:2]] 3. “Now when Jesus saw great multitudes about Him, He gave commandment to depart unto the other side.”
 
 Seest thou again His freedom from ostentation? in that as the others say, “He charged the devils not to say it was He,”so this writer saith, He repels the multitudes from Him. Now in so doing, He was at once both training us to be moderate,and at the same time allaying the envy of the Jews, and teaching us to do nothing for display. For He was not, we know, a healer to bodies only, but a curer also of the soul, and a teacher of self-restraint; by both disclosing Himself, both by putting away their diseases, and by doing nought for display. Because they indeed were cleaving unto Him, loving Him, and marvelling at Him, and desiring to look upon Him. For who would depart from one who was doing such miracles? Who would not long, were it only to see the face, and the mouth that was uttering such words?
 
@@ -59,7 +59,7 @@ Many now perchance have fallen into a passionate desire of seeing that form; but
 
 But observe how He doth not simply drive them away, lest He should hurt them. For He did not say, “withdraw,” but “gave commandment to depart to the other side,” giving them to expect that He would surely come thither.
 
-4. And the multitudes for their part evinced this great love, and were following with much affection; but some one person, a slave of wealth, and possessed with much arrogance, approaches Him, and saith,
+[[JohnChr.homilies-on-matthew.27:3]] 4. And the multitudes for their part evinced this great love, and were following with much affection; but some one person, a slave of wealth, and possessed with much arrogance, approaches Him, and saith,
 
 “Master, I will follow Thee whithersoever Thou goest.”
 
@@ -73,7 +73,7 @@ For “the foxes,” saith He, “have holes, and the birds of the air have nest
 
 Now these were not the words of one turning Himself away, but of one who while putting to the proof his evil disposition, yet permitted him (if he were willing with such a prospect) to follow Him. And to convince thee of his wickedness, when he had heard these things, and had been proved, he did not say, “I am ready to follow Thee.”
 
-5. And in many other places also Christ is clearly doing this; He doth not openly convict, but by His answer He manifests the purpose of them that are coming unto Him. Thus to him again that said, “Good Master,” and had thought by such flattery to gain His favor, according to his purpose He made answer, saying, “Why callest thou me good? There is none good but one, that is, God.”
+[[JohnChr.homilies-on-matthew.27:4]] 5. And in many other places also Christ is clearly doing this; He doth not openly convict, but by His answer He manifests the purpose of them that are coming unto Him. Thus to him again that said, “Good Master,” and had thought by such flattery to gain His favor, according to his purpose He made answer, saying, “Why callest thou me good? There is none good but one, that is, God.”
 
 And when they said unto Him, “Behold, Thy mother and Thy brethren seek Thee;”forasmuch as these were under the influence of some human infirmity, not desiring to hear something profitable, but to make a display of their relationship to Him, and therein to be vainglorious; hear what He saith: “Who is my mother, and who are my brethren?”
 
@@ -83,7 +83,7 @@ And in the opposite cases too He doth so; as in that of Nathanael, saying, “Be
 
 And see how in this also He shows forth great moderation: in that He said not, “I have it indeed, but despise it,” but “I have it not.” Seest thou what exact care goes along with His condescension? Even as when He eats and drinks, when He seems to be acting in an opposite way to John, this too He doeth for the sake of the Jews’ salvation, or rather for that of the whole world, at once both stopping the mouths of the heretics,and desiring to win also more abundantly those of that day to Himself.
 
-6. But a certain other one, we read, said unto Him,
+[[JohnChr.homilies-on-matthew.27:5]] 6. But a certain other one, we read, said unto Him,
 
 “Lord, suffer me first to go and bury my father.”
 
@@ -101,7 +101,7 @@ But if thou still marvellest, and art perplexed, that he was not permitted to be
 
 But if to mourn and be afflicted in mind for them that are of our kindred is evil, much more our being withdrawn from spiritual discourses. For this same cause He said elsewhere also, “No man having put his hand to the plough, and looking back, is fit for the kingdom of Heaven.” And surely it is far better to proclaim the kingdom, and draw back others from death, than to bury the dead body, that is nothing advantaged thereby; and especially, when there are some to fulfill all these duties.
 
-7. Nothing else then do we learn hereby, but that we must not wantonly lose any, no not the smallest time, though there be ten thousand things to press on us; but to set what is spiritual before all, even the most indispensable matters, and to know both what is life, and what is death. Since many even of them that seem to live are nothing better than dead men, living as they do in wickedness; or rather these are worse than the dead; “For he that is dead,” it is said, “is freed from sin,”but this man is a slave to sin. For tell me not of this, that he is not eaten of worms, nor lies in a coffin, nor hath closed his eyes, nor is bound in graveclothes. Nay, for these things he undergoes more grievously than the dead, no worms devouring him, but the passions of his soul tearing him to pieces more fiercely than wild beasts.
+[[JohnChr.homilies-on-matthew.27:6]] 7. Nothing else then do we learn hereby, but that we must not wantonly lose any, no not the smallest time, though there be ten thousand things to press on us; but to set what is spiritual before all, even the most indispensable matters, and to know both what is life, and what is death. Since many even of them that seem to live are nothing better than dead men, living as they do in wickedness; or rather these are worse than the dead; “For he that is dead,” it is said, “is freed from sin,”but this man is a slave to sin. For tell me not of this, that he is not eaten of worms, nor lies in a coffin, nor hath closed his eyes, nor is bound in graveclothes. Nay, for these things he undergoes more grievously than the dead, no worms devouring him, but the passions of his soul tearing him to pieces more fiercely than wild beasts.
 
 And if his eyes be open, this too again is far worse than having closed them. For those of the dead see no evil thing, but this man is gathering unto himself diseases without number, while his eyes are open. And whereas the other lies in a coffin, unmoved by anything, this one is buried in the tomb of his innumerable distempers.
 

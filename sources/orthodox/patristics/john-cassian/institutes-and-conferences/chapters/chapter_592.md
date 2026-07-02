@@ -12,6 +12,7 @@ sequence: 592
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.592]]
 
 To whom the method of perfection should be laid open.
 

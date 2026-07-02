@@ -13,6 +13,7 @@ sequence: 6
 ---
 
 # The gradual abasement of the Soul from Truth to Falsehood by the abuse of her freedom of Choice.
+[[AthanG.against-the-heathen.6]]
 
 §4. The gradual abasement of the Soul from Truth to Falsehood by the abuse of her freedom of Choice.
 

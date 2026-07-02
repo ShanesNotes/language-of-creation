@@ -12,6 +12,7 @@ sequence: 685
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.685]]
 
 Of the Cœnobium of Abbot Paul and the patience of a certain brother.
 

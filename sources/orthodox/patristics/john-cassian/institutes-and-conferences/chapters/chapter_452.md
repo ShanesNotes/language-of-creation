@@ -12,6 +12,7 @@ sequence: 452
 ---
 
 #### Chapter XXVII.
+[[JohnCas.institutes-and-conferences.452]]
 
 On the temptation of Abbot Moses.
 

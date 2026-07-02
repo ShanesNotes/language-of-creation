@@ -13,6 +13,7 @@ sequence: 792
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.792]]
 
 A question whether we should be drawn back to our country by a proper desire for greater silence.
 

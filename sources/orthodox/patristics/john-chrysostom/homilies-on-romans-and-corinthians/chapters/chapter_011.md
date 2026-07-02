@@ -12,6 +12,7 @@ sequence: 11
 ---
 
 # Homily VIII on Rom. iv. 1, 2.
+[[JohnChr.homilies-on-romans-and-corinthians.11]]
 
 Homily VIII.
 

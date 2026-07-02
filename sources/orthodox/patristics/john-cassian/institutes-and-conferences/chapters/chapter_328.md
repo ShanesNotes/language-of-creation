@@ -12,6 +12,7 @@ sequence: 328
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.328]]
 
 The answer concerning the value and measure of well-proved abstinence.
 

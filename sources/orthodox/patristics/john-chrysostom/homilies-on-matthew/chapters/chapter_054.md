@@ -27,7 +27,7 @@ Why so? Because had they been another kind of people, of a grosser sort, this to
 
 Not however that He passes over this subject either, but in some places He almost brings even before our eyes the very realities of hell; as when He introduces the picture of Lazarus, and mentions him that exacted the hundred pence, and him that was clad in the filthy garments, and others not a few.
 
-2. “And after six days He taketh with Him Peter and James and John.”
+[[JohnChr.homilies-on-matthew.54:1]] 2. “And after six days He taketh with Him Peter and James and John.”
 
 Now another says, “after eight,”not contradicting this writer, but most fully agreeing with him. For the one expressed both the very day on which He spake, and that on which He led them up; but the other, the days between them only.
 
@@ -41,7 +41,7 @@ But wherefore doth He not lead them up straightway? To spare the other disciples
 
 Wherefore then doth He at all foretell it? That they might be readier to seize the high meaning, by His foretelling it; and being filled with the more vehement desire in that round of days, might so be present with their mind quite awake and full of care.
 
-3. But wherefore doth He also bring forward Moses and Elias? One might mention many reasons. And first of all this: because the multitudes said He was, some Elias, some Jeremias, some one of the old prophets, He brings the leaders of His choir, that they might see the difference even hereby between the servants and the Lord; and that Peter was rightly commended for confessing Him Son of God.
+[[JohnChr.homilies-on-matthew.54:2]] 3. But wherefore doth He also bring forward Moses and Elias? One might mention many reasons. And first of all this: because the multitudes said He was, some Elias, some Jeremias, some one of the old prophets, He brings the leaders of His choir, that they might see the difference even hereby between the servants and the Lord; and that Peter was rightly commended for confessing Him Son of God.
 
 But besides that, one may mention another reason also: that because men were continually accusing Him of transgressing the law, and accounting Him to be a blasphemer, as appropriating to Himself a glory which belonged not to Him, even the Father’s, and were saying, “This Man is not of God, because He keepeth not the Sabbath day;”and again, “For a good work we stone Thee not, but for blasphemy, and because that Thou, being a man, makest Thyself God:”that both the charges might be shown to spring from envy, and He be proved not liable to either; and that neither is His conduct a transgression of the law, nor His calling Himself equal to the Father an appropriation of glory not His own; He brings forward them who had shone out in each of these respects: Moses, because he gave the law, and the Jews might infer that he would not have overlooked its being trampled on, as they supposed, nor have shown respect to the transgressor of it, and the enemy of its founder: Elias too for his part was jealous for the glory of God, and were any man an adversary of God, and calling himself God, making himself equal to the Father, while he was not what he said, and had no right to do so; he was not the person to stand by, and hearken unto him.
 
@@ -57,7 +57,7 @@ And let none suppose us to condemn Elias as imperfect; we say not this; for inde
 
 To train them therefore for all this, He brought forward those who shone forth under the old law.
 
-4. What then saith the ardent Peter? “It is good for us to be here.” For because he had heard that Christ was to go to Jerusalem and to suffer, being in fear still and trembling for Him, even after His reproof, he durst not indeed approach and say the same thing again, “Be it far from thee;but from that fear obscurely intimates the same again in other words. That is, when he saw a mountain, and so great retirement and solitude, his thought was, “He hath great security here, even from the place; and not only from the place, but also from His going away no more unto Jerusalem.” For he would have Him be there continually: wherefore also he speaks of “tabernacles.” For “if this may be,” saith he, “we shall not go up to Jerusalem; and if we go not up, He will not die, for there He said the scribes would set upon Him.”
+[[JohnChr.homilies-on-matthew.54:3]] 4. What then saith the ardent Peter? “It is good for us to be here.” For because he had heard that Christ was to go to Jerusalem and to suffer, being in fear still and trembling for Him, even after His reproof, he durst not indeed approach and say the same thing again, “Be it far from thee;but from that fear obscurely intimates the same again in other words. That is, when he saw a mountain, and so great retirement and solitude, his thought was, “He hath great security here, even from the place; and not only from the place, but also from His going away no more unto Jerusalem.” For he would have Him be there continually: wherefore also he speaks of “tabernacles.” For “if this may be,” saith he, “we shall not go up to Jerusalem; and if we go not up, He will not die, for there He said the scribes would set upon Him.”
 
 But thus indeed he durst not speak; but desiring however to order things so, he said undoubtingly, “It is good for us to be here,” where Moses also is present, and Elias; Elias who brought down fire on the mountain, and Moses who entered into the thick darkness, and talked with God; and no one will even know where we are.
 
@@ -67,7 +67,7 @@ And see how even in the very midst of the actual dangers he counselled amissfor 
 
 What sayest thou, O Peter? didst thou not a little while since distinguish Him from the servants? Art thou again numbering Him with the servants? Seest thou how exceedingly imperfect they were before the crucifixion? For although the Father had revealed it to him, yet he did not always retain the revelation, but was troubled by his alarm; not this only, which I have mentioned, but another also, arising from that sight. In fact, the other evangelists, to declare this, and to indicate that the confusion of his mind, with which he spake these things, arose from that alarm, said as follows; mark, “He wist not what to say, for they were sore afraid;”but Luke after his saying, “Let us make three tabernacles,” added, “not knowing what he said.” Then to show that he was holden with great fear, both he and the rest, he saith, “They were heavy with sleep, and when they were awake they saw His glory;”meaning by deep sleep here, the deep stupor engendered in them by that vision. For as eyes are darkened by an excessive splendor, so at that time also did they feel. For it was not, I suppose, night, but day; and the exceeding greatness of the light weighed down the infirmity of their eyes.
 
-5. What then? He Himself speaks nothing, nor Moses, nor Elias, but He that is greater than all, and more worthy of belief, the Father, uttereth a voice out of the cloud.
+[[JohnChr.homilies-on-matthew.54:4]] 5. What then? He Himself speaks nothing, nor Moses, nor Elias, but He that is greater than all, and more worthy of belief, the Father, uttereth a voice out of the cloud.
 
 Wherefore out of the cloud? Thus doth God ever appear. “For a cloud and darkness are round about Him;”and, “He sitteth on a light cloud;”and again, “Who maketh clouds His chariot;”and, “A cloud received Him out of their sight;”and, “As the Son of Man coming in the clouds.”
 
@@ -93,7 +93,7 @@ But what means, “In whom I am well pleased?” As though He had said, “In wh
 
 “Hear ye Him.” So that although He choose to be crucified, you are not to oppose Him.
 
-6. “And when they heard it, they fell on their face, and were sore afraid. And Jesus came and touched them, and said, Arise, and be not afraid. And when they lifted up their eyes, they saw no man, save Jesus only.”
+[[JohnChr.homilies-on-matthew.54:5]] 6. “And when they heard it, they fell on their face, and were sore afraid. And Jesus came and touched them, and said, Arise, and be not afraid. And when they lifted up their eyes, they saw no man, save Jesus only.”
 
 How was it that, when they heard these words, they were dismayed? And yet before this also a like voice was uttered at Jordan, and a multitude was present, and no one felt anything of the kind; and afterwards again, when also they said, “It thundered,”yet neither at that time did they experience anything like this. How then did they fall down in the mount? Because there was solitude, and height, and great quietness, and a transfiguration full of awe, and a pure light, and a cloud stretched out; all which things put them in great alarm. And the amazement came thick on every side, and they fell down both in fear at once and in adoration.
 
@@ -101,7 +101,7 @@ But that the fear abiding so long might not drive out their recollection, presen
 
 For “as they came down from the mount, He charged them to tell the vision to no man, until He were risen from the dead.”what they were about.
 
-7. Nothing then is more blessed than the apostles, and especially the three, who even in the cloud were counted worthy to be under the same roof with the Lord.
+[[JohnChr.homilies-on-matthew.54:6]] 7. Nothing then is more blessed than the apostles, and especially the three, who even in the cloud were counted worthy to be under the same roof with the Lord.
 
 But if we will, we also shall behold Christ, not as they then on the mount, but in far greater brightness. For not thus shall He come hereafter. For whereas then, to spare His disciples, He discovered so much only of His brightness as they were able to bear; hereafter He shall come in the very glory of the Father, not with Moses and Elias only, but with the infinite host of the angels, with the archangels, with the cherubim, with those infinite tribes, not having a cloud over His head, but even heaven itself being folded up.
 
@@ -117,7 +117,7 @@ The righteous therefore will shine as the sun, and more than the sun in that tim
 
 No man will there appear rich or poor, mighty or weak, wise or unwise, bond or free; but these masks will be dashed in pieces, and the inquiry will be into their works only. For if in our courts, when any one is tried for usurpation, or murder, whatever he may be, whether governor, or consul, or what you will, all these dignities fleet away, and he that is convicted suffers the utmost penalty; much more will it be so there.
 
-8. Therefore that this may not be so, let us lay aside our filthy garments, let us put on the armor of light, and the glory of God will wrap us around. For what is even grievous in the injunctions? or what is there not easy? Hear, for instance, the prophet speaking, and then thou shalt know the easiness thereof. “Neither though thou bow as a collar thy neck, and strew beneath thee sackcloth and ashes, not even so shalt thou call a fast acceptable; but loose every bond of iniquity, unloose the twisted knots of oppressive bargains.”
+[[JohnChr.homilies-on-matthew.54:7]] 8. Therefore that this may not be so, let us lay aside our filthy garments, let us put on the armor of light, and the glory of God will wrap us around. For what is even grievous in the injunctions? or what is there not easy? Hear, for instance, the prophet speaking, and then thou shalt know the easiness thereof. “Neither though thou bow as a collar thy neck, and strew beneath thee sackcloth and ashes, not even so shalt thou call a fast acceptable; but loose every bond of iniquity, unloose the twisted knots of oppressive bargains.”
 
 See a prophet’s wisdom, how stating first whatever was irksome, and removing it, he exhorts them to obtain salvation by the duties that are easy; signifying, that God needs not toils, but obedience.
 
@@ -135,7 +135,7 @@ For such is the nature of worldly things; yea, nothing is so unsound and suspici
 
 Let us not then traffic in other men’s calamities, nor make a trade of our benevolence. And I know indeed that many hear these words with displeasure; but what is the profit of silence? For though I should hold my peace, and give no trouble by my words, I could not by this silence deliver you from your punishment; rather it has altogether the opposite result; the penalty is enhanced, and not to you only, but to me also, doth such a silence procure punishment. What then signify our gracious words, when in our works they help us not, but rather do harm? What is the good of delighting men in word, while we vex them in deed, bringing pleasure to the ears, and punishment to the soul? Wherefore I must needs make you sorry here, that we may not suffer punishment there.
 
-9. For indeed a dreadful disease, beloved, dreadful and needing much attendance, hath fallen on the church. Those, namely, who are enjoined not even by honest labors to lay up treasures, but to open their houses to the needy, make a profit of other men’s poverty, devising a specious robbery, a plausible covetousness.
+[[JohnChr.homilies-on-matthew.54:8]] 9. For indeed a dreadful disease, beloved, dreadful and needing much attendance, hath fallen on the church. Those, namely, who are enjoined not even by honest labors to lay up treasures, but to open their houses to the needy, make a profit of other men’s poverty, devising a specious robbery, a plausible covetousness.
 
 For tell me not of the laws that are without; since even the publican fulfills the law that is without, but nevertheless is punished: which will be the case with us also, unless we refrain from oppressing the poor, and from using their need and necessity as an occasion for shameless trafficking.
 

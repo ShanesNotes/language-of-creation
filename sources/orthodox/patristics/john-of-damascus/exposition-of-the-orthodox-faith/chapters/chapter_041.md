@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # Concerning the reason of our endowment with Free-will.
+[[JohnDm.exposition-of-the-orthodox-faith.41]]
 
 Chapter XXVII.—Concerning the reason of our endowment with Free-will.
 

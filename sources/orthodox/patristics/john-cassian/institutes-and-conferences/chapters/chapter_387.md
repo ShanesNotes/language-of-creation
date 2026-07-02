@@ -13,6 +13,7 @@ sequence: 387
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.387]]
 
 Of covetousness, which is something outside our nature, and of the difference between it and those faults which are natural to us.
 

@@ -12,6 +12,7 @@ sequence: 50
 ---
 
 # Letter to the Presbyter Palladius.
+[[AthanG.festal-and-personal-letters.50]]
 
 Letter LXIII.—Letter to the Presbyter Palladius.
 

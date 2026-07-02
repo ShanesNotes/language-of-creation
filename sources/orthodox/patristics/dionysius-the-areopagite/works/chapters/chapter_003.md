@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 ### CAPUT III.
+[[DionAr.works.3]]
 
 What is the power of prayer, and concerning the blessed Hierotheus, and concerning reverence and covenant in the Word of God.
 

@@ -13,6 +13,7 @@ sequence: 442
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.442]]
 
 On the fact that not every devil has the power of suggesting every passion to men.
 

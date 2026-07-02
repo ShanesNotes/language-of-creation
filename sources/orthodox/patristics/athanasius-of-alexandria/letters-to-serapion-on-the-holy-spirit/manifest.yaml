@@ -104,16 +104,16 @@ raw_files:
   role: excluded_source_mapping_evidence
 cleaned_files:
 - path: chapters/chapter_001.md
-  sha256: 5046bb3ba0927060ffbdb62583fb4db17b70404cd96c840284d33cfd60b00f84
+  sha256: 314845030ccaeb3394b41bfd730334a28716ada6ae494a7b90dde5de2150ed89
   role: patristic_body
 - path: chapters/chapter_002.md
-  sha256: 810ec8a7b91eabadbfba395f650cda7f2b5f7d45324e45992ba916297c4abf16
+  sha256: 0a4e9dade08991ba71491ce62187552c0aad59b60476da85f5eff338604266b4
   role: patristic_body
 - path: chapters/chapter_003.md
-  sha256: a0e82b72294d9121a28131eb919ef7a5d94d0ce0c69b567597b6412775d536f1
+  sha256: 46489351e3dc7c161a78d2539ae0c9443f76ad95d9e8afc1b51367d0b7bdfb27
   role: patristic_body
 - path: chapters/chapter_004.md
-  sha256: aa0204822027a9c732fb26167e7dd37422832efaea6e0c748c7bca26ccbdd7ac
+  sha256: 3535ff6adb7f38e6957f8795ef0bdcaaafcc37675e2db54c6a181b312d0cc2ae
   role: patristic_body
 - path: notes.md
   sha256: 5c120b667959531f37510ddc63cbf1330c9e2c447d0405cdcdaeb1bf2b235fbb
@@ -126,6 +126,7 @@ cleanup_operations:
 - original_greek_content2_layer_filtered_and_promoted
 - unicode_nfkc_greek_compatibility_glyph_normalization
 - markdown_normalized
+- citation_anchors_added
 notes_policy: Modern English synchronization layer and source-mapping notes documented in notes.md; original
   Greek body only promoted
 notes_extracted: true

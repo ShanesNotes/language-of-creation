@@ -12,6 +12,7 @@ sequence: 61
 ---
 
 # Decree of the Synod in the Matter of Euprepius and Cyril.
+[[Received.canons-seven-ecumenical-councils.61]]
 
 Decree of the Synod in the Matter of Euprepius and Cyril.
 

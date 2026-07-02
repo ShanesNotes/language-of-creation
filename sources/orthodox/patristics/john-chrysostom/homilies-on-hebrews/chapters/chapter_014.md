@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 # Hebrews 7.11–14
+[[JohnChr.homilies-on-hebrews.14]]
 
 Homily XIII.
 

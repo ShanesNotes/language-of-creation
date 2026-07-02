@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. I have read, and read with pleasure, the letter which you have sent
+[[BasilG.letters-selected.244:1]] 1. I have read, and read with pleasure, the letter which you have sent
 by Strategius the presbyter. How should I not so read it, written as
 it is by a wise man, and dictated by a heart which has learned to
 observe the universal love taught by the commandment of the Lord?
@@ -49,7 +49,7 @@ respect persons in judgment." [3053]
 
 ### Section 2
 
-2. Nevertheless, since God in judgment of man does not accept persons,
+[[BasilG.letters-selected.244:2]] 2. Nevertheless, since God in judgment of man does not accept persons,
 I will not refuse to make known to you the defence which I have
 prepared for the great tribunal. On my side, from the beginning, there
 has been no cause of quarrel, either small or great; but men who hate
@@ -97,7 +97,7 @@ repudiating communion with me. [3059]
 
 ### Section 3
 
-3. The cause of the rupture was the allegation that I wrote to
+[[BasilG.letters-selected.244:3]] 3. The cause of the rupture was the allegation that I wrote to
 Apollinarius and was in communion with the presbyter Diodorus. I never
 regarded Apollinarius as an enemy, and for some reasons I even respect
 him. But I never so far united myself to him as to take upon me the
@@ -122,7 +122,7 @@ men. [3061]
 
 ### Section 4
 
-4. At this letter I was affected in such a manner as might be
+[[BasilG.letters-selected.244:4]] 4. At this letter I was affected in such a manner as might be
 expected, and astounded at so sudden and pleasant a change. I felt
 quite unable to reply. My heart could hardly beat; my tongue failed
 me, and my hand grew numb. I felt like a poor creature (for the truth
@@ -150,7 +150,7 @@ silence from utter inability to say a word commensurate with my grief.
 
 ### Section 5
 
-5. While I was in this position another letter came to me, addressed
+[[BasilG.letters-selected.244:5]] 5. While I was in this position another letter came to me, addressed
 to a certain Dazizas, but in reality written to all the world. This is
 obvious from its very rapid distribution, for in a few days it was
 delivered all over Pontus, and was travelling about Galatia; indeed it
@@ -187,7 +187,7 @@ Nicæa. They saw Cyzicus, and came home with another creed. [3065]
 
 ### Section 6
 
-6. But why say anything of mere verbal inconsistency? The practical
+[[BasilG.letters-selected.244:6]] 6. But why say anything of mere verbal inconsistency? The practical
 proofs of their change of position afforded by their conduct are far
 stronger. They refused to yield to the sentence of fifty bishops
 passed against them. [3066] They declined to resign the government of
@@ -214,7 +214,7 @@ down. [3069]
 
 ### Section 7
 
-7. What measures are they now taking against the Church? For the
+[[BasilG.letters-selected.244:7]] 7. What measures are they now taking against the Church? For the
 shiftiness of their originators, shocking; for the apathy of all who
 are affected by them, pitiable. By a respectable commission the
 children and grandchildren of Euippius have been summoned from distant
@@ -235,7 +235,7 @@ from the judges.
 
 ### Section 8
 
-8. I will not, however, omit to tell you, my dear friend, in what a
+[[BasilG.letters-selected.244:8]] 8. I will not, however, omit to tell you, my dear friend, in what a
 state I have been. Last year I suffered from a very violent fever, and
 came near to the gates of death. When, by God's mercy, I was restored,
 I was distressed at coming back to life, as I bethought me of all the
@@ -255,7 +255,7 @@ same, as they were uttered by the blessed lips that cannot lie. [3072]
 
 ### Section 9
 
-9. Men are like clouds, shifting hither and thither in the sky with
+[[BasilG.letters-selected.244:9]] 9. Men are like clouds, shifting hither and thither in the sky with
 the change of the winds. [3073] And of all men who have ever come
 within my experience these of whom I am speaking are the most
 unstable. As to the other business of life, those who have lived with
@@ -295,7 +295,7 @@ their hands.
 
 ### Section 116
 
-116. In the gulf of Issus, now Ayas. St. Julianus, son of a senator
+[[BasilG.letters-selected.244:10]] 116. In the gulf of Issus, now Ayas. St. Julianus, son of a senator
 of Anazarbus, is said to have suffered there. (Basil, Menol. and,
 possibly, Chrysost., Hom. in Jul. Mart.)
 

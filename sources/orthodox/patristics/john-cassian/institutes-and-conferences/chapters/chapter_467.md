@@ -12,6 +12,7 @@ sequence: 467
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.467]]
 
 Of the origin of principalities or powers.
 

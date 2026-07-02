@@ -12,6 +12,7 @@ sequence: 92
 ---
 
 # To the people of Satala.
+[[BasilG.letters-supplement.92]]
 
 Letter CIII.
 

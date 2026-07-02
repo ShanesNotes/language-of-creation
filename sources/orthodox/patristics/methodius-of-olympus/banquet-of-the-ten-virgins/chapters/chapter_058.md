@@ -13,6 +13,7 @@ sequence: 58
 ---
 
 # Sikera, a Manufactured and Spurious Wine, Yet Intoxicating; Things Which are Akin to Sins are to Be Avoided by a Virgin; The Altar of Incense (a Symbol Of) Virgins.
+[[Meth.banquet-of-the-ten-virgins.58]]
 
 Chapter VI.—Sikera, a Manufactured and Spurious Wine, Yet Intoxicating; Things Which are Akin to Sins are to Be Avoided by a Virgin; The Altar of Incense (a Symbol Of) Virgins.
 

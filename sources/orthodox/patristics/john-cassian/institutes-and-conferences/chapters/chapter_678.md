@@ -13,6 +13,7 @@ sequence: 678
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.678]]
 
 Of true humility, and how Abbot Serapion exposed the mock humility of a certain man.
 

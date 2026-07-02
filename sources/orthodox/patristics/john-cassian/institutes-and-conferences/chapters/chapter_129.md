@@ -13,6 +13,7 @@ sequence: 129
 ---
 
 #### Chapter XXXIX.
+[[JohnCas.institutes-and-conferences.129]]
 
 Of the device of a certain old man by which some work was found for Abbot Simeon when he had nothing to do.
 

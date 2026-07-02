@@ -12,6 +12,7 @@ sequence: 702
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.702]]
 
 Of the humility of Abbot Pinufius, and of his hiding-place.
 

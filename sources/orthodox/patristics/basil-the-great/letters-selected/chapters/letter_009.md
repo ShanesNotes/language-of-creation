@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. Speech is really an image of mind: so I have learned to know you
+[[BasilG.letters-selected.9:1]] 1. Speech is really an image of mind: so I have learned to know you
 from your letters, just as the proverb tells us we may know "the lion
 from his claws." [1873]
 
@@ -34,7 +34,7 @@ every disciple of Christ that in these two all is contained.
 
 ### Section 2
 
-2. You ask for the writings of Dionysius; [1874] they did indeed reach
+[[BasilG.letters-selected.9:2]] 2. You ask for the writings of Dionysius; [1874] they did indeed reach
 me, and a great many they were; but I have not the books with me, and
 so have not sent them. My opinion is, however, as follows. I do not
 admire everything that is written; indeed of some things I totally
@@ -66,7 +66,7 @@ man's character.
 
 ### Section 3
 
-3. If I must give my own view, it is this. The phrase "like in
+[[BasilG.letters-selected.9:3]] 3. If I must give my own view, it is this. The phrase "like in
 essence," [1879] if it be read with the addition "without any
 difference," [1880] I accept as conveying the same sense as the
 homoousion, in accordance with the sound meaning of the homoousion.

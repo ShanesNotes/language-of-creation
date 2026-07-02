@@ -12,6 +12,7 @@ sequence: 44
 ---
 
 # Concerning Prescience and Predestination.
+[[JohnDm.exposition-of-the-orthodox-faith.44]]
 
 Chapter XXX.—Concerning Prescience and Predestination.
 

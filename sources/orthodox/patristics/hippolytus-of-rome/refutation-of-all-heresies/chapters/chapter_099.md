@@ -12,6 +12,7 @@ sequence: 99
 ---
 
 # The Peratic Heresy Not Generally Known.
+[[Hippol.refutation-of-all-heresies.99]]
 
 Chapter XIII.—The Peratic Heresy Not Generally Known.
 

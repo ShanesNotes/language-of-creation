@@ -12,6 +12,7 @@ sequence: 577
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.577]]
 
 On grasping the knowledge of spiritual things.
 

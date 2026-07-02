@@ -12,6 +12,7 @@ sequence: 89
 ---
 
 # To Eusebius, Bishop of Samosata.
+[[BasilG.letters-supplement.89]]
 
 Letter C.
 

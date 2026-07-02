@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # Chap. II.—On Hope.
+[[ClemA.stromata.12]]
 
 Respecting faith we have adduced sufficient testimonies of writings among the Greeks. But in order not to exceed bounds, through eagerness to collect a very great many also respecting hope and love, suffice it merely to say that in the Crito Socrates, who prefers a good life and death to life itself, thinks that we have hope of another life after death.
 

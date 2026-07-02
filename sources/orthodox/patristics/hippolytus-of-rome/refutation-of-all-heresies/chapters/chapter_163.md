@@ -13,6 +13,7 @@ sequence: 163
 ---
 
 # Oath Used by the Justinian Heretics; The Book of Baruch; The Repertory of Their System.
+[[Hippol.refutation-of-all-heresies.163]]
 
 Chapter XXII.—Oath Used by the Justinian Heretics; The Book of Baruch; The Repertory of Their System.
 

@@ -12,6 +12,7 @@ sequence: 302
 ---
 
 # Libanius to Basil.
+[[BasilG.letters-supplement.302]]
 
 Letter CCCXLIX.
 

@@ -14,6 +14,7 @@ sequence: 33
 ---
 
 # Which are the Better, the Continent, or Those Who Delight in Tranquillity of Life? Contests the Peril of Chastity: the Felicity of Tranquillity; Purified and Tranquil Minds Gods: They Who Shall See God; Virtue Disciplined by Temptations.
+[[Meth.banquet-of-the-ten-virgins.33]]
 
 Chapter III.—Which are the Better, the Continent, or Those Who Delight in Tranquillity of Life? Contests the Peril of Chastity: the Felicity of Tranquillity; Purified and Tranquil Minds Gods: They Who Shall See God; Virtue Disciplined by Temptations.
 

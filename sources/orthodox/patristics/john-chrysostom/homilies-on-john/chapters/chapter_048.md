@@ -12,6 +12,7 @@ sequence: 48
 ---
 
 # John 7.1,2
+[[JohnChr.homilies-on-john.48]]
 
 Homily XLVIII.
 

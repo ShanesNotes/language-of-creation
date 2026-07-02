@@ -12,6 +12,7 @@ sequence: 196
 ---
 
 # The Doctrine of the Truth.
+[[Hippol.refutation-of-all-heresies.196]]
 
 Chapter XXVIII.—The Doctrine of the Truth.
 

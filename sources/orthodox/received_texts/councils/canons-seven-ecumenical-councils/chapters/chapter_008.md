@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # Excursus on the Word Προσφέρειν.
+[[Received.canons-seven-ecumenical-councils.8]]
 
 Excursus on the Word Προσφέρειν .
 

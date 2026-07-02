@@ -13,6 +13,6 @@ sequence: 191
 
 # That the sick are to be visited.
 
-109. That the sick are to be visited.
+[[CypC.treatises.191:1]] 109. That the sick are to be visited.
 
 In Solomon, in Ecclesiasticus: “Be not slack to visit the sick man; for from these things thou shalt be strengthened in love.” Also in the Gospel: “I was sick, and ye visited me; I was in prison, and ye came unto me.”

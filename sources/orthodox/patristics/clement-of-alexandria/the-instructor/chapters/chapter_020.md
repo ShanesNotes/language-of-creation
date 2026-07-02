@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # Chapter VII.—Who the Instructor Is, and Respecting His Instruction.
+[[ClemA.the-instructor.20]]
 
 Since, then, we have shown that all of us are by Scripture called children; and not only so, but that we who have followed Christ are figuratively called babes; and that the Father of all alone is perfect, for the Son is in Him, and the Father is in the Son; it is time for us in due course to say who our Instructor is.
 

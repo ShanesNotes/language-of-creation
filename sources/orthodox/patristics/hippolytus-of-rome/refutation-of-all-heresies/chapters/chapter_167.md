@@ -12,6 +12,7 @@ sequence: 167
 ---
 
 # The Phrygians or Montanists Continued.
+[[Hippol.refutation-of-all-heresies.167]]
 
 Chapter XXII.—The Phrygians or Montanists Continued.
 

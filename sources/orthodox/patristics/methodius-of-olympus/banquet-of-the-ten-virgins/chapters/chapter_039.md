@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 # Perfect Consecration and Devotion to God: What It is.
+[[Meth.banquet-of-the-ten-virgins.39]]
 
 Chapter IV.—Perfect Consecration and Devotion to God: What It is.
 

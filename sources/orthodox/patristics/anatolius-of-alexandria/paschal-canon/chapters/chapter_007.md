@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # Chapter VII.
+[[AnatAlx.paschal-canon.7]]
 
 VII.
 

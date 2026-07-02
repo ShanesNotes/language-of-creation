@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # The so-called gods of one place are used as victims in another.
+[[AthanG.against-the-heathen.26]]
 
 §24. The so-called gods of one place are used as victims in another.
 

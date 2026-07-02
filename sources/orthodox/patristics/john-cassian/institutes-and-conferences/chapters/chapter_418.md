@@ -13,6 +13,7 @@ sequence: 418
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.418]]
 
 Of the two kinds of trials, which come upon us in a three-fold way.
 

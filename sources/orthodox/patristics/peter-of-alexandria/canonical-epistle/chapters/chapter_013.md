@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 # Canon XIII.
+[[PetAlx.canonical-epistle.13]]
 
 Canon XIII.
 

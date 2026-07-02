@@ -12,6 +12,7 @@ sequence: 658
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.658]]
 
 The answer that obstinacy in this decision is unreasonable.
 

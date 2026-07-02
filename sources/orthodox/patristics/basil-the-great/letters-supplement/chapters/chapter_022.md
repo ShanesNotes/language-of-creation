@@ -12,6 +12,7 @@ sequence: 22
 ---
 
 # To Cæsarius, brother of Gregory.
+[[BasilG.letters-supplement.22]]
 
 Letter XXVI.
 

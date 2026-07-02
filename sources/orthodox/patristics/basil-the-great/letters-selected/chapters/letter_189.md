@@ -44,7 +44,7 @@ success of lies, many be hurt.
 
 ### Section 2
 
-2. In adopting an unexpected attitude of hatred against me my
+[[BasilG.letters-selected.189:1]] 2. In adopting an unexpected attitude of hatred against me my
 opponents seem to be repeating the old story in Æsop. He makes the
 wolf bring certain charges against the lamb, as being really ashamed to
 seem to kill a creature who had done him no harm without some
@@ -72,7 +72,7 @@ Sabellianism as much as at Judaism.
 
 ### Section 3
 
-3. What then? After all these efforts were they tired? Did they
+[[BasilG.letters-selected.189:2]] 3. What then? After all these efforts were they tired? Did they
 leave off? Not at all. They are charging me with innovation, and base
 their charge on my confession of three hypostases, and blame me for
 asserting one Goodness, one Power, one Godhead. In this they are not
@@ -101,7 +101,7 @@ using words of the divine nature in the singulars.
 
 ### Section 4
 
-4. I have quite a little difficulty in meeting the second charge.
+[[BasilG.letters-selected.189:3]] 4. I have quite a little difficulty in meeting the second charge.
 Whoever condemns those who assert that the Godhead is one, must of
 necessity agree with all who maintain many godheads, or with those who
 maintain that there is none. No third position is conceivable. The
@@ -126,7 +126,7 @@ my own position.
 
 ### Section 5
 
-5. What, then, is my argument? In delivering the Faith of Salvation
+[[BasilG.letters-selected.189:4]] 5. What, then, is my argument? In delivering the Faith of Salvation
 to those who are being made disciples in His doctrine, the Lord
 conjoins with Father and with Son the Holy Spirit also. That which is
 conjoined once I maintain to be conjoined everywhere and always. There
@@ -190,7 +190,7 @@ have shown, is used as a recognised homonym even of demons and idols.
 
 ### Section 6
 
-6. But they contend that this title sets forth the nature of that to
+[[BasilG.letters-selected.189:5]] 6. But they contend that this title sets forth the nature of that to
 which it is applied; that the nature of the Spirit is not a nature
 shared in common with that of Father and of Son; and that, for this
 reason, the Spirit ought not to be allowed the common use of the name.
@@ -219,7 +219,7 @@ unity of the nature.
 
 ### Section 7
 
-7. The Father, the Son and the Holy Ghost alike hallow, quicken,
+[[BasilG.letters-selected.189:6]] 7. The Father, the Son and the Holy Ghost alike hallow, quicken,
 enlighten, and comfort. No one will attribute a special and peculiar
 operation of hallowing to the operation of the Spirit, after hearing
 the Saviour in the Gospel saying to the Father about His disciples,
@@ -251,7 +251,7 @@ proves that this title is very properly applied to the Holy Spirit.
 
 ### Section 8
 
-8. I am, however, at a loss to understand how our opponents with all
+[[BasilG.letters-selected.189:7]] 8. I am, however, at a loss to understand how our opponents with all
 their ingenuity can adduce the title of Godhead in proof of nature, as
 though they had never heard from Scripture that nature does not result
 from institution and appointment. [2660] Moses was made [2661] a god

@@ -13,6 +13,7 @@ sequence: 62
 ---
 
 # Colossians 4:5,6
+[[JohnChr.pauline-epistle-homilies.62]]
 
 Homily XI.
 

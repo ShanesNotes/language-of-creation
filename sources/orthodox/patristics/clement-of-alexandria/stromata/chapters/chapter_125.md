@@ -12,6 +12,7 @@ sequence: 125
 ---
 
 # Chapter XX.—The True Gnostic Exercises Patience and Self-Restraint.
+[[ClemA.stromata.125]]
 
 Endurance also itself forces its way to the divine likeness, reaping as its fruit impassibility through patience, if what is related of Ananias be kept in mind; who belonged to a number, of whom Daniel the prophet, filled with divine faith, was one. Daniel dwelt at Babylon, as Lot at Sodom, and Abraham, who a little after became the friend of God, in the land of Chaldea. The king of the Babylonians let Daniel down into a pit full of wild beasts; the King of all, the faithful Lord, took him up unharmed. Such patience will the Gnostic, as a Gnostic, possess. He will bless when under trial, like the noble Job; like Jonas, when swallowed up by the whale, he will pray, and faith will restore him to prophesy to the Ninevites; and though shut up with lions, he will tame the wild beasts; though cast into the fire, he will be besprinkled with dew, but not consumed. He will give his testimony by night; he will testify by day; by word, by life, by conduct, he will testify. Dwelling with the Lord he will continue his familiar friend, sharing the same hearth according to the Spirit; pure in the flesh, pure in heart, sanctified in word. “The world,” it is said, “is crucified to him, and he to the world.” He, bearing about the cross of the Saviour, will follow the Lord’s footsteps, as God, having become holy of holies.
 

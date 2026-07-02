@@ -12,6 +12,7 @@ sequence: 569
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.569]]
 
 How human efforts cannot be set against the grace of God.
 

@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # To the Great Basil.
+[[GrgNa.select-letters.17]]
 
 Ep. XL. To the Great Basil.
 

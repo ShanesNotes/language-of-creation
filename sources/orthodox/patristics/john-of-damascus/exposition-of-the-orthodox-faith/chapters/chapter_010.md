@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 # Concerning divine union and separation.
+[[JohnDm.exposition-of-the-orthodox-faith.10]]
 
 Chapter X.—Concerning divine union and separation.
 

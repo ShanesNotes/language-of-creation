@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # Chapter V.—On Laughter.
+[[ClemA.the-instructor.15]]
 
 People who are imitators of ludicrous sensations, or rather of such as deserve derision, are to be driven from our polity.
 

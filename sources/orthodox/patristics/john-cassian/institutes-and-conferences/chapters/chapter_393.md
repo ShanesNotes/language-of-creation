@@ -13,6 +13,7 @@ sequence: 393
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.393]]
 
 Of the struggle into which we must enter against our faults, when they attack us.
 

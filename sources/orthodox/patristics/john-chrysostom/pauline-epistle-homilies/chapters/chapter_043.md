@@ -13,6 +13,7 @@ sequence: 43
 ---
 
 # Philippians 2:12-16
+[[JohnChr.pauline-epistle-homilies.43]]
 
 Homily VIII.
 

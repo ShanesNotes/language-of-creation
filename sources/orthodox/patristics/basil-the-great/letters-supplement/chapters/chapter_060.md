@@ -12,6 +12,7 @@ sequence: 60
 ---
 
 # Without address.
+[[BasilG.letters-supplement.60]]
 
 Letter LXX.
 

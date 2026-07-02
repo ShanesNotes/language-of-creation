@@ -13,6 +13,7 @@ sequence: 235
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.235]]
 
 How vainglory, when it has been overcome, rises again keener than ever for the fight.
 

@@ -12,6 +12,7 @@ sequence: 67
 ---
 
 # Without inscription: about Therasius.
+[[BasilG.letters-supplement.67]]
 
 Letter LXXVII.
 

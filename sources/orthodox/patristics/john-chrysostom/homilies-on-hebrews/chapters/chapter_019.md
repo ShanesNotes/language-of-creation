@@ -12,6 +12,7 @@ sequence: 19
 ---
 
 # Hebrews 10.8–13
+[[JohnChr.homilies-on-hebrews.19]]
 
 Homily XVIII.
 

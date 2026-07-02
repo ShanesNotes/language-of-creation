@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # Homily IV on Rom. i. 26, 27.
+[[JohnChr.homilies-on-romans-and-corinthians.7]]
 
 Homily IV.
 

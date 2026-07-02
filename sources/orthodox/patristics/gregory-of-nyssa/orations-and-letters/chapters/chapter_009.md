@@ -12,6 +12,7 @@ sequence: 9
 ---
 
 # To Stagirius.
+[[GrgNy.orations-and-letters.9]]
 
 Letter VI.—To Stagirius.
 

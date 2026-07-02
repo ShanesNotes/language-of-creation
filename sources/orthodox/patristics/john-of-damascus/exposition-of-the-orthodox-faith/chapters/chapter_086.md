@@ -12,6 +12,7 @@ sequence: 86
 ---
 
 # Concerning the holy and immaculate Mysteries of the Lord.
+[[JohnDm.exposition-of-the-orthodox-faith.86]]
 
 Chapter XIII.—Concerning the holy and immaculate Mysteries of the Lord.
 

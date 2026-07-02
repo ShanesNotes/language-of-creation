@@ -12,6 +12,7 @@ sequence: 29
 ---
 
 # Docetic Doctrine Derived from the Greek Sophists.
+[[Hippol.refutation-of-all-heresies.29]]
 
 Chapter IV.—Docetic Doctrine Derived from the Greek Sophists.
 

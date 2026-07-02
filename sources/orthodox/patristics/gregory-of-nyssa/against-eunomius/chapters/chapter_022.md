@@ -12,6 +12,7 @@ sequence: 22
 ---
 
 # His acknowledgment that the Divine Being is 'single' is only verbal.
+[[GrgNy.against-eunomius.22]]
 
 §19. His acknowledgment that the Divine Being is ‘single’ is only verbal.
 

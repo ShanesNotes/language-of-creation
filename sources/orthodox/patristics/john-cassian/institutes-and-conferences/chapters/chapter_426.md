@@ -12,6 +12,7 @@ sequence: 426
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.426]]
 
 On the chastity of Abbot Serenus.
 

@@ -12,6 +12,7 @@ sequence: 75
 ---
 
 # That the oath ought not to be taken.
+[[BasilG.letters-supplement.75]]
 
 Letter LXXXV.
 

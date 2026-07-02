@@ -13,6 +13,7 @@ sequence: 4
 ---
 
 # Methodius' Derivation of the Word Virginity: Wholly Divine; Virtue, in Greek--ἀρετή, Whence So Called.
+[[Meth.banquet-of-the-ten-virgins.4]]
 
 Discourse VIII.—Thekla.
 

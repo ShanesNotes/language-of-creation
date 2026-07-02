@@ -12,6 +12,7 @@ sequence: 29
 ---
 
 # Homily XXVIII on Acts xiii. 4, 5.
+[[JohnChr.homilies-on-acts.29]]
 
 Homily XXVIII.
 

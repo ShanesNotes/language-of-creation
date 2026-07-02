@@ -13,6 +13,7 @@ sequence: 13
 ---
 
 # 13. That the Word of God made Man is called Christ Jesus.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.13]]
 
 Desiring to investigate the Mystery of the economy with flesh of the Only Begotten, we say this, holding true doctrine and right faith, that the Word Himself out of God the Father, Very God out of Very God, the Light That is out of Light, was Incarnate and made Man, descended suffered rose from the dead: for thus defined the holy and great Synod the Symbol of the Faith;
 

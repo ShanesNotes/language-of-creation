@@ -12,6 +12,7 @@ sequence: 72
 ---
 
 # General Note.
+[[Hippol.refutation-of-all-heresies.72]]
 
 General Note.
 

@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. I have received the letter which has reached me under the name of
+[[BasilG.letters-selected.160:1]] 1. I have received the letter which has reached me under the name of
 Diodorus, but in what it contains creditable to any one rather than to
 Diodorus. Some ingenious person seems to have assumed your name, with
 the intention of getting credit with his hearers. It appears that he
@@ -39,7 +39,7 @@ strength, and leave it no force whereby it may injure its readers.
 
 ### Section 2
 
-2. First of all I have to urge, what is of most importance in such
+[[BasilG.letters-selected.160:2]] 2. First of all I have to urge, what is of most importance in such
 matters, our own custom, which has the force of law, because the rules
 have been handed down to us by holy men. It is as follows: if any
 one, overcome by impurity, falls into unlawful intercourse with two
@@ -56,7 +56,7 @@ than argument.
 
 ### Section 3
 
-3. It is written, he says, in Leviticus "Neither shalt thou take a
+[[BasilG.letters-selected.160:3]] 3. It is written, he says, in Leviticus "Neither shalt thou take a
 wife to her sister, to vex her, to uncover her nakedness, beside the
 other in her life time." [2528] From this it is plain, he argues,
 that it is lawful to take her when the wife is dead. To this my first
@@ -112,7 +112,7 @@ certainly does not give license to voluptuaries.
 
 ### Section 4
 
-4. I, however, maintain that this point has not been left in silence,
+[[BasilG.letters-selected.160:4]] 4. I, however, maintain that this point has not been left in silence,
 but that the lawgiver has made a distinct prohibition. The words "None
 of you shall approach to any one that is near of kin to him, to uncover
 their nakedness," [2532] embraces also this form of kinsmanship, for
@@ -135,7 +135,7 @@ lasciviousness. "If they cannot contain," it is said "let them marry;"
 
 ### Section 5
 
-5. But they whose souls are blinded by dishonourable lust do not
+[[BasilG.letters-selected.160:5]] 5. But they whose souls are blinded by dishonourable lust do not
 regard even nature, which from old time distinguished the names of the
 family. For under what relationship will those who contract these
 unions name their sons? Will they call them brothers or cousins of one

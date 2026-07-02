@@ -13,6 +13,7 @@ sequence: 11
 ---
 
 # The Horoscope the Foundation of Astrology; Indiscoverability of the Horoscope; Therefore the Futility of the Chaldean Art.
+[[Hippol.refutation-of-all-heresies.11]]
 
 Chapter III.—The Horoscope the Foundation of Astrology; Indiscoverability of the Horoscope; Therefore the Futility of the Chaldean Art.
 

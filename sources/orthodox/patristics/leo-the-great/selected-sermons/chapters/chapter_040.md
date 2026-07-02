@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # On Whitsuntide, III.
+[[LeoG.selected-sermons.40]]
 
 Sermon LXXVII.
 

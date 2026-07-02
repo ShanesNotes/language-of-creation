@@ -12,6 +12,7 @@ sequence: 98
 ---
 
 # To the Count Helladius.
+[[BasilG.letters-supplement.98]]
 
 Letter CIX.
 

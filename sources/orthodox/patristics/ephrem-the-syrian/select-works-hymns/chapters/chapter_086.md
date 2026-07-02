@@ -19,7 +19,7 @@ Seven Hymns on the Faith.
 
 Hymn I.
 
-1. On a certain day a pearl did I take up, my brethren; I saw in it mysteries pertaining to the Kingdom; semblances and types of the Majesty; it became a fountain, and I drank out of it mysteries of the Son.
+[[EphS.select-works-hymns.86:1]] 1. On a certain day a pearl did I take up, my brethren; I saw in it mysteries pertaining to the Kingdom; semblances and types of the Majesty; it became a fountain, and I drank out of it mysteries of the Son.
 
 I put it, my brethren, upon the palm of my hand, that I might examine it: I went to look at it on one side, and it proved faces on all sides. I found out that the Son was incomprehensible, since He is wholly Light.
 
@@ -29,7 +29,7 @@ It was so that I saw there its pure conception,—the Church, and the Son within
 
 I saw therein His trophies, and His victories, and His crowns. I saw His helpful and overflowing graces, and His hidden things with His revealed things.
 
-2. It was greater to me than the ark, for I was astonied thereat: I saw therein folds without shadow to them because it was a daughter of light, types vocal without tongues, utterances of mysteries without lips, a silent harp that without voice gave out melodies.
+[[EphS.select-works-hymns.86:2]] 2. It was greater to me than the ark, for I was astonied thereat: I saw therein folds without shadow to them because it was a daughter of light, types vocal without tongues, utterances of mysteries without lips, a silent harp that without voice gave out melodies.
 
 The trumpet falters and the thunder mutters; be not thou daring then; leave things hidden, take things revealed. Thou hast seen in the clear sky a second shower; the clefts of thine ears, as from the clouds, they are filled with interpretations.
 
@@ -37,7 +37,7 @@ And as that manna which alone filled the people, in the place of pleasant meats,
 
 And when I asked if there were yet other mysteries, it had no mouth for me that I might hear from, neither any ears wherewith it might hear me. O thou thing without senses, whence I have gained new senses!
 
-3. It answered me and said, “The daughter of the sea am I, the illimitable sea! And from that sea whence I came up it is that there is a mighty treasury of mysteries in my bosom! Search thou out the sea, but search not out the Lord of the sea!
+[[EphS.select-works-hymns.86:3]] 3. It answered me and said, “The daughter of the sea am I, the illimitable sea! And from that sea whence I came up it is that there is a mighty treasury of mysteries in my bosom! Search thou out the sea, but search not out the Lord of the sea!
 
 “I have seen the divers who came down after me, when astonied, so that from the midst of the sea they returned to the dry ground; for a few moments they sustained it not. Who would linger and be searching on into the depths of the Godhead?
 
@@ -45,6 +45,6 @@ And when I asked if there were yet other mysteries, it had no mouth for me that 
 
 “At these uproars the fish in the sea were moved, and Leviathan also. Have ye then a heart of stone that ye read these things and run into these errors? O great fear that justice also should be so long silent!”
 
-4. “Searching is mingled with thanksgiving, and whether of the two will prevail? The incense of praise riseth along with the fume of disputation from the tongue, and unto which shall we hearken? Prayer and prying [come] from one mouth, and which shall we listen to?
+[[EphS.select-works-hymns.86:4]] 4. “Searching is mingled with thanksgiving, and whether of the two will prevail? The incense of praise riseth along with the fume of disputation from the tongue, and unto which shall we hearken? Prayer and prying [come] from one mouth, and which shall we listen to?
 
 “For three days was Jonah a neighbour [of mine] in the sea: the living things that were in the sea were affrighted, [saying,] “Who shall flee from God? Jonah fled, and ye are obstinate at your scrutiny of Him!”

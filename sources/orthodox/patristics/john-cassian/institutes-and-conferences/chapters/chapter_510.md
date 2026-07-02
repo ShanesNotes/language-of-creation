@@ -13,6 +13,7 @@ sequence: 510
 ---
 
 #### Chapter XXIV.
+[[JohnCas.institutes-and-conferences.510]]
 
 How we ought not to ask for other things, except only those which are contained in the limits of the Lord’s Prayer.
 

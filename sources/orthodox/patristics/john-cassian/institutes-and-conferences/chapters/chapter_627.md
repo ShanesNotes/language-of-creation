@@ -13,6 +13,7 @@ sequence: 627
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.627]]
 
 A question how if we obey the commands of Christ we can fail of evangelical perfection.
 

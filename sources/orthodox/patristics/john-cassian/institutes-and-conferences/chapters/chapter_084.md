@@ -13,6 +13,7 @@ sequence: 84
 ---
 
 #### Chapter XXXVIII.
+[[JohnCas.institutes-and-conferences.84]]
 
 Of the renunciant’s preparation against temptation, and of the few who are worthy of imitation.
 

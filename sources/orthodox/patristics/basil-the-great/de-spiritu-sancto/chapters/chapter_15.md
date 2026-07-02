@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 34
 
-34. What more? Verily, our opponents are well equipped with
+[[BasilG.de-spiritu-sancto.15:1]] 34. What more? Verily, our opponents are well equipped with
 arguments. We are baptized, they urge, into water, and of course we
 shall not honour the water above all creation, or give it a share of
 the honour of the Father and of the Son. The arguments of these men
@@ -36,7 +36,7 @@ us for a moment retrace our steps.
 
 ### Section 35
 
-35. The dispensation of our God and Saviour concerning man is a recall
+[[BasilG.de-spiritu-sancto.15:2]] 35. The dispensation of our God and Saviour concerning man is a recall
 from the fall and a return from the alienation caused by disobedience
 to close communion with God. This is the reason for the sojourn of
 Christ in the flesh, the pattern life described in the Gospels, the
@@ -106,7 +106,7 @@ is meet and right. Let us now return to our main topic.
 
 ### Section 36
 
-36. Through the Holy Spirit comes our restoration to paradise, our
+[[BasilG.de-spiritu-sancto.15:3]] 36. Through the Holy Spirit comes our restoration to paradise, our
 ascension into the kingdom of heaven, our return to the adoption of
 sons, our liberty to call God our Father, our being made partakers of
 the grace of Christ, our being called children of light, our sharing in
@@ -151,7 +151,7 @@ palin" in Æsch. Ag. 335, for retracing one's steps another way.
 
 ### Section 6
 
-6. cf. Article ix.
+[[BasilG.de-spiritu-sancto.15:4]] 6. cf. Article ix.
 
 
 

@@ -12,6 +12,7 @@ sequence: 566
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.566]]
 
 On the weakness of free will.
 

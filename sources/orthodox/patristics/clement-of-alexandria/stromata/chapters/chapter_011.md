@@ -12,6 +12,7 @@ sequence: 11
 ---
 
 # Chapter II.—The Meaning of the Name Stromata or Miscellanies.
+[[ClemA.stromata.11]]
 
 Let these notes of ours, as we have often said for the sake of those that consult them carelessly and unskilfully, be of varied character—and as the name itself indicates, patched together—passing constantly from one thing to another, and in the series of discussions hinting at one thing and demonstrating another. “For those who seek for gold,” says Heraclitus, “dig much earth and find little gold.” But those who are of the truly golden race, in mining for what is allied to them, will find the much in little. For the word will find one to understand it. The Miscellanies of notes contribute, then, to the recollection and expression of truth in the case of him who is able to investigate with reason. And you must prosecute, in addition to these, other labours and researches; since, in the case of people who are setting out on a road with which they are unacquainted, it is sufficient merely to point out the direction. After this they must walk and find out the rest for themselves. As, they say, when a certain slave once asked at the oracle what he should do to please his master, the Pythian priestess replied, “You will find if you seek.” It is truly a difficult matter, then, as turns out, to find out latent good; since
 

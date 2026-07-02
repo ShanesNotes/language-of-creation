@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # Canon XVI.
+[[Received.canons-seven-ecumenical-councils.25]]
 
 Canon XVI.
 

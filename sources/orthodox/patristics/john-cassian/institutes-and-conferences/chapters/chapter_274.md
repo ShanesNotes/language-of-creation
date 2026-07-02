@@ -12,6 +12,7 @@ sequence: 274
 ---
 
 #### Chapter XXVI.
+[[JohnCas.institutes-and-conferences.274]]
 
 That a man whose foundation is bad, sinks daily from bad to worse.
 

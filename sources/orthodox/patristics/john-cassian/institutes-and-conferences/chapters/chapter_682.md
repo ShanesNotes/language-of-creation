@@ -12,6 +12,7 @@ sequence: 682
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.682]]
 
 Of the example of patience given by Abbot Paphnutius.
 

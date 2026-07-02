@@ -12,6 +12,7 @@ sequence: 80
 ---
 
 # Chapter XII.—The Mysteries of the Faith Not to Be Divulged to All.
+[[ClemA.stromata.80]]
 
 But since this tradition is not published alone for him who perceives the magnificence of the word; it is requisite, therefore, to hide in a mystery the wisdom spoken, which the Son of God taught. Now, therefore, Isaiah the prophet has his tongue purified by fire, so that he may be able to tell the vision. And we must purify not the tongue alone, but also the ears, if we attempt to be partakers of the truth.
 

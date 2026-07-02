@@ -13,6 +13,7 @@ sequence: 643
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.643]]
 
 How those who are perfect ought not to make any promises absolutely, and whether decisions can be reversed without sin.
 

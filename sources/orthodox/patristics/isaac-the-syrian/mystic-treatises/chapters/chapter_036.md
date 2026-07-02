@@ -12,6 +12,7 @@ sequence: 36
 ---
 
 # Treatise XXXVIII
+[[IsaacS.mystic-treatises.36]]
 
 291 SHORT SENTENCES CONCERNING THE DISTINCTION
 

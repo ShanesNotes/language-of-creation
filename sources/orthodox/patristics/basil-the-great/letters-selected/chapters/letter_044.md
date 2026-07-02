@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. I do not wish you joy, for there is no joy for the wicked. Even
+[[BasilG.letters-selected.44:1]] 1. I do not wish you joy, for there is no joy for the wicked. Even
 now I cannot believe it; my heart cannot conceive iniquity so great as
 the crime which you have committed; if, that is, the truth really is
 what is generally understood. I am at a loss to think how wisdom so
@@ -66,7 +66,7 @@ to put on. My wound is sore, how shall I be healed?
 
 ### Section 2
 
-2. If you have any hope of salvation; if you have the least thought of
+[[BasilG.letters-selected.44:2]] 2. If you have any hope of salvation; if you have the least thought of
 God, or any desire for good things to come; if you have any fear of the
 chastisements reserved for the impenitent, awake without delay, lift up
 your eyes to heaven, come to your senses, cease from your wickedness,

@@ -12,6 +12,7 @@ sequence: 32
 ---
 
 # How intent the ruler ought to be on meditations in the Sacred Law.
+[[GrgDial.book-of-pastoral-rule.32]]
 
 Chapter XI.
 

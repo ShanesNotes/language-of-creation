@@ -12,6 +12,7 @@ sequence: 35
 ---
 
 # Homily XXXIV on Acts xv. 35.
+[[JohnChr.homilies-on-acts.35]]
 
 Homily XXXIV.
 

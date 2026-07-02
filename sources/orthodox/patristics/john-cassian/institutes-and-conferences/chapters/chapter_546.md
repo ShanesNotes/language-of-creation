@@ -13,6 +13,7 @@ sequence: 546
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.546]]
 
 By what steps we can ascend to the heights of love and what permanence there is in it.
 

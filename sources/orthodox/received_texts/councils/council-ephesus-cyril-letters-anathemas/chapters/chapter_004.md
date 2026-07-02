@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Anathematism I.
+[[Received.council-ephesus-cyril-letters-anathemas.4]]
 
 The XII. Anathematisms of St. Cyril Against Nestorius.
 

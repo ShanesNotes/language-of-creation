@@ -13,6 +13,7 @@ sequence: 66
 ---
 
 # 1 Thessalonians 1:8-10
+[[JohnChr.pauline-epistle-homilies.66]]
 
 Homily II.
 

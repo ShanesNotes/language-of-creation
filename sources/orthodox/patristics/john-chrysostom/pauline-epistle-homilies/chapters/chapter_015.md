@@ -13,6 +13,7 @@ sequence: 15
 ---
 
 # Ephesians 2:17-22
+[[JohnChr.pauline-epistle-homilies.15]]
 
 Homily VI.
 

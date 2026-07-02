@@ -13,6 +13,7 @@ sequence: 121
 ---
 
 # The Sethian Theory Concerning “Mixture” And “Composition;” Application of It to Christ; Illustration from the Well of Ampa.
+[[Hippol.refutation-of-all-heresies.121]]
 
 Chapter XVI.—The Sethian Theory Concerning “Mixture” And “Composition;” Application of It to Christ; Illustration from the Well of Ampa.
 

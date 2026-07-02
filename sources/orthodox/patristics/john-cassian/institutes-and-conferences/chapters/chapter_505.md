@@ -12,6 +12,7 @@ sequence: 505
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.505]]
 
 Of the clause “Thy kingdom come.”
 

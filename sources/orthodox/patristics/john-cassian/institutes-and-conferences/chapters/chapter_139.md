@@ -13,6 +13,7 @@ sequence: 139
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.139]]
 
 How difficult the evil of covetousness is to drive away when once it has been admitted.
 

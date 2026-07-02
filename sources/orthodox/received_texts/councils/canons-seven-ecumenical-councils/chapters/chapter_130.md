@@ -12,6 +12,7 @@ sequence: 130
 ---
 
 # Canon XXXV.
+[[Received.canons-seven-ecumenical-councils.130]]
 
 Canon XXXV.
 

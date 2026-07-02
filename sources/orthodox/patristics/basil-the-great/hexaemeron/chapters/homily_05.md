@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. "And God said Let the earth bring forth grass, the herb yielding
+[[BasilG.hexaemeron.5:1]] 1. "And God said Let the earth bring forth grass, the herb yielding
 seed, and the fruit tree yielding fruit after his kind, whose seed is
 in itself." [1535] It was deep wisdom that commanded the earth, when
 it rested after discharging the weight of the waters, first to bring
@@ -54,7 +54,7 @@ many grasses and vegetables serve for the food of man.
 
 ### Section 2
 
-2. "Let the earth bring forth grass yielding seed after his kind." So
+[[BasilG.hexaemeron.5:2]] 2. "Let the earth bring forth grass yielding seed after his kind." So
 that although some kind of grass is of service to animals, even their
 gain is our gain too, and seeds are especially designed for our use.
 Such is the true meaning of the words that I have quoted. "Let the
@@ -119,7 +119,7 @@ flower.
 
 ### Section 3
 
-3. Up to this point, the order in which plants shoot bears witness to
+[[BasilG.hexaemeron.5:3]] 3. Up to this point, the order in which plants shoot bears witness to
 their first arrangement. Every herb, every plant proceeds from a
 germ. If, like the couch-grass and the crocus, it throws out a shoot
 from its root and from this lower protuberance, it must always
@@ -154,7 +154,7 @@ attacks of tiny creatures.
 
 ### Section 4
 
-4. What shall I say? What shall I leave unsaid? In the rich
+[[BasilG.hexaemeron.5:4]] 4. What shall I say? What shall I leave unsaid? In the rich
 treasures of creation it is difficult to select what is most precious;
 the loss of what is omitted is too severe. "Let the earth bring forth
 grass;" and instantly, with useful plants, appear noxious plants; with
@@ -192,7 +192,7 @@ accuse the Creator, give you a new subject for gratitude.
 
 ### Section 5
 
-5. "Let the earth bring forth grass." What spontaneous provision is
+[[BasilG.hexaemeron.5:5]] 5. "Let the earth bring forth grass." What spontaneous provision is
 included in these words,--that which is present in the root, in the
 plant itself, and in the fruit, as well as that which our labour and
 husbandry add! God did not command the earth immediately to give forth
@@ -234,7 +234,7 @@ condemned us to eat our bread by the sweat of our brow.
 
 ### Section 6
 
-6. "Let the earth," the Creator adds, "bring forth the fruit tree
+[[BasilG.hexaemeron.5:6]] 6. "Let the earth," the Creator adds, "bring forth the fruit tree
 yielding fruit after his kind, whose seed is in itself." [1550]
 
 At this command every copse was thickly planted; all the trees, fir,
@@ -306,7 +306,7 @@ abundantly in alms.
 
 ### Section 7
 
-7. But let us return to the examination of the ingenious contrivances
+[[BasilG.hexaemeron.5:7]] 7. But let us return to the examination of the ingenious contrivances
 of creation. How many trees then arose, some to give us their fruits,
 others to roof our houses, others to build our ships, others to feed
 our fires! What a variety in the disposition of their several parts!
@@ -361,7 +361,7 @@ being shed, and nourishes it with more care.
 
 ### Section 8
 
-8. Plants reproduce themselves in so many different ways, that we can
+[[BasilG.hexaemeron.5:8]] 8. Plants reproduce themselves in so many different ways, that we can
 only touch upon the chief among them. As to fruits themselves, who
 could review their varieties, their forms, their colours, the peculiar
 flavour, and the use of each of them? Why do some fruits ripen when
@@ -407,7 +407,7 @@ is changed into a soft and oily matter?
 
 ### Section 9
 
-9. But what need is there to continue, when in the same fig tree we
+[[BasilG.hexaemeron.5:9]] 9. But what need is there to continue, when in the same fig tree we
 have the most opposite flavours, as bitter in the sap as it is sweet in
 the fruit? And in the vine, is it not as sweet in the grapes as it is
 astringent in the branches? And what a variety of colour! Look how in
@@ -445,7 +445,7 @@ double character. [1562]
 
 ### Section 10
 
-10. "Let the earth bring forth." This short command was in a moment a
+[[BasilG.hexaemeron.5:10]] 10. "Let the earth bring forth." This short command was in a moment a
 vast nature, an elaborate system. Swifter than thought it produced the
 countless qualities of plants. It is this command which, still at this
 day, is imposed on the earth, and in the course of each year displays

@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 # Second Letter to Lucifer.
+[[AthanG.festal-and-personal-letters.38]]
 
 Letter LI.—Second Letter to Lucifer.
 

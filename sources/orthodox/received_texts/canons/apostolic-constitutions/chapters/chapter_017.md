@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 #### Sec. II.—All Association with Idols is to Be Avoided.
+[[Received.apostolic-constitutions.17]]
 
 X. Now we exhort you, brethren and fellow-servants, to avoid vain talk and obscene discourses, and jestings, drunkenness, lasciviousness, luxury, unbounded passions, with foolish discourses, since we do not permit you so much as on the Lord’s days, which are days of joy, to speak or act anything unseemly; for the Scripture somewhere says: “Serve the Lord with fear, and rejoice unto Him with trembling.” Even your very rejoicings therefore ought to be done with fear and trembling: for a Christian who is faithful ought neither to repeat an heathen hymn nor an obscene song, because he will be obliged by that hymn to make mention of the idolatrous names of demons; and instead of the Holy Spirit, the wicked one will enter into him.
 

@@ -12,6 +12,7 @@ sequence: 48
 ---
 
 # Homily XII
+[[JohnChr.homilies-on-romans-and-corinthians.48]]
 
 Homily XII.
 

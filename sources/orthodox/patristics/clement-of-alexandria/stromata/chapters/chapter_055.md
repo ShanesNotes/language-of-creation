@@ -12,6 +12,7 @@ sequence: 55
 ---
 
 # Chapter VIII.—The Use of the Symbolic Style by Poets and Philosophers.
+[[ClemA.stromata.55]]
 
 But it was not only the most highly intellectual of the Egyptians, but also such of other barbarians as prosecuted philosophy, that affected the symbolical style. They say, then, that Idanthuris king of the Scythians, as Pherecydes of Syros relates, sent to Darius, on his passing the Ister in threat of war, a symbol, instead of a letter, consisting of a mouse, a frog, a bird, a javelin, a plough. And there being a doubt in reference to them, as was to be expected, Orontopagas the Chiliarch said that they were to resign the kingdom; taking dwellings to be meant by the mouse, waters by the frog, air by the bird, land by the plough, arms by the javelin. But Xiphodres interpreted the contrary; for he said, “If we do not take our flight like birds, or like mice get below the earth, or like frogs beneath the water, we shall not escape their arrows; for we are not lords of the territory.”
 

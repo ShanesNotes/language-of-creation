@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 ### CAPUT X.
+[[DionAr.works.40]]
 
 A Repetition and Summary of the Angelic discipline.
 

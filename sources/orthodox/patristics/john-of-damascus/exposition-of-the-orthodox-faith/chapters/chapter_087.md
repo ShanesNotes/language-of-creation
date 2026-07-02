@@ -12,6 +12,7 @@ sequence: 87
 ---
 
 # Concerning our Lord's genealogy and concerning the holy Mother of God.
+[[JohnDm.exposition-of-the-orthodox-faith.87]]
 
 Chapter XIV.—Concerning our Lord’s genealogy and concerning the holy Mother of God.
 

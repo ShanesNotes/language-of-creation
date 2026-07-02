@@ -12,6 +12,7 @@ sequence: 242
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.242]]
 
 How it suggests that a man may seek to take holy orders.
 

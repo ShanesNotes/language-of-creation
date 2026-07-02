@@ -13,6 +13,7 @@ sequence: 476
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.476]]
 
 Of the subjection of the devils, which they show to their own princes, as seen in a brother’s victim.
 

@@ -16,6 +16,7 @@ sequence: 122
 ---
 
 # He further proceeds notably to interpret the language of the Gospel, “In the beginning was the Word,” and “Life” and “Light,” and “The Word was made flesh,” which had been misinterpreted by Eunomius; and overthrows his blasphemy, and shows that the dispensation of the Lord took place by loving-kindness, not by lack of power, and with the co-operation of the Father.
+[[GrgNy.against-eunomius.122]]
 
 §3. He further proceeds notably to interpret the language of the Gospel, “In the beginning was the Word,” and “Life” and “Light,” and “The Word was made flesh,” which had been misinterpreted by Eunomius; and overthrows his blasphemy, and shows that the dispensation of the Lord took place by loving-kindness, not by lack of power, and with the co-operation of the Father.
 

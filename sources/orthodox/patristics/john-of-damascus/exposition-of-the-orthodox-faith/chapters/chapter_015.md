@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # Concerning æon or age.
+[[JohnDm.exposition-of-the-orthodox-faith.15]]
 
 Book II.
 

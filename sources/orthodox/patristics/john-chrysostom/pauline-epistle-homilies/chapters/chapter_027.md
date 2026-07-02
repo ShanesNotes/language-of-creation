@@ -13,6 +13,7 @@ sequence: 27
 ---
 
 # Ephesians 5:5,6
+[[JohnChr.pauline-epistle-homilies.27]]
 
 Homily XVIII.
 

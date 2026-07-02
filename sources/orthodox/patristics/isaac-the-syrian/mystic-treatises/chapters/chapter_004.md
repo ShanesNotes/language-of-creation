@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Treatise V
+[[IsaacS.mystic-treatises.4]]
 
 God has made great the honour of man, by the twofold teachings he has given him. And from every side He has opened for him a door through which he has access unto knowledge.
 

@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 # Anathematism VI.
+[[Received.council-ephesus-cyril-letters-anathemas.10]]
 
 VI.
 

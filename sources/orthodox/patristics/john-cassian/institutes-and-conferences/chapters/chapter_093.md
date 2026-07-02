@@ -13,6 +13,7 @@ sequence: 93
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.93]]
 
 How our first struggle must be against the spirit of gluttony, i.e. the pleasures of the palate.
 

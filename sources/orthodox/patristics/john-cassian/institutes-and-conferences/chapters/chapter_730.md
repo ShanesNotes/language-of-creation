@@ -13,6 +13,7 @@ sequence: 730
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.730]]
 
 How what is good in its own nature can be distinguished from other things that are good.
 

@@ -12,6 +12,7 @@ sequence: 50
 ---
 
 # The Reward of Virginity.
+[[Meth.banquet-of-the-ten-virgins.50]]
 
 Chapter V.—The Reward of Virginity.
 

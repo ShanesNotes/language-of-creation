@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # Concerning the Same.
+[[JohnDm.exposition-of-the-orthodox-faith.12]]
 
 Chapter XII.—Concerning the Same.
 

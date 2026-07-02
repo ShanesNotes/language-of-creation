@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # A Synopsis of Some Apostolic Words from the Same Discourse.
+[[Meth.discourse-on-the-resurrection-fragments.4]]
 
 II. A Synopsis of Some Apostolic Words from the Same Discourse.
 

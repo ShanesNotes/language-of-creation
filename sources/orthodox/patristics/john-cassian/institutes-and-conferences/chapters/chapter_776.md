@@ -12,6 +12,7 @@ sequence: 776
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.776]]
 
 How the old man exposed our errors.
 

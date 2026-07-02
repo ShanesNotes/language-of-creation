@@ -13,6 +13,7 @@ sequence: 61
 ---
 
 # The Rational Soul from God Himself; Chastity Not the Only Good, Although the Best and Most Honoured.
+[[Meth.banquet-of-the-ten-virgins.61]]
 
 Chapter VII.—The Rational Soul from God Himself; Chastity Not the Only Good, Although the Best and Most Honoured.
 

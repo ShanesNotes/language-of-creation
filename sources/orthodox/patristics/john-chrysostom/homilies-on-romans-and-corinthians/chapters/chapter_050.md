@@ -12,6 +12,7 @@ sequence: 50
 ---
 
 # Homily XIV
+[[JohnChr.homilies-on-romans-and-corinthians.50]]
 
 Homily XIV.
 

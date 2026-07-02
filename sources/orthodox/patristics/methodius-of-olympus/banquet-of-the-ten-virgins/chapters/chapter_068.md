@@ -12,6 +12,7 @@ sequence: 68
 ---
 
 # The Double Altar, Widows and Virgins; Gold the Symbol of Virginity.
+[[Meth.banquet-of-the-ten-virgins.68]]
 
 Chapter VIII.—The Double Altar, Widows and Virgins; Gold the Symbol of Virginity.
 

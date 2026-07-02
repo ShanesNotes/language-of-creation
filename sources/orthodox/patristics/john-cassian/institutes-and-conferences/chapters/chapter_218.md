@@ -13,6 +13,7 @@ sequence: 218
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.218]]
 
 How we ought to admonish those who go wrong, not out of hatred, but out of love.
 

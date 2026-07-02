@@ -13,6 +13,7 @@ sequence: 13
 ---
 
 # Generation Something Akin to the First Formation of Eve from the Side and Nature of Adam; God the Creator of Men in Ordinary Generation.
+[[Meth.banquet-of-the-ten-virgins.13]]
 
 Chapter II.—Generation Something Akin to the First Formation of Eve from the Side and Nature of Adam; God the Creator of Men in Ordinary Generation.
 

@@ -13,6 +13,6 @@ sequence: 184
 
 # That all good men ought willingly to hear rebuke.
 
-102. That all good men ought willingly to hear rebuke.
+[[CypC.treatises.184:1]] 102. That all good men ought willingly to hear rebuke.
 
 In Solomon, in the Proverbs: “He who reproveth a wicked man shall be hated by him. Rebuke a wise man, and he will love you.”

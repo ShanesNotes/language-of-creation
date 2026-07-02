@@ -12,6 +12,7 @@ sequence: 60
 ---
 
 # Treatise LXII
+[[IsaacS.mystic-treatises.60]]
 
 THAT BY THE THOUGHTS WHICH STIR IN A MAN
 

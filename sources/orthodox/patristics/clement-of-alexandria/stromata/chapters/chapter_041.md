@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # Chapter VI.—The Mystic Meaning of the Tabernacle and Its Furniture.
+[[ClemA.stromata.41]]
 
 It were tedious to go over all the Prophets and the Law, specifying what is spoken in enigmas; for almost the whole Scripture gives its utterances in this way. It may suffice, I think, for any one possessed of intelligence, for the proof of the point in hand, to select a few examples.
 

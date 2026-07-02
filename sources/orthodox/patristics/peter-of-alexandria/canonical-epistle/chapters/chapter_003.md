@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Canon III.
+[[PetAlx.canonical-epistle.3]]
 
 Canon III.
 

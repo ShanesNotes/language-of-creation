@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # Chapter I.
+[[AnatAlx.paschal-canon.1]]
 
 The Paschal Canon of Anatolius of Alexandria.
 

@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # The Decree of the Holy Great Ecumenical Synod, the Second of Nice
+[[Received.ecumenical-creeds-and-definitions.5]]
 
 The Decree of the Holy, Great, Ecumenical Synod, the Second of Nice.
 

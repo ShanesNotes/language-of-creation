@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # That the unskilful venture not to approach an office of authority.
+[[GrgDial.book-of-pastoral-rule.4]]
 
 Chapter I.
 

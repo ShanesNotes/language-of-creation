@@ -12,6 +12,7 @@ sequence: 243
 ---
 
 # Note.
+[[Hippol.refutation-of-all-heresies.243]]
 
 Note.
 

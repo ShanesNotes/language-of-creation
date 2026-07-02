@@ -12,6 +12,7 @@ sequence: 233
 ---
 
 # Opinions of the Heretics Borrowed from Aratus.
+[[Hippol.refutation-of-all-heresies.233]]
 
 Chapter XLVII.—Opinions of the Heretics Borrowed from Aratus.
 

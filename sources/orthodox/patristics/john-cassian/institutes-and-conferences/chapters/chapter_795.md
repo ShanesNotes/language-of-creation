@@ -12,6 +12,7 @@ sequence: 795
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.795]]
 
 How the Evangelist John is said to have shown the value of relaxation.
 

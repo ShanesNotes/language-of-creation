@@ -12,6 +12,7 @@ sequence: 86
 ---
 
 # Homily V
+[[JohnChr.homilies-on-romans-and-corinthians.86]]
 
 Homily V.
 

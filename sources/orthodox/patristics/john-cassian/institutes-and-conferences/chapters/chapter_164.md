@@ -13,6 +13,7 @@ sequence: 164
 ---
 
 #### Chapter XXXI.
+[[JohnCas.institutes-and-conferences.164]]
 
 That no one can get the better of covetousness unless he stays in the Cœnobium: and how one can remain there.
 

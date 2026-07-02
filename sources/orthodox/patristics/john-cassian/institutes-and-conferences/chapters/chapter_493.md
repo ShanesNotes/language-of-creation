@@ -13,6 +13,7 @@ sequence: 493
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.493]]
 
 A question how it is that it is harder work to preserve than to originate good thoughts.
 

@@ -12,6 +12,7 @@ sequence: 47
 ---
 
 ### CAPUT II.
+[[DionAr.works.47]]
 
 I. Concerning things done in Illumination.
 

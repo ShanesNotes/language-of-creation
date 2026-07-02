@@ -13,6 +13,7 @@ sequence: 184
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.184]]
 
 An illustration to help in forming an opinion on those who are only patient when they are not tried by any one.
 

@@ -12,6 +12,7 @@ sequence: 618
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.618]]
 
 Why inferiors should not be despised in Conference.
 

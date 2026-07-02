@@ -13,6 +13,7 @@ sequence: 4
 ---
 
 # Galatians 3:1
+[[JohnChr.pauline-epistle-homilies.4]]
 
 Chapter III.
 

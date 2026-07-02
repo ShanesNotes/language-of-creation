@@ -13,6 +13,7 @@ sequence: 134
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.134]]
 
 How our warfare with covetousness is a foreign one, and how this fault is not a natural one in man, as the other faults are.
 

@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # To Cynegius.
+[[GrgNy.orations-and-letters.7]]
 
 Letter IV.—To Cynegius.
 

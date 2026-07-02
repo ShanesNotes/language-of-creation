@@ -12,6 +12,7 @@ sequence: 564
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.564]]
 
 Of the grace of God and the freedom of the will.
 

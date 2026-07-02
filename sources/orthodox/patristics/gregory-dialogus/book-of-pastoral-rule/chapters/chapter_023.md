@@ -13,6 +13,7 @@ sequence: 23
 ---
 
 # That the ruler should not set his heart on pleasing men, and yet should give heed to what ought to please them.
+[[GrgDial.book-of-pastoral-rule.23]]
 
 Chapter VIII.
 

@@ -13,6 +13,7 @@ sequence: 182
 ---
 
 # The Tenet of the Duad Made the Foundation of Valentinus' System of the Emanation of Æons.
+[[Hippol.refutation-of-all-heresies.182]]
 
 Chapter XXV.—The Tenet of the Duad Made the Foundation of Valentinus’ System of the Emanation of Æons.
 

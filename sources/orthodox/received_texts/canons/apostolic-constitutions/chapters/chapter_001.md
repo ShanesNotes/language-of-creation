@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 #### Sec. I.—General Commandments.
+[[Received.apostolic-constitutions.1]]
 
 The apostles and elders to all those who from among the Gentiles have believed in the Lord Jesus Christ; grace and peace from Almighty God, through our Lord Jesus Christ, be multiplied unto you in the acknowledgment of Him.
 

@@ -12,6 +12,7 @@ sequence: 34
 ---
 
 # Homily XXXI on Rom. xvi. 5.
+[[JohnChr.homilies-on-romans-and-corinthians.34]]
 
 Homily XXXI.
 

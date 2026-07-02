@@ -48,7 +48,7 @@ the truth.
 
 ### Section 2
 
-2. When they are asked the reason for this furious and truceless war,
+[[BasilG.letters-selected.207:1]] 2. When they are asked the reason for this furious and truceless war,
 they allege psalms and a kind of music varying from the custom which
 has obtained among you, and similar pretexts of which they ought to be
 ashamed. We are, moreover, accused because we maintain men in the
@@ -84,7 +84,7 @@ that need.
 
 ### Section 3
 
-3. Now as to the charge relating to the singing of psalms, whereby my
+[[BasilG.letters-selected.207:2]] 3. Now as to the charge relating to the singing of psalms, whereby my
 calumniators specially scare the simpler folk, my reply is this. The
 customs which now obtain are agreeable to those of all the Churches of
 God. Among us the people go at night to the house of prayer, and, in
@@ -107,7 +107,7 @@ been held in honour.
 
 ### Section 4
 
-4. But, it is alleged, these practices were not observed in the time
+[[BasilG.letters-selected.207:3]] 4. But, it is alleged, these practices were not observed in the time
 of the great Gregory. My rejoinder is that even the Litanies [2759]
 which you now use were not used in his time. I do not say this to find
 fault with you; for my prayer would be that every one of you should

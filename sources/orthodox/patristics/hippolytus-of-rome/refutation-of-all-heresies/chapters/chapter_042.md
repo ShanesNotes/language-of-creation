@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 # Simon's System Expounded in the Work, Great Announcement; Follows Empedocles.
+[[Hippol.refutation-of-all-heresies.42]]
 
 Chapter VI.—Simon’s System Expounded in the Work, Great Announcement; Follows Empedocles.
 

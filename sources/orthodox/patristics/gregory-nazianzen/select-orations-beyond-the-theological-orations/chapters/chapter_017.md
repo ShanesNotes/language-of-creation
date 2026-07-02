@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # On Pentecost.
+[[GrgNa.select-orations-beyond-the-theological-orations.17]]
 
 Oration XLI.
 

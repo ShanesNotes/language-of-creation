@@ -13,6 +13,7 @@ sequence: 50
 ---
 
 # How those are to be admonished with whom everything succeeds according to their wish, and those with whom nothing does.
+[[GrgDial.book-of-pastoral-rule.50]]
 
 Chapter XXVI.
 

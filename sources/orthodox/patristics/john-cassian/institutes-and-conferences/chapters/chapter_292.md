@@ -13,6 +13,7 @@ sequence: 292
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.292]]
 
 A question how it is that the practice of virtue cannot remain with a man.
 

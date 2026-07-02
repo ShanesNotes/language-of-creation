@@ -12,6 +12,7 @@ sequence: 512
 ---
 
 #### Chapter XXVI.
+[[JohnCas.institutes-and-conferences.512]]
 
 Of the different causes of conviction.
 

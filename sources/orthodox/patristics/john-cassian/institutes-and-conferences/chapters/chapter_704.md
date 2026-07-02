@@ -12,6 +12,7 @@ sequence: 704
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.704]]
 
 A question on the end of penitence and the marks of satisfaction.
 

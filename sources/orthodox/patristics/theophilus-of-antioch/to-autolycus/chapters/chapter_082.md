@@ -13,6 +13,7 @@ sequence: 82
 ---
 
 # Chapter XXXVIII.—The Teachings of the Greek Poets and Philosophers Confirmatory of Those of the Hebrew Prophets.
+[[TheophAnt.to-autolycus.82]]
 
 But what matters it whether they were before or after them? Certainly they did at all events utter things confirmatory of the prophets. Concerning the burning up of the world, Malachi the prophet foretold: “The day of the Lord cometh as a burning oven, and shall consume all the wicked.” And Isaiah: “For the wrath of God is as a violent hail-storm, and as a rushing mountain torrent.” The Sibyl, then, and the other prophets, yea, and the poets and philosophers, have clearly taught both concerning righteousness, and judgment, and punishment; and also concerning providence, that God cares for us, not only for the living among us, but also for those that are dead: though, indeed, they said this unwillingly, for they were convinced by the truth. And among the prophets indeed, Solomon said of the dead, “There shall be healing to thy flesh, and care taken of thy bones.” And the same says David, “The bones which Thou hast broken shall rejoice.” And in agreement with these sayings was that of Timocles:—
 

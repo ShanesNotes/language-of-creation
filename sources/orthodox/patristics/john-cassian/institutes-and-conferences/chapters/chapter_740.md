@@ -12,6 +12,7 @@ sequence: 740
 ---
 
 #### Chapter XXVI.
+[[JohnCas.institutes-and-conferences.740]]
 
 How we ought also to offer our firstfruits to the Lord.
 

@@ -12,6 +12,7 @@ sequence: 27
 ---
 
 # Homily XXVI on Acts xii. 1, 2.
+[[JohnChr.homilies-on-acts.27]]
 
 Homily XXVI.
 

@@ -12,6 +12,7 @@ sequence: 69
 ---
 
 # The Human Nature of Christ His One Dove.
+[[Meth.banquet-of-the-ten-virgins.69]]
 
 Chapter VIII.—The Human Nature of Christ His One Dove.
 

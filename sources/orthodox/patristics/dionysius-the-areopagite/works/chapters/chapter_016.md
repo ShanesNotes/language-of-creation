@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 ### CAPUT II.
+[[DionAr.works.16]]
 
 How we ought both to be united and render praise to the Cause of all and above all.
 

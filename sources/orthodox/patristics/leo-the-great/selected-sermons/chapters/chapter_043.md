@@ -12,6 +12,7 @@ sequence: 43
 ---
 
 # Concerning the Neglect of the Commemoration.
+[[LeoG.selected-sermons.43]]
 
 Sermon LXXXIV.
 

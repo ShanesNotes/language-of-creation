@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 # Treatise XL
+[[IsaacS.mystic-treatises.38]]
 
 EXPOSITION CONCERNING THE DEGREES OF THE
 

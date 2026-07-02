@@ -13,6 +13,7 @@ sequence: 59
 ---
 
 # The Definition of the Holy and Ecumenical Synod of Ephesus Against the Impious Messalians Who are Also Called Euchetæ and Enthusiasts.
+[[Received.canons-seven-ecumenical-councils.59]]
 
 The Definition of the Holy and Ecumenical Synod of Ephesus Against the Impious Messalians Who are Also Called Euchetæ and Enthusiasts.
 

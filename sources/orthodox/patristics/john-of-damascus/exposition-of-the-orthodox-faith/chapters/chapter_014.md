@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 # The properties of the divine nature.
+[[JohnDm.exposition-of-the-orthodox-faith.14]]
 
 Chapter XIV.—The properties of the divine nature.
 

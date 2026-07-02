@@ -12,6 +12,7 @@ sequence: 234
 ---
 
 # Without address. Concerning Hera.
+[[BasilG.letters-supplement.234]]
 
 Letter CCLXXV.
 

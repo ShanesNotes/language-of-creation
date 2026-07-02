@@ -13,6 +13,7 @@ sequence: 2
 ---
 
 #### Vision Second.
+[[Received.shepherd-of-hermas.2]]
 
 As I was going to the country about the same time as on the previous year, in my walk I recalled to memory the vision of that year. And again the Spirit carried me away, and took me to the same place where I had been the year before. On coming to that place, I bowed my knees and began to pray to the Lord, and to glorify His name, because He had deemed me worthy, and had made known to me my former sins. On rising from prayer, I see opposite me that old woman, whom I had seen the year before, walking and reading some book. And she says to me, “Can you carry a report of these things to the elect of God?” I say to her, “Lady, so much I cannot retain in my memory, but give me the book and I shall transcribe it.” “Take it,” says she, “and you will give it back to me.” Thereupon I took it, and going away into a certain part of the country, I transcribed the whole of it letter by letter; but the syllables of it I did not catch. No sooner, however, had I finished the writing of the book, than all of a sudden it was snatched from my hands; but who the person was that snatched it, I saw not.
 

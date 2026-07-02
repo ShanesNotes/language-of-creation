@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # Letter VIII.
+[[GrgNa.select-letters.12]]
 
 Ep. VIII.
 

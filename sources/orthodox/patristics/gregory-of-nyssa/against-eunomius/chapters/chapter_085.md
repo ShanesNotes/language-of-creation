@@ -18,6 +18,7 @@ sequence: 85
 ---
 
 # Thereafter he shows that there are not two Christs or two Lords, but one Christ and one Lord, and that the Divine nature, after mingling with the Human, preserved the properties of each nature without confusion, and declares that the operations are, by reason of the union, predicated of the two natures in common, in the sense that the Lord took upon Himself the sufferings of the servant, and the humanity is glorified with Him in the honour that is the Lord's, and that by the power of the Divine Nature that is made anew, conformably with that Divine Nature Itself.
+[[GrgNy.against-eunomius.85]]
 
 §5. Thereafter he shows that there are not two Christs or two Lords, but one Christ and one Lord, and that the Divine nature, after mingling with the Human, preserved the properties of each nature without confusion, and declares that the operations are, by reason of the union, predicated of the two natures in common, in the sense that the Lord took upon Himself the sufferings of the servant, and the humanity is glorified with Him in the honour that is the Lord’s, and that by the power of the Divine Nature that is made anew, conformably with that Divine Nature Itself.
 

@@ -13,6 +13,7 @@ sequence: 19
 ---
 
 # That those who fly from the burden of rule through humility are then truly humble when they resist not the divine decrees.
+[[GrgDial.book-of-pastoral-rule.19]]
 
 Chapter VI.
 

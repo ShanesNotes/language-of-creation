@@ -13,6 +13,6 @@ sequence: 159
 
 # That the sinner must be publicly reproved.
 
-77. That the sinner must be publicly reproved.
+[[CypC.treatises.159:1]] 77. That the sinner must be publicly reproved.
 
 In the first Epistle of Paul to Timothy: “Rebuke them that sin in the presence of all, that others also may be afraid.”

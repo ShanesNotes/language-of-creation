@@ -12,6 +12,7 @@ sequence: 67
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.67]]
 
 Of the spontaneous service of some of the brethren.
 

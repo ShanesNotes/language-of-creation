@@ -13,6 +13,7 @@ sequence: 337
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.337]]
 
 The statement of Abbot Paphnutius on the three kinds of vocations, and the three sorts of renunciations.
 

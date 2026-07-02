@@ -13,6 +13,7 @@ sequence: 270
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.270]]
 
 That every proud soul is subject to spiritual wickedness to be deceived by it.
 

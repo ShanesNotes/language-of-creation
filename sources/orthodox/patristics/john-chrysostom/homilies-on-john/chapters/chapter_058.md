@@ -12,6 +12,7 @@ sequence: 58
 ---
 
 # John 9.17,18
+[[JohnChr.homilies-on-john.58]]
 
 Homily LVIII.
 

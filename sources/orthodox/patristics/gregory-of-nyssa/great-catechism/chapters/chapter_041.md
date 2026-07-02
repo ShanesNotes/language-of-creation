@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # Chapter XXXVIII
+[[GrgNy.great-catechism.41]]
 
 Chapter XXXVIII.
 

@@ -13,6 +13,6 @@ sequence: 163
 
 # That wages be quickly paid to the hireling.
 
-81. That wages be quickly paid to the hireling.
+[[CypC.treatises.163:1]] 81. That wages be quickly paid to the hireling.
 
 In Leviticus: “The wages of thy hireling shall not sleep with thee until the morning.”

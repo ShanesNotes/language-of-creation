@@ -13,6 +13,7 @@ sequence: 70
 ---
 
 #### Chapter XXIV.
+[[JohnCas.institutes-and-conferences.70]]
 
 Of the dry stick which, at the bidding of his senior, Abbot John kept on watering as if it would grow.
 

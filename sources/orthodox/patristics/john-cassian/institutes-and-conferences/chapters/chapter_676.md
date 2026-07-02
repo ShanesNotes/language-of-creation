@@ -13,6 +13,7 @@ sequence: 676
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.676]]
 
 A question as to what is the difference between a Cœnobium and a monastery.
 

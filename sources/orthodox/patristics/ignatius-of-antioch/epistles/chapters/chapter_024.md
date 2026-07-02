@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 ## The Epistle of Ignatius to the Magnesians Shorter and Longer Versions
+[[IgnAnt.epistles.24]]
 
 Ignatius, who is also called Theophorus, to the [Church] blessed in the grace of God the Father, in Jesus Christ our Saviour, in whom I salute the Church which is at Magnesia, near the Mæander, and wish it abundance of happiness in God the Father, and in Jesus Christ.
 

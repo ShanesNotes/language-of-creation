@@ -13,6 +13,7 @@ sequence: 113
 ---
 
 # Titus 1:5,6
+[[JohnChr.pauline-epistle-homilies.113]]
 
 Homily II.
 

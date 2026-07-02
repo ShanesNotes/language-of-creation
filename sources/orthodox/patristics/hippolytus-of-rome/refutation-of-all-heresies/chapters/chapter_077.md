@@ -12,6 +12,7 @@ sequence: 77
 ---
 
 # Origin of the World; Basilides' Account of the “Sonship.”
+[[Hippol.refutation-of-all-heresies.77]]
 
 Chapter X.—Origin of the World; Basilides’ Account of the “Sonship.”
 

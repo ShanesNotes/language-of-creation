@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # Concerning Events.
+[[JohnDm.exposition-of-the-orthodox-faith.40]]
 
 Chapter XXVI.—Concerning Events.
 

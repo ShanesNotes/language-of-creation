@@ -13,6 +13,7 @@ sequence: 44
 ---
 
 # Christ, by Preserving His Flesh Incorrupt in Virginity, Draws to the Exercise of Virginity; The Small Number of Virgins in Proportion to the Number of Saints.
+[[Meth.banquet-of-the-ten-virgins.44]]
 
 Chapter V.—Christ, by Preserving His Flesh Incorrupt in Virginity, Draws to the Exercise of Virginity; The Small Number of Virgins in Proportion to the Number of Saints.
 

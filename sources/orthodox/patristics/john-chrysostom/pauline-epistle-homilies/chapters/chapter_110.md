@@ -13,6 +13,7 @@ sequence: 110
 ---
 
 # 2 Timothy 4:9-13
+[[JohnChr.pauline-epistle-homilies.110]]
 
 Homily X.
 

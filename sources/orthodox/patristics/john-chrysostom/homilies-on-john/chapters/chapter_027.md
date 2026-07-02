@@ -12,6 +12,7 @@ sequence: 27
 ---
 
 # John 3.12,13
+[[JohnChr.homilies-on-john.27]]
 
 Homily XXVII.
 

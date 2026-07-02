@@ -12,6 +12,7 @@ sequence: 143
 ---
 
 # Pythagoras' Duality of Substances; His “Categories.”
+[[Hippol.refutation-of-all-heresies.143]]
 
 Chapter XIX.—Pythagoras’ Duality of Substances; His “Categories.”
 

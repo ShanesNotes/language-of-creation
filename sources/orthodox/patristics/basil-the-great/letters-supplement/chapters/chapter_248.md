@@ -12,6 +12,7 @@ sequence: 248
 ---
 
 # Without address. Concerning an afflicted woman.
+[[BasilG.letters-supplement.248]]
 
 Letter CCLXXXIX.
 

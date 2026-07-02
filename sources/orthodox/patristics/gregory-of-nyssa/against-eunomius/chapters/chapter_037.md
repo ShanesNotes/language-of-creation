@@ -13,6 +13,7 @@ sequence: 37
 ---
 
 # The Passage where he attacks the ῾Ομοούσιον, and the contention in answer to it.
+[[GrgNy.against-eunomius.37]]
 
 §34. The Passage where he attacks the ‘Ομοούσιον, and the contention in answer to it.
 

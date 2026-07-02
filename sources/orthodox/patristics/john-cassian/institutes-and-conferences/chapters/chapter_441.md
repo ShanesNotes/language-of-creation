@@ -13,6 +13,7 @@ sequence: 441
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.441]]
 
 An illustration showing how we are taught that unclean spirits know the thoughts of men.
 

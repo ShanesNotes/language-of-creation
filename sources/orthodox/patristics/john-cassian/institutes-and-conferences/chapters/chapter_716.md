@@ -13,6 +13,7 @@ sequence: 716
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.716]]
 
 The exhortation of Abbot John to Theonas and the others who had come together with him.
 

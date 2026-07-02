@@ -12,6 +12,7 @@ sequence: 43
 ---
 
 # Chapter XL
+[[GrgNy.great-catechism.43]]
 
 Chapter XL.
 

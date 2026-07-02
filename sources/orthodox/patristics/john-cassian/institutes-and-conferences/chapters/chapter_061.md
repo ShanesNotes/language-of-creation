@@ -12,6 +12,7 @@ sequence: 61
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.61]]
 
 Of the excessive desire of possession among us.
 

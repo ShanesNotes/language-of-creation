@@ -13,6 +13,7 @@ sequence: 13
 ---
 
 # On the Words of the Gospel, 'When Jesus Had Finished These Sayings,' Etc.--S. Matt. xix. 1.
+[[GrgNa.select-orations-beyond-the-theological-orations.13]]
 
 Oration XXXVII.
 

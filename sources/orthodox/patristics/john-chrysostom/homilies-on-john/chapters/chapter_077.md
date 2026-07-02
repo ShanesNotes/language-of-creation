@@ -12,6 +12,7 @@ sequence: 77
 ---
 
 # John 15.11,12
+[[JohnChr.homilies-on-john.77]]
 
 Homily LXXVII.
 

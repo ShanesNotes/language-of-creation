@@ -13,6 +13,7 @@ sequence: 37
 ---
 
 # Exhortation to the Cultivation of Virginity; A Passage from the Apocalypse is Proposed to Be Examined.
+[[Meth.banquet-of-the-ten-virgins.37]]
 
 Chapter IV.—Exhortation to the Cultivation of Virginity; A Passage from the Apocalypse is Proposed to Be Examined.
 

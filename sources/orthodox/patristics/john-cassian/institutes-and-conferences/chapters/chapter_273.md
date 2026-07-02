@@ -13,6 +13,7 @@ sequence: 273
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.273]]
 
 A description of carnal pride, and of the evils which it produces in the soul of a monk.
 

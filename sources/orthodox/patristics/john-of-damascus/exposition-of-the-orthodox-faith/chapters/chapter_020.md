@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # Concerning the Heaven.
+[[JohnDm.exposition-of-the-orthodox-faith.20]]
 
 Chapter VI.—Concerning the Heaven.
 

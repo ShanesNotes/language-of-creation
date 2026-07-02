@@ -13,6 +13,6 @@ sequence: 193
 
 # That the sacrifices of the wicked are not acceptable.
 
-111. That the sacrifices of the wicked are not acceptable.
+[[CypC.treatises.193:1]] 111. That the sacrifices of the wicked are not acceptable.
 
 In the same: “The Highest approveth not the gifts of the unrighteous.”

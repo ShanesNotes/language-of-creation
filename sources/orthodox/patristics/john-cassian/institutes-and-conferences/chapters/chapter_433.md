@@ -12,6 +12,7 @@ sequence: 433
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.433]]
 
 The answer on the help of God and the power of free will.
 

@@ -13,6 +13,7 @@ sequence: 547
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.547]]
 
 How greatly those excel who depart from sin through the feeling of love.
 

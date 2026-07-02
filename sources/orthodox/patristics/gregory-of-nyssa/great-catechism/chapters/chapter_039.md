@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 # Chapter XXXVI
+[[GrgNy.great-catechism.39]]
 
 Chapter XXXVI.
 

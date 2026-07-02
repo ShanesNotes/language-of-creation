@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # To the Bishop of Melitene.
+[[GrgNy.orations-and-letters.17]]
 
 Letter XIV.—To the Bishop of Melitene.
 

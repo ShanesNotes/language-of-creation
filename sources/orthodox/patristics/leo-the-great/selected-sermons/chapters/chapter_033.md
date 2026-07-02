@@ -12,6 +12,7 @@ sequence: 33
 ---
 
 # On the Passion, XVI.: delivered on the Sunday.
+[[LeoG.selected-sermons.33]]
 
 Sermon LXVII.
 

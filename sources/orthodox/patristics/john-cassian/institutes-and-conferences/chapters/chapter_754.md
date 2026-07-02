@@ -12,6 +12,7 @@ sequence: 754
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.754]]
 
 How the Apostle completed many good actions.
 

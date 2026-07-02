@@ -18,6 +18,7 @@ sequence: 53
 ---
 
 # The Personal History of Callistus; His Occupation as a Banker; Fraud on Carpophorus; Callistus Absconds; Attempted Suicide; Condemned to the Treadmill; Re-Condemnation by Order of the Prefect Fuscianus; Banished to Sardinia; Release of Callistus by the Interference Of Marcion; Callistus Arrives at Rome; Pope Victor Removes Callistus to Antium; Return of Callistus on Victor's Death; Zephyrinus Friendly to Him; Callistus Accused by Sabellius; Hippolytus' Account of the Opinions of Callistus; The Callistian School at Rome, and Its Practices; This Sect in Existence in Hippolytus' Time.
+[[Hippol.refutation-of-all-heresies.53]]
 
 Chapter VII.—The Personal History of Callistus; His Occupation as a Banker; Fraud on Carpophorus; Callistus Absconds; Attempted Suicide; Condemned to the Treadmill; Re-Condemnation by Order of the Prefect Fuscianus; Banished to Sardinia; Release of Callistus by the Interference Of Marcion; Callistus Arrives at Rome; Pope Victor Removes Callistus to Antium; Return of Callistus on Victor’s Death; Zephyrinus Friendly to Him; Callistus Accused by Sabellius; Hippolytus’ Account of the Opinions of Callistus; The Callistian School at Rome, and Its Practices; This Sect in Existence in Hippolytus’ Time.
 

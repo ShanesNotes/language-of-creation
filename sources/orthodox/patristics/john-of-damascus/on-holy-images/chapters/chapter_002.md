@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Part II: The Same
+[[JohnDm.on-holy-images.2]]
 
 I crave your indulgence, my readers (δέσποταί μου), and ask you to receive the true statement of one who is an unprofitable servant, the least of all, in the Church of God. I have not been moved to speak by motives of vainglory, God is my witness, but by zeal for the truth. In this alone is my hope of salvation, and with it I trust and pray to go out to meet Christ our Lord, asking that it may be an expiation for my sins. The man who received five talents from his lord, brought other five which he had gained, and the man with two, other two. The man who received one, and buried it, gave it back without interest, and being pronounced a wicked servant, was banished into external darkness. Lest I should suffer in the same way, I obey God’s commands, and with the talent of eloquence, which is His gift, I put before the wise among you a treasure table, so that when the Lord comes He may find me rich in souls, a faithful servant, whom He may take into that ineffable joy of His, which is my desire. Give me listening ears and willing hearts. Receive my treatise, and ponder well the force of the arguments. This is the second part of my work on images. Certain children of the Church have urged me to do it because the first part was not sufficiently clear to all. Be indulgent with me on this account, for my obedience.
 

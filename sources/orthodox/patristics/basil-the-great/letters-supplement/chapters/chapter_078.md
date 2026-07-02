@@ -12,6 +12,7 @@ sequence: 78
 ---
 
 # Without address on the subject of the exaction of taxes.
+[[BasilG.letters-supplement.78]]
 
 Letter LXXXVIII.
 

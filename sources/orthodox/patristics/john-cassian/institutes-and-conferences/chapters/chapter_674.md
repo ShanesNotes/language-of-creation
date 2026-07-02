@@ -12,6 +12,7 @@ sequence: 674
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.674]]
 
 Of the origin of the Sarabaites and their mode of life.
 

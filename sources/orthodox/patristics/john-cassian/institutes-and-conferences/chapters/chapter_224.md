@@ -13,6 +13,7 @@ sequence: 224
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.224]]
 
 How the brethren in Egypt work with their hands, not only to supply their own needs, but also to minister to those who are in prison.
 

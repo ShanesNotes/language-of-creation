@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 52
 
-52. But why get an unfair victory for our argument by fighting over
+[[BasilG.de-spiritu-sancto.21:1]] 52. But why get an unfair victory for our argument by fighting over
 these undignified questions, when it is within our power to prove that
 the excellence of the glory is beyond dispute by adducing more lofty
 considerations? If, indeed, we repeat what we have been taught by

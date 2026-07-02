@@ -12,6 +12,7 @@ sequence: 49
 ---
 
 # The System of the Peratæ; Their Tritheism; Explanation of the Incarnation.
+[[Hippol.refutation-of-all-heresies.49]]
 
 Chapter VII.—The System of the Peratæ; Their Tritheism; Explanation of the Incarnation.
 

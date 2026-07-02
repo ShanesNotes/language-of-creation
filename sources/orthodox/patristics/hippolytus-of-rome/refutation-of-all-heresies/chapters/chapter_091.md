@@ -12,6 +12,7 @@ sequence: 91
 ---
 
 # Compendious Statement of the Doctrines of the Peratæ.
+[[Hippol.refutation-of-all-heresies.91]]
 
 Chapter XII.—Compendious Statement of the Doctrines of the Peratæ.
 

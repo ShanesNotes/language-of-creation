@@ -12,6 +12,7 @@ sequence: 64
 ---
 
 # Letter XXVII.
+[[GrgNa.select-letters.64]]
 
 Ep. XXVII.
 

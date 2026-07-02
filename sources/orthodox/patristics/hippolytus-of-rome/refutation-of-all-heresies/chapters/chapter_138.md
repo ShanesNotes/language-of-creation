@@ -12,6 +12,7 @@ sequence: 138
 ---
 
 # The Tenets of the Esseni Continued.
+[[Hippol.refutation-of-all-heresies.138]]
 
 Chapter XVIII.—The Tenets of the Esseni Continued.
 

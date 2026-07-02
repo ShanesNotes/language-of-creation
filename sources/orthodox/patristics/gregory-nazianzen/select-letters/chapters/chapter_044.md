@@ -12,6 +12,7 @@ sequence: 44
 ---
 
 # A Letter of Condolence on the Death of His Sister Theosebia.
+[[GrgNa.select-letters.44]]
 
 Ep. CXCVII. A Letter of Condolence on the Death of His Sister Theosebia.
 

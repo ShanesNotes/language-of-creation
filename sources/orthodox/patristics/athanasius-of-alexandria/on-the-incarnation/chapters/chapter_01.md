@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
- (1) In our former book [1] [[GEN.1:1]] we dealt fully enough with a few of the
+[[AthanG.on-the-incarnation.1:1]]  (1) In our former book [1] [[GEN.1:1]] we dealt fully enough with a few of the
  chief points about the heathen worship of idols, and how those false
  fears originally arose. We also, by God's grace, briefly indicated that
  the Word of the Father is Himself divine, that all things that are owe
@@ -58,7 +58,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 2
 
- (2) In regard to the making of the universe and the creation of all
+[[AthanG.on-the-incarnation.1:2]]  (2) In regard to the making of the universe and the creation of all
  things there have been various opinions, and each person has propounded
  the theory that suited his own taste. For instance, some say that all
  things are self-originated and, so to speak, haphazard. The Epicureans
@@ -104,7 +104,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 3
 
- (3) Such are the notions which men put forward. But the impiety of
+[[AthanG.on-the-incarnation.1:3]]  (3) Such are the notions which men put forward. But the impiety of
  their foolish talk is plainly declared by the divine teaching of the
  Christian faith. From it we know that, because there is Mind behind the
  universe, it did not originate itself; because God is infinite, not
@@ -149,7 +149,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 4
 
- (4) You may be wondering why we are discussing the origin of men when
+[[AthanG.on-the-incarnation.1:4]]  (4) You may be wondering why we are discussing the origin of men when
  we set out to talk about the Word's becoming Man. The former subject is
  relevant to the latter for this reason: it was our sorry case that
  caused the Word to come down, our transgression that called out His
@@ -181,7 +181,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 5
 
- (5) This, then, was the plight of men. God had not only made them out
+[[AthanG.on-the-incarnation.1:5]]  (5) This, then, was the plight of men. God had not only made them out
  of nothing, but had also graciously bestowed on them His own life by
  the grace of the Word. Then, turning from eternal things to things
  corruptible, by counsel of the devil, they had become the cause of

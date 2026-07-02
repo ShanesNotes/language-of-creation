@@ -13,6 +13,7 @@ sequence: 27
 ---
 
 # Letter VIII. To Demophilus, Therapeutes. About minding ones own business, and kindness.
+[[DionAr.works.27]]
 
 LETTER VIII. To Demophilus, Therapeutes. About minding ones own business, and kindness.
 

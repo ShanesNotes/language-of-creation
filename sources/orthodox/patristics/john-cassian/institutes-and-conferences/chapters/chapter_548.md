@@ -13,6 +13,7 @@ sequence: 548
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.548]]
 
 That love not only makes sons out of servants, but also bestows the image and likeness of God.
 

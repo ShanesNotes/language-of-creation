@@ -14,6 +14,7 @@ sequence: 2
 ---
 
 # The Proœmium.--Motives for Undertaking the Refutation; Exposure of the Ancient Mysteries; Plan of the Work; Completeness of the Refutation; Value of the Treatise to Future Ages.
+[[Hippol.refutation-of-all-heresies.2]]
 
 The Proœmium.—Motives for Undertaking the Refutation; Exposure of the Ancient Mysteries; Plan of the Work; Completeness of the Refutation; Value of the Treatise to Future Ages.
 

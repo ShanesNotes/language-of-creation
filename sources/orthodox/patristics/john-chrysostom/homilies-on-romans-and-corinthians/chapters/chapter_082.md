@@ -12,6 +12,7 @@ sequence: 82
 ---
 
 # Homily I
+[[JohnChr.homilies-on-romans-and-corinthians.82]]
 
 Homilies of St. John Chrysostom,
 

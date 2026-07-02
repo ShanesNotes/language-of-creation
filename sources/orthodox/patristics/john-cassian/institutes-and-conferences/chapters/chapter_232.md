@@ -12,6 +12,7 @@ sequence: 232
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.232]]
 
 How vainglory attacks a monk on the right had and on the left.
 

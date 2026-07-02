@@ -13,6 +13,7 @@ sequence: 77
 ---
 
 # 2 Thessalonians 1:1,2
+[[JohnChr.pauline-epistle-homilies.77]]
 
 Homily II.
 

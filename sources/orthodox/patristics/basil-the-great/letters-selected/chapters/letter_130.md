@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. You have very rightly and properly blamed me, right honourable and
+[[BasilG.letters-selected.130:1]] 1. You have very rightly and properly blamed me, right honourable and
 well beloved brother, in that ever since I departed from your
 reverence, conveying to Eustathius those propositions about the faith,
 I have told you neither much nor little about his business. This
@@ -48,7 +48,7 @@ of perversity ever be able to rub off the stain of his heresy.
 
 ### Section 2
 
-2. In addition to all this he has had the impudence to write against
+[[BasilG.letters-selected.130:2]] 2. In addition to all this he has had the impudence to write against
 me, or rather to compose long discourses full of all kinds of abuse and
 calumny. To these, up to this time, I have answered nothing, taught as
 we are by the Apostle, not to avenge ourselves, but to give place unto

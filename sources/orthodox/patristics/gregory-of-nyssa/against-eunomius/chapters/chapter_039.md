@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 # A passing repetition of the teaching of the Church.
+[[GrgNy.against-eunomius.39]]
 
 §36. A passing repetition of the teaching of the Church.
 

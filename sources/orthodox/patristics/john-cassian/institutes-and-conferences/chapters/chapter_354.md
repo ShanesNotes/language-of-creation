@@ -12,6 +12,7 @@ sequence: 354
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.354]]
 
 That nothing can be done in this world without God.
 

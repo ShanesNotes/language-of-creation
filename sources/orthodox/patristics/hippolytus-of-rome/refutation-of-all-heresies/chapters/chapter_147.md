@@ -13,6 +13,7 @@ sequence: 147
 ---
 
 # Epicurus; Adopts the Democritic Atomism; Denial of Divine Providence; The Principle of His Ethical System.
+[[Hippol.refutation-of-all-heresies.147]]
 
 Chapter XIX.—Epicurus; Adopts the Democritic Atomism; Denial of Divine Providence; The Principle of His Ethical System.
 

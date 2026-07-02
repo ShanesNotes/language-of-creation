@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Homily III on Acts i. 12.
+[[JohnChr.homilies-on-acts.4]]
 
 Homily III.
 

@@ -15,6 +15,7 @@ sequence: 9
 ---
 
 # Chastity the Chief Ornament of the True Tabernacle; Seven Days Appointed to the Jews for Celebrating the Feast of Tabernacles: What They Signify; The Sum of This Septenary Uncertain; Not Clear to Any One When the Consummation of the World Will Be; Even Now the Fabric of the World Completed.
+[[Meth.banquet-of-the-ten-virgins.9]]
 
 Discourse IX.—Tusiane.
 

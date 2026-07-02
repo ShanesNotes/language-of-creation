@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. "And God said, Let the waters bring forth abundantly the moving
+[[BasilG.hexaemeron.7:1]] 1. "And God said, Let the waters bring forth abundantly the moving
 creature that hath life" after their kind, "and fowl that may fly above
 the earth" after their kind. [1606] After the creation of the
 luminaries the waters are now filled with living beings and its own
@@ -83,7 +83,7 @@ man's hand. [1611]
 
 ### Section 2
 
-2. "Let the waters bring forth moving creatures after their kind."
+[[BasilG.hexaemeron.7:2]] 2. "Let the waters bring forth moving creatures after their kind."
 God caused to be born the firstlings of each species to serve as seeds
 for nature. Their multitudinous numbers are kept up in subsequent
 succession, when it is necessary for them to grow and multiply. Of
@@ -132,7 +132,7 @@ as divided, it would be carried away by the water.
 
 ### Section 3
 
-3. The food of fish differs according to their species. Some feed on
+[[BasilG.hexaemeron.7:3]] 3. The food of fish differs according to their species. Some feed on
 mud; others eat sea weed; others content themselves with the herbs that
 grow in water. But the greater part devour each other, and the smaller
 is food for the larger, and if one which has possessed itself of a fish
@@ -200,7 +200,7 @@ justice. [1624]
 
 ### Section 4
 
-4. It is not thus with us. Why? Because we incessantly move the
+[[BasilG.hexaemeron.7:4]] 4. It is not thus with us. Why? Because we incessantly move the
 ancient landmarks which our fathers have set. [1625] We encroach, we
 add house to house, field to field, to enrich ourselves at the expense
 of our neighbour. The great fish know the sojourning place that nature
@@ -253,7 +253,7 @@ seek a haven in less agitated seas.
 
 ### Section 5
 
-5. I myself have seen these marvels, and I have admired the wisdom of
+[[BasilG.hexaemeron.7:5]] 5. I myself have seen these marvels, and I have admired the wisdom of
 God in all things. If beings deprived of reason are capable of
 thinking and of providing for their own preservation; if a fish knows
 what it ought to seek and what to shun, what shall we say, who are
@@ -299,7 +299,7 @@ most precious of all.
 
 ### Section 6
 
-6. Let husbands listen as well: here is a lesson for them. The viper
+[[BasilG.hexaemeron.7:6]] 6. Let husbands listen as well: here is a lesson for them. The viper
 vomits forth its venom in respect for marriage; and you, will you not
 put aside the barbarity and the inhumanity of your soul, out of respect
 for your union? Perhaps the example of the viper contains another

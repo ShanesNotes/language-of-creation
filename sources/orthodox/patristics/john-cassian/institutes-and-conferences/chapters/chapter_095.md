@@ -12,6 +12,7 @@ sequence: 95
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.95]]
 
 That one and the same rule of fasting cannot be observed by everybody.
 

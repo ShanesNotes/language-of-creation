@@ -13,6 +13,7 @@ sequence: 157
 ---
 
 #### Chapter XXIV.
+[[JohnCas.institutes-and-conferences.157]]
 
 That covetousness cannot be overcome except by stripping one’s self of everything.
 

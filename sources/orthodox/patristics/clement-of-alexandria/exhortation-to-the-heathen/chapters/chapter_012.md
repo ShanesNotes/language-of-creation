@@ -13,6 +13,7 @@ sequence: 12
 ---
 
 # Chapter XII.—Exhortation to Abandon Their Old Errors and Listen to the Instructions of Christ.
+[[ClemA.exhortation-to-the-heathen.12]]
 
 Let us then avoid custom as we would a dangerous headland, or the threatening Charybdis, or the mythic sirens. It chokes man, turns him away from truth, leads him away from life: custom is a snare, a gulf, a pit, a mischievous winnowing fan.
 

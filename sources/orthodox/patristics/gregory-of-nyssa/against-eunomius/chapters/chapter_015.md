@@ -13,6 +13,7 @@ sequence: 15
 ---
 
 # His charge of cowardice is baseless: for Basil displayed the highest courage before the Emperor and his Lord-Lieutenants.
+[[GrgNy.against-eunomius.15]]
 
 §12. His charge of cowardice is baseless: for Basil displayed the highest courage before the Emperor and his Lord-Lieutenants.
 

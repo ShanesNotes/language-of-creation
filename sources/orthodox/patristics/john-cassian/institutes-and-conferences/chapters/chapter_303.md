@@ -13,6 +13,7 @@ sequence: 303
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.303]]
 
 About discerning the thoughts, with an illustration from a good money-changer.
 

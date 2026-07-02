@@ -12,6 +12,7 @@ sequence: 56
 ---
 
 # Hymn VII.
+[[EphS.select-works-hymns.56]]
 
 Hymn VII.
 

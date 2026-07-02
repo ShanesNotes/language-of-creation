@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 7
 
-7. After thus describing the outcome of our adversaries' arguments, we
+[[BasilG.de-spiritu-sancto.5:1]] 7. After thus describing the outcome of our adversaries' arguments, we
 shall now proceed to shew, as we have proposed, that the Father does
 not first take "of whom" and then abandon "through whom" to the Son;
 and that there is no truth in these men's ruling that the Son refuses
@@ -80,7 +80,7 @@ every living thing." [750]
 
 ### Section 8
 
-8. But if our adversaries oppose this our interpretation, what
+[[BasilG.de-spiritu-sancto.5:2]] 8. But if our adversaries oppose this our interpretation, what
 argument will save them from being caught in their own trap?
 
 For if they will not grant that the three expressions "of him" and
@@ -105,7 +105,7 @@ revert to our subject.
 
 ### Section 9
 
-9. In his Epistle to the Ephesians the apostle says, "But speaking the
+[[BasilG.de-spiritu-sancto.5:3]] 9. In his Epistle to the Ephesians the apostle says, "But speaking the
 truth in love, may grow up into him in all things, which is the head,
 even Christ; from whom the whole body fitly joined together and
 compacted by that which every joint supplieth, according to the
@@ -133,7 +133,7 @@ spirit." [762] Such then is the case so far.
 
 ### Section 10
 
-10. It must now be pointed out that the phrase "through whom" is
+[[BasilG.de-spiritu-sancto.5:4]] 10. It must now be pointed out that the phrase "through whom" is
 admitted by Scripture in the case of the Father and of the Son and of
 the Holy Ghost alike. It would indeed be tedious to bring forward
 evidence of this in the case of the Son, not only because it is
@@ -154,7 +154,7 @@ one is given by (dia) the spirit the word of wisdom." [769]
 
 ### Section 11
 
-11. In the same manner it may also be said of the word "in," that
+[[BasilG.de-spiritu-sancto.5:5]] 11. In the same manner it may also be said of the word "in," that
 Scripture admits its use in the case of God the Father. In the Old
 Testament it is said through (en) God we shall do valiantly, [770] and,
 "My praise shall be continually of (en) thee;" [771] and again, "In thy
@@ -177,7 +177,7 @@ is unchanged.
 
 ### Section 12
 
-12. And it is not only in the case of the theology that the use of the
+[[BasilG.de-spiritu-sancto.5:6]] 12. And it is not only in the case of the theology that the use of the
 terms varies, [777] but whenever one of the terms takes the meaning of
 the other we find them frequently transferred from the one subject to
 the other. As, for instance, Adam says, "I have gotten a man through

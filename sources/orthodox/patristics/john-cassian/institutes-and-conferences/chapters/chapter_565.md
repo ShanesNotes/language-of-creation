@@ -12,6 +12,7 @@ sequence: 565
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.565]]
 
 Of the power of our good will, and the grace of God.
 

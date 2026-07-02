@@ -12,6 +12,7 @@ sequence: 153
 ---
 
 # Melchisedecians.
+[[Hippol.refutation-of-all-heresies.153]]
 
 Chapter XX.—Melchisedecians.
 

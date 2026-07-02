@@ -13,6 +13,7 @@ sequence: 99
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.99]]
 
 Of the measure of the chastisement to be undertaken, and the remedy of fasting.
 

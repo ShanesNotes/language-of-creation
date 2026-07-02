@@ -13,6 +13,7 @@ sequence: 226
 ---
 
 #### Chapter XXIV.
+[[JohnCas.institutes-and-conferences.226]]
 
 Abbot Paul who every year burnt with fire all the works of his hands.
 

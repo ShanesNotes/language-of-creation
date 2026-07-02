@@ -15,6 +15,7 @@ sequence: 124
 ---
 
 # Then, again discussing the true Light and unapproachable Light of the Father and of the Son, special attributes, community and essence, and showing the relation of “generate” and “ungenerate,” as involving no opposition in sense, but presenting an opposition and contradiction admitting of no middle term, he ends the book.
+[[GrgNy.against-eunomius.124]]
 
 §5. Then, again discussing the true Light and unapproachable Light of the Father and of the Son, special attributes, community and essence, and showing the relation of “generate” and “ungenerate,” as involving no opposition in sense, but presenting an opposition and contradiction admitting of no middle term, he ends the book.
 

@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # Canon VI.
+[[PetAlx.canonical-epistle.6]]
 
 Canon VI.
 

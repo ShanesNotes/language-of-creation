@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Chapter I.—Introductory.
+[[ClemA.stromata.2]]
 
 As Scripture has called the Greeks pilferers of the Barbarian philosophy, it will next have to be considered how this may be briefly demonstrated. For we shall not only show that they have imitated and copied the marvels recorded in our books; but we shall prove, besides, that they have plagiarized and falsified (our writings being, as we have shown, older) the chief dogmas they hold, both on faith and knowledge and science, and hope and love, and also on repentance and temperance and the fear of God,—a whole swarm, verily, of the virtues of truth.
 

@@ -13,6 +13,7 @@ sequence: 2
 ---
 
 # 2. How we must understand Emmanuel.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.2]]
 
 God the Word is named Emmanuel, because He laid hold of the seed of Abraham and like as partook of flesh and blood. Now Emmanuel is interpreted, With us is God. But we confess that the Word of God was with us, not locally (for in what place is God not, Who fills all things?) nor because He is seen to come to us by way of aid (for thus was it said to Jesus, As I was with Moses, so I will be, with thee too), but because He was made in our condition, i. e. in human nature, without forsaking His own Nature, for the Word of God is Unchangeable in Nature.
 

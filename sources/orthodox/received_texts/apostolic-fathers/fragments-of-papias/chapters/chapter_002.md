@@ -12,5 +12,6 @@ sequence: 2
 ---
 
 ### II.
+[[Received.fragments-of-papias.2]]
 
 [The early Christians] called those who practised a godly guilelessness, children, [as is stated by Papias in the first book of the Lord’s Expositions, and by Clemens Alexandrinus in his Pædagogue.]

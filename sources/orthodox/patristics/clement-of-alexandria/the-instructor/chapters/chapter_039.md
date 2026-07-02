@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 # Chapter XIII—Against Excessive Fondness for Jewels and Gold Ornaments.
+[[ClemA.the-instructor.39]]
 
 It is childish to admire excessively dark or green stones, and things cast out by the sea on foreign shores, particles of the earth. For to rush after stones that are pellucid and of peculiar colours, and stained glass, is only characteristic of silly people, who are attracted by things that have a striking show. Thus children, on seeing the fire, rush to it, attracted by its brightness; not understanding through senselessness the danger of touching it. Such is the case with the stones which silly women wear fastened to chains and set in necklaces, amethysts, ceraunites, jaspers, topaz, and the Milesian
 

@@ -13,6 +13,7 @@ sequence: 52
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.52]]
 
 The reason why the clothes of the renunciants with which they joined the monastery are preserved by the steward.
 

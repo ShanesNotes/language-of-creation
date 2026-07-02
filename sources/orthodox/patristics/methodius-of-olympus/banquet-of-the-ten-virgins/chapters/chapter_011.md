@@ -12,6 +12,7 @@ sequence: 11
 ---
 
 # The True and Chaste Virgins Few; Chastity a Contest; Thekla Chief of Virgins.
+[[Meth.banquet-of-the-ten-virgins.11]]
 
 Discourse XI.—Arete.
 

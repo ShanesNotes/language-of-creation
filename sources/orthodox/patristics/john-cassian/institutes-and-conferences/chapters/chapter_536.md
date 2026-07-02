@@ -12,6 +12,7 @@ sequence: 536
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.536]]
 
 On the lightness of thoughts.
 

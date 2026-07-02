@@ -14,6 +14,7 @@ sequence: 55
 ---
 
 # Concerning the Nature as viewed in Species and in Individual, and concerning the difference between Union and Incarnation: and how this is to be understood, “The one Nature of God the Word Incarnate.”
+[[JohnDm.exposition-of-the-orthodox-faith.55]]
 
 Chapter XI.—Concerning the Nature as viewed in Species and in Individual, and concerning the difference between Union and Incarnation: and how this is to be understood, “The one Nature of God the Word Incarnate.”
 

@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # Chapter VIII.—Similitudes and Examples a Most Important Part of Right Instruction.
+[[ClemA.the-instructor.25]]
 
 And if any one of you shall entirely avoid luxury, he will, by a frugal upbringing, train himself to the endurance of involuntary labours, by employing constantly voluntary afflictions as training exercises for persecutions; so that when he comes to compulsory labours, and fears, and griefs, he will not be unpracticed in endurance.
 

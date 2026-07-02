@@ -12,6 +12,7 @@ sequence: 232
 ---
 
 # Why Jesus is Called Alpha.
+[[Hippol.refutation-of-all-heresies.232]]
 
 Chapter XLV.—Why Jesus is Called Alpha.
 

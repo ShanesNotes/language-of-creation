@@ -14,6 +14,7 @@ sequence: 225
 ---
 
 # Recapitulation of Theologies and Cosmogonies; System of the Persians; Of the Babylonians; The Egyptian Notion of Deity; Their Theology Based on a Theory of Numbers; Their System of Cosmogony.
+[[Hippol.refutation-of-all-heresies.225]]
 
 Chapter XLIII.—Recapitulation of Theologies and Cosmogonies; System of the Persians; Of the Babylonians; The Egyptian Notion of Deity; Their Theology Based on a Theory of Numbers; Their System of Cosmogony.
 

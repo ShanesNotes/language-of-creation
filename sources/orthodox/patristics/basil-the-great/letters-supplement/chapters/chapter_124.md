@@ -12,6 +12,7 @@ sequence: 124
 ---
 
 # To Antipater, on his assuming the governorship of Cappadocia.
+[[BasilG.letters-supplement.124]]
 
 Letter CXXXVII.
 

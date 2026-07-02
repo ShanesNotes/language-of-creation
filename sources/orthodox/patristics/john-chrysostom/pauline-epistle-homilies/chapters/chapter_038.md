@@ -13,6 +13,7 @@ sequence: 38
 ---
 
 # Philippians 1:18-20
+[[JohnChr.pauline-epistle-homilies.38]]
 
 Homily III.
 

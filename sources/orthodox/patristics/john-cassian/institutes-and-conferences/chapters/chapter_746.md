@@ -13,6 +13,7 @@ sequence: 746
 ---
 
 #### Chapter XXXII.
+[[JohnCas.institutes-and-conferences.746]]
 
 The answer on the difference between grace and the commands of the law.
 

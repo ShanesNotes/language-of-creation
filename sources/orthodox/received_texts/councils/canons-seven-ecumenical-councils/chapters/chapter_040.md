@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # Canon VI.
+[[Received.canons-seven-ecumenical-councils.40]]
 
 Canon VI.
 

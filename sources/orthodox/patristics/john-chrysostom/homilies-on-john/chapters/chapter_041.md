@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # John 5.39,40
+[[JohnChr.homilies-on-john.41]]
 
 Homily XLI.
 

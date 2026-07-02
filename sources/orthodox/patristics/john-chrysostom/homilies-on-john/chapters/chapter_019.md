@@ -12,6 +12,7 @@ sequence: 19
 ---
 
 # John 1.41,42
+[[JohnChr.homilies-on-john.19]]
 
 Homily XIX.
 

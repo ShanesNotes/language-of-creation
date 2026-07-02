@@ -24,7 +24,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 69
 
-69. But let us see if we can bethink us of any defence of this usage
+[[BasilG.de-spiritu-sancto.28:1]] 69. But let us see if we can bethink us of any defence of this usage
 of our fathers; for they who first originated the expression are more
 open to blame than we ourselves. Paul in his Letter to the Colossians
 says, "And you, being dead in your sins and the uncircumcision...hath
@@ -70,7 +70,7 @@ now deny that the Spirit is with Christ?
 
 ### Section 70
 
-70. I am ashamed to add the rest. You expect to be glorified together
+[[BasilG.de-spiritu-sancto.28:2]] 70. I am ashamed to add the rest. You expect to be glorified together
 with Christ; ("if so be that we suffer with him that we may be also
 glorified together;" [1299] ) but you do not glorify the "Spirit of
 holiness" [1300] together with Christ, as though He were not worthy to

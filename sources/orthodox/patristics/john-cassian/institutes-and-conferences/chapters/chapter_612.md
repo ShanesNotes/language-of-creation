@@ -12,6 +12,7 @@ sequence: 612
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.612]]
 
 By what means union can be preserved unbroken.
 

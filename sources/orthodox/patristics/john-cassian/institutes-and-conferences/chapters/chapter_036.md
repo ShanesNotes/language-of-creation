@@ -14,6 +14,7 @@ sequence: 36
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.36]]
 
 How throughout all the East the services of Tierce, Sext, and None are ended with only three Psalms and prayers each; and the reason why these spiritual offices are assigned more particularly to those hours.
 

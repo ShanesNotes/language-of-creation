@@ -12,6 +12,7 @@ sequence: 63
 ---
 
 # John 11.30,31
+[[JohnChr.homilies-on-john.63]]
 
 Homily LXIII.
 

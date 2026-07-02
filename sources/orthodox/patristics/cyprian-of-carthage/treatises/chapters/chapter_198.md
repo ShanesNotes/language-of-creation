@@ -13,6 +13,6 @@ sequence: 198
 
 # That God is more loved by him who has had many sins forgiven in baptism.
 
-116. That God is more loved by him who has had many sins forgiven in baptism.
+[[CypC.treatises.198:1]] 116. That God is more loved by him who has had many sins forgiven in baptism.
 
 In the Gospel according to Luke: “To whom much is forgiven, he loveth much; and to whom little is forgiven, the same loveth little.”

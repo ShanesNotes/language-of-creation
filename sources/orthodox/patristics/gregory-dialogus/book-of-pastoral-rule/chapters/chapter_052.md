@@ -13,6 +13,7 @@ sequence: 52
 ---
 
 # How those are to be admonished who have had experience of the sins of the flesh, and those who have not.
+[[GrgDial.book-of-pastoral-rule.52]]
 
 Chapter XXVIII.
 

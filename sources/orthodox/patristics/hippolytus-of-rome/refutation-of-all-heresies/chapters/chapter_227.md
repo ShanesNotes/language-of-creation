@@ -12,6 +12,7 @@ sequence: 227
 ---
 
 # Egyptian Theory of Nature; Their Amulets.
+[[Hippol.refutation-of-all-heresies.227]]
 
 Chapter XLIV.—Egyptian Theory of Nature; Their Amulets.
 

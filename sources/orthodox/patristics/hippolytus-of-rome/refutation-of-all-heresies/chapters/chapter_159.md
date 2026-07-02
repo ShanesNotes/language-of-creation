@@ -12,6 +12,7 @@ sequence: 159
 ---
 
 # Different Sects of the Esseni.
+[[Hippol.refutation-of-all-heresies.159]]
 
 Chapter XXI.—Different Sects of the Esseni.
 

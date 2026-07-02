@@ -12,6 +12,7 @@ sequence: 23
 ---
 
 # Chapter III.—Demonstration Defined.
+[[ClemA.stromata.23]]
 
 Similarly, also, all men will admit that demonstration is discourse, agreeable to reason, producing belief in points disputed, from points admitted.
 

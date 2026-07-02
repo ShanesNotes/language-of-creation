@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # On the Collections, V.
+[[LeoG.selected-sermons.5]]
 
 Sermon X.
 

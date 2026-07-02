@@ -13,6 +13,7 @@ sequence: 713
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.713]]
 
 Wherein we must do penance for a time only; and wherein it can have no end.
 

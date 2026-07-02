@@ -13,6 +13,7 @@ sequence: 33
 ---
 
 # There is no Word of God that commands such investigations: the uselessness of the philosophy which makes them is thereby proved.
+[[GrgNy.against-eunomius.33]]
 
 §30. There is no Word of God that commands such investigations: the uselessness of the philosophy which makes them is thereby proved.
 

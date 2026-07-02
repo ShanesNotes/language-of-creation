@@ -12,6 +12,7 @@ sequence: 27
 ---
 
 # How the forward and the faint-hearted are to be admonished.
+[[GrgDial.book-of-pastoral-rule.27]]
 
 Chapter VIII.
 

@@ -12,6 +12,7 @@ sequence: 56
 ---
 
 # Further Astronomic Calculations.
+[[Hippol.refutation-of-all-heresies.56]]
 
 Chapter IX.—Further Astronomic Calculations.
 

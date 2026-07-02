@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 # Treatise XIX
+[[IsaacS.mystic-treatises.18]]
 
 ON THE REVELATIONS AND POWERS WHICH HAPPEN TO THE SAINTS IN IMAGES
 

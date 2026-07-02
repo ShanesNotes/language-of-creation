@@ -12,6 +12,7 @@ sequence: 537
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.537]]
 
 The answer how we can gain stability of heart or of thoughts.
 

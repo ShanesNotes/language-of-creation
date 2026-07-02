@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # Section I
+[[AposFa.didache.1]]
 
 I. There are two paths, one of life and one of death, and the difference is great between the two paths.
 

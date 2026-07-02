@@ -13,6 +13,7 @@ sequence: 78
 ---
 
 # Hermogenes; Adopts the Socratic Philosophy; His Notion Concerning the Birth and Body of Our Lord.
+[[Hippol.refutation-of-all-heresies.78]]
 
 Chapter X.—Hermogenes; Adopts the Socratic Philosophy; His Notion Concerning the Birth and Body of Our Lord.
 

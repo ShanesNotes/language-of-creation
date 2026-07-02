@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # Homily XL on Acts xviii. 18.
+[[JohnChr.homilies-on-acts.41]]
 
 Homily XL.
 

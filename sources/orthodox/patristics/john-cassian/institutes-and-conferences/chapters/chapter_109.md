@@ -13,6 +13,7 @@ sequence: 109
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.109]]
 
 That the athlete of Christ, so long as he is in the body, is never without a battle.
 

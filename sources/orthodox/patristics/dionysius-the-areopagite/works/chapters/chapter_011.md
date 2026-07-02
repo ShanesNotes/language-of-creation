@@ -12,6 +12,7 @@ sequence: 11
 ---
 
 ### CAPUT XI.
+[[DionAr.works.11]]
 
 Concerning Peace, and what is meant by the self-existent Being; what is the self-existent Life, and what the self-existent Power, and such like expressions.
 

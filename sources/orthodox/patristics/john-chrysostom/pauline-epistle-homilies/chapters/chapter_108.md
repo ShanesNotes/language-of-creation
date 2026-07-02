@@ -13,6 +13,7 @@ sequence: 108
 ---
 
 # 2 Timothy 3:1-4
+[[JohnChr.pauline-epistle-homilies.108]]
 
 Homily VIII.
 

@@ -12,6 +12,7 @@ sequence: 22
 ---
 
 # Chapter VII.—Frugality a Good Provision for the Christian.
+[[ClemA.the-instructor.22]]
 
 Delicacies spent on pleasures become a dangerous shipwreck to men; for this voluptuous and ignoble life of the many is alien to true love for the beautiful and to refined pleasures. For man is by nature an erect and majestic being, aspiring after the good as becomes the creature of the One. But the life which crawls on its belly is destitute of dignity, is scandalous, hateful, ridiculous. And to the divine nature voluptuousness is a thing most alien; for this is for a man to be like sparrows in feeding, and swine and goats in lechery. For to regard pleasure as a good thing, is the sign of utter ignorance of what is excellent. Love of wealth displaces a man from the right mode of life, and induces him to cease from feeling shame at what is shameful; if only, like a beast, he has power to eat all sorts of things, and to drink in like manner, and to satiate in every way his lewd desires. And so very rarely does he inherit the kingdom of God. For what end, then, are such dainty dishes prepared, but to fill one belly? The filthiness of gluttony is proved by the sewers into which our bellies discharge the refuse of our food. For what end do they collect so many cupbearers, when they might satisfy themselves with one cup? For what the chests of clothes? and the gold ornaments for what? Those things are prepared for clothes-stealers, and scoundrels, and for greedy eyes. “But let alms and faith not fail thee,” says the Scripture.
 

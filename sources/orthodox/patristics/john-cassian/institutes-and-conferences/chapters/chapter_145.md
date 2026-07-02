@@ -12,6 +12,7 @@ sequence: 145
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.145]]
 
 An instance of a lukewarm monk caught in the snares of covetousness.
 

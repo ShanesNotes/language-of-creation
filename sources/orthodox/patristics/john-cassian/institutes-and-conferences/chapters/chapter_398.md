@@ -13,6 +13,7 @@ sequence: 398
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.398]]
 
 The reason why one nation is to be forsaken, while seven are commanded to be destroyed.
 

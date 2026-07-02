@@ -13,6 +13,7 @@ sequence: 199
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.199]]
 
 How we can decide what is useful and the sorrow according to God, and what is devilish and deadly.
 

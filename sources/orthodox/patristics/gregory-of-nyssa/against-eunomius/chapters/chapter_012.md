@@ -13,6 +13,7 @@ sequence: 12
 ---
 
 # In charging Basil with not defending his faith at the time of the 'Trials,' he lays himself open to the same charge.
+[[GrgNy.against-eunomius.12]]
 
 §9. In charging Basil with not defending his faith at the time of the ‘Trials,’ he lays himself open to the same charge.
 

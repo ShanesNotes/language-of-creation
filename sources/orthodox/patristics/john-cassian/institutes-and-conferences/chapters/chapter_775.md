@@ -12,6 +12,7 @@ sequence: 775
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.775]]
 
 How we laid bare the secrets of our thoughts to Abbot Abraham.
 

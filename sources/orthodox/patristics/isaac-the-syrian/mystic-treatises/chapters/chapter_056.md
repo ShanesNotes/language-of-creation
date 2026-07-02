@@ -12,6 +12,7 @@ sequence: 56
 ---
 
 # Treatise LVIII
+[[IsaacS.mystic-treatises.56]]
 
 407 ON THOSE WHO LIVE IN THE NEIGHBOURHOOD OF GOD AND PASS ALL THEIR DAYS IN A LIFE OF KNOWLEDGE
 

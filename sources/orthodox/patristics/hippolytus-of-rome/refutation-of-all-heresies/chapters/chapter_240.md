@@ -12,6 +12,7 @@ sequence: 240
 ---
 
 # The Work of the Demiurge Perishable.
+[[Hippol.refutation-of-all-heresies.240]]
 
 Chapter XLIX.—The Work of the Demiurge Perishable.
 

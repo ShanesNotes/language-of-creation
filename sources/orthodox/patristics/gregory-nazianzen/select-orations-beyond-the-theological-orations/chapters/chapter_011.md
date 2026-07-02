@@ -12,6 +12,7 @@ sequence: 11
 ---
 
 # Against The Arians, and Concerning Himself.
+[[GrgNa.select-orations-beyond-the-theological-orations.11]]
 
 Oration XXXIII.
 

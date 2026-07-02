@@ -12,6 +12,7 @@ sequence: 298
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.298]]
 
 How we must meditate on God.
 

@@ -13,6 +13,7 @@ sequence: 53
 ---
 
 # The Malignity of the Devil as an Imitator in All Things; Two Kinds of Fig-Trees and Vines.
+[[Meth.banquet-of-the-ten-virgins.53]]
 
 Chapter V.—The Malignity of the Devil as an Imitator in All Things; Two Kinds of Fig-Trees and Vines.
 

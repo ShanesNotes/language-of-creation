@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # Homily XII on Rom. vi. 19.
+[[JohnChr.homilies-on-romans-and-corinthians.15]]
 
 Homily XII.
 

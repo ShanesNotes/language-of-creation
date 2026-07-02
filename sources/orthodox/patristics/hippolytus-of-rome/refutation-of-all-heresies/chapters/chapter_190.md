@@ -12,6 +12,7 @@ sequence: 190
 ---
 
 # Jewish Chronology.
+[[Hippol.refutation-of-all-heresies.190]]
 
 Chapter XXVI.—Jewish Chronology.
 

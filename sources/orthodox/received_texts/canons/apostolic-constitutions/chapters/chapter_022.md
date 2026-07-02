@@ -12,6 +12,7 @@ sequence: 22
 ---
 
 #### Sec. IV.—Of the Law.
+[[Received.apostolic-constitutions.22]]
 
 By whom also we exhort you in the Lord to abstain from your old conversation, vain bonds, separations, observances, distinction of meats, and daily washings: for “old things are passed away; behold, all things are become new.”
 

@@ -13,6 +13,6 @@ sequence: 156
 
 # That all widows that are approved are to be held in honour.
 
-74. That all widows that are approved are to be held in honour.
+[[CypC.treatises.156:1]] 74. That all widows that are approved are to be held in honour.
 
 In the first Epistle of Paul to Timothy: “Honour widows which are truly widows. But the widow that is wanton, is dead while she liveth.” And again: “But the younger widows pass by: for when they shall be wanton in Christ, they wish to marry; having judgment, because they have cast off their first faith.”

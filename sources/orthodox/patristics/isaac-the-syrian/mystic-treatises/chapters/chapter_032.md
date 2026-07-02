@@ -12,6 +12,7 @@ sequence: 32
 ---
 
 # Treatise XXXIII
+[[IsaacS.mystic-treatises.32]]
 
 ON THE ACTION OF DIVINE LOVE
 

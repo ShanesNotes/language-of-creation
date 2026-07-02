@@ -12,6 +12,7 @@ sequence: 120
 ---
 
 # Canon XXV.
+[[Received.canons-seven-ecumenical-councils.120]]
 
 Canon XXV.
 

@@ -12,6 +12,7 @@ sequence: 81
 ---
 
 # Leucippus; His Atomic Theory.
+[[Hippol.refutation-of-all-heresies.81]]
 
 Chapter X.—Leucippus; His Atomic Theory.
 

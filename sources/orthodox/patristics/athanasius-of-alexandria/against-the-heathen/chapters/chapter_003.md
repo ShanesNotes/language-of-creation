@@ -14,6 +14,7 @@ sequence: 3
 ---
 
 # Introduction:--The purpose of the book a vindication of Christian doctrine, and especially of the Cross, against the scoffing objection of Gentiles. The effects of this doctrine its main vindication.
+[[AthanG.against-the-heathen.3]]
 
 Against the Heathen.
 

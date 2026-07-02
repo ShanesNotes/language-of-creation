@@ -12,6 +12,7 @@ sequence: 265
 ---
 
 # To the Governor of Sebasteia.
+[[BasilG.letters-supplement.265]]
 
 Letter CCCVI.
 

@@ -13,6 +13,7 @@ sequence: 688
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.688]]
 
 Of the excellence which the aforesaid old man showed in the system of the anchorites.
 

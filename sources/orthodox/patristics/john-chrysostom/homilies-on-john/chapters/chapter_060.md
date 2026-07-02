@@ -12,6 +12,7 @@ sequence: 60
 ---
 
 # John 10.14,15
+[[JohnChr.homilies-on-john.60]]
 
 Homily LX.
 

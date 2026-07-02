@@ -13,6 +13,7 @@ sequence: 30
 ---
 
 # He falsely imagines that the same energies produce the same works, and that variation in the works indicates variation in the energies.
+[[GrgNy.against-eunomius.30]]
 
 §27. He falsely imagines that the same energies produce the same works, and that variation in the works indicates variation in the energies.
 

@@ -13,6 +13,7 @@ sequence: 50
 ---
 
 # He next skilfully confutes the partial, empty and blasphemous statement of Eunomius on the subject of the absolutely existent.
+[[GrgNy.against-eunomius.50]]
 
 §4. He next skilfully confutes the partial, empty and blasphemous statement of Eunomius on the subject of the absolutely existent.
 

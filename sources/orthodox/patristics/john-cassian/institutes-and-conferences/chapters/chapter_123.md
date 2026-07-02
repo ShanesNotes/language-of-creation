@@ -13,6 +13,7 @@ sequence: 123
 ---
 
 #### Chapter XXXIII.
+[[JohnCas.institutes-and-conferences.123]]
 
 Of the solution of a question which Abbot Theodore obtained by prayer.
 

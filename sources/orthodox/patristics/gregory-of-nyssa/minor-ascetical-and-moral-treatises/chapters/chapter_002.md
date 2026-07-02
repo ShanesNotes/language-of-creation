@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # On Pilgrimages.
+[[GrgNy.minor-ascetical-and-moral-treatises.2]]
 
 On Pilgrimages.
 

@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Gregory to his brother Peter, Bishop of Sebasteia.
+[[GrgNy.against-eunomius.2]]
 
 Gregory of Nyssa Against Eunomius.
 

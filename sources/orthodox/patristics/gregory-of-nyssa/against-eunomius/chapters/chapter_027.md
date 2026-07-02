@@ -13,6 +13,7 @@ sequence: 27
 ---
 
 # His elaborate account of degrees and differences in 'works' and 'energies' within the Trinity is absurd.
+[[GrgNy.against-eunomius.27]]
 
 §24. His elaborate account of degrees and differences in ‘works’ and ‘energies’ within the Trinity is absurd.
 

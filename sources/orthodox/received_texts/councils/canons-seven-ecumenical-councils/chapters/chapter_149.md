@@ -12,6 +12,7 @@ sequence: 149
 ---
 
 # Canon LIV.
+[[Received.canons-seven-ecumenical-councils.149]]
 
 Canon LIV.
 

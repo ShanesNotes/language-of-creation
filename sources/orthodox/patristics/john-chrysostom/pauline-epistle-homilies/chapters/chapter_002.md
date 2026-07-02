@@ -13,6 +13,7 @@ sequence: 2
 ---
 
 # Galatians 1:1--3
+[[JohnChr.pauline-epistle-homilies.2]]
 
 commentary of St. John Chrysostom,
 

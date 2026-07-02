@@ -13,6 +13,7 @@ sequence: 77
 ---
 
 #### Chapter XXXI.
+[[JohnCas.institutes-and-conferences.77]]
 
 How when Abbot Pinufius was brought back to his monastery he stayed there for a little while and then fled again into the regions of Syrian Palestine.
 

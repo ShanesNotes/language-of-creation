@@ -12,6 +12,7 @@ sequence: 30
 ---
 
 # Excursus on the Deaconess of the Early Church.
+[[Received.canons-seven-ecumenical-councils.30]]
 
 Excursus on the Deaconess of the Early Church.
 

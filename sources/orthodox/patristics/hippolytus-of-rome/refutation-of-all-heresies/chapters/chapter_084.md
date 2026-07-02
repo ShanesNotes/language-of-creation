@@ -12,6 +12,7 @@ sequence: 84
 ---
 
 # Simon's Explanation of the Three Last Books of the Pentateuch.
+[[Hippol.refutation-of-all-heresies.84]]
 
 Chapter XI.—Simon’s Explanation of the Three Last Books of the Pentateuch.
 

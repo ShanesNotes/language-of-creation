@@ -13,6 +13,7 @@ sequence: 119
 ---
 
 #### Chapter XXIX.
+[[JohnCas.institutes-and-conferences.119]]
 
 Of Abbot Machetes, who never slept during the spiritual conferences, but always went to sleep during earthly tales.
 

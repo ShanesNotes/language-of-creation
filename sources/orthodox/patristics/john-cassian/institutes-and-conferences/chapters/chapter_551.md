@@ -12,6 +12,7 @@ sequence: 551
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.551]]
 
 The answer on the different kinds of perfection.
 

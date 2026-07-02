@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # Hebrews 8.1,2
+[[JohnChr.homilies-on-hebrews.15]]
 
 Homily XIV.
 

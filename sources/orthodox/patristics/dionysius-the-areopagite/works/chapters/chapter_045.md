@@ -12,6 +12,7 @@ sequence: 45
 ---
 
 ### CAPUT XV.
+[[DionAr.works.45]]
 
 What are the morphic likenesses of the Angelic Powers? what the fiery? what the anthromorphic? what are the eyes? what the nostrils? what the ears? what the mouths? what the touch? what the eyelids? what the eyebrows? what the prime? what the teeth? what the shoulders? what the elbows and the hands? what the heart? what the breasts? what the back? what the feet? what the wings? what the nakedness? what the robe? what the shining raiment? what the sacerdotal? what the girdles? what the rods? what the spears? what the battle-axes? what the measuring lines? what the winds? what the clouds? what the brass? what the electron? what the choirs? what the clapping of hands? what the colours of different stones? what the appearance of the lion? what the appearance of the ox? what the appearance of the eagle? what the horses? what the varieties of coloured horses? what the rivers? what the chariots? what the wheels? what the so-called joy of the Angels?
 

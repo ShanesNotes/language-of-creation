@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # The First Theological Oration. A Preliminary Discourse Against the Eunomians.
+[[GrgNa.theological-orations.1]]
 
 Oration XXVII.
 

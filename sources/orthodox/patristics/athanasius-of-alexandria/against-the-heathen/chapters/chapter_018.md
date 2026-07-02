@@ -16,6 +16,7 @@ sequence: 18
 ---
 
 # Heathen arguments in palliation of the above: and (1) 'the poets are responsible for these unedifying tales.' But are the names and existence of the gods any better authenticated? Both stand or fall together. Either the actions must be defended or the deity of the gods given up. And the heroes are not credited with acts inconsistent with their nature, as, on this plea, the gods are.
+[[AthanG.against-the-heathen.18]]
 
 §16. Heathen arguments in palliation of the above: and (1) ‘the poets are responsible for these unedifying tales.’ But are the names and existence of the gods any better authenticated? Both stand or fall together. Either the actions must be defended or the deity of the gods given up. And the heroes are not credited with acts inconsistent with their nature, as, on this plea, the gods are.
 

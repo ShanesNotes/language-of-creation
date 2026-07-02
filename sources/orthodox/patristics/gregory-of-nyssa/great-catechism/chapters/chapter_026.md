@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # Chapter XXIII
+[[GrgNy.great-catechism.26]]
 
 Chapter XXIII.
 

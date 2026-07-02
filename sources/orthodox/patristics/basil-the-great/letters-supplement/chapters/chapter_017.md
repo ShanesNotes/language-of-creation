@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # To Leontius the Sophist.
+[[BasilG.letters-supplement.17]]
 
 Letter XX.
 

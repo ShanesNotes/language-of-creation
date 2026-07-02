@@ -12,6 +12,7 @@ sequence: 70
 ---
 
 # Concerning the Passion of our Lord's body, and the Impassibility of His divinity.
+[[JohnDm.exposition-of-the-orthodox-faith.70]]
 
 Chapter XXVI.—Concerning the Passion of our Lord’s body, and the Impassibility of His divinity.
 

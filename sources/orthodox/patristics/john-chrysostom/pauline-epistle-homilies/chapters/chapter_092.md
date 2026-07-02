@@ -13,6 +13,7 @@ sequence: 92
 ---
 
 # 1 Timothy 3:8-10
+[[JohnChr.pauline-epistle-homilies.92]]
 
 Homily XI.
 

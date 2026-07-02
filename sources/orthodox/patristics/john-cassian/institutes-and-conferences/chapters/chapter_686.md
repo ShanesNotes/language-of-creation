@@ -12,6 +12,7 @@ sequence: 686
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.686]]
 
 Of Abbot John’s humility and our question.
 

@@ -13,6 +13,7 @@ sequence: 361
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.361]]
 
 How there is a twofold reason for the permission and allowance of God.
 

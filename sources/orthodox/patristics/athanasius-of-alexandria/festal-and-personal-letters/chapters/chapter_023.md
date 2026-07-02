@@ -13,6 +13,7 @@ sequence: 23
 ---
 
 # (For 357.) From the twenty-ninth Letter, of which the beginning is, 'Sufficient for this present time is that which we have already written.'
+[[AthanG.festal-and-personal-letters.23]]
 
 From Letter XXIX.—(For 357.) From the twenty-ninth Letter, of which the beginning is, ‘Sufficient for this present time is that which we have already written.’
 

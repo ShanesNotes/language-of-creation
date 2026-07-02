@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Passages of Holy Scripture Compared.
+[[Meth.banquet-of-the-ten-virgins.3]]
 
 Discourse III.—Thaleia.
 

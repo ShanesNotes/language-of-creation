@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # That the ruler should be pure in thought.
+[[GrgDial.book-of-pastoral-rule.5]]
 
 Chapter II.
 

@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # John 1.28,29
+[[JohnChr.homilies-on-john.17]]
 
 Homily XVII.
 

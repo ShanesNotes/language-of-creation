@@ -12,6 +12,7 @@ sequence: 140
 ---
 
 # Canon XLV.
+[[Received.canons-seven-ecumenical-councils.140]]
 
 Canon XLV.
 

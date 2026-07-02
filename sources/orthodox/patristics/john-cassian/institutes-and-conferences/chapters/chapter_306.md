@@ -13,6 +13,7 @@ sequence: 306
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.306]]
 
 Of the discourse of the teacher in regard to the merits of his hearers.
 

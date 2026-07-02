@@ -13,6 +13,7 @@ sequence: 632
 ---
 
 #### Chapter XXVI.
+[[JohnCas.institutes-and-conferences.632]]
 
 The answer that the weak does not always allow himself to be borne.
 

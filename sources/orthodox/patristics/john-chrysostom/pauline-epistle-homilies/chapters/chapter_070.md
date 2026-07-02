@@ -13,6 +13,7 @@ sequence: 70
 ---
 
 # 1 Thessalonians 4:9,10
+[[JohnChr.pauline-epistle-homilies.70]]
 
 Homily VI.
 

@@ -13,6 +13,7 @@ sequence: 20
 ---
 
 # Figure, Image, Truth: Law, Grace, Glory; Man Created Immortal: Death Brought in by Destructive Sin.
+[[Meth.banquet-of-the-ten-virgins.20]]
 
 Chapter II.—Figure, Image, Truth: Law, Grace, Glory; Man Created Immortal: Death Brought in by Destructive Sin.
 

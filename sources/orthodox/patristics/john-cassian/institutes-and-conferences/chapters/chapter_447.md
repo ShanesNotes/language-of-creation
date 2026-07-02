@@ -13,6 +13,7 @@ sequence: 447
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.447]]
 
 On the fact that the power to hurt does not depend upon the will of the devils.
 

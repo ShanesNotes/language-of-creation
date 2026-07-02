@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # Hebrews 11.7
+[[JohnChr.homilies-on-hebrews.24]]
 
 Homily XXIII.
 

@@ -12,6 +12,7 @@ sequence: 11
 ---
 
 # On the Feast of the Nativity, II.
+[[LeoG.selected-sermons.11]]
 
 Sermon XXII.
 

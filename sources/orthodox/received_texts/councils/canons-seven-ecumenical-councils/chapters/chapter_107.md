@@ -12,6 +12,7 @@ sequence: 107
 ---
 
 # Canon XII.
+[[Received.canons-seven-ecumenical-councils.107]]
 
 Canon XII.
 

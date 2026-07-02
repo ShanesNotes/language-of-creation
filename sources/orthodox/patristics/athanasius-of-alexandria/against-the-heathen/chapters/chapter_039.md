@@ -13,6 +13,7 @@ sequence: 39
 ---
 
 # Creation a revelation of God; especially in the order and harmony pervading the whole.
+[[AthanG.against-the-heathen.39]]
 
 Part III.
 

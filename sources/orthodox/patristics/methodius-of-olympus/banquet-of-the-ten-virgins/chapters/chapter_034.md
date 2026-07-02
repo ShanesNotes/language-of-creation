@@ -13,6 +13,7 @@ sequence: 34
 ---
 
 # Christ Alone Taught Virginity, Openly Preaching the Kingdom of Heaven; The Likeness of God to Be Attained in the Light of the Divine Virtues.
+[[Meth.banquet-of-the-ten-virgins.34]]
 
 Chapter IV.—Christ Alone Taught Virginity, Openly Preaching the Kingdom of Heaven; The Likeness of God to Be Attained in the Light of the Divine Virtues.
 

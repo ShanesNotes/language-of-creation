@@ -13,6 +13,7 @@ sequence: 13
 ---
 
 # That for the most part the occupation of government dissipates the solidity of the mind.
+[[GrgDial.book-of-pastoral-rule.13]]
 
 Chapter IV.
 

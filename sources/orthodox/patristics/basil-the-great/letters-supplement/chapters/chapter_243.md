@@ -12,6 +12,7 @@ sequence: 243
 ---
 
 # To the assessor in the case of monks.
+[[BasilG.letters-supplement.243]]
 
 Letter CCLXXXIV.
 

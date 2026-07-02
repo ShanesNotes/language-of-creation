@@ -13,6 +13,6 @@ sequence: 197
 
 # That flattery is pernicious.
 
-115. That flattery is pernicious.
+[[CypC.treatises.197:1]] 115. That flattery is pernicious.
 
 In Isaiah: “They who call you blessed, lead you into error, and trouble the paths of your feet.”

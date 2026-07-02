@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 # On the Feast of the Apostles Peter and Paul (June 29).
+[[LeoG.selected-sermons.42]]
 
 Sermon LXXXII.
 

@@ -13,6 +13,7 @@ sequence: 762
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.762]]
 
 How those who are on the way to perfection are truly humble, and feel that they always stand in need of God’s grace.
 

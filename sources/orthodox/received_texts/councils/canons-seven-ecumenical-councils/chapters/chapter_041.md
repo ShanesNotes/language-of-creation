@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # Warning to the Reader Touching Canon VII.
+[[Received.canons-seven-ecumenical-councils.41]]
 
 Warning to the Reader Touching Canon VII.
 

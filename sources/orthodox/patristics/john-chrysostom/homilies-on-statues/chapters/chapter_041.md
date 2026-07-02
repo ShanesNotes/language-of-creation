@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # To Olympias.
+[[JohnChr.homilies-on-statues.41]]
 
 to olympias.
 

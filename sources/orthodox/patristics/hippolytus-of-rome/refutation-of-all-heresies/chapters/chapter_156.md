@@ -13,6 +13,7 @@ sequence: 156
 ---
 
 # Justinus' Triad of Principles; His Angelography Founded on This Triad; His Explanation of the Birth, Life, and Death of Our Lord.
+[[Hippol.refutation-of-all-heresies.156]]
 
 Chapter XXI.—Justinus’ Triad of Principles; His Angelography Founded on This Triad; His Explanation of the Birth, Life, and Death of Our Lord.
 

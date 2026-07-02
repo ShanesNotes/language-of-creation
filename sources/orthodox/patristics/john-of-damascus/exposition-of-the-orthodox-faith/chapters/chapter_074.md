@@ -12,6 +12,7 @@ sequence: 74
 ---
 
 # Concerning what followed the Resurrection.
+[[JohnDm.exposition-of-the-orthodox-faith.74]]
 
 Book IV.
 

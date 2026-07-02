@@ -12,6 +12,7 @@ sequence: 34
 ---
 
 # Concerning Memory.
+[[JohnDm.exposition-of-the-orthodox-faith.34]]
 
 Chapter XX.—Concerning Memory.
 

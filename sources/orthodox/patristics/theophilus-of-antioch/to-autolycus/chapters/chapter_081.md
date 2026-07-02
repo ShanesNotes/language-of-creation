@@ -12,6 +12,7 @@ sequence: 81
 ---
 
 # Chapter XXXVII.—The Testimonies of the Poets.
+[[TheophAnt.to-autolycus.81]]
 
 And that evil-doers must necessarily be punished in proportion to their deeds, has already been, as it were, oracularly uttered by some of the poets, as a witness both against themselves and against the wicked, declaring that they shall be punished. Æschylus said:—
 

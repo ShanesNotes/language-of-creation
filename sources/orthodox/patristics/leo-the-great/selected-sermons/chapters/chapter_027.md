@@ -12,6 +12,7 @@ sequence: 27
 ---
 
 # On the Passion, III.; delivered on the Sunday before Easter.
+[[LeoG.selected-sermons.27]]
 
 Sermon LIV.
 

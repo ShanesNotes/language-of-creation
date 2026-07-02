@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 # How the obstinate and the fickle are to be admonished.
+[[GrgDial.book-of-pastoral-rule.42]]
 
 Chapter XVIII.
 

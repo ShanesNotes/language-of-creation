@@ -13,6 +13,7 @@ sequence: 478
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.478]]
 
 Of the degrees of wickedness which exist in hostile spirits, as shown in the case of two philosophers.
 

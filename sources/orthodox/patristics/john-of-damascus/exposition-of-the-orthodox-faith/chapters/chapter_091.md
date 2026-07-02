@@ -12,6 +12,7 @@ sequence: 91
 ---
 
 # Regarding the things said concerning Christ.
+[[JohnDm.exposition-of-the-orthodox-faith.91]]
 
 Chapter XVIII.—Regarding the things said concerning Christ.
 

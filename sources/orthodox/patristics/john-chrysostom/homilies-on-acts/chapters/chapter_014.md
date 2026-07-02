@@ -12,6 +12,7 @@ sequence: 14
 ---
 
 # Homily XIII on Acts v. 17, 18.
+[[JohnChr.homilies-on-acts.14]]
 
 Homily XIII.
 

@@ -16,6 +16,7 @@ sequence: 12
 ---
 
 # Naasseni Ascribe Their System, Through Mariamne, to James the Lord's Brother; Really Traceable to the Ancient Mysteries; Their Psychology as Given in the “Gospel According to Thomas;” Assyrian Theory of the Soul; The Systems of the Naasseni and the Assyrians Compared; Support Drawn by the Naasseni from the Phrygian and Egyptian Mysteries; The Mysteries of Isis; These Mysteries Allegorized by the Naasseni.
+[[Hippol.refutation-of-all-heresies.12]]
 
 Chapter II.—Naasseni Ascribe Their System, Through Mariamne, to James the Lord’s Brother; Really Traceable to the Ancient Mysteries; Their Psychology as Given in the “Gospel According to Thomas;” Assyrian Theory of the Soul; The Systems of the Naasseni and the Assyrians Compared; Support Drawn by the Naasseni from the Phrygian and Egyptian Mysteries; The Mysteries of Isis; These Mysteries Allegorized by the Naasseni.
 

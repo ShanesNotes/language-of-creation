@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # An Account of Contemporaneous Heresy.
+[[Hippol.refutation-of-all-heresies.8]]
 
 Chapter I.—An Account of Contemporaneous Heresy.
 

@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # Chapter IV.—Human Arts as Well as Divine Knowledge Proceed from God.
+[[ClemA.stromata.24]]
 
 Homer calls an artificer wise; and of Margites, if that is his work, he thus writes:—
 

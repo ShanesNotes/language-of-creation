@@ -13,6 +13,7 @@ sequence: 105
 ---
 
 # 2 Timothy 2:11-14
+[[JohnChr.pauline-epistle-homilies.105]]
 
 Homily V.
 

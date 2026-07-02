@@ -12,6 +12,7 @@ sequence: 148
 ---
 
 # Canon LIII.
+[[Received.canons-seven-ecumenical-councils.148]]
 
 Canon LIII.
 

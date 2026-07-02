@@ -13,6 +13,7 @@ sequence: 210
 ---
 
 # System of Marcus; A Mere Impostor; His Wicked Devices Upon the Eucharistic Cup.
+[[Hippol.refutation-of-all-heresies.210]]
 
 Chapter XXXIV.—System of Marcus; A Mere Impostor; His Wicked Devices Upon the Eucharistic Cup.
 

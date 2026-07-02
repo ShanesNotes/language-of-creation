@@ -12,6 +12,7 @@ sequence: 35
 ---
 
 # Julian to Basil.
+[[BasilG.letters-supplement.35]]
 
 Letter XL.
 

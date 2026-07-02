@@ -14,6 +14,7 @@ sequence: 8
 ---
 
 # What the True and Seemly Manner of Praising; The Father Greater Than the Son, Not in Substance, But in Order; Virginity the Lily; Faithful Souls and Virgins, the One Bride of the One Christ.
+[[Meth.banquet-of-the-ten-virgins.8]]
 
 Discourse VII.—Procilla.
 

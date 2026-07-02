@@ -13,6 +13,7 @@ sequence: 104
 ---
 
 # 2 Timothy 2:1-7
+[[JohnChr.pauline-epistle-homilies.104]]
 
 Homily IV.
 

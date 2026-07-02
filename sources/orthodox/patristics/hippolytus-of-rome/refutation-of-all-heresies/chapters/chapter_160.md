@@ -12,6 +12,7 @@ sequence: 160
 ---
 
 # The Phrygians or Montanists.
+[[Hippol.refutation-of-all-heresies.160]]
 
 Chapter XXI.—The Phrygians or Montanists.
 

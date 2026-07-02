@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.10]]
 
 Of the Staff of the Egyptians.
 

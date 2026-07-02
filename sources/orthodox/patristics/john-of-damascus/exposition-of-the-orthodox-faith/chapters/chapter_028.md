@@ -12,6 +12,7 @@ sequence: 28
 ---
 
 # Concerning Pain.
+[[JohnDm.exposition-of-the-orthodox-faith.28]]
 
 Chapter XIV.—Concerning Pain.
 

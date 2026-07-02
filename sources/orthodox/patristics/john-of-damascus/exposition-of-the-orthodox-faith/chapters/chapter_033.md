@@ -12,6 +12,7 @@ sequence: 33
 ---
 
 # Concerning Thought.
+[[JohnDm.exposition-of-the-orthodox-faith.33]]
 
 Chapter XIX.—Concerning Thought.
 

@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # Concerning the Holy Trinity.
+[[JohnDm.exposition-of-the-orthodox-faith.8]]
 
 Chapter VIII.—Concerning the Holy Trinity.
 

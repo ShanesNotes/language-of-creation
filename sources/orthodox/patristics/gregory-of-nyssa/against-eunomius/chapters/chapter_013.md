@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 # All his insulting epithets are shewn by facts to be false.
+[[GrgNy.against-eunomius.13]]
 
 §10. All his insulting epithets are shewn by facts to be false.
 

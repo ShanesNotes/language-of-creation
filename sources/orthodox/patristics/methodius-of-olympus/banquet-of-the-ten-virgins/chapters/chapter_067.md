@@ -13,6 +13,7 @@ sequence: 67
 ---
 
 # The Faithful in Baptism Males, Configured to Christ; The Saints Themselves Christs.
+[[Meth.banquet-of-the-ten-virgins.67]]
 
 Chapter VIII.—The Faithful in Baptism Males, Configured to Christ; The Saints Themselves Christs.
 

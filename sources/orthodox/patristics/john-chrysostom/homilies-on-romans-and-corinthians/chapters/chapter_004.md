@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Homily I on Rom. i. 1, 2.
+[[JohnChr.homilies-on-romans-and-corinthians.4]]
 
 Homily I.
 

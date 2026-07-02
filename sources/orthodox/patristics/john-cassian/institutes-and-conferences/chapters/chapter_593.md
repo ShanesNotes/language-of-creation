@@ -12,6 +12,7 @@ sequence: 593
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.593]]
 
 Of the reasons for which spiritual learning is unfruitful.
 

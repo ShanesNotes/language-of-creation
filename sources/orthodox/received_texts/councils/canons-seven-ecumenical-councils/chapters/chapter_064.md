@@ -12,6 +12,7 @@ sequence: 64
 ---
 
 # Canon II.
+[[Received.canons-seven-ecumenical-councils.64]]
 
 Canon II.
 

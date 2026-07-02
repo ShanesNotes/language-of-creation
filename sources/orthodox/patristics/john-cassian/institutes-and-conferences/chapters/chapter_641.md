@@ -13,6 +13,7 @@ sequence: 641
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.641]]
 
 Abbot Joseph’s question whether we got more good in Egypt than in Syria.
 

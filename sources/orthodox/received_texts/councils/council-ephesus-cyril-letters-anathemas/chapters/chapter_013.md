@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 # Anathematism IX.
+[[Received.council-ephesus-cyril-letters-anathemas.13]]
 
 IX.
 

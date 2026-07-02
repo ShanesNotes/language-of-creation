@@ -13,6 +13,7 @@ sequence: 403
 ---
 
 #### Chapter XXIV.
+[[JohnCas.institutes-and-conferences.403]]
 
 How the lands from which the Canaanites were expelled, had been assigned to the seed of Shem.
 

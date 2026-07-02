@@ -13,6 +13,7 @@ sequence: 54
 ---
 
 # Colossians 1:15-18
+[[JohnChr.pauline-epistle-homilies.54]]
 
 Homily III.
 

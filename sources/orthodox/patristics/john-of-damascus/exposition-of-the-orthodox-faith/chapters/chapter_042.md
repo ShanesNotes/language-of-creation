@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 # Concerning what is not in our hands.
+[[JohnDm.exposition-of-the-orthodox-faith.42]]
 
 Chapter XXVIII.—Concerning what is not in our hands.
 

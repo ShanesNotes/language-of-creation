@@ -13,6 +13,7 @@ sequence: 3
 ---
 
 # Galatians 2:1,2
+[[JohnChr.pauline-epistle-homilies.3]]
 
 Chapter II.
 

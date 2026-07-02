@@ -13,6 +13,7 @@ sequence: 109
 ---
 
 # Whence Came the Gospel; The Number of Heavens According to Basilides; Explanation of Christ's Miraculous Conception.
+[[Hippol.refutation-of-all-heresies.109]]
 
 Chapter XIV.—Whence Came the Gospel; The Number of Heavens According to Basilides; Explanation of Christ’s Miraculous Conception.
 

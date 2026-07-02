@@ -12,6 +12,7 @@ sequence: 47
 ---
 
 # Homily XI
+[[JohnChr.homilies-on-romans-and-corinthians.47]]
 
 Homily XI.
 

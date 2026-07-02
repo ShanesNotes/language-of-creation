@@ -13,6 +13,7 @@ sequence: 4
 ---
 
 # Recapitulation; Characteristics of Heresy; Origin of the Name Naasseni; The System of the Naasseni.
+[[Hippol.refutation-of-all-heresies.4]]
 
 Chapter I.—Recapitulation; Characteristics of Heresy; Origin of the Name Naasseni; The System of the Naasseni.
 

@@ -14,6 +14,7 @@ sequence: 235
 ---
 
 # Invention of the Lyre; Allegorizing the Appearance and Position of the Stars; Origin of the Phœnicians; The Logos Identified by Aratus with the Constellation Canis; Influence of Canis on Fertility and Life Generally.
+[[Hippol.refutation-of-all-heresies.235]]
 
 Chapter XLVIII.—Invention of the Lyre; Allegorizing the Appearance and Position of the Stars; Origin of the Phœnicians; The Logos Identified by Aratus with the Constellation Canis; Influence of Canis on Fertility and Life Generally.
 

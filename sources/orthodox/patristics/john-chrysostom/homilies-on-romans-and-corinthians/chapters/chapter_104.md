@@ -12,6 +12,7 @@ sequence: 104
 ---
 
 # Homily XXIII
+[[JohnChr.homilies-on-romans-and-corinthians.104]]
 
 Homily XXIII.
 

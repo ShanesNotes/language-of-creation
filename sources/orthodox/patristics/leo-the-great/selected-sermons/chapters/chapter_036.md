@@ -12,6 +12,7 @@ sequence: 36
 ---
 
 # On the Lord's Resurrection, II.
+[[LeoG.selected-sermons.36]]
 
 Sermon LXXII.
 

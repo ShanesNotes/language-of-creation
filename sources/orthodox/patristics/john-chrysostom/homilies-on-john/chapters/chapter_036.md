@@ -12,6 +12,7 @@ sequence: 36
 ---
 
 # John 4.54; 5.1
+[[JohnChr.homilies-on-john.36]]
 
 Homily XXXVI.
 

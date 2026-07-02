@@ -12,6 +12,7 @@ sequence: 148
 ---
 
 # To Ascholius, bishop of Thessalonica.
+[[BasilG.letters-supplement.148]]
 
 Letter CLXV.
 

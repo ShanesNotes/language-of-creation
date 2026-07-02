@@ -13,6 +13,7 @@ sequence: 18
 ---
 
 # Ephesians 4:1-3
+[[JohnChr.pauline-epistle-homilies.18]]
 
 Homily IX.
 

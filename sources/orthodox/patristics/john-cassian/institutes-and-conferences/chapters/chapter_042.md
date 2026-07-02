@@ -13,6 +13,7 @@ sequence: 42
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.42]]
 
 The reason why a Vigil is appointed as the Sabbath day dawns, and why a dispensation from fasting is enjoyed on the Sabbath all through the East.
 

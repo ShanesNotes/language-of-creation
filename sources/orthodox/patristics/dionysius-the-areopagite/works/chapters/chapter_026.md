@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # Letter VII. To Polycarp—Hierarch.
+[[DionAr.works.26]]
 
 LETTER VII.
 

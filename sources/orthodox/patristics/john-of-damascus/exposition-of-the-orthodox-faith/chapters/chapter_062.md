@@ -13,6 +13,7 @@ sequence: 62
 ---
 
 # Further concerning volitions and free-wills: minds, too, and knowledges and wisdoms.
+[[JohnDm.exposition-of-the-orthodox-faith.62]]
 
 Chapter XVIII.—Further concerning volitions and free-wills: minds, too, and knowledges and wisdoms.
 

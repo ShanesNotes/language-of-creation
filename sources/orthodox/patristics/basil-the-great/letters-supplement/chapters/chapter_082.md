@@ -12,6 +12,7 @@ sequence: 82
 ---
 
 # To the Patrician Cæsaria, concerning Communion.
+[[BasilG.letters-supplement.82]]
 
 Letter XCIII.
 

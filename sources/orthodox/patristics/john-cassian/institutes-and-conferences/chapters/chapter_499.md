@@ -12,6 +12,7 @@ sequence: 499
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.499]]
 
 Of Intercession.
 

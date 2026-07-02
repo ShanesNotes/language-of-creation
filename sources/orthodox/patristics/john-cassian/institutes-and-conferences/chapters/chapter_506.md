@@ -12,6 +12,7 @@ sequence: 506
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.506]]
 
 Of the clause “Thy will be done.”
 

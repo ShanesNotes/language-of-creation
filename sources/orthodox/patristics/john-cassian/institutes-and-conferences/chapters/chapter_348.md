@@ -13,6 +13,7 @@ sequence: 348
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.348]]
 
 That knowledge of the law is given by the guidance and illumination of the Lord.
 

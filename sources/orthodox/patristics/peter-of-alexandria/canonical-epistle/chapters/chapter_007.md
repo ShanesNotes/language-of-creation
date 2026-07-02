@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # Canon VII.
+[[PetAlx.canonical-epistle.7]]
 
 Canon VII.
 

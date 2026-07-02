@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 # Anaximander; His Theory of the Infinite; His Astronomic Opinions; His Physics.
+[[Hippol.refutation-of-all-heresies.39]]
 
 Chapter V.—Anaximander; His Theory of the Infinite; His Astronomic Opinions; His Physics.
 

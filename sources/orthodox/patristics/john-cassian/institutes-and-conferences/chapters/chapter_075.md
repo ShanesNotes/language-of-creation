@@ -13,6 +13,7 @@ sequence: 75
 ---
 
 #### Chapter XXIX.
+[[JohnCas.institutes-and-conferences.75]]
 
 Of the obedience of a brother who at the Abbot’s bidding carried about in public ten baskets and sold them by retail.
 

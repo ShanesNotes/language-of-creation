@@ -14,6 +14,7 @@ sequence: 76
 ---
 
 # In reply to those who say “If Christ has two natures, either ye do service to the creature in worshipping created nature, or ye say that there is one nature to be worshipped, and another not to be worshipped.”
+[[JohnDm.exposition-of-the-orthodox-faith.76]]
 
 Chapter III.—In reply to those who say“If Christ has two natures, either ye do service to the creature in worshipping created nature, or ye say that there is one nature to be worshipped, and another not to be worshipped.”
 

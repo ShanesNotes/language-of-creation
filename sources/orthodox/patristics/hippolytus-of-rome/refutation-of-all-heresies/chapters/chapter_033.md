@@ -12,6 +12,7 @@ sequence: 33
 ---
 
 # Explanation of the System of the Naasseni Taken from One of Their Hymns.
+[[Hippol.refutation-of-all-heresies.33]]
 
 Chapter V.—Explanation of the System of the Naasseni Taken from One of Their Hymns.
 

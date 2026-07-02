@@ -12,6 +12,7 @@ sequence: 89
 ---
 
 # Homily VIII
+[[JohnChr.homilies-on-romans-and-corinthians.89]]
 
 Homily VIII.
 

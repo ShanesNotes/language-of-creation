@@ -13,6 +13,7 @@ sequence: 26
 ---
 
 #### Sec. II.—On the Formation of the Character of Believers, and on Giving of Thanks to God.
+[[Received.apostolic-constitutions.26]]
 
 XX. Now concerning the several sorts of food, the Lord says to thee, “Ye shall eat the good things of the earth;” and, “All sorts of flesh shall ye eat, as the green herb;” but, “Thou shalt pour out the blood.” For “not those things that go into the mouth, but those that come out of it, defile a man;” I mean blasphemies, evil-speaking, and if there be any other thing of the like nature. But “do thou eat the fat of the land with righteousness.” For “if there be anything pleasant, it is His; and if there be anything good, it is His. Wheat for the young men, and wine to cheer the maids.” For “who shall eat or who shall drink without Him?” Wise Ezra does also admonish thee and say: “Go your way, and eat the fat, and drink the sweet, and be not sorrowful.”
 

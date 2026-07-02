@@ -12,6 +12,7 @@ sequence: 325
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.325]]
 
 A question on the right measure of abstinence and refreshment.
 

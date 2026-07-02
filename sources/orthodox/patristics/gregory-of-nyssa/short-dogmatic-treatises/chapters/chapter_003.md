@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # On 'Not Three Gods.'
+[[GrgNy.short-dogmatic-treatises.3]]
 
 On “Not Three Gods.”
 

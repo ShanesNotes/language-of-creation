@@ -12,6 +12,7 @@ sequence: 137
 ---
 
 # Chapter XXV.—Plato an Imitator of Moses in Framing Laws.
+[[ClemA.stromata.137]]
 
 Plato the philosopher, aided in legislation by the books of Moses, censured the polity of Minos, and that of Lycurgus, as having bravery alone as their aim; while he praised as more seemly the polity which expresses some one thing, and directs according to one precept. For he says that it becomes us to philosophize with strength, and dignity, and wisdom,—holding unalterably the same opinions about the same things, with reference to the dignity of heaven. Accordingly, therefore, he interprets what is in the law, enjoining us to look to one God and to do justly. Of politics, he says there are two kinds,—the department of law, and that of politics, strictly so called.
 

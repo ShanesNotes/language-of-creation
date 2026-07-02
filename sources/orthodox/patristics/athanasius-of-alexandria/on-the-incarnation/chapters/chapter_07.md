@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 41
 
- (41) We come now to the unbelief of the Gentiles; and this is indeed a
+[[AthanG.on-the-incarnation.7:1]]  (41) We come now to the unbelief of the Gentiles; and this is indeed a
  matter for complete astonishment, for they laugh at that which is no
  fit subject for mockery, yet fail to see the shame and ridiculousness
  of their own idols. But the arguments on our side do not lack weight,
@@ -58,7 +58,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 42
 
- (42) Take a parallel case. A man's personality actuates and quickens
+[[AthanG.on-the-incarnation.7:2]]  (42) Take a parallel case. A man's personality actuates and quickens
  his whole body. If anyone said it was unsuitable for the man's power to
  be in the toe, he would be thought silly, because, while granting that
  a man penetrates and actuates the whole of his body, he denied his
@@ -104,7 +104,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 43
 
- (43) Some may then ask, why did He not manifest Himself by means of
+[[AthanG.on-the-incarnation.7:3]]  (43) Some may then ask, why did He not manifest Himself by means of
  other and nobler parts of creation, and use some nobler instrument,
  such as sun or moon or stars or fire or air, instead of mere man? The
  answer is this. The Lord did not come to make a display. He came to
@@ -152,7 +152,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 44
 
- (44) It may be, however, that, though shamed into agreeing that this
+[[AthanG.on-the-incarnation.7:4]]  (44) It may be, however, that, though shamed into agreeing that this
  objection is void, the Greeks will want to raise another. They will say
  that, if God wanted to instruct and save mankind, He might have done
  so, not by His Word's assumption of a body, but, even as He at first
@@ -214,7 +214,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 45
 
- (45) The Word of God thus acted consistently in assuming a body and
+[[AthanG.on-the-incarnation.7:5]]  (45) The Word of God thus acted consistently in assuming a body and
  using a human instrument to vitalize the body. He was consistent in
  working through man to reveal Himself everywhere, as well as through
  the other parts of His creation, so that nothing was left void of His

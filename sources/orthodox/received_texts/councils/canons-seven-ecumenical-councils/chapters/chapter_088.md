@@ -12,6 +12,7 @@ sequence: 88
 ---
 
 # Canon XXVI.
+[[Received.canons-seven-ecumenical-councils.88]]
 
 Canon XXVI.
 

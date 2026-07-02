@@ -14,6 +14,7 @@ sequence: 11
 ---
 
 # 11. That the Word being co-brought to true union with the human nature, the things united have remained unconfused.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.11]]
 
 The holy Tabernacle was reared by the will of God in the wilderness and in it was manifoldly typified Emmanuel. The God of all said therefore to the divine Moses, And thou shalt make an ark of incorruptible wood, two cubits and a half its length, and a cubit and half its breadth and a cubit and a half its height, and thou shalt overlay it with pure gold, within and without shalt thou overlay it. But the wood that will not rot will be a type of the incorruptible Body (for cedar does not rot); gold as matter surpassing all others will indicate to us the Excellence of the Divine Essence.
 

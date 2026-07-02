@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # XVII
+[[GrgNy.great-catechism.20]]
 
 Chapter XVII.
 

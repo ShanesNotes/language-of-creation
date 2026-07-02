@@ -12,6 +12,7 @@ sequence: 284
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.284]]
 
 Of our stay in Scete, and that which we proposed to Abbot Moses.
 

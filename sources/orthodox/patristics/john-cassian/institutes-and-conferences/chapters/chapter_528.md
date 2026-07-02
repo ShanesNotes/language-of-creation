@@ -12,6 +12,7 @@ sequence: 528
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.528]]
 
 The answer on the heresy described above.
 

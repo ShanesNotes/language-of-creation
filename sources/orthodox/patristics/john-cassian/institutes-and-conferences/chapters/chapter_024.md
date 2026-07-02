@@ -13,6 +13,7 @@ sequence: 24
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.24]]
 
 Of the silence and conciseness with which the Collects are offered up by the Egyptians.
 

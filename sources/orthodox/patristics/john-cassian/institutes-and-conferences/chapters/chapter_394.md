@@ -13,6 +13,7 @@ sequence: 394
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.394]]
 
 How we can do nothing against our faults without the help of God, and how we should not be puffed up by victories over them.
 

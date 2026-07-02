@@ -12,6 +12,7 @@ sequence: 174
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.174]]
 
 Of the anger which should be directed against ourselves.
 

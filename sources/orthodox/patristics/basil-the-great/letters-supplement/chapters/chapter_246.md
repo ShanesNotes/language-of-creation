@@ -12,6 +12,7 @@ sequence: 246
 ---
 
 # Without address.
+[[BasilG.letters-supplement.246]]
 
 Letter CCLXXXVII.
 

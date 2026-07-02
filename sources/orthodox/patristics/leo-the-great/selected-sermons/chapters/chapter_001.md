@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # Preached on his Birthday, or day of Ordination.
+[[LeoG.selected-sermons.1]]
 
 Sermons.
 

@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Epistle to Alexandria and Mareotis.
+[[AlexAlx.epistles-on-the-arian-heresy.3]]
 
 III.—Epistle.
 

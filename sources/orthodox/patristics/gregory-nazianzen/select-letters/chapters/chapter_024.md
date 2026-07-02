@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # To Basil.
+[[GrgNa.select-letters.24]]
 
 Ep. XLVIII. To Basil.
 

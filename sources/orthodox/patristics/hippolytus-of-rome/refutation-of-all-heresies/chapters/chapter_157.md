@@ -12,6 +12,7 @@ sequence: 157
 ---
 
 # Other Opinions of Pythagoras.
+[[Hippol.refutation-of-all-heresies.157]]
 
 Chapter XXI.—Other Opinions of Pythagoras.
 

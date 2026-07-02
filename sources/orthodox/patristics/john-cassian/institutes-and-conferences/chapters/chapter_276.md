@@ -12,6 +12,7 @@ sequence: 276
 ---
 
 #### Chapter XXVIII.
+[[JohnCas.institutes-and-conferences.276]]
 
 On the pride of a certain brother.
 

@@ -12,6 +12,7 @@ sequence: 93
 ---
 
 # Basilides Adopts the “Entelecheia” Of Aristotle.
+[[Hippol.refutation-of-all-heresies.93]]
 
 Chapter XII.—Basilides Adopts the “Entelecheia” Of Aristotle.
 

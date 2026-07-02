@@ -14,6 +14,7 @@ sequence: 75
 ---
 
 # He again shows Eunomius, constrained by truth, in the character of an advocate of the orthodox doctrine, confessing as most proper and primary, not only the essence of the Father, but the essence also of the Only-begotten.
+[[GrgNy.against-eunomius.75]]
 
 §5. He again shows Eunomius, constrained by truth, in the character of an advocate of the orthodox doctrine, confessing as most proper and primary, not only the essence of the Father, but the essence also of the Only-begotten.
 

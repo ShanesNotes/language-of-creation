@@ -12,6 +12,7 @@ sequence: 46
 ---
 
 # This function of the Word described at length.
+[[AthanG.against-the-heathen.46]]
 
 §42. This function of the Word described at length.
 

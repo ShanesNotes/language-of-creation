@@ -12,6 +12,7 @@ sequence: 129
 ---
 
 # Canon XXXIV.
+[[Received.canons-seven-ecumenical-councils.129]]
 
 Canon XXXIV.
 

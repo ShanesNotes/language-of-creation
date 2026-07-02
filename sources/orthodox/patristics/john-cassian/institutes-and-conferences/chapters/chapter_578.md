@@ -12,6 +12,7 @@ sequence: 578
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.578]]
 
 How practical perfection depends on a double system.
 

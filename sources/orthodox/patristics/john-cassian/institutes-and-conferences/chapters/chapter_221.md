@@ -13,6 +13,7 @@ sequence: 221
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.221]]
 
 How we should understand these words: “It is more blessed to give than to receive.”
 

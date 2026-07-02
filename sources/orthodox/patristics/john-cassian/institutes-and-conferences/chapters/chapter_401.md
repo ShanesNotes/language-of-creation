@@ -13,6 +13,7 @@ sequence: 401
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.401]]
 
 How it was that God foretold to Abraham that Israel would have to drive out ten nations.
 

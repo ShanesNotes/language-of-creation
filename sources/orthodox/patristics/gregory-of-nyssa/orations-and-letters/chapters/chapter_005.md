@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # To the City of Sebasteia.
+[[GrgNy.orations-and-letters.5]]
 
 Letter II.—To the City of Sebasteia.
 

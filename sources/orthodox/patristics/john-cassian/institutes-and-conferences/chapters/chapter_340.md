@@ -12,6 +12,7 @@ sequence: 340
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.340]]
 
 An account of the three sorts of renunciations.
 

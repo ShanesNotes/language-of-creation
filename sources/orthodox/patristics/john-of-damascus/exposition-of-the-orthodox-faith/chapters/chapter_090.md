@@ -12,6 +12,7 @@ sequence: 90
 ---
 
 # Concerning Scripture.
+[[JohnDm.exposition-of-the-orthodox-faith.90]]
 
 Chapter XVII.—Concerning Scripture.
 

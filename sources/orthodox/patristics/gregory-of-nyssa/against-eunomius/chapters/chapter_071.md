@@ -14,6 +14,7 @@ sequence: 71
 ---
 
 # The fourth book discusses the account of the nature of the “product of generation,” and of the passionless generation of the Only-Begotten, and the text, “In the beginning was the Word,” and the birth of the Virgin.
+[[GrgNy.against-eunomius.71]]
 
 Book IV.
 

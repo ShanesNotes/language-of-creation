@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # Homily IV
+[[JohnChr.homilies-on-romans-and-corinthians.40]]
 
 Homily IV.
 

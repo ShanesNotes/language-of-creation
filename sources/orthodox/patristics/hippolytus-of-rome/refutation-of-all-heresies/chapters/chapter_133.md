@@ -13,6 +13,7 @@ sequence: 133
 ---
 
 # Aristotle; Duality of Principles; His Categories; His Psychology; His Ethical Doctrines; Origin of the Epithet “Peripatetic.”
+[[Hippol.refutation-of-all-heresies.133]]
 
 Chapter XVII.—Aristotle; Duality of Principles; His Categories; His Psychology; His Ethical Doctrines; Origin of the Epithet “Peripatetic.”
 

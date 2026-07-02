@@ -13,7 +13,7 @@ sequence: 16
 
 # Want of room the cause, precedent the justification.
 
-15. Want of room the cause, precedent the justification.
+[[AthanG.apology-to-the-emperor-constantius.16:1]] 15. Want of room the cause, precedent the justification.
 
 Believe me, Sire, and let Truth be my witness in this also, when I declare that in the congregations held during the season of Lent, in consequence of the narrow limits of the places, and the vast multitude of people assembled, a great number of children, not a few of the younger and very many of the older women, besides several young men, suffered so much from the pressure of the crowd, that they were obliged to be carried home; though by the Providence of God, no one is dead. All however murmured, and demanded the use of the great Church. And if the pressure was so great during the days which preceded the feast, what would have been the case during the feast itself? Of course matters would have been far worse. It did not therefore become me to change the people’s joy into grief, their cheerfulness into sorrow, and to make the festival a season of lamentation.
 

@@ -12,6 +12,7 @@ sequence: 27
 ---
 
 # Concerning Pleasures.
+[[JohnDm.exposition-of-the-orthodox-faith.27]]
 
 Chapter XIII.—Concerning Pleasures.
 

@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # What the Oil in the Lamps Means.
+[[Meth.banquet-of-the-ten-virgins.40]]
 
 Chapter IV.—What the Oil in the Lamps Means.
 

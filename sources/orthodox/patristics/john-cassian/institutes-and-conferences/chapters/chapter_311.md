@@ -12,6 +12,7 @@ sequence: 311
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.311]]
 
 What is said of the value of discretion in Holy Scripture.
 

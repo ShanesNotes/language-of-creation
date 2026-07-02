@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. Many things are set forth by inspired Scripture as binding upon all
+[[BasilG.letters-selected.22:1]] 1. Many things are set forth by inspired Scripture as binding upon all
 who are anxious to please God. But, for the present, I have only
 deemed it necessary to speak by way of brief reminder concerning the
 questions which have recently been stirred among you, so far as I have
@@ -70,7 +70,7 @@ brethren; [1942] but "every man in his own order." [1943]
 
 ### Section 2
 
-2. The Christian ought never to murmur [1944] either in scarcity of
+[[BasilG.letters-selected.22:2]] 2. The Christian ought never to murmur [1944] either in scarcity of
 necessities, or in toil or labour, for the responsibility in these
 matters lies with such as have authority in them. There never ought to
 be any clamour, or any behaviour or agitation by which anger is
@@ -106,7 +106,7 @@ ought to be done in rivalry or strife with any one.
 
 ### Section 3
 
-3. The Christian ought not to grudge another's reputation, nor rejoice
+[[BasilG.letters-selected.22:3]] 3. The Christian ought not to grudge another's reputation, nor rejoice
 over any man's faults; [1958] he ought in Christ's love to grieve and
 be afflicted at his brother's faults, and rejoice over his brother's
 good deeds. [1959] He ought not to be indifferent or silent before

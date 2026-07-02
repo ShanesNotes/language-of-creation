@@ -12,6 +12,7 @@ sequence: 23
 ---
 
 # Noetianism an Offshoot from the Heraclitic Philosophy.
+[[Hippol.refutation-of-all-heresies.23]]
 
 Chapter III.—Noetianism an Offshoot from the Heraclitic Philosophy.
 

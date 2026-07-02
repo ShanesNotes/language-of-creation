@@ -12,6 +12,7 @@ sequence: 67
 ---
 
 # Concerning His Fear.
+[[JohnDm.exposition-of-the-orthodox-faith.67]]
 
 Chapter XXIII.—Concerning His Fear.
 

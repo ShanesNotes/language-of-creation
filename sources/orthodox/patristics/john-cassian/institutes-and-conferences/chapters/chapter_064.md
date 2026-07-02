@@ -13,6 +13,7 @@ sequence: 64
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.64]]
 
 How it is against the rule for any one to take anything to eat or drink except at the common table.
 

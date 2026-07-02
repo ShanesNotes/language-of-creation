@@ -13,6 +13,7 @@ sequence: 41
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.41]]
 
 Of the Vigil service which is celebrated on the evening preceding the Sabbath; of its length, and the manner in which it is observed.
 

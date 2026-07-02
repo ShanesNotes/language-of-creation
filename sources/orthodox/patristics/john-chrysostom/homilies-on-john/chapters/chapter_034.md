@@ -12,6 +12,7 @@ sequence: 34
 ---
 
 # John 4.28,29
+[[JohnChr.homilies-on-john.34]]
 
 Homily XXXIV.
 

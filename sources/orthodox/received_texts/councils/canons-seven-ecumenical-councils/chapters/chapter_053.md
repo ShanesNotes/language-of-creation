@@ -12,6 +12,7 @@ sequence: 53
 ---
 
 # Canon VI.
+[[Received.canons-seven-ecumenical-councils.53]]
 
 Canon VI.
 

@@ -12,6 +12,7 @@ sequence: 305
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.305]]
 
 Of the fourfold method of discrimination.
 

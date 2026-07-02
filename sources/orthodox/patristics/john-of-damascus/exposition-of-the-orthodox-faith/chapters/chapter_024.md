@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # Concerning earth and its products.
+[[JohnDm.exposition-of-the-orthodox-faith.24]]
 
 Chapter X.—Concerning earth and its products.
 

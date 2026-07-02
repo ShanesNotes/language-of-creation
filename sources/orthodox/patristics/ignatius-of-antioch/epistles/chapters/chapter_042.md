@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 ### Chapter II.—Be subject to the bishop, etc.
+[[IgnAnt.epistles.42]]
 
 For, since ye are subject to the bishop as to Jesus Christ, ye appear to me to live not after the manner of men, but according to Jesus Christ, who died for us, in order, by believing in His death, ye may escape from death. It is therefore necessary that, as ye indeed do, so without the bishop ye should do nothing, but should also be subject to the presbytery, as to the apostle of Jesus Christ, who is our hope, in whom, if we live, we shall [at last] be found. It is fitting also that the deacons, as being [the ministers] of the mysteries of Jesus Christ, should in every respect be pleasing to all. For they are not ministers of meat and drink, but servants of the Church of God. They are bound, therefore, to avoid all grounds of accusation [against them], as they would do fire.
 

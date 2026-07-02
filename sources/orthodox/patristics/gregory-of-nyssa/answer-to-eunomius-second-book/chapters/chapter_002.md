@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Answer to Eunomius' Second Book.
+[[GrgNy.answer-to-eunomius-second-book.2]]
 
 Answer to Eunomius’ Second Book.
 

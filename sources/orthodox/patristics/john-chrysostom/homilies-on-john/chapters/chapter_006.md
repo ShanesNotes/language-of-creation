@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # John 1.6
+[[JohnChr.homilies-on-john.6]]
 
 Homily VI.
 

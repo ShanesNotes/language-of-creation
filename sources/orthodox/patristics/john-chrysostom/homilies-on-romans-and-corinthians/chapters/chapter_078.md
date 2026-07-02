@@ -12,6 +12,7 @@ sequence: 78
 ---
 
 # Homily XLII
+[[JohnChr.homilies-on-romans-and-corinthians.78]]
 
 Homily XLII.
 

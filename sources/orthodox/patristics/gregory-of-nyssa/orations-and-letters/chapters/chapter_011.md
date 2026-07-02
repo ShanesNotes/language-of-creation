@@ -12,6 +12,7 @@ sequence: 11
 ---
 
 # To a Student of the Classics.
+[[GrgNy.orations-and-letters.11]]
 
 Letter VIII.—To a Student of the Classics.
 

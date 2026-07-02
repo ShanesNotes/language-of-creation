@@ -12,6 +12,7 @@ sequence: 43
 ---
 
 # John 6.16–18
+[[JohnChr.homilies-on-john.43]]
 
 Homily XLIII.
 

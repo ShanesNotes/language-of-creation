@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # The Second Theological Oration.
+[[GrgNa.theological-orations.2]]
 
 Oration XXVIII.
 

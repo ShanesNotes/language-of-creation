@@ -12,6 +12,7 @@ sequence: 19
 ---
 
 # XVI
+[[GrgNy.great-catechism.19]]
 
 Chapter XVI.
 

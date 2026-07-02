@@ -12,6 +12,7 @@ sequence: 246
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.246]]
 
 How a monk ought to avoid women and bishops.
 

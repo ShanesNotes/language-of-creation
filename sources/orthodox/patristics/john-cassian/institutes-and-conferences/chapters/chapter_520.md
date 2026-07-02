@@ -12,6 +12,7 @@ sequence: 520
 ---
 
 #### Chapter XXXIV.
+[[JohnCas.institutes-and-conferences.520]]
 
 Answer on the different reasons for prayer being heard.
 

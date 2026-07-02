@@ -12,6 +12,7 @@ sequence: 48
 ---
 
 # A Homily on the Beatitudes, St. Matt. v. 1-9.
+[[LeoG.selected-sermons.48]]
 
 Sermon XCV.
 

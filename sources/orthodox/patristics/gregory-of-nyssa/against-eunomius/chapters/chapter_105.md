@@ -16,6 +16,7 @@ sequence: 105
 ---
 
 # He then ingeniously shows that the generation of the Son is not according to the phrase of Eunomius, “The Father begat Him at that time when He chose, and not before:” but that the Son, being the fulness of all that is good and excellent, is always contemplated in the Father; using for this demonstration the support of Eunomius' own arguments.
+[[GrgNy.against-eunomius.105]]
 
 §2. He then ingeniously shows that the generation of the Son is not according to the phrase of Eunomius, “The Father begat Him at that time when He chose, and not before:” but that the Son, being the fulness of all that is good and excellent, is always contemplated in the Father; using for this demonstration the support of Eunomius’ own arguments.
 

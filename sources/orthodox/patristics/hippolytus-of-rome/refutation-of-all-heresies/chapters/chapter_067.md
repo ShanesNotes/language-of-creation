@@ -13,6 +13,7 @@ sequence: 67
 ---
 
 # Simon's Interpretation of the Mosaic Hexaëmeron; His Allegorical Representation of Paradise.
+[[Hippol.refutation-of-all-heresies.67]]
 
 Chapter IX.—Simon’s Interpretation of the Mosaic Hexaëmeron; His Allegorical Representation of Paradise.
 

@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 ### Chapter XII.—Praise of the Ephesians.
+[[IgnAnt.epistles.13]]
 
 I know both who I am, and to whom I write. I am a condemned man, ye have been the objects of mercy; I am subject to danger, ye are established in safety. Ye are the persons through whom those pass that are cut off for the sake of God. Ye are initiated into the mysteries of the Gospel with Paul, the holy, the martyred, the deservedly most happy, at whose feet may I be found, when I shall attain to God; who in all his Epistles makes mention of you in Christ Jesus.
 

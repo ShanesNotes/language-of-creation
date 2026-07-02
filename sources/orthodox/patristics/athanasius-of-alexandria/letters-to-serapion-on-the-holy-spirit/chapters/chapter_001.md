@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # Epistle I: To Serapion Concerning the Holy Spirit
+[[AthanG.letters-to-serapion-on-the-holy-spirit.1]]
 
 _Original Greek text recovered from the PG26 side of CatholicLibrary's synchronized public HTML. The modern English synchronization layer is retained only in raw provenance and is not promoted here._
 

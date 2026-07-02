@@ -14,6 +14,7 @@ sequence: 416
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.416]]
 
 The case of Job who was tempted by the devil and of the Lord who was betrayed by Judas: and how prosperity as well as adversity is advantageous to a good man.
 

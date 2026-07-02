@@ -13,6 +13,7 @@ sequence: 32
 ---
 
 # Chapter V.—He Proves by Several Examples that the Greeks Drew from the Sacred Writers.
+[[ClemA.stromata.32]]
 
 Accordingly all those above-mentioned dogmas appear to have been transmitted from Moses the great to the Greeks. That all things belong to the wise man, is taught in these words: “And because God hath showed me mercy, I have all things.” And that he is beloved of God, God intimates when He says, “The God of Abraham, the God of Isaac, the God of Jacob.” For the first is found to have been expressly called “friend;” and the second is shown to have received a new name, signifying “he that sees God;” while Isaac, God in a figure selected for Himself as a consecrated sacrifice, to be a type to us of the economy of salvation.
 

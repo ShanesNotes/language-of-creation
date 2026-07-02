@@ -12,6 +12,7 @@ sequence: 43
 ---
 
 # Excursus on the Authority of the Second Ecumenical Council.
+[[Received.canons-seven-ecumenical-councils.43]]
 
 Excursus on the Authority of the Second Ecumenical Council.
 

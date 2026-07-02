@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # John 1.9
+[[JohnChr.homilies-on-john.8]]
 
 Homily VIII.
 

@@ -13,6 +13,7 @@ sequence: 102
 ---
 
 # 2 Timothy 1:8-10
+[[JohnChr.pauline-epistle-homilies.102]]
 
 Homily II.
 

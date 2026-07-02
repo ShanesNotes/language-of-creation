@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 # John 1.15
+[[JohnChr.homilies-on-john.13]]
 
 Homily XIII.
 

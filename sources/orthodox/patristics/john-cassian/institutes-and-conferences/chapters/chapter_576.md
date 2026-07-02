@@ -12,6 +12,7 @@ sequence: 576
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.576]]
 
 The words of Abbot Nesteros on the knowledge of the religious.
 

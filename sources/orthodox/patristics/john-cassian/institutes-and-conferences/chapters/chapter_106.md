@@ -13,6 +13,7 @@ sequence: 106
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.106]]
 
 How, after the fashion of the Olympic games, a monk should not attempt spiritual conflicts unless he has won battles over the flesh.
 

@@ -12,6 +12,7 @@ sequence: 75
 ---
 
 # Concerning the sitting at the right hand of the Father.
+[[JohnDm.exposition-of-the-orthodox-faith.75]]
 
 Chapter II.—Concerning the sitting at the right hand of the Father.
 

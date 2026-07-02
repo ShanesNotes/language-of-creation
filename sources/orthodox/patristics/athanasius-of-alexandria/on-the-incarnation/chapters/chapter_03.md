@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 11
 
- (11) When God the Almighty was making mankind through His own Word, He
+[[AthanG.on-the-incarnation.3:1]]  (11) When God the Almighty was making mankind through His own Word, He
  perceived that they, owing to the limitation of their nature, could not
  of themselves have any knowledge of their Artificer, the Incorporeal
  and Uncreated. He took pity on them, therefore, and did not leave them
@@ -62,7 +62,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 12
 
- (12) God knew the limitation of mankind, you see; and though the grace
+[[AthanG.on-the-incarnation.3:2]]  (12) God knew the limitation of mankind, you see; and though the grace
  of being made in His Image was sufficient to give them knowledge of the
  Word and through Him of the Father, as a safeguard against their
  neglect of this grace, He provided the works of creation also as means
@@ -97,7 +97,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 13
 
- (13) What was God to do in face of this dehumanising of mankind, this
+[[AthanG.on-the-incarnation.3:3]]  (13) What was God to do in face of this dehumanising of mankind, this
  universal hiding of the knowledge of Himself by the wiles of evil
  spirits? Was He to keep silence before so great a wrong and let men go
  on being thus deceived and kept in ignorance of Himself? If so, what
@@ -139,7 +139,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 14
 
- (14) You know what happens when a portrait that has been painted on a
+[[AthanG.on-the-incarnation.3:4]]  (14) You know what happens when a portrait that has been painted on a
  panel becomes obliterated through external stains. The artist does not
  throw away the panel, but the subject of the portrait has to come and
  sit for it again, and then the likeness is re-drawn on the same

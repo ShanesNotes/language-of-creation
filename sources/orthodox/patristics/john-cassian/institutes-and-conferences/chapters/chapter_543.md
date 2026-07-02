@@ -13,6 +13,7 @@ sequence: 543
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.543]]
 
 Of Abbot Chæremon and his excuse about the teaching which we asked for.
 

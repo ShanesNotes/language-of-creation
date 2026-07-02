@@ -13,6 +13,7 @@ sequence: 521
 ---
 
 #### Chapter XXXV.
+[[JohnCas.institutes-and-conferences.521]]
 
 Of prayer to be offered within the chamber and with the door shut.
 

@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # On the Faith.
+[[GrgNy.short-dogmatic-treatises.4]]
 
 On the Faith.
 

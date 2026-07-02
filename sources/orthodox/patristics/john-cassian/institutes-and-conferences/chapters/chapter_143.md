@@ -13,6 +13,7 @@ sequence: 143
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.143]]
 
 Of the toils which a deserter from a monastery must undergo through covetousness, though he used formerly to murmur at the very slightest tasks.
 

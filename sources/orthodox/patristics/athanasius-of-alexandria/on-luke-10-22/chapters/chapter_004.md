@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # By 'all things' is meant the redemptive attributes and power of Christ.
+[[AthanG.on-luke-10-22.4]]
 
 §3. By ‘all things’ is meant the redemptive attributes and power of Christ.
 

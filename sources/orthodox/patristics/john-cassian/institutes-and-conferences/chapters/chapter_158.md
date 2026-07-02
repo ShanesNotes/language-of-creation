@@ -13,6 +13,7 @@ sequence: 158
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.158]]
 
 Of the deaths of Ananias and Sapphira, and Judas, which they underwent through the impulse of covetousness.
 

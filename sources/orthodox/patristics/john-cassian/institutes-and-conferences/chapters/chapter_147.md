@@ -12,6 +12,7 @@ sequence: 147
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.147]]
 
 Instances to show that the disease of covetousness is threefold.
 

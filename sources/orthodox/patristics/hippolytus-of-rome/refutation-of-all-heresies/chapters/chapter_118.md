@@ -12,6 +12,7 @@ sequence: 118
 ---
 
 # Marcion and Cerdo.
+[[Hippol.refutation-of-all-heresies.118]]
 
 Chapter XV.—Marcion and Cerdo.
 

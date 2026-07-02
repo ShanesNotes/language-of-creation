@@ -13,6 +13,7 @@ sequence: 35
 ---
 
 # On the Lord's Resurrection, I.; delivered on Holy Saturday in the Vigil of Easter.
+[[LeoG.selected-sermons.35]]
 
 Sermon LXXI.
 

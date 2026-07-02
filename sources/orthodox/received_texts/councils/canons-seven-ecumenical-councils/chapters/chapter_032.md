@@ -12,6 +12,7 @@ sequence: 32
 ---
 
 # Excursus on the Number of the Nicene Canons.
+[[Received.canons-seven-ecumenical-councils.32]]
 
 Excursus on the Number of the Nicene Canons.
 

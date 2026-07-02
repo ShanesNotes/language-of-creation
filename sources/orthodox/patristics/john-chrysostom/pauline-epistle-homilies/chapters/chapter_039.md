@@ -13,6 +13,7 @@ sequence: 39
 ---
 
 # Philippians 1:22-26
+[[JohnChr.pauline-epistle-homilies.39]]
 
 Homily IV.
 

@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # Treatise XXVI
+[[IsaacS.mystic-treatises.25]]
 
 AGAINST THOSE WHO SAY: IF GOD IS GOOD WHEREFORE HAS HE MADE THESE THINGS?
 

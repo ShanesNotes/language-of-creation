@@ -12,6 +12,7 @@ sequence: 154
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.154]]
 
 How covetousness can be conquered.
 

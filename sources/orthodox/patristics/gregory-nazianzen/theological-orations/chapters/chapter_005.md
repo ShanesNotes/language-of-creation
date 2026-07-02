@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # The Fifth Theological Oration. On the Holy Spirit.
+[[GrgNa.theological-orations.5]]
 
 The Fifth Theological Oration.
 

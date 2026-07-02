@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Upon the Collections, IV.
+[[LeoG.selected-sermons.4]]
 
 Sermon IX.
 

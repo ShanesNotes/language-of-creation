@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # Homily XXX on Acts xiii. 42.
+[[JohnChr.homilies-on-acts.31]]
 
 Homily XXX.
 

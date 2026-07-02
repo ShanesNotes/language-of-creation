@@ -12,6 +12,7 @@ sequence: 68
 ---
 
 # Treatise LXXI
+[[IsaacS.mystic-treatises.68]]
 
 4S9 ON THE INFLUENCES PROCEEDING FROM GRACE
 

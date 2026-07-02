@@ -12,6 +12,7 @@ sequence: 41
 ---
 
 # How the humble and the haughty are to be admonished.
+[[GrgDial.book-of-pastoral-rule.41]]
 
 Chapter XVII.
 

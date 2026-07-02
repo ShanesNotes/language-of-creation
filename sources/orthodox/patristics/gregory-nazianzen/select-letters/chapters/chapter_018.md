@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 # Letter XLI. To the People of Cæsarea, in His Father's Name.
+[[GrgNa.select-letters.18]]
 
 Ep. XLI. To the People of Cæsarea, in His Father’s Name.
 

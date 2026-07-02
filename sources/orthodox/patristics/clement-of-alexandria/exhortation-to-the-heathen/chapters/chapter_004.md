@@ -13,6 +13,7 @@ sequence: 4
 ---
 
 # Chapter IV.—The Absurdity and Shamefulness of the Images by Which the Gods are Worshipped.
+[[ClemA.exhortation-to-the-heathen.4]]
 
 If, in addition, I take and set before you for inspection these very images, you will, as you go over them, find how truly silly is the custom in which you have been reared, of worshipping the senseless works of men’s hands.
 

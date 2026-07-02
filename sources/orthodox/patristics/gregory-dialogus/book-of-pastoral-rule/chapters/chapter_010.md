@@ -13,6 +13,7 @@ sequence: 10
 ---
 
 # Of the weight of government; and that all manner of adversity is to be despised, and prosperity feared.
+[[GrgDial.book-of-pastoral-rule.10]]
 
 Chapter III.
 

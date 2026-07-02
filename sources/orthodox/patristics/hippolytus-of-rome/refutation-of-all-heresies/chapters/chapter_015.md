@@ -13,6 +13,7 @@ sequence: 15
 ---
 
 # Docetic Notion of the Incarnation; Their Doctrines of Æons; Their Account of Creation; Their Notion of a Fiery God.
+[[Hippol.refutation-of-all-heresies.15]]
 
 Chapter II.—Docetic Notion of the Incarnation; Their Doctrines of Æons; Their Account of Creation; Their Notion of a Fiery God.
 

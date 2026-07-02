@@ -14,6 +14,7 @@ sequence: 55
 ---
 
 # Gregory again discusses the generation of the Only-Begotten, and other different modes of generation, material and immaterial, and nobly demonstrates that the Son is the brightness of the Divine glory, and not a creature.
+[[GrgNy.against-eunomius.55]]
 
 §9. Gregory again discusses the generation of the Only-Begotten, and other different modes of generation, material and immaterial, and nobly demonstrates that the Son is the brightness of the Divine glory, and not a creature.
 

@@ -12,6 +12,7 @@ sequence: 193
 ---
 
 # Jewish Chronology Continued.
+[[Hippol.refutation-of-all-heresies.193]]
 
 Chapter XXVII.—Jewish Chronology Continued.
 

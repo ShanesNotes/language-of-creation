@@ -13,6 +13,7 @@ sequence: 146
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.146]]
 
 What the elders relate to the juniors in the matter of stripping off sins.
 

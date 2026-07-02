@@ -13,6 +13,7 @@ sequence: 22
 ---
 
 # Thekla Singing Decorously a Hymn, the Rest of the Virgins Sing with Her; John the Baptist a Martyr to Chastity; The Church the Spouse of God, Pure and Virgin.
+[[Meth.banquet-of-the-ten-virgins.22]]
 
 Chapter II.—Thekla Singing Decorously a Hymn, the Rest of the Virgins Sing with Her; John the Baptist a Martyr to Chastity; The Church the Spouse of God, Pure and Virgin.
 

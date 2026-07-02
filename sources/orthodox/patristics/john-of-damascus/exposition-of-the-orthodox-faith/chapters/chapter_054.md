@@ -12,6 +12,7 @@ sequence: 54
 ---
 
 # Concerning the Trisagium (“the Thrice Holy”).
+[[JohnDm.exposition-of-the-orthodox-faith.54]]
 
 Chapter X.—Concerning the Trisagium (“the Thrice Holy”).
 

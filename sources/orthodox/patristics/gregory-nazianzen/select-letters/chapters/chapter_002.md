@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # To Nectarius, Bishop of Constantinople.
+[[GrgNa.select-letters.2]]
 
 To Nectarius, Bishop of Constantinople. (Ep. CCII.)
 

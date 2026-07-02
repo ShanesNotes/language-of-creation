@@ -12,6 +12,7 @@ sequence: 51
 ---
 
 # Homily L on Acts xxiii. 31-33.
+[[JohnChr.homilies-on-acts.51]]
 
 Homily L.
 

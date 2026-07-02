@@ -12,6 +12,7 @@ sequence: 68
 ---
 
 # Without inscription, on behalf of Elpidius.
+[[BasilG.letters-supplement.68]]
 
 Letter LXXVIII.
 

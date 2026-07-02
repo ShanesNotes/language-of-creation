@@ -12,6 +12,7 @@ sequence: 608
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.608]]
 
 Discourse of the same elder on the untrustworthy sort of friendship.
 

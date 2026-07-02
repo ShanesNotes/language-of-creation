@@ -12,6 +12,7 @@ sequence: 36
 ---
 
 # Excursus C. Introductory to the Fourth Discourse against the Arians.
+[[AthanG.discourses-against-the-arians.36]]
 
 Excursus C.
 

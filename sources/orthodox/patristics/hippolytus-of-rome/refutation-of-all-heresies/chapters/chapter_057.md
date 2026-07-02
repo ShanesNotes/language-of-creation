@@ -14,6 +14,7 @@ sequence: 57
 ---
 
 # The Peratæ Derive Their System from the Astrologers; This Proved by a Statement of the Astrological Theories of the Zodiac; Hence the Terminology of the Peratic Heretics.
+[[Hippol.refutation-of-all-heresies.57]]
 
 Chapter VIII.—The Peratæ Derive Their System from the Astrologers; This Proved by a Statement of the Astrological Theories of the Zodiac; Hence the Terminology of the Peratic Heretics.
 

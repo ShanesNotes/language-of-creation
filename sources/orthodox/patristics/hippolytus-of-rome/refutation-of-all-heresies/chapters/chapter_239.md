@@ -12,6 +12,7 @@ sequence: 239
 ---
 
 # Folly of Astrology.
+[[Hippol.refutation-of-all-heresies.239]]
 
 Chapter L.—Folly of Astrology.
 

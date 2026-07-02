@@ -12,6 +12,7 @@ sequence: 72
 ---
 
 # John 13.20
+[[JohnChr.homilies-on-john.72]]
 
 Homily LXXII.
 

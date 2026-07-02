@@ -12,6 +12,7 @@ sequence: 140
 ---
 
 # Without address. In the case of a trainer.
+[[BasilG.letters-supplement.140]]
 
 Letter CLV.
 

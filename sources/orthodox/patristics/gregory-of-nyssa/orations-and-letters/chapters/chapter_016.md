@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # To the Church at Nicomedia.
+[[GrgNy.orations-and-letters.16]]
 
 Letter XIII.—To the Church at Nicomedia.
 

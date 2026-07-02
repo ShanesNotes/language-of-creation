@@ -12,6 +12,7 @@ sequence: 45
 ---
 
 # Homily XLIV on Acts xx. 17-21.
+[[JohnChr.homilies-on-acts.45]]
 
 Homily XLIV.
 

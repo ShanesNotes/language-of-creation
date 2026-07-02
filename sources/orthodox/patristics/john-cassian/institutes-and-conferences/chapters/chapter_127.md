@@ -13,6 +13,7 @@ sequence: 127
 ---
 
 #### Chapter XXXVII.
+[[JohnCas.institutes-and-conferences.127]]
 
 Of the cells which Abbot Archebius gave up to us with their furniture.
 

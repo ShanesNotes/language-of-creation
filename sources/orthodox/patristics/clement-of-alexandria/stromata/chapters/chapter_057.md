@@ -12,6 +12,7 @@ sequence: 57
 ---
 
 # Chapter VIII.—The Gnostic So Addicted to Truth as Not to Need to Use an Oath.
+[[ClemA.stromata.57]]
 
 The man of proved character in such piety is far from being apt to lie and to swear. For an oath is a decisive affirmation, with the taking of the divine name. For how can he, that is once faithful, show himself unfaithful, so as to require an oath; and so that his life may not be a sure and decisive oath? He lives, and walks, and shows the trustworthiness of his affirmation in an unwavering and sure life and speech. And if the wrong lies in the judgment of one who does and says [something], and not in the suffering of one who has been wronged, he will neither lie nor commit perjury so as to wrong the Deity, knowing that it by nature is incapable of being harmed. Nor yet will he lie or commit any transgression, for the sake of the neighbour whom he has learned to love, though he be not on terms of intimacy. Much more, consequently, will he not lie or perjure himself on his own account, since he never with his will can be found doing wrong to himself.
 

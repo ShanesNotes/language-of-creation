@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 # Concerning the devil and demons.
+[[JohnDm.exposition-of-the-orthodox-faith.18]]
 
 Chapter IV.—Concerning the devil and demons.
 

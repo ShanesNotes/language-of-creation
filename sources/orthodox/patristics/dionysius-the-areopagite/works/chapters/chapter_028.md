@@ -13,6 +13,7 @@ sequence: 28
 ---
 
 # Letter IX. To Titus, Hierarch, asking by letter what is the house of wisdom, what the bowl, and what are its meats and drinks?
+[[DionAr.works.28]]
 
 LETTER IX. To Titus, Hierarch, asking by letter what is the house of wisdom, what the bowl, and what are its meats and drinks?
 

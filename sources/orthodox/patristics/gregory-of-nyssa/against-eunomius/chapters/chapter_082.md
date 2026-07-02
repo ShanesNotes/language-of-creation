@@ -14,6 +14,7 @@ sequence: 82
 ---
 
 # He then explains the phrase of S. Peter, “Him God made Lord and Christ.” And herein he sets forth the opposing statement of Eunomius, which he made on account of such phrase against S. Basil, and his lurking revilings and insults.
+[[GrgNy.against-eunomius.82]]
 
 §2. He then explains the phrase of S. Peter, “Him God made Lord and Christ.” And herein he sets forth the opposing statement of Eunomius, which he made on account of such phrase against S. Basil, and his lurking revilings and insults.
 

@@ -13,6 +13,7 @@ sequence: 6
 ---
 
 # Galatians 5:1
+[[JohnChr.pauline-epistle-homilies.6]]
 
 Chapter V.
 

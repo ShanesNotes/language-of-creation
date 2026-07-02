@@ -45,7 +45,7 @@ among you is at an end.
 
 ### Section 2
 
-2. I am very anxious that you should know that he is great before God
+[[BasilG.letters-selected.219:1]] 2. I am very anxious that you should know that he is great before God
 who humbly submits to his neighbour and submits to charges against
 himself, without having cause for shame, even though they are not true,
 that he may bring the great blessing of peace upon God's Church.

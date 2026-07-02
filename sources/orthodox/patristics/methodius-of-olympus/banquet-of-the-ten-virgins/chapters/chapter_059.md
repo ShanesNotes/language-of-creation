@@ -13,6 +13,7 @@ sequence: 59
 ---
 
 # The Eighty Concubines, What; The Knowledge of the Incarnation Communicated to the Prophets.
+[[Meth.banquet-of-the-ten-virgins.59]]
 
 Chapter VI.—The Eighty Concubines, What; The Knowledge of the Incarnation Communicated to the Prophets.
 

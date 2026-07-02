@@ -12,6 +12,7 @@ sequence: 131
 ---
 
 # To Eusebius, bishop of Samosata.
+[[BasilG.letters-supplement.131]]
 
 Letter CXLV.
 

@@ -12,6 +12,7 @@ sequence: 105
 ---
 
 # Homily XXIV
+[[JohnChr.homilies-on-romans-and-corinthians.105]]
 
 Homily XXIV.
 

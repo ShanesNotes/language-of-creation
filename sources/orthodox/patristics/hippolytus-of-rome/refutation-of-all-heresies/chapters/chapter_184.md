@@ -12,6 +12,7 @@ sequence: 184
 ---
 
 # The Jewish Religion.
+[[Hippol.refutation-of-all-heresies.184]]
 
 Chapter XXV.—The Jewish Religion.
 

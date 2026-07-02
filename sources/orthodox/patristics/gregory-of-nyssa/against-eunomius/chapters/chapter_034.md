@@ -13,6 +13,7 @@ sequence: 34
 ---
 
 # The observations made by watching Providence are sufficient to give us the knowledge of sameness of Being.
+[[GrgNy.against-eunomius.34]]
 
 §31. The observations made by watching Providence are sufficient to give us the knowledge of sameness of Being.
 

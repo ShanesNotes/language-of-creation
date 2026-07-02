@@ -13,6 +13,7 @@ sequence: 97
 ---
 
 # 1 Timothy 5:21-23
+[[JohnChr.pauline-epistle-homilies.97]]
 
 Homily XVI.
 

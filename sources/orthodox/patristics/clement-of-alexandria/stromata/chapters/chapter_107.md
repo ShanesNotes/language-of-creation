@@ -12,6 +12,7 @@ sequence: 107
 ---
 
 # Chapter XVI.—Gnostic Exposition of the Decalogue.
+[[ClemA.stromata.107]]
 
 Let the Decalogue be set forth cursorily by us as a specimen for gnostic exposition.
 

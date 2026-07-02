@@ -13,6 +13,7 @@ sequence: 24
 ---
 
 # 24. Another.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.24]]
 
 For the grace of God our Saviour hath appeared to all men, teaching us that denying ungodliness and worldly lusts we should live soberly and uprightly and piously in this world awaiting the blessed hope and coming of the glory of the great God and our Saviour Jesus Christ. Lo our Lord Jesus Christ is most openly called God and Great: for He it is Whose coming of glory we awaiting, are diligent to live soberly and unblameably. But if He be a God-clad man, how is He also great God? or how is the hope in Him a blessed one? if so be that the Prophet Jeremiah is true in saying, Cursed the man that putteth his trust in man. For neither could his bearing God (as I said before) render him God Himself: next let them teach us what hinders that all others be gods and to be worshipped who have God in them? But blessed Paul calls Christ God and Great and that hath a blessed coming, he who is found saying of the Jews, and of Emmanuel, Whose are the fathers and the covenant and the promises and of whom as concerning the flesh, Christ Who is over all God blessed for ever. Amen.
 

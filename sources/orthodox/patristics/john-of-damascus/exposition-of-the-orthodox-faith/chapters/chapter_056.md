@@ -13,6 +13,7 @@ sequence: 56
 ---
 
 # That the holy Virgin is the Mother of God: an argument directed against the Nestorians.
+[[JohnDm.exposition-of-the-orthodox-faith.56]]
 
 Chapter XII.—That the holy Virgin is the Mother of God: an argument directed against the Nestorians.
 

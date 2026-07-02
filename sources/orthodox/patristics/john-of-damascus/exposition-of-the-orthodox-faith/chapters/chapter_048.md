@@ -12,6 +12,7 @@ sequence: 48
 ---
 
 # Concerning the manner of the Mutual Communication.
+[[JohnDm.exposition-of-the-orthodox-faith.48]]
 
 Chapter IV.—Concerning the manner of the Mutual Communication.
 

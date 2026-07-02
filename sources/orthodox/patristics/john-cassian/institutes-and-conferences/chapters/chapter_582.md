@@ -13,6 +13,7 @@ sequence: 582
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.582]]
 
 An instance of chastity which teaches us that all men should not be emulous of all things.
 

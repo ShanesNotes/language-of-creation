@@ -13,6 +13,7 @@ sequence: 30
 ---
 
 # Ephesians 6:1-3
+[[JohnChr.pauline-epistle-homilies.30]]
 
 Homily XXI.
 

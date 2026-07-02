@@ -13,6 +13,6 @@ sequence: 202
 
 # That we are to be urgent in prayers.
 
-120. That we are to be urgent in prayers.
+[[CypC.treatises.202:1]] 120. That we are to be urgent in prayers.
 
 In the Epistle of Paul to the Colossians: “Be instant in prayer, and watch therein.” Also in the first Psalm: “But in the law of the Lord is his will, and in His law will he meditate day and night.”

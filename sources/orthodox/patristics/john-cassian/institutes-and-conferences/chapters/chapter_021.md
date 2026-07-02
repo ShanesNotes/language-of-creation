@@ -12,6 +12,7 @@ sequence: 21
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.21]]
 
 Of their Method of Praying.
 

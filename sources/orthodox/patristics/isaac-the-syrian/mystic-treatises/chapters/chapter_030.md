@@ -12,6 +12,7 @@ sequence: 30
 ---
 
 # Treatise XXXI
+[[IsaacS.mystic-treatises.30]]
 
 THE STRUGGLE OR RATHER THE DANGER OF FALLING THAT EXCELLENT WORKS INCUR
 

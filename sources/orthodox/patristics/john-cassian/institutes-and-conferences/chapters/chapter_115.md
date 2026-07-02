@@ -13,6 +13,7 @@ sequence: 115
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.115]]
 
 Of the abstinence of one old man who took food six times so sparingly that he was still hungry.
 

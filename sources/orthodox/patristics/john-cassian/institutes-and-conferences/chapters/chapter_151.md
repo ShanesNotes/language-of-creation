@@ -13,6 +13,7 @@ sequence: 151
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.151]]
 
 That if we want to imitate the apostles we ought not to live according to our own prescriptions, but to follow their example.
 

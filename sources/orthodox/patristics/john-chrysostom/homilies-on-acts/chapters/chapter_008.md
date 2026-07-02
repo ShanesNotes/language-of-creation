@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # Homily VII on Acts ii. 37.
+[[JohnChr.homilies-on-acts.8]]
 
 Homily VII.
 

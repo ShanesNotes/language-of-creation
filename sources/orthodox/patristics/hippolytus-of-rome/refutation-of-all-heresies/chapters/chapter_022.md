@@ -13,6 +13,7 @@ sequence: 22
 ---
 
 # Christ Undoes the Work of the Demiurge; Docetic Account of the Baptism and Death of Jesus; Why He Lived for Thirty Years on Earth.
+[[Hippol.refutation-of-all-heresies.22]]
 
 Chapter III.—Christ Undoes the Work of the Demiurge; Docetic Account of the Baptism and Death of Jesus; Why He Lived for Thirty Years on Earth.
 

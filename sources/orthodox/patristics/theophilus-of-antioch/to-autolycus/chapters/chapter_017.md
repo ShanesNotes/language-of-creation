@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # Chapter VI.—Hesiod on the Origin of the World.
+[[TheophAnt.to-autolycus.17]]
 
 And in a certain way he indeed admits matter [as self-existent] and the creation of the world [without a creator], saying:—
 

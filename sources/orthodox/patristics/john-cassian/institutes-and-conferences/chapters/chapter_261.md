@@ -12,6 +12,7 @@ sequence: 261
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.261]]
 
 The teaching of the elders on the method of acquiring purity.
 

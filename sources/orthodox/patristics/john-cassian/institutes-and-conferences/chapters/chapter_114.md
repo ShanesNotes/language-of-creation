@@ -13,6 +13,7 @@ sequence: 114
 ---
 
 #### Chapter XXIV.
+[[JohnCas.institutes-and-conferences.114]]
 
 How in Egypt we saw that the daily fast was broken without scruple on our arrival.
 

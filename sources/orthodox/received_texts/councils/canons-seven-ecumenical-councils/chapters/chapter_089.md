@@ -12,6 +12,7 @@ sequence: 89
 ---
 
 # Canon XXVII.
+[[Received.canons-seven-ecumenical-councils.89]]
 
 Canon XXVII.
 

@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 # Chapter VI
+[[GrgNy.on-virginity.10]]
 
 Chapter VI.
 

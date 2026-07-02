@@ -12,6 +12,7 @@ sequence: 503
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.503]]
 
 How the four kinds of supplication were originated by the Lord.
 

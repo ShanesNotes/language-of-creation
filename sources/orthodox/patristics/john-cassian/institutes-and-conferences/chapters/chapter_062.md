@@ -12,6 +12,7 @@ sequence: 62
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.62]]
 
 On the rules for various rebukes.
 

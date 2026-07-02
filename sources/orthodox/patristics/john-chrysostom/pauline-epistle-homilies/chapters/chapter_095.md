@@ -13,6 +13,7 @@ sequence: 95
 ---
 
 # 1 Timothy 5.8
+[[JohnChr.pauline-epistle-homilies.95]]
 
 Homily XIV.
 

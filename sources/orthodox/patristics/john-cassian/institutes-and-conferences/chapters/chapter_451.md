@@ -13,6 +13,7 @@ sequence: 451
 ---
 
 #### Chapter XXVI.
+[[JohnCas.institutes-and-conferences.451]]
 
 Of the death of the prophet who was led astray, and of the infirmity of the Abbot Paul, with which he was visited for the sake of his cleansing.
 

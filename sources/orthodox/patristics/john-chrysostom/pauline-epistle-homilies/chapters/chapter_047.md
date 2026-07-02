@@ -13,6 +13,7 @@ sequence: 47
 ---
 
 # Philippians 3:13,14
+[[JohnChr.pauline-epistle-homilies.47]]
 
 Homily XII.
 

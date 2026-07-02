@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # To Eustathia, Ambrosia, and Basilissa.
+[[GrgNy.orations-and-letters.20]]
 
 Letter XVII.—To Eustathia, Ambrosia, and Basilissa. To the most discreet and devout Sisters, Eustathia and Ambrosia, and to the most discreet and noble Daughter, Basilissa, Gregory sends greeting in the Lord.
 

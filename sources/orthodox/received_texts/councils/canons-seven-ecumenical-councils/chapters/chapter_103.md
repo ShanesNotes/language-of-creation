@@ -12,6 +12,7 @@ sequence: 103
 ---
 
 # Canon VIII.
+[[Received.canons-seven-ecumenical-councils.103]]
 
 Canon VIII.
 

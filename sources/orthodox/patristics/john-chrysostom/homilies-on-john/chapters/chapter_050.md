@@ -12,6 +12,7 @@ sequence: 50
 ---
 
 # John 7.25–27
+[[JohnChr.homilies-on-john.50]]
 
 Homily L.
 

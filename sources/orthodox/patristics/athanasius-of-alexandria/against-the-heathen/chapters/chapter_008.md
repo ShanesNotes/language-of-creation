@@ -14,6 +14,7 @@ sequence: 8
 ---
 
 # False views of the nature of evil: viz., that evil is something in the nature of things, and has substantive existence. (a) Heathen thinkers: (evil resides in matter). Their refutation. (b) Heretical teachers: (Dualism). Refutation from Scripture.
+[[AthanG.against-the-heathen.8]]
 
 §6. False views of the nature of evil: viz., that evil is something in the nature of things, and has substantive existence. (a) Heathen thinkers: (evil resides in matter). Their refutation. (b) Heretical teachers: (Dualism). Refutation from Scripture.
 

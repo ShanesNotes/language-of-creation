@@ -13,6 +13,7 @@ sequence: 594
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.594]]
 
 How often even those who are not worthy can receive the grace of the saving word.
 

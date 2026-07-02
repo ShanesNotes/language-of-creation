@@ -12,6 +12,7 @@ sequence: 794
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.794]]
 
 How useful is relaxation on the arrival of brethren.
 

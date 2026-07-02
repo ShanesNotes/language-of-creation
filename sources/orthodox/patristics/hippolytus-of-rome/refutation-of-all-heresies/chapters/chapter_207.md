@@ -12,6 +12,7 @@ sequence: 207
 ---
 
 # The Illusion of the Sealed Letters; Object in Detailing These Juggleries.
+[[Hippol.refutation-of-all-heresies.207]]
 
 Chapter XXXIV.—The Illusion of the Sealed Letters; Object in Detailing These Juggleries.
 

@@ -12,6 +12,7 @@ sequence: 191
 ---
 
 # System of the Magicians; Incantations of Demons; Secret Magical Rites.
+[[Hippol.refutation-of-all-heresies.191]]
 
 Chapter XXVIII.—System of the Magicians; Incantations of Demons; Secret Magical Rites.
 

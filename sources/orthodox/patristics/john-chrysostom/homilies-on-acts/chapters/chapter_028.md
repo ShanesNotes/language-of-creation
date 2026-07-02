@@ -12,6 +12,7 @@ sequence: 28
 ---
 
 # Homily XXVII on Acts xii. 18, 19.
+[[JohnChr.homilies-on-acts.28]]
 
 Homily XXVII.
 

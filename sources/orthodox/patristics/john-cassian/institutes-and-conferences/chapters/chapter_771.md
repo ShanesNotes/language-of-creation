@@ -13,6 +13,7 @@ sequence: 771
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.771]]
 
 How even in the hour of prayer it is almost impossible to avoid sin.
 

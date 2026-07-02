@@ -17,6 +17,7 @@ sequence: 81
 ---
 
 # The fifth book promises to speak of the words contained in the saying of the Apostle Peter, but delays their exposition. He discourses first of the creation, to the effect that, while nothing therein is deserving of worship, yet men, led astray by their ill-informed and feeble intelligence, and marvelling at its beauty, deified the several parts of the universe. And herein he excellently expounds the passage of Isaiah, “I am God, the first.”
+[[GrgNy.against-eunomius.81]]
 
 Book V.
 

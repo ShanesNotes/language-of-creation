@@ -12,6 +12,7 @@ sequence: 95
 ---
 
 # Concerning the law of God and the law of sin.
+[[JohnDm.exposition-of-the-orthodox-faith.95]]
 
 Chapter XXII.—Concerning the law of God and the law of sin.
 

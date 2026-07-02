@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # On the Feast of the Nativity, VII.
+[[LeoG.selected-sermons.15]]
 
 Sermon XXVII.
 

@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # Chapter II
+[[GrgNy.on-virginity.6]]
 
 Chapter II.
 

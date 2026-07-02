@@ -13,6 +13,7 @@ sequence: 210
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.210]]
 
 That he is sure to be restless who will not be content with the work of his own hands.
 

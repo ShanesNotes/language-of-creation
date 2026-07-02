@@ -12,6 +12,7 @@ sequence: 23
 ---
 
 # Homily XX on Rom. xii. 1.
+[[JohnChr.homilies-on-romans-and-corinthians.23]]
 
 Homily XX.
 

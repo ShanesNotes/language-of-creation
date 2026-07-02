@@ -12,6 +12,7 @@ sequence: 79
 ---
 
 # Canon XVII.
+[[Received.canons-seven-ecumenical-councils.79]]
 
 Canon XVII.
 

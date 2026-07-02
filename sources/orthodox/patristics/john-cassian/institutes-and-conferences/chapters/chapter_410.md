@@ -13,6 +13,7 @@ sequence: 410
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.410]]
 
 Of the three kinds of things there are in the world; viz., good, bad, and indifferent.
 

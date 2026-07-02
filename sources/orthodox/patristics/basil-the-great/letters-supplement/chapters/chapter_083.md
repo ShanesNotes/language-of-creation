@@ -12,6 +12,7 @@ sequence: 83
 ---
 
 # To Elias, Governor of the Province.
+[[BasilG.letters-supplement.83]]
 
 Letter XCIV.
 

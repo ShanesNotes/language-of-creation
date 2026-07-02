@@ -13,6 +13,7 @@ sequence: 16
 ---
 
 # The Protection of Chastity and Virginity Divinely Given to Men, that They May Emerge from the Mire of Vices.
+[[Meth.banquet-of-the-ten-virgins.16]]
 
 Chapter II.—The Protection of Chastity and Virginity Divinely Given to Men, that They May Emerge from the Mire of Vices.
 

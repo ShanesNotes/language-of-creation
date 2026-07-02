@@ -15,6 +15,7 @@ sequence: 29
 ---
 
 # The refutation of popular Paganism being taken as conclusive, we come to the higher form of nature-worship. How Nature witnesses to God by the mutual dependence of all her parts, which forbid us to think of any one of them as the supreme God. This shewn at length.
+[[AthanG.against-the-heathen.29]]
 
 §27. The refutation of popular Paganism being taken as conclusive, we come to the higher form of nature-worship. How Nature witnesses to God by the mutual dependence of all her parts, which forbid us to think of any one of them as the supreme God. This shewn at length.
 

@@ -12,6 +12,7 @@ sequence: 68
 ---
 
 # Matthew XXII. 34-36.
+[[JohnChr.homilies-on-matthew.68]]
 
 Homily LXXI.
 

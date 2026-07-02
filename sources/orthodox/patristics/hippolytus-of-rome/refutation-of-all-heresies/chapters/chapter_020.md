@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # Story of Apsethus the Libyan.
+[[Hippol.refutation-of-all-heresies.20]]
 
 Chapter III.—Story of Apsethus the Libyan.
 

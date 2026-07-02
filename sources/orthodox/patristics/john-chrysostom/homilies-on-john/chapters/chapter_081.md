@@ -12,6 +12,7 @@ sequence: 81
 ---
 
 # John 17.6
+[[JohnChr.homilies-on-john.81]]
 
 Homily LXXXI.
 

@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # The Addition in the Codex, with a Various Reading.
+[[AlexAlx.epistles-on-the-arian-heresy.6]]
 
 VI.—The Addition in the Codex, with a Various Reading.
 

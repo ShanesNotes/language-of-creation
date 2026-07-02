@@ -13,6 +13,7 @@ sequence: 236
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.236]]
 
 How vainglory is not allayed either in the desert or through advancing years.
 

@@ -12,6 +12,7 @@ sequence: 461
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.461]]
 
 Of the hospitality of Abbot Serenus.
 

@@ -13,6 +13,7 @@ sequence: 5
 ---
 
 # We have been justly provoked to make this Answer, being stung by Eunomius' accusations of our brother.
+[[GrgNy.against-eunomius.5]]
 
 §2. We have been justly provoked to make this Answer, being stung by Eunomius’ accusations of our brother.
 

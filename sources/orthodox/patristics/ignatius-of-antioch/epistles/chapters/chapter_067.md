@@ -12,6 +12,7 @@ sequence: 67
 ---
 
 ### Chapter II.—Maintain union with the bishop.
+[[IgnAnt.epistles.67]]
 
 Wherefore, as children of light and truth, flee from division and wicked doctrines; but where the shepherd is, there do ye as sheep follow. For there are many wolves that appear worthy of credit, who, by means of a pernicious pleasure, carry captive those that are running towards God; but in your unity they shall have no place.
 

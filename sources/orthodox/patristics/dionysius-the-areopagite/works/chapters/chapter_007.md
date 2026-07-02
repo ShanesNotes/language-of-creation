@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 ### CAPUT VII.
+[[DionAr.works.7]]
 
 Concerning Wisdom, Mind, Reason, Truth, faith.
 

@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # On his work against Eunomius.
+[[GrgNy.orations-and-letters.15]]
 
 Letter XII.—On his work against Eunomius.
 

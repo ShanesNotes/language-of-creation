@@ -12,6 +12,7 @@ sequence: 302
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.302]]
 
 Of the three origins of our thoughts.
 

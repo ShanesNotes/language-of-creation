@@ -12,6 +12,7 @@ sequence: 731
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.731]]
 
 Of the reason for fasting and its value.
 

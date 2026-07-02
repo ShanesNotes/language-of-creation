@@ -12,6 +12,7 @@ sequence: 66
 ---
 
 # System of the Peratæ Explained Out of One of Their Own Books.
+[[Hippol.refutation-of-all-heresies.66]]
 
 Chapter IX.—System of the Peratæ Explained Out of One of Their Own Books.
 

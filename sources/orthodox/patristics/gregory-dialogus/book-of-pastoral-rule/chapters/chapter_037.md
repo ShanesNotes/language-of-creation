@@ -12,6 +12,7 @@ sequence: 37
 ---
 
 # How those who fear scourges and those who contemn them are to be admonished.
+[[GrgDial.book-of-pastoral-rule.37]]
 
 Chapter XIII.
 

@@ -12,6 +12,7 @@ sequence: 141
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.141]]
 
 How covetousness is a hindrance to all virtues.
 

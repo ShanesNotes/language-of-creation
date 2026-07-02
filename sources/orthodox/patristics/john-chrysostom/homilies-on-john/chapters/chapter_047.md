@@ -12,6 +12,7 @@ sequence: 47
 ---
 
 # John 6.53,54
+[[JohnChr.homilies-on-john.47]]
 
 Homily XLVII.
 

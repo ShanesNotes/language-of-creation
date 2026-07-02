@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 54
 
-54. [1179] Now of the rest of the Powers each is believed to be in a
+[[BasilG.de-spiritu-sancto.23:1]] 54. [1179] Now of the rest of the Powers each is believed to be in a
 circumscribed place. The angel who stood by Cornelius [1180] was not
 at one and the same moment with Philip; [1181] nor yet did the angel
 who spoke with Zacharias from the altar at the same time occupy his own

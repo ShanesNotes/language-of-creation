@@ -12,6 +12,7 @@ sequence: 36
 ---
 
 # How the whole and the sick are to be admonished.
+[[GrgDial.book-of-pastoral-rule.36]]
 
 Chapter XII.
 

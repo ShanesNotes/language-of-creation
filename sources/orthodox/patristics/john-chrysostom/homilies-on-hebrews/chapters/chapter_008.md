@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # Hebrews 4.11–13
+[[JohnChr.homilies-on-hebrews.8]]
 
 Homily VII.
 

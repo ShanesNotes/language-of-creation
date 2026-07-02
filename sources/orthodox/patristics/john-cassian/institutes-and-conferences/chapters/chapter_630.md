@@ -12,6 +12,7 @@ sequence: 630
 ---
 
 #### Chapter XXIV.
+[[JohnCas.institutes-and-conferences.630]]
 
 How the weak are harmful and cannot bear wrongs.
 

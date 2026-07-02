@@ -12,6 +12,7 @@ sequence: 22
 ---
 
 # Homily XIX on Rom. xi. 7.
+[[JohnChr.homilies-on-romans-and-corinthians.22]]
 
 Homily XIX.
 

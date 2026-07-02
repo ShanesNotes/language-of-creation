@@ -12,6 +12,7 @@ sequence: 112
 ---
 
 # Hippo; His Duality of Principles; His Psychology.
+[[Hippol.refutation-of-all-heresies.112]]
 
 Chapter XIV.—Hippo; His Duality of Principles; His Psychology.
 

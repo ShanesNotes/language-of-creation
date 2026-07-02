@@ -12,6 +12,7 @@ sequence: 33
 ---
 
 # Treatise XXXIV
+[[IsaacS.mystic-treatises.33]]
 
 ON THE NATURAL CHILDREN OF VIRTUES AND
 

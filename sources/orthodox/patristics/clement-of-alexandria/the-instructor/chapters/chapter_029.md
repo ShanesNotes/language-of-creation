@@ -13,6 +13,7 @@ sequence: 29
 ---
 
 # Chapter X.—That the Same God, by the Same Word, Restrains from Sin by Threatening, and Saves Humanity by Exhorting.
+[[ClemA.the-instructor.29]]
 
 If, then, we have shown that the plan of dealing stringently with humanity is good and salutary, and necessarily adopted by the Word, and conducive to repentance and the prevention of sins; we shall have now to look in order at the mildness of the Word. For He has been demonstrated to be just. He sets before us His own inclinations which invite to salvation; by which, in accordance with the Father’s will, He wishes to make known to us the good and the useful. Consider these. The good (τὸ καλόν) belongs to the panegyrical form of speech, the useful to the persuasive. For the hortatory and the dehortatory are a form of the persuasive, and the laudatory and inculpatory of the panegyrical.
 

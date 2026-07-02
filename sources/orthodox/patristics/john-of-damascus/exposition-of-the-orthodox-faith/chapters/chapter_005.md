@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # Proof that God is one and not many.
+[[JohnDm.exposition-of-the-orthodox-faith.5]]
 
 Chapter V.—Proof that God is one and not many.
 

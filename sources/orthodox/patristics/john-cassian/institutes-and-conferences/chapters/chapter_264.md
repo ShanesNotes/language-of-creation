@@ -13,6 +13,7 @@ sequence: 264
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.264]]
 
 That we cannot even make the effort to obtain perfection without the mercy and inspiration of God.
 

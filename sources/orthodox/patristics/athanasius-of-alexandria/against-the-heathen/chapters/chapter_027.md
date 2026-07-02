@@ -12,6 +12,7 @@ sequence: 27
 ---
 
 # Human sacrifice. Its absurdity. Its prevalence. Its calamitous results.
+[[AthanG.against-the-heathen.27]]
 
 §25. Human sacrifice. Its absurdity. Its prevalence. Its calamitous results.
 

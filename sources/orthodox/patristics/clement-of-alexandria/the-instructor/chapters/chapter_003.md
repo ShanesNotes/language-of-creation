@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Chapter I.—On the True Beauty.
+[[ClemA.the-instructor.3]]
 
 It is then, as appears, the greatest of all lessons to know one’s self. For if one knows himself, he will know God; and knowing God, he will be made like God, not by wearing gold or long robes, but by well-doing, and by requiring as few things as possible.
 

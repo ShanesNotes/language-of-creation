@@ -12,6 +12,7 @@ sequence: 142
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.142]]
 
 How a monk who has money cannot stay in the monastery.
 

@@ -12,6 +12,7 @@ sequence: 45
 ---
 
 # Concerning the Divine Œconomy and God's care over us, and concerning our salvation.
+[[JohnDm.exposition-of-the-orthodox-faith.45]]
 
 Book III.
 

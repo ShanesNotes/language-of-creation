@@ -12,6 +12,7 @@ sequence: 44
 ---
 
 # John 6.26,27
+[[JohnChr.homilies-on-john.44]]
 
 Homily XLIV.
 

@@ -12,6 +12,7 @@ sequence: 37
 ---
 
 ### CAPUT VII.
+[[DionAr.works.37]]
 
 Concerning the Seraphim and Cherubim and Thrones, and concerning their first Hierarchy.
 

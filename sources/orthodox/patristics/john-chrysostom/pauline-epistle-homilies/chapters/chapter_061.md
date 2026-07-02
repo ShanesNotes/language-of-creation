@@ -13,6 +13,7 @@ sequence: 61
 ---
 
 # Colossians 3:18-25
+[[JohnChr.pauline-epistle-homilies.61]]
 
 Homily X.
 

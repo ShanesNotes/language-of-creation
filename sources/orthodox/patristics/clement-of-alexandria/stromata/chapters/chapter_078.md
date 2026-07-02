@@ -13,6 +13,7 @@ sequence: 78
 ---
 
 # Chapter XI.—The Mystical Meanings in the Proportions of Numbers, Geometrical Ratios, and Music.
+[[ClemA.stromata.78]]
 
 As then in astronomy we have Abraham as an instance, so also in arithmetic we have the same Abraham. “For, hearing that Lot was taken captive, and having numbered his own servants, born in his house, 318 (τιὴ),” he defeats a very great number of the enemy.
 

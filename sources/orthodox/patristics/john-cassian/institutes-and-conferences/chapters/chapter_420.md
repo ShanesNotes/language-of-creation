@@ -13,6 +13,7 @@ sequence: 420
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.420]]
 
 A question whether the mind can constantly continue in one and the same condition.
 

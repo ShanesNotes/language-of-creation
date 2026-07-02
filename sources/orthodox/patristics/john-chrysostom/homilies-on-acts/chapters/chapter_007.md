@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 # Homily VI on Acts ii. 22.
+[[JohnChr.homilies-on-acts.7]]
 
 Homily VI.
 

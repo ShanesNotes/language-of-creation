@@ -12,6 +12,7 @@ sequence: 43
 ---
 
 # Homily XLII on Acts xix. 21, 23.
+[[JohnChr.homilies-on-acts.43]]
 
 Homily XLII.
 

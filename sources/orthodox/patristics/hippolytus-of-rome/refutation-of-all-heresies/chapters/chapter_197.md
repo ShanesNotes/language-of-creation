@@ -12,6 +12,7 @@ sequence: 197
 ---
 
 # Self-Slaughter of Sheep.
+[[Hippol.refutation-of-all-heresies.197]]
 
 Chapter XXX.—Self-Slaughter of Sheep.
 

@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # The Definition of Faith of the Council of Chalcedon
+[[Received.ecumenical-creeds-and-definitions.3]]
 
 The Definition of Faith of the Council of Chalcedon.
 

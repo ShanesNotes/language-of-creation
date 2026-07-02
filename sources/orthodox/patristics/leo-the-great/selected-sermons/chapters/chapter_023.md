@@ -12,6 +12,7 @@ sequence: 23
 ---
 
 # On Lent, IV.
+[[LeoG.selected-sermons.23]]
 
 Sermon XLII.
 

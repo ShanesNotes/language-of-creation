@@ -12,6 +12,7 @@ sequence: 43
 ---
 
 # Treatise XLV
+[[IsaacS.mystic-treatises.43]]
 
 PROFITABLE ADVICK
 

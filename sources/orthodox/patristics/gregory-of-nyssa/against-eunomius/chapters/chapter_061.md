@@ -15,6 +15,7 @@ sequence: 61
 ---
 
 # Lastly he displays at length the folly of Eunomius, who at times speaks of the Holy Spirit as created, and as the fairest work of the Son, and at other times confesses, by the operations attributed to Him, that He is God, and thus ends the book.
+[[GrgNy.against-eunomius.61]]
 
 §15. Lastly he displays at length the folly of Eunomius, who at times speaks of the Holy Spirit as created, and as the fairest work of the Son, and at other times confesses, by the operations attributed to Him, that He is God, and thus ends the book.
 

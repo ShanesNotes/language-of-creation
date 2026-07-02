@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # Treatise XVIII
+[[IsaacS.mystic-treatises.17]]
 
 \\ n lm, , ' HAVE HEARU FROM 0L1J MEN worn* ? v ° F HOLY 1>EOPLE ' THK 'R ''«>l'S m4, m, W0NDKRFUL "KHAVIOUR. MAY GOD I kb.Sb.RVE US HV THEIR PRAVKRS AMEN
 

@@ -12,6 +12,7 @@ sequence: 51
 ---
 
 # Necessity of a return to the Word if our corrupt nature is to be restored.
+[[AthanG.against-the-heathen.51]]
 
 §47. Necessity of a return to the Word if our corrupt nature is to be restored.
 

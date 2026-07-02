@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # Homily XI on Acts iv. 23.
+[[JohnChr.homilies-on-acts.12]]
 
 Homily XI.
 

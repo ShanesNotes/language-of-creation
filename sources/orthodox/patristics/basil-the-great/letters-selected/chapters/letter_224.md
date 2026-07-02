@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. I have received your reverence's letter and I am delighted at the
+[[BasilG.letters-selected.224:1]] 1. I have received your reverence's letter and I am delighted at the
 title which you have felicitously applied to the writing which they
 have composed in calling it "a writing of divorcement." [2904] What
 defence the writers will be able to make before the tribunal of Christ,
@@ -49,7 +49,7 @@ against me by persons of influence.
 
 ### Section 2
 
-2. Now as to the point that the writings going the round as mine are
+[[BasilG.letters-selected.224:2]] 2. Now as to the point that the writings going the round as mine are
 not mine at all, the angry feeling felt against me so confuses their
 reason that they cannot see what is profitable. Nevertheless, if the
 question were put to them by yourselves, I do think that they would not
@@ -86,7 +86,7 @@ of the kind.
 
 ### Section 3
 
-3. If any one enquires what my opinion is, he will learn it from the
+[[BasilG.letters-selected.224:3]] 3. If any one enquires what my opinion is, he will learn it from the
 actual little document, to which is appended their own autograph
 signature. This they wish to destroy, and they are anxious to conceal
 their own change of position in slandering me. For they do not like to

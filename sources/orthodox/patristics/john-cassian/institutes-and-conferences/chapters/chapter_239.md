@@ -13,6 +13,7 @@ sequence: 239
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.239]]
 
 The instance of King Uzziah who was overcome by the taint of the same malady.
 

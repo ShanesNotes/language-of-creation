@@ -13,6 +13,7 @@ sequence: 50
 ---
 
 # Chapter VII.—What Sort of Prayer the Gnostic Employs, and How It is Heard by God.
+[[ClemA.stromata.50]]
 
 Now we are commanded to reverence and to honour the same one, being persuaded that He is Word, Saviour, and Leader, and by Him, the Father, not on special days, as some others, but doing this continually in our whole life, and in every way. Certainly the elect race justified by the precept says, “Seven times a day have I praised Thee.” Whence not in a specified place, or selected temple, or at certain festivals and on appointed days, but during his whole life, the Gnostic in every place, even if he be alone by himself, and wherever he has any of those who have exercised the like faith, honours God, that is, acknowledges his gratitude for the knowledge of the way to live.
 

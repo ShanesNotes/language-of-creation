@@ -12,6 +12,7 @@ sequence: 54
 ---
 
 # Homily XVIII
+[[JohnChr.homilies-on-romans-and-corinthians.54]]
 
 Homily XVIII.
 

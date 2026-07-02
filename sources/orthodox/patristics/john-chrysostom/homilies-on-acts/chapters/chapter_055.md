@@ -12,6 +12,7 @@ sequence: 55
 ---
 
 # Homily LIV on Acts xxviii. 1.
+[[JohnChr.homilies-on-acts.55]]
 
 Homily LIV.
 

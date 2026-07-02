@@ -13,6 +13,7 @@ sequence: 791
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.791]]
 
 How the weaker part of the soul is the first to yield to the devil’s temptations.
 

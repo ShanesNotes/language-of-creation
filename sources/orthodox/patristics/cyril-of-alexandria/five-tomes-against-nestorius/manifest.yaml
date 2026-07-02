@@ -98,19 +98,19 @@ raw_files:
   role: raw_page_set_manifest
 cleaned_files:
 - path: chapters/chapter_001.md
-  sha256: c41f4936103b57895d6acf5a5a74fbf427b9c24d45cecc30736f019485b721a5
+  sha256: b6bf9f02d0eda480364e13f8a772230de50b6459874bae06e536eb9790efc6f4
   role: patristic_body
 - path: chapters/chapter_002.md
-  sha256: 538a3c722293fe2b1c0eb80fbc61215b05122636d683ecba347789997fcfbf80
+  sha256: 89d2abc03febe19bf0136c4d5f13acc7591476e396c1fad8813298f527baa253
   role: patristic_body
 - path: chapters/chapter_003.md
-  sha256: cc1abc18a62ceff416678408967b2d3b6a841318a3464020d54d7d05c68a2a8c
+  sha256: 630a5ab7a99b9fe2f5e3b846fddacbd221515a2188e05bf040e5ef072cbf82e9
   role: patristic_body
 - path: chapters/chapter_004.md
-  sha256: 1df4d879460bef3b8459cc446740307aa2060c3e9b1da1286b557986a9d0d581
+  sha256: f61bcf61df3075cbc7f3083f7e388319af7486a701fc349c97430238a472a173
   role: patristic_body
 - path: chapters/chapter_005.md
-  sha256: ce9a4c87444e97d200f608012c7ab51da51fae0465b356b48d9dd31cec515e11
+  sha256: 40e136e8d463ef5ffe39d42da01b5d79f190ececd6d2f07af9b903eb06b6611c
   role: patristic_body
 - path: notes.md
   sha256: 9b7a61b2e7e4e2313a521695fca107fb9ef34d7e8a9d3bb10f3565eb4588f836
@@ -125,6 +125,7 @@ cleanup_operations:
 - page_markers_removed
 - markdown_normalized
 - manifest_added
+- citation_anchors_added
 notes_policy: Pusey introduction, editorial synopses, and source footnotes/marginalia separated from the
   patristic body
 notes_extracted: true

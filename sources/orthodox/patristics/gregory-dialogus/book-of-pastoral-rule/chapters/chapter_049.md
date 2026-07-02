@@ -13,6 +13,7 @@ sequence: 49
 ---
 
 # How those are to be admonished who decline the office of preaching out of too great humility, and those who seize on it with precipitate haste.
+[[GrgDial.book-of-pastoral-rule.49]]
 
 Chapter XXV.
 

@@ -13,6 +13,7 @@ sequence: 438
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.438]]
 
 How spirit cannot be penetrated by spirit, and how God alone is incorporeal.
 

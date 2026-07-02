@@ -12,6 +12,7 @@ sequence: 45
 ---
 
 # Treatise XLVII
+[[IsaacS.mystic-treatises.45]]
 
 ON THE ANGELIC EMOTIONS STIRRING IN US BY
 

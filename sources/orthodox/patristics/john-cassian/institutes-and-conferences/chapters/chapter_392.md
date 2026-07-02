@@ -12,6 +12,7 @@ sequence: 392
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.392]]
 
 Of the different ways in which all these faults assault us.
 

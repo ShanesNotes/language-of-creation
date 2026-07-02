@@ -12,6 +12,7 @@ sequence: 113
 ---
 
 # Type of Those Born Under Taurus.
+[[Hippol.refutation-of-all-heresies.113]]
 
 Chapter XVI.—Type of Those Born Under Taurus.
 

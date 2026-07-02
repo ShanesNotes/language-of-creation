@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # The blasphemy of these heretics is worse than the Jewish unbelief.
+[[GrgNy.against-eunomius.24]]
 
 §21. The blasphemy of these heretics is worse than the Jewish unbelief.
 

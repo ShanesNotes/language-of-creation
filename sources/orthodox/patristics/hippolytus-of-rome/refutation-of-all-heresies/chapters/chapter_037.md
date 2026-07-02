@@ -14,6 +14,7 @@ sequence: 37
 ---
 
 # Heraclitus' Estimate of Hesiod; Paradoxes of Heraclitus; His Eschatology; The Heresy of Noetus of Heraclitean Origin; Noetus' View of the Birth and Passion of Our Lord.
+[[Hippol.refutation-of-all-heresies.37]]
 
 Chapter V.—Heraclitus’ Estimate of Hesiod; Paradoxes of Heraclitus; His Eschatology; The Heresy of Noetus of Heraclitean Origin; Noetus’ View of the Birth and Passion of Our Lord.
 

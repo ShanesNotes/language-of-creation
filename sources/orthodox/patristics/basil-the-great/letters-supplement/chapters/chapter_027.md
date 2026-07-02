@@ -12,6 +12,7 @@ sequence: 27
 ---
 
 # To Eusebius, bishop of Samosata.
+[[BasilG.letters-supplement.27]]
 
 Letter XXXI.
 

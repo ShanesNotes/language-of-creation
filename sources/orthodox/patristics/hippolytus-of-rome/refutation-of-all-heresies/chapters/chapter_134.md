@@ -12,6 +12,7 @@ sequence: 134
 ---
 
 # Type of Those Born Under Leo.
+[[Hippol.refutation-of-all-heresies.134]]
 
 Chapter XIX.—Type of Those Born Under Leo.
 

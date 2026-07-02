@@ -11,6 +11,8 @@ no_ingestion_performed: true
 sequence: 4
 ---
 
+[[GrgThau.acknowledged-writings.4]]
+
 The Oration and Panegyric Addressed to Origen.
 
 Argument I-For Eight Years Gregory Has Given Up the Practice of Oratory, Being Busied with the Study Chiefly of Roman Law and the Latin Language.

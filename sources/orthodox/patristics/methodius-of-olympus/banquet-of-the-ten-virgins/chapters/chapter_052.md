@@ -12,6 +12,7 @@ sequence: 52
 ---
 
 # The Mystery of the Tabernacles.
+[[Meth.banquet-of-the-ten-virgins.52]]
 
 Chapter V.—The Mystery of the Tabernacles.
 

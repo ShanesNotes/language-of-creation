@@ -13,6 +13,7 @@ sequence: 649
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.649]]
 
 The discourse of the Elder showing how the plan of action may be changed without fault provided that one keeps to the carrying out of a good intention.
 

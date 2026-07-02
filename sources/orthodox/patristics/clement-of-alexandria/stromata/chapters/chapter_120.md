@@ -12,6 +12,7 @@ sequence: 120
 ---
 
 # Chapter XIX.—The True Gnostic is an Imitator of God, Especially in Beneficence.
+[[ClemA.stromata.120]]
 
 He is the Gnostic, who is after the image and likeness of God, who imitates God as far as possible, deficient in none of the things which contribute to the likeness as far as compatible, practising self-restraint and endurance, living righteously, reigning over the passions, bestowing of what he has as far as possible, and doing good both by word and deed. “He is the greatest,” it is said, “in the kingdom who shall do and teach;” imitating God in conferring like benefits. For God’s gifts are for the common good. “Whoever shall attempt to do aught with presumption, provokes God,” it is said. For haughtiness is a vice of the soul, of which, as of other sins, He commands us to repent; by adjusting our lives from their state of derangement to the change for the better in these three things—mouth, heart, hands. These are signs—the hands of action, the heart of volition, the mouth of speech. Beautifully, therefore, has this oracle been spoken with respect to penitents: “Thou hast chosen God this day to be thy God; and God hath chosen thee this day to be His people.” For him who hastes to serve the self-existent One, being a suppliant, God adopts to Himself; and though he be only one in number, he is honoured equally with the people. For being a part of the people, he becomes complementary of it, being restored from what he was; and the whole is named from a part.
 

@@ -15,6 +15,7 @@ sequence: 84
 ---
 
 # He shows the falsehood of Eunomius' calumnious charge that the great Basil had said that “man was emptied to become man,” and demonstrates that the “emptying” of the Only-begotten took place with a view to the restoration to life of the Man Who had suffered.
+[[GrgNy.against-eunomius.84]]
 
 §4. He shows the falsehood of Eunomius’ calumnious charge that the great Basil had said that “man was emptied to become man,” and demonstrates that the “emptying” of the Only-begotten took place with a view to the restoration to life of the Man Who had suffered.
 

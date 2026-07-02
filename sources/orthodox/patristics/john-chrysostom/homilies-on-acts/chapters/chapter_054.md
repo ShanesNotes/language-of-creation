@@ -12,6 +12,7 @@ sequence: 54
 ---
 
 # Homily LIII on Acts xxvi. 30-32.
+[[JohnChr.homilies-on-acts.54]]
 
 Homily LIII.
 

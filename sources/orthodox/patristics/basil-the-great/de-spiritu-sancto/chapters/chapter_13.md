@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 29
 
-29. It is, however, objected that other beings which are enumerated
+[[BasilG.de-spiritu-sancto.13:1]] 29. It is, however, objected that other beings which are enumerated
 with the Father and the Son are certainly not always glorified together
 with them. The apostle, for instance, in his charge to Timothy,
 associates the angels with them in the words, "I charge thee before God
@@ -58,7 +58,7 @@ the angels, preparing good proofs for himself at the great tribunal.
 
 ### Section 30
 
-30. And not only Paul, but generally all those to whom is committed
+[[BasilG.de-spiritu-sancto.13:2]] 30. And not only Paul, but generally all those to whom is committed
 any ministry of the word, never cease from testifying, but call heaven
 and earth to witness on the ground that now every deed that is done is
 done within them, and that in the examination of all the actions of

@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. Now is the time to quote the words of the prophet and to say, "Oh
+[[BasilG.letters-selected.46:1]] 1. Now is the time to quote the words of the prophet and to say, "Oh
 that my head were waters, and mine eyes a fountain of tears, that I
 might weep day and night for the slain of the daughter of my people."
 their misfortune, robbed of all sense of feeling by the fatal blow, I
@@ -56,7 +56,7 @@ seeing such an outrage wreaked on the marriage chamber of the Lord?
 
 ### Section 2
 
-2. You have flung away the yoke of that divine union; you have fled
+[[BasilG.letters-selected.46:2]] 2. You have flung away the yoke of that divine union; you have fled
 from the undefiled chamber of the true King; you have shamefully fallen
 into this disgraceful and impious corruption; and now that you cannot
 avoid this painful charge, and have no means or device to conceal your
@@ -102,7 +102,7 @@ the appetite; one day you will find it more bitter than gall.
 
 ### Section 3
 
-3. Who would not grieve over such things and say, "How is the faithful
+[[BasilG.letters-selected.46:3]] 3. Who would not grieve over such things and say, "How is the faithful
 city become an harlot?" [2122] How would not the Lord Himself say to
 some of those who are now walking in the spirit of Jeremiah, "Hast thou
 seen what the virgin of Israel has done to me?" [2123] I betrothed
@@ -154,7 +154,7 @@ from whom she will get no good.
 
 ### Section 4
 
-4. It were better for him that a mill-stone had been hanged about his
+[[BasilG.letters-selected.46:4]] 4. It were better for him that a mill-stone had been hanged about his
 neck, and that he had been cast into the sea, than that he should have
 offended the virgin of the Lord. [2137] What slave ever reached such
 a pitch of mad audacity as to fling himself upon his master's bed?
@@ -182,7 +182,7 @@ whom they come. [2142]
 
 ### Section 5
 
-5. In such a state of things as this, "Shall they fall and not arise?
+[[BasilG.letters-selected.46:5]] 5. In such a state of things as this, "Shall they fall and not arise?
 Shall he turn away and not return?" [2143] Why did the virgin turn
 shamefully away, though she had heard Christ her bridegroom saying
 through the mouth of Jeremiah, "And I said, after she had done all
@@ -231,7 +231,7 @@ forth from the chastisement of pain.
 
 ### Section 6
 
-6. We can escape now. While we can, let us lift ourselves from the
+[[BasilG.letters-selected.46:6]] 6. We can escape now. While we can, let us lift ourselves from the
 fall: let us never despair of ourselves, if only we depart from evil.
 Jesus Christ came into the world to save sinners. "O come, let us
 worship and fall down; let us weep before Him." [2149] The Word Who

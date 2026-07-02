@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.6]]
 
 Of the Tunics of the Egyptians.
 

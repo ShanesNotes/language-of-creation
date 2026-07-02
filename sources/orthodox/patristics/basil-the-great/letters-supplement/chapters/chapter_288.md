@@ -12,6 +12,7 @@ sequence: 288
 ---
 
 # Basil to Libanius.
+[[BasilG.letters-supplement.288]]
 
 Letter CCCXXXV.
 

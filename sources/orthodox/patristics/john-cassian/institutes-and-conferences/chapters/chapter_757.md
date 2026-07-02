@@ -12,6 +12,7 @@ sequence: 757
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.757]]
 
 How no one can be continually intent upon that highest good.
 

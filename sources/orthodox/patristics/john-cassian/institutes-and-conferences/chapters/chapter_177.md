@@ -13,6 +13,7 @@ sequence: 177
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.177]]
 
 How this is the end of temper and anger when a man carries it into act as far as he can.
 

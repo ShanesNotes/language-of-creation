@@ -12,6 +12,7 @@ sequence: 600
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.600]]
 
 Of the cure of a lame man which the same saint wrought.
 

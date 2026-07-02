@@ -12,6 +12,7 @@ sequence: 619
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.619]]
 
 How love does not only belong to God but is God.
 

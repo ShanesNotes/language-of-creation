@@ -14,6 +14,7 @@ sequence: 21
 ---
 
 # The inconsistency of image worship. Arguments in palliation. (1) The divine nature must be expressed in a visible sign. (2) The image a means of supernatural communications to men through angels.
+[[AthanG.against-the-heathen.21]]
 
 §19. The inconsistency of image worship. Arguments in palliation. (1) The divine nature must be expressed in a visible sign. (2) The image a means of supernatural communications to men through angels.
 

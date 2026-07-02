@@ -12,6 +12,7 @@ sequence: 166
 ---
 
 # Belief of the Esseni in the Resurrection; Their System a Suggestive One.
+[[Hippol.refutation-of-all-heresies.166]]
 
 Chapter XXII.—Belief of the Esseni in the Resurrection; Their System a Suggestive One.
 

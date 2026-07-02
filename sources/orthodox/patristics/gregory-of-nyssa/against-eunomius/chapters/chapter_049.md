@@ -16,6 +16,7 @@ sequence: 49
 ---
 
 # Gregory proceeds to discuss the relative force of the unnameable name of the Holy Trinity and the mutual relation of the Persons, and moreover the unknowable character of the essence, and the condescension on His part towards us, His generation of the Virgin, and His second coming, the resurrection from the dead and future retribution.
+[[GrgNy.against-eunomius.49]]
 
 §3. Gregory proceeds to discuss the relative force of the unnameable name of the Holy Trinity and the mutual relation of the Persons, and moreover the unknowable character of the essence, and the condescension on His part towards us, His generation of the Virgin, and His second coming, the resurrection from the dead and future retribution.
 

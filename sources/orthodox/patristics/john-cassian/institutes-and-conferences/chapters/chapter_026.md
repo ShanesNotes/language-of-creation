@@ -14,6 +14,7 @@ sequence: 26
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.26]]
 
 Of the reason why while one sings the Psalms the rest sit down during the service; and of the zeal with which they afterwards prolong their vigils in their cells till daybreak.
 

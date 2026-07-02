@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Excursus on the Use of the Word “Canon.”
+[[Received.canons-seven-ecumenical-councils.3]]
 
 Excursus on the Use of the Word “Canon.”
 

@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # To Flavian commonly called “the Tome”
+[[LeoG.tome-to-flavian.1]]
 
 Letter XXVIII.
 

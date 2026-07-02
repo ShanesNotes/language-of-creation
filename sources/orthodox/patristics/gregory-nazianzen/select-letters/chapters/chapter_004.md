@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # Against Apollinarius; The Second Letter to Cledonius.
+[[GrgNa.select-letters.4]]
 
 Against Apollinarius; The Second Letter to Cledonius. (Ep. CII.)
 

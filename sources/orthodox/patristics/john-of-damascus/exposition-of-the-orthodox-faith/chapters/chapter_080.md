@@ -13,6 +13,7 @@ sequence: 80
 ---
 
 # In answer to those who enquire whether the holy Mother of God bore two natures, and whether two natures hung upon the Cross.
+[[JohnDm.exposition-of-the-orthodox-faith.80]]
 
 Chapter VII.—In answer to those who enquire whether the holy Mother of God bore two natures, and whether two natures hung upon the Cross.
 

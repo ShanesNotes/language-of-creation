@@ -12,6 +12,7 @@ sequence: 80
 ---
 
 ### Chapter III.—Christ was possessed of a body after His resurrection.
+[[IgnAnt.epistles.80]]
 
 For I know that after His resurrection also He was still possessed of flesh, and I believe that He is so now. When, for instance, He came to those who were with Peter, He said to them, “Lay hold, handle Me, and see that I am not an incorporeal spirit.” And immediately they touched Him, and believed, being convinced both by His flesh and spirit. For this cause also they despised death, and were found its conquerors. And after his resurrection He did eat and drink with them, as being possessed of flesh, although spiritually He was united to the Father.
 

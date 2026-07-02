@@ -12,6 +12,7 @@ sequence: 193
 ---
 
 # To the Beræans.
+[[BasilG.letters-supplement.193]]
 
 Letter CCXXI.
 

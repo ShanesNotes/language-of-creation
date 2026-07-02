@@ -14,6 +14,7 @@ sequence: 201
 ---
 
 # Valentinus' Explanation of the Birth of Jesus; Twofold Doctrine on the Nature of Jesus' Body; Opinion of the Italians, that Is, Heracleon and Ptolemæus; Opinion of the Orientals, that Is, Axionicus and Bardesanes.
+[[Hippol.refutation-of-all-heresies.201]]
 
 Chapter XXX.—Valentinus’ Explanation of the Birth of Jesus; Twofold Doctrine on the Nature of Jesus’ Body; Opinion of the Italians, that Is, Heracleon and Ptolemæus; Opinion of the Orientals, that Is, Axionicus and Bardesanes.
 

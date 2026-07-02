@@ -12,6 +12,7 @@ sequence: 43
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.43]]
 
 How it was brought about that they fast on the Sabbath in the city.
 

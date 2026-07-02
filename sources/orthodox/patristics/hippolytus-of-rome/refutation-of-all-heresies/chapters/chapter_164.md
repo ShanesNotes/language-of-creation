@@ -12,6 +12,7 @@ sequence: 164
 ---
 
 # The “Sayings” Of Pythagoras.
+[[Hippol.refutation-of-all-heresies.164]]
 
 Chapter XXII.—The “Sayings” Of Pythagoras.
 

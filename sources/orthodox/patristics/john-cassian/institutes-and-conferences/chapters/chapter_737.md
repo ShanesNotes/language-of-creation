@@ -12,6 +12,7 @@ sequence: 737
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.737]]
 
 Of the time and measure of refreshment.
 

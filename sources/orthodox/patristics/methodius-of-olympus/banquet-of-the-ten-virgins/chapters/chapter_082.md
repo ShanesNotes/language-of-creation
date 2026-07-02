@@ -13,6 +13,7 @@ sequence: 82
 ---
 
 # Virginity a Gift of God: the Purpose of Virginity Not Rashly to Be Adopted by Any One.
+[[Meth.banquet-of-the-ten-virgins.82]]
 
 Chapter XIV.—Virginity a Gift of God: the Purpose of Virginity Not Rashly to Be Adopted by Any One.
 

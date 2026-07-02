@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # Homily IX on Rom. iv. 23.
+[[JohnChr.homilies-on-romans-and-corinthians.12]]
 
 Homily IX.
 

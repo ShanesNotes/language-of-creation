@@ -12,6 +12,7 @@ sequence: 92
 ---
 
 # Homily XI
+[[JohnChr.homilies-on-romans-and-corinthians.92]]
 
 Homily XI.
 

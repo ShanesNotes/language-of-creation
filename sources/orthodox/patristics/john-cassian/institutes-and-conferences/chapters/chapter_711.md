@@ -12,6 +12,7 @@ sequence: 711
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.711]]
 
 How the recollection of our sins should be avoided.
 

@@ -13,6 +13,7 @@ sequence: 761
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.761]]
 
 Of the care with which a monk should preserve the recollection of God.
 

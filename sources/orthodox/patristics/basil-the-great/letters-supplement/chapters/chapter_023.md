@@ -12,6 +12,7 @@ sequence: 23
 ---
 
 # To Eusebius, bishop of Samosata.
+[[BasilG.letters-supplement.23]]
 
 Letter XXVII.
 

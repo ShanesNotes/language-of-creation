@@ -15,6 +15,7 @@ sequence: 77
 ---
 
 # He then clearly and skilfully criticises the doctrine of the impossibility of comparison with the things made after the Son, and exposes the idolatry contrived by Eunomius, and concealed by the terminology of “Son” and “Only-begotten,” to deceive his readers.
+[[GrgNy.against-eunomius.77]]
 
 §7. He then clearly and skilfully criticises the doctrine of the impossibility of comparison with the things made after the Son, and exposes the idolatry contrived by Eunomius, and concealed by the terminology of “Son” and “Only-begotten,” to deceive his readers.
 

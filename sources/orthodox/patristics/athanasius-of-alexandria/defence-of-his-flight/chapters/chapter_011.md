@@ -13,7 +13,7 @@ sequence: 11
 
 # Their real grievance is not that Athanasius is a coward, but that he is free.
 
-10. Their real grievance is not that Athanasius is a coward, but that he is free.
+[[AthanG.defence-of-his-flight.11:1]] 10. Their real grievance is not that Athanasius is a coward, but that he is free.
 
 Who then does not perceive their craftiness? Is it not very evident to every one that they do not reproach me with cowardice from regard to virtue, but that being athirst for blood, they employ these their base devices as nets, thinking thereby to catch those whom they seek to destroy? That such is their character is shewn by their actions, which have convicted them of possessing dispositions more savage than wild beasts, and more cruel than Babylonians. But although the proof against them is sufficiently clear from all this, yet since they still dissemble with soft words after the manner of their ‘father the devil,’ and pretend to charge me with cowardice, while they are themselves more cowardly than hares; let us consider what is written in the Sacred Scriptures respecting such cases as this. For thus they will be shewn to fight against the Scriptures no less than against me, while they detract from the virtues of the Saints.
 

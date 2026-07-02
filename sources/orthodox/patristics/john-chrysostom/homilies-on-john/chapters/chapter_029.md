@@ -12,6 +12,7 @@ sequence: 29
 ---
 
 # John 3.22
+[[JohnChr.homilies-on-john.29]]
 
 Homily XXIX.
 

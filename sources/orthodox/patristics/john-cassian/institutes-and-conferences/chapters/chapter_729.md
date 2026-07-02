@@ -13,6 +13,7 @@ sequence: 729
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.729]]
 
 How a thing that is good in its own nature ought not to be done for the sake of some lesser good.
 

@@ -13,6 +13,7 @@ sequence: 623
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.623]]
 
 Of those who hold that patience should be shown to worldly people rather than to the brethren.
 

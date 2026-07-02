@@ -12,6 +12,7 @@ sequence: 64
 ---
 
 # Concerning the natural and innocent passions.
+[[JohnDm.exposition-of-the-orthodox-faith.64]]
 
 Chapter XX.—Concerning the natural and innocent passions.
 

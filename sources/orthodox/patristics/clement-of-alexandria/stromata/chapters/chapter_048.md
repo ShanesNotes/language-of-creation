@@ -12,6 +12,7 @@ sequence: 48
 ---
 
 # Chapter VII.—The Egyptian Symbols and Enigmas of Sacred Things.
+[[ClemA.stromata.48]]
 
 Whence also the Egyptians did not entrust the mysteries they possessed to all and sundry, and did not divulge the knowledge of divine things to the profane; but only to those destined to ascend the throne, and those of the priests that were judged the worthiest, from their nurture, culture, and birth. Similar, then, to the Hebrew enigmas in respect to concealment, are those of the Egyptians also. Of the Egyptians, some show the sun on a ship, others on a crocodile. And they signify hereby, that the sun, making a passage through the delicious and moist air, generates time; which is symbolized by the crocodile in some other sacerdotal account. Further, at Diospolis in Egypt, on the temple called Pylon, there was figured a boy as the symbol of production, and an old man as that of decay. A hawk, on the other hand, was the symbol of God, as a fish of hate; and, according to a different symbolism, the crocodile of impudence. The whole symbol, then, when put together, appears to teach this: “Oh ye who are born and die, God hates impudence.”
 

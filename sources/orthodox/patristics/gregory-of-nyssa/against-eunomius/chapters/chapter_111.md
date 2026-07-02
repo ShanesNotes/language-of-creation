@@ -14,6 +14,7 @@ sequence: 111
 ---
 
 # He then shows the eternity of the Son's generation, and the inseparable identity of His essence with Him that begat Him, and likens the folly of Eunomius to children playing with sand.
+[[GrgNy.against-eunomius.111]]
 
 §3. He then shows the eternity of the Son’s generation, and the inseparable identity of His essence with Him that begat Him, and likens the folly of Eunomius to children playing with sand.
 

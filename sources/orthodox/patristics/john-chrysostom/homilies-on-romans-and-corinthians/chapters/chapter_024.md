@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # Homily XXI on Rom. xii. 4, 5.
+[[JohnChr.homilies-on-romans-and-corinthians.24]]
 
 Homily XXI.
 

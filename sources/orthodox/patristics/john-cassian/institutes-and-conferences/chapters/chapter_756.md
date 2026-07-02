@@ -13,6 +13,7 @@ sequence: 756
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.756]]
 
 How man’s goodness and righteousness are not good if compared with the goodness and righteousness of God.
 

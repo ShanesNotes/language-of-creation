@@ -12,6 +12,7 @@ sequence: 55
 ---
 
 # Hymn VI.
+[[EphS.select-works-hymns.55]]
 
 Hymn VI.
 

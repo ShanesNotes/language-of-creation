@@ -12,6 +12,7 @@ sequence: 51
 ---
 
 # How the married and the single are to be admonished.
+[[GrgDial.book-of-pastoral-rule.51]]
 
 Chapter XXVII.
 

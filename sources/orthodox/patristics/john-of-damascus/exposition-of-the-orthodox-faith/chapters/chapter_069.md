@@ -12,6 +12,7 @@ sequence: 69
 ---
 
 # Concerning the Appropriation.
+[[JohnDm.exposition-of-the-orthodox-faith.69]]
 
 Chapter XXV.—Concerning the Appropriation.
 

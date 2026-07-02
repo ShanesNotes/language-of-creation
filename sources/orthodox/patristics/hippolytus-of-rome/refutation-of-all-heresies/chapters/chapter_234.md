@@ -12,6 +12,7 @@ sequence: 234
 ---
 
 # Marcus' Account of the Birth and Life of Our Lord.
+[[Hippol.refutation-of-all-heresies.234]]
 
 Chapter XLVI.—Marcus’ Account of the Birth and Life of Our Lord.
 

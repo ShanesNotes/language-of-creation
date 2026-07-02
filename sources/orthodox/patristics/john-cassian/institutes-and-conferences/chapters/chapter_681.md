@@ -12,6 +12,7 @@ sequence: 681
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.681]]
 
 Of the example of patience given by a certain religious woman.
 

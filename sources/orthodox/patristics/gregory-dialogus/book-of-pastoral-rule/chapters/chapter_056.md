@@ -13,6 +13,7 @@ sequence: 56
 ---
 
 # How those are to be admonished who sin from sudden impulse and those who sin deliberately.
+[[GrgDial.book-of-pastoral-rule.56]]
 
 Chapter XXXII.
 

@@ -12,6 +12,7 @@ sequence: 47
 ---
 
 # On the Fast of the Seventh Month, VI.
+[[LeoG.selected-sermons.47]]
 
 Sermon XCI.
 

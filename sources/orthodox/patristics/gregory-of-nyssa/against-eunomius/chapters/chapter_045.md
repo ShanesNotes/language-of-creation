@@ -12,6 +12,7 @@ sequence: 45
 ---
 
 # Explanation of 'Ungenerate,' and a 'study' of Eternity.
+[[GrgNy.against-eunomius.45]]
 
 §42. Explanation of ‘Ungenerate,’ and a ‘study’ of Eternity.
 

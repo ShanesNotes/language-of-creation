@@ -12,6 +12,7 @@ sequence: 69
 ---
 
 # To Eustathius bishop of Sebastia.
+[[BasilG.letters-supplement.69]]
 
 Letter LXXIX.
 

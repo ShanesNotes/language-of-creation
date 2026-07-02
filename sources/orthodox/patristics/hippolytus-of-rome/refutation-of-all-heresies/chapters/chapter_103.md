@@ -12,6 +12,7 @@ sequence: 103
 ---
 
 # The Jewish Sects.
+[[Hippol.refutation-of-all-heresies.103]]
 
 Chapter XIII.—The Jewish Sects.
 

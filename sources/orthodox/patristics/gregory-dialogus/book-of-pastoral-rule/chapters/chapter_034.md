@@ -12,6 +12,7 @@ sequence: 34
 ---
 
 # What manner of man ought not to come to rule.
+[[GrgDial.book-of-pastoral-rule.34]]
 
 Chapter XI.
 

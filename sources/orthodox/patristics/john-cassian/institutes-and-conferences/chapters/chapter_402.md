@@ -12,6 +12,7 @@ sequence: 402
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.402]]
 
 How it is useful for us to take possession of their lands.
 

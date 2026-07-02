@@ -12,6 +12,7 @@ sequence: 211
 ---
 
 # Canon XIII.
+[[Received.canons-seven-ecumenical-councils.211]]
 
 Canon XIII.
 

@@ -13,6 +13,7 @@ sequence: 32
 ---
 
 # He vainly thinks that the doubt about the energies is to be solved by the beings, and reversely.
+[[GrgNy.against-eunomius.32]]
 
 §29. He vainly thinks that the doubt about the energies is to be solved by the beings, and reversely.
 

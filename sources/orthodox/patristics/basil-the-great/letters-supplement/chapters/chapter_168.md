@@ -12,6 +12,7 @@ sequence: 168
 ---
 
 # To Theodotus, bishop of Beræa.
+[[BasilG.letters-supplement.168]]
 
 Letter CLXXXV.
 

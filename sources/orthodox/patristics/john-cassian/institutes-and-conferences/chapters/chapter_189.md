@@ -13,6 +13,7 @@ sequence: 189
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.189]]
 
 How our fifth combat is against the spirit of dejection, and of the harm which it inflicts upon the soul.
 

@@ -12,6 +12,7 @@ sequence: 260
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.260]]
 
 That no toil is worthy to be compared with the promised bliss.
 

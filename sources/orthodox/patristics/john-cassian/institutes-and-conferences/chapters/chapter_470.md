@@ -12,6 +12,7 @@ sequence: 470
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.470]]
 
 The answer about the beginning of the devil’s fall.
 

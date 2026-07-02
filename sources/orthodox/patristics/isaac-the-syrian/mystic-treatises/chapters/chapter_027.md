@@ -12,6 +12,7 @@ sequence: 27
 ---
 
 # Treatise XXVIII
+[[IsaacS.mystic-treatises.27]]
 
 A SYMBOLICAL DEMONSTRATION CONCERNING THE THEORY OF SABBATH AND SUNDAY
 

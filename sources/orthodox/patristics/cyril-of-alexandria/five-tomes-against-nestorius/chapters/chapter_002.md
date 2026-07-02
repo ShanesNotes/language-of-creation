@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # Book II
+[[CyrAl.five-tomes-against-nestorius.2]]
 
 The tongue is a fire and an unruly evil, as it is written; thrusting from him the mischief therefrom, the Divine-uttering David says, Set a watch, O Lord, before my mouth, a door of fencing around my lips, incline not mine heart to words of wickedness. For to be able to speak aright, and to have an exact control over the tongue, as to what it should speak, what not, is of a truth God-given, and is no slight matter with those who practise a conversation not void of admiration. But recklessness in speech and unbridled licence unto trickery, are replete with danger and bear down to the pit-fall of hell those who use it. And it is written, Death and life are in the hand of the tongue, they that master it shall eat the fruits thereof. A certain other too of the wise men hath said to us, If thou hast a word of understanding, answer, if not, lay thine hand upon thy mouth; for how is not silence better than unlearned speech? But accursed is it in another way too to belch forth bitter words, and to heap down sinful sayings upon the ineffable Glory, albeit it ought to be honoured by us with unceasing praises. And when we sin against the brethren and wound their weak conscience, we sin against Christ, for so hath written the Divine-uttering Paul.
 

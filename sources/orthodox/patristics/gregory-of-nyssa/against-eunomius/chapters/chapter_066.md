@@ -15,6 +15,7 @@ sequence: 66
 ---
 
 # He thus shows the oneness of the Eternal Son with the Father the identity of essence and the community of nature (wherein is a natural inquiry into the production of wine), and that the terms “Son” and “product” in the naming of the Only-Begotten include a like idea of relationship.
+[[GrgNy.against-eunomius.66]]
 
 §4. He thus shows the oneness of the Eternal Son with the Father the identity of essence and the community of nature (wherein is a natural inquiry into the production of wine), and that the terms “Son” and “product” in the naming of the Only-Begotten include a like idea of relationship.
 

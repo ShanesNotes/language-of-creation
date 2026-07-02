@@ -12,6 +12,7 @@ sequence: 142
 ---
 
 # Canon XLVII.
+[[Received.canons-seven-ecumenical-councils.142]]
 
 Canon XLVII.
 

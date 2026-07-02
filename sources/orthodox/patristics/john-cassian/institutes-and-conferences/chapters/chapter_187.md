@@ -12,6 +12,7 @@ sequence: 187
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.187]]
 
 The remedies by which we can root out anger from our hearts.
 

@@ -13,6 +13,7 @@ sequence: 30
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.30]]
 
 How no one is allowed to pray with one who has been suspended from prayer.
 

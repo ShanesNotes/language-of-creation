@@ -12,6 +12,7 @@ sequence: 20
 ---
 
 # To Eusebius, Bishop of Samosata.
+[[GrgNa.select-letters.20]]
 
 Ep. XLII. To Eusebius, Bishop of Samosata.
 

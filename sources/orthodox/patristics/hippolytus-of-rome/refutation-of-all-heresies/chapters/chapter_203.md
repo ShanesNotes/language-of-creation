@@ -12,6 +12,7 @@ sequence: 203
 ---
 
 # Imitations of Thunder, and Other Illusions.
+[[Hippol.refutation-of-all-heresies.203]]
 
 Chapter XXXII.—Imitations of Thunder, and Other Illusions.
 

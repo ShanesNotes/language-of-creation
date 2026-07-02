@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # Anathematism XII.
+[[Received.council-ephesus-cyril-letters-anathemas.17]]
 
 XII.
 

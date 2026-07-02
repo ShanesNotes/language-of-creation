@@ -31,7 +31,7 @@ And mark how Christ began, as though He were speaking of some wild beast, hard t
 
 Forasmuch then as He had made much discourse about almsgiving, and brought forward God, “Who maketh His sun to rise on the evil and the good,”and by motives from all quarters had urged them on to this, and had persuaded them to exult in the abundance of their giving; He finishes by taking away also all things that encumber this fair olive tree. For which same cause He saith, “Take heed that ye do not your alms before men,” for that which was before mentioned, is “God’s” almsgiving.
 
-2. And when He had said, “not to do it before men,” He added, “to be seen of them.” And though it seems as if the same thing were said a second time, yet if any one give particular attention, it is not the same thing, but one is different from the other; and it hath great security, and unspeakable care and tenderness. For it may be, both that one doing alms before men may not do it to be seen of them, and again that one not doing it before men may do it to be seen of them. Wherefore it is not simply the thing, but the intent, which He both punishes and rewards. And unless such exactness were employed, this would make many more backward about the giving of alms, because it is not on every occasion altogether possible to do it secretly. For this cause, setting thee free from this restraint, He defines both the penalty and the reward not by the result of the action, but by the intention of the doer.
+[[JohnChr.homilies-on-matthew.19:1]] 2. And when He had said, “not to do it before men,” He added, “to be seen of them.” And though it seems as if the same thing were said a second time, yet if any one give particular attention, it is not the same thing, but one is different from the other; and it hath great security, and unspeakable care and tenderness. For it may be, both that one doing alms before men may not do it to be seen of them, and again that one not doing it before men may do it to be seen of them. Wherefore it is not simply the thing, but the intent, which He both punishes and rewards. And unless such exactness were employed, this would make many more backward about the giving of alms, because it is not on every occasion altogether possible to do it secretly. For this cause, setting thee free from this restraint, He defines both the penalty and the reward not by the result of the action, but by the intention of the doer.
 
 That is, that thou mayest not say, “What? am I then the worse, should another see?”—“it is not this,” saith He, “that I am seeking, but the mind that is in thee, and the tone of what thou doest.” For His will is to bring our soul altogether into frame, and to deliver it from every disease. Now having, as you see, forbidden men’s acting for display, and having taught them the penalty thence ensuing, namely, to do it vainly, and for nought, He again rouses their spirits by putting them in mind of the Father, and of Heaven, that not by the loss alone He might sting them, but also shame them by the recollection of Him who gave them being.
 
@@ -61,7 +61,7 @@ Setting for him a great and august assemblage of spectators, and what He desires
 
 And let me add, even were there no penalty, it were not meet for him who desires glory, to let go this our theatre, and take in exchange that of men. For who is there so wretched, as that when the king was hastening to come and see his achievements, he would let him go, and make up his assembly of spectators of poor men and beggars? For this cause then, He not only commands to make no display, but even to take pains to be concealed: it not being at all the same, not to strive for publicity, and to strive for concealment.
 
-3. “And when ye pray,” saith He, “ye shall not be as the hypocrites, for they love to pray standing in the synagogues, and in the corners of the streets. Verily I say unto you, they have their reward.”
+[[JohnChr.homilies-on-matthew.19:2]] 3. “And when ye pray,” saith He, “ye shall not be as the hypocrites, for they love to pray standing in the synagogues, and in the corners of the streets. Verily I say unto you, they have their reward.”
 
 “But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret.”
 
@@ -75,7 +75,7 @@ Having then discredited them, who order not this duty as they ought, both from t
 
 It is worth observing in this case also, how exact the definition, which He made when He said, “That they may appear unto men.” So that even if thou shut the doors, this He desires thee duly to perform, rather than the shutting of the doors, even to shut the doors of the mind. For as in everything it is good to be freed from vainglory, so most especially in prayer. For if even without this, we wander and are distracted, when shall we attend unto the things which we are saying, should we enter in having this disease also? And if we who pray and beseech attend not, how do we expect God to attend?
 
-4. But yet some there are, who after such and so earnest charges, behave themselves so unseemly in prayer, that even when their person is concealed, they make themselves manifest to all by their voice, crying out disorderly,and rendering themselves objects of ridicule both by gesture and voice. Seest thou not that even in a market place, should any one come up doing like this, and begging clamorously, he wilt drive away him whom he is petitioning; but if quietly, and with the proper gesture, then he rather wins over him that can grant the favor?
+[[JohnChr.homilies-on-matthew.19:3]] 4. But yet some there are, who after such and so earnest charges, behave themselves so unseemly in prayer, that even when their person is concealed, they make themselves manifest to all by their voice, crying out disorderly,and rendering themselves objects of ridicule both by gesture and voice. Seest thou not that even in a market place, should any one come up doing like this, and begging clamorously, he wilt drive away him whom he is petitioning; but if quietly, and with the proper gesture, then he rather wins over him that can grant the favor?
 
 Let us not then make our prayer by the gesture of our body, nor by the loudness of our voice, but by the earnestness of our mind: neither with noise and clamor and for display, so as even to disturb those that are near us, but with all modesty,and with contrition in the mind, and with inward tears.
 
@@ -89,7 +89,7 @@ For not unto men art thou praying, but to God, who is everywhere present, who he
 
 He said not, “shall freely give thee,” but, “shall reward thee;” yea, for He hath made Himself a debtor to thee, and even from this hath honored thee with great honor. For because He Himself is invisible, He would have thy prayer be so likewise.
 
-5. Then He speaks even the very words of the prayer.
+[[JohnChr.homilies-on-matthew.19:4]] 5. Then He speaks even the very words of the prayer.
 
 “When ye pray,” saith He, “use no vain repetitions, even as the heathen do.”
 
@@ -105,13 +105,13 @@ And He Himself too, by that example of the widow, who prevailed with the pitiles
 
 “For He knoweth,” saith He, “what things ye have need of.” And if He know, one may say, what we have need of, wherefore must we pray? Not to instruct Him, but to prevail with Him; to be made intimate with Him, by continuance in supplication; to be humbled; to be reminded of thy sins.
 
-6. “After this manner, therefore, pray ye,” saith He: “Our Father, which art in heaven.”
+[[JohnChr.homilies-on-matthew.19:5]] 6. “After this manner, therefore, pray ye,” saith He: “Our Father, which art in heaven.”
 
 See how He straightway stirred up the hearer, and reminded him of all God’s bounty in the beginning. For he who calls God Father, by him both remission of sins, and taking away of punishment, and righteousness, and sanctification, and redemption, and adoption, and inheritance, and brotherhood with the Only-Begotten, and the supply of the Spirit, are acknowledged in this single title. For one cannot call God Father, without having attained to all those blessings. Doubly, therefore, doth He awaken their spirit, both by the dignity of Him who is called on, and by the greatness of the benefits which they have enjoyed. But when He saith, “in Heaven,” He speaks not this as shutting up God there, but as withdrawing him who is praying from earth, and fixing him in the high places, and in the dwellings above.
 
 He teaches, moreover, to make our prayer common, in behalf of our brethren also. For He saith not, “my Father, which art in Heaven,” but, “our Father,” offering up his supplications for the body in common, and nowhere looking to his own, but everywhere to his neighbor’s good. And by this He at once takes away hatred, and quells pride, and casts out envy, and brings in the mother of all good things, even charity, and exterminates the inequality of human things, and shows how far the equality reaches between the king and the poor man, if at least in those things which are greatest and most indispensable, we are all of us fellows. For what harm comes of our kindred below, when in that which is on high we are all of us knit together, and no one hath aught more than another; neither the rich more than the poor, nor the master than the servant, neither the ruler than the subject, nor the king than the common soldier, nor the philosopher than the barbarian, nor the skillful than the unlearned? For to all hath He given one nobility, having vouchsafed to be called the Father of all alike.
 
-7. When therefore He hath reminded us of this nobility, and of the gift from above, and of our equality with our brethren, and of charity; and when He hath removed us from earth, and fixed us in Heaven; let us see what He commands us to ask after this. Not but, in the first place, even that saying alone is sufficient to implant instruction in all virtue. For he who hath called God Father, and a common Father, would be justly bound to show forth such a conversation, as not to appear unworthy of this nobility, and to exhibit a diligence proportionate to the gift. Yet is He not satisfied with this, but adds, also another clause, thus saying,
+[[JohnChr.homilies-on-matthew.19:6]] 7. When therefore He hath reminded us of this nobility, and of the gift from above, and of our equality with our brethren, and of charity; and when He hath removed us from earth, and fixed us in Heaven; let us see what He commands us to ask after this. Not but, in the first place, even that saying alone is sufficient to implant instruction in all virtue. For he who hath called God Father, and a common Father, would be justly bound to show forth such a conversation, as not to appear unworthy of this nobility, and to exhibit a diligence proportionate to the gift. Yet is He not satisfied with this, but adds, also another clause, thus saying,
 
 “Hallowed be Thy name.”
 
@@ -127,7 +127,7 @@ Behold a most excellent train of thought! in that He bade us indeed long for the
 
 Seest thou how He hath taught us also to be modest, by making it clear that virtue is not of our endeavors only, but also of the grace from above? And again, He hath enjoined each one of us, who pray, to take upon himself the care of the whole world. For He did not at all say, “Thy will be done” in me, or in us, but everywhere on the earth; so that error may be destroyed, and truth implanted, and all wickedness cast out, and virtue return, and no difference in this respect be henceforth between heaven and earth. “For if this come to pass,” saith He, “there will be no difference between things below and above, separated as they are in nature; the earth exhibiting to us another set of angels.”
 
-8. “Give us this day our daily bread.”
+[[JohnChr.homilies-on-matthew.19:7]] 8. “Give us this day our daily bread.”
 
 What is “daily bread”? That for one day.
 
@@ -137,7 +137,7 @@ And not even with this expression is He satisfied, but adds another too afterwar
 
 This, as He proceeded, he enjoined also more fully, saying, “Take no thought for the morrow.” He would have us be on every hand unencumbered and winged for flight, yielding just so much to nature as the compulsion of necessity requires of us.
 
-9. Then forasmuch as it comes to pass that we sin even after the washing of regeneration, He, showing His love to man to be great even in this case, commands us for the remission of our sins to come unto God who loves man, and thus to say,
+[[JohnChr.homilies-on-matthew.19:8]] 9. Then forasmuch as it comes to pass that we sin even after the washing of regeneration, He, showing His love to man to be great even in this case, commands us for the remission of our sins to come unto God who loves man, and thus to say,
 
 “Forgive us our debts, as we also forgive our debtors.”
 
@@ -155,7 +155,7 @@ For what canst thou have to say? that thou hast wrongfully endured some ill of t
 
 What sort of punishment then do we not deserve, when after having received the privilege, we betray our salvation? And how shall we claim to be heard in the rest of our matters, if we will not, in those which depend on us, spare our own selves?
 
-10. “And lead us not into temptation; but deliver us from the evil one: for Thine is the kingdom, and the power, and the glory, for ever. Amen.”
+[[JohnChr.homilies-on-matthew.19:9]] 10. “And lead us not into temptation; but deliver us from the evil one: for Thine is the kingdom, and the power, and the glory, for ever. Amen.”
 
 Here He teaches us plainly our own vileness, and quells our pride, instructing us to deprecate all conflicts, instead of rushing upon them. For so both our victory will be more glorious, and the devil’s overthrow more to be derided. I mean, that as when we are dragged forth, we must stand nobly; so when we are not summoned, we should be quiet, and wait for the time of conflict; that we may show both freedom from vainglory, and nobleness of spirit.
 
@@ -169,7 +169,7 @@ Doth it not then follow, that if His be the kingdom, we should fear no one, sinc
 
 “And the glory, for ever. Amen.” Thus He not only frees thee from the dangers that are approaching thee, but can make thee also glorious and illustrious. For as His power is great, so also is His glory unspeakable, and they are all boundless, and no end of them. Seest thou how He hath by every means anointed His Champion, and hath framed Him to be full of confidence?
 
-11. Then, as I said before, meaning to signify, that of all things He most loathes and hates bearing malice, and most of all accepts the virtue which is opposite to that vice; He hath after the prayer also again put us in mind of this same point of goodness; both by the punishment set, and by the reward appointed, urging the hearer to obey this command.
+[[JohnChr.homilies-on-matthew.19:10]] 11. Then, as I said before, meaning to signify, that of all things He most loathes and hates bearing malice, and most of all accepts the virtue which is opposite to that vice; He hath after the prayer also again put us in mind of this same point of goodness; both by the punishment set, and by the reward appointed, urging the hearer to obey this command.
 
 “For if ye forgive men,” saith He, “your heavenly Father will also forgive you. But if ye forgive not, neither will He forgive you.”
 
@@ -197,7 +197,7 @@ How then wilt thou salute thy brother? how wilt thou touch the sacrifice? how ta
 
 Let us cease then from this disease and madness, and that kindliness which He com manded let us show forth towards them that have vexed us: that we may become like “our Father which is in heaven.” And we shall cease therefrom, if we call to mind our own sins; if we strictly search out all our misdeeds at home, abroad, and in the market, and in church.
 
-12. For if for nothing else, surely for our disrespectfulness here we are worthy to undergo the utmost punishment. For when prophets are chanting, and apostles singing hymns, and God is discoursing, we wander without, and bring in upon us a turmoil of worldly business. And we do not afford to the laws of God so great stillness, even as the spectators in the theatres to the emperor’s letters, keeping silence for them. For there, when these letters are being read, deputies at once, and governors, and senate, and people, stand all upright, with quietness hearkening to the words. And if amid that most profound silence any one should suddenly leap up and cry out, he suffers the utmost punishment, as having been insolent to the emperor. But here, when the letters from heaven are being read, great is the confusion on all sides. And yet both He who sent the letters is much greater than this our king,and the assembly more venerable: for not men only, but angels too are in it; and these triumphs, of which the letters bear us the good tidings, are much more awful than those on earth. Wherefore not men only, but angels also and archangels; both the nations of heaven, and all we on the earth, are commanded to give praise. For, “Bless the Lord,” it is said, “all His works.” Yea, for His are no small achievements, rather they surpass all speech, and thought, and understanding of man.
+[[JohnChr.homilies-on-matthew.19:11]] 12. For if for nothing else, surely for our disrespectfulness here we are worthy to undergo the utmost punishment. For when prophets are chanting, and apostles singing hymns, and God is discoursing, we wander without, and bring in upon us a turmoil of worldly business. And we do not afford to the laws of God so great stillness, even as the spectators in the theatres to the emperor’s letters, keeping silence for them. For there, when these letters are being read, deputies at once, and governors, and senate, and people, stand all upright, with quietness hearkening to the words. And if amid that most profound silence any one should suddenly leap up and cry out, he suffers the utmost punishment, as having been insolent to the emperor. But here, when the letters from heaven are being read, great is the confusion on all sides. And yet both He who sent the letters is much greater than this our king,and the assembly more venerable: for not men only, but angels too are in it; and these triumphs, of which the letters bear us the good tidings, are much more awful than those on earth. Wherefore not men only, but angels also and archangels; both the nations of heaven, and all we on the earth, are commanded to give praise. For, “Bless the Lord,” it is said, “all His works.” Yea, for His are no small achievements, rather they surpass all speech, and thought, and understanding of man.
 
 And these things the prophets proclaim every day, each of them in a different way publishing this glorious triumph. For one saith, “Thou hast gone up on high, Thou hast led captivity captive, and hast received gifts amongst men.” And, “The Lord strong and mighty in battle.” And another saith, “He shall divide the spoils of the strong.” For indeed to this purpose He came, that He might “preach deliverance to captives, and recovery of sight to the blind.”
 

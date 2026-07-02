@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # Chapter VII.—The Blessedness of the Martyr.
+[[ClemA.stromata.40]]
 
 Then he who has lied and shown himself unfaithful, and revolted to the devil’s army, in what evil do we think him to be? He belies, therefore, the Lord, or rather he is cheated of his own hope who believes not God; and he believes not who does not what He has commanded.
 

@@ -13,6 +13,7 @@ sequence: 115
 ---
 
 # Chapter XVIII.—The Mosaic Law the Fountain of All Ethics, and the Source from Which the Greeks Drew Theirs.
+[[ClemA.stromata.115]]
 
 It is then clear also that all the other virtues, delineated in Moses, supplied the Greeks with the rudiments of the whole department of morals. I mean valour, and temperance, and wisdom, and justice, and endurance, and patience, and decorum, and self-restraint; and in addition to these, piety.
 

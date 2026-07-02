@@ -12,6 +12,7 @@ sequence: 158
 ---
 
 # The System of Cerinthus Concerning Christ.
+[[Hippol.refutation-of-all-heresies.158]]
 
 Chapter XXI.—The System of Cerinthus Concerning Christ.
 

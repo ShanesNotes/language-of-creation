@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Chapter III.—The Cruelty of the Sacrifices to the Gods.
+[[ClemA.exhortation-to-the-heathen.3]]
 
 Well, now, let us say in addition, what inhuman demons, and hostile to the human race, your gods were, not only delighting in the insanity of men, but gloating over human slaughter,—now in the armed contests for superiority in the stadia, and now in the numberless contests for renown in the wars providing for themselves the means of pleasure, that they might be able abundantly to satiate themselves with the murder of human beings.
 

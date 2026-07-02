@@ -13,6 +13,7 @@ sequence: 236
 ---
 
 # The System of Marcus Shown to Be that of Pythagoras, by Quotations from the Writings of Marcus' Followers.
+[[Hippol.refutation-of-all-heresies.236]]
 
 Chapter XLVII.—The System of Marcus Shown to Be that of Pythagoras, by Quotations from the Writings of Marcus’ Followers.
 

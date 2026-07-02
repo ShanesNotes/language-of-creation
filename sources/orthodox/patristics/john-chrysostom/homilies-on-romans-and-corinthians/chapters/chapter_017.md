@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # Homily XIV on Rom. viii. 12, 13.
+[[JohnChr.homilies-on-romans-and-corinthians.17]]
 
 Homily XIV.
 

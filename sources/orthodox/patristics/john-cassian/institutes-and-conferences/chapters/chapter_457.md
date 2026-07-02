@@ -13,6 +13,7 @@ sequence: 457
 ---
 
 #### Chapter XXXII.
+[[JohnCas.institutes-and-conferences.457]]
 
 Of the different desires and wishes which exist in the powers of the air.
 

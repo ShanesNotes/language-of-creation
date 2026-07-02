@@ -13,6 +13,7 @@ sequence: 44
 ---
 
 # How to be admonished are those who give away what is their own, and those who seize what belongs to others.
+[[GrgDial.book-of-pastoral-rule.44]]
 
 Chapter XX.
 

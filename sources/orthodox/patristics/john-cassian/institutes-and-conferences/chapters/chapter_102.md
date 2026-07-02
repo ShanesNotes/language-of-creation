@@ -13,6 +13,7 @@ sequence: 102
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.102]]
 
 That in our spiritual contest we ought to draw an example from the carnal contests.
 

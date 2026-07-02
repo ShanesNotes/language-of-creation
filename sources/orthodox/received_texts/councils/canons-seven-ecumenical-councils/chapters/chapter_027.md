@@ -12,6 +12,7 @@ sequence: 27
 ---
 
 # Excursus on Usury.
+[[Received.canons-seven-ecumenical-councils.27]]
 
 Excursus on Usury.
 

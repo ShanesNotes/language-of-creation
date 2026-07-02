@@ -12,6 +12,7 @@ sequence: 110
 ---
 
 # The Tenets of the Esseni.
+[[Hippol.refutation-of-all-heresies.110]]
 
 Chapter XIV.—The Tenets of the Esseni.
 

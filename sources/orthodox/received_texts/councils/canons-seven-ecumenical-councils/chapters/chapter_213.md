@@ -12,6 +12,7 @@ sequence: 213
 ---
 
 # Canon XV.
+[[Received.canons-seven-ecumenical-councils.213]]
 
 Canon XV.
 

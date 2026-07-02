@@ -12,6 +12,7 @@ sequence: 176
 ---
 
 # To Euphronius, bishop of Colonia Armeniæ.
+[[BasilG.letters-supplement.176]]
 
 Letter CXCV.
 

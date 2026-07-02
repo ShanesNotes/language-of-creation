@@ -13,6 +13,7 @@ sequence: 121
 ---
 
 #### Chapter XXXI.
+[[JohnCas.institutes-and-conferences.121]]
 
 The same old man’s rebuke when he saw how the brethren went to sleep during the spiritual conferences, and woke up when some idle story was told.
 

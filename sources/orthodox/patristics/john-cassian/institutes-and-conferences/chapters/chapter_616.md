@@ -12,6 +12,7 @@ sequence: 616
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.616]]
 
 On the best tests of truth.
 

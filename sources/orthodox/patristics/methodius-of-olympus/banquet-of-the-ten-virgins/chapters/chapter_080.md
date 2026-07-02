@@ -14,6 +14,7 @@ sequence: 80
 ---
 
 # The Seven Crowns of the Beast to Be Taken Away by Victorious Chastity; The Ten Crowns of the Dragon, the Vices Opposed to the Decalogue; The Opinion of Fate the Greatest Evil.
+[[Meth.banquet-of-the-ten-virgins.80]]
 
 Chapter XIII.—The Seven Crowns of the Beast to Be Taken Away by Victorious Chastity; The Ten Crowns of the Dragon, the Vices Opposed to the Decalogue; The Opinion of Fate the Greatest Evil.
 

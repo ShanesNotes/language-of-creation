@@ -12,6 +12,7 @@ sequence: 71
 ---
 
 # Valentinus.
+[[Hippol.refutation-of-all-heresies.71]]
 
 Chapter IX.—Valentinus.
 

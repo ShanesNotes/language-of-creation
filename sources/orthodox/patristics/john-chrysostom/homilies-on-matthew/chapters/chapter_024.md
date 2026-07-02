@@ -27,7 +27,7 @@ And why marvel if He hath bestowed gifts on men that have believed on Him, thoug
 
 Let us fear therefore, beloved; and let us take great heed to our life, neither let us account ourselves worse off, in that we do not work miracles now. For that will never be any advantage to us, as neither any disadvantage in our not working them, if we take heed to all virtue. Because for the miracles we ourselves are debtors, but for our life and our doings we have God our debtor.
 
-3. Having now, you see, finished all, having discoursed accurately of all virtue, and pointed out the pretenders to it, of divers kinds, both such as for display fast and make prayers, and such as come in the sheep’s hide; and them too that spoil it, whom He also called swine and dogs: He proceeds to signify how great is the profit of virtue even here, and how great the mischief of wickedness, by saying,
+[[JohnChr.homilies-on-matthew.24:1]] 3. Having now, you see, finished all, having discoursed accurately of all virtue, and pointed out the pretenders to it, of divers kinds, both such as for display fast and make prayers, and such as come in the sheep’s hide; and them too that spoil it, whom He also called swine and dogs: He proceeds to signify how great is the profit of virtue even here, and how great the mischief of wickedness, by saying,
 
 “Whosoever therefore heareth these sayings of mine, and doeth them, shall be likened unto a wise man.”
 
@@ -51,7 +51,7 @@ Thus whereas He had called the way strait and narrow; to soothe our labors on th
 
 For as with regard to virtue, not only from the things to come did He urge them (speaking of a kingdom, and of Heaven, and an unspeakable reward, and comfort, and the unnumbered good things): but also from the things present, indicating the firm and immoveable quality of the Rock; so also with respect to wickedness, not from the expected things only doth He excite their fears (as from the tree that is cut down, and the unquenchable fire, and the not entering into the kingdom, and from His saying, “I know you not”): but also from the things present, the downfall, I mean, in what is said of the house.
 
-4. Wherefore also He made His argument more expressive, by trying its forcein a parable; for it was not the same thing to say, “The virtuous man shall be impregnable, but the wicked easily subdued,” as to suppose a rock, and a house, and rivers, and rain, and wind, and the like.
+[[JohnChr.homilies-on-matthew.24:2]] 4. Wherefore also He made His argument more expressive, by trying its forcein a parable; for it was not the same thing to say, “The virtuous man shall be impregnable, but the wicked easily subdued,” as to suppose a rock, and a house, and rivers, and rain, and wind, and the like.
 
 “And every one,” saith He, “that heareth these sayings of mine, and doeth them not, shall be likened to a foolish man, which built his house upon the sand.”
 

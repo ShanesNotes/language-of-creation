@@ -12,6 +12,7 @@ sequence: 171
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.171]]
 
 Of the righteous and unrighteous passion of wrath.
 

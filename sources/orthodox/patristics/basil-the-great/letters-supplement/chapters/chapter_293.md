@@ -12,6 +12,7 @@ sequence: 293
 ---
 
 # Libanius to Basil.
+[[BasilG.letters-supplement.293]]
 
 Letter CCCXL.
 

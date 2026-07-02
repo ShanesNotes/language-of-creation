@@ -13,6 +13,7 @@ sequence: 474
 ---
 
 #### Chapter XIV.
+[[JohnCas.institutes-and-conferences.474]]
 
 How it is that spiritual wickednesses obtained the names of powers or principalities.
 

@@ -13,6 +13,7 @@ sequence: 80
 ---
 
 #### Chapter XXXIV.
+[[JohnCas.institutes-and-conferences.80]]
 
 Of the way in which our renunciation is nothing but mortification and the image of the Crucified.
 

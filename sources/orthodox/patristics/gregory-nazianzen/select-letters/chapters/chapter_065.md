@@ -12,6 +12,7 @@ sequence: 65
 ---
 
 # Letter XXVIII.
+[[GrgNa.select-letters.65]]
 
 Ep. XXVIII.
 

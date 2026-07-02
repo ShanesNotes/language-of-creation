@@ -12,6 +12,7 @@ sequence: 203
 ---
 
 # Canon V.
+[[Received.canons-seven-ecumenical-councils.203]]
 
 Canon V.
 

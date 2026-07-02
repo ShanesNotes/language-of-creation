@@ -13,6 +13,7 @@ sequence: 203
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.203]]
 
 How our sixth combat is against the spirit of accidie, and what its character is.
 

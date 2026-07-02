@@ -12,6 +12,7 @@ sequence: 585
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.585]]
 
 How to embrace the system of true knowledge.
 

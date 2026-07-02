@@ -12,6 +12,7 @@ sequence: 65
 ---
 
 # Concerning ignorance and servitude.
+[[JohnDm.exposition-of-the-orthodox-faith.65]]
 
 Chapter XXI.—Concerning ignorance and servitude.
 

@@ -12,6 +12,7 @@ sequence: 271
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.271]]
 
 How perfection can only be attained through the virtue of humility.
 

@@ -13,6 +13,7 @@ sequence: 73
 ---
 
 # 1 Thessalonians 5:1,2
+[[JohnChr.pauline-epistle-homilies.73]]
 
 Homily IX.
 

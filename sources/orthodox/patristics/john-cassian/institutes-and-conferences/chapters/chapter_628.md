@@ -13,6 +13,7 @@ sequence: 628
 ---
 
 #### Chapter XXII.
+[[JohnCas.institutes-and-conferences.628]]
 
 The answer that Christ looks not only at the action but also at the will.
 

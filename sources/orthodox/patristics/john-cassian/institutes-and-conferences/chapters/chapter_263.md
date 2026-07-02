@@ -12,6 +12,7 @@ sequence: 263
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.263]]
 
 From whom we can learn the way of perfection.
 

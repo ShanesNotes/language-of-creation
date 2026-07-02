@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # On the Festival of the Nativity, VIII.
+[[LeoG.selected-sermons.16]]
 
 Sermon XXVIII.
 

@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 # To a Friend.
+[[GrgNy.orations-and-letters.10]]
 
 Letter VII.—To a Friend.
 

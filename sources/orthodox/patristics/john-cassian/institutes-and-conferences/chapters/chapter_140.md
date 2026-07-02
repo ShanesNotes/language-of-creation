@@ -13,6 +13,7 @@ sequence: 140
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.140]]
 
 Of the source from which covetousness springs, and of the evils of which it is itself the mother.
 

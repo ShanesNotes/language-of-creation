@@ -12,6 +12,7 @@ sequence: 104
 ---
 
 # Monoïmus.
+[[Hippol.refutation-of-all-heresies.104]]
 
 Chapter XIII.—Monoïmus.
 

@@ -13,6 +13,7 @@ sequence: 85
 ---
 
 #### Chapter XXXIX.
+[[JohnCas.institutes-and-conferences.85]]
 
 Of the way in which we shall mount towards perfection, whereby we may afterwards ascend from the fear of God up to love.
 

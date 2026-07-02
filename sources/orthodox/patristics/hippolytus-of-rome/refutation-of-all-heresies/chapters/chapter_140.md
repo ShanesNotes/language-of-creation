@@ -12,6 +12,7 @@ sequence: 140
 ---
 
 # The Stoics; Their Superiority in Logic; Fatalists; Their Doctrine of Conflagrations.
+[[Hippol.refutation-of-all-heresies.140]]
 
 Chapter XVIII.—The Stoics; Their Superiority in Logic; Fatalists; Their Doctrine of Conflagrations.
 

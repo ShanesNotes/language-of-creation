@@ -13,6 +13,7 @@ sequence: 52
 ---
 
 # Monoïmus on the Sabbath; Allegorizes the Rod of Moses; Notion Concerning the Decalogue.
+[[Hippol.refutation-of-all-heresies.52]]
 
 Chapter VII.—Monoïmus on the Sabbath; Allegorizes the Rod of Moses; Notion Concerning the Decalogue.
 

@@ -13,6 +13,7 @@ sequence: 56
 ---
 
 # Colossians 1:26-28
+[[JohnChr.pauline-epistle-homilies.56]]
 
 Homily V.
 

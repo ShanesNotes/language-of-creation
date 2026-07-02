@@ -12,6 +12,7 @@ sequence: 59
 ---
 
 # Homily XXIII
+[[JohnChr.homilies-on-romans-and-corinthians.59]]
 
 Homily XXIII.
 

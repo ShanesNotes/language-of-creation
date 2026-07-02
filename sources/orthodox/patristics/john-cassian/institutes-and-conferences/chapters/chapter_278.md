@@ -13,6 +13,7 @@ sequence: 278
 ---
 
 #### Chapter XXX.
+[[JohnCas.institutes-and-conferences.278]]
 
 How when a man has grown cold through pride he wants to be put to rule other people.
 

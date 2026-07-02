@@ -12,6 +12,7 @@ sequence: 89
 ---
 
 # Democritus; His Duality of Principles; His Cosmogony.
+[[Hippol.refutation-of-all-heresies.89]]
 
 Chapter XI.—Democritus; His Duality of Principles; His Cosmogony.
 

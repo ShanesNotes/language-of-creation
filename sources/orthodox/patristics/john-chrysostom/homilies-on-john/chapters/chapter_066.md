@@ -12,6 +12,7 @@ sequence: 66
 ---
 
 # John 12.8
+[[JohnChr.homilies-on-john.66]]
 
 Homily LXVI.
 

@@ -12,6 +12,7 @@ sequence: 49
 ---
 
 # Conclusion. Doctrine of Scripture on the subject of Part I.
+[[AthanG.against-the-heathen.49]]
 
 §45. Conclusion. Doctrine of Scripture on the subject of Part I.
 

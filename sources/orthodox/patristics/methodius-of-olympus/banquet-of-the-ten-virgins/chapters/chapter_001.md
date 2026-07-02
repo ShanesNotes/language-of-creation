@@ -13,6 +13,7 @@ sequence: 1
 ---
 
 # The Difficulty and Excellence of Virginity; The Study of Doctrine Necessary for Virgins.
+[[Meth.banquet-of-the-ten-virgins.1]]
 
 Discourse I.—Marcella.
 

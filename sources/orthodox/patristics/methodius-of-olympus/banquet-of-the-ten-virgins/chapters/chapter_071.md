@@ -13,6 +13,7 @@ sequence: 71
 ---
 
 # The Son of God, Who Ever Is, is To-Day Begotten in the Minds and Sense of the Faithful.
+[[Meth.banquet-of-the-ten-virgins.71]]
 
 Chapter IX.—The Son of God, Who Ever Is, is To-Day Begotten in the Minds and Sense of the Faithful.
 

@@ -13,6 +13,7 @@ sequence: 718
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.718]]
 
 How Abraham, David, and other saints went beyond the requirement of the law.
 

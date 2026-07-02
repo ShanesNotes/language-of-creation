@@ -12,6 +12,7 @@ sequence: 127
 ---
 
 # Type of Those Born Under Cancer.
+[[Hippol.refutation-of-all-heresies.127]]
 
 Chapter XVIII.—Type of Those Born Under Cancer.
 

@@ -12,6 +12,7 @@ sequence: 135
 ---
 
 # The System of Justinus Antiscriptural and Essentially Pagan.
+[[Hippol.refutation-of-all-heresies.135]]
 
 Chapter XVIII.—The System of Justinus Antiscriptural and Essentially Pagan.
 

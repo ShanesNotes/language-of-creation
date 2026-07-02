@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 # Excursus on the Public Discipline or Exomologesis of the Early Church.
+[[Received.canons-seven-ecumenical-councils.18]]
 
 Excursus on the Public Discipline or Exomologesis of the Early Church.
 

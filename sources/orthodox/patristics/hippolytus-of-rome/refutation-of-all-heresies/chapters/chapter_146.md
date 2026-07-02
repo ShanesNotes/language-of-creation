@@ -12,6 +12,7 @@ sequence: 146
 ---
 
 # Theodotus.
+[[Hippol.refutation-of-all-heresies.146]]
 
 Chapter XIX.—Theodotus.
 

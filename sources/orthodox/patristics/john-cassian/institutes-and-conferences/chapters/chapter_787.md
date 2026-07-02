@@ -13,6 +13,7 @@ sequence: 787
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.787]]
 
 A story of a barber’s payments, introduced for the sake of recognizing the devil’s illusions.
 

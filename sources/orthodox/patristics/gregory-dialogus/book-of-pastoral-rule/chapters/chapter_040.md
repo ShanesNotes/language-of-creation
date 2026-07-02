@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # How the meek and the passionate are to be admonished.
+[[GrgDial.book-of-pastoral-rule.40]]
 
 Chapter XVI.
 

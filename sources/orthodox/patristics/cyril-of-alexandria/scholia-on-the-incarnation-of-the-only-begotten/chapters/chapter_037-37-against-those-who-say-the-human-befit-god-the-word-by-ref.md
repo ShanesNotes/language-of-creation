@@ -13,6 +13,7 @@ sequence: 37
 ---
 
 # 37. Against those who say the human befit God the Word by reference only.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.37]]
 
 Some prate concerning the Economy with flesh of the Only-Begotten and, bringing down to our frail perceptions the Mystery venerable and great and most dear to the Spirits above, whereby also we are saved, pollute the comeliness and beauty of the Truth, whereas they ought, not to try and prop up whatever seems to them right, but rather with subtil and keen eye of the mind to look into the aim of the Sacred Writings and thus to go on the right road, following what the most holy fathers have searched out, who taught by the illuminings of the Holy Ghost, denned for us the Symbol of faith, saying that the God the Word Himself Which was in mode ineffable begotten out of the Essence of the Father, by Whom all things were made which are in Heaven and which are in earth, for us men and for our salvation came down, was made flesh, was made man, suffered, ascended into heaven, will in his season come to judge quick and dead.
 

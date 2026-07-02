@@ -12,6 +12,7 @@ sequence: 12
 ---
 
 # Anathematism VIII.
+[[Received.council-ephesus-cyril-letters-anathemas.12]]
 
 VIII.
 

@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 # Chastity Alone Aids and Effects the Most Praiseworthy Government of the Soul.
+[[Meth.banquet-of-the-ten-virgins.10]]
 
 Discourse X.—Domnina.
 

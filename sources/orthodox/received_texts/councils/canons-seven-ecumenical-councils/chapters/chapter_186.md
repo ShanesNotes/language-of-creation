@@ -12,6 +12,7 @@ sequence: 186
 ---
 
 # Canon XCI.
+[[Received.canons-seven-ecumenical-councils.186]]
 
 Canon XCI.
 

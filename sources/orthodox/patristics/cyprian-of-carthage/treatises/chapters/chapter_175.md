@@ -13,6 +13,6 @@ sequence: 175
 
 # That it was foretold that heresies would arise.
 
-93. That it was foretold that heresies would arise.
+[[CypC.treatises.175:1]] 93. That it was foretold that heresies would arise.
 
 In the first epistle of Paul to the Corinthians: “Heresies must needs be, in order that they which are approved may be made manifest among you.”

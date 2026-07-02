@@ -13,6 +13,7 @@ sequence: 249
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.249]]
 
 How our eighth combat is against the spirit of pride, and of its character.
 

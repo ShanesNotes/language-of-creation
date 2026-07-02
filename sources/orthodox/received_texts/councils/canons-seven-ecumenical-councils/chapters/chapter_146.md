@@ -12,6 +12,7 @@ sequence: 146
 ---
 
 # Canon LI.
+[[Received.canons-seven-ecumenical-councils.146]]
 
 Canon LI.
 

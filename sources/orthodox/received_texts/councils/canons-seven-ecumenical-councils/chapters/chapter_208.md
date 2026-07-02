@@ -12,6 +12,7 @@ sequence: 208
 ---
 
 # Canon X.
+[[Received.canons-seven-ecumenical-councils.208]]
 
 Canon X.
 

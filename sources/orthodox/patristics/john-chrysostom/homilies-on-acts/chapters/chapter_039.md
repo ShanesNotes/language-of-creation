@@ -12,6 +12,7 @@ sequence: 39
 ---
 
 # Homily XXXVIII on Acts xvii. 16, 17.
+[[JohnChr.homilies-on-acts.39]]
 
 Homily XXXVIII.
 

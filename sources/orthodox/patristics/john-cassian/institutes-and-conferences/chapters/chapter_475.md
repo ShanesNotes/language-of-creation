@@ -13,6 +13,7 @@ sequence: 475
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.475]]
 
 Of the fact that it is not without reason that the names of angels and archangels are given to holy and heavenly powers.
 

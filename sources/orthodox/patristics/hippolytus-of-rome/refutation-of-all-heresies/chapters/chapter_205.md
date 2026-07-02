@@ -12,6 +12,7 @@ sequence: 205
 ---
 
 # The Burning Æsculapius; Tricks with Fire.
+[[Hippol.refutation-of-all-heresies.205]]
 
 Chapter XXXIII.—The Burning Æsculapius; Tricks with Fire.
 

@@ -12,6 +12,7 @@ sequence: 78
 ---
 
 # In reply to those who ask if Christ's subsistence is create or uncreate.
+[[JohnDm.exposition-of-the-orthodox-faith.78]]
 
 Chapter V.—In reply to those who ask if Christ’s subsistence is create or uncreate.
 

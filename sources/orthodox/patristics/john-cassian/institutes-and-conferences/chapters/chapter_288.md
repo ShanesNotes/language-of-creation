@@ -12,6 +12,7 @@ sequence: 288
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.288]]
 
 A comparison with a man who is trying to hit a mark.
 

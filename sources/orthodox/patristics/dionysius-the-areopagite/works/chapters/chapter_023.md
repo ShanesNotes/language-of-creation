@@ -12,6 +12,7 @@ sequence: 23
 ---
 
 # Letter IV. To the same Gaius Therapeutes.
+[[DionAr.works.23]]
 
 LETTER IV. To the same Gaius Therapeutes.
 

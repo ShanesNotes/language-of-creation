@@ -17,6 +17,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 ---
 
 # Letter LI — To Bishop Bosporius. [2176]
+[[BasilG.letters-selected.51]]
 
 How do you think my heart was pained at hearing of the slanders heaped
 on me by some of those that feel no fear of the Judge, who "shall

@@ -13,6 +13,6 @@ sequence: 166
 
 # That the beard must not be plucked.
 
-84. That the beard must not be plucked.
+[[CypC.treatises.166:1]] 84. That the beard must not be plucked.
 
 “Ye shall not deface the figure of your beard.”

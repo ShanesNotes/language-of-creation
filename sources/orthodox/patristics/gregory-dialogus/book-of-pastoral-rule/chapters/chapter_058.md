@@ -13,6 +13,7 @@ sequence: 58
 ---
 
 # How those are to be admonished who do not even begin good things, and those who do not finish them when begun.
+[[GrgDial.book-of-pastoral-rule.58]]
 
 Chapter XXXIV.
 

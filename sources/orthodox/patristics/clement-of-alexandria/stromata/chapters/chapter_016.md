@@ -12,6 +12,7 @@ sequence: 16
 ---
 
 # Chapter III.—Against the Sophists.
+[[ClemA.stromata.16]]
 
 There is a great crowd of this description: some of them, enslaved to pleasures and willing to disbelieve, laugh at the truth which is worthy of all reverence, making sport of its barbarousness. Some others, exalting themselves, endeavour to discover calumnious objections to our words, furnishing captious questions, hunters out of paltry sayings, practicers of miserable artifices, wranglers, dealers in knotty points, as that Abderite says:—
 

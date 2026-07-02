@@ -13,6 +13,7 @@ sequence: 40
 ---
 
 # Defence of S. Basil's statement, attacked by Eunomius, that the terms 'Father' and 'The Ungenerate' can have the same meaning.
+[[GrgNy.against-eunomius.40]]
 
 §37. Defence of S. Basil’s statement, attacked by Eunomius, that the terms ‘Father’ and ‘The Ungenerate’ can have the same meaning.
 

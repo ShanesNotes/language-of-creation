@@ -13,6 +13,6 @@ sequence: 179
 
 # That we must hasten to faith and to attainment.
 
-97. That we must hasten to faith and to attainment.
+[[CypC.treatises.179:1]] 97. That we must hasten to faith and to attainment.
 
 In Solomon, in Ecclesiasticus: “Delay not to be converted to God, and do not put off from day to day; for His anger cometh suddenly.”

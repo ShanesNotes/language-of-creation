@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # Homily XXV on Acts xi. 19.
+[[JohnChr.homilies-on-acts.26]]
 
 Homily XXV.
 

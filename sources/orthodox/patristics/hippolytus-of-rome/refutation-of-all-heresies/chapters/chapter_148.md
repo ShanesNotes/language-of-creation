@@ -12,6 +12,7 @@ sequence: 148
 ---
 
 # Type of Those Born Under Libra.
+[[Hippol.refutation-of-all-heresies.148]]
 
 Chapter XXI.—Type of Those Born Under Libra.
 

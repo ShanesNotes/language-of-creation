@@ -13,6 +13,7 @@ sequence: 27
 ---
 
 # Simon's Forced Interpretation of Scripture; Plagiarizes from Heraclitus and Aristotle; Simon's System of Sensible and Intelligible Existences.
+[[Hippol.refutation-of-all-heresies.27]]
 
 Chapter IV.—Simon’s Forced Interpretation of Scripture; Plagiarizes from Heraclitus and Aristotle; Simon’s System of Sensible and Intelligible Existences.
 

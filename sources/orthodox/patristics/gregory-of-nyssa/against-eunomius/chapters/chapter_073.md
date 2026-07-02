@@ -13,6 +13,7 @@ sequence: 73
 ---
 
 # He then again admirably discusses the term πρωτότοκος as it is four times employed by the Apostle.
+[[GrgNy.against-eunomius.73]]
 
 §3. He then again admirably discusses the term πρωτότοκος as it is four times employed by the Apostle.
 

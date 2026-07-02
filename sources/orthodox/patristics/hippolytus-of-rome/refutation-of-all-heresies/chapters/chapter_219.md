@@ -12,6 +12,7 @@ sequence: 219
 ---
 
 # Trick with the Liver.
+[[Hippol.refutation-of-all-heresies.219]]
 
 Chapter XL.—Trick with the Liver.
 

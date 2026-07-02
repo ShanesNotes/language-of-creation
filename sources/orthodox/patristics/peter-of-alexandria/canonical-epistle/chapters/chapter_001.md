@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # Canon I.
+[[PetAlx.canonical-epistle.1]]
 
 The Canonical Epistle,
 

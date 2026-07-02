@@ -14,6 +14,7 @@ sequence: 60
 ---
 
 # Concerning the exhortation to be addressed many at once, that It may so aid the virtues of each among them that vices contrary to such virtues may not grow up through it.
+[[GrgDial.book-of-pastoral-rule.60]]
 
 Chapter XXXVI.
 

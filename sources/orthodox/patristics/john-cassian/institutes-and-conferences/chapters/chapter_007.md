@@ -12,6 +12,7 @@ sequence: 7
 ---
 
 #### Chapter V.
+[[JohnCas.institutes-and-conferences.7]]
 
 Of their Cords.
 

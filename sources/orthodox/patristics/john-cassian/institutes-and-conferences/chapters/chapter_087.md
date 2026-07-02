@@ -13,6 +13,7 @@ sequence: 87
 ---
 
 #### Chapter XLI.
+[[JohnCas.institutes-and-conferences.87]]
 
 The appearance of what infirmities one who lives in a Cœnobium ought to exhibit.
 

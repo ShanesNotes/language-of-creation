@@ -12,6 +12,7 @@ sequence: 313
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.313]]
 
 Of the destruction of two brethren for lack of discretion.
 

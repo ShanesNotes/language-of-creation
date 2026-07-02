@@ -15,6 +15,7 @@ sequence: 29
 ---
 
 # It will not do to apply this conception, as drawn out above, of the Father and Son to the Creation, as they insist on doing: but we must contemplate the Son apart with the Father, and believe that the Creation had its origin from a definite point.
+[[GrgNy.against-eunomius.29]]
 
 §26. It will not do to apply this conception, as drawn out above, of the Father and Son to the Creation, as they insist on doing: but we must contemplate the Son apart with the Father, and believe that the Creation had its origin from a definite point.
 

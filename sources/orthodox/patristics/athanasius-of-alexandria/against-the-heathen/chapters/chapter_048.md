@@ -12,6 +12,7 @@ sequence: 48
 ---
 
 # The similes applied to the whole Universe, seen and unseen.
+[[AthanG.against-the-heathen.48]]
 
 §44. The similes applied to the whole Universe, seen and unseen.
 

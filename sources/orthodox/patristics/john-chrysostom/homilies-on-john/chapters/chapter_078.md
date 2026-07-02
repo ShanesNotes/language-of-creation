@@ -12,6 +12,7 @@ sequence: 78
 ---
 
 # John 16.4—6
+[[JohnChr.homilies-on-john.78]]
 
 Homily LXXVIII.
 

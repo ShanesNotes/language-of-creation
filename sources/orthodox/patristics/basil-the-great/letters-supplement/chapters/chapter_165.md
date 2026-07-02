@@ -12,6 +12,7 @@ sequence: 165
 ---
 
 # To the presbyters of Samosata.
+[[BasilG.letters-supplement.165]]
 
 Letter CLXXXII.
 

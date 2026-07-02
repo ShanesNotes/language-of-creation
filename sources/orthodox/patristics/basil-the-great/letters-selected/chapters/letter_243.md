@@ -22,7 +22,7 @@ of the Churches.
 
 ### Section 1
 
-1. To his brethren truly God-beloved and very dear, and fellow
+[[BasilG.letters-selected.243:1]] 1. To his brethren truly God-beloved and very dear, and fellow
 ministers of like mind, the bishops of Gaul and Italy, Basil, bishop of
 Cæsarea in Cappadocia. Our Lord Jesus Christ, Who has deigned to style
 the universal Church of God His body, and has made us individually
@@ -48,7 +48,7 @@ language is inadequate to give a clear report of our condition.
 
 ### Section 2
 
-2. Persecution has come upon us, right honourable brethren, and
+[[BasilG.letters-selected.243:2]] 2. Persecution has come upon us, right honourable brethren, and
 persecution in the severest form. Shepherds are persecuted that their
 flocks may be scattered. And the worst of all is that those who are
 being treated ill cannot accept their sufferings in proof of their
@@ -89,7 +89,7 @@ to sacrifice before thee, and to find mercy." [3043]
 
 ### Section 3
 
-3. We are writing to those who know these things, for there is not a
+[[BasilG.letters-selected.243:3]] 3. We are writing to those who know these things, for there is not a
 region of the world which is ignorant of our calamities. Do not
 suppose that we are using these words as though to give information, or
 to recall ourselves to your recollection. We know that you could no
@@ -122,7 +122,7 @@ whereon the "light of the knowledge" of Christ has shone. [3047]
 
 ### Section 4
 
-4. Reckon then, as true disciples of the Lord, that our sufferings are
+[[BasilG.letters-selected.243:4]] 4. Reckon then, as true disciples of the Lord, that our sufferings are
 yours. We are not being attacked for the sake of riches, or glory, or
 any temporal advantages. We stand in the arena to fight for our common
 heritage, for the treasure of the sound faith, derived from our
@@ -164,7 +164,7 @@ will be recalled to recognition of the truth.
 
 ### Section 5
 
-5. Under these circumstances it would have been well for many of us to
+[[BasilG.letters-selected.243:5]] 5. Under these circumstances it would have been well for many of us to
 have travelled to your reverences, and to have individually reported
 each his own position. You may now take as a proof of the sore straits
 in which we are placed the fact that we are not even free to travel

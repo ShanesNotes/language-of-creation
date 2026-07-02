@@ -12,6 +12,7 @@ sequence: 98
 ---
 
 # Chapter XV.—The Greek Philosophy in Great Part Derived from the Barbarians.
+[[ClemA.stromata.98]]
 
 These are the times of the oldest wise men and philosophers among the Greeks. And that the most of them were barbarians by extraction, and were trained among barbarians, what need is there to say? Pythagoras is shown to have been either a Tuscan or a Tyrian. And Antisthenes was a Phrygian. And Orpheus was an Odrysian or a Thracian. The most, too, show Homer to have been an Egyptian. Thales was a Phœnician by birth, and was said to have consorted with the prophets of the Egyptians; as also Pythagoras did with the same persons, by whom he was circumcised, that he might enter the adytum and learn from the Egyptians the mystic philosophy. He held converse with the chief of the Chaldeans and the Magi; and he gave a hint of the church, now so called, in the common hall which he maintained.
 

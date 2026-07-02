@@ -13,6 +13,7 @@ sequence: 352
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.352]]
 
 That the continual fear of God must be bestowed on us by the Lord.
 

@@ -14,6 +14,7 @@ sequence: 68
 ---
 
 # Thereafter he expounds the appellation of “Son,” and of “product of generation,” and very many varieties of “sons,” of God, of men, of rams, of perdition, of light, and of day.
+[[GrgNy.against-eunomius.68]]
 
 §6. Thereafter he expounds the appellation of “Son,” and of “product of generation,” and very many varieties of “sons,” of God, of men, of rams, of perdition, of light, and of day.
 

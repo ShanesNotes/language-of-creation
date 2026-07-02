@@ -12,6 +12,7 @@ sequence: 19
 ---
 
 # Homily XVIII on Acts vii. 54.
+[[JohnChr.homilies-on-acts.19]]
 
 Homily XVIII.
 

@@ -12,6 +12,7 @@ sequence: 51
 ---
 
 # Homily XV
+[[JohnChr.homilies-on-romans-and-corinthians.51]]
 
 Homily XV.
 

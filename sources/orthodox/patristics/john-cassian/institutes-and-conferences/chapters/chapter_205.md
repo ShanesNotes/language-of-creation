@@ -12,6 +12,7 @@ sequence: 205
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.205]]
 
 Of the different ways in which accidie overcomes a monk.
 

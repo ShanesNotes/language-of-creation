@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 # The deeds of heathen deities, and particularly of Zeus.
+[[AthanG.against-the-heathen.13]]
 
 §11. The deeds of heathen deities, and particularly of Zeus.
 

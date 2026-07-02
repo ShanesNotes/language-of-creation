@@ -12,6 +12,7 @@ sequence: 54
 ---
 
 # Canon VII.
+[[Received.canons-seven-ecumenical-councils.54]]
 
 Canon VII.
 

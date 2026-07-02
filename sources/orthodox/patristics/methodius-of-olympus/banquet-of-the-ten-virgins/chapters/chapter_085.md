@@ -12,6 +12,7 @@ sequence: 85
 ---
 
 # The Lust of the Flesh and Spirit: Vice and Virtue.
+[[Meth.banquet-of-the-ten-virgins.85]]
 
 Chapter XVII.—The Lust of the Flesh and Spirit: Vice and Virtue.
 

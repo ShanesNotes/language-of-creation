@@ -12,6 +12,7 @@ sequence: 659
 ---
 
 #### Chapter XXIV.
+[[JohnCas.institutes-and-conferences.659]]
 
 How Abbot Piamun chose to hide his abstinence.
 

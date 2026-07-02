@@ -12,6 +12,7 @@ sequence: 295
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.295]]
 
 A question on perseverance in spiritual contemplation.
 

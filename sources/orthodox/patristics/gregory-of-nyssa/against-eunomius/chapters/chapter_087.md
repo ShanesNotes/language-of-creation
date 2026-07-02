@@ -16,6 +16,7 @@ sequence: 87
 ---
 
 # The sixth book shows that He Who came for man's salvation was not a mere man, as Eunomius, falsely slandering him, affirmed that the great Basil had said, but the Only-begotten Son of God, putting on human flesh, and becoming a mediator between God and man, on Whom we believe, as subject to suffering in the flesh, but impassible in His Godhead; and demonstrates the calumny of Eunomius.
+[[GrgNy.against-eunomius.87]]
 
 Book VI.
 

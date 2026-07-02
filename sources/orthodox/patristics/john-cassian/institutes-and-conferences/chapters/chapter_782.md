@@ -12,6 +12,7 @@ sequence: 782
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.782]]
 
 The answer that all things are not suitable for all men.
 

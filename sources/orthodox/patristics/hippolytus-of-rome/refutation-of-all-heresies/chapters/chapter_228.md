@@ -12,6 +12,7 @@ sequence: 228
 ---
 
 # Letters, Symbols of the Heavens.
+[[Hippol.refutation-of-all-heresies.228]]
 
 Chapter XLIII—Letters, Symbols of the Heavens.
 

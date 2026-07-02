@@ -13,6 +13,7 @@ sequence: 58
 ---
 
 # Further Progression of This Threefold Emanation; Co-Existence with the Double Triad of a Seventh Existence.
+[[Hippol.refutation-of-all-heresies.58]]
 
 Chapter VIII.—Further Progression of This Threefold Emanation; Co-Existence with the Double Triad of a Seventh Existence.
 

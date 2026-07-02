@@ -13,6 +13,7 @@ sequence: 36
 ---
 
 # Philippians 1:1,2
+[[JohnChr.pauline-epistle-homilies.36]]
 
 Homily I.
 

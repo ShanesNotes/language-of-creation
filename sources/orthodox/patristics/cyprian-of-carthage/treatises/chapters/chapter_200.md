@@ -13,6 +13,6 @@ sequence: 200
 
 # Also of Antichrist, that he will come as a man.
 
-118. Also of Antichrist, that he will come as a man.
+[[CypC.treatises.200:1]] 118. Also of Antichrist, that he will come as a man.
 
 In Isaiah: “This is the man who arouseth the earth, who disturbeth kings, who maketh the whole earth a desert.”

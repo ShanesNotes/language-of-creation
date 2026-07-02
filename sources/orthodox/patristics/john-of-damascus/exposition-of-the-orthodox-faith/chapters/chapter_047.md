@@ -13,6 +13,7 @@ sequence: 47
 ---
 
 # Concerning Christ's two natures, in opposition to those who hold that He has only one.
+[[JohnDm.exposition-of-the-orthodox-faith.47]]
 
 Chapter III.—Concerning Christ’s two natures, in opposition to those who hold that He has only one.
 

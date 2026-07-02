@@ -12,6 +12,7 @@ sequence: 668
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.668]]
 
 How we came to Diolcos and were received by Abbot Piamun.
 

@@ -12,6 +12,7 @@ sequence: 150
 ---
 
 # Pythagoras' Cosmogony; Similar to that of Empedocles.
+[[Hippol.refutation-of-all-heresies.150]]
 
 Chapter XX.—Pythagoras’ Cosmogony; Similar to that of Empedocles.
 

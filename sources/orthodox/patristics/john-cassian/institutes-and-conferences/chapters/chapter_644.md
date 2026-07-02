@@ -13,6 +13,7 @@ sequence: 644
 ---
 
 #### Chapter IX.
+[[JohnCas.institutes-and-conferences.644]]
 
 How it is often better to break one’s engagements than to fulfil them.
 

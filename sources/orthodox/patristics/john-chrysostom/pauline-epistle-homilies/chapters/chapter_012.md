@@ -13,6 +13,7 @@ sequence: 12
 ---
 
 # Ephesians 1:15-20
+[[JohnChr.pauline-epistle-homilies.12]]
 
 Homily III.
 

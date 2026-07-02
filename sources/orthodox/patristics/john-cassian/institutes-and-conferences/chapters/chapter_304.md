@@ -12,6 +12,7 @@ sequence: 304
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.304]]
 
 Of the illusion of Abbot John.
 

@@ -17,6 +17,7 @@ sequence: 83
 ---
 
 # A remarkable and original reply to these utterances, and a demonstration of the power of the Crucified, and of the fact that this subjection was of the Human Nature, not that which the Only-Begotten has from the Father. Also an explanation of the figure of the Cross, and of the appellation “Christ,” and an account of the good gifts bestowed on the Human Nature by the Godhead which was commingled with it.
+[[GrgNy.against-eunomius.83]]
 
 §3. A remarkable and original reply to these utterances, and a demonstration of the power of the Crucified, and of the fact that this subjection was of the Human Nature, not that which the Only-Begotten has from the Father. Also an explanation of the figure of the Cross, and of the appellation “Christ,” and an account of the good gifts bestowed on the Human Nature by the Godhead which was commingled with it.
 

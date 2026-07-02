@@ -12,6 +12,7 @@ sequence: 116
 ---
 
 # Chap. XIX.—Women as well as Men Capable of Perfection.
+[[ClemA.stromata.116]]
 
 In this perfection it is possible for man and woman equally to share. It is not only Moses, then, that heard from God, “I have spoken to thee once, and twice, saying, I have seen this people, and lo, it is stiff-necked. Suffer me to exterminate them, and blot out their name from under heaven; and I will make thee into a great and wonderful nation much greater than this;” who answers not regarding himself, but the common salvation: “By no means, O Lord; forgive this people their sin, or blot me out of the book of the living.” How great was his perfection, in wishing to die together with the people, rather than be saved alone!
 

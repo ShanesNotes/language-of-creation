@@ -12,6 +12,7 @@ sequence: 42
 ---
 
 # Answer to the question he is always asking, “Can He who is be begotten?”
+[[GrgNy.against-eunomius.42]]
 
 §39. Answer to the question he is always asking, “Can He who is be begotten?”
 

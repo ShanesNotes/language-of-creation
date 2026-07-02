@@ -12,6 +12,7 @@ sequence: 125
 ---
 
 # Apelles.
+[[Hippol.refutation-of-all-heresies.125]]
 
 Chapter XVI.—Apelles.
 

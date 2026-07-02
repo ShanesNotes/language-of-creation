@@ -12,6 +12,7 @@ sequence: 712
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.712]]
 
 Of the marks of satisfaction, and the removal of past sins.
 

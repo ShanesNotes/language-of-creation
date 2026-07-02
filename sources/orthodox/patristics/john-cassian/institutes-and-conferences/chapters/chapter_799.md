@@ -12,6 +12,7 @@ sequence: 799
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.799]]
 
 Of the good which an attack of temptation brings about.
 

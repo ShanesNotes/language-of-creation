@@ -37,7 +37,7 @@ Wherefore, with respect to them that are without He saith no such thing, but, �
 
 Who, for instance, was wiser than David? Yet for all that, when he had sinned he perceived it not, his lust keeping in subjection all his reasoning powers, and like some smoke filling his soul. Therefore he stood in need of a lantern from the prophet, and of words calling to his mind what he had done. Wherefore here also He brings these to him that hath sinned, to reason with him about the things he had done.
 
-2. But for what reason doth He command this one to tell him of his fault, and not another? Because this man he would endure more quietly, this, who hath been wronged, who hath been pained, who hath been despitefully used. For one doth not bear in the same way being told by another of one’s fault concerning him that hath been insulted, as by the insulted person himself, especially when this person is alone convicting him. For when he who should demand justice against him, even this one appears to be caring for his salvation, this will have more power than anything in the world to shame him.
+[[JohnChr.homilies-on-matthew.57:1]] 2. But for what reason doth He command this one to tell him of his fault, and not another? Because this man he would endure more quietly, this, who hath been wronged, who hath been pained, who hath been despitefully used. For one doth not bear in the same way being told by another of one’s fault concerning him that hath been insulted, as by the insulted person himself, especially when this person is alone convicting him. For when he who should demand justice against him, even this one appears to be caring for his salvation, this will have more power than anything in the world to shame him.
 
 Seest thou how this is done not for the sake of just punishment, but of amendment? Therefore He doth not at once command to take with him the two, but when himself hath failed; and not even then doth He send forth a multitude against him; but makes the addition no further than two, or even one; but when he has contemned these too, then and not till then He brings him out to the church.
 
@@ -61,7 +61,7 @@ Seest thou how by another motive also He puts down our enmities, and takes away 
 
 But if all things are there, and thou ask things expedient, and contribute all thine own part, and exhibit an apostolical life, and have concord and love towards thy neighbor, thou wilt obtain on thy entreaty; for the Lord is loving towards man.
 
-3. Then because He had said, “Of my Father,” in order that He might show that it is Himself that giveth, and not He who begat Him only, He added, “For wheresoever two or three are gathered together in my name, there am I in the midst of them.”
+[[JohnChr.homilies-on-matthew.57:2]] 3. Then because He had said, “Of my Father,” in order that He might show that it is Himself that giveth, and not He who begat Him only, He added, “For wheresoever two or three are gathered together in my name, there am I in the midst of them.”
 
 What then? are there not two or three gathered together in His name? There are indeed, but rarely. For not merely of the assembling doth He speak, neither this doth He require only; but most surely, as I said before also, the rest of virtue too together with this, and besides, even this itself He requires with great strictness. For what He saith is like this, “If any holds me the principal ground of his love to his neighbors, I will be with Him, if he be a virtuous man in other respects.”
 

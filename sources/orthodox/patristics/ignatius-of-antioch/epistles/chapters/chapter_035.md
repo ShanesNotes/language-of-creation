@@ -12,6 +12,7 @@ sequence: 35
 ---
 
 ### Chapter XI.—I write these things to warn you.
+[[IgnAnt.epistles.35]]
 
 These things [I address to you], my beloved, not that I know any of you to be in such a state; but, as less than any of you, I desire to guard you beforehand, that ye fall not upon the hooks of vain doctrine, but that ye attain to full assurance in regard to the birth, and passion, and resurrection which took place in the time of the government of Pontius Pilate, being truly and certainly accomplished by Jesus Christ, who is our hope, from which may no one of you ever be turned aside.
 

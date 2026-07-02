@@ -12,6 +12,7 @@ sequence: 145
 ---
 
 # To Eusebius, bishop of Samosata.
+[[BasilG.letters-supplement.145]]
 
 Letter CLXII.
 

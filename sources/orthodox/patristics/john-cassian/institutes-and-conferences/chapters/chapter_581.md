@@ -12,6 +12,7 @@ sequence: 581
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.581]]
 
 How the weak are easily moved.
 

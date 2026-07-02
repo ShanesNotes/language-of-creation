@@ -13,6 +13,7 @@ sequence: 34
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.34]]
 
 Of the services of the third, sixth, and ninth hours, which are observed in the regions of Syria.
 

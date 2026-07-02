@@ -12,6 +12,7 @@ sequence: 502
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.502]]
 
 Of the kinds of prayer to which we ought to direct ourselves.
 

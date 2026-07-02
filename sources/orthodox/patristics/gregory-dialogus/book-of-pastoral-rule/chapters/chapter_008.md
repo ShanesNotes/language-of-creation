@@ -12,6 +12,7 @@ sequence: 8
 ---
 
 # That the ruler should be always chief in action.
+[[GrgDial.book-of-pastoral-rule.8]]
 
 Chapter III.
 

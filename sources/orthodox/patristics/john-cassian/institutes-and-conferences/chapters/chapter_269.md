@@ -13,6 +13,7 @@ sequence: 269
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.269]]
 
 The instance of Joash, King of Judah, showing what was the consequence of his pride.
 

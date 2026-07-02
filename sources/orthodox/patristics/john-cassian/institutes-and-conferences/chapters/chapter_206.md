@@ -12,6 +12,7 @@ sequence: 206
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.206]]
 
 How accidie hinders the mind from all contemplation of the virtues.
 

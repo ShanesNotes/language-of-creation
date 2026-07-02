@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 ### CAPUT II.
+[[DionAr.works.2]]
 
 Concerning common and distinctive theology, and what is the Divine Union and distinction.
 

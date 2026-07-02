@@ -13,6 +13,7 @@ sequence: 84
 ---
 
 # 1 Timothy 1:12-14
+[[JohnChr.pauline-epistle-homilies.84]]
 
 Homily III.
 

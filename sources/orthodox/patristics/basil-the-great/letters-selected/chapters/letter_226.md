@@ -53,7 +53,7 @@ actions. [2915]
 
 ### Section 2
 
-2. Nevertheless before a fair judge the facts themselves are a
+[[BasilG.letters-selected.226:1]] 2. Nevertheless before a fair judge the facts themselves are a
 sufficient demonstration of the truth. Wherefore, even if I be silent,
 you can look at events. The very men who are now indicting me for
 heterodoxy have been seen openly numbered with the heretical faction.
@@ -99,7 +99,7 @@ throughout the world--at least, that is, wherever they could.
 
 ### Section 3
 
-3. But of course this is not the real cause of our separation. It was
+[[BasilG.letters-selected.226:2]] 3. But of course this is not the real cause of our separation. It was
 when they found that they would recommend themselves to Euzoius [2920]
 if they were alienated from me, that they devised these pretences. The
 object was to find some ground of recommendation with the authorities
@@ -138,7 +138,7 @@ slanders against me be ready for the judgment. "The Lord is at hand."
 
 ### Section 4
 
-4. If any one in Syria is writing, this is nothing to me. For it is
+[[BasilG.letters-selected.226:3]] 4. If any one in Syria is writing, this is nothing to me. For it is
 said "By thy words thou shalt be justified, and by thy words thou shalt
 be condemned." [2926] Let my own words judge me. Let no one condemn
 me for other men's errors nor adduce letters written twenty years ago

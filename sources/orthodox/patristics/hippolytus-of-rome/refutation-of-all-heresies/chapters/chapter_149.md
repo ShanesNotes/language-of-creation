@@ -13,6 +13,7 @@ sequence: 149
 ---
 
 # The Cosmogony of Justinus an Allegorical Explanation of Herodotus' Legend of Hercules.
+[[Hippol.refutation-of-all-heresies.149]]
 
 Chapter XX.—The Cosmogony of Justinus an Allegorical Explanation of Herodotus’ Legend of Hercules.
 

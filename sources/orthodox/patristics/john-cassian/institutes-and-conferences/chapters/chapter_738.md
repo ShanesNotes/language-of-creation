@@ -12,6 +12,7 @@ sequence: 738
 ---
 
 #### Chapter XXIV.
+[[JohnCas.institutes-and-conferences.738]]
 
 A question on the different ways of keeping Lent.
 

@@ -12,6 +12,7 @@ sequence: 77
 ---
 
 # Homily XLI
+[[JohnChr.homilies-on-romans-and-corinthians.77]]
 
 Homily XLI.
 

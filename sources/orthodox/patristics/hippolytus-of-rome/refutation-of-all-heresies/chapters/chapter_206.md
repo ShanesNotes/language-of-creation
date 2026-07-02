@@ -12,6 +12,7 @@ sequence: 206
 ---
 
 # Valentinus Convicted of Plagiarisms from Plato.
+[[Hippol.refutation-of-all-heresies.206]]
 
 Chapter XXXII.—Valentinus Convicted of Plagiarisms from Plato.
 

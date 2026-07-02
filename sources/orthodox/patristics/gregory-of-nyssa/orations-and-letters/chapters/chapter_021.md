@@ -12,6 +12,7 @@ sequence: 21
 ---
 
 # To Flavian.
+[[GrgNy.orations-and-letters.21]]
 
 Letter XVIII.—To Flavian.
 

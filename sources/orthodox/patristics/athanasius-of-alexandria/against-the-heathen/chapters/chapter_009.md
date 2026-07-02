@@ -14,6 +14,7 @@ sequence: 9
 ---
 
 # Refutation of dualism from reason. Impossibility of two Gods. The truth as to evil is that which the Church teaches: that it originates, and resides, in the perverted choice of the darkened soul.
+[[AthanG.against-the-heathen.9]]
 
 §7. Refutation of dualism from reason. Impossibility of two Gods. The truth as to evil is that which the Church teaches: that it originates, and resides, in the perverted choice of the darkened soul.
 

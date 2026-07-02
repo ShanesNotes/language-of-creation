@@ -12,6 +12,7 @@ sequence: 21
 ---
 
 # Homily XX on Acts ix. 10, 12.
+[[JohnChr.homilies-on-acts.21]]
 
 Homily XX.
 

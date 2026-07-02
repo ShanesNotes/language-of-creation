@@ -14,6 +14,7 @@ sequence: 45
 ---
 
 # Conduct of Callistus and Zephyrinus in the Matter of Noetianism; Avowed Opinion of Zephyrinus Concerning Jesus Christ; Disapproval of Hippolytus; As a Contemporaneous Event, Hippolytus Competent to Explain It.
+[[Hippol.refutation-of-all-heresies.45]]
 
 Chapter VI.—Conduct of Callistus and Zephyrinus in the Matter of Noetianism; Avowed Opinion of Zephyrinus Concerning Jesus Christ; Disapproval of Hippolytus; As a Contemporaneous Event, Hippolytus Competent to Explain It.
 

@@ -12,6 +12,7 @@ sequence: 583
 ---
 
 #### Chapter VIII.
+[[JohnCas.institutes-and-conferences.583]]
 
 Of spiritual knowledge.
 

@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # John 5.31,32
+[[JohnChr.homilies-on-john.40]]
 
 Homily XL.
 

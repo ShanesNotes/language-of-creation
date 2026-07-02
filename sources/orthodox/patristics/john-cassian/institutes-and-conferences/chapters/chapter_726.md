@@ -12,6 +12,7 @@ sequence: 726
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.726]]
 
 The answer on the nature of things good, bad, and indifferent.
 

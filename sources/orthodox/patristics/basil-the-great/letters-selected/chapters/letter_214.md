@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. When I heard that your excellency had again been compelled to take
+[[BasilG.letters-selected.214:1]] 1. When I heard that your excellency had again been compelled to take
 part in public affairs, I was straightway distressed (for the truth
 must be told) at the thought of how contrary to your mind it must be
 that you after once giving up the anxieties of official life, and
@@ -36,7 +36,7 @@ your excellency once again before I depart this life.
 
 ### Section 2
 
-2. But a further rumour has reached me that you are in Antioch, and
+[[BasilG.letters-selected.214:2]] 2. But a further rumour has reached me that you are in Antioch, and
 are transacting the business in hand with the chief authorities. And,
 besides this, I have heard that the brethren who are of the party of
 Paulinus are entering on some discussion with your excellency on the
@@ -70,7 +70,7 @@ as in communion with the saints.
 
 ### Section 3
 
-3. Consider well, my excellent friend, that the falsifiers of the
+[[BasilG.letters-selected.214:3]] 3. Consider well, my excellent friend, that the falsifiers of the
 truth, who have introduced the Arian schism as an innovation on the
 sound faith of the Fathers, advance no other reason for refusing to
 accept the pious opinion of the Fathers than the meaning of the
@@ -101,7 +101,7 @@ us?
 
 ### Section 4
 
-4. The non-identity of hypostasis and ousia is, I take it, suggested
+[[BasilG.letters-selected.214:4]] 4. The non-identity of hypostasis and ousia is, I take it, suggested
 even by our western brethren, where, from a suspicion of the inadequacy
 of their own language, they have given the word ousia in the Greek, to
 the end that any possible difference of meaning might be preserved in

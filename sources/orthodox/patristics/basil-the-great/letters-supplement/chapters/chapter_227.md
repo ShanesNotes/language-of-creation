@@ -12,6 +12,7 @@ sequence: 227
 ---
 
 # To Eusebius, in exile.
+[[BasilG.letters-supplement.227]]
 
 Letter CCLXVIII.
 

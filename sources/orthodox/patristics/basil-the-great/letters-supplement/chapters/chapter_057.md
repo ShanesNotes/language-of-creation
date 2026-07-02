@@ -12,6 +12,7 @@ sequence: 57
 ---
 
 # To Athanasius, bishop of Alexandria.
+[[BasilG.letters-supplement.57]]
 
 Letter LXVII.
 

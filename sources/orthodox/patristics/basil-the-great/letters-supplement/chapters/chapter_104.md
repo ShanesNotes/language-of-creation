@@ -12,6 +12,7 @@ sequence: 104
 ---
 
 # To the heretic Simplicia.
+[[BasilG.letters-supplement.104]]
 
 Letter CXV.
 

@@ -13,6 +13,7 @@ sequence: 545
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.545]]
 
 Abbot Chæremon’s statement that faults can be overcome in three ways.
 

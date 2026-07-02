@@ -13,6 +13,7 @@ sequence: 131
 ---
 
 #### Chapter XLI.
+[[JohnCas.institutes-and-conferences.131]]
 
 The saying of Abbot Macarius of the behaviour of a monk as one who was to live for a long while, and as one who was daily at the point of death.
 

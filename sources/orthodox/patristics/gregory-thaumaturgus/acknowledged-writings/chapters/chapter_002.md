@@ -11,6 +11,8 @@ no_ingestion_performed: true
 sequence: 2
 ---
 
+[[GrgThau.acknowledged-writings.2]]
+
 A Metaphrase of the Book of Ecclesiastes.
 
 Chapter I.

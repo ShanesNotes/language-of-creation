@@ -13,6 +13,7 @@ sequence: 90
 ---
 
 # Chapter XIII.—Degrees of Glory in Heaven Corresponding with the Dignities of the Church Below.
+[[ClemA.stromata.90]]
 
 He, then, who has first moderated his passions and trained himself for impassibility, and developed to the beneficence of gnostic perfection, is here equal to the angels. Luminous already, and like the sun shining in the exercise of beneficence, he speeds by righteous knowledge through the love of God to the sacred abode, like as the apostles. Not that they became apostles through being chosen for some distinguished peculiarity of nature, since also Judas was chosen along with them. But they were capable of becoming apostles on being chosen by Him who foresees even ultimate issues. Matthias, accordingly, who was not chosen along with them, on showing himself worthy of becoming an apostle, is substituted for Judas.
 

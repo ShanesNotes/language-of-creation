@@ -12,6 +12,7 @@ sequence: 37
 ---
 
 # Concerning Energy.
+[[JohnDm.exposition-of-the-orthodox-faith.37]]
 
 Chapter XXIII.—Concerning Energy.
 

@@ -12,6 +12,7 @@ sequence: 97
 ---
 
 # Canon III.
+[[Received.canons-seven-ecumenical-councils.97]]
 
 Canon III.
 

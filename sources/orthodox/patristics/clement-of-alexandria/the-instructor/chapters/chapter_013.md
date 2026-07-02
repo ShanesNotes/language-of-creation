@@ -12,6 +12,7 @@ sequence: 13
 ---
 
 ### Elucidations.
+[[ClemA.the-instructor.13]]
 
 (Pædagogue, book II. chap. 3, p. 247.)
 

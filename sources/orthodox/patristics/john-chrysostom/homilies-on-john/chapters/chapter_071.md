@@ -12,6 +12,7 @@ sequence: 71
 ---
 
 # John 13
+[[JohnChr.homilies-on-john.71]]
 
 Homily LXXI.
 

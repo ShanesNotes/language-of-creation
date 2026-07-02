@@ -13,6 +13,7 @@ sequence: 65
 ---
 
 # 1 Thessalonians 1:1-3
+[[JohnChr.pauline-epistle-homilies.65]]
 
 homilies of St. John Chrysostom,
 

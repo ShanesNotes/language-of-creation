@@ -12,6 +12,7 @@ sequence: 106
 ---
 
 # Chapter XVII.—Passages from Clement’s Epistle to the Corinthians on Martyrdom.
+[[ClemA.stromata.106]]
 
 Moreover, in the Epistle to the Corinthians, the Apostle Clement also, drawing a picture of the Gnostic, says: “For who that has sojourned among you has not proved your perfect and firm faith? and has not admired your sound and gentle piety? and has not celebrated the munificent style of your hospitality? and has not felicitated your complete and sure knowledge? For ye did all things impartially, and walked in the ordinances of God;” and so forth.
 

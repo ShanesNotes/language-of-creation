@@ -13,6 +13,7 @@ sequence: 25
 ---
 
 # Another Method of Fixing the Horoscope at Birth; Equally Futile; Use of the Clepsydra in Astrology; The Predictions of the Chaldeans Not Verified.
+[[Hippol.refutation-of-all-heresies.25]]
 
 Chapter V.—Another Method of Fixing the Horoscope at Birth; Equally Futile; Use of the Clepsydra in Astrology; The Predictions of the Chaldeans Not Verified.
 

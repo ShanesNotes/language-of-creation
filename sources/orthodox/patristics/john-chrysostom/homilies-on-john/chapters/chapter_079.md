@@ -12,6 +12,7 @@ sequence: 79
 ---
 
 # John 16.16,17
+[[JohnChr.homilies-on-john.79]]
 
 Homily LXXIX.
 

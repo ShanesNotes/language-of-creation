@@ -16,6 +16,7 @@ sequence: 106
 ---
 
 # He further shows that the pretemporal generation of the Son is not the subject of influences drawn from ordinary and carnal generation, but is without beginning and without end, and not according to the fabrications constructed by Eunomius, in ignorance of His power, from the statements of Plato concerning the soul and from the sabbath rest of the Hebrews.
+[[GrgNy.against-eunomius.106]]
 
 §3. He further shows that the pretemporal generation of the Son is not the subject of influences drawn from ordinary and carnal generation, but is without beginning and without end, and not according to the fabrications constructed by Eunomius, in ignorance of His power, from the statements of Plato concerning the soul and from the sabbath rest of the Hebrews.
 

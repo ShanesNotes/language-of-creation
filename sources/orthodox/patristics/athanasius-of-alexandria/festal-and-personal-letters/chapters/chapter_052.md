@@ -12,6 +12,7 @@ sequence: 52
 ---
 
 # Memorandum.
+[[AthanG.festal-and-personal-letters.52]]
 
 Memorandum.—On other Letters ascribed to Athanasius.
 

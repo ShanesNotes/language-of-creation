@@ -12,6 +12,7 @@ sequence: 201
 ---
 
 #### Chapter XIII.
+[[JohnCas.institutes-and-conferences.201]]
 
 The means by which we can root out dejection from our hearts.
 

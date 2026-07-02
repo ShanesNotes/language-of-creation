@@ -14,6 +14,7 @@ sequence: 29
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.29]]
 
 Of the discreet rule by which every one must retire to his cell after the close of the prayers; and of the rebuke to which any one who does otherwise is subject.
 

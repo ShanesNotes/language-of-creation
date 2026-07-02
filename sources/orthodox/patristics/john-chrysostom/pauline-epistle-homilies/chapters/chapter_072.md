@@ -13,6 +13,7 @@ sequence: 72
 ---
 
 # 1 Thessalonians 4:15-17
+[[JohnChr.pauline-epistle-homilies.72]]
 
 Homily VIII.
 

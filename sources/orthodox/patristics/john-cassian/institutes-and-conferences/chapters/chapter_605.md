@@ -12,6 +12,7 @@ sequence: 605
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.605]]
 
 A revelation on the trial of perfect chastity.
 

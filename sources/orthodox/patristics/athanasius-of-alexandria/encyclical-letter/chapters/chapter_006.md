@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # Retirement of Athanasius, and tyranny of Gregory and Philagrius.
+[[AthanG.encyclical-letter.6]]
 
 §5. Retirement of Athanasius, and tyranny of Gregory and Philagrius.
 

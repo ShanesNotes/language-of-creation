@@ -12,6 +12,7 @@ sequence: 152
 ---
 
 # Basil to Gregory.
+[[BasilG.letters-supplement.152]]
 
 Letter CLXIX.
 

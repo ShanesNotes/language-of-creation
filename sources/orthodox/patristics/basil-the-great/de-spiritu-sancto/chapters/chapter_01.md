@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. Your desire for information, my right well-beloved and most deeply
+[[BasilG.de-spiritu-sancto.1:1]] 1. Your desire for information, my right well-beloved and most deeply
 respected brother Amphilochius, I highly commend, and not less your
 industrious energy. I have been exceedingly delighted at the care and
 watchfulness shewn in the expression of your opinion that of all the
@@ -48,7 +48,7 @@ controversy.
 
 ### Section 2
 
-2. If "To the fool on his asking for wisdom, wisdom shall be
+[[BasilG.de-spiritu-sancto.1:2]] 2. If "To the fool on his asking for wisdom, wisdom shall be
 reckoned," [706] at how high a price shall we value "the wise hearer"
 who is quoted by the Prophet in the same verse with "the admirable
 counsellor"? [707] It is right, I ween, to hold him worthy of all
@@ -111,7 +111,7 @@ moment revert to the origin of the question before us.
 
 ### Section 3
 
-3. Lately when praying with the people, and using the full doxology to
+[[BasilG.de-spiritu-sancto.1:3]] 3. Lately when praying with the people, and using the full doxology to
 God the Father in both forms, at one time "with the Son together with
 the Holy Ghost," and at another "through the Son in the Holy Ghost," I
 was attacked by some of those present on the ground that I was

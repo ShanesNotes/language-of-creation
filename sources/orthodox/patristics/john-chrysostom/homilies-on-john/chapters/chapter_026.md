@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # John 3.6
+[[JohnChr.homilies-on-john.26]]
 
 Homily XXVI.
 

@@ -12,6 +12,7 @@ sequence: 287
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.287]]
 
 Of Abbot Moses’ question on the aforesaid statement.
 

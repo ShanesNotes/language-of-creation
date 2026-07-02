@@ -12,6 +12,7 @@ sequence: 49
 ---
 
 # John 7.9,10
+[[JohnChr.homilies-on-john.49]]
 
 Homily XLIX.
 

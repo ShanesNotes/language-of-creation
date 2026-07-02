@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # Chapter VI.
+[[AnatAlx.paschal-canon.6]]
 
 VI.
 

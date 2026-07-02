@@ -12,6 +12,7 @@ sequence: 81
 ---
 
 #### Chapter XXXV.
+[[JohnCas.institutes-and-conferences.81]]
 
 How the fear of the Lord is our cross.
 

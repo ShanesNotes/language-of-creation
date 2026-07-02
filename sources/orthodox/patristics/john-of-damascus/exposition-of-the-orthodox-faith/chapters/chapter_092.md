@@ -12,6 +12,7 @@ sequence: 92
 ---
 
 # That God is not the cause of evils.
+[[JohnDm.exposition-of-the-orthodox-faith.92]]
 
 Chapter XIX.—That Godis not the cause of evils.
 

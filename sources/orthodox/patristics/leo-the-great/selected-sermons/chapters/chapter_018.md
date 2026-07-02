@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 # On the Feast of the Epiphany, III.
+[[LeoG.selected-sermons.18]]
 
 Sermon XXXIII.
 

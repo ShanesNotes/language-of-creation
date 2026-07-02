@@ -14,6 +14,7 @@ sequence: 51
 ---
 
 # He next marvellously overthrows the unintelligible statements of Eunomius which assert that the essence of the Father is not separated or divided, and does not become anything else.
+[[GrgNy.against-eunomius.51]]
 
 §5. He next marvellously overthrows the unintelligible statements of Eunomius which assert that the essence of the Father is not separated or divided, and does not become anything else.
 

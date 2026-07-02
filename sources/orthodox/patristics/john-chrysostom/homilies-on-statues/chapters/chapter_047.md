@@ -12,6 +12,7 @@ sequence: 47
 ---
 
 # To Innocent, Bishop of Rome, Greeting in the Lord.
+[[JohnChr.homilies-on-statues.47]]
 
 to innocent, bishop of rome, greeting in the lord.
 

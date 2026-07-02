@@ -13,6 +13,7 @@ sequence: 526
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.526]]
 
 Of Abbot Sarapion and the heresy of the Anthropomorphites into which he fell in the error of simplicity.
 

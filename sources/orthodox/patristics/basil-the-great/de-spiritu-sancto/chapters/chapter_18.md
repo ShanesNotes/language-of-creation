@@ -24,7 +24,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 44
 
-44. In delivering the formula of the Father, the Son, and the Holy
+[[BasilG.de-spiritu-sancto.18:1]] 44. In delivering the formula of the Father, the Son, and the Holy
 Ghost, [1086] our Lord did not connect the gift with number. He did
 not say "into First, Second, and Third," [1087] nor yet "into one, two,
 and three, but He gave us the boon of the knowledge of the faith which
@@ -49,7 +49,7 @@ ignorant arithmetic carry us away to the idea of a plurality of Gods.
 
 ### Section 45
 
-45. For we do not count by way of addition, gradually making increase
+[[BasilG.de-spiritu-sancto.18:2]] 45. For we do not count by way of addition, gradually making increase
 from unity to multitude, and saying one, two, and three,--nor yet
 first, second, and third. For "I," God, "am the first, and I am the
 last." [1088] And hitherto we have never, even at the present time,
@@ -86,7 +86,7 @@ to the Father and to the Son as unit has affinity with unit.
 
 ### Section 46
 
-46. And it is not from this source alone that our proofs of the
+[[BasilG.de-spiritu-sancto.18:3]] 46. And it is not from this source alone that our proofs of the
 natural communion are derived, but from the fact that He is moreover
 said to be "of God;" [1093] not indeed in the sense in which "all
 things are of God," [1094] but in the sense of proceeding out of God,
@@ -124,7 +124,7 @@ be forgiven unto men." [1105]
 
 ### Section 47
 
-47. And when, by means of the power that enlightens us, we fix our
+[[BasilG.de-spiritu-sancto.18:4]] 47. And when, by means of the power that enlightens us, we fix our
 eyes on the beauty of the image of the invisible God, and through the
 image are led up to the supreme beauty of the spectacle of the
 archetype, then, I ween, is with us inseparably the Spirit of

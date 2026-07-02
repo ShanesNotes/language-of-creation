@@ -20,7 +20,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 6
 
-6. We acknowledge that the word of truth has in many places made use
+[[BasilG.de-spiritu-sancto.4:1]] 6. We acknowledge that the word of truth has in many places made use
 of these expressions; yet we absolutely deny that the freedom of the
 Spirit is in bondage to the pettiness of Paganism. On the contrary, we
 maintain that Scripture varies its expressions as occasion requires,

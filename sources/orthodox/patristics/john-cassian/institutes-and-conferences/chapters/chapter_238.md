@@ -13,6 +13,7 @@ sequence: 238
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.238]]
 
 An instance showing how King Hezekiah was overthrown by the dart of vainglory.
 

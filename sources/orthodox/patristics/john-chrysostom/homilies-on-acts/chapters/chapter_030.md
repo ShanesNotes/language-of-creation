@@ -12,6 +12,7 @@ sequence: 30
 ---
 
 # Homily XXIX on Acts xiii. 16, 17.
+[[JohnChr.homilies-on-acts.30]]
 
 Homily XXIX.
 

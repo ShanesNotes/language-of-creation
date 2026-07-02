@@ -12,6 +12,7 @@ sequence: 27
 ---
 
 #### Similitude Tenth.
+[[Received.shepherd-of-hermas.27]]
 
 After I had fully written down this book, that messenger who had delivered me to the Shepherd came into the house in which I was, and sat down upon a couch, and the Shepherd stood on his right hand. He then called me, and spoke to me as follows: “I have delivered you and your house to the Shepherd, that you may be protected by him.” “Yes, sir,” I said. “If you wish, therefore, to be protected,” he said, “from all annoyance, and from all harsh treatment, and to have success in every good work and word, and to possess all the virtues of righteousness, walk in these commandments which he has given you, and you will be able to subdue all wickedness. For if you keep those commandments, every desire and pleasure of the world will be subject to you, and success will attend you in every good work. Take unto yourself his experience and moderation, and say to all that he is in great honour and dignity with God, and that he is a president with great power, and mighty in his office. To him alone throughout the whole world is the power of repentance assigned. Does he seem to you to be powerful? But you despise his experience, and the moderation which he exercises towards you.”
 

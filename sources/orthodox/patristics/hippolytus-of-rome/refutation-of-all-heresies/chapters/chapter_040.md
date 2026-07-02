@@ -12,6 +12,7 @@ sequence: 40
 ---
 
 # Practical Absurdity of the Chaldaic Art; Development of the Art.
+[[Hippol.refutation-of-all-heresies.40]]
 
 Chapter VII.—Practical Absurdity of the Chaldaic Art; Development of the Art.
 

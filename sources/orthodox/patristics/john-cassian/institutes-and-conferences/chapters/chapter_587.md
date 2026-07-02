@@ -13,6 +13,7 @@ sequence: 587
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.587]]
 
 A question how we can attain to forgetfulness of the cares of this world.
 

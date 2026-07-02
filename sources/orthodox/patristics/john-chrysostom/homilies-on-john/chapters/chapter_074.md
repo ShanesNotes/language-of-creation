@@ -12,6 +12,7 @@ sequence: 74
 ---
 
 # John 14.8,9
+[[JohnChr.homilies-on-john.74]]
 
 Homily LXXIV.
 

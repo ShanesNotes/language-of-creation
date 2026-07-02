@@ -13,6 +13,7 @@ sequence: 21
 ---
 
 # He has no reason for distinguishing a plurality of beings in the Trinity. He offers no demonstration that it is so.
+[[GrgNy.against-eunomius.21]]
 
 §18. He has no reason for distinguishing a plurality of beings in the Trinity. He offers no demonstration that it is so.
 

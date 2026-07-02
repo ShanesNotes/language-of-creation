@@ -12,6 +12,7 @@ sequence: 242
 ---
 
 # Marcus and Colarbasus Refuted by Irenæus.
+[[Hippol.refutation-of-all-heresies.242]]
 
 Chapter L.—Marcus and Colarbasus Refuted by Irenæus.
 

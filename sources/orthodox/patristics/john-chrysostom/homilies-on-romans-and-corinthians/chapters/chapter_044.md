@@ -12,6 +12,7 @@ sequence: 44
 ---
 
 # Homily VIII
+[[JohnChr.homilies-on-romans-and-corinthians.44]]
 
 Homily VIII.
 

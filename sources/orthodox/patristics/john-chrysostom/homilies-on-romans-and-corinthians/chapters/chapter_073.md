@@ -12,6 +12,7 @@ sequence: 73
 ---
 
 # Homily XXXVII
+[[JohnChr.homilies-on-romans-and-corinthians.73]]
 
 Homily XXXVII.
 

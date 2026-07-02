@@ -12,6 +12,7 @@ sequence: 95
 ---
 
 # Homily XIV
+[[JohnChr.homilies-on-romans-and-corinthians.95]]
 
 Homily XIV.
 

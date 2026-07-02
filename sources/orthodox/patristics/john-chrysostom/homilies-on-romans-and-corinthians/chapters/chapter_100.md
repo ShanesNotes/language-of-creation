@@ -12,6 +12,7 @@ sequence: 100
 ---
 
 # Homily XIX
+[[JohnChr.homilies-on-romans-and-corinthians.100]]
 
 Homily XIX.
 

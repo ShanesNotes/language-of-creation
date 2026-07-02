@@ -13,6 +13,7 @@ sequence: 16
 ---
 
 # Ephesians 3:8-11
+[[JohnChr.pauline-epistle-homilies.16]]
 
 Homily VII.
 

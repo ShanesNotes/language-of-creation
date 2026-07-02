@@ -13,6 +13,7 @@ sequence: 359
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.359]]
 
 An investigation of the origin of a sudden change of feeling from inexpressible joy to extreme dejection of mind.
 

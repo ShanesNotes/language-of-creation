@@ -12,6 +12,7 @@ sequence: 81
 ---
 
 # Chapter XII.—Twofold Faith.
+[[ClemA.stromata.81]]
 
 Faith as also Time being double, we shall find virtues in pairs both dwelling together. For memory is related to past time, hope to future. We believe that what is past did, and that what is future will take place. And, on the other hand, we love, persuaded by faith that the past was as it was, and by hope expecting the future. For in everything love attends the Gnostic, who knows one God. “And, behold, all things which He created were very good.” He both knows and admires. Godliness adds length of life; and the fear of the Lord adds days. As, then, the days are a portion of life in its progress, so also fear is the beginning of love, becoming by development faith, then love. But it is not as I fear and hate a wild beast (since fear is twofold) that I fear the father, whom I fear and love at once. Again, fearing lest I be punished, I love myself in assuming fear. He who fears to offend his father, loves himself. Blessed then is he who is found possessed of faith, being, as he is, composed of love and fear. And faith is power in order to salvation, and strength to eternal life. Again, prophecy is foreknowledge; and knowledge the understanding of prophecy; being the knowledge of those things known before by the Lord who reveals all things.
 

@@ -13,6 +13,7 @@ sequence: 456
 ---
 
 #### Chapter XXXI.
+[[JohnCas.institutes-and-conferences.456]]
 
 On the fact that those men are more to be pitied to whom it is not given to be subjected to those temporal temptations.
 

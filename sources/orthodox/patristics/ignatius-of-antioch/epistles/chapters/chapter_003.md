@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 ### Chapter II.—Congratulations and entreaties.
+[[IgnAnt.epistles.3]]
 
 As to my fellow-servant Burrhus, your deacon in regard to God and blessed in all things, I beg that he may continue longer, both for your honour and that of your bishop. And Crocus also, worthy both of God and you, whom I have received as the manifestation of your love, hath in all things refreshed me, as the Father of our Lord Jesus Christ shall also refresh him; together with Onesimus, and Burrhus, and Euplus, and Fronto, by means of whom, I have, as to love, beheld all of you. May I always have joy of you, if indeed I be worthy of it. It is therefore befitting that you should in every way glorify Jesus Christ, who hath glorified you, that by a unanimous obedience “ye may be perfectly joined together in the same mind, and in the same judgment, and may all speak the same thing concerning the same thing,” and that, being subject to the bishop and the presbytery, ye may in all respects be sanctified.
 

@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 # Homily VII on Rom. iii. 9-18.
+[[JohnChr.homilies-on-romans-and-corinthians.10]]
 
 Homily VII.
 

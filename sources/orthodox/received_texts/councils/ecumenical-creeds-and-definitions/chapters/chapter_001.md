@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 # The Nicene Creed
+[[Received.ecumenical-creeds-and-definitions.1]]
 
 The Nicene Creed.
 

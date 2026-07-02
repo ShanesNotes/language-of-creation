@@ -13,6 +13,7 @@ sequence: 112
 ---
 
 # Titus 1:1-4
+[[JohnChr.pauline-epistle-homilies.112]]
 
 homilies of St. John Chrysostom,
 

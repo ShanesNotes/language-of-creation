@@ -12,6 +12,7 @@ sequence: 69
 ---
 
 ### Chapter IV.—Have but one Eucharist, etc.
+[[IgnAnt.epistles.69]]
 
 Take ye heed, then, to have but one Eucharist. For there is one flesh of our Lord Jesus Christ, and one cup to [show forth] the unity of His blood; one altar; as there is one bishop, along with the presbytery and deacons, my fellow-servants: that so, whatsoever ye do, ye may do it according to [the will of] God.
 

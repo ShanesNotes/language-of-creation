@@ -12,6 +12,7 @@ sequence: 21
 ---
 
 # Hebrews 10.26,27
+[[JohnChr.homilies-on-hebrews.21]]
 
 Homily XX.
 

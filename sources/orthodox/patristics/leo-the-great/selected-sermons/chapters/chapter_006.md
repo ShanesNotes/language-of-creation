@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # On the Fast of The Tenth Month, I.
+[[LeoG.selected-sermons.6]]
 
 Sermon XII.
 

@@ -13,6 +13,7 @@ sequence: 55
 ---
 
 # How those are to be admonished who praise the unlawful things of which they are conscious, and those who while condemning them, in no wise guard against them.
+[[GrgDial.book-of-pastoral-rule.55]]
 
 Chapter XXXI.
 

@@ -30,23 +30,23 @@ raw_files:
   bytes: 2649357
 cleaned_files:
 - path: chapters/homily_01.md
-  sha256: f5c1c01443507ddc5d831e02d510ad31d3ed54b30e9d3f04f9939cf6875ceefa
+  sha256: 8b95a1d25ead11c81f27a778ff22ef79e34921264745057b46e9f055903bdaf7
 - path: chapters/homily_02.md
-  sha256: 558152977abbcde30e2bec90ace146c1324026f9376cd09e85b4b2b934b934ee
+  sha256: 33407e8c9c7c0b71b9f2afc78297b842fe02811c54903519c69c6ebb7e90cde6
 - path: chapters/homily_03.md
-  sha256: 8f18282bc2986c3669a9e98ad779871beed0836f6f1a78bf270982138ec2a3a3
+  sha256: b2f0dab50e15b95e7d80688d3635b98548429e2fad9f67abcec5ec33717a61b7
 - path: chapters/homily_04.md
-  sha256: 161da8fdec34a64ab3f80ce37aca71717cbb976e0a725a64705e634acee65fa3
+  sha256: 149665c36f198a19bc03dd161e3054df7ab6de992ec1c3254a004bb2ff16cdcc
 - path: chapters/homily_05.md
-  sha256: 750d229d0c2c1d8b562aae815b1431236a214f9951e4fd8703acdf7a05e92120
+  sha256: 94dd5f71b26c8150a1edeb948a422f872211c0ec48f79f1b9197581c4df73242
 - path: chapters/homily_06.md
-  sha256: 5da4c1dc2f0078d3284014ca63a6c9025a46bec24f248cd01be5f530984288f6
+  sha256: 3fa6f280e8d67dde038c7b7ed6e85a30a2ff9137da3628fe4fbc0515d2daab57
 - path: chapters/homily_07.md
-  sha256: 0013a9015eecf7d9d87280bf9f0a4e594b2c27d51c386952e7bf0f4368eab624
+  sha256: 982f320313f0c31f83e10600c74a9d9e01af64c36113732feb6b72f6b082606d
 - path: chapters/homily_08.md
-  sha256: 8de4160b3df7bb7bb7513666c0abc38627cec1d05aa7504a99da2df8fb376284
+  sha256: 1b8ed13d92f4bf715c60c79545e1b9bcdf5789703a30e36a896b6113e6952ebe
 - path: chapters/homily_09.md
-  sha256: 703139f014311eb2fffd8b65a104471e198a0f35882542403095d5924359c991
+  sha256: 62e004db0964e153b6a89fd5d6d0ffaa8f3f397d17c9509ad3e7e86a148fb7f5
 - path: notes.md
   sha256: 4d11d16d6e74f114f874c1140068728bb72220e61bc566d40f78b21cce45fed3
 cleanup_status: cleaned
@@ -61,6 +61,7 @@ cleanup_operations:
 - cleaned_file_checksums_refreshed
 - bare_a_grave_mojibake_repair
 - g004_dco_patrologia_source_apparatus_moved_to_notes
+- citation_anchors_added
 notes_policy: translator/editor notes separated
 notes_extracted: true
 repo_status: prepared_not_ingested

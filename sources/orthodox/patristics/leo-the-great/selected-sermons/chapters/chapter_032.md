@@ -12,6 +12,7 @@ sequence: 32
 ---
 
 # On the Passion, XII.: preached on Wednesday.
+[[LeoG.selected-sermons.32]]
 
 Sermon LXIII.
 

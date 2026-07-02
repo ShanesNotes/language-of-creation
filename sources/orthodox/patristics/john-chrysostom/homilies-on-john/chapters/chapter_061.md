@@ -12,6 +12,7 @@ sequence: 61
 ---
 
 # John 10.22–24
+[[JohnChr.homilies-on-john.61]]
 
 Homily LXI.
 

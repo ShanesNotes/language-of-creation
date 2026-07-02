@@ -12,6 +12,7 @@ sequence: 84
 ---
 
 # Matthew XXVII. 45-48.
+[[JohnChr.homilies-on-matthew.84]]
 
 Homily LXXXVIII.
 

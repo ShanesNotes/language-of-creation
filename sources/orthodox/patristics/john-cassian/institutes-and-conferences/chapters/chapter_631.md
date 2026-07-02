@@ -13,6 +13,7 @@ sequence: 631
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.631]]
 
 A question how he can be strong who does not always support the weak.
 

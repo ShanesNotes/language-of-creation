@@ -13,6 +13,7 @@ sequence: 59
 ---
 
 # How those are to be admonished who do bad things secretly and good things openly, and those who do contrariwise.
+[[GrgDial.book-of-pastoral-rule.59]]
 
 Chapter XXXV.
 

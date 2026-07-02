@@ -13,6 +13,7 @@ sequence: 14
 ---
 
 # The sophistry which he employs to prove our acknowledgment that he had been tried, and that the confession of his faith had not been unimpeached, is feeble.
+[[GrgNy.against-eunomius.14]]
 
 §11. The sophistry which he employs to prove our acknowledgment that he had been tried, and that the confession of his faith had not been unimpeached, is feeble.
 

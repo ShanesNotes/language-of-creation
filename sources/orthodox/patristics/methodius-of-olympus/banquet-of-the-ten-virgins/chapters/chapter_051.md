@@ -13,6 +13,7 @@ sequence: 51
 ---
 
 # The Sixty Queens: Why Sixty, and Why Queens; The Excellence of the Saints of the First Age.
+[[Meth.banquet-of-the-ten-virgins.51]]
 
 Chapter V.—The Sixty Queens: Why Sixty, and Why Queens; The Excellence of the Saints of the First Age.
 

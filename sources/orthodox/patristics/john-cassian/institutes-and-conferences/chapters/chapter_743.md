@@ -12,6 +12,7 @@ sequence: 743
 ---
 
 #### Chapter XXIX.
+[[JohnCas.institutes-and-conferences.743]]
 
 How those who are perfect go beyond the fixed rule of Lent.
 

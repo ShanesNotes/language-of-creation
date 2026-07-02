@@ -13,7 +13,7 @@ sequence: 13
 
 # Truth the defence of Thrones.
 
-12. Truth the defence of Thrones.
+[[AthanG.apology-to-the-emperor-constantius.13:1]] 12. Truth the defence of Thrones.
 
 Had I been accused before any other, I should have appealed to your Piety; as once the Apostle appealed unto Cæsar, and put an end to the designs of his enemies against him. But since they have had the boldness to lay their charge before you, to whom shall I appeal from you? to the Father of Him who says, ‘I am the Truth,’ that He may incline your heart into clemency:—
 

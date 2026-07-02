@@ -12,6 +12,7 @@ sequence: 46
 ---
 
 # Homily XLV on Acts xx. 32.
+[[JohnChr.homilies-on-acts.46]]
 
 Homily XLV.
 

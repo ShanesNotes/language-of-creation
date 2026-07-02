@@ -12,6 +12,7 @@ sequence: 63
 ---
 
 # Canon I.
+[[Received.canons-seven-ecumenical-councils.63]]
 
 The XXX Canons of the Holy and Fourth Synods, of Chalcedon.
 

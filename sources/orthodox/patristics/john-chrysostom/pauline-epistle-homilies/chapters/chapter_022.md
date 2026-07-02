@@ -13,6 +13,7 @@ sequence: 22
 ---
 
 # Ephesians 4:17-19
+[[JohnChr.pauline-epistle-homilies.22]]
 
 Homily XIII.
 

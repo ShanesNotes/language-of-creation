@@ -12,6 +12,7 @@ sequence: 32
 ---
 
 # Hebrews 12.14
+[[JohnChr.homilies-on-hebrews.32]]
 
 Homily XXXI.
 

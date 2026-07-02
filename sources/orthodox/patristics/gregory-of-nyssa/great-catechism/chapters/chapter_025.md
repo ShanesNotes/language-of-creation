@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # Chapter XXII
+[[GrgNy.great-catechism.25]]
 
 Chapter XXII.
 

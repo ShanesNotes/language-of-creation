@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Chapter III.
+[[AnatAlx.paschal-canon.3]]
 
 III.
 

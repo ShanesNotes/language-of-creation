@@ -12,6 +12,7 @@ sequence: 66
 ---
 
 ### Chapter I.—Praise of the bishop.
+[[IgnAnt.epistles.66]]
 
 Which bishop, I know, obtained the ministry which pertains to the common [weal], not of himself, neither by men, nor through vainglory, but by the love of God the Father, and the Lord Jesus Christ; at whose meekness I am struck with admiration, and who by his silence is able to accomplish more than those who vainly talk. For he is in harmony with the commandments [of God], even as the harp is with its strings. Wherefore my soul declares his mind towards God a happy one, knowing it to be virtuous and perfect, and that his stability as well as freedom from all anger is after the example of the infinite meekness of the living God.
 

@@ -12,6 +12,7 @@ sequence: 4
 ---
 
 # To Those Who Had Invited Him, and Not Come to Receive Him.
+[[GrgNa.select-orations-beyond-the-theological-orations.4]]
 
 Oration III.
 

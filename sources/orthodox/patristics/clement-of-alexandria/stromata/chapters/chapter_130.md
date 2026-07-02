@@ -12,6 +12,7 @@ sequence: 130
 ---
 
 # Chapter XXII.—On the Greek Translation of the Old Testament.
+[[ClemA.stromata.130]]
 
 So much for the details respecting dates, as stated variously by many, and as set down by us.
 

@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # This text refers not to the eternal Word but to the Incarnate.
+[[AthanG.on-luke-10-22.2]]
 
 On Luke X. 22 (Matt. XI. 27).
 

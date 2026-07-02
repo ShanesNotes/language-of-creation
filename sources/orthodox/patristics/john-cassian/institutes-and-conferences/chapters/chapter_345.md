@@ -12,6 +12,7 @@ sequence: 345
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.345]]
 
 A question on the free will of man and the grace of God.
 

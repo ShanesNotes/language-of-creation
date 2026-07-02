@@ -12,6 +12,7 @@ sequence: 1
 ---
 
 ### I. From the exposition of the oracles of the Lord.
+[[Received.fragments-of-papias.1]]
 
 [The writings of Papias in common circulation are five in number, and these are called an Exposition of the Oracles of the Lord. Irenæus makes mention of these as the only works written by him, in the following words: “Now testimony is borne to these things in writing by Papias, an ancient man, who was a hearer of John, and a friend of Polycarp, in the fourth of his books; for five books were composed by him.” Thus wrote Irenæus. Moreover, Papias himself, in the introduction to his books, makes it manifest that he was not himself a hearer and eye-witness of the holy apostles; but he tells us that he received the truths of our religion from those who were acquainted with them [the apostles] in the following words:]
 

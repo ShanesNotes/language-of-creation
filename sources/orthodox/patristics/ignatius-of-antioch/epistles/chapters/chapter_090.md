@@ -12,6 +12,7 @@ sequence: 90
 ---
 
 ### Chapter XIII.—Conclusion.
+[[IgnAnt.epistles.90]]
 
 I salute the families of my brethren, with their wives and children, and the virgins who are called widows. Be ye strong, I pray, in the power of the Holy Ghost. Philo, who is with me, greets you. I salute the house of Tavias, and pray that it may be confirmed in faith and love, both corporeal and spiritual. I salute Alce, my well-beloved, and the incomparable Daphnus, and Eutecnus, and all by name. Fare ye well in the grace of God.
 

@@ -12,6 +12,7 @@ sequence: 141
 ---
 
 # Type of Those Born Under Virgo.
+[[Hippol.refutation-of-all-heresies.141]]
 
 Chapter XX.—Type of Those Born Under Virgo.
 

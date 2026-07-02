@@ -35,7 +35,7 @@ And yet, what is there more powerful on earth than a kingdom? Nothing, but never
 
 Seest thou how great the absurdity of the accusation, how great the folly, the inconsistency? Since it is not for the same persons to say first, that He stands, and casts out devils, and then to say, that He stands by that, which it was likely would be the cause of His undoing.
 
-2. This then being the first refutation, the next after it is that which relates to the disciples. For not always in one way only, but also in a second and third, He solves their objections, being minded most abundantly to silence their shamelessness. Which sort of thing He did also with respect to the Sabbath, bringing forward David, the priests, the testimony that saith, “I will have mercy, and not sacrifice,” the cause of the Sabbath, for which it was ordained; “for the Sabbath,” saith He,” was for man.” This then He doth in the present case also: where after the first He proceeds to a second refutation, plainer than the former.
+[[JohnChr.homilies-on-matthew.41:1]] 2. This then being the first refutation, the next after it is that which relates to the disciples. For not always in one way only, but also in a second and third, He solves their objections, being minded most abundantly to silence their shamelessness. Which sort of thing He did also with respect to the Sabbath, bringing forward David, the priests, the testimony that saith, “I will have mercy, and not sacrifice,” the cause of the Sabbath, for which it was ordained; “for the Sabbath,” saith He,” was for man.” This then He doth in the present case also: where after the first He proceeds to a second refutation, plainer than the former.
 
 “For if I,” saith He, “by Beelzebub cast out devils, by whom do your sons cast them out?”
 
@@ -55,7 +55,7 @@ Then, to conciliate them, He said not simply, “The Kingdom is come,” but, �
 
 Now thus speaking He signified the power of charity, and the weakness of separation and contentiousness. Wherefore He was Himself also continually charging His disciples, on every occasion, concerning charity, and teaching them that the devil, to subvert it, leaves nothing undone.
 
-3. Having then uttered His second refutation, He adds also a third, thus saying:
+[[JohnChr.homilies-on-matthew.41:2]] 3. Having then uttered His second refutation, He adds also a third, thus saying:
 
 “How can one enter into the strong man’s house, and spoil his goods, except he first bind the strong man, and then spoil his goods?”
 
@@ -67,7 +67,7 @@ And here His saying seems to me to be a prophecy likewise. For not only, I suppo
 
 And He said not, He will take away, but “He will spoil,” to express what is done with authority. But He calls him “strong,” not because he is so by nature, God forbid, but declaring his former tyranny, which arose from our remissness.
 
-4. “He that is not with me is against me, and he that gathereth not with me scattereth abroad.”
+[[JohnChr.homilies-on-matthew.41:3]] 4. “He that is not with me is against me, and he that gathereth not with me scattereth abroad.”
 
 Behold also a fourth refutation. For what is my desire? saith He. To bring men to God, to teach virtue, to proclaim the kingdom. What, that of the devil, and the evil spirits? The contrary to these. How then should he that gathers not with me, nor is at all with me, be likely to co-operate with me? And why do I say co-operate? Nay, on the contrary, his desire is rather to scatter abroad my goods. He then who is so far from cooperating that he even scatters abroad, how should he have exhibited such unanimity with me, as with me to cast out the devils?
 
@@ -79,7 +79,7 @@ But to me He seems here to be hinting also at the Jews, setting them on the devi
 
 “Therefore I say unto you, that all manner of sin and blasphemy shall be forgiven unto men.”
 
-5. Thus having defended Himself, and refuted their objection, and proved the vanity of their shameless dealings, He proceeds to alarm them. For this too is no small part of advice and correction, not only to plead and persuade, but to threaten also; which He doth in many passages, when making laws and giving counsel.
+[[JohnChr.homilies-on-matthew.41:4]] 5. Thus having defended Himself, and refuted their objection, and proved the vanity of their shameless dealings, He proceeds to alarm them. For this too is no small part of advice and correction, not only to plead and persuade, but to threaten also; which He doth in many passages, when making laws and giving counsel.
 
 And though the saying seem to have much obscurity, yet if we attend, its solution will prove easy.
 
@@ -95,7 +95,7 @@ For so of men, some are punished both here, and there, some here only, some ther
 
 Let us labor, therefore, to be of the same part with these: or if not with these, at least with them that wash away their sins here. For fearful indeed is that other judgment, and inexorable the vengeance, and incurable the punishment.
 
-6. But if thou desire not to be punished even here, pass judgment on thyself, exact thine own penalty. Listen to Paul, when he saith, “If we would judge ourselves, we should not be judged.” If thou do this, proceeding in order thou shalt even arrive at a crown.
+[[JohnChr.homilies-on-matthew.41:5]] 6. But if thou desire not to be punished even here, pass judgment on thyself, exact thine own penalty. Listen to Paul, when he saith, “If we would judge ourselves, we should not be judged.” If thou do this, proceeding in order thou shalt even arrive at a crown.
 
 But how are we to exact our own penalty? one may ask. Lament, groan bitterly, humble, afflict thyself, call to remembrance thy sins in their particulars. This thing is no small torture to a man’s soul. If any man hath been in a state of contrition, he knows that the soul is punished by this more than anything. If any hath been living in remembrance of sins, he knows the anguish thence arising. Therefore doth God appoint righteousness as a reward for such repentance, saying, “Be thou first to tell thy sins, that thou mayest be justified.” For it is not, it is not indeed, a small step towards amendment, to lay together all our sins, and to be continually revolving and reckoning them up with their particulars. For he that is doing this will be so heart-broken, as not to think himself worthy so much as to live; and he that thinks thus, will be tenderer than any wax. For tell me not of acts of fornication only, nor of adulteries, nor of these things that are manifest, and acknowledged amongst all men: but lay together also thy secret crafts, and thy false accusations, and thine evil speakings, and thy vain gloryings, and thine envy, and all such things. For neither will these bring a trifling punishment. For the reviler too shall fall into hell; and the drunkard hath no part in the kingdom; and he that lovest not his neighbor so offends God, as to find no help even in his own martyrdom; and he that neglects his own hath denied the faith, and he who overlooks the poor is sent into the fire.
 

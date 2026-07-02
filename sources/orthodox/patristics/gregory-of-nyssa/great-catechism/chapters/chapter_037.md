@@ -12,6 +12,7 @@ sequence: 37
 ---
 
 # Chapter XXXIV
+[[GrgNy.great-catechism.37]]
 
 Chapter XXXIV.
 

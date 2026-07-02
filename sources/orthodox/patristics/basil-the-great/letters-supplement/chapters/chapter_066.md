@@ -12,6 +12,7 @@ sequence: 66
 ---
 
 # To Sophronius the Master.
+[[BasilG.letters-supplement.66]]
 
 Letter LXXVI.
 

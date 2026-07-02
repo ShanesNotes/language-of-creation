@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # The Lot and Inheritance of Virginity.
+[[Meth.banquet-of-the-ten-virgins.26]]
 
 Chapter III.—The Lot and Inheritance of Virginity.
 

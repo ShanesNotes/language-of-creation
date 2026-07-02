@@ -12,6 +12,7 @@ sequence: 135
 ---
 
 # Canon XL.
+[[Received.canons-seven-ecumenical-councils.135]]
 
 Canon XL.
 

@@ -12,6 +12,7 @@ sequence: 63
 ---
 
 # Homily XXVII
+[[JohnChr.homilies-on-romans-and-corinthians.63]]
 
 Homily XXVII.
 

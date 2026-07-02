@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # Homily II on Rom. i. 8.
+[[JohnChr.homilies-on-romans-and-corinthians.5]]
 
 Homily II.
 

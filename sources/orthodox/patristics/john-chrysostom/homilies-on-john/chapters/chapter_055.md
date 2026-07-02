@@ -12,6 +12,7 @@ sequence: 55
 ---
 
 # John 8.48,49
+[[JohnChr.homilies-on-john.55]]
 
 Homily LV.
 

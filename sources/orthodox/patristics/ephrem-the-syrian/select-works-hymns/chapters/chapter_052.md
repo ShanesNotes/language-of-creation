@@ -12,6 +12,7 @@ sequence: 52
 ---
 
 # Hymn III.
+[[EphS.select-works-hymns.52]]
 
 Hymn III.
 

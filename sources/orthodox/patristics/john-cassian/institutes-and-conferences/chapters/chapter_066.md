@@ -12,6 +12,7 @@ sequence: 66
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.66]]
 
 Of the three lentil beans which the Steward found.
 

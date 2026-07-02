@@ -12,6 +12,7 @@ sequence: 221
 ---
 
 # Making a Skull Speak.
+[[Hippol.refutation-of-all-heresies.221]]
 
 Chapter XLI.—Making a Skull Speak.
 

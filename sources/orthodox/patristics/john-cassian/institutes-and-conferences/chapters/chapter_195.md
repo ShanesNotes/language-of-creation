@@ -14,6 +14,7 @@ sequence: 195
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.195]]
 
 That we ought not to give up intercourse with our brethren in order to seek after perfection, but should rather constantly cultivate the virtue of patience.
 

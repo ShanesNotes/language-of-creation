@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # Concerning Paradise.
+[[JohnDm.exposition-of-the-orthodox-faith.25]]
 
 Chapter XI.—Concerning Paradise.
 

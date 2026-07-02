@@ -13,6 +13,6 @@ sequence: 186
 
 # That we must not lie.
 
-104. That we must not lie.
+[[CypC.treatises.186:1]] 104. That we must not lie.
 
 “Lying lips are an abomination to the Lord.”

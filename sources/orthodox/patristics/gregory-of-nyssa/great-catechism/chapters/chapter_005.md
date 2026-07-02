@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 # Chapter II
+[[GrgNy.great-catechism.5]]
 
 Chapter II.
 

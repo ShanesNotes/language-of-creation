@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # Letter V. To Dorotheus, Leitourgos.
+[[DionAr.works.24]]
 
 LETTER V. To Dorotheus, Leitourgos.
 

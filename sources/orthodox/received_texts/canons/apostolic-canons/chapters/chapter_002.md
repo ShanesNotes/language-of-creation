@@ -12,6 +12,7 @@ sequence: 2
 ---
 
 # The Canons of the Holy and Altogether August Apostles.
+[[Received.apostolic-canons.2]]
 
 The Canons of the Holy and Altogether August Apostles.
 

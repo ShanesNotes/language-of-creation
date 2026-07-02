@@ -12,6 +12,7 @@ sequence: 79
 ---
 
 # Chapter XI.—Description of the Gnostic’s Life.
+[[ClemA.stromata.79]]
 
 Respecting the universe, he conceives truly and grandly in virtue of his reception of divine teaching. Beginning, then, with admiration of the Creation, and affording of himself a proof of his capability for receiving knowledge, he becomes a ready pupil of the Lord. Directly on hearing of God and Providence, he believed in consequence of the admiration he entertained. Through the power of impulse thence derived he devotes his energies in every way to learning, doing all those things by means of which he shall be able to acquire the knowledge of what he desires. And desire blended with inquiry arises as faith advances. And this is to become worthy of speculation, of such a character, and such importance. So shall the Gnostic taste of the will of God. For it is not his ears, but his soul, that he yields up to the things signified by what is spoken. Accordingly, apprehending essences and things through the words, he brings his soul, as is fit, to what is essential; apprehending (e.g.) in the peculiar way in which they are spoken to the Gnostic, the commands, “Do not commit adultery,” “Do not kill;” and not as they are understood by other people. Training himself, then, in scientific speculation, he proceeds to exercise himself in larger generalizations and grander propositions; knowing right well that “He that teacheth man knowledge,” according to the prophet, is the Lord, the Lord acting by man’s mouth. So also He assumed flesh.
 

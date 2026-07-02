@@ -12,6 +12,7 @@ sequence: 89
 ---
 
 # Chapter XIII.—The Knowledge of God a Divine Gift, According to the Philosophers.
+[[ClemA.stromata.89]]
 
 Everything, then, which falls under a name, is originated, whether they will or not. Whether, then, the Father Himself draws to Himself everyone who has led a pure life, and has reached the conception of the blessed and incorruptible nature; or whether the free-will which is in us, by reaching the knowledge of the good, leaps and bounds over the barriers, as the gymnasts say; yet it is not without eminent grace that the soul is winged, and soars, and is raised above the higher spheres, laying aside all that is heavy, and surrendering itself to its kindred element.
 

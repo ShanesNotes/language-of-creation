@@ -12,6 +12,7 @@ sequence: 22
 ---
 
 # Chapter XIX
+[[GrgNy.great-catechism.22]]
 
 Chapter XIX.
 

@@ -12,6 +12,7 @@ sequence: 46
 ---
 
 # John 6.41,42
+[[JohnChr.homilies-on-john.46]]
 
 Homily XLVI.
 

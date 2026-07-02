@@ -13,6 +13,7 @@ sequence: 265
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.265]]
 
 Various passages which clearly show that we cannot do anything which belongs to our salvation without the aid of God.
 

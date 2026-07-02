@@ -13,6 +13,7 @@ sequence: 534
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.534]]
 
 Of the perfection of prayer to which we can rise by the system described.
 

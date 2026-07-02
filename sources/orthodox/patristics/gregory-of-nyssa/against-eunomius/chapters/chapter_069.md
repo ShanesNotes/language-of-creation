@@ -13,6 +13,7 @@ sequence: 69
 ---
 
 # Then he ends the book with an exposition of the Divine and Human names of the Only-Begotten, and a discussion of the terms “generate” and “ungenerate.”
+[[GrgNy.against-eunomius.69]]
 
 §7. Then he ends the book with an exposition of the Divine and Human names of the Only-Begotten, and a discussion of the terms “generate” and “ungenerate.”
 

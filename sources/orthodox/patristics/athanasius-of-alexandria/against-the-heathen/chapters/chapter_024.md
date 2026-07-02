@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # The image cannot represent the true form of God, else God would be corruptible.
+[[AthanG.against-the-heathen.24]]
 
 §22. The image cannot represent the true form of God, else God would be corruptible.
 

@@ -12,6 +12,7 @@ sequence: 671
 ---
 
 #### Chapter IV.
+[[JohnCas.institutes-and-conferences.671]]
 
 Of the three sorts of monks which there are in Egypt.
 

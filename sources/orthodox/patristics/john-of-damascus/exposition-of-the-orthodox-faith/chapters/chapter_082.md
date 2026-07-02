@@ -12,6 +12,7 @@ sequence: 82
 ---
 
 # Concerning Faith and Baptism.
+[[JohnDm.exposition-of-the-orthodox-faith.82]]
 
 Chapter IX.—Concerning Faith and Baptism.
 

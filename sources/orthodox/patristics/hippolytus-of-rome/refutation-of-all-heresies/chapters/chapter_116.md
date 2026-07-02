@@ -13,6 +13,7 @@ sequence: 116
 ---
 
 # God's Dealings with the Creature; Basilides' Notion of (1) the Inner Man, (2) the Gospel; His Interpretation of the Life and Sufferings of Our Lord.
+[[Hippol.refutation-of-all-heresies.116]]
 
 Chapter XV.—God’s Dealings with the Creature; Basilides’ Notion of (1) the Inner Man, (2) the Gospel; His Interpretation of the Life and Sufferings of Our Lord.
 

@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 # Proof that the Anomœan teaching tends to Manichæism.
+[[GrgNy.against-eunomius.38]]
 
 §35. Proof that the Anomœan teaching tends to Manichæism.
 

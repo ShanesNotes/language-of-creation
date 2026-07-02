@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. We have now recounted the works of the first day, or rather of one
+[[BasilG.hexaemeron.3:1]] 1. We have now recounted the works of the first day, or rather of one
 day. Far be it from me indeed, to take from it the privilege it enjoys
 of having been for the Creator a day apart, a day which is not counted
 in the same order as the others. Our discussion yesterday treated of
@@ -56,7 +56,7 @@ treasure?
 
 ### Section 2
 
-2. And God said "Let there be a firmament in the midst of the waters,
+[[BasilG.hexaemeron.3:2]] 2. And God said "Let there be a firmament in the midst of the waters,
 and let it divide the waters from the waters." [1459] Yesterday we
 heard God's decree, "Let there be light." To-day it is, "Let there be
 a firmament." There appears to be something more in this. The word is
@@ -98,7 +98,7 @@ set our minds seeking the Person to whom the words are addressed.
 
 ### Section 3
 
-3. In the second place, does the firmament that is called heaven
+[[BasilG.hexaemeron.3:3]] 3. In the second place, does the firmament that is called heaven
 differ from the firmament that God made in the beginning? Are there
 two heavens? The philosophers, who discuss heaven, would rather lose
 their tongues than grant this. There is only one heaven, [1462] they
@@ -153,7 +153,7 @@ nature and of an especial use to the universe.
 
 ### Section 4
 
-4. "And God said, let there be a firmament in the midst of the waters,
+[[BasilG.hexaemeron.3:4]] 4. "And God said, let there be a firmament in the midst of the waters,
 and let it divide the waters from the waters. And God made the
 firmament, and divided the waters which were under the firmament from
 the waters which were above the firmament." [1467] Before laying hold
@@ -217,7 +217,7 @@ firmament." Here is a witness to the active and creative power of God.
 
 ### Section 5
 
-5. But let us continue our explanation: "Let it divide the waters
+[[BasilG.hexaemeron.3:5]] 5. But let us continue our explanation: "Let it divide the waters
 from the waters." [1479] The mass of waters, which from all
 directions flowed over the earth, and was suspended in the air, was
 infinite, so that there was no proportion between it and the other
@@ -267,7 +267,7 @@ inevitable consumption by fire.
 
 ### Section 6
 
-6. Survey creation; you will see the power of heat reigning over all
+[[BasilG.hexaemeron.3:6]] 6. Survey creation; you will see the power of heat reigning over all
 that is born and perishes. On account of it comes all the water spread
 over the earth, as well as that which is beyond our sight and is
 dispersed in the depths of the earth. On account of it are abundance
@@ -304,7 +304,7 @@ simple but infallible doctrine of truth.
 
 ### Section 7
 
-7. Therefore we read: "Let there be a firmament in the midst of the
+[[BasilG.hexaemeron.3:7]] 7. Therefore we read: "Let there be a firmament in the midst of the
 waters, and let it divide the waters from the waters." I have said
 what the word firmament in Scripture means. It is not in reality a
 firm and solid substance which has weight and resistance; this name
@@ -369,7 +369,7 @@ moisture cannot be lessened by the sun. [1501]
 
 ### Section 8
 
-8. "And God called the firmament heaven." [1502] The nature of right
+[[BasilG.hexaemeron.3:8]] 8. "And God called the firmament heaven." [1502] The nature of right
 belongs to another, and the firmament only shares it on account of its
 resemblance to heaven. We often find the visible region called heaven,
 on account of the density and continuity of the air within our ken, and
@@ -418,7 +418,7 @@ error.
 
 ### Section 9
 
-9. But as far as concerns the separation of the waters I am obliged to
+[[BasilG.hexaemeron.3:9]] 9. But as far as concerns the separation of the waters I am obliged to
 contest the opinion of certain writers in the Church [1513] who, under
 the shadow of high and sublime conceptions, have launched out into
 metaphor, and have only seen in the waters a figure to denote spiritual
@@ -457,7 +457,7 @@ language a harmonious hymn to the glory of the Creator.
 
 ### Section 10
 
-10. "And God saw that it was good." God does not judge of the beauty
+[[BasilG.hexaemeron.3:10]] 10. "And God saw that it was good." God does not judge of the beauty
 of His work by the charm of the eyes, and He does not form the same
 idea of beauty that we do. What He esteems beautiful is that which
 presents in its perfection all the fitness [1518] of art, and that
@@ -657,7 +657,7 @@ beauty to those things which he has made useful to us. But this does
 not prove that our idea of use and beauty are the same thing, or that
 they are in any way dependent on each other." Dr. Johnson instances a
 painting on a coffee-cup as beautiful, but not useful. "Boswell," Ann.
-1772. St. Basil's idea is in accord with that of Ruskin (Mod. P. chap.
+[[BasilG.hexaemeron.3:11]] 1772. St. Basil's idea is in accord with that of Ruskin (Mod. P. chap.
 vi.). "In all high ideas of beauty it is more than probable that much
 of the pleasure depends on delicate and untraceable perception of
 fitness, propriety, and relation, which are purely intellectual, and

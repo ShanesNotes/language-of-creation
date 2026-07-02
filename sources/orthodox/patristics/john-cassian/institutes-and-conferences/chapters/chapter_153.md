@@ -12,6 +12,7 @@ sequence: 153
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.153]]
 
 How contemptible it is to be overcome by covetousness.
 

@@ -12,6 +12,7 @@ sequence: 297
 ---
 
 # Basil to Libanius.
+[[BasilG.letters-supplement.297]]
 
 Letter CCCXLIV.
 

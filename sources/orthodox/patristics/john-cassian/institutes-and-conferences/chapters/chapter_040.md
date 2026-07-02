@@ -14,6 +14,7 @@ sequence: 40
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.40]]
 
 How one who does not come to the daily prayer before the end of the first Psalm is not allowed to enter the Oratory; but at Nocturnes a late arrival up to the end of the second Psalm can be overlooked.
 

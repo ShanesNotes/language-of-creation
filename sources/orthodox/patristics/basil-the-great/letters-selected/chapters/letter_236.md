@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. Enquiry has already frequently been made concerning the saying of
+[[BasilG.letters-selected.236:1]] 1. Enquiry has already frequently been made concerning the saying of
 the gospels as to our Lord Jesus Christ's ignorance of the day and of
 the hour of the end; [2976] an objection constantly put forward by the
 Anomoeans to the destruction of the glory of the Only-Begotten, in
@@ -77,7 +77,7 @@ ignorance of him who had received all things according to the oeconomy,
 
 ### Section 2
 
-2. It would be worthy of your diligence to set the phrases of the
+[[BasilG.letters-selected.236:2]] 2. It would be worthy of your diligence to set the phrases of the
 Gospel side by side, and compare together those of Matthew and those of
 Mark, for these two alone are found in concurrence in this passage.
 The wording of Matthew is "of that day and hour knoweth no man, no, not
@@ -119,7 +119,7 @@ with Whom He is consubstantial.
 
 ### Section 3
 
-3. As to Jeconias, whom the prophet Jeremiah declares in these words
+[[BasilG.letters-selected.236:3]] 3. As to Jeconias, whom the prophet Jeremiah declares in these words
 to have been rejected from the land of Judah, "Jeconias was dishonoured
 like a vessel for which there is no more use; and because he was cast
 out he and his seed; and none shall rise from his seed sitting upon the
@@ -162,7 +162,7 @@ nations shall call the Christ blessed.
 
 ### Section 4
 
-4. And as to the tremendous question put by the facetious Encratites,
+[[BasilG.letters-selected.236:4]] 4. And as to the tremendous question put by the facetious Encratites,
 why we do not eat everything? Let this answer be given, that we turn
 with disgust from our excrements. As far as dignity goes, to us flesh
 is grass; but as to distinction between what is and what is not
@@ -176,7 +176,7 @@ however, he would not sin.
 
 ### Section 5
 
-5. Next as to those who maintain that human affairs are governed by
+[[BasilG.letters-selected.236:5]] 5. Next as to those who maintain that human affairs are governed by
 fate, do not ask information from me, but stab them with their own
 shafts of rhetoric. The question is too long for my present
 infirmity. With regard to emerging in baptism--I do not know how it
@@ -188,7 +188,7 @@ write the word phagos paroxytone. [2996]
 
 ### Section 6
 
-6. The distinction between ousia and hupostasis is the same as that
+[[BasilG.letters-selected.236:6]] 6. The distinction between ousia and hupostasis is the same as that
 between the general and the particular; as, for instance, between the
 animal and the particular man. Wherefore, in the case of the Godhead,
 we confess one essence or substance so as not to give a variant
@@ -219,7 +219,7 @@ meet the needs of the moment, does endeavour to distinguish persons.
 
 ### Section 7
 
-7. Lastly as to your enquiry in what manner things neutral and
+[[BasilG.letters-selected.236:7]] 7. Lastly as to your enquiry in what manner things neutral and
 indifferent are ordained for us, whether by some chance working by its
 own accord, or by the righteous providence of God, my answer is this:
 Health and sickness, riches and poverty, credit and discredit, inasmuch

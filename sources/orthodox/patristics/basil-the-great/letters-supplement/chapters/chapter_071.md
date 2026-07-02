@@ -12,6 +12,7 @@ sequence: 71
 ---
 
 # To Bishop Innocent.
+[[BasilG.letters-supplement.71]]
 
 Letter LXXXI.
 

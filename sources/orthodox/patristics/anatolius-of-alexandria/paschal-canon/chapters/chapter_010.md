@@ -12,6 +12,7 @@ sequence: 10
 ---
 
 # Chapter X.
+[[AnatAlx.paschal-canon.10]]
 
 X.
 

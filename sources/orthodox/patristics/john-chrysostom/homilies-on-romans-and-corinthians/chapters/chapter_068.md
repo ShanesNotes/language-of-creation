@@ -12,6 +12,7 @@ sequence: 68
 ---
 
 # Homily XXXII
+[[JohnChr.homilies-on-romans-and-corinthians.68]]
 
 Homily XXXII.
 

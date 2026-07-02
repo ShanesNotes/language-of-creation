@@ -15,6 +15,7 @@ sequence: 114
 ---
 
 # The eleventh book shows that the title of “Good” is due, not to the Father alone, as Eunomius, the imitator of Manichæus and Bardesanes, alleges, but to the Son also, Who formed man in goodness and loving-kindness, and reformed him by His Cross and Death.
+[[GrgNy.against-eunomius.114]]
 
 Book XI.
 

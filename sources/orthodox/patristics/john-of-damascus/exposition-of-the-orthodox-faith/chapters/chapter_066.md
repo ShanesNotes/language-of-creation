@@ -12,6 +12,7 @@ sequence: 66
 ---
 
 # Concerning His growth.
+[[JohnDm.exposition-of-the-orthodox-faith.66]]
 
 Chapter XXII.—Concerning His growth.
 

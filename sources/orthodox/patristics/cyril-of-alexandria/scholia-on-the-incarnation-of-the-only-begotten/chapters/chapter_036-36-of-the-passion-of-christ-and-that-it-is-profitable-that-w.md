@@ -14,6 +14,7 @@ sequence: 36
 ---
 
 # 36. Of the Passion of Christ, and that it is profitable that we speak in one manner and another of One and the Same, nor do we divide Him into twain.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.36]]
 
 Saint Paul sets forth to us the Saving Passion, for he saith at one time, By the Grace of God for all tasted He death and also, For I delivered to you in the first place that which I too received, that Christ died for our sins according to the Scriptures and that He was buried and that He rose again the third day: moreover the most wise Peter also saith, Forasmuch as Christ suffered for us in the Flesh. Seeing therefore we believe that One is our Lord Jesus Christ, i. e. God the Word beheld in human form or made man as we, in what manner can we attribute Passion to Him and still hold Him impassible, as God?
 

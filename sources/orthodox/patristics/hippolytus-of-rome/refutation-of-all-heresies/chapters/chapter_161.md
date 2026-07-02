@@ -13,6 +13,7 @@ sequence: 161
 ---
 
 # The Brachmans; Their Mode of Life; Ideas of Deity; Different Sorts Of; Their Ethical Notions.
+[[Hippol.refutation-of-all-heresies.161]]
 
 Chapter XXI.—The Brachmans; Their Mode of Life; Ideas of Deity; Different Sorts Of; Their Ethical Notions.
 

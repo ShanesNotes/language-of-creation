@@ -12,6 +12,7 @@ sequence: 180
 ---
 
 # Hermogenes.
+[[Hippol.refutation-of-all-heresies.180]]
 
 Chapter XXIV.—Hermogenes.
 

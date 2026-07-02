@@ -12,6 +12,7 @@ sequence: 37
 ---
 
 # John 5.6,7
+[[JohnChr.homilies-on-john.37]]
 
 Homily XXXVII.
 

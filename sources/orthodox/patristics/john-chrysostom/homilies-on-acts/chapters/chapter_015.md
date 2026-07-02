@@ -12,6 +12,7 @@ sequence: 15
 ---
 
 # Homily XIV on Acts v. 34.
+[[JohnChr.homilies-on-acts.15]]
 
 Homily XIV.
 

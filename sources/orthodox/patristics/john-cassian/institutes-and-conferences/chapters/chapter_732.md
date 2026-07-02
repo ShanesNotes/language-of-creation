@@ -12,6 +12,7 @@ sequence: 732
 ---
 
 #### Chapter XVIII.
+[[JohnCas.institutes-and-conferences.732]]
 
 How fasting is not always suitable.
 

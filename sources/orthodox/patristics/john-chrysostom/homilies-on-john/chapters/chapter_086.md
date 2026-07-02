@@ -12,6 +12,7 @@ sequence: 86
 ---
 
 # John 20.10,11
+[[JohnChr.homilies-on-john.86]]
 
 Homily LXXXVI.
 

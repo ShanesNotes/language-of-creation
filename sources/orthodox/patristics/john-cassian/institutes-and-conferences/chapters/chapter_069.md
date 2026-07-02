@@ -13,6 +13,7 @@ sequence: 69
 ---
 
 #### Chapter XXIII.
+[[JohnCas.institutes-and-conferences.69]]
 
 The obedience of Abbot John by which he was exalted even to the grace of prophecy.
 

@@ -12,6 +12,7 @@ sequence: 30
 ---
 
 # To Eusebius, bishop of Samosata.
+[[BasilG.letters-supplement.30]]
 
 Letter XXXIV.
 

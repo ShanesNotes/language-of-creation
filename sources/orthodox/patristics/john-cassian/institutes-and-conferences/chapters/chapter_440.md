@@ -13,6 +13,7 @@ sequence: 440
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.440]]
 
 The answer what devils can and what they cannot do in regard to the thoughts of men.
 

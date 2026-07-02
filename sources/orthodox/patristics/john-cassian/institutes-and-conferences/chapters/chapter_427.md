@@ -12,6 +12,7 @@ sequence: 427
 ---
 
 #### Chapter II.
+[[JohnCas.institutes-and-conferences.427]]
 
 The question of the aforesaid old man on the state of our thoughts.
 

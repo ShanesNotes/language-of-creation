@@ -13,6 +13,7 @@ sequence: 23
 ---
 
 #### Sec. V.—The Teaching of the Apostles in Opposition to Jewish and Gentile Superstitions, Especially in Regard to Marriage and Funerals.
+[[Received.apostolic-constitutions.23]]
 
 XXVI. Do you therefore, O bishops, and ye of the laity, avoid all heretics who abuse the law and the prophets. For they are enemies to God Almighty, and disobey Him, and do not confess Christ to be the Son of God. For they also deny His generation according to the flesh; they are ashamed of the cross; they abuse His passion and His death; they know not His resurrection; they take away His generation before all ages. Nay, some of them are impious after another manner, imagining the Lord to be a mere man, supposing Him to consist of a soul and body. But others of them suppose that Jesus Himself is the God over all, and glorify Him as His own Father, and suppose Him to be both the Son and the Comforter; than which doctrines what can be more detestable? Others, again, of them do refuse certain meats, and say that marriage with the procreation of children is evil, and the contrivance of the devil; and being ungodly themselves, they are not willing to rise again from the dead on account of their wickedness. Wherefore also they ridicule the resurrection, and say, We are holy people, unwilling to eat and to drink; and they fancy that they shall rise again from the dead demons without flesh, who shall be condemned for ever in eternal fire. Fly therefore from them, lest ye perish with them in their impieties.
 

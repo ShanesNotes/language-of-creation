@@ -13,6 +13,7 @@ sequence: 55
 ---
 
 # Anaxagoras; His Theory of Mind; Recognises an Efficient Cause; His Cosmogony and Astronomy.
+[[Hippol.refutation-of-all-heresies.55]]
 
 Chapter VII.—Anaxagoras; His Theory of Mind; Recognises an Efficient Cause; His Cosmogony and Astronomy.
 

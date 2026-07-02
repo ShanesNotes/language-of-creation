@@ -12,6 +12,7 @@ sequence: 73
 ---
 
 # To a Magistrate.
+[[BasilG.letters-supplement.73]]
 
 Letter LXXXIII.
 

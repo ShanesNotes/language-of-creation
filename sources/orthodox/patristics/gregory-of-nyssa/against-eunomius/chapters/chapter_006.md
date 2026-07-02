@@ -13,6 +13,7 @@ sequence: 6
 ---
 
 # We see nothing remarkable in logical force in the treatise of Eunomius, and so embark on our Answer with a just confidence.
+[[GrgNy.against-eunomius.6]]
 
 §3. We see nothing remarkable in logical force in the treatise of Eunomius, and so embark on our Answer with a just confidence.
 

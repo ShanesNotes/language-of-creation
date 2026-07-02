@@ -13,6 +13,7 @@ sequence: 572
 ---
 
 #### Chapter XVI.
+[[JohnCas.institutes-and-conferences.572]]
 
 Of the grace of God; to the effect that it transcends the narrow limits of human faith.
 

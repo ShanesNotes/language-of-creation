@@ -12,6 +12,7 @@ sequence: 74
 ---
 
 # Canon XII.
+[[Received.canons-seven-ecumenical-councils.74]]
 
 Canon XII.
 

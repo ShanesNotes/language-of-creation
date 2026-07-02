@@ -14,6 +14,7 @@ sequence: 17
 ---
 
 # Abraham's Sacrifice of a Heifer Three Years Old, of a Goat, and of a Ram Also Three Years Old: Its Meaning; Every Age to Be Consecrated to God; The Threefold Watch and Our Age.
+[[Meth.banquet-of-the-ten-virgins.17]]
 
 Chapter II.—Abraham’s Sacrifice of a Heifer Three Years Old, of a Goat, and of a Ram Also Three Years Old: Its Meaning; Every Age to Be Consecrated to God; The Threefold Watch and Our Age.
 

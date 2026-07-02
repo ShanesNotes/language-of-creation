@@ -12,6 +12,7 @@ sequence: 38
 ---
 
 # John 5.14
+[[JohnChr.homilies-on-john.38]]
 
 Homily XXXVIII.
 

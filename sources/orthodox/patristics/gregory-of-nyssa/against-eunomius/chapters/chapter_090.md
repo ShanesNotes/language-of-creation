@@ -15,6 +15,7 @@ sequence: 90
 ---
 
 # Then returning to the words of Peter, “God made Him Lord and Christ,” he skilfully explains it by many arguments, and herein shows Eunomius as an advocate of the orthodox doctrine, and concludes the book by showing that the Divine and Human names are applied, by reason of the commixture, to either Nature.
+[[GrgNy.against-eunomius.90]]
 
 §4. Then returning to the words of Peter, “God made Him Lord and Christ,” he skilfully explains it by many arguments, and herein shows Eunomius as an advocate of the orthodox doctrine, and concludes the book by showing that the Divine and Human names are applied, by reason of the commixture, to either Nature.
 

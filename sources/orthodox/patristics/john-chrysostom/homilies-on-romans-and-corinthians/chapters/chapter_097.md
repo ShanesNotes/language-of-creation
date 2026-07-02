@@ -12,6 +12,7 @@ sequence: 97
 ---
 
 # Homily XVI
+[[JohnChr.homilies-on-romans-and-corinthians.97]]
 
 Homily XVI.
 

@@ -12,6 +12,7 @@ sequence: 5
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.5]]
 
 Of the Hoods of the Egyptians.
 

@@ -13,6 +13,7 @@ sequence: 24
 ---
 
 # Ephesians 4.31
+[[JohnChr.pauline-epistle-homilies.24]]
 
 Homily XV.
 

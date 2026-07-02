@@ -22,7 +22,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. How did you like the fare of my morning's discourse? It seemed to
+[[BasilG.hexaemeron.9:1]] 1. How did you like the fare of my morning's discourse? It seemed to
 me that I had the good intentions of a poor giver of a feast, who,
 ambitious of having the credit of keeping a good table saddens his
 guests by the poor supply of the more expensive dishes. In vain he
@@ -64,7 +64,7 @@ pretext of exegesis. Let us hear Scripture as it has been written.
 
 ### Section 2
 
-2. "Let the earth bring forth the living creature." [1694] Behold
+[[BasilG.hexaemeron.9:2]] 2. "Let the earth bring forth the living creature." [1694] Behold
 the word of God pervading creation, beginning even then the efficacy
 which is seen displayed to-day, and will be displayed to the end of the
 world! As a ball, which one pushes, if it meet a declivity, descends,
@@ -108,7 +108,7 @@ heavenly Jerusalem; [1702] thy fellow-citizens and thy compatriots are
 
 ### Section 3
 
-3. "Let the earth bring forth the living creature." Thus when the
+[[BasilG.hexaemeron.9:3]] 3. "Let the earth bring forth the living creature." Thus when the
 soul of brutes appeared it was not concealed in the earth, but it was
 born by the command of God. Brutes have one and the same soul of which
 the common characteristic is absence of reason. But each animal is
@@ -187,7 +187,7 @@ nature.
 
 ### Section 4
 
-4. Virtues exist in us also by nature, and the soul has affinity with
+[[BasilG.hexaemeron.9:4]] 4. Virtues exist in us also by nature, and the soul has affinity with
 them not by education, but by nature herself. We do not need lessons
 to hate illness, but by ourselves we repel what afflicts us, the soul
 has no need of a master to teach us to avoid vice. Now all vice is a
@@ -252,7 +252,7 @@ their food, blaspheme Him who has given it to them?
 
 ### Section 5
 
-5. But let us return to the spectacle of creation. The easiest
+[[BasilG.hexaemeron.9:5]] 5. But let us return to the spectacle of creation. The easiest
 animals to catch are the most productive. It is on account of this
 that hares and wild goats produce many little ones, and that wild sheep
 have twins, for fear lest these species should disappear, consumed by
@@ -323,7 +323,7 @@ the use of the rod and whip to maintain order. [1721]
 
 ### Section 6
 
-6. Beasts bear witness to the faith. Hast thou confidence in the
+[[BasilG.hexaemeron.9:6]] 6. Beasts bear witness to the faith. Hast thou confidence in the
 Lord? "Thou shalt walk upon the asp and the basilisk and thou shalt
 trample under feet the lion and the dragon." [1722] With faith thou
 hast the power to walk upon serpents and scorpions. Do you not see

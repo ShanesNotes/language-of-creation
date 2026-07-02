@@ -12,6 +12,7 @@ sequence: 79
 ---
 
 # Treatise LXXXII
+[[IsaacS.mystic-treatises.79]]
 
 HOW MUCH HONOUR HUMILITY POSSESSES AND HOW HIGH ITS RANK IS
 

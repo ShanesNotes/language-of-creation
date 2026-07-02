@@ -12,6 +12,7 @@ sequence: 554
 ---
 
 #### Chapter XV.
+[[JohnCas.institutes-and-conferences.554]]
 
 The postponement of the explanation which is asked for.
 

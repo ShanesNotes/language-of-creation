@@ -13,6 +13,7 @@ sequence: 49
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.49]]
 
 Of the ordeal by which one who is to be received in the monastery is tested.
 

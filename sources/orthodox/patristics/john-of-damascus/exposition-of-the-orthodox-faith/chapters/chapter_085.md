@@ -12,6 +12,7 @@ sequence: 85
 ---
 
 # Concerning Worship towards the East.
+[[JohnDm.exposition-of-the-orthodox-faith.85]]
 
 Chapter XII.—Concerning Worship towards the East.
 

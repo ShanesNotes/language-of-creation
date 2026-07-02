@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. [There has been a long silence on both sides, revered and
+[[BasilG.letters-selected.204:1]] 1. [There has been a long silence on both sides, revered and
 well-beloved brethren, just as if there were angry feelings between
 us. Yet who is there so sullen and implacable towards the party which
 has injured him, as to lengthen out the resentment which has begun in
@@ -48,7 +48,7 @@ the commandment super-eminent excellency by the figure of hyperbole.
 
 ### Section 2
 
-2. [Next, if it tend much towards intimacy to have the same teachers,
+[[BasilG.letters-selected.204:2]] 2. [Next, if it tend much towards intimacy to have the same teachers,
 there are to you and to me the same teachers of God's mysteries, and
 spiritual Fathers, who from the beginning were the founders of your
 Church. I mean the great Gregory, and all who succeeding in order to
@@ -83,7 +83,7 @@ necessary for salvation.
 
 ### Section 3
 
-3. When I say this I am not forgetful of the words of the Apostle, who
+[[BasilG.letters-selected.204:3]] 3. When I say this I am not forgetful of the words of the Apostle, who
 fled from human tribunals and reserved the defence of all his life for
 the unerring judgment seat, when he said, "With me it is a very small
 thing that I should be judged of you or of man's judgment." [2742]
@@ -106,7 +106,7 @@ most precious of all things, the truth?
 
 ### Section 4
 
-4. [What say I, brethren? Not that I am a sinless person; not that my
+[[BasilG.letters-selected.204:4]] 4. [What say I, brethren? Not that I am a sinless person; not that my
 life is not full of numberless faults. I know myself; and indeed I
 cease not my tears for my sins, if by any means I may be able to
 appease my God, and to escape the punishment threatened against them.
@@ -141,7 +141,7 @@ angrily.
 
 ### Section 5
 
-5. [If the fault be a point of faith, let the document be pointed out
+[[BasilG.letters-selected.204:5]] 5. [If the fault be a point of faith, let the document be pointed out
 to me. Again, let a fair and impartial inquiry be appointed. Let the
 accusation be read; let it be brought to the test, whether it does not
 arise from ignorance in the accuser, not from blame in the matter of
@@ -185,7 +185,7 @@ nothing may be left unsifted.
 
 ### Section 6
 
-6. What clearer evidence can there be of my faith, than that I was
+[[BasilG.letters-selected.204:6]] 6. What clearer evidence can there be of my faith, than that I was
 brought up by my grandmother, blessed woman, who came from you? I mean
 the celebrated Macrina who taught me the words of the blessed Gregory;
 which, as far as memory had preserved down to her day, she cherished
@@ -218,7 +218,7 @@ communicants all who accepted that creed.
 
 ### Section 7
 
-7. [The fair thing would be to judge of me, not from one or two who do
+[[BasilG.letters-selected.204:7]] 7. [The fair thing would be to judge of me, not from one or two who do
 not walk uprightly in the truth, but from the multitude of bishops
 throughout the world, connected with me by the grace of the Lord. Make
 enquiries of Pisidians, Lycaonians, Isaurians, Phrygians of both

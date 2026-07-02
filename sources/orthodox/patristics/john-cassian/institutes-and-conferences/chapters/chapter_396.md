@@ -13,6 +13,7 @@ sequence: 396
 ---
 
 #### Chapter XVII.
+[[JohnCas.institutes-and-conferences.396]]
 
 A question with regard to the comparison of seven nations with eight faults.
 

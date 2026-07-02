@@ -12,6 +12,7 @@ sequence: 404
 ---
 
 #### Chapter XXV.
+[[JohnCas.institutes-and-conferences.404]]
 
 Different passages of Scripture on the meaning of the eight faults.
 

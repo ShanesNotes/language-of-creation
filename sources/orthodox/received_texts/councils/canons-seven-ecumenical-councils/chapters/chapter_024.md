@@ -12,6 +12,7 @@ sequence: 24
 ---
 
 # Excursus on the Translation of Bishops.
+[[Received.canons-seven-ecumenical-councils.24]]
 
 Excursus on the Translation of Bishops.
 

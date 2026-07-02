@@ -13,6 +13,7 @@ sequence: 446
 ---
 
 #### Chapter XXI.
+[[JohnCas.institutes-and-conferences.446]]
 
 Of the fact that devils struggle with men not without effort on their part.
 

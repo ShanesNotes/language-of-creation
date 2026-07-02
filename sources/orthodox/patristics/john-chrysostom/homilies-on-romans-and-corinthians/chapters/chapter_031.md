@@ -12,6 +12,7 @@ sequence: 31
 ---
 
 # Homily XXVIII on Rom. xv. 8.
+[[JohnChr.homilies-on-romans-and-corinthians.31]]
 
 Homily XXVIII.
 

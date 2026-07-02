@@ -13,6 +13,7 @@ sequence: 646
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.646]]
 
 The answer that we must take into account the purpose of the doer rather than the execution of the business.
 

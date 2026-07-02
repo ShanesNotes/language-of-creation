@@ -13,6 +13,7 @@ sequence: 310
 ---
 
 #### Chapter III.
+[[JohnCas.institutes-and-conferences.310]]
 
 Of the error of Saul and of Ahab, by which they were deceived through lack of discretion.
 

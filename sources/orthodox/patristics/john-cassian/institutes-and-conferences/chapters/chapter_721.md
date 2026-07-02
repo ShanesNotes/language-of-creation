@@ -13,6 +13,7 @@ sequence: 721
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.721]]
 
 How it lies in our own power to choose whether to remain under the grace of the gospel or under the terror of the law.
 

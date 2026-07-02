@@ -12,6 +12,7 @@ sequence: 431
 ---
 
 #### Chapter VI.
+[[JohnCas.institutes-and-conferences.431]]
 
 Of perseverance as regards care of the thoughts.
 

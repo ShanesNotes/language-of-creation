@@ -12,6 +12,7 @@ sequence: 567
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.567]]
 
 Whether the grace of God precedes or follows our good will.
 

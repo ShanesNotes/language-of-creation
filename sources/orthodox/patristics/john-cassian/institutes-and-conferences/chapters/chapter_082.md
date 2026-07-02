@@ -13,6 +13,7 @@ sequence: 82
 ---
 
 #### Chapter XXXVI.
+[[JohnCas.institutes-and-conferences.82]]
 
 How our renunciation of the world is of no use if we are again entangled in those things which we have renounced.
 

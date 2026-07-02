@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # Chapter II.—Against Embellishing the Body.
+[[ClemA.the-instructor.6]]
 
 It is not, then, the aspect of the outward man, but the soul that is to be decorated with the ornament of goodness; we may say also the flesh with the adornment of temperance. But those women who beautify the outside, are unawares all waste in the inner depths, as is the case with the ornaments of the Egyptians; among whom temples with their porticos and vestibules are carefully constructed, and groves and sacred fields adjoining; the halls are surrounded with many pillars; and the walls gleam with foreign stones, and there is no want of artistic painting; and the temples gleam with gold, and silver, and amber, and glitter with parti-coloured gems from India and Ethiopia; and the shrines are veiled with gold-embroidered hangings.
 

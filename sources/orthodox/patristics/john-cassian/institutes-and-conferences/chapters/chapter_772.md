@@ -13,6 +13,7 @@ sequence: 772
 ---
 
 #### Chapter XX.
+[[JohnCas.institutes-and-conferences.772]]
 
 From whom we can learn the destruction of sin and perfection of goodness.
 

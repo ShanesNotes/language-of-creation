@@ -12,6 +12,7 @@ sequence: 241
 ---
 
 # To a bishop.
+[[BasilG.letters-supplement.241]]
 
 Letter CCLXXXII.
 

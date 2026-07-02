@@ -21,7 +21,7 @@ cleaned_at: "2026-05-24T01:27:59Z"
 
 ### Section 1
 
-1. It has long been expected that, in accordance with the prediction
+[[BasilG.letters-selected.258:1]] 1. It has long been expected that, in accordance with the prediction
 of our Lord, because of iniquity abounding, the love of the majority
 would wax cold. [3133] Now experience has confirmed this
 expectation. But though this condition of things has already obtained
@@ -48,7 +48,7 @@ all the care he can?
 
 ### Section 2
 
-2. I have been specially struck with admiration at your having been
+[[BasilG.letters-selected.258:2]] 2. I have been specially struck with admiration at your having been
 distressed even by the dispute of the monks on the Mount of Olives, and
 at your expressing a wish that some means might be found of reconciling
 them to one another. I have further been glad to hear that you have
@@ -76,7 +76,7 @@ disturb the souls of simpler folk by the introduction of new phrases.
 
 ### Section 3
 
-3. As to the Church at Antioch (I mean that which is in agreement in
+[[BasilG.letters-selected.258:3]] 3. As to the Church at Antioch (I mean that which is in agreement in
 the same doctrine), may the Lord grant that one day we may see it
 united. It is in peril of being specially open to the attacks of the
 enemy, who is angry with it because there the name of Christian first
@@ -117,7 +117,7 @@ sure of this point in them.
 
 ### Section 4
 
-4. The Magusæans, [3140] as you were good enough to point out to me in
+[[BasilG.letters-selected.258:4]] 4. The Magusæans, [3140] as you were good enough to point out to me in
 your other letter, are here in considerable numbers, scattered all over
 the country, settlers having long ago been introduced into these parts
 from Babylon. Their manners are peculiar, as they do not mix with

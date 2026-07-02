@@ -12,6 +12,7 @@ sequence: 30
 ---
 
 # How the impatient and the patient are to be admonished.
+[[GrgDial.book-of-pastoral-rule.30]]
 
 Chapter IX.
 

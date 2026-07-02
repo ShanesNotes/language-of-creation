@@ -12,6 +12,7 @@ sequence: 18
 ---
 
 # How servants and masters are to be admonished.
+[[GrgDial.book-of-pastoral-rule.18]]
 
 Chapter V.
 

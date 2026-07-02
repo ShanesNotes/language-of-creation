@@ -12,6 +12,7 @@ sequence: 25
 ---
 
 # The variety of idolatrous cults proves that they are false.
+[[AthanG.against-the-heathen.25]]
 
 §23. The variety of idolatrous cults proves that they are false.
 

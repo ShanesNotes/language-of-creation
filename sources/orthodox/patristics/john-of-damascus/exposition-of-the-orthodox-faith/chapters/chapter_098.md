@@ -12,6 +12,7 @@ sequence: 98
 ---
 
 # Concerning the Circumcision.
+[[JohnDm.exposition-of-the-orthodox-faith.98]]
 
 Chapter XXV.—Concerning the Circumcision.
 

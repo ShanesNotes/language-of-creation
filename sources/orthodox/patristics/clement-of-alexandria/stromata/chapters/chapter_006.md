@@ -12,6 +12,7 @@ sequence: 6
 ---
 
 # Chapter I.—Plan.
+[[ClemA.stromata.6]]
 
 The sixth and also the seventh Miscellany of gnostic notes, in accordance with the true philosophy, having delineated as well as possible the ethical argument conveyed in them, and having exhibited what the Gnostic is in his life, proceed to show the philosophers that he is by no means impious, as they suppose, but that he alone is truly pious, by a compendious exhibition of the Gnostic’s form of religion, as far as it is possible, without danger, to commit it to writing in a book of reference. For the Lord enjoined “to labour for the meat which endureth to eternity.” And the prophet says, “Blessed is he that soweth into all waters, whose ox and ass tread,” [that is,] the people, from the Law and from the Gentiles, gathered into one faith.
 

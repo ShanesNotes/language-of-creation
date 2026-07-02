@@ -12,6 +12,7 @@ sequence: 586
 ---
 
 #### Chapter XI.
+[[JohnCas.institutes-and-conferences.586]]
 
 Of the manifold meaning of the Holy Scriptures.
 

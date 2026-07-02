@@ -12,6 +12,7 @@ sequence: 22
 ---
 
 # Chapter XVIII
+[[GrgNy.on-virginity.22]]
 
 Chapter XVIII.
 

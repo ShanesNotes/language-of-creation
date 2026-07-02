@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 # Proof that there is a God.
+[[JohnDm.exposition-of-the-orthodox-faith.3]]
 
 Chapter III.—Proof that there is a God.
 

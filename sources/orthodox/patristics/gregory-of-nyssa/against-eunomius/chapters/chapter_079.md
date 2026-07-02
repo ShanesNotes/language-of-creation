@@ -15,6 +15,7 @@ sequence: 79
 ---
 
 # Then, distinguishing between essence and generation, he declares the empty and frivolous language of Eunomius to be like a rattle. He proceeds to show that the language used by the great Basil on the subject of the generation of the Only-begotten has been grievously slandered by Eunomius, and so ends the book.
+[[GrgNy.against-eunomius.79]]
 
 §9. Then, distinguishing between essence and generation, he declares the empty and frivolous language of Eunomius to be like a rattle. He proceeds to show that the language used by the great Basil on the subject of the generation of the Only-begotten has been grievously slandered by Eunomius, and so ends the book.
 

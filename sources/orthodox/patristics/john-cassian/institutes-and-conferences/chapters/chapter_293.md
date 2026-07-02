@@ -13,6 +13,7 @@ sequence: 293
 ---
 
 #### Chapter X.
+[[JohnCas.institutes-and-conferences.293]]
 
 The answer that not the reward, but the doing of them will come to an end.
 

@@ -12,6 +12,7 @@ sequence: 83
 ---
 
 # Canon XXI.
+[[Received.canons-seven-ecumenical-councils.83]]
 
 Canon XXI.
 

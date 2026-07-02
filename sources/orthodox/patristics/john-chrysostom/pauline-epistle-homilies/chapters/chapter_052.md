@@ -13,6 +13,7 @@ sequence: 52
 ---
 
 # Colossians 1:1,2
+[[JohnChr.pauline-epistle-homilies.52]]
 
 homilies of St. John Chrysostom,
 

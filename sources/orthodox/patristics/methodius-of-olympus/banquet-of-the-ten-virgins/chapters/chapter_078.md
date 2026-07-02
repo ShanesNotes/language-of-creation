@@ -13,6 +13,7 @@ sequence: 78
 ---
 
 # Virgins are Called to the Imitation of the Church in the Wilderness Overcoming the Dragon.
+[[Meth.banquet-of-the-ten-virgins.78]]
 
 Chapter XII.—Virgins are Called to the Imitation of the Church in the Wilderness Overcoming the Dragon.
 

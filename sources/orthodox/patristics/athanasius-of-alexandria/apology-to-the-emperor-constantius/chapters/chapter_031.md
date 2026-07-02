@@ -13,7 +13,7 @@ sequence: 31
 
 # A copy of the letter of Constantius against Athanasius.
 
-30. A copy of the letter of Constantius against Athanasius.
+[[AthanG.apology-to-the-emperor-constantius.31:1]] 30. A copy of the letter of Constantius against Athanasius.
 
 Victor Constantius Maximus Augustus to the Alexandrians.
 

@@ -13,6 +13,7 @@ sequence: 8
 ---
 
 # 8. What we say the union is.
+[[CyrAl.scholia-on-the-incarnation-of-the-only-begotten.8]]
 
 Union is arrived at in many ways: for some severed in disposition and mind and at variance one with another are said to be united in friendly agreement, laying aside their differences. And we say that things are united which are joined to one another or brought together in other ways, either by juxta-position or mixture or composition. When therefore we say that the Word of God was united to our nature, the mode of union is clearly above man's understanding; for it is not like one of those mentioned, but wholly ineffable and known to no one of those who are, save only to God Who knoweth all things.
 

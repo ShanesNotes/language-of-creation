@@ -14,6 +14,7 @@ sequence: 88
 ---
 
 #### Chapter XLII.
+[[JohnCas.institutes-and-conferences.88]]
 
 How a monk should not look for the blessing of patience in his own case as a result of the virtue of others, but rather as a consequence of his own longsuffering.
 

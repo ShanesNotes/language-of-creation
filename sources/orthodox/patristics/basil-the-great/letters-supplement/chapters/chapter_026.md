@@ -12,6 +12,7 @@ sequence: 26
 ---
 
 # To Eusebius of Samosata.
+[[BasilG.letters-supplement.26]]
 
 Letter XXX.
 

@@ -13,6 +13,7 @@ sequence: 346
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.346]]
 
 The answer on the economy of Divine Grace, with free will still remaining in us.
 

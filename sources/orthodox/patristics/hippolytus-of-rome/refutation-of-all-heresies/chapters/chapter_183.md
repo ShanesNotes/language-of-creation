@@ -12,6 +12,7 @@ sequence: 183
 ---
 
 # The Heresy of Cerdon.
+[[Hippol.refutation-of-all-heresies.183]]
 
 Chapter XXV.—The Heresy of Cerdon.
 

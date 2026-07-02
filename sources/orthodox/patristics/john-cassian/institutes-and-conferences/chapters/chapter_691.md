@@ -12,6 +12,7 @@ sequence: 691
 ---
 
 #### Chapter VII.
+[[JohnCas.institutes-and-conferences.691]]
 
 A question on the fruits of the Cœnobium and the desert.
 

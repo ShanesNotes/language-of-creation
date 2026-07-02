@@ -13,6 +13,7 @@ sequence: 65
 ---
 
 #### Chapter XIX.
+[[JohnCas.institutes-and-conferences.65]]
 
 How throughout Palestine and Mesopotamia a daily service is undertaken by the brethren.
 

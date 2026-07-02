@@ -13,6 +13,7 @@ sequence: 647
 ---
 
 #### Chapter XII.
+[[JohnCas.institutes-and-conferences.647]]
 
 How a fortunate issue will be of no avail to evil doers, while bad deeds will not injure good men.
 

@@ -12,6 +12,7 @@ sequence: 513
 ---
 
 #### Chapter XXVII.
+[[JohnCas.institutes-and-conferences.513]]
 
 Of the different sorts of conviction.
 

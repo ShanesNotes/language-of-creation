@@ -12,6 +12,7 @@ sequence: 35
 ---
 
 # To the Clergy, Concerning the Care of the Poor and Strangers.
+[[CypC.epistles.35]]
 
 Epistle XXXV.
 

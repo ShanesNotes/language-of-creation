@@ -12,6 +12,7 @@ sequence: 3
 ---
 
 #### Chapter I.
+[[JohnCas.institutes-and-conferences.3]]
 
 Of the Monk’s Girdle.
 

@@ -12,6 +12,7 @@ sequence: 162
 ---
 
 # Type of Those Born Under Sagittarius.
+[[Hippol.refutation-of-all-heresies.162]]
 
 Chapter XXIII.—Type of Those Born Under Sagittarius.
 

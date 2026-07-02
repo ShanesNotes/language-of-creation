@@ -12,6 +12,7 @@ sequence: 17
 ---
 
 # On the Feast of the Epiphany, I.
+[[LeoG.selected-sermons.17]]
 
 Sermon XXXI.
 

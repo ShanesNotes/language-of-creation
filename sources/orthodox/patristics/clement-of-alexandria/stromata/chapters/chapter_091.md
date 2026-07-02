@@ -12,6 +12,7 @@ sequence: 91
 ---
 
 # Chapter XIII.—Description of the Gnostic Continued.
+[[ClemA.stromata.91]]
 
 He never remembers those who have sinned against him, but forgives them. Wherefore also he righteously prays, saying, “Forgive us; for we also forgive.” For this also is one of the things which God wishes, to covet nothing, to hate no one. For all men are the work of one will. And is it not the Saviour, who wishes the Gnostic to be perfect as “the heavenly Father,” that is, Himself, who says, “Come, ye children, hear from me the fear of the Lord?” He wishes him no longer to stand in need of help by angels, but to receive it from Himself, having become worthy, and to have protection from Himself by obedience.
 

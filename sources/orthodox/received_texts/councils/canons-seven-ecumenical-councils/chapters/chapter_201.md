@@ -12,6 +12,7 @@ sequence: 201
 ---
 
 # Canon III.
+[[Received.canons-seven-ecumenical-councils.201]]
 
 Canon III.
 
