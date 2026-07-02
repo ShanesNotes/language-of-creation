@@ -1,0 +1,50 @@
+author: Cyprian of Carthage
+author_slug: cyprian-of-carthage
+work_title: On the Unity of the Church
+work_slug: on-the-unity-of-the-church
+tradition: latin
+era: ancient
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_V/Cyprian/The_Treatises_of_Cyprian/On_the_Unity_of_the_Church
+cleaned_files:
+- path: text.md
+  sha256: 426aa26adf8c11c77f2da84b6afae2d08734aee25ed2613e3d35817c3df2820c
+  bytes: 43521
+- path: notes.md
+  sha256: 4e80dc9d99030af24b6da32ec23cabf5f6254ab0e52ed903635edf179fe073c4
+  bytes: 2822
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: Robert Ernest Wallis
+  translator_slug: robert-ernest-wallis
+  edition: Ante-Nicene Fathers, Vol. V (1886)
+  file_layout: single
+  source_urls:
+  - https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_V/Cyprian/The_Treatises_of_Cyprian/On_the_Unity_of_the_Church
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: Wikisource Ante-Nicene Fathers Vol. V, Wallis translation; public
+    domain (1886).
+  cleaned_files:
+  - path: text.md
+    sha256: 426aa26adf8c11c77f2da84b6afae2d08734aee25ed2613e3d35817c3df2820c
+    bytes: 43521
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-cyprian/On_the_Unity_of_the_Church
+  sha256: fa0d5d43514a2c01e112eb14d23f8d714b0cc7604fb5a8d3693e88ace61de9e4
+  bytes: 51263
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

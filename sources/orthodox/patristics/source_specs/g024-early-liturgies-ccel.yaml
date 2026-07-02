@@ -1,0 +1,73 @@
+campaign_id: G024-RECEIVED-EARLY-LITURGIES-CCEL
+title: Received early liturgies from CCEL ANF VII
+description: >-
+  Received-texts expansion wave: three ancient liturgical texts from the
+  public-domain Ante-Nicene Fathers volume VII CCEL text layer. This keeps
+  liturgical received texts in received_texts/ rather than saint-authored
+  patristics/ and preserves the same manifest, notes, QA, and checkpoint
+  discipline used for prior received-text campaigns.
+defaults:
+  lane: received_texts
+  adapter: direct_pages
+  saint: Received Liturgical text
+  saint_slug: received-liturgical-text
+  recognized_by_evidence:
+    - source: Orthodox Phronema received_texts lane
+      url: received_texts/README.md
+      accessed_at: '2026-05-25'
+      evidence: The received_texts lane is for conciliar, apostolic, liturgical, and other ecclesial texts received by the Orthodox Church.
+  authorship_tier: tier_c_received_collection
+  genre: liturgical_text
+  language_original: grc/syr
+  language_text: en
+  translator: ANF editors
+  edition: Ante-Nicene Fathers, Vol. VII, Early Liturgies (CCEL)
+  translation_context: western_public_domain_translation
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+  source_urls:
+    - https://ccel.org/ccel/schaff/anf07.toc.html
+  download_urls:
+    - https://ccel.org/ccel/s/schaff/anf07/cache/anf07.pdf
+works:
+  - candidate_id: CAND-0080
+    work_title: The Divine Liturgy of James the Holy Apostle and Brother of the Lord
+    work_slug: divine-liturgy-of-st-james
+    target_dir: received_texts/liturgical/divine-liturgy-of-st-james
+    language_original: grc
+    attribution_note: Ancient liturgical received text as transmitted in the public-domain ANF VII Early Liturgies section.
+    reason: >-
+      Adds a high-value liturgical received text to the received_texts lane while
+      keeping it separate from saint-authored patristics and retaining explicit
+      source provenance.
+    source:
+      pages:
+        - title: The Divine Liturgy of James the Holy Apostle and Brother of the Lord
+          url: https://ccel.org/ccel/schaff/anf07/anf07.xii.ii.html
+  - candidate_id: CAND-0081
+    work_title: The Divine Liturgy of the Holy Apostle and Evangelist Mark
+    work_slug: divine-liturgy-of-st-mark
+    target_dir: received_texts/liturgical/divine-liturgy-of-st-mark
+    language_original: grc
+    attribution_note: Ancient liturgical received text as transmitted in the public-domain ANF VII Early Liturgies section.
+    reason: >-
+      Adds a second early liturgical witness to received_texts with the same
+      manifest/notes/QA discipline as conciliar received texts.
+    source:
+      pages:
+        - title: The Divine Liturgy of the Holy Apostle and Evangelist Mark
+          url: https://ccel.org/ccel/schaff/anf07/anf07.xii.iii.html
+  - candidate_id: CAND-0082
+    work_title: The Liturgy of the Blessed Apostles
+    work_slug: liturgy-of-the-blessed-apostles
+    target_dir: received_texts/liturgical/liturgy-of-the-blessed-apostles
+    language_original: syr
+    attribution_note: Ancient eastern liturgical received text as transmitted in the public-domain ANF VII Early Liturgies section.
+    reason: >-
+      Broadens received_texts beyond councils/canons into liturgical source
+      material while preserving archive-prep boundaries and local raw provenance.
+    source:
+      pages:
+        - title: The Liturgy of the Blessed Apostles
+          url: https://ccel.org/ccel/schaff/anf07/anf07.xii.iv.html

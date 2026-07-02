@@ -1,0 +1,51 @@
+author: John Climacus
+author_slug: john-climacus
+work_title: The Ladder of Divine Ascent
+work_slug: the-ladder-of-divine-ascent
+tradition: greek
+era: medieval
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://www.trueorthodoxy.org/teachings/spir_stjohnclimacus_ladder_of_divine_ascent.html
+cleaned_files:
+- path: text.md
+  sha256: 7076be7c1103233db4b38261d63759f26bfff58ed7189e717a5e67378f5cd808
+  bytes: 596265
+- path: notes.md
+  sha256: cf528b1a96e330104d3b1330b85116286efa1f17851f8b5e14f09ee6319c1709
+  bytes: 2767
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: Unknown (19th-century English translation)
+  translator_slug: unknown-19th-century-english-translation
+  edition: 19th-century English translation (Dormition Skete / True Orthodoxy text)
+  file_layout: single
+  source_urls:
+  - https://www.trueorthodoxy.org/teachings/spir_stjohnclimacus_ladder_of_divine_ascent.html
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: Full 30-step English Ladder hosted by True Orthodoxy (Dormition
+    Skete); 19th-century English translation in the public domain (John Climacus d.
+    649).
+  cleaned_files:
+  - path: text.md
+    sha256: 7076be7c1103233db4b38261d63759f26bfff58ed7189e717a5e67378f5cd808
+    bytes: 596265
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-john-climacus/spir_stjohnclimacus_ladder_of_divine_ascent.html
+  sha256: a7d34fcba74d2680ae67a5f8b17227ecd96207e9728cfac0a6832a7fce8b755f
+  bytes: 652517
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

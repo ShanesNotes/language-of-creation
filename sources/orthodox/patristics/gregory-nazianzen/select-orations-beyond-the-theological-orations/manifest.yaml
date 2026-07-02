@@ -1,0 +1,136 @@
+saint: Gregory Nazianzen
+saint_slug: gregory-nazianzen
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/all-lives/1988/01/25
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Gregory Nazianzen; this batch records a normally downloadable public CCEL/NPNF
+    source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: Select Orations Beyond the Theological Orations
+work_slug: select-orations-beyond-the-theological-orations
+genre: oration_collection
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: NPNF2-07 Cyril of Jerusalem and Gregory Nazianzen (CCEL)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf207.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf207/cache/npnf207.pdf
+source_page_count: 20
+source_page_sha256: 566d2d6ea8f7aa310326bf0a67ef8c9c5581b2d051afc0d809289f1478005d43
+source_pages:
+- title: Select Orations of Saint Gregory Nazianzen.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.html
+- title: On Easter and His Reluctance.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.iii.html
+- title: In Defence of His Flight to Pontus, and His Return, After His Ordination to the Priesthood, with
+    an Exposition of the Character of the Priestly Office.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.iv.html
+- title: To Those Who Had Invited Him, and Not Come to Receive Him.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.v.html
+- title: Panegyric on His Brother S. Cæsarius.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.vi.html
+- title: On his Sister Gorgonia.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.vii.html
+- title: To His Father, When He Had Entrusted to Him the Care of the Church of Nazianzus.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.viii.html
+- title: On His Father's Silence, Because of the Plague of Hail.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.ix.html
+- title: On the Death of His Father.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.x.html
+- title: On the Great Athanasius, Bishop of Alexandria.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.xi.html
+- title: Against The Arians, and Concerning Himself.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.xviii.html
+- title: On the Arrival of the Egyptians.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.xix.html
+- title: On the Words of the Gospel, 'When Jesus Had Finished These Sayings,' Etc.--S. Matt. xix. 1.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.xx.html
+- title: On the Theophany, or Birthday of Christ.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.xxi.html
+- title: Oration on the Holy Lights.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.xxii.html
+- title: The Oration on Holy Baptism.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.xxiii.html
+- title: On Pentecost.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.xxiv.html
+- title: The Last Farewell in the Presence of the One Hundred and Fifty Bishops.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.xxv.html
+- title: Funeral Oration on the Great S. Basil, Bishop of Cæsarea in Cappadocia.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.xxvi.html
+- title: The Second Oration on Easter.
+  url: https://ccel.org/ccel/schaff/npnf207.iii.xxvii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf207.pdf
+  sha256: 258a2ff023cd8d19f4245343b32b6ed9a4d5b5c784a7031c3bb8bfe50a3ca6dd
+  bytes: 9007036
+- path: .local/patristics_raw/g017/gregory-nazianzen/select-orations-beyond-the-theological-orations/raw_manifest.json
+  sha256: e30fd690d6a06cea8039949069232a062be75de5d7b9f17e6010044ef560da28
+  bytes: 4518
+cleaned_files:
+- path: chapters/chapter_002.md
+  sha256: 7e458540071de20dcdb84ec2e727f7e4915865060380ed5b4e6afe43eb0a61ab
+- path: chapters/chapter_003.md
+  sha256: 34afc6a9af35d4eed64d54aea0047c5d721caad0277725ad451c24074c24e4b3
+- path: chapters/chapter_004.md
+  sha256: 81926d79c3c32369c399709fccac800999fbd30d3a079172602116e2a0c67632
+- path: chapters/chapter_005.md
+  sha256: 8fd0eb01bde4784973d5da415d8d0da569e6ce37d0b943fc485060d9d8fdeae6
+- path: chapters/chapter_006.md
+  sha256: 7fc37dbc2bb179e1a82ec4689382b20557fdf17105d6315b00e9972afe6700b0
+- path: chapters/chapter_007.md
+  sha256: 5339016af502a69bc663d0d6ce0f9352eca86502017d1451cf7e93ec7de108d9
+- path: chapters/chapter_008.md
+  sha256: 59c417f63eec97a7385bcc073519dbc8830245b8c899e063d40b3813a0a54786
+- path: chapters/chapter_009.md
+  sha256: 1ece7ff5f0eb8e6ef1ec2f18a4cca7e61bcb3de822072785b994d1a572b56fbd
+- path: chapters/chapter_010.md
+  sha256: 6d15c707fc2508a8d8c7f0b8f9c9a9291e2fc867708e2d06fa3ce651558103cc
+- path: chapters/chapter_011.md
+  sha256: 1608da26144a38395b01c7e5878f293a0d25c9f7f94dd83d81d925dce418c683
+- path: chapters/chapter_012.md
+  sha256: 8b4c0459975af32b23f8ef8e833e0addb24919003009930c14580a4f0809ce11
+- path: chapters/chapter_013.md
+  sha256: ce1ed7d9aa13adbe95361964bd27ed4ff0f7e68bcaf39d3962117d6e013c03a9
+- path: chapters/chapter_014.md
+  sha256: 19cd21c874c8acd9bdf97905a0af7238788e0b6110d19044d93cfa70d850298f
+- path: chapters/chapter_015.md
+  sha256: 94e1a3e9fa852529322b94dcd4c0e9ecc2e23706a25230c31daa137cf4cfa8aa
+- path: chapters/chapter_016.md
+  sha256: de65380a80fefedbe97ce1276b14d76a26d02e46dd45d0d676fb322c9af16dd0
+- path: chapters/chapter_017.md
+  sha256: c78e8c94a31028c29d4b4123c9986964c6c9b15fa42622e74c89831a838ed98d
+- path: chapters/chapter_018.md
+  sha256: 63fe1d8afbaa69b8d6e1204a2398641265d9a6e0a1152e943dc9cc57cc7e0cd6
+- path: chapters/chapter_019.md
+  sha256: 2781d6a7e58f246860df734dfa0a4751958f518d8084bfcf1cca192248af55a3
+- path: chapters/chapter_020.md
+  sha256: c3ea7253e4684aaba372fe78c5022d09eeaf956023d63c568a88ceef1173b5d0
+- path: notes.md
+  sha256: e345ff7f03e435c2738a327e6e613cfc8acebe9618805ca74a40496a9d1e3331
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g018_heading_only_primary_pages_pruned_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct orations of Saint Gregory the Theologian in public-domain NPNF translation; the
+  five Theological Orations are excluded because they were already promoted.
+generated_at: '2026-05-24T17:55:20Z'
+content_qa:
+  heading_only_chapters_pruned: 1
+  checked_at: '2026-05-24T18:44:26Z'
+  run_id: G018

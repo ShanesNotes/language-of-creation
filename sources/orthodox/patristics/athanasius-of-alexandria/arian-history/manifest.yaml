@@ -1,0 +1,90 @@
+saint: Athanasius of Alexandria
+saint_slug: athanasius-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/201540/05/02/101269-saint-athanasius-the-great-patriarch-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Athanasius of Alexandria; this batch records a normally downloadable public
+    CCEL/NPNF source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: Arian History
+work_slug: arian-history
+genre: historical_treatise
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-04 Athanasius: Select Works and Letters (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf204.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.pdf
+source_page_count: 9
+source_page_sha256: fe4a5d15a5861cf2af988cf90027e8e006627427f7c1c7719535485eff34764d
+source_pages:
+- title: Arian History. (Historia Arianorum ad Monachos.)
+  url: https://ccel.org/ccel/schaff/npnf204.xx.ii.html
+- title: Arian Persecution Under Constantine.
+  url: https://ccel.org/ccel/schaff/npnf204.xx.ii.i.html
+- title: First Arian Persecution under Constantius.
+  url: https://ccel.org/ccel/schaff/npnf204.xx.ii.ii.html
+- title: Restoration of the Catholics on the Council of Sardica.
+  url: https://ccel.org/ccel/schaff/npnf204.xx.ii.iii.html
+- title: Second Arian Persecution under Constantius.
+  url: https://ccel.org/ccel/schaff/npnf204.xx.ii.iv.html
+- title: Persecution and Lapse of Liberius.
+  url: https://ccel.org/ccel/schaff/npnf204.xx.ii.v.html
+- title: Persecution and Lapse of Hosius.
+  url: https://ccel.org/ccel/schaff/npnf204.xx.ii.vi.html
+- title: Persecution at Alexandria.
+  url: https://ccel.org/ccel/schaff/npnf204.xx.ii.vii.html
+- title: Persecution in Egypt.
+  url: https://ccel.org/ccel/schaff/npnf204.xx.ii.viii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf204.pdf
+  sha256: de5e95573b7910292b4b07c02b5cfd834fe63dd5daf4056e9a947c96cb81bc75
+  bytes: 11963985
+- path: .local/patristics_raw/g017/athanasius-of-alexandria/arian-history/raw_manifest.json
+  sha256: 72d2d1c7a9547265ae1fc537fbe4cd966d02b8d1f12f1729ca89a6c4dccb3a3e
+  bytes: 2022
+cleaned_files:
+- path: chapters/chapter_002.md
+  sha256: 33036375ee000763f0829f838d1d9c2b73ff5c66460a54beda27cf7b04c55981
+- path: chapters/chapter_003.md
+  sha256: 820915189f67a36e10a2a29a9c4eb220ce1e08ef7bd3c2ae8b3a2c48e8c447da
+- path: chapters/chapter_004.md
+  sha256: b9c56ed05287d7a90ae18f75f882e7b655c854d37813fa64584094cb6daba7b3
+- path: chapters/chapter_005.md
+  sha256: f8612456635e7c42bf1cc3d87f7daeca11024f41901bcfdeb17e2f5b32e1f621
+- path: chapters/chapter_006.md
+  sha256: 3e46a02d5d3f39c79948c2afd38b766ac5b34a1686ea2e6571c18f1bbe997d07
+- path: chapters/chapter_007.md
+  sha256: 6bb0e3e69861fcd4314c2b4ed7c4160264781789f68386eb1a37695dbf05c247
+- path: chapters/chapter_008.md
+  sha256: dfdf753b1ac18cd9a65e1253b84f3d01b05bc0bb161434fbd024a361e844102e
+- path: chapters/chapter_009.md
+  sha256: c007da9a3cbe9dc0466392d23ff24484d2f2d2b2088f99151544cb4efd9e9f75
+- path: notes.md
+  sha256: 17971dac97d90f75c948f139c156cfd4dca7a3969e3873e4ed7e89db4fcdcbce
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g018_heading_only_primary_pages_pruned_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Athanasius of Alexandria in a public-domain CCEL/NPNF translation.
+generated_at: '2026-05-24T17:55:20Z'
+content_qa:
+  heading_only_chapters_pruned: 1
+  checked_at: '2026-05-24T18:44:26Z'
+  run_id: G018

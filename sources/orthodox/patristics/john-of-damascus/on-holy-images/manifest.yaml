@@ -1,0 +1,82 @@
+saint: John of Damascus
+saint_slug: john-of-damascus
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/all-lives/2019/12/04
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Saint John of Damascus on December 4.
+authorship_tier: tier_a_direct
+work_title: On Holy Images
+work_slug: on-holy-images
+genre: dogmatic_treatise
+language_original: grc
+language_text: en
+translator: Mary H. Allies
+edition: 'Project Gutenberg #49917; St John Damascene on Holy Images, London: Thomas Baker, 1898'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/damascus/icons/icons.toc.html
+- https://www.gutenberg.org/ebooks/49917
+- https://www.gutenberg.org/cache/epub/49917/pg49917-images.html
+download_urls:
+- https://ccel.org/ccel/d/damascus/icons/cache/icons.pdf
+- https://www.gutenberg.org/ebooks/49917.txt.utf-8
+- https://www.gutenberg.org/cache/epub/49917/pg49917-images.html
+source_page_count: 3
+source_page_sha256: 11dc1439085ff86c8a77caef49d9dd4a8e492a9611258c1413d52fe654bc6d05
+source_pages:
+- title: 'Part I: Apologia of St John Damascene Against Those Who Decry Holy Images'
+  url: https://www.gutenberg.org/cache/epub/49917/pg49917-images.html##part-i
+- title: 'Part II: The Same'
+  url: https://www.gutenberg.org/cache/epub/49917/pg49917-images.html##part-ii
+- title: 'Part III: The Same'
+  url: https://www.gutenberg.org/cache/epub/49917/pg49917-images.html##part-iii
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/john-damascene-on-holy-images.pdf
+  sha256: c83ae978a9edf491b0e584318ee11168d8bf0564739372d5ce793b3c6e639735
+  bytes: 36543885
+- path: .local/patristics_raw/html_g009/john-of-damascus/on-holy-images/raw_manifest.json
+  sha256: 1fbcdea57bfb3bc1cba5e80489c8f10848b242f753da9b2b6df06cab14fe99a3
+  bytes: 891
+- path: .local/patristics_raw/g018/john-of-damascus/on-holy-images/on-holy-images-pdftotext-layout.txt
+  sha256: 78c0316c335cfba1d8dafcebfaf8b7e9899fb4713308ee5cc3cfd2f91b654398
+  bytes: 22589
+- path: .local/patristics_raw/g018/john-of-damascus/on-holy-images/gutenberg-49917-reader.md
+  sha256: 11dc1439085ff86c8a77caef49d9dd4a8e492a9611258c1413d52fe654bc6d05
+  bytes: 260530
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: fe99c93cece0acb8363a6d0e3f53d411c1bfb118da070499d10919db01673f78
+- path: chapters/chapter_002.md
+  sha256: 294b8c771e390be608ba30e6d233bf2410ac467266052a0ae2089f30227472dd
+- path: chapters/chapter_003.md
+  sha256: aba8a27ccc5e52e98d6cbba227c6f6158ee43c015b03fdbb7e3e1a0504554942
+- path: notes.md
+  sha256: b3d626bd73617f51e2faad27876e8b7dae0307c736070576f3e0c96bcc09f767
+cleanup_status: cleaned
+cleanup_operations:
+- project_gutenberg_public_text_recovery
+- prior_heading_only_ccel_extraction_demoted
+- gutenberg_boilerplate_removed
+- translator_preface_separated_to_notes
+- appended_assumption_sermons_excluded_from_this_work
+- inline_gutenberg_reference_links_removed
+- markdown_normalized
+- manifest_refreshed
+notes_policy: translator preface, source notices, and Project Gutenberg apparatus separated to notes;
+  saint-authored apology body only in chapter files
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+candidate_id: CAND-0021
+attribution_note: Direct work of Saint John of Damascus in a public-domain Mary H. Allies translation.
+content_qa:
+  recovered_after_heading_only_prune: true
+  checked_at: '2026-05-24T18:57:21Z'
+  run_id: G018
+  body_chars: 145537
+generated_at: '2026-05-24T18:57:21Z'

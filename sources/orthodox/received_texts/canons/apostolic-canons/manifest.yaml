@@ -1,0 +1,58 @@
+saint: Received Church text
+saint_slug: received-church-text
+recognized_by_evidence:
+- source: Received Church text lane
+  url: received_texts/README.md
+  accessed_at: '2026-05-24'
+  evidence: Apostolic Canons are kept in the received_texts lane as corporate received Church texts.
+authorship_tier: tier_d_conciliar_received
+work_title: Apostolic Canons
+work_slug: apostolic-canons
+genre: conciliar_text
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: NPNF2-14 (CCEL)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf214.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf214/cache/npnf214.pdf
+source_page_count: 2
+source_page_sha256: 713f7ae069c1921babd5c7d6786fae44505d708df23005a976a38b3985bc0a74
+source_pages:
+- title: The Apostolical Canons. Introduction.
+  url: https://ccel.org/ccel/schaff/npnf214.xvii.iii.html
+- title: The Canons of the Holy and Altogether August Apostles.
+  url: https://ccel.org/ccel/schaff/npnf214.xvii.iv.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf214.pdf
+  sha256: ca9ae14a887441c7b014c83bf2e9b9c3ec29549d849bdf6879e286cdf8da4635
+  bytes: 7025055
+- path: .local/patristics_raw/html_g009/received-church-text/apostolic-canons/raw_manifest.json
+  sha256: 70637d5e2eec3b459f13ef2291948f571654c3a1f3e42f12914d6f2c313ecfd1
+  bytes: 737
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: d6b0aaed58d9c4cccd57782ef9d5a87f7aa0e3eb3ab68dbb002d60de1c967d1e
+- path: chapters/chapter_002.md
+  sha256: 7997505ae588bcc560b99495470ab5d617e97eb875245f4dec6cff6aae8640ce
+- path: notes.md
+  sha256: 17b04ee80681b32d2a310ecba720502c036a949e78326a6f41a3e9ea19818b90
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Received canonical text from public-domain NPNF2-14.
+generated_at: '2026-05-24T13:22:16Z'

@@ -1,0 +1,50 @@
+saint: Evagrius Ponticus
+saint_slug: evagrius-ponticus
+recognized_by_evidence:
+- source: Documenta Catholica Omnia Evagrius index
+  url: https://www.documentacatholicaomnia.eu/20_20_0345-0399-_Evagrius_Ponticus.html
+  accessed_at: '2026-05-24'
+  evidence: Source index maps Evagrius Ponticus writings; Orthodox reception is caveated in manifest attribution
+    tier.
+authorship_tier: tier_b_traditional
+work_title: Capitula xxxiii
+work_slug: capitula-xxxiii
+genre: ascetical_text
+language_original: grc
+language_text: grc
+translator: ''
+edition: Documenta Catholica Omnia / Migne Patrologia Graeca excerpts
+translation_context: original_language_text_no_translation_generated
+source_urls:
+- https://www.documentacatholicaomnia.eu/04z/z_0345-0399__Evagrius_Ponticus__Capitula_xxxiii__MGR.pdf.html
+download_urls:
+- https://www.documentacatholicaomnia.eu/02g/0345-0399,_Evagrius_Ponticus,_Capitula_xxxiii,_MGR.pdf
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 3
+file_layout: single
+raw_files:
+- path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_Capitula_xxxiii,_MGR.pdf
+  sha256: 7580232cbf92e7ddd81b5ec5a805ebf99b38e5cef5b3f43b6811e3a0ee27e5c1
+  bytes: 1038574
+- path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_Capitula_xxxiii,_MGR.txt
+  sha256: 61464095223cb767dddc6874715683ef1b1253d7ede7e386ce1cfe88115f46d1
+  bytes: 25655
+cleaned_files:
+- path: text.md
+  sha256: 88a7f96f0e148d9149fe1eb2f2392747e98c07ed879cf647f56f745fac72bcb4
+- path: notes.md
+  sha256: 901abe7987e243e076773b17408efbb99aa4f57c27208ee904dbcdd9091884b8
+cleanup_status: cleaned
+cleanup_operations:
+- documenta_catholica_omnia_pdf_downloaded
+- pdftotext_layout
+- dco_page_chrome_removed
+- markdown_normalized
+notes_policy: source notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Evagrius is promoted with Orthodox-reception caveat as tier_b_traditional/user-requested
+  ascetical source material.
+generated_at: '2026-05-24T14:41:08Z'

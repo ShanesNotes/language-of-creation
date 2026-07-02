@@ -1,0 +1,79 @@
+campaign_id: G009-WAVE-B-EVAGRIUS-LOCAL-SOURCE-DEPTH
+title: G009 Wave B Evagrius local source-depth declarations
+description: List-only declarations for local DCO original-language Evagrius source-depth
+  sidecars; preserves Orthodox reception caveats and does not execute cleanup in G009.
+declaration_mode: source_depth_or_local_sidecar_review
+execution_policy: list_only_for_G009; do_not_run_as_cleanup_campaign_without a later
+  story-specific review because most targets already have manifests
+defaults:
+  lane: patristics
+  adapter: direct_pages
+  rights_status: user_rights_approved
+  source_trust_tier: 3
+  no_ingestion_performed: true
+  translation_context: original_language_source_depth_review_only
+  saint: Evagrius Ponticus
+  saint_slug: evagrius-ponticus
+  recognized_by_evidence:
+  - source: Documenta Catholica Omnia Evagrius index
+    url: https://www.documentacatholicaomnia.eu/20_20_0345-0399-_Evagrius_Ponticus.html
+    accessed_at: '2026-05-24'
+    evidence: Source index maps Evagrius Ponticus writings; Orthodox reception is
+      caveated in manifest attribution tier.
+  authorship_tier: tier_b_traditional
+  genre: source_depth_anchor
+  language_original: grc
+  language_text: grc
+  translator: ''
+  edition: Documenta Catholica Omnia / Migne PG source-depth sidecars
+  source_urls:
+  - https://www.documentacatholicaomnia.eu/20_20_0345-0399-_Evagrius_Ponticus.html
+  download_urls:
+  - https://www.documentacatholicaomnia.eu/20_20_0345-0399-_Evagrius_Ponticus.html
+  notes_policy: source-depth declaration only; keep Orthodox reception and attribution
+    caveats visible before later execution
+works:
+- candidate_id: CAND-0133
+  work_title: De oratione original-language alignment
+  work_slug: de-oratione-source-depth
+  target_dir: patristics/evagrius-ponticus/de-oratione
+  existing_manifest_path: patristics/evagrius-ponticus/de-oratione/manifest.yaml
+  pdf_raws:
+  - .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_oratione,_MGR.pdf
+  - .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_oratione,_MGR.txt
+  attribution_note: G009 local source-depth declaration for existing Evagrius manifest;
+    Orthodox reception remains caveated.
+  source:
+    pages:
+    - title: De oratione original-language alignment DCO source-depth landing page
+      url: https://www.documentacatholicaomnia.eu/04z/z_0345-0399__Evagrius_Ponticus__De_oratione__MGR.pdf.html
+- candidate_id: CAND-0134
+  work_title: De octo spiritibus malitiae source-depth alignment
+  work_slug: de-octo-spiritibus-source-depth
+  target_dir: patristics/evagrius-ponticus/de-octo-spiritibus-malitiae
+  existing_manifest_path: patristics/evagrius-ponticus/de-octo-spiritibus-malitiae/manifest.yaml
+  pdf_raws:
+  - .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_octo_spiritibus_malitiae,_MGR.pdf
+  - .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_octo_spiritibus_malitiae,_MGR.txt
+  attribution_note: G009 local source-depth declaration for existing Evagrius manifest;
+    Orthodox reception remains caveated.
+  source:
+    pages:
+    - title: De octo spiritibus malitiae source-depth alignment DCO source-depth landing
+        page
+      url: https://www.documentacatholicaomnia.eu/04z/z_0345-0399__Evagrius_Ponticus__De_octo_spiritibus_malitiae__MGR.pdf.html
+- candidate_id: CAND-0135
+  work_title: Rerum monachalium rationes source-depth alignment
+  work_slug: rerum-monachalium-source-depth
+  target_dir: patristics/evagrius-ponticus/rerum-monachalium-rationes
+  existing_manifest_path: patristics/evagrius-ponticus/rerum-monachalium-rationes/manifest.yaml
+  pdf_raws:
+  - .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_Rerum_monachalium_rationes,_MGR.pdf
+  - .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_Rerum_monachalium_rationes,_MGR.txt
+  attribution_note: G009 local source-depth declaration for existing Evagrius manifest;
+    Orthodox reception remains caveated.
+  source:
+    pages:
+    - title: Rerum monachalium rationes source-depth alignment DCO source-depth landing
+        page
+      url: https://www.documentacatholicaomnia.eu/04z/z_0345-0399__Evagrius_Ponticus__Rerum_monachalium_rationes__MGR.pdf.html

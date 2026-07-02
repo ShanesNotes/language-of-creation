@@ -1,0 +1,1745 @@
+---
+title: "Notes for Four Discourses Against the Arians"
+work: "Four Discourses Against the Arians"
+note_type: "source_and_translator_notes"
+generated_at: "2026-05-24T13:22:16Z"
+---
+
+# Notes for Four Discourses Against the Arians
+
+- Source extraction generated from public HTML pages on 2026-05-24.
+- Attribution note: Direct work of Saint Athanasius in public-domain NPNF translation.
+- Translator/editor/source notes are kept here when detected; the chapter files preserve source wording as text.
+
+## Notes from chapter_003: Introduction. Reason for writing; certain persons indifferent about Arianism; Arians not Christians, because sectaries always take the name of their founder.
+
+- ἐπινοήσασαι. This is almost a technical word, and has occurred again and again already, as descriptive of heretical teaching in opposition to the received traditionary doctrine. It is also found passim in other writers. Thus Socrates, speaking of the decree of the Council of Alexandria, 362, against Apollinaris; ‘for not originating, ἐπινοήσαντες, any novel devotion, did they introduce it into the Church, but what from the beginning the Ecclesiastical Tradition declared.’ Hist. iii. 7. The sense of the word ἐπίνοια which will come into consideration below, is akin to this, being the view taken by the mind of an object independent of (whether or not correspondent to) the object itself. [But see Bigg. B. L. p. 168, sq.]
+- τὸ γὰρ ἐξελθεῖν…δῆλον ἂν εἴη, i.e. τῷ and so infr. §43. τὸ δὲ καὶ προσκυνεῖσθαι…δῆλον ἂν εἴη.
+- de Syn. 5.
+- Vid. infr. §4 fin. That heresies before the Arian appealed to Scripture we learn from Tertullian, de Præscr. 42, who warns Catholics against indulging themselves in their own view of isolated texts against the voice of the Catholic Church. vid. also Vincentius, who specifies obiter Sabellius and Novation. Commonit. 2. Still Arianism was contrasted with other heresies on this point, as in these two respects; (1.) they appealed to a secret tradition, unknown even to most of the Apostles, as the Gnostics, Iren. Hær. iii. 1 or they professed a gift of prophecy introducing fresh revelations, as Montanists, de Syn. 4, and Manichees, Aug. contr. Faust. xxxii. 6. (2.) The Arians availed themselves of certain texts as objections, argued keenly and plausibly from them, and would not be driven from them. Orat. ii. §18. c. Epiph. Hær. 69. 15. Or rather they took some words of Scripture, and made their own deductions from them; viz. ‘Son,’ ‘made,’ ‘exalted,’ &c. ‘Making their private irreligiousness as if a rule, they misinterpret all the divine oracles by it.’ Orat. i. §52. vid. also Epiph. Hær. 76. 5 fin. Hence we hear so much of their θρυλληταὶ φωναὶ, λέξεις, ἔπη, ῥητὰ, sayings in general circulation, which were commonly founded on some particular text. e.g. infr., §22, ‘amply providing themselves with words of craft, they used to go about,’ &c. Also ἄνω καὶ κάτω περιφέροντες, de Decr. §13. τῷ ῥ& 208·τῳ τεθρυλλήκασι τὰ πανταχοῦ. Orat. 2. §18. τὸ πολυθρύλλητον σόφισμα, Basil. contr. Eunom. ii. 14. τὴν πολυθρύλλητον διαλεκτικήν, Nyssen. contr. Eun. iii. p. 125. τὴν θρυλλουμένην ἀποῤ& 191·οήν, Cyril. Dial. iv. p. 505. τὴν πολυθρύλλητον φώνην, Socr. ii. 43.
+- Job xli. 13 (v. 4. LXX).
+- These Orations and Discourses seem written to shew the vital importance of the point in controversy, and the unchristian character of the heresy, without reference to the word ὁμοούσιον. He has [elsewhere] insisted that the enforcement of the symbol was but the rejection of the heresy, and accordingly he is here content to bring out the Catholic sense, as feeling that, if persons understood and embraced it, they would not scruple at the word. He seems to allude to what may be called the liberal or indifferent feeling as swaying the person for whom he writes, also infr. §7 fin. §9. §10 init. §15 fin. §17. §21. §23. He mentions in Apollin. i. 6. one Rhetorius, who was an Egyptian, whose opinion, he says, it was ‘fearful to mention.’ S. Augustine tells us that this man taught that ‘all heresies were in the right path, and spoke truth,’ ‘which,’ he adds, ‘is so absurd as to seem to me incredible.’ Hær 72. vid. also Philastr. Hær. 91.
+- de Decr. §§2, 24, 27.
+- de Syn. §1.
+- Vid. Hil. de Trin. viii. 28; Rom. i. 25.
+- He seems to allude to Catholics being called Athanasians; vid. however next §. Two distinctions are drawn between such a title as applied to Catholics, and again to heretics, when they are taken by Catholics as a note against them. S. Augustine says, ‘Arians call Catholics Athanasians or Homoüsians, not other heretics too. But ye not only by Catholics but also by heretics, those who agree with you and those who disagree, are called Pelagians; as even by heresies are Arians called Arians. But ye, and ye only, call us Traducianists, as Arians call us Homoüsians, as Donatists Macarians, as Manichees Pharisees, and as the other heretics use various titles.’ Op. imp. i. 75. It may be added that the heretical name adheres, the Catholic dies away. S. Chrysostom draws a second distinction, ‘Are we divided from the Church? have we heresiarchs? are we called from man? is there any leader to us, as to one there is Marcion, to another Manichæus, to another Arius, to another some other author of heresy? for if we too have the name of any, still it is not those who began the heresy, but our superiors and governors of the Church. We have not “teachers upon earth,”’ &c. in Act. Ap. Hom. 33 fin.
+- Vid. foregoing note. Also, ‘Let us become His disciples, and learn to live according to Christianity; for whoso is called by other name besides this, is not of God.’ Ignat. ad Magn. 10. Hegesippus speaks of ‘Menandrians, and Marcionites, and Carpocratians, and Valentinians, and Basilidians, and Saturnilians,’ who ‘each in his own way and that a different one brought in his own doctrine.’ Euseb. Hist. iv. 22. ‘There are, and there have been, my friends, many who have taught atheistic and blasphemous words and deeds, coming in the name of Jesus; and they are called by us from the appellation of the men, whence each doctrine and opinion began.…Some are called Marcians, others Valentinians, others Basilidians, others Saturnilians,’ &c. Justin. Tryph. 35. Iren. Hær. i. 23. ‘When men are called Phrygians, or Novatians, or Valentinians, or Marcionites, or Anthropians, or by any other name, they cease to be Christians; for they have lost Christ’s Name, and clothe themselves in human and foreign titles.’ Lact. Inst. iv. 30. ‘A. How are you a Christian, to whom it is not even granted to bear the name of Christian? for you are not called Christian but Marcionite. M. And you are called of the Catholic Church; therefore ye are not Christians either. A. Did we profess man’s name, you would have spoken to the point; but if we are called from being all over the world, what is there bad in this?’ Adamant. Dial. §1, p. 809. Epiph. Hær. 42. p. 366. ibid. 70. 15. vid. also Hær. 75. 6 fin. Cyril Cat. xviii. 26. ‘Christian is my name, Catholic my surname.’ Pacian. Ep. 1. ‘If you ever hear those who are called Christians, named, not from the Lord Jesus Christ, but from some one else, say Marcionites, Valentinians, Mountaineers, Campestrians, know that it is not Christ’s Church, but the synagogue of Antichrist.’ Jerom. adv. Lucif. fin.
+- Vid. de Syn. 12. [Prolegg. ch. ii. §2.]
+- de Syn. 13, note 4. Manes also was called mad; ‘Thou must hate all heretics, but especially him who even in name is a maniac.’ Cyril. Catech. vi. 20, vid. also ibid. 24 fin.—a play upon the name, vid. de Syn. 26, ‘Scotinus.’
+- Vid. Ecclus. iv. 24.
+- It is very difficult to gain a clear idea of the character of Arius. [Prolegg. ch. ii. §2.] Epiphanius’s account of Arius is as follows:—‘From elation of mind the old man swerved from the mark. He was in stature very tall, downcast in visage, with manners like wily serpent, captivating to every guileless heart by that same crafty bearing. For ever habited in cloke and vest, he was pleasant of address, ever persuading souls and flattering; wherefore what was his very first work but to withdraw from the Church in one body as many as seven hundred women who professed virginity.?’ Hær. 69. 3, cf. ib. §9 for a strange description of Arius attributed to Constantine, also printed in the collections of councils: Hard. i. 457.
+- John x. 30.
+- §1, note 4.
+- And so godless or atheist Aetius, de Syn. 6, note 3, cf. note on de Decr. 1, for an explanation of the word. In like manner Athan. says, ad Serap. iii. 2, that if a man says ‘that the Son is a creature, who is word and Wisdom, and the Expression, and the Radiance, whom whoso seeth seeth the Father,’ he falls under the text, ‘Whoso denieth the Son, the same hath not the Father.’ ‘Such a one,’ he continues, ‘will in no long time say, as the fool, There is no God.’ In like manner he speaks of those who think the Son to be the Spirit as ‘without (ἔξω) the Holy Trinity, and atheists’ (Serap. iv. 6), because they really do not believe in the God that is, and there is none other but He. Cf. also Serap. i. 30. Eustathius speaks of the Arians as ἀνθρώπους ἀθέους, who were attempting κρατῆσαι τοῦ θείου. ap. Theod. Hist. i. 7. p. 760. Naz. speaks of the heathen πολύθεος ἀθεΐα. Orat. 25. 15. and he calls faith and regeneration ‘a denial of atheism, ἀθεΐας, and a confession of godhead, θεότητος,’ Orat. 23. 12. He calls Lucius, the Alexandrian Anti-pope, on account of his cruelties, ‘this second Arius, the more copious river of the atheistic spring, τῆς ἀθέου πηγῆς.’ Orat. 25. 11. Palladius, the Imperial officer, is ἀνὴρ ἄθεος. ibid. 12.
+
+## Notes from chapter_004: Extracts from the Thalia of Arius. Arius maintains that God became a Father, and the Son was not always; the Son out of nothing; once He was not; He was not before his generation; He was created; named Wisdom and Word after God's attributes; made that He might make us; one out of many powers of God; alterable; exalted on God's foreknowledge of what He was to be; not very God; but called so as others by participation; foreign in essence from the Father; does not know or see the Father; does not know Himself.
+
+- de Syn. §15. [where the metre of the Thalia is discussed in a note.]
+- de Syn. §18; Joel ii. 25.
+- Ps. xxiv. 10.
+- de Syn. 26, note 7, de Decr. 6, note 8.
+- Vid. de Syn. 15, note 6. κατάληψις was originally a Stoic word, and even when considered perfect, was, properly speaking, attributable only to an imperfect being. For it is used in contrast to the Platonic doctrine of ἴδεαι, to express the hold of things obtained by the mind through the senses; it being a Stoical maxim, nihil esse in intellectu quod non fuerit in sensu. In this sense it is also used by the Fathers, to mean real and certain knowledge after inquiry, though it is also ascribed to Almighty God. As to the position of Arius, since we are told in Scripture that none ‘knoweth the things of a man save the spirit of man which is in him,’ if κατάληψις be an exact and complete knowledge of the object of contemplation, to deny that the Son comprehended the Father, was to deny that He was in the Father, i.e. the doctrine of the περιχώρησις, de Syn. 15, ἀνεπιμικτοί, or to maintain that He was a distinct, and therefore a created, being. On the other hand Scripture asserts that, as the Holy Spirit which is in God, ‘searcheth all things, yea, the deep things of God,’ so the Son, as being ‘in the bosom of the Father,’ alone ‘hath declared Him.’ vid. Clement. Strom. v. 12. And thus Athan. speaking of Mark xiii. 32, ’If the Son is in the Father and the Father in the Son, and the Father knows the day and the hour, it is plain that the Son too, being in the Father, and knowing the things in the Father, Himself also knows the day and the hour.” Orat. iii. 44.
+- de Decr. 25, note 2.
+- de Syn. 15.
+- Ep. Encycl. 6; Epiph. Hær. 73. 1.
+- Jer. ii. 12.
+- Hos. vii. 13.
+- Ib. 15. lxx.
+- de Decr. 27, note 1.
+- Ib. 3, note 1, §1, note 3.
+- And so Vigilius of the heresies about the Incarnation, Etiamsi in erroris eorum destructionem nulli conderentur libri, hoc ipsum solum, quod hæretici sunt pronunciati, orthodoxorum securitati sufficeret. contr. Eutych. i. p. 494.
+
+## Notes from chapter_005: The Importance of the Subject. The Arians affect Scripture language, but their doctrine new, as well as unscriptural. Statement of the Catholic doctrine, that the Son is proper to the Father's substance, and eternal. Restatement of Arianism in contrast, that He is a creature with a beginning: the controversy comes to this issue, whether one whom we are to believe in as God, can be so in name only, and is merely a creature. What pretence then for being indifferent in the controversy? The Arians rely on state patronage, and dare not avow their tenets.
+
+- de Syn. 33.
+- Faustus, in August. contr. Faust. ii. 1. admits the Gospels (vid. Beausobre Manich. t. i. p. 291, &c.), but denies that they were written by the reputed authors. ibid. xxxii. 2. but nescio quibus Semi-judæis. ibid. xxxiii. 3. Accordingly they thought themselves at liberty to reject or correct parts of them. They rejected many of the facts, e.g. our Lord’s nativity, circumcision, baptism, temptation, &c. ibid. xxxii. 6.
+- de Decr. 1, note 6.
+- [A note on the intimate mutual connexion of all heresies is omitted here.]
+- Joh. xix. 15.
+- de Decr. 7, note 2.
+- δωροδόκοι, and so κέρδος τῆς φιλοχρηματίας, infr. §53. He mentions προστασίας φίλων, §10. And so S. Hilary speaks of the exemptions from taxes which Constantius granted the Clergy as a bribe to Arianize; contr. Const. 10. And again, of resisting Constantius as hostem blandientem, qui non dorsa cædit, sed ventrem palpat, non proscribit ad vitam, sed ditat in mortem, non caput gladio desecat, sed animum auro occidit. ibid. 5. vid. Coustant. in loc. Liberius says the same, Theod H. E. ii. 13. And S. Gregory Naz. speaks of φιλοχρύσους μᾶλλον ἢ φιλοχρίστους. Orat. 21. 21. On the other hand, Ep. Æg. 22, Athan. contrasts the Arians with the Meletians, as not influenced by secular views. [Prolegg. ch. ii. §3 (2) c. (2).]
+- de Syn. §3 and 9.
+- Vid. de Decr. 1. note. This consideration, as might be expected, is insisted on by the Fathers. vid. Cyril. Dial. iv. p. 511, &c. v. p. 566. Greg. Naz. 40, 42; Hil. Trin. viii. 28; Ambros. de fid. i. n. 69 and 104.
+- Ib. 4, note 8.
+- 1 Tim. iv. 1, 2; Tit. i. 14.
+- This passage is commonly taken by the Fathers to refer to the Oriental sects of the early centuries, who fulfilled one or other of those conditions which it specifies. It is quoted against the Marcionists by Clement. Strom. iii. 6. Of the Carpocratians apparently, Iren. Hær. i. 25; Epiph. Hær. 27. 5. Of the Valentinians, Epiph. Hær. 31. 34. Of the Montanists and others, ibid. 48. 8. Of the Saturnilians (according to Huet.) Origen in Matt. xx. 16. Of apostolic heresies, Cyril. Cat. iv. 27. Of Marcionites, Valentinians, and Manichees, Chrysost. de Virg. 5. Of Gnostics and Manichees, Theod. Hær. ii. præf. Of Encratites, ibid. v. fin. Of Eutyches, Ep. Anon. 190 (apud Garner. Diss. v. Theod. p. 901. Pseudo-Justin seems to consider it fulfilled in the Catholics of the fifth century, as being Anti-Pelagians. Quæst. 22. vid. Bened. note in loc. Besides Athanasius, no early author occurs to the writer of this, by whom it is referred to the Arians, cf. Depos. Ar. supr. p. 71, note 29.
+- [This is the only occurrence of the word ὁμοούσιος in these three Discourses.]
+- Ps. lxxxii. 6.
+- de Decr. §14 fin.; de Syn. §51.
+- John xiv. 9.
+- de Decr. 15, note 6.
+- That is, ‘Let them tell us, is it right to predicate this or to predicate that of God (of one who is God), for such is the Word, viz. that He was from eternity or was created,’ &c., &c.
+- κατ᾽ ἐπίνοιαν, vid. Orat. ii. §38.
+- Rom. ix. 5.
+- Prov. ix. 18. LXX.
+- de Decr. 6. note 5; de Syn. 32.
+- de Decr. 26, note 6.
+- Job xviii. 5.
+- Ep. Æg. 18.
+- §8, note 5.
+- Matt. iii. 17.
+- de Decr. 2, note 6.
+
+## Notes from chapter_006: That the Son is Eternal and Increate. These attributes, being the points in dispute, are first proved by direct texts of Scripture. Concerning the 'eternal power' of God in Rom. i. 20, which is shewn to mean the Son. Remarks on the Arian formula, 'Once the Son was not,' its supporters not daring to speak of 'a time when the Son was not.'
+
+- Athan. observes that this formula of the Arians is a mere evasion to escape using the word ‘time.’ vid. also Cyril. Thesaur. iv. pp. 19, 20. Else let them explain,—‘There was,’ what ‘when the Son was not?’ or what was before the Son? since He Himself was before all times and ages, which He created, de Decr. 18, note 5. Thus, if ‘when’ be a word of time, He it is who was ‘when’ He was not, which is absurd. Did they mean, however, that it was the Father who ‘was’ before the Son? This was true, if ‘before’ was taken, not to imply time, but origination or beginning. And in this sense the first verse of S. John’s Gospel may be interpreted ‘In the Beginning,’ or Origin, i.e. in the Father ‘was the Word.’ Thus Athan. himself understands that text, Orat. iv. §1. vid. also Orat. iii. §9; Nyssen. contr. Eunom. iii. p. 106; Cyril. Thesaur. 32. p. 312.
+- Ps. ii. 1.
+- John i. 1.
+- Rev. i. 4. τάδε λέγει. [On λέγει, &c., in citations, see Lightf. on Gal. iii. 16, Winer, Gram. §58, 9 γ, Grimm-Thayer, s.v. II. 1. e.]
+- Rom. ix. 5.
+- Ib. i. 20.
+- 1 Cor. i. 24. Athan. has so interpreted this text supr. de Decr. 15. It was either a received interpretation, or had been adduced at Nicæa, for Asterius had some years before these Discourses replied to it, vid. de Syn. 18, and Orat. ii. §37.
+- 2 Cor. iii. 16, 17. S. Athanasius observes, Serap. i. 4–7, that the Holy Ghost is never in Scripture called simply ‘Spirit’ without the addition ‘of God’ or ‘of the Father’ or ‘from Me’ or of the article, or of ‘Holy,’ or ‘Comforter,’ or ‘of truth,’ or unless He has been spoken of just before. Accordingly this text is understood of the third Person in the Holy Trinity by Origen, contr. Cels. vi. 70; Basil de Sp. S. n. 32; Pseudo-Athan. de comm. ess. 6. On the other hand, the word πνεῦμα, ‘Spirit, is used more or less distinctly for our Lord’s Divine Nature whether in itself or as incarnate, in Rom. i. 4, 1 Cor. xv. 45, 1 Tim. iii. 16, Hebr. ix. 14, 1 Pet. iii. 18, John vi. 63, &c. [But cf. also Milligan Resurr. 238 sq.] Indeed the early Fathers speak as if the ‘Holy Spirit,’ which came down upon S. Mary might be considered the Word. E.g. Tertullian against the Valentinians, ‘If the Spirit of God did not descend into the womb “to partake in flesh from the womb,” why did He descend at all?’ de Carn. Chr. 19. vid. also ibid. 5 and 14. contr. Prax. 26, Just. Apol. i. 33. Iren. Hær. v. 1. Cypr. Idol Van. 6. Lactant. Instit. iv. 12. vid. also Hilar. Trin. ii. 27; Athan. λόγος ἐν τῷ πνεύματι ἔπλαττε τὸ σῶμα. Serap. i. 31 fin. ἐν τῷ λόγῳ ἦν τὸ πνεῦμα ibid. iii. 6. And more distinctly even as late as S. Maximus, αὐτὸν ἀντὶ σπορᾶς συλλαβοῦσα τὸν λόγον, κεκύηκε, t. 2. p. 309. The earliest ecclesiastical authorities are S. Ignatius ad Smyrn. init. and S. Hermas (even though his date were a.d. 150), who also says plainly: Filius autem Spiritus Sanctus est. Sim. v. 5, 2, cf. ix. 1. The same use of ‘Spirit’ for the Word or Godhead of the Word, is also found in Tatian. adv. Græc. 7. Athenag. Leg. 10. Theoph. ad Autol. ii. 10. Iren. Hær. iv. 36. Tertull. Apol. 23. Lact. Inst. iv. 6, 8. Hilar. Trin. ix. 3, and 14. Eustath. apud Theod. Eran. iii. p. 235. Athan. contr. Apoll. i. 8. Apollinar. ap. Theod. Eran. i. p. 71, and the Apollinarists passim. Greg. Naz. Ep. 101. ad Cledon. p. 85. Ambros. Incarn. 63. Severian. ap. Theod. Eran. ii. p. 167. Vid. Grot. ad Marc. ii. 8; Bull, Def. F. N. i. 2, §5; Coustant. Præf. in Hilar. 57, &c. Montfaucon in Athan. Serap. iv. 19. [see also Tertullian, de Orat. init.]
+- Col. i. 17.
+- Vid. contr. Gent. 45–47.
+- Matt. xi. 27.
+- John xiv. 8, 9.
+- Rom. i. 20.
+- Heb. i. 2.
+- Is. xl. 28.
+- Hist. Sus. 42.
+- Bar. iv. 20, 22.
+- Heb. i. 3.
+- Ps. xc. 17; xxxvi. 9.
+- de Decr. 12, 27.
+- Ps. cxlv. 13.
+- Vid. de Decr. 18, note 5. The subject is treated at length in Greg. Nyss. contr. Eunom. i. t. 2. Append. p. 93–101. vid. also Ambros. de Fid. i. 8–11. As time measures the material creation, ‘ages’ were considered to measure the immaterial, as the duration of Angels. This had been a philosophical distinction, Timæus says εἰκών ἐστι χρόνος τῷ ἀγεννάτῳ χρόνῳ, ὃν αἰωνα ποταγορεύομες. vid. also Philon. Quod Deus Immut. 6. Euseb. Laud. C. 1 prope fin., p. 501. Naz. Or. 38. 8.
+- John xiv. 6; x. 14; viii. 12; xiii. 13
+- Gen. ii. 5.
+- Deut. xxxii. 8.
+- John xiv. 28, 29.
+- Prov. viii. 23.
+- John viii. 58.
+- Jer. i. 5.
+- Ps. xc. 2.
+- de Decr. 23, note 4.
+- John i. 3.
+
+## Notes from chapter_007: Subject Continued. Objection, that the Son's eternity makes Him coordinate with the Father, introduces the subject of His Divine Sonship, as a second proof of His eternity. The word Son is introduced in a secondary, but is to be understood in real sense. Since all things partake of the Father in partaking of the Son, He is the whole participation of the Father, that is, He is the Son by nature; for to be wholly participated is to beget.
+
+- This was an objection urged by Eunomius, cf. de Syn. 51, note 8. It is implied also in the Apology of the former, §24, and in Basil. contr. Eunom. ii. 28. Aetius was in Alexandria with George of Cappadocia, a.d. 356–8, and Athan. wrote these Discourses in the latter year, as the de Syn. at the end of the next. It is probable then that he is alluding to the Anomœan arguments as he heard them reported, vid. de Syn. l.c. where he says, ‘they say, “as you have written,”’ §51. ᾽Ανόμοιος κατ᾽ οὐσίαν is mentioned infr. §17. As the Arians here object that the First and Second Persons of the Holy Trinity are ἀδελφοὶ, so did they say the same in the course of the controversy of the Second and Third. vid. Serap. i. 15. iv. 2.
+- Prov. xviii. 1.
+- Vid. de Syn. §51.
+- In other words, by the Divine γεννησις is not meant an act but an eternal and unchangeable fact, in the Divine Essence. Arius. not admitting this, objected at the outset of the controversy to the phrase ‘always Father, always Son,’ Theod. H. E. i. 4. p. 749, and Eunomius argues that, ‘if the Son is co-eternal with the Father, the Father was never such in act, ἐνεργὸς, but was ἀργός.’ Cyril. Thesaur. v. p. 41. S. Cyril answers that ‘works,’ ἔργα, are made ἔξωθεν, ‘from without;’ but that our Lord, as S. Athanasius here says, is neither a ‘work’ nor ‘from without.’ And hence he says elsewhere that, while men are fathers first in posse then in act, God is δυνάμει τε καὶ ἐνεργεί& 139· πατήρ. Dial. 2. p. 458. (vid. supr. p. 65. note m). Victorinus in like manner, says, that God is potentia et actione Deus sed in æterna, Adv. Ar. i. p. 202; and he quotes S. Alexander, speaking apparently in answer to Arius, of a semper generans generatio. And Arius scoffs at ἀειγεννής and ἀγεννητογενής. Theod. Hist. i. 4. p. 749. And Origen had said, ὁ σωτὴρ ἀεὶ γεννᾶται. ap. Routh. Reliq. t. 4. p. 304 and S. Dionysius calls Him the Radiance, ἄναρχὸν καὶ ἀειγενές. Sent. Dion 15. S. Augustine too says, Semper gignit Pater, et semper nascitur Filius. Ep. 238. n. 4. Petav. de Trin. ii. 5. n. 7, quotes the following passage from Theodorus Abucara, ‘Since the Son’s generation does but signify His having His existence from the Father, which He has ever, therefore He is ever begotten. For it became Him, who is properly (κυρίως) the Son, ever to be deriving His existence from the Father, and not as we who derive its commencement only. In us generation is a way to existence; in the Son of God it denotes the existence itself; in Him it has not existence for its end, but it is itself an end, τέλος, and is perfect, τέλειον.’ Opusc 26.
+- de Decr. 22, note 9.
+- Infr. §26 fin., and de Decr. 12, note 2.
+- Vid. supr. note 4. A similar passage is found in Cyril. Thesaur. v. p. 42, Dial. ii. fin. This was retorting the objection; the Arians said, ‘How can God be ever perfect, who added to Himself a Son?’ Athan. answers, ‘How can the Son not be eternal, since God is ever perfect?’ vid. Greg. Nyssen, contr. Eunom. Append. p. 142. Cyril. Thesaur. x. p. 78. As to the Son’s perfection, Aetius objects ap. Epiph. Hær. 76. pp. 925, 6, that growth and consequent accession from without were essentially involved in the idea of Sonship; whereas S. Greg. Naz. speaks of the Son as not ἀτελῆ πρότερον, εἶτα τέλειον, ὥσπερ νόμος τῆς ἡμετέρας γενέσεως, Orat. 20. 9 fin. In like manner, S. Basil argues against Eunomius, that the Son is τέλειος, because He is the Image, not as if copied, which is a gradual work, but as a χαρακτὴρ, or impression of a seal, or as the knowledge communicated from master to scholar, which comes to the latter and exists in him perfect, without being lost to the former. contr. Eunom. ii. 16 fin.
+- de Decr. 12, 15.
+- Ib. 22, note 1, infr. §19.
+- De Decr. §§10, 11.
+- Infr. §23.
+- De Syn. §45, 51.
+- Nic. Def. 9, note 4.
+- Matt. iii. 17.
+- Here is taught us the strict unity of the Divine Essence. When it is said that the First Person of the Holy Trinity communicates divinity to the Second, it is meant that that one Essence which is the Father, also is the Son. Hence the force of the word ὁμοούσιον, which was in consequence accused of Sabellianism, but was distinguished from it by the particle ὁμοῦ, ‘together,’ which implied a difference as well as unity; whereas ταὐτοούσιον or συνούσιον implied, with the Sabellians, an identity or a confusion. The Arians, on the other hand, as in the instance of Eusebius, &c., supr. p. 75, note 7; de Syn. 26, note 3; considered the Father and the Son two οὐσίαι. The Catholic doctrine is that, though the Divine Essence is both the Father Ingenerate and also the Only-begotten Son, it is not itself ἀγέννητος or γεννητή; which was the objection urged against the Catholics by Aetius, Epiph. Hær. 76. 10. Cf. de Decr. §30, Orat. iii. §36 fin., Expos. Fid. 2. vid. de Syn. 45, note 1. ‘Vera et æterna substantia in se tota permanens, totam se coæternæ veritati nativitatis indulsit.’ Fulgent. Resp. 7. And S. Hilary, ‘Filius in Patre est et in Filio Pater, non per transfusionem, refusionemque mutuam, sed per viventis naturæ perfectam nativitatem.’ Trin. vii. 31.
+- De Decr. §31.
+- 2 Pet. i. 4.
+- 1 Cor. iii. 16; 2 Cor. vi. 16.
+- ἔννοια, vid. de Syn. §48 fin.
+- de Decr. 17, 24.
+- John x. 30.
+- de Decr. 1, note.
+
+## Notes from chapter_008: Subject Continued. Third proof of the Son's eternity, viz. from other titles indicative of His coessentiality; as the Creator; One of the Blessed Trinity; as Wisdom; as Word; as Image. If the Son is a perfect Image of the Father, why is He not a Father also? because God, being perfect, is not the origin of a race. Only the Father a Father because the Only Father, only the Son a Son because the Only Son. Men are not really fathers and really sons, but shadows of the True. The Son does not become a Father, because He has received from the Father to be immutable and ever the same.
+
+- de Decr. 25, note 2.
+- Vid. Orat. iv. §13.
+- §8, note 8.
+- De Decr. §31.
+- Jer. ii. 13.
+- Ib. xvii. 12, 13.
+- Bar. iii. 12.
+- John xiv. 6.
+- Prov. viii. 12.
+- Supr. §15.
+- Isa. lviii. 11.
+- Ps. civ. 24.
+- Prov. iii. 19.
+- John i. 3. See Westcott’s additional note on the passage.]
+- 1 Cor. viii. 6.
+- Vid. Petav. de Trin. ii. 12, §4.
+- De Decr. §30.
+- De Decr. §17.
+- ἄλογον. Vid. note on de Decr. §§1, 15, where other instances are given from Athan. and Dionysius of Rome; vid. also Orat. iv. 2, 4. Sent. D. 23. Origen, supr. p. 48. Athenag. Leg. 10. Tat. contr. Græc. 5. Theoph. ad. Autol. ii. 10. Hipp. contr. Noet. 10. Nyssen. contr. Eunom. vii. p. 215. viii. pp. 230, 240. Orat, Catech. 1. Naz. Orat. 29. 17 fin. Cyril. Thesaur. xiv. p. 145 (vid. Petav. de Trin. vi. 9). It must not be supposed from these instances that the Fathers meant that our Lord was literally what is called the attribute of reason or wisdom in the Divine Essence, or in other words, that He was God merely viewed as He is wise; which would be a kind of Sabellianism. But, whereas their opponents said that He was but called Word and Wisdom after the attribute (vid. de Syn. 15, note), they said that such titles marked, not only a typical resemblance to the attribute, but so full a correspondence and (as it were) coincidence in nature with it, that whatever relation that attribute had to God, such in kind had the Son;—that the attribute was His symbol, and not His mere archetype; that our Lord was eternal and proper to God, because that attribute was, which was His title, vid. Ep. Æg. 14, that our Lord was that Essential Reason and Wisdom,—not by which the Father is wise, but without which the Father was not wise;—not, that is, in the way of a formal cause, but in fact. Or, whereas the Father Himself is Reason and Wisdom, the Son is the necessary result of that Reason and Wisdom, so that, to say that there was no Word, would imply there was no Divine Reason; just as a radiance implies a light; or, as Petavius remarks, l.c. quoting the words which follow shortly after in the text, the eternity of the Original implies the eternity of the Image; τῆς ὑποστάσεως ὑπαρχούσης, πάντως εὐθὺς εἶναι δεῖ τὸν χαρακτῆρα καὶ τὴν εἰκόνα ταύτης, §20. vid. also infr. §31, de Decr. §13, p. 21, §§20, 23, pp. 35, 40. Theod. H. E. i. 3. p. 737.
+- This was but the opposite aspect of the tenet of our Lord’s consubstantiality or eternal generation. For if He came into being at the will of God, by the same will He might cease to be; but if His existence is unconditional and necessary, as God’s attributes might be, then as He had no beginning, so can He have no end; for He is in, and one with, the Father, who has neither beginning nor end. On the question of the ‘will of God’ as it affects the doctrine, vid. Orat. iii. §59, &c.
+- §29, note.
+- De Decr. 22, note 9.
+- Athan. argues from the very name Image for our Lord’s eternity. An Image, to be really such, must be an expression from the Original, not an external and detached imitation. vid. supr. note 10, infr. §26. Hence S. Basil, ‘He is an Image not made with the hand, or a work of art, but a living Image,’ &c. vid. also contr. Eunom. ii. 16, 17. Epiph. Hær. 76. 3. Hilar. Trin. vii. 41 fin. Origen observes that man, on the contrary, is an example of an external or improper image of God. Periarch. i. 2. §6. It might have been more direct to have argued from the name of Image to our Lord’s consubstantiality rather than eternity, as, e.g. S. Gregory Naz. ‘He is Image as one in essence, ὁμοούσιον,…for this is the nature of an image, to be a copy of the archetype.’ Orat. 30. 20. vid. also de Decr. §§20, 23, but for whatever reason Athan. avoids the word ὁμοούσιον in these Discourses. S. Chrys. on Col. i. 15.
+- Prov. viii. 30.
+- John xiv. 9.
+- ὁμοίας οὐσίας. And so §20 init. ὅμοιον κατ᾽ οὐσίαν, and ὅμοιος τῆς οὐσίας, §26. ὅμοιος κατ᾽ οὐσίαν, iii. 26. and ὅμοιος κατὰ τὴν οὐσίαν τοῦ πατρός. Ep. Æg. 17. Also Alex. Ep. Encycl. 2. Considering what he says in the de Syn. §38, &c., in controversy with the semi-Arians a year or two later, this use of their formula, in preference to the ὁμοούσιον (vid. foregoing note), deserves our attention.
+- De Decr. §16.
+- De Syn. 27 (5) note 1, and infr. §40.
+- The objection is this, that, if our Lord be the Father’s Image, He ought to resemble Him in being a Father. S. Athanasius answers that God is not as man; with us a son becomes a father because our nature is ῥευστὴ, transitive and without stay, ever shifting and passing on into new forms and relations; but that God is perfect and ever the same, what He is once that He continues to be; God the Father remains Father, and God the Son remains Son. Moreover men become fathers by detachment and transmission, and what is received is handed on in a succession; whereas the Father, by imparting Himself wholly, begets the Son: and a perfect nativity finds its termination in itself. The Son has not a Son, because the Father has not a Father. Thus the Father is the only true Father, and the Son alone true Son; the Father only a Father, the Son only a Son; being really in their Persons what human fathers are but by office, character, accident, and name; vid. De Decr. 11, note 6. And since the Father is unchangeable as Father, in nothing does the Son more fulfil the idea of a perfect Image than in being unchangeable too. Thus S. Cyril also, Thesaur. 10. p. 124. And this perhaps may illustrate a strong and almost startling implication of some of the Greek Fathers, that the First Person in the Holy Trinity, is not God [in virtue of His Fatherhood]. E.g. εἰ δὲ θεὸς ὁ υἱ& 232·ς, οὐκ ἐπεὶ υἱ& 231·ς· ὁμοίως καὶ ὁ πατὴρ, οὐκ ἐπεὶ πατὴρ, θεός· ἀλλ᾽ ἐπεὶ οὐσία τοιάδε, εἷς ἐστὶ πατὴρ καὶ ὁ υἱ& 232·ς θεός. Nyssen. t. i. p. 915. vid. Petav. de Deo i. 9. §13. Should it be asked, ‘What is the Father if not God?’ it is enough to answer, ‘the Father.’ Men differ from each other as being individuals, but the characteristic difference between Father and Son is, not that they are individuals, but that they are Father and Son. In these extreme statements it must be ever borne in mind that we are contemplating divine things according to our notions. not in fact: i.e. speaking of the Almighty Father, as such; there being no real separation between His Person and His Substance. It may be added, that, though theologians differ in their decisions, it would appear that our Lord is not the Image of the Father’s person, but of the Father’s substance; in other words, not of the Father considered as Father, but considered as God. That is, God the Son is like and equal to God the Father, because they are both the same God. De Syn. 49. note 4, also next note.
+- Ep. Eus. 7, de Decr. 11, note 8.
+- κυρίως, de Decr. 11, note 6. Elsewhere Athan. says, ‘The Father being one and only is Father of a Son one and only; and in the instance of Godhead only have the names Father and Son stay, and are ever; for of men if any one be called father, yet he has been son of another; and if he be called son, yet is he called father of another; so that in the case of men the names father and son do not properly, κυρίως, hold.’ ad Serap. i. 16. also ibid. iv. 4 fin. and 6. vid. also κυρίως, Greg. Naz. Orat. 29. 5. ἀληθῶς, Orat. 25, 16. ὄντως, Basil. contr. Eunom. i. 5. p. 215.
+
+## Notes from chapter_009: Objections to the Foregoing Proof. Whether, in the generation of the Son, God made One that was already, or One that was not.
+
+- This miserable procedure, of making sacred and mysterious subjects a matter of popular talk and debate, which is a sure mark of heresy, had received a great stimulus about this time by the rise of the Anomœans. Eusebius’s testimony to the profaneness which attended Arianism upon its rise will be given de Syn. 2, note 1. The Thalia is another instance of it. S. Alexander speaks of the interference, even judicial, in its behalf against himself, of disobedient women, δι᾽ ἐντυχίας γυναικαρίων ἀτακτων ἃ ἠπάτησαν, and of the busy and indecent gadding about of the younger, ἐκ τοῦ περιτροχάζειν πᾶσαν ἀγυιὰν ἀσέμνως. ap. Theod. H. E. i. 3. p. 730, also p. 747; also of the men’s buffoon conversation, p. 731. Socrates says that ‘in the Imperial Court, the officers of the bedchamber held disputes with the women, and in the city in every house there was a war of dialectics.’ Hist. ii. 2. This mania raged especially in Constantinople, and S. Gregory Naz. speaks of ‘Jezebels in as thick a crop as hemlock in a field.’ Orat. 35. 3, cf. de Syn. 13, n. 4. He speaks of the heretics as ‘aiming at one thing only, how to make good or refute points of argument,’ making ‘every market-place resound with their words, and spoiling every entertainment with their trifling and offensive talk.’ Orat. 27. 2. The most remarkable testimony of the kind though not concerning Constantinople, is given by S. Gregory Nyssen, and often quoted, ‘Men of yesterday and the day before, mere mechanics, off-hand dogmatists in theology, servants too and slaves that have been flogged, runaways from servile work, are solemn with us and philosophical about things incomprehensible.…With such the whole city is full; its smaller gates, forums, squares, thoroughfares; the clothes-venders, the money-lenders, the victuallers. Ask about pence, and he will discuss the Generate and Ingenerate; inquire the price of bread, he answers, Greater is the Father, and the Son is subject; say that a bath would suit you, and he defines that the Son is out of nothing.’ t. 2. p. 898.
+- Matt. xii. 34.
+- This objection is found in Alex. Ep. Encycl. 2. ὁ ὢν θεὸς τὸν μὴ ὄντα ἐκ τοῦ μὴ ὄντος. Again, ὄντα γεγέννηκε ἢ οὐκ ὄντα. Greg. Orat. 29. 9. who answers it. Pseudo-Basil. contr. Eunom. iv. p. 281. 2. Basil calls the question πολυθρύλλητον, contr. Eunom. ii. 14. It will be seen to be but the Arian formula of ‘He was not before His generation,’ in another shape; being but this, that the very fact of His being begotten or a Son, implies a beginning, that is, a time when He was not: it being by the very force of the words absurd to say that ‘God begat Him that was,’ or to deny that ‘God begat Him that was not.’ For the symbol, οὐκ ἦν πρὶν γεννήθῃ, vid. Excursus B. at the end of this Discourse.
+- Rom. i. 23, and §2.
+- De Decr. § 11, esp. note 6.
+- De Decr. 31, note 5
+- Eph. iii. 15.
+- John i. 1.
+- Heb. i. 3.
+- Rom. ix. 5.
+- Vid. Basil, contr. Eunom. ii. 17.
+- This cautious and reverent way of speaking is a characteristic of S. Athanasius, ad Serap. i. 1. vid. ii. init. ad Epict. 13 fin. ad Max. init. contr. Apoll. i. init. ‘I must ask another question, bolder, yet with a religious intention; be propitious, O Lord, &c.’ Orat. iii. 63, cf. de Decr. 12, note 8, 15, note 6, de Syn. 51, note 4.
+- De Decr. 25, note 2.
+- John i. 14.
+- ὄργανον, de Decr. 7, n. 6, de Syn. 27, note 11. This was alleged by Arius, Socr. i. 6. and by Eusebius, Eccles. Theol. i. 8. supr. Ep. Eus., and by the Anomœans, supr. de Decr. 7, note 1.
+
+## Notes from chapter_010: Objections Continued. Whether we may decide the question by the parallel of human sons, which are born later than their parents. No, for the force of the analogy lies in the idea of connaturality. Time is not involved in the idea of Son, but is adventitious to it, and does not attach to God, because He is without parts and passions. The titles Word and Wisdom guard our thoughts of Him and His Son from this misconception. God not a Father, as a Creator, in posse from eternity, because creation does not relate to the essence of God, as generation does.
+
+- Supr. de Decr. 6. The question was, What was that sense of Son which would apply to the Divine Nature? The Catholics said that its essential meaning could apply, viz. consubstantiality, whereas the point of posteriority to the Father depended on a condition, time, which could not exist in the instance of God. ib. 10. The Arians on the other hand said, that to suppose a true Son, was to think of God irreverently, as implying division, change, &c. The Catholics replied that the notion of materiality was quite as foreign from the Divine Essence as time, and as the Divine Sonship was eternal, so was it also clear both of imperfection or extension.
+- It is from expressions such as this that the Greek Fathers have been accused of tritheism. The truth is, every illustration, as being incomplete on one or other side of it, taken by itself, tends to heresy. The title Son by itself suggests a second God, as the title Word a mere attribute, and the title Instrument a creature. All heresies are partial views of the truth, and are wrong, not so much in what they say, as in what they deny. The truth, on the other hand, is a positive and comprehensive doctrine, and in consequence necessarily mysterious and open to misconception. vid. de Syn. 41, note 1. When Athan, implies that the Eternal Father is in the Son, though remaining what He is, as a man in his child, he is intent only upon the point of the Son’s connaturality and equality, which the Arians denied. Cf. Orat. iii. §5; Ps.-Ath. Dial. i. (Migne xxviii. 1144 C.). S. Cyril even seems to deny that each individual man may be considered a separate substance except as the Three Persons are such (Dial. i. p. 409); and S. Gregory Nyssen is led to say that, strictly speaking, the abstract man, which is predicated of separate individuals, is still one, and this with a view of illustrating the Divine Unity. ad Ablab. t. 2. p. 449. vid. Petav. de Trin. iv. 9.
+- [But see Or. iii. 65, note 2.]
+- S. Athanasius’s doctrine is, that, God containing in Himself all perfection, whatever is excellent in one created thing above another, is found in its perfection in Him. If then such generation as radiance from light is more perfect than that of children from parents, that belongs, and transcendently, to the All-perfect God.
+- This is a view familiar to the Fathers, viz. that in this consists our Lord’s Sonship, that He is the Word, or as S. Augustine says, Christum ideo Filium quia Verbum. Aug. Ep. 120. 11. Cf. de Decr. §17. ‘If I speak of Wisdom, I speak of His offspring;’ Theoph. ad Autolyc. i. 3. ‘The Word, the genuine Son of Mind;’ Clem. Protrept. p. 58. Petavius discusses this subject accurately with reference to the distinction between Divine Generation and Divine Procession. de Trin. vii. 14.
+- Orat. iii. 67.
+- Heretics have frequently assigned reverence as the cause of their opposition to the Church; and if even Arius affected it, the plea may be expected in any other. ‘O stultos et impios metus,’ says S. Hilary, ‘et irreligiosam de Deo sollicitudinem.’ de Trin. iv. 6. It was still more commonly professed in regard to the Catholic doctrine of the Incarnation. Cf. Acta Archelai [Routh. Rell. v. 169]. August. contr. Secund. 9, contr. Faust. xi. 3. As the Manichees denied our Lord a body, so the Apollinarians denied Him a rational soul, still under pretence of reverence because, as they said, the soul was necessarily sinful. Leontius makes this their main argument, ὁ νοῦς ἁμαρτητικός ἐστι. de Sect. iv. p. 507. vid. also Greg. Naz. Ep. 101. ad Cledon. p. 89; Athan. in Apoll. i. 2. 14. Epiph. Ancor. 79. 80. Athan., &c., call the Apollinarian doctrine Manichæan in consequence. vid. in Apoll. ii. 8. 9. &c. Again, the Eranistes in Theodoret, who advocates a similar doctrine, will not call our Lord man. Eranist. ii. p. 83. Eutyches, on the other hand, would call our Lord man, but refused to admit His human nature, and still with the same profession. Leon. Ep. 21. 1 fin. ‘Forbid it,’ he says at Constantinople, ‘that I should say that the Christ was of two natures, or should discuss the nature, φυσιολογεῖν, of my God.’ Concil. t. 2. p. 157 [Act. prima conc. Chalc. t. iv. 1001 ed. Col.] A modern argument for Universal Restitution takes a like form; ‘Do not we shrink from the notion of another’s being sentenced to eternal punishment; and are we more merciful than God?’ vid. Matt. xvi. 22, 23.
+- Vid. Orat. iii. §59, &c.
+- Rom. xi. 34; ib. ix. 20.
+- Athan.’s argument is as follows: that, as it is of the essence of a son to be ‘connatural’ with the father, so is it of the essence of a creature to be of ‘nothing,’ ἐξ οὐκ ὄντων; therefore, while it was not impossible ‘from the nature of the case,’ for Almighty God to be always Father, it was impossible for the same reason that He should be always a Creator. vid. infr. §58: where he takes, ‘They shall perish,’ in the Psalm, not as a fact but as the definition of the nature of a creature. Also ii. §1, where he says, ‘It is proper to creatures and works to have said of them, ἐξ οὐκ ὄντων and οὐκ ἦν πρὶν γεννηθῇ.’ vid. Cyril. Thesaur. 9. p. 67. Dial. ii. p. 460. on the question of being a Creator in posse, vid. supra, Ep. Eus. 11 note 3.
+
+## Notes from chapter_011: Objections Continued. Whether is the Unoriginate one or two? Inconsistent in Arians to use an unscriptural word; necessary to define its meaning. Different senses of the word. If it means 'without Father,' there is but One Unoriginate; if 'without beginning or creation,' there are two. Inconsistency of Asterius. 'Unoriginate' a title of God, not in contrast with the Son, but with creatures, as is 'Almighty,' or 'Lord of powers.' 'Father' is the truer title, as not only Scriptural, but implying a Son, and our adoption as sons.
+
+- The word ἀγγέν[ν]ητον was in the philosophical schools synonymous with ‘God;’ hence by asking whether there were two Unoriginates, the Arians implied that there were two Gods, if Christ was God in the sense in which the Father was. Hence Athan. retorts, φάσκοντες, οὐ λέγομεν δύο ἀγένητα, λέγουσι δύο θεούς. Orat. iii. 16, also ii. 38. Plato used ἀγέννητον of the Supreme God [not so; he used ἀγένητον, see note 2 on de Decr. 28]; the Valentinians, Tertull. contr. Val. 7; and Basilides, Epiph. Hær. 31. 10. S. Clement uses it, see de Syn. 47, note 7. [The earlier Arians apparently argued mainly, like Asterius, from ἀγένητος (cf. Epiph. 64. 8), the later (καινοί, Epiph. Hær. 73. 19) Anomœans rather from ἀγέννητος]; viz. that ἡ ἀγεννησία is the very οὐσία of God, not an attribute. So Aetius in Epiph. Hær. 76. S. Athanasius does not go into this question, but rather confines himself to the more popular form of it, viz. the Son is by His very name not ἀγένητος, but γενητὸς, but all γενητὰ are creatures; which he answers, as de Decr. §28, by saying that Christianity had brought in a new idea into theology, viz. the sacred doctrine of a true Son, ἐκ τῆς οὐσίας. This was what the Arians had originally denied ἓν τὸ ἀγέννητον ἓν δὲ τὸ ὑπ᾽ αὐτοῦ ἀληθῶς, καὶ οὐκ ἐκ τῆς οὐσίας αὐτοῦ γεγονός. Euseb. Nic. ap. Theod. H. E. i. 6. When they were urged what according to them was the middle idea to which the Son answered, if they would not accept the Catholic, they would not define but merely said, γέννημα, ἀλλ᾽ οὐκ ὡς ἓν τῶν γεννημάτων. [See pp. 149, 169, and the reference there to Lightfoot.]
+- De Decr. 18.
+- 1 Tim. i. 7.
+- De Decr. 28, note 4.
+- The two first senses here given answer to the two first mentioned, de Decr. §28. and, as he there says, are plainly irrelevant. The third in the de Decr. which, as he there observes, is ambiguous and used for a sophistical purpose, is here divided into third and fourth, answering to the two senses which alone are assigned in the de Syn. §46 [where see note 5], and on them the question turns. This is an instance, of which many occur, how Athan. used his former writings and worked over again his former ground, and simplified or cleared what he had said. In the de Decr. after 350, we have three senses of ἀγένητον, two irrelevant and the third ambiguous; here in Orat. i. (358), he divides the third into two; in the de Syn. (359), he rejects and omits the two first, leaving the two last, which are the critical senses.
+- These two senses of ἀγέννητον unbegotten and unmade were afterwards [but see notes on de Decr. 28] expressed by the distinction of νν and ν, ἀγέννητον and ἀγένητον. vid. Damasc. F. O. i. 8. p. 135. and Le Quien’s note.
+- §20, note 5.
+- De Syn. §18, infr. ii. 37.
+- 1 Cor. i. 24.
+- Gal. v. 15.
+- De Syn. 9, note 2.
+- The passage which follows is written with his de Decr. before him. At first he but uses the same topics, but presently he incorporates into this Discourse an actual portion of his former work, with only such alterations as an author commonly makes in transcribing. This, which is not unfrequent with Athan., shews us the care with which he made his doctrinal statements, though they seem at first sight written off. It also accounts for the diffuseness and repetition which might be imputed to his composition, what seems superfluous being often only the insertion of an extract from a former work.
+- De Syn. §47.
+- John v. 23.
+- Here he begins a close transcript of the de Decr. §30, the last sentence, however, of the paragraph being an addition.
+- For analogous arguments against the word ἀγέννητον, see Basil, contr. Eunom. i. 5. p. 215. Greg. Naz. Orat. 31. 23. Epiph. Hær. 76. p. 941. Greg. Nyss. contr. Eunom. vi. p. 192, &c. Cyril. Dial. ii. Pseudo-Basil. contr. Eunom. iv. p. 283.
+- John xiv. 11; xiv. 9; x. 30. These three texts are found together frequently in Athan. particularly in Orat. iii. where he considers the doctrines of the ‘Image’ and the περιχώρησις. vid. Index of Texts, also Epiph. Hær. 64. 9. Basil. Hexaem. ix. fin. Cyr. Thes. xii. p. 111. [add in S. Joan, 168, 847] Potam. Ep. ap. Dacher. t. 3. p. 299. Hil. Trin. vii. 41. et supr.
+- Luke xi. 2.
+- De Syn. 28, note 5.
+- Here ends the extract from the de Decretis. The sentence following is added as a close.
+
+## Notes from chapter_012: Objections Continued. How the Word has free will, yet without being alterable. He is unalterable because the Image of the Father, proved from texts.
+
+- τρεπτὸς, not ‘changeable’ but of a moral nature capable of improvement. Arius maintained this in the strongest terms at starting. ‘On being asked whether the Word of God is capable of altering as the devil altered, they scrupled not to say, “Yea, He is capable.”’ Alex. ap. Socr. i. 6. p. 11.
+- Supr. §22. init.
+- Heb. xiii. 8.
+- Ps. cii. 26–28
+- Deut. xxxii. 39; Mal. iii. 6.
+- Heb. i. 12.
+- §29, note.
+- Nic. Def. 21. note 9.
+- John xiv. 6.
+- De Syn. §16 fin.
+
+## Notes from chapter_013: Texts Explained; And First, Phil. II. 9, 10. Various texts which are alleged against the Catholic doctrine: e.g. Phil. ii. 9, 10. Whether the words 'Wherefore God hath highly exalted' prove moral probation and advancement. Argued against, first, from the force of the word 'Son;' which is inconsistent with such an interpretation. Next, the passage examined. Ecclesiastical sense of 'highly exalted,' and 'gave,' and 'wherefore;' viz. as being spoken with reference to our Lord's manhood. Secondary sense; viz. as implying the Word's 'exaltation' through the resurrection in the same sense in which Scripture speaks of His descent in the Incarnation; how the phrase does not derogate from the nature of the Word.
+
+- Vid. de Syn. 4, note 6. and cf. Tertull. de Præscr. 19. Rufinus H. E. ii. 9. Vincent. Comm. 2. Hippolytus has a passage very much to the same purpose, contr. Noet. 9 fin.
+- Phil. ii. 9, 10.
+- Ps. xlv. 7.
+- Of Nicomedia. vid. Theod. H. E. i. 5.
+- §39 end.
+- Is. i. 2. LXX.
+- Phil. ii. 8.
+- The Arians perhaps more than other heretics were remarkable for bringing objections against the received view, rather than forming a consistent theory of their own. Indeed the very vigour and success of their assault upon the truth lay in its being a mere assault, not a positive and substantive teaching. They therefore, even more than others, might fairly be urged on to the consequences of their positions. Now the text in question, as it must be interpreted if it is to serve as an objection, was an objection also to the received doctrine of the Arians. They considered that our Lord was above and before all creatures from the first, and their Creator; how then could He be exalted above all? They surely, as much as Catholics, were obliged to explain it of our Lord’s manhood. They could not then use it as a weapon against the Church, until they took the ground of Paul of Samosata.
+- Prov. viii. 30.
+- De Syn. 27 (15).
+- John xvii. 5.
+- Ps. xviii. 9, 13.
+- [De Incar. 54, and note.]
+- Ps. lxxxii. 1; Heb. LXX.
+- Col. i. 15. vid. infr. ii. §62.
+- In this passage Athan. considers that the participation of the Word is deification, as communion with the Son is adoption: also that the old Saints, inasmuch as they are called ‘gods’ and ‘sons,’ did partake of the Divine Word and Son, or in other words were gifted with the Spirit. He asserts the same doctrine very strongly in Orat. iv. §22. On the other hand, infr. 47, he says expressly that Christ received the Spirit in Baptism ‘that He might give it to man.’ There is no real contradiction in such statements; what was given in one way under the Law, was given in another and fuller under the Gospel.
+- Matt. xi. 27.
+- John x. 35.
+- p. 157, note 6.
+- ταῖς ἐννοίαις χρώμενοι, πρός τὰς ἐπινοίας ἀπηντήσαμεν. cf. οὐχὶ ἐπίνοια, παράνοια δὲ μᾶλλον, &c. Basil. contr. Eunom. i. 6. init.
+- Phil. ii. 5–11.
+- ὅμοιος κατὰ πάντα, de Syn. 21, note 10.
+- p. 162, note 3.
+- Ps. liv. 1.
+- Ib. xx. 7.
+- Heb. i. 6.
+- Ps. lxxii. 17, 5, LXX.
+- Scripture is full of mysteries, but they are mysteries of fact, not of words. Its dark sayings or ænigmata are such, because in the nature of things they cannot be expressed clearly. Hence contrariwise, Orat. ii. §77 fin. he calls Prov. viii. 22. an enigma, with an allusion to Prov. i. 6. Sept. In like manner S. Ambrose says, Mare est scriptura divina, habens in se sensus profundos, et altitudinem propheticorum ænigmatum, &c. Ep. ii. 3. What is commonly called ‘explaining away’ Scripture, is this transference of the obscurity from the subject to the words used.
+- John i. 1, 14.
+- Phil. ii. 6.
+- Heb. vi. 20; ix. 24.
+- When Scripture says that our Lord was exalted, it means in that sense in which He could be exalted; just as, in saying that a man walks or eats, we speak of him not as a spirit, but as in that system of things to which the ideas of walking and eating belong. Exaltation is not a word which can belong to God; it is unmeaning, and therefore is not applied to Him in the text in question. Thus, e.g. S. Ambrose: ‘Ubi humiliatus, ibi obediens. Ex eo enim nascitur obedientia, ex quo humilitas et in eo desinit,’ &c. Ap. Dav. alt. n. 39.
+- Ps. xxiv. 7.
+- Ps. lxxxix. 17, 18, LXX.
+- 1 Cor. i. 30.
+- Infr. §43.
+- [De Incar. §§46, 51, &c.]
+- ὄντως ἐν ὑμῖν ὁ θεός. 1 Cor. xiv. 25. Athan. interprets ἐν in not among; as also in 1 John iii. 24, just afterwards. Vid. ἐν ἐμοί. Gal. i. 24. ἐντὸς ὑμῶν, Luke xvii. 21, ἐσκήνωσεν ἐν ἡμῖν, John i. 14, on which text Hooker says, ‘It pleased not the Word or Wisdom of God to take to itself some one person among men, for then should that one have been advanced which was assumed and no more, but Wisdom, to the end she might save many, built her house of that Nature which is common unto all; she made not this or that man her habitation, but dwelt in us.’ Eccl. Pol. v. 52. §3. S. Basil in his proof of the divinity of the Holy Spirit has a somewhat similar passage to the text, de Sp. S. c. 24.
+- John i. 12.
+- 1 John iii. 24.
+- Phil. iii. 21.
+- It was usual to say against the Apollinarians, that, unless our Lord took on Him our nature, as it is, He had not purified and changed it, as it is, but another nature; ‘The Lord came not to save Adam as free from sin, that He should become like unto him; but as, in the net of sin and now fallen, that God’s mercy might raise him up with Christ.’ Leont. contr. Nestor. &c. ii. p. 996. Accordingly, Athan. says elsewhere, ‘Had not sinlessness appeared [cf. Rom. viii. 3, πέμψας] “in the nature which had sinned,” how was sin condemned in the flesh?’ in Apoll. ii. 6. ‘It was necessary for our salvation,’ says S. Cyril, ‘that the Word of God should become man, that human flesh “subject to corruption” and “sick with the lust of pleasures,” He might make His own; and, “whereas He is life and lifegiving,” He might “destroy the corruption,” &c.…For by this means, might sin in our flesh become dead.’ Ep. ad Success. i. p. 138. And S. Leo, ‘Non alterius naturæ erat ejus caro quam nostra, nec alio illi quam cæteris hominibus anima est inspirata principio, quæ excelleret, non diversitate generis, sed sublimitate virtutis.’ Ep. 35 fin. vid. also Ep. 28. 3. Ep. 31. 2. Ep. 165. 9. Serm. 22. 2. and 25. 5. It may be asked whether this doctrine does not interfere with that of the immaculate conception [i.e. that Christ was conceived sinless]; but that miracle was wrought in order that our Lord might not be born in original sin, and does not affect, or rather includes, His taking flesh of the substance of the Virgin, i.e. of a fallen nature. If indeed sin were ‘of the substance’ of our fallen nature, as some heretics have said, then He could not have taken our nature without partaking our sinfulness; but if sin be, as it is, a fault of the will, then the Divine Power of the Word could sanctify the human will, and keep it from swerving in the direction of evil. Hence ‘We say not that Christ by the felicity of a flesh separated from sense could not feel the desire of sin, but that by perfection of virtue, and by a flesh not begotten through concupiscence of the flesh, He had not the desire of sin;’ Aug. Op. Imperf. iv. 48. On the other hand, S. Athanasius expressly calls it Manichean doctrine to consider τὴν φύσιν of the flesh ἁμαρτίαν, καὶ οὐ τὴν πρᾶξιν. contr. Apoll. i. 12 fin. or φυσικὴν εἶναι τὴν ἁμαρτίαν. ibid. i. 14 fin. His argument in the next ch. is on the ground that all natures are from God, but God made man upright nor is the author of evil (vid. also Vit. Anton. 20); ‘not as if,’ he says, ‘the devil wrought in man a nature (God forbid!) for of a nature the evil cannot be maker (δημιουργὸς) as is the impiety of the Manichees, but he wrought a bias of nature by transgression, and ‘so death reigned over all men.’ Wherefore, saith he, ‘the Son of God came to destroy the works of the devil;’ what works? that nature, which God made sinless, and the devil biassed to the transgression of God’s command and the finding out of sin which is death, did God the Word raise again, so as to be secure from the devil’s bias and the finding out of sin. And therefore the Lord said, “The prince of this world cometh and findeth nothing in Me.”’ vid. also §19. Ibid. ii. 6. he speaks of the devil having ‘introduced the law of sin.’ vid. also §9.
+- John i. 9.
+- προκοπῆς ‘internal advance,’ Luke ii. 52.
+- εὐγενοῦς
+- ἐκκλησιαστικὸς, vid. Serap. iv. 15. contr. Gent. 6. 7. 33.
+- Orat. ii. §8.
+- Eph. iv. 10, but ἀναστάς for ἀναβὰς.
+- John i. 14.
+- In Apoll. i. 2.
+- It was a point in controversy with the extreme Monophysites, that is, the Eutychians, whether our Lord’s body was naturally subject to death, the Catholics maintaining the affirmative, as Athanasius here. Eutyches asserted that our Lord had not a human nature, by which he meant among other things that His manhood was not subject to the laws of a body, but so far as He submitted to them, He did so by an act of will in each particular case; and this, lest it should seem that He was moved by the πάθη against His will ἀκουσίως; and consequently that His manhood was not subject to death. But the Catholics maintained that He had voluntarily placed Himself under those laws, and died naturally, vid. Athan. contr. Apol. i. 17, and that after the resurrection His body became incorruptible, not according to nature, but by grace. vid. Leont. de Sect. x. p. 530. Anast. Hodeg. c. 23. To express their doctrine of the ὑπερφυές of our Lord’s manhood the Eutychians made use of the Catholic expression ‘ut voluit.’ vid. Athan. l.c. Eutyches ap. Leon. Ep. 21. ‘quomodo voluit et scit,’ twice. vid. also Eranist. i. p. 11. ii. p. 105. Leont. contr. Nest. i. p. 967. Pseudo-Athan. Serm. adv. Div. Hær. §8. (t. 2. p. 570.)
+- Acts ii. 24.
+- ἐλάττωμα, ad Adelph. 4.
+- At first sight it would seem as if S. Athanasius here used οὐσία essence for subsistence, or person; but this is not true except with an explanation. Its direct meaning is here, as usual, essence, though indirectly it comes to imply subsistence. He is speaking of that Divine Essence which, though also the Almighty Father’s, is as simply and entirely the Word’s as if it were only His. Nay, even when the Essence of the Father is spoken of in a sort of contrast to that of the Son, as in the phrase οὐσία ἐξ οὐσίας, harsh as such expressions are, it is not accurate to say that οὐσία is used for subsistence or person, or that two οὐσίαι are spoken of (vid. de Syn. 52, note 8), except, that is, by Arians, as Eusebius, supr. Ep. Eus. §6 [or by Origen, Prolegg. ii. §3 (2) a.] Just below we find φύσις τοῦ λόγου, §51 init.
+- This was the question which came into discussion in the Nestorian controversy, when, as it was then expressed, all that took place in respect to the Eternal Word as man, belonged to His Person, and therefore might be predicated of Him; so that it was heretical not to confess the Word’s body (or the body of God in the Person of the Word), the Word’s death (as Athan, in the text), the Word’s exaltation, and the Word’s, or God’s, Mother, who was in consequence called θεοτόκος, which was the expression on which the controversy mainly turned. Cf. Orat. iii. 31, a passage as precise as if it had been written after the Nestorian and Eutychian controversies, though without the technical words then adopted.
+- τὸν ἄνθρωπον.
+- τὴν πατρικὴν ἑαυτοῦ θεότητα, cf. de Syn. 45, note 1.
+
+## Notes from chapter_014: Texts Explained; Secondly, Psalm xlv. 7, 8. Whether the words 'therefore,' 'anointed,' &c., imply that the Word has been rewarded. Argued against first from the word 'fellows' or 'partakers.' He is anointed with the Spirit in His manhood to sanctify human nature. Therefore the Spirit descended on Him in Jordan, when in the flesh. And He is said to sanctify Himself for us, and give us the glory He has received. The word 'wherefore' implies His divinity. 'Thou hast loved righteousness,' &c., do not imply trial or choice.
+
+- Ps. xlv. 7, 8.
+- p. 156, note 4.
+- It is here said that all things ‘originate’ partake the Son and are ‘sanctified’ by the Spirit. How a γέννησις or adoption through the Son is necessary for every creature in order to its consistence, life, or preservation, has been explained, p. 162, note 3. Sometimes the Son was considered as the special Principle of reason, as by Origen, ap. Athan. Serap. iv. 9. vid. himself. de Incarn. 11. These offices of the Son and the Spirit are contrasted by S. Basil, in his de Sp. S. τὸν προστάττοντα κύριον, τὸν δημιουργοῦντα λόγον, τὸ στερεοῦν πνεῦμα, &c. c. 16. n. 38.
+- John xvii. 18, 19, vid. Cyril, Thesaur. 20.
+- 1 Cor. iii. 16.
+- Pusey on Baptism, 2nd Ed. pp. 275–293.
+- Isai. lxi. 1.
+- Acts x. 38.
+- John xvi. 14, 7; xx. 22.
+- 1 John ii. 20; Eph. i. 13.
+- Elsewhere Athan. says that our Lord’s Godhead was the immediate anointing or chrism of the manhood He assumed, in Apollin. ii. 3, Orat. iv. §36. vid. Origen. Periarch. ii. 6. n. 4. And S. Greg. Naz. still more expressly, and from the same text as Athan. Orat. x. fin. Again, ‘This [the Godhead] is the anointing of the manhood, not sanctifying by an energy as the other Christs [anointed] but by a presence of Him whole who anointed, ὅλου τοῦ χρίοντος; whence it came to pass that what anointed was called man and what was anointed was made God.’ Orat. xxx. 20. Damasc. F. O. iii. 3. Dei Filius, sicut pluvia in vellus, toto divinitatis unguento nostram se fudit in carnem. Chrysolog. Serm. 60. It is more common, however, to consider that the anointing was the descent of the Spirit, as Athan. says at the beginning of this section, according to Luke iv. 18; Acts x. 38.
+- Ps. xlv. 8. Our Lord’s manhood is spoken of as a garment; more distinctly afterwards, ‘As Aaron was himself, and did not change on putting round him the high priest’s garment, but remaining the same, was but clothed,’ &c, Orat. ii. 8. On the Apollinarian abuse of the idea, vid. note in loc.
+- John xix. 39; Luke xxiv. 1.
+- p. 159, note 8.
+- Isai. xl. 8. λόγος but ῥῆμα. LXX.
+- §39, note 4.
+- Ps. li. 11.
+- John xv. 26.
+- Heb. xiii. 8.
+- The word origin, ἀρχὴ, implies the doctrine, more fully brought out in other passages of the Fathers, that our Lord has deigned to become an instrumental cause, as it may be called, of the life of each individual Christian. For at first sight it may be objected to the whole course of Athan.’s argument thus;—What connection is there between the sanctification of Christ’s manhood and ours? how does it prove that human nature is sanctified because a particular specimen of it was sanctified in Him? S. Chrysostom explains, Hom. in Matt. lxxxii. 5. And just before, ‘It sufficed not for Him to be made man, to be scourged, to be sacrificed; but He assimilates us to Him (ἀναφύρει ἑαυτὸν ἡμῖν), nor merely by faith, but really, has He made us His body.’ Again, ‘That we are commingled (ἀνακερασθῶμεν) into that flesh, not merely through love, but really, is brought about by means of that food which He has bestowed upon us.’ Hom. in Joann. 46. 3. And so S. Cyril writes against Nestorius: ‘Since we have proved that Christ is the Vine, and we branches as adhering to a communion with Him, not spiritual merely but bodily, why clamours he against us thus bootlessly, saying that, since we adhere to Him, not in a bodily way, but rather by faith and the affection of love according to the Law, therefore He has called, not His own flesh the vine, but rather the Godhead?’ in Joann. lib. 10. Cap. 2. pp. 863, 4. And Nyssen, Orat. Catech. 37. Decoctâ quasi per ollam carnis nostræ cruditate, sanctificavit in æternum nobis cibum carnem suam. Paulin. Ep. 23. Of course in such statements nothing material is implied; Hooker says, ‘The mixture of His bodily substance with ours is a thing which the ancient Fathers disclaim. Yet the mixture of His flesh with ours they speak of, to signify what our very bodies through mystical conjunction receive from that vital efficacy which we know to be in His, and from bodily mixtures they borrow divers similitudes rather to declare the truth than the manner of coherence between His sacred and the sanctified bodies of saints.’ Eccl. Pol. v. 56. §10. But without some explanation of this nature, language such as S. Athanasius’s in the text seems a mere matter of words. vid. infr. §50 fin.
+- John xvii. 22.
+- Cyril, Thesaur. 20. p. 197.
+- §51, note 1.
+- ἀγγέλων μὲν παραβαντων, ἀνθρώπων δὲ παρακουσαντων. vid. infr. §51. init. Cf. ad Afr. 7. vid. de Decr. 19, note 3. infr. Orat. ii. iii. Cyril. in Joann. lib. v. 2. On the subject of the sins of Angels, vid. Huet. Origen. ii. 5. §16. Petav. Dogm. t. 3. p. 87. Dissert. Bened. in Cyril. Hier. iii. 5. Natal. Alex. Hist. Æt. i. Diss. 7.
+- De Decr. 10, note 4.
+- Heb. i. 3.
+- The word wherefore is here declared to denote the fitness why the Son of God should become the Son of man. His Throne, as God, is for ever; He has loved righteousness; therefore He is equal to the anointing of the Spirit, as man. And so S. Cyril on the same text, as in l. c. in the foregoing note. Cf. Leon Ep. 64. 2. vid. de Incarn. 7 fin. 10. In illud Omn. 2. Cyril. in Gen. i. p. 13.
+- ἔνσαρκος παρουσία. This phrase which has occurred above, §8. is very frequent with Athan. vid. also Cyril. Catech. iii. 11. xii. 15. xiv. 27, 30, Epiph. Hær. 77. 17. The Eutychians avail themselves of it at the Council of Constantinople, vid. Hard. Conc. t. 2. pp. 164, 236.
+- Ps. xlv. 6.
+- Ib. 7
+- Matt. xii. 28.
+- Matt. xii. 32; xiii. 55.
+- [Cf. Prolegg. ch. iii. §1 (22).].
+- John xx. 22; xvi. 13, 14.
+- Is. lxi. 1.
+- §48, note 7.
+- John i. 16.
+- Vid. de Incarn. 13. 14. vid. also Gent. 41 fin. and Nic. Def. 17, note 5. Cum justitia nulla esset in terra doctorem misit, quasi vivam legem. Lactant. Instit. iv. 25. ‘The Only-begotten was made man like us,…as if lending us His own stedfastness.’ Cyril. in Joann. lib. v. 2. p. 473; vid. also Thesaur. 20. p. 198. August. de Corr. et Grat. 10–12. Damasc. F. O. iv. 4. But the words of Athan. embrace too many subjects to illustrate distinctly in a note.
+- 2 Cor. ii. 11.
+- §48, note 1.
+- Rom. viii. 3; ib. 4.
+- Cf. de Incarn. 7, Orat. ii. 68.
+- Rom. viii. 9.
+- ἁπλῶς, οὐκ ἁπλῶς ὡρίσθη, ἀλλ᾽ ἀκριβῶς ἐξητάσθη. Socr. i. 9. p. 31.
+- John xvii. 10, §35, note 2.
+- Eunomius said that our Lord was utterly separate from the Father, ‘by natural law,’ νόμῳ φύσεως; S. Basil observes, ‘as if the God of all had not power over Himself, ἑαυτοῦ κύριος, but were in bondage under the decrees of necessity.’ contr. Eunom. ii. 30.
+- Ps. xi. 7; v. 5.
+- Ib. lxxxvii. 2.
+- Mal. i. 2, 3.
+- Is. lxi. 8.
+- ἐννοιῶν μᾶλλον δὲ παρανοιῶν, vid. §40, note 1.
+- Instead of professing to examine Scripture or to acquiesce in what they had been taught, the Arians were remarkable for insisting on certain abstract positions or inferences on which they make the whole controversy turn. Vid. Socrates’ account of Arius’s commencement, ‘If God has a Son, he must have a beginning of existence,’ &c. &c., and so the word ἀγενητόν.
+- Matt. xxii. 29.
+- Ib. xxii. 21.
+
+## Notes from chapter_015: Texts Explained; Thirdly, Hebrews i. 4. Additional texts brought as objections; e.g. Heb. i. 4; vii. 22. Whether the word 'better' implies likeness to the Angels; and 'made' or 'become' implies creation. Necessary to consider the circumstances under which Scripture speaks. Difference between 'better' and 'greater;' texts in proof. 'Made' or 'become' a general word. Contrast in Heb. i. 4, between the Son and the Works in point of nature. The difference of the punishments under the two Covenants shews the difference of the natures of the Son and the Angels. 'Become' relates not to the nature of the Word, but to His manhood and office and relation towards us. Parallel passages in which the term is applied to the Eternal Father.
+
+- Prov. viii. 22. vid. Orat. ii. §§19–72.
+- Heb. i. 4; iii. 1.
+- Vid. Orat. ii. §§2–11.
+- Acts ii. 36. vid. Orat. ii. §§11–18.
+- 1 Cor. ii. 8.
+- Zech. ii. 10; vid. 1 Kings viii. 27; Bar. iii. 37
+- Vid. the same contrast, de Syn. §33; supr. §8; Orat. iv. §23.
+- §8, note 6.
+- De Decr. 14, note 2.
+- Acts viii. 34.
+- Matt. xxiv. 3.
+- Vid. 1 Thess. iv. 13; 2 Thess. ii. 1, &c.
+- 2 Tim. ii. 17, 18; 1 Tim. i. 20.
+- Is. vii. 14; Matt. i. 23.
+- Deut. xviii. 15.
+- Is. liii. 7.
+- The more common evasion on the part of the Jews was to interpret the prophecy of their own sufferings in captivity. It was an idea of Grotius that the prophecy received a first fulfilment in Jeremiah. vid. Justin Tryph. 72 et al., Iren. Hær. iv. 33. Tertull. in Jud. 9, Cyprian. Testim. in Jud. ii. 13, Euseb. Dem. iii. 2, &c. [cf. Driver and Neubauer Jewish commentaries on Is. lii. and Is. liii. and Introduction to English Translation of these pp. xxxvii. sq.]
+- Heb. i. 1, 2.
+- Ib. 3, 4.
+- Ps. lxxxiv. 10.
+- Prov. viii. 10, 11.
+- Is. lvi. 4, 5.
+- There is apparently much confusion in the arrangement of the paragraphs that follow; though the appearance may perhaps arise from Athan.’s incorporating some passage from a former work into his text, cf. note on §32. It is easy to suggest alterations, but not anything satisfactory. The same ideas are scattered about. Thus συγκριτικῶς occurs in (3) and (5). The Son’s seat on the right, and Angels in ministry, (3) fin. (10) (11). ‘Become’ interpreted as ‘is originated and is,’ (4) and (11). The explanation of ‘become,’ (4) (9) (11) (14). The Word’s ἐπιδημία is introduced in (7) and (8) παρουσία being the more common word; ἐπιδημία occurs Orat. ii. §67 init. Serap. i. 9. Vid. however, §61, notes. If a change must be suggested, it would be to transfer (4) after (8) and (10) after (3).
+- ἀπολελυμένως. vid. also Orat. ii. 54. 62. iii. 22. Basil. contr. Eunom. i. p. 244. Cyril. Thesaur. 25, p. 236. διαλελυμένως. Orat. iv. 1.
+- [The note, referred to above, p. 169, in which Newman defends the treatment of γενητὸν and γεννητὸν as synonymous, while yet admitting that they are expressly distinguished by Ath. in the text, is omitted for lack of space.]
+- John i. 3.
+- Ps. civ. 24.
+- Job i. 2.
+- Gen. xxi. 5.
+- Cf. Deut. xxi. 15.
+- These tenets and similar ones were common to many branches of the Gnostics, who paid worship to the Angels, or ascribed to them the creation; the doctrine of their consubstantiality with our Lord arose from their belief in emanation. S. Athanasius here uses the word ὁμογενής, not ὁμοούσιος which was usual with them (vid. Bull. D. F. N. ii. 1, §2) as with the Manichees after them, Beausobre, Manich. iii. 8.
+- Ps. lxxxix. 7.
+- Ib. lxxxvi. 8.
+- Orat. ii. §20.
+- Heb. i. 10.
+- De Syn. 45, note 9.
+- Heb. i. 7.
+- §29, note 10.
+- De Decr. 19, note 3.
+- Here again is a remarkable avoidance of the word ὁμοούσιον. He says that the Son is ἑτερογενὴς καὶ ἑτεροούσιος τῶν γενητῶν, καὶ τῆς τοῦ πατρὸς οὐσίας ἴδιος καὶ ὁμοφυής. vid. §§20, 21, notes.
+- John xiv. 28.
+- Athan. otherwise explains this text, Incarn. contr. Arian. 4. if it be his. This text is thus taken by Basil. contr. Eun. iv. p. 289. Naz. Orat. 30. 7, &c. &c.
+- §§60. 62. 64. ii. §18.
+- He also applies this text to our Lord’s economy and ministry de Sent. D. 11. in Apoll. ii. 15.
+- Heb. ii. 1–3.
+- Part of this chapter, as for instance (7) (8) is much more finished in point of style than the general course of his Orations. It may be indeed only the natural consequence of his warming with his subject, but this beautiful passage looks very much like an insertion. Some words of it are found in Sent. D. 11. written few years sooner [cf. supr. 33, note 2.]
+- Heb. vii. 19.
+- Rom. v. 14.
+- 2 Tim. i. 10.
+- 1 Cor. xv. 22.
+- Is. xi. 9; vid. Ps. lxxvi. 1, and xix. 4.
+- Matt. xxviii. 19.
+- John vi. 45; Is. liv. 13.
+- Heb. vii. 22; viii. 6; vii. 19; ix. 23
+- John i. 14.
+- §45, note.
+- Rom. viii. 3.
+- John iii. 17.
+- Vid. Incarn. passim. Theod. Eranist. iii. pp. 196–198, &c. &c. It was the tendency of all the heresies concerning the Person of Christ to explain away or deny the Atonement. The Arians, after the Platonists, insisted on the pre-existing Priesthood, as if the incarnation and crucifixion were not of its essence. The Apollinarians resolved the Incarnation into a manifestation, Theod. Eran. i. The Nestorians denied the Atonement, Procl. ad Armen. p. 615. And the Eutychians, Leont. Ep. 28, 5.
+- John i. 17.
+- De Syn. 45, note 1.
+- Cf. August. de Fid. et Symb. 14. Does this passage of Athan.’s shew that the Anthropomorphites were stirring in Egypt already?
+- δεξιόν
+- John xvi. 15.
+- Ps. xvi. 8.
+- Heb. i. 6.
+- Vid. John xvii. 3; Mark x. 45.
+- John xiv. 10, 9.
+- Of His divine nature, (4) (8).
+- Of His human nature, and (10).
+- Ps. xxx. 3.
+- Ib. ix. 9.
+- Matt. xi. 28.
+- Is. lviii. 9.
+
+## Notes from chapter_016: Excursus B. On §22 (Note 3).
+
+- Waterland expresses the view here taken, and not Bishop Bull’s; vol. i. p. 114. Bull’s language, on the other hand, is very strong: ‘Sæpe olim, ut verum ingenue fateai, animum meum subiit admiratio, quid effato isto, ‘Filius priusquam nasceretur, non erat,’ sibi voluerint Ariani. De nativitate Christi ex beatissima Virgine dictum non esse exponendum constat.…Itaque de nativitate Filii loquuntur, quæ hujus universi creationem antecessit. Quis vero, inquam, sensus dicti hujus “Filius non erat, sive non existebat, priusquam nasceretur ex Patre ante conditum mundum?” Ego sane nullus dubito, quin hoc pronunciatum Arianorum oppositum fuerit Catholicorum istorum sententiæ, qui docerent, Filium quidem paulo ante conditum mundum inexplicabili quodam modo ex Patre progressum fuisse ad constituendum universa, &c. D. F. N. iii. 9. §2.
+
+## Notes from chapter_018: Texts explained; Fourthly, Hebrews iii. 2. Introduction; the Regula Fidei counter to an Arian sense of the text; which is not supported by the word 'servant,' nor by 'made' which occurs in it; (how can the Judge be among the 'works' which 'God will bring into judgment?') nor by 'faithful;' and is confuted by the immediate context, which is about Priesthood; and by the foregoing passage, which explains the word 'faithful' as meaning trustworthy, as do 1 Pet. iv. fin. and other texts. On the whole made may safely be understood either of the divine generation or the human creation.
+
+- κυλιόμενοι, Orat. iii. 16.
+- Prov. viii. 22. Cf. i. 53 and infr. 19–72.
+- Heb. iii. 2.
+- Vid. infr. note on 35.
+- Cf. Rom. xi. 32
+- τῶν νῦν ᾽Ιουδαίων, means literally ‘the Jews of this day,’ as here and Orat. i. 8. 10. 38. Orat. ii. 1. b. iii. 28. c. But elsewhere this and similar phrases as distinctly mean the Arians, being used in contrast to the Jews. Their likeness to the Jews is drawn out, Orat. iii. 27. de Decr. i.
+- ἐρωτῶντες ἐμανθάνον; and so μαθὼν ἐδιδάσκεν, Orat. iii. 9. de Decr. 7. supr. p. 13, note a.
+- John i. 14.
+- Acts ii. 36.
+- Prov. viii. 22.
+- Heb. i. 4.
+- Phil. ii. 7.
+- Heb. iii. 1, 2; Sent. D. 11.
+- By λαυβάνοντες παρ᾽ αὐτῶν τὸ λῆμμα, ‘accepting the proposition they offer,’ he means that he is engaged in going through certain texts brought against the Catholic view, instead of bringing his own proofs, vid. Orat. i. 37. Yet after all it is commonly his way, as here, to start with some general exposition of the Catholic doctrine which the Arian sense of the text in question opposes, and thus to create a prejudice or proof against the latter. vid. Orat. i. 10. 38. 40. init. 53. d. ii. 5. 12. init. 32–34. 35. 44. init. which refers to the whole discussion, 18–43. 73. 77. iii. 18. init. 36. init. 42. 54. 51. init. &c. On the other hand he makes the ecclesiastical sense the rule of interpretation, τούτῳ [τῷ σκοπῷ, the general drift of Scripture doctrine] ὥσπερ κανόνι χρησάμενοι προσέχωμεν τῇ ἀνάγνωσει τῆς θεοπνεύστου γραφὴς, iii. 28. fin. This illustrates what he means when he says that certain texts have a ‘good,’ ‘pious,’ ‘orthodox’ sense, i.e. they can be interpreted (in spite, if so be, of appearances) in harmony with the Regula Fidei. vid. infr. §43, note; also notes on 35. and iii. 58.
+- §22, note.
+- i.e. in any true sense of the word ‘image;’ or, so that He may be accounted the ἀπαράλλακτος εἴκων of the Father, vid. de Syn. 23, note 1. The ancient Fathers consider, that the Divine Sonship is the very consequence (so to speak) of the necessity that exists, that One who is Infinite Perfection should subsist again in a Perfect Image of Himself, which is the doctrine to which Athan. goes on to allude, and the idea of which (he says) is prior to that of creation. A redundatio in imaginem is synonymous with a generatio Filii. Cf. Thomassin, de Trin. 19. 1.
+- For καρπογόνος ἡ οὐσία, de Decr. 15. n. 9. γεννητικὸς, Orat. iii. 66. iv. 4. fin. ἄγονος. i. 14. fin. Sent. Dion. 15. 19. ἡ φυσικὴ γονιμότης, Damasc. F. O. i. 8. p. 133. ἄκαρπος, Cyr. Thes. p. 45. Epiph. Hær. 65 p. 609. b. Vid. the γέννησις and the κτίσις contrasted together Orat. i. 29. de Decr. 11. n. 6, de Syn. 51, n. 4. The doctrine in the text is shortly expressed, infr. Orat. iv. 4 fin. εἰ ἄγονος καὶ ἀνενέργητος
+- Orat. iii. 59, &c.
+- Orat. iii. 63. c.
+- ἐνούσιος, infr. 28.
+- §1, note 13.
+- 1 Kings i. 19.
+- ver. 26.
+- Ps. cxvi. 16.
+- πολλάκις ἀπολωλέναι δίκαιοι, vid. infr. §28.
+- Prov. xx. 23.
+- Apol. c. Ar. 36.
+- Is. xxxviii. 19, LXX.
+- 2 Kings xx. 18; Is. xxxix. 7.
+- Gen. iv. 1, and infr. 44. note on Qanâ.
+- Gen. xlviii. 5, LXX.
+- Job i. 2, LXX.
+- Cf. Deut. xxi. 15; vid. Lev. xxv. 21, LXX.
+- Serap. ii. 6. b.
+- That is, while the style of Scripture justifies us in thus interpreting the word ‘made,’ doctrinal truth obliges us to do so. He considers the Regula Fidei the principle of interpretation, and accordingly he goes on at once to apply it. vid. supr. §1, note 13.
+- λεξείδια, Orat. iii. 59. a Sent. D. 4. c.
+- Orat. iii. 62 init. infr. §22, note.
+- Ps. civ. 24; John i. 3.
+- Eccles. xii. 14.
+- Combines Greek of Deut. xxxii. 4 and Ex. xxxiv. 6; cf. Rev. iii. 14.
+- 1 Cor. x. 13.
+- Ps. cxlv. 14. LXX.
+- 1 Tim. v. 16.
+- Tit. iii. 8, &c.
+- ἄτρεπτος καὶ μὴ ἀλλοιούμενος; vid. supr. de Decr. 14. it was the tendency of Arianism to consider that in the Incarnation some such change actually was undergone by the Word, as they had from the first maintained in the abstract was possible; that whereas He was in nature τρεπτὸς, He was in fact ἀλλοιούμενος. This was implied in the doctrine that His superhuman nature supplied the place of a soul in His manhood. Hence the semi-Arian Sirmian Creed anathematizes those who said, τὸν λόγον τροπὴν ὑπομεμενηκοτα, vid. De Syn. 27. 12). This doctrine connected them with the Apollinarian and Eutychian Schools, to the former of which Athan. compares them, contr. Apoll. i. 12. while, as opposing the latter, Theodoret entities his first Dialogue ῎Ατρεπτος
+- Exod. xxix. 5.
+- ἀνεργάστου γῆς is an allusion to Adam’s formation from the ground; and so Irenæus, Hær. iii. 21. fin. and many later fathers.
+- This is one of those distinct and luminous protests by anticipation against Nestorianism, which in consequence may be abused to the purpose of the opposite heresy. Such expressions as περιτιθέμενος τὴν ἐσθῆτα, ἐκαλύπτετο, ἐνδυσάμενος σῶμα, were familiar with the Apollinarians, against whom S. Athanasius is, if possible, even more decided. Theodoret objects Hær. v. 11. p. 422. to the word προκάλυμμα, as applied to our Lord’s manhood, as implying that He had no soul; vid. also Naz. Ep. 102. fin. (ed. 1840). In Naz. Ep. 101. p. 90. παραπέτασμα is used to denote an Apollinarian idea. Such expressions were taken to imply that Christ was not in nature man, only in some sense human; not a substance, but an appearance; yet pseudo-Athan. contr. Sabell. Greg. 4. has παραπεπετασμένην and κάλυμμα, ibid. init. S. Cyril. Hieros. καταπέτασμα, Catech. xii. 26. xiii. 32. after Hebr. x. 20. and Athan. ad Adelph. 5. e. Theodor. παραπέτασμα, Eran. i. p. 22. and προκάλυμμα, ibid. p. 23. and adv. Gent. vi. p. 877. and στολή, Eran. 1. c. S. Leo has caro Christi velamen, Ep. 59. p. 979. vid. also Serm. 22. p. 70. Serm. 25. p. 84.
+- ᾗ λόγος ἐστι. cf. i. 43. Orat. ii. 74. e. iii. 38 init. 39. b. 41 init. 45 init. 52. b. iv. 23. f.
+- The Arians considered that our Lord’s Priesthood preceded His Incarnation, and belonged to His Divine Nature, and was in consequence the token of an inferior divinity. The notice of it therefore in this text did but confirm them in their interpretation of the words made, &c. For the Arians, vid. Epiph. Hær. 69, 37. Eusebius too had distinctly declared, Qui videbatur, erat agnus Dei; qui occultabatur sacerdos Dei. advers. Sabell. i. p. 2. b. vid. also Demonst. i. 10. p. 38. iv. 16. p. 193. v. 3. p. 223. contr. Marc. pp. 8 and 9. 66. 74. 95. Even S. Cyril of Jerusalem makes a similar admission, Catech. x. 14. Nay S. Ambrose calls the Word, plenum justitiæ sacerdotalis, de fug. sæc. 3. 14. S. Clement Alex. before them speaks once or twice of the λόγος ἀρχιερεὺς, e.g. Strom. ii. 9 fin. and Philo still earlier uses similar language, de Profug. p. 466. (whom S. Ambrose follows), de Somniis p. 597. vid. Thomassin. de Incarn. x. 9. Nestorius on the other hand maintained that the Man Christ Jesus was the Priest, relying on the text which has given rise to this note; Cyril, adv. Nest. p. 64. and Augustine and Fulgentius may be taken to countenance him, de Consens. and Evang. i. 6. ad Thrasim. iii. 30. The Catholic doctrine is, that the Divine Word is Priest in and according to His manhood. vid. the parallel use of πρωτότοκος, infr. 62–64. ‘As He is called Prophet and even Apostle for His humanity,’ says S. Cyril Alex. ‘so also Priest.’ Glaph. ii. p. 58. and so Epiph. loc. cit. Thomassin loc. cit. makes a distinction between a divine Priesthood or Mediatorship, such as the Word may be said to sustain between the Father and all creatures, and an earthly one for the sake of sinners. vid. also Huet Origenian. ii. 3. §4, 5. For the history of the controversy among Protestants as to the Nature to which His Mediatorship belongs, vid. Petav. Incarn. xii. 3. 4. [Herzog-Plitt Art. Stancar.]
+- [One of the few passages in which Ath. glances at the Arian Christology. A long note is omitted here on the subject of Or. i. 8, note 3.]
+- Heb. ii. 14–18; iii. 2.
+- Or, answer, vid. infr. iii. 27.
+- 1 Pet. iv. 19.
+- Vid. Jer. ix. 3. and xv. 18; Deut. xxxii. 20, LXX.; ib. xxxii. 39; Mal. iii. 6.
+- 1 Thess. v. 24.
+- 2 Tim. ii. 13.
+- Heb. xiii. 8.
+- Heb. iii. 5, 6.
+- Here is a protest beforehand against the Monophysite doctrine, but such anticipations of various heresies are too frequent, as we proceed, to require or bear notice.
+- θεὸς ἐν σαρκὶ, vid. λόγος ἐν σ. iii. 54. a. θ. ἐν σωματι, ii. 12. c. 15. a. λ. ἐν σώμ. Sent. D. 8 fin.
+- κατ᾽ εὐδοκίαν Orat.iii. 64. init.
+
+## Notes from chapter_019: Texts explained; Fifthly, Acts ii. 36. The Regula Fidei must be observed; made applies to our Lord's manhood; and to His manifestation; and to His office relative to us; and is relative to the Jews. Parallel instance in Gen. xxvii. 29, 37. The context contradicts the Arian interpretation.
+
+- Brucker de Zenon. §7. n. 14.
+- §1, note 13.
+- ἁπλῶς.
+- μετὰ παρατηρήσεως. vid. infr. 44. e. 59. b. 71. e. Orat. iii. 52. b.
+- Acts ii. 22.
+- John v. 16, 18.
+- John x. 38. not to the letter.
+- Gen. xix. 24.
+- Ps. cx. 1.
+- Ps. xlv. 6.
+- Ps. cxlv. 13.
+- §62, cf. Serm. Maj. de Fid. 1.
+- Ps. lxxi. 3. stony rock, E. V. Ps. ix. 9. dejence.
+- Gal. iv. 8.
+- James i. 21.
+- Rom. viii. 26.
+- Is. xxvi. 13. LXX.
+- οὐκ ἐδούλον τὸν λόγον· though, as he said supr. §10, the Word became a servant, as far as He was man. He says the same thing Ep. Æg 17. So say Naz. Orat. 32. 18. Nyssen. ad Simpl. (t. 2. p. 471.) Cyril. Alex. adv. Theodor. p. 223. Hilar. de Trin. xi. Ambros. 1. Epp. 46, 3.
+- Vid. Rom. i. 25. and so both text and application very frequently, e.g. Ep. Æg. 4. e. 13. c. Vid. supr. i. 8, note 8, infr. iii. 16. note
+- John xii. 34, not to the letter.
+- John x. 36.
+- Deut. xxviii. 66. Vid. [de Incar. 35. The text is frequently thus explained by the Fathers].
+- Ps. xvi. 10.
+- Is. liii. 7.
+- Is. xxv. 8.
+- 1 Cor. i. 21.
+- In the text the Mediatorial Lordship is made an office of God the Word; still, not as God, but as man. Cf. Augustine, Trin. i. 27. 28. In like manner the Priesthood is the office of God in the form of man, supr. 8, note 4. And so again none but the Eternal Son could be πρωτότοκος, yet He is so called when sent as Creator and as incarnate. infr. 64.
+- Infr. iii. 32 fin.
+- οἱ πλεῖστοι. [An exaggeration, cf. Rom. xi. 7, &c.]
+- §22, note.
+- Gen. xxvii. 29, 37.
+- Alluding to the temptation.
+- Matt. xvi. 16.
+- θεοῦ δῶρον. And so more distinctly S. Basil, δῶρον τοῦ θεοῦ τὸ πνεῦμα. de Sp. S. 57, and more frequently the later Latins, as in the Hymn, ‘Altissimi Donum Dei;’ and the earlier, e.g. Hil. de Trin. ii. 29. and August. Trin. xv. 29. v. 15, Petav. Trin. vii. 13, §20.
+- Supr. ch. xii.
+- ὅμοιος κατὰ παντα. vid. infr. §22, note 4.
+- Vid. infr. note on Orat. iii. 1.
+- Vid. John xvi. 15
+
+## Notes from chapter_020: Chapter XVI.--Introductory to Proverbs viii. 22, that the Son is not a Creature. Arian formula, a creature but not as one of the creatures; but each creature is unlike all other creatures; and no creature can create. The Word then differs from all creatures in that in which they, though otherwise differing, all agree together, as creatures; viz. in being an efficient cause; in being the one medium or instrumental agent in creation; moreover in being the revealer of the Father; and in being the object of worship.
+
+- Prov. viii. 22. [This text, which had been immemorially applied to the Λόγος (supr. p. 168, note 7), and which in the false rendering of the LXX. strongly favoured the Arian side], is presently explained at greater length than any other of the texts he handles, forming the chief subject of the Oration henceforth, after an introduction which extends down to 44.
+- From the methodical manner in which the successive portions of his foregoing Oration are here referred to, it would almost seem as if he were answering in course some Arian work. vid. also supr. Orat. i. 37, 53. infr. Orat. iii. 26. He does not seem to be tracing the controversy historically.
+- Supr. ch. vii.
+- Ch. viii.
+- Ch. ix.
+- Ch. x.
+- Ch. xiii.
+- Ch. xiv. and xv.
+- Ch. xiv. Heb. iii. 2
+- Vid. Arius’s letter, de Syn. 16. This was the sophism by means of which Valens succeeded with the Fathers of Arminium. vid. S. Jerome in Luciferian. 18. vid. also in Eusebius, supr. Ep. Eus. 6.
+- De Syn. 32.
+- υἵον χρηματίζειν. The question between Catholics and Arians was whether our Lord was a true Son, or only called Son. ‘Since they whisper something about Word and Wisdom as only names of the Son, &c.’ ὀνόματα μόνον, supr. i. 26, note 1, and de Decr. 16, note 10. And so ‘the title of Image is not a token of a similar substance, but His name only,’ supr. i. 21, and so infr. 38. where τοῖς ὀνόμασι is synonymous with κατ᾽ ἐπίνοιαν, as Sent. D. 22. f. a. Vid. also 39. Orat. iii. 11. 18. ‘not named Son, but ever Son,’ iv. 24. fin. Ep. Æg. 16. ‘We call Him so, and mean truly what we say; they say it, but do not confess it.’ Chrysost. in Act. Hom. 33. 4. vid. also νόθοις ὥσπερ ὀνόμασι, Cyril. de Trin. ii. p. 418. Non hæc nuda nomina, Ambros. de Fid. i. 17. Yet, since the Sabellians equally failed here, also considering the Sonship as only a notion or title, vid. Orat. iv. 2. (where in contrast, ‘The Father is Father, and the Son Son,’ vid. supr. p. 319, note 1.) 12. 23. 25. the word ‘real’ was used as against them, and in opposition to ἀνυπόστατος λόγος by the Arians, and in consequence failed as a test of orthodox teaching; e.g. by Arius, supr. p. 97. by Euseb. in Marc. pp. 19, d. 35, b. 161, c. by Asterius, infr. 37. by Palladius and Secundus in the Council of Aquileia ap. Ambros. Opp. t. 2. p. 791. (ed. Bened.) by Maximinus ap. August. contr. Max. i. 6.
+- Matt. xxiii. 19.
+- And so S. Ambrose, Quæ enim creatura non sicut alia creatura non est? Homo non ut Angelus, terra non ut cœlum. de Fid. i. n. 130, and a similar passage in Nyss. contr. Eun. iii. p. 132, 3.
+- ἐξαίρετον. vid. infr. Orat. iii. 3. init. iv. 28. init. Euseb. Eccl. Theol. pp. 47. b. 73. b. 89. b. 124. a. 129. c. Theodor. H. E. p. 732. Nyss. contr. Eunom. iii. p. 133. a. Epiph. Hær. 76. p. 970. Cyril. Thes. p. 160.
+- Rom. i. 20.
+- γεννηθέντα ἢ ποιηθέντα; as if they were synonymous; in opposition to which the Nicene Creed says, γεννηθέντα ἢ ποιηθέντα. In like manner Arius in his letter to Eusebius uses the words, πρὶν γεννηθῇ ἤτοι κτισθῇ, ἢ ὀρισθῇ, ἢ θεμελιωθῇ, Theodor. H. E. p. 750. And to Alexander, ἀχρόνως γεννηθεὶς καὶ πρὸ αἰ& 240·νων κτισθεὶς καὶ θεμελιωθείς· de Syn. 16. And Eusebius to Paulinus, κτιστὸν καὶ θεμελιωτὸν καὶ γεννητόν Theod. p. 752. The different words profess to be Scriptural, and to explain each other; ‘created’ being in Prov. viii. 22. ‘made’ in the passages considered in the last two chapters, ‘appointed’ or ‘declared’ in Rom. i. 4. and ‘founded’ or ‘established’ in Prov. viii. 23. which is discussed infr. 22, &c. vid. also 52.
+- 21, note 2.
+- Ps. xix. 1.
+- 1 Esdr. iv. 36.
+- John xiv. 6.
+- Prov. viii. 30, LXX.
+- John v. 17.
+- Orat. iii. 11. note.
+- ποιητικὸν αἴτιον, also, infr. 27. and Orat. iii. 14. and contr. Gent. 9 init. No creature can create, vid. e.g. about Angels, August. de Civ. Dei xii. 24. de Trin. iii. 13–18. Damasc. F. O. ii. 3. Cyril in Julian, ii. p. 62. ‘Our reason rejects the idea that the Creator should be a creature, for creation is by the Creator.’ Hil. Trin. xii. 5. πῶς δύναται τὸ κτιζόμενον κτίζειν; ἢ πῶς ὁ κτίζων κτίζεται; Athan. ad Afros. 4 fin. Vid. also Serap. i. 24, 6. iii. 4, e. The Gnostics who attributed creation to Angels are alluded to infr. Orat. iii. 12. Epiph. Hær. 52. 53, 163, &c. Theodor. Hær. i. 1 and 3.
+- De Decr. 11.
+- προσταττόμενος καὶ ὑπουργῶν. It is not quite clear that Athan. accepts these words in his own person, as has been assumed de Decr. 9. note 2, de Syn. 27 (3). Vid. de Decr. 7. and infr. 24. and 31, which, as far as they go, are against the use of the word. Also S. Basil objects to ὑποῦργος contr. Eunom. ii. 21. and S. Cyril in Joan. p. 48. though S. Basil speaks of τὸν προστάττοντα κύριον. i. 46, note 3. and S. Cyril of the Son’s ὑποταγή, Thesaur. p. 255. Vid. ‘ministering, ὑπηρετοῦντα, to the Father of all.’ Just. Tryph. p. 72. ‘The Word become minister, ὑπηρέτης, of the Creator,’ Origen Hom. in Joan. p. 61. also Constit. Ap. viii. 12. but Pseudo-Athan. objects to ὑπηρετῶν, de Comm. Essent. 30. and Athan. apparently, infr. 28. Again, ‘Whom did He order, præcepit?’ Iren. Hær. iii. 8. n. 3. ‘The Father bids, ἐντέλλεται (allusion to Ps. xxxiii. 9. vid. infr. 31), the Word accomplishes.…He who commands, κελεύων, is the Father, He who obeys, ὑπακούων, the Son.…The Father willed, ἠθέλησεν, the Son did it.’ Hippol. contr. Noet. 14. on which Fabricius’s note. S. Hilary speaks of the Son as ‘subditus per obedientiæ obsequelam.’ de Syn. 51. Vid. below, on §31. In note 8 there the principle is laid down for the use of these expressions. [Supr. p. 87, note 2.]
+- Cf. Ep. Æg. 14. vid. also supr. p. 155. and Orat. iii. 2. 64. Aug. in Joan. Tract. i. 11. Vid. a parallel argument with reference to the Holy Spirit. Serap. i. 25. b.
+- Vid. John xiv. 9, 10.
+- τὴν κατὰ πάντα ὁμοιότητα: vid. parallel instances, de Syn. 26 (5) note 1, which add, ὅμοιος κατὰ πάντα, Orat. i. 40. κατὰ πάντα καὶ ἐν πᾶσι, Ep. Æg. 17, c. τοῦ πατρὸς ὅμοιος, Orat. ii. 17. Orat. iii. 20, a. ‘not ὅμοιος, as the Church preaches, but ὡς αὐτοὶ θέλουσι᾽ (vid. p. 289, note 4), also de Syn. 53, note 9.
+- As Sonship is implied in ‘Image’ (supr. §2, note 2), so it is implied in ‘Word’ and ‘Wisdom.’ Orat. iv. 15. Orat. iii. 29 init. de Decr. 17. And still more pointedly, Orat. iv. 24 fin. vid. also supr. i. 28, note 5. And so ‘Image is implied in Sonship: ‘being Son of God He must be like Him,’ supr. 17. And so ‘Image’ is implied in Word;’ ἐν τῇ ἰδί& 139· εἰκόνι, ἥτις ἐστὶν ὁ λόγος αὐτοῦ, infr. 82, d. also 34, c. On the contrary, the very root of heretical error was the denial that these titles implied each other, vid. supr. 27, de Decr. 17, 24, notes.
+- Vid. Ex. xxxiii. 20.
+- Matt. xi. 27.
+- John vi. 46, not to the letter.
+- Vid. supr. 1. and Exc. B.
+- Greek text dislocated.
+- Ps. ii. 7; Matt. iii. 17.
+- De Decr. 10.
+- Vid. Orat. iii. 12.
+- Acts x. 26.
+- Rev. xxii. 9.
+- [A note, to the effect that ‘worship’ is an ambiguous term, is omitted here.]
+- Vid. Judg. xiii. 16.
+- Heb. i. 6.
+- Is. xlv. 14.
+- John xiii. 13; xx. 28.
+- διαῤ& 191·ηγνύωσιν ἑαυτούς· also ad Adelph. 8. and vid. supr. note on de Decr. 17. vid. also διαῤ& 191·ηγνύωνται, de Syn. 54, καὶ διαῤ& 191·αγοῖεν, Marcell. ap. Euseb. Eccl. Theol. p. 116. also p. 40 τρίζωσι τοὺς ὀδόντως, de Fug. 26. init. τριζέτωσαν, ad Adelph. 8. Hist. Ar. 68. fin. and literally 72. a. κόπτουσιν ἑαυτούς. In illud Omnia 5.
+- John xvi. 15.
+
+## Notes from chapter_021: Introduction to Proverbs viii. 22 continued. Absurdity of supposing a Son or Word created in order to the creation of other creatures; as to the creation being unable to bear God's immediate hand, God condescends to the lowest. Moreover, if the Son a creature, He too could not bear God's hand, and an infinite series of media will be necessary. Objected, that, as Moses who led out the Israelites was a man, so our Lord; but Moses was not the Agent in creation:--again, that unity is found in created ministrations, but all such ministrations are defective and dependent:--again, that He learned to create, yet could God's Wisdom need teaching? and why should He learn, if the Father worketh hitherto? If the Son was created to create us, He is for our sake, not we for His.
+
+- These sections 24–26 are very similar to de Decr. 7, 8, yet not in wording or order, as is the case with other passages.
+- John i. 3.
+- De Decr. 7.
+- μόνος μόνον, also infr. 30. this phrase is synonymous with ‘not as one of the creatures,’ vid. μόνος ὑπὸ μόνου, supr. p. 12. also p. 75. note 6. vid. μόνως, de Syn. 26, fin. note 2, though that term is somewhat otherwise explained by S. Greg. Naz. μόνως οὐχ ὡς τὰ σώματα, Orat. 25, 16. Eunomius understood by μονογενής, not μόνος γεννηθεὶς but παρὰ μόνου. It should be observed, however, that this is a sense in which some of the Greek Fathers understand the term, thus contrasting generation with procession. vid. Petav. Trin. vii. 11. §3.
+- §§29, 31.
+- Rom. ix. 19.
+- Vid. de Decr. §8. supr. p. 2. also Cyril. Thesaur. pp. 150, 241. de Trin. p. 523. Basil contr. Eunom. ii. 21. vid. also infr. 29. Orat. iv. 11, 12.
+- De Decr. 8.
+- Is. xl. 28.
+- Matt. x. 29; vi. 25–30
+- διαίρουσιν, as supr. de Decr. 7.
+- Vid. ib. 8. vid. also a similar argument in Epiphanius Hær. 76. p. 951. but the arguments of Ath. in these Orations are so generally adopted by the succeeding Fathers, that it is impossible and needless to enumerate the instances of agreement.
+- And so de Decr. 8.
+- i. 62. and Ambros. de Fid. iii. 106.
+- §36, note 4.
+- Vid. Euseb. Demon. iv. 5 fin.
+- Gen. i. 14–18
+- §48.
+- §4, note 2.
+- Cyril. in Joan. p. 47, c.
+- §22, note 1.
+- οὐσιωδὴς σοφία. vid. Orat. iv. 1.
+- i. 27.
+- Is. i. 11.
+- vid. p. 315, note 6. Serap. ii. 2. fin.
+- John v. 17.
+- Ps. cxv. 3.
+- §24, note 5.
+- Notes on §58, and de Decr. 1.
+- Vid. Orat. iv. 11.
+- 1 Cor. xi. 7, 9.
+- Cf. infr. ch. 20.
+- ὄργανον, supr. i. 26, n. 5.
+- πρῶτος ἡμῶν, §63, note.
+- ἔμετοι καὶ ναυτίαὶ ναυτίαι sea-sickness; Epictetus, in a somewhat similar sense, ‘There is great danger of pouring forth straightway, what one has not digested.’ Enchirid. 46.
+
+## Notes from chapter_022: Introduction to Proverbs viii. 22 continued. Contrast between the Father's operations immediately and naturally in the Son, instrumentally by the creatures; Scripture terms illustrative of this. Explanation of these illustrations; which should be interpreted by the doctrine of the Church; perverse sense put on them by the Arians, refuted. Mystery of Divine Generation. Contrast between God's Word and man's word drawn out at length. Asterius betrayed into holding two Unoriginates; his inconsistency. Baptism how by the Son as well as by the Father. On the Baptism of heretics. Why Arian worse than other heresies.
+
+- §35, note 2.
+- Col. i. 16.
+- De Syn. 42, note 1.
+- ὡς διὰ χειρός. vid. supr. p. 155, note 6. And so in Orat. iv. 26, a. de Incarn. contr. Arian. 12. a. κραταιὰ χεὶρ τοῦ πατρός. Method. de Creat. ap. Phot. cod. 235. p. 937. Iren. Hær. iv. 20. n. 1. v. 1 fin. and. 5. n. 2. and 6. n. 1. Clement. Protrept. p. 93. (ed. Potter.) Tertull. contr. Hermog. 45. Cypr. Testim. ii. 4. Euseb. in Psalm cviii. 27. Clement. Recogn. viii. 43. Clement. Hom. xvi. 12. Cyril. Alex. frequently, e.g. in Joan. pp. 876, 7. Thesaur. p. 154. Pseudo-Basil. χεῖρ δημιουργικὴ, contr. Eunom. v. p. 297. Job. ap. Phot. 222. p. 582. and August. in Joann. 48, 7. though he prefers another use of the word.
+- Gen. i. 3, 9, 26.
+- Ps. clxviii. 5.
+- Vid. de Decr. 9. contr. Gent. 46. Iren. Hær. iii. 8. n. 3. Origen contr. Cels. ii. 9. Tertull. adv. Prax. 12. fin. Patres Antioch. ap. Routh t. 2. p. 468. Prosper in Psalm. 148. (149.) Basil. de Sp. S. n. 20. Hilar. Trin. iv. 16. vid. supr. §22, note. Didym. de Sp. S. 36. August. de Trin. i. 26. On this mystery vid. Petav. Trin. vi. 4.
+- βουλή. And so βούλησις presently; and ζῶσα βουλή, supr. 2. and Orat. iii. 63. fin. and so Cyril Thes. p. 54, who uses it expressly (as it is always used by implication), in contrast to the κατὰ βούλησιν of the Arians, though Athan. uses κατὰ τὸ βούλημα, e.g. Orat. iii. 31. where vid. note; αὐτὸς τοῦ πατρὸς θέλημα. Nyss. contr. Eunom. xii. p. 345. The principle to be observed in the use of such words is this; that we must ever speak of the Father’s will, command, &c., and the Son’s fulfilment, assent, &c., as one act. vid. notes on Orat. iii. 11 and 15. infr. [Cf. p. 87. note 2.]
+- Gen. xv. 8.
+- Ex. iv. 13.
+- Ib. iii. 13.
+- Zech. i. 3, 12.
+- §16, note 7.
+- Ps. civ. 24; xxxiii. 6; 1 Cor. viii. 6
+- Vid. Matt. xvii. 5.
+- Prov. viii. 25, LXX.
+- τοὺς μυθευομένους γίγαντας, vid. supr. de Decr. fin. Also ὡς τοὺς γίγαντας Orat.iii. 42. In Hist. Arian. 74. he calls Constantius a γίγας. The same idea is implied in the word θεομάχος so frequently applied to Arianism, as in this sentence.
+- Ps. lvii. 4.
+- Heb. i. 3; 1 Cor. i. 24.
+- Ps. xxxvi. 9; civ. 24.
+- Jer. ii. 1.
+- John i. 1; Luke i. 2.
+- Ps. cvii. 20.
+- Vid. p. 150, n. 6, also Gent. 40 fin. where what is here, as commonly, applied to the Arians, is, before the rise of Arianism, applied to unbelievers.
+- Vid. de Decr. 12, 16, notes i. 26, n. 2, ii. 36, n. 1. de Syn. 41, n. 1. In illud Omnia 3 fin. vid. also 6. Aug. Confess. xiii. 11. And again, Trin. xv. 39. And S. Basil contr. Eunom. ii. 17.
+- Wisd. xiii. 5.
+- The Second Person in the Holy Trinity is not a quality of attribute or relation, but the One Eternal Substance; not a part of the First Person, but whole or entire God; nor does the generation impair the Father’s Substance, which is, antecedently to it, whole and entire God. Thus there are two Persons, in Each Other ineffably, Each being wholly one and the same Divine Substance, yet not being merely separate aspects of the Same, Each being God as absolutely as if there were no other Divine Person but Himself. Such a statement indeed is not only a contradiction in the terms used, but in our ideas, yet not therefore a contradiction in fact; unless indeed any one will say that human words can express in one formula, or human thought embrace in one idea, the unknown and infinite God. Basil. contr. Eun. i. 10. vid. infr. §38, n. 3.
+- John xiv. 10.
+- John x. 30.
+- διελεῖν, vid. §25, note 3.
+- Hist. Ar. 52, n. 4.
+- In illud. Omn. 6. init.
+- Cf. p. 69, notes 7 and 8.
+- De Decr. 7, n. 2; De Syn. 3, n. 2; Or. i. 8.
+- He here makes the test of the truth of explicit doctrinal statements to lie in their not shocking, or their answering to the religious sense of the Christian.
+- Vid. supr. de Decr. 2. n. 6. Tertullian de Carn. Christ. 17. S. Leo, as Athan. makes ‘seed’ in the parable apply peculiarly to faith in distinction to obedience. Serm. 69. 5 init.
+- περιεργάζονται. This can scarcely be, as Newman suggests, an error of the press for περιέρχονται. The Latin translates ‘circumire cœperunt.
+- Orat. iv. 1.
+- πέπαυται, Orat. iv. 2.
+- Vid. 1 Tim. vi. 10.
+- ὁ τῆς ἀληθείας λόγος ἐλέγχει. This and the like are usual forms of speech with Athan. and others. In some instances the words ἀλήθεια, λόγος, &c., are almost synonymous with the Regula Fidei; vid. παρὰ τὴν ἀλήθειαν, infr. 36. and Origen de Princ. Præf. 1. and 2.
+- Orat. i. 21.
+- For this contrast between the Divine Word and the human which is Its shadow, vid. also Orat. iv. 1. circ. fin. Iren. Hær. ii. 13. n. 8. Origen. in Joan. i. p. 25. e. Euseb. Demonstr. v. 5. p. 230. Cyril, Cat. xi. 10. Basil, Hom. xvi. 3. Nyssen contr. Eunom. xii. p. 350. Orat. Cat. i. p. 478. Damasc. F. O. i. 6. August. in Psalm xliv. 5.
+- Vid. Serap. i. 28, a.
+- §31, n. 7.
+- De Syn. 24, n. 9; infr. 36. note.
+- John i. 1.
+- Heb. iv. 12, 13.
+- John i. 3.
+- Eusebius has some forcible remarks on this subject. As, he says, we do not know how God can create out of nothing, so we are utterly ignorant of the Divine Generation. It is written, He who believes, not he who knows, has eternal life. The sun’s radiance itself is but an earthly image, and gives us no true idea of that which is above all images. Eccl. Theol. i. 12. So has S. Greg. Naz. Orat. 29. 8. vid. also Hippol. in Noet. 16. Cyril, Cat. xi. 11. and 19. and Origen, according to Mosheim, Ante Const. p 619. And instances in Petav. de Trin. v. 6. §2. and 3.
+- Cf. August. Ep. 43. init. vid. also de Bapt. contr. Don. iv. 23.
+- Vid. Ps. cxix. 89
+- Vid. supr. 35. Orat. iv. 1. also presently, ‘He is likeness and image of the sole and true God, being Himself also,’ 49. μόνος ἐν μόνῳ, Orat. iii. 21. ὅλος ὅλου εἰκών. Serap. i. 16, a. ‘The Offspring of the Ingenerate,’ says S. Hilary, ‘is One from One, True from True, Living from Living, Perfect from Perfect, Power of Power, Wisdom of Wisdom, Glory of Glory.’ de Trin. ii. 8. τέλειος τέλειον γεγέννηκεν, πνεῦμα πνεῦμα. Epiph. Hær. p. 495. ‘As Light from Light, and Life from Life, and Good from Good; so from Eternal Eternal. Nyss. contr. Eunom. i. p. 164. App.
+- πολλοὶ λόγοι, vid. de Decr. 16, n. 4. infr. 39 init. and οὐδ᾽ ἐκ πολλῶν εἷς, Sent. D. 25. a. also Ep. Æg. 14. c. Origen in Joan. tom. ii. 3. Euseb. Demonstr. v. 5. p. 229 fin. contr. Marc. p. 4 fin. contr. Sabell. init. August. in Joan. Tract. i. 8. also vid. Philo’s use of λόγοι for Angels as commented on by Burton, Bampt. Lect. p. 556. The heathens called Mercury by the name of λόγος. vid. Benedictine note f. in Justin, Ap. i. 21.
+- This was the point in which Arians and [Marcellus] agreed, vid infr. Orat. iv. init. also §§22, 40, and de Decr. 24, n. 9, also Sent D. 25. Ep. Æg. 14 fin. Epiph. Hær. 72. p. 835. b.
+- That is, they allowed Him to be ‘really Son,’ and argued that He was but ‘notionally Word.’ vid. §19, n. 3.
+- ἀγεννήτως, vid. Euseb. Eccl. Theol. p. 106. d.
+- 1 Cor. i. 24.
+- Rom. i. 20.
+- Or. i. 11, n. 7.
+- λογικά, vid. Ep. Æg. 13 fin.
+- Of course this line of thought consistently followed, leads to a kind of Pantheism; for what is the Supreme Being, according to it, but an ideal standard of perfection, the sum total of all that we see excellent in the world in the highest degree, a creation of our minds, without real objective existence? The true view of our Lord’s titles, on the other hand, is that He is That properly and in perfection, of which in measure and degree the creatures partake from and in Him. Vid. supr. de Decr. 17, n. 5.
+- κατ᾽ ἐπίνοιαν, in idea or notion. This is a phrase of very frequent occurrence, both in Athan. and other writers. We have found it already just above, and de Syn. 15. Or. i. 9, also Orat. iv. 2, 3. de Sent. D. 2, Ep. Æg 12, 13, 14. It denotes our idea or conception of a thing in contrast to the thing itself. Thus, the sun is to a savage a bright circle in the sky; a man is a ‘rational animal,’ according to a certain process of abstraction; a herb may be medicine upon one division, food in another; virtue may be called a mean; and faith is to one man an argumentative conclusion, to another a moral peculiarity, good or bad. In like manner, the Almighty is in reality most simple and uncompounded, without parts, passions, attributes, or properties; yet we speak of Him as good or holy, or as angry or pleased, denoting some particular aspect in which our infirmity views, in which also it can view, what is infinite and incomprehensible. That is, He is κατ᾽ ἐπίνοιαν holy or merciful, being in reality a Unity which is all mercifulness and also all holiness, not in the way of qualities but as one indivisible perfection; which is too great for us to conceive as It is.
+- §19.
+- The Anomœan in Max. Dial. i. a. urges against the Catholic that, if the Son exists in the Father, God is compound. Athan. here retorts that Asterius speaks of Wisdom as a really existing thing in the Divine Mind. Vid. next note.
+- On this subject vid. Orat. iv. n. 2. Nothing is more remarkable than the confident tone in which Athan. accuses Arians as here, and [Marcellus] in Orat. iv. 2. of considering the Divine Nature as compound, as if the Catholics were in no respect open to such a charge. Nor are they; though in avoiding it, they are led to enunciate the most profound and ineffable mystery. Vid. supr. §33, n. 1. The Father is the One Simple Entire Divine Being, and so is the Son; They do in no sense share divinity between Them; Each is ὅλος Θεός. This is not ditheism or tritheism, for they are the same God; nor is it Sabellianism, for They are eternally distinct and substantive Persons; but it is a depth and height beyond our intellect, how what is Two in so full a sense can also in so full a sense be One, or how the Divine Nature does not come under number. vid. notes on Orat. iii. 27 and 36. Thus, ‘being uncompounded in nature,’ says Athan. ‘He is Father of One Only Son.’ de Decr. 11. In truth the distinction into Persons, as Petavius remarks, ‘avails especially towards the unity and simplicity of God.’ vid. de Deo, ii. 4, 8.
+- Jer. xxiii. 29.
+- Prov. i. 23.
+- Ps. cxix. 101.
+- Joh. vi. 63.
+- John i. 14, 3.
+- Cf. Orat. i. 19, note 5.
+- καταχρῶνται, vid. supr. p. 154, note 3.
+- Ib. note 2.
+- Ps. civ. 24.
+- Vid. John xi. 50
+- Asterius held, 1. that there was an Attribute called Wisdom; 2. that the Son was created by and called after that Attribute; or 1. that Wisdom was ingenerate and eternal, 2. that there were created wisdoms, words, powers many, of which the Son was one.
+- σκοτοδινιῶσι, Orat. iii. 42. init.
+- He says that it is contrary to all our notions of religion that Almighty God cannot create, enlighten, address, and unite Himself to His creatures immediately. This seems to be implied in saying that the Son was created for creation, illumination, &c.; whereas in the Catholic view the Son is but that Divine Person who in the Economy of grace is creator, enlightener, &c. God is represented all-perfect but acting according to a certain divine order. This is explained just below. Here the remark is in point about the right and wrong sense of the words ‘commanding,’ ‘obeying,’ &c. supr. §31, note 7.
+- Supr. p. 162, note 3.
+- Vid. notes on Orat. iii. 1–15. e.g. and 11 and 15.
+- Orat. iii. 15. note.
+- Vid. supr. 33, note 1. and notes on iii. 3–6. ‘When the Father is mentioned, His Word is with Him, and the Spirit who is in the Son. And if the Son be named, in the Son is the Father, and the Spirit is not external to the Word.’ ad Serap. i. 14. and vid. Hil. Trin. vii. 31. Passages like these are distinct from such as the one quoted from Athan. supr. p. 76, note 3, where it is said that in ‘Father’ is implied ‘Son,’ i.e. argumentatively as a correlative. vid. Sent. D. 17. de Decr. 19, n. 6. The latter accordingly Eusebius does not scruple to admit in Sabell. i. ap. Sirm. t. i. p. 8, a. ‘Pater statim, ut dictus fuit pater, requirit ista vox filium, &c.;’ for here no περιχώρησις is implied, which is the doctrine of the text, and is not the doctrine of an Arian who considered the Son an instrument. Yet Petavius observes as to the very word περιχ. that one of its first senses in ecclesiastical writers was this which Arians would not disclaim; its use to express the Catholic doctrine here spoken of was later. vid. de Trin. iv. 16.
+- Vid. John xiv. 23, and John xvii. 21; Rom. i. 7, &c.
+- Bar. iii. 12.
+- John xix. 15.
+- De Decr. 31; Or. i. 34.
+- The prima facie sense of this passage is certainly unfavourable to the validity of heretical baptism; vid. Coust. Pont. Rom. Ep. p. 227. Voss. de Bapt. Disp. 19 and 20. Forbes Instruct. Theol. x. 2, 3, and 12. Hooker’s Eccl. Pol. v. 62. §5–11. On Arian Baptism in particular vid. Jablonski’s Diss. Opusc. t. iv. p. 113. [And, in violent contrast to Athan., Siricius (bishop of Rome) letter to Himerius, a.d. 385. (Coust. 623.)]
+- τὴν π. ὑγιαινούσαν. Dep. Ar. 5, note 6.
+- ῥαντιζόμενον, Bingh. Antiqu. xi. 11. §5.
+- Cf. Cyprian, Ep. 76 fin. (ed. Ben.) and Ep. 71 cir. init. Optatus ad Parmen. i. 12.
+- ἀθεότητος. vid. supr. de Decr. 1, note 1, Or. i. 4, note 1. ‘Atheist’ or rather ‘godless’ was the title given by pagans to those who denied, and by the Fathers to those who professed, polytheism. Thus Julian says that Christians preferred ‘atheism to godliness.’ vid. Suicer Thes. in voc.
+- Montanists.
+- περιφέρουσι, §34. n. 5.
+- Instead of provisions.
+- Cf. Ep. Æg. 19. Hist. Ar. 66. and so Arians are dogs (with allusion to 2 Pet. ii. 22.), de Decr. 4. Hist. Ar. 29. lions, Hist. Ar. 11. wolves, Ap. c. Arian. 49. hares, de Fug. 10. chameleons, de Decr. init. hydras, Orat. iii. 58 fin. eels, Ep. Æg. 7 fin. cuttlefish, Orat. iii. 59. gnats, de Decr. 14 init. Orat. iii. 59. init. beetles, Orat. iii. fin. leeches, Hist. Ar. 65 init. de Fug. 4. [swine, Or. ii. 1.] In many of these instances the allusion is to Scripture. On names given to heretics in general, vid. the Alphabetum bestialitatis hereticæ ex Patrum Symbolis, in the Calvinismus bestiarum religio attributed to Raynaudus and printed in the Apopompæus of his works. Vid. on the principle of such applications infr. Orat. iii. 18.
+- Orat. i. 9.
+- Orat. iii. 4. note.
+
+## Notes from chapter_023: Texts explained; Sixthly, Proverbs viii. 22. Proverbs are of a figurative nature, and must be interpreted as such. We must interpret them, and in particular this passage, by the Regula Fidei. 'He created me' not equivalent to 'I am a creature.' Wisdom a creature so far forth as Its human body. Again, if He is a creature, it is as 'a beginning of ways,' an office which, though not an attribute, is a consequence, of a higher and divine nature. And it is 'for the works,' which implied the works existed, and therefore much more He, before He was created. Also 'the Lord' not the Father 'created' Him, which implies the creation was that of a servant.
+
+- καλῶς ἀναγινώσκειν.…ὀρθὴν ἔχον τὴν διάνοιαν, i.e. the text admits of an interpretation consistent with the analogy of faith, and so μετ᾽ εὐσεβείας just below. vid. §1. n. 13. Such phrases are frequent in Athan.
+- Prov. viii. 22. Athanasius follows the Sept. rendering of the Hebrew Qanâ. by ἔκτισε. The Hebrew sense is appealed to by Eusebius, Eccles. Theol. iii. 2, 3. S. Epiphanius, Hær. 69. 25. and S. Jerome in Isai. 26. 13. Cf. Bas. c. Eun. ii. 20, and Greg. Nyss. c. Eun. 1. p. 34.
+- This passage of Athan. has been used by many later fathers.
+- John xvi. 25.
+- Here, as in so many other places, he is explaining what is obscure or latent in Scripture by means of the Regula Fidei. Cf. Vincentius, Commonit. 2. Vid. especially the first sentence of the following paragraph, τί δεῖ νοεῖν κ.τ.λ. vid. supr. note 1.
+- Prov. ix. 1.
+- Ut intra intemerata viscera ædificante sibi Sapientia domum, Verbum caro fieret. Leon. Ep. 31, 2. Didym. de Trin. iii. 3. p. 337. (ed. 1769.) August. Civ. D. xvii. 20. Cyril in Joann. p. 384, 5. Max. Dial. iii. p. 1029. (ap. Theodor. ed. Schutz.) vid. supr. Or. i. 11, note 8. Hence S. Clement. Alex. ὁ λόγος ἑαυτὸν γεννᾷ. Strom. v. 3.
+- John i. 14.
+- §12, n. 4.
+- The passage is in like manner interpreted of our Lord’s human nature by Epiph. Hær. 69, 20–25. Basil. Ep. viii. 8. Naz. Orat. 30, 2. Nyss. contr. Eunom. i. p. 34. et al. Cyril. Thesaur. p. 154. Hilar. de Trin. xii. 36–49. Ambros. de Fid. i. 15. August. de Fid. et Symb. 6.
+- He seems here to say that it is both true that ‘The Lord created,’ and yet that the Son was not created. Creatures alone are created, and He was not a creature. Rather something belonging or relating to Him, something short of His substance or nature, was created. However, it is a question in controversy whether even His Manhood can be called a creature, though many of the Fathers (including Athan. in several places) seem so to call it. On the whole it would appear, (1.) that if ‘creature,’ like ‘Son,’ be a personal term, He is not a creature; but if it be a word of nature, He is a creature; (2.) that our Lord is a creature in respect to the flesh (vid. infr. 47); (3.) that since the flesh is infinitely beneath His divinity, it is neither natural nor safe to call Him a creature (cf. Thom. Aq. Sum. Th. iii. xvi. 8, ‘non dicimus, quod Æthiops est albus, sed quod est albus secundum dentes’) and (4.) that, if the flesh is worshipped, still it is worshipped as in the Person of the Son, not by a separate act of worship. Cf. infr. Letter 60. ad Adelph. 3. Epiph. has imitated this passage, Ancor. 51. introducing the illustration of a king and his robe, &c.
+- τὸ λεγόμενον κτίζεσθαι τῇ φύσει καὶ τῇ οὐσί& 139· κτίσμα. also infr. 60. Without meaning that the respective terms are synonymous, is it not plain that in a later phraseology this would have been, ‘not simply that He is in His Person a creature,’ or ‘that His Person is created?’ Athan.’s use of the phrase οὐσία τοῦ λόγου has already been noticed, supr. i. 45, and passages from this Oration are given in another connexion, supr. p. 70, note 15. The term is synonymous with the Divine Nature as existing in the Person of the Word. [Cf. Prolegg. ch. ii. §3 (2) b.] In the passage in the text the οὐσία of the Word is contrasted to the οὐσία of creatures; and it is observable that it is implied that our Lord has not taken on Him a created οὐσία. ‘He said not, Athan. remarks, ‘I became a creature, for the creatures have a created essence;’ he adds that ‘He created’ signifies, not essence, but something taking place in Him περὶ ἔκεινον, i.e. some adjunct or accident (e.g. notes on de Decr. 22), or as he says supr. §8, envelopment or dress. And infr. §51, he contrasts the οὐσία and the ἀνθρώπινον of the Word; as in Orat. i. 41. οὐσία and ἡ ἀνθρωπότης; and φύσις and σάρξ, iii. 34. init. and λόγος and σάρξ, 38. init. And He speaks of the Son ‘taking on Him the economy,’ infr. 76, and of the ὑπόστασις τοῦ λόγου being one with ὁ ἄνθρωπος, iv. 25, c. It is observed, §8, note, how this line of teaching might be wrested to the purposes of the Apollinarian and Eutychian heresies; and, considering Athan.’s most emphatic protests against their errors in his later works, as well as his strong statements in Orat. iii. there is no hazard in this admission. His ordinary use of ἄνθρωπος for the manhood might quite as plausibly be perverted on the other hand into a defence of Nestorianism. Vid. also the Ed. Ben. on S. Hilary, præf. p. xliii. who uses natura absolutely for our Lord’s Divinity, as contrasted to the dispensatio, and divides His titles into naturalia and assumpta.
+- Ps. civ. 24. LXX.; Rom. viii. 22.
+- Rev. viii. 9; 1 Tim. iv. 4.
+- Wisd. ix. 2.
+- Matt. xix. 4. (ὁ κτίσας).
+- Deut. iv. 32.
+- Col. i. 15–17
+- Ps. cii. 18. LXX.
+- Ps. li. 12.
+- Eph. ii. 15.
+- Eph. iv. 22; vid. Cyr. Thes. p. 156.
+- Jer. xxxi. 22. vid. also supr. p. 85, where he notices that this is the version of the Septuagint, Aquila’s being ‘The Lord created a new thing in woman.’ Athan. has preserved Aquila’s version in three other places, in Psalm xxx. 12; lix. 5; lxv. 18.
+- §10. n. 6.
+- Gal. iii. 13; 2 Cor. v. 21.
+- Gal. iii. 13; Is. liii. 4; 1 Pet. ii. 24
+- Here he says that, though our Lord’s flesh is created or He is created as to the flesh, it is not right to call Him a creature. This is very much what S. Thomas says, as referred to in §45, note 1, in the words of the Schools, that Æthiops, albus secundum dentes, non est albus. But why may not our Lord be so called upon the principle of the communicatio Idiomatum (infr. note on iii. 31.) as He is said to be born of a Virgin, to have suffered, &c.? The reason is this:—birth, passion, &c., confessedly belong to His human nature, without adding ‘according to the flesh;’ but ‘creature’ not implying humanity, might appear a simple attribute of His Person, if used without limitation. Thus, as S. Thomas adds, though we may not absolutely say Æthiops est albus, we may say ‘crispus est,’ or in like manner, ‘calvus est.’ Since crispus, or calvus, can but refer to the hair. Still more does this remark apply in the case of ‘Sonship,’ which is a personal attribute altogether; as is proved, says Petav. de Incarn. vii. 6 fin. by the instance of Adam, who was in all respects a man like Seth, yet not a son. Accordingly, we may not call our Lord, even according to the manhood, an adopted Son.
+- πομπεύετε, infr. 82.
+- ἀρχὴν ὁδῶν· and so in Justin’s Tryph. 61. The Bened. Ed. in loc. refers to a similar application of the word to our Lord in Tatian contr. Gent. 5. Athenag. Ap. 10. Iren. Hær. iv. 20. n. 3. Origen. in Joan. tom. 1. 39. Tertull. adv. Prax. 6. and Ambros. de Fid. iii. 7.
+- ἀρχὴ τέκνων, Gen. xlix. 3.
+- Cf. p. 157, note 7.
+- Rom. i. 20.
+- Vid. Col. i. 16
+- i. 61; ii. 27.
+- He says that, though none could be ‘a beginning’ of creation, who was a creature, yet still that such a title belongs not to His essence. It is the name of an office which the Eternal Word alone can fill. His Divine Sonship is both superior and necessary to that office of a ‘Beginning.’ Hence it is both true (as he says) that ‘if the Word is a creature, He is not a beginning;’ and yet that that ‘beginning’ is ‘in the number of the creatures.’ Though He becomes the ‘beginning,’ He is not ‘a beginning as to His essence,’ vid. supr. i. 49, and infr. §60. where he says, ‘He who is before all, cannot be a beginning of all, but is other than all,’ which implies that the beginning of all is not other than all. vid. §8, note 4, on the Priesthood, and §16, n. 7.
+- Ps. lxxxix. 6.
+- Bar. iii. 35.
+- Vid. Prov. iii. 19; ix. 1.
+- Matt. xi. 25.
+- τὸ κτιστὸν, i.e. σῶμα, §47.
+- Ps. lxxxvi. 16.
+- Ps. c. 3.
+- John i. 1, 3; Col. i. 16.
+
+## Notes from chapter_024: Texts Explained; Sixthly, Proverbs viii. 22 Continued. Our Lord is said to be created 'for the works,' i.e. with a particular purpose, which no mere creatures are ever said to be. Parallel of Isai. xlix. 5, &c. When His manhood is spoken of, a reason for it is added; not so when His Divine Nature; Texts in proof.
+
+- He says in effect, ‘Before the generation of the works, they were not; but Christ on the contrary’ (not, ‘was before His generation,’ as Bull’s hypothesis, supr. Exc. B. would require, but) ‘is from everlasting,’ vid. §57, note.
+- Isai. xlix. 5. LXX.
+- §7.
+- Vid. the well-known passage in S. Ignatius, ad Eph. 19 [and Lightfoot’s note].
+- Supr. 20.
+- Heb. ii. 7.
+- Ps. ii. 6. LXX.
+- ἐπέλαμψε, vid. of the Holy Spirit, Serap. i. 20, c.
+- John viii. 58.
+- Prov. viii. 27, 30, LXX.
+- p. 335, note 1.
+- ἔθος ἐστὶ τῇ θεί& 139· γραφῇ: and so Orat. iii. 18, b. And τῆς γραφῆς ἔθος ἐχούσης, ibid. 30, d.
+- Vid. Naz. Orat. 30. 2.
+- John i. 1.
+- Naz. ibid.
+- John i. 14.
+- Phil. ii. 6–8.
+- Infr. 62.
+- John xiv. 6, 9, 10; x. 30; viii. 12
+- Rom. i. 1, 2.
+- It is the general teaching of the Fathers that our Lord would not have been incarnate had not man sinned. [But see Prolegg. ch. iv. §3, c.] Cf. de Incarn. 4. vid. Thomassin. at great length de Incarn. ii. 5–11. also Petav. de Incarn. ii. 17, 7–12. Vasquez. in 3 Thom. Disp. x. 4 and 5.
+- John vi. 38–40
+- Ib. xii. 46.
+- Ib. xviii. 37.
+- 1 John iii. 8.
+- Two ends of our Lord’s Incarnation are here mentioned; that He might die for us, and that He might renew us, answering nearly to those specified in Rom. iv. 25. ‘who was delivered for our offences and raised again for our justification.’ The general object of His coming, including both of these, is treated of in Incarn. esp. §§4–20. and in the two books against Apollinaris. Vid. supr. §8. §9. Also infr. Orat. iv. 6. And Theodoret, Eran. iii. p. 196, 7. Vigil. Thaps. contr. Eutych. i. p. 496. (B. P. ed. 1624.) and S. Leo speaks of the whole course of redemption, i.e. incarnation, atonement, regeneration, justification, &c., as one sacrament, not drawing the line distinctly between the several agents, elements, or stages in it, but considering it to lie in the intercommunion of Christ’s and our persons. Serm. 63. 14. He speaks of His fortifying us against our passions and infirmities, both sacramento susceptionis and exemplo. Serm. 65, 2. and of a duplex remedium cujus aliud in sacramento, aliud in exemplo. Serm. 67, 5. also 69, 5. The tone of his teaching is throughout characteristic of the Fathers, and very like that of S. Athanasius.
+- Heb. ii. 14, 15.
+- 1 Cor. xv. 21.
+- Rom. viii. 3, 4.
+- John iii. 17.
+- Ib. ix. 39.
+- Eph. ii. 14, 15.
+- The word αὐτὸς, ‘Himself,’ is all along used, where a later writer would have said ‘His Person;’ vid. supr. §45, n. 2; still there is more to be explained in this passage, which, taken in the letter, would speak a language very different from Athan.’s, as if the infirmities or the created nature of the Word were not more real than His imputed sinfulness. (vid. on the other hand infr. iii. 31–35). But nothing is more common in theology than comparisons which are only parallel to a certain point as regards the matter in hand, especially since many doctrines do not admit of exact illustrations. Our Lord’s real manhood and imputed sinfulness were alike adjuncts to His Divine Person, which was of an Eternal and Infinite Nature; and therefore His Manhood may be compared to an Attribute, or to an accident, without meaning that it really was either.
+- Note on iii. 19.
+- Eph. ii. 10.
+- Prov. viii. 30.
+- John xiv. 10.
+- ἐλεύθερον τὸ φρόνημα. vid. also beginning of the paragraph, where sanctification is contrasted to teaching. vid. also note on 79, infr. Contr. Apoll. i. 20. fin. ibid. ii. 6. also Orat. iii. 33, where vid. note, and 34. vid. for ἀρχή, Orat. i. 48, note 7. Also vid. infr. Orat. iii. 56, a. iv. 33, a. Naz. Epp. ad Cled. 1. and 2. (101, 102. Ed. Ben.) Nyssen. ad Theoph. in Apoll. p. 696. Leo, Serm. 26, 2. Serm. 72, 2. vid. Serm. 22, 2. ut corpus regenerati fiat caro Crucifixi. Serm. 63, 6. Hæc est nativitas nova dum homo nascitur in Deo; in quo homine Deus natus est, carne antiqui seminis suscepta, sine semine antiquo, ut illam novo semine, id est, spiritualiter, reformaret, exclusis antiquitatis sordibus expiatam. Tertull. de Carn. Christ. 17. vid. supr. i. 51, note 5. and note on 64 infr. 65 and 70. and on iii. 34.
+- Prov. viii. 25.
+
+## Notes from chapter_025: Texts Explained; Sixthly, Proverbs viii. 22, Continued. Our Lord not said in Scripture to be 'created,' or the works to be 'begotten.' 'In the beginning' means in the case of the works 'from the beginning.' Scripture passages explained. We are made by God first, begotten next; creatures by nature, sons by grace. Christ begotten first, made or created afterwards. Sense of 'First-born of the dead;' of 'First-born among many brethren;' of 'First-born of all creation,' contrasted with 'Only-begotten.' Further interpretation of 'beginning of ways,' and 'for the works.' Why a creature could not redeem; why redemption was necessary at all. Texts which contrast the Word and the works.
+
+- Gen. i. 1.
+- Ps. cxix. 73.
+- Ps. ii. 7.
+- Ps. xlv. 1.
+- John i. 1.
+- Matt. xix. 4.
+- Ps. cii. 25.
+- Ps. lxxiv. 2.
+- Gen. ii. 3.
+- Supr. i. 29, n. 10.
+- ἀρχῇ, vid. Orat. iv. 1.
+- In this passage ‘was from the beginning’ is made equivalent with ‘was not before generation,’ and both are contrasted with ‘without beginning’ or ‘eternal;’ vid. the bearing of this on Bishop Bull’s explanation of the Nicene Anathema, supr. Exc. B, where this passage is quoted.
+- θεολογῶν, vid. §71, note.
+- The technical sense of εὐσέβεια, ἀσέβεια, pietas, impietas, for ‘orthodoxy, heterodoxy,’ has been noticed supr. p. 150, and derived from 1 Tim. iii. 16. The word is contrasted ch. iv. 8. with the (perhaps Gnostic) ‘profane and old-wives fables,’ and with ‘bodily exercise.’
+- Deut. xxxii. 6. LXX.
+- Ibid. 18.
+- Gen. i. 26.
+- Deut. xxxii. 6.
+- Ibid. 17.
+- John i. 12, 13.
+- παρατηρήσεως, §12, note.
+- De Decr. 31 fin.
+- Mal. ii. 10.
+- τὸν ἐν ἡμῖν υἱ& 231·ν. vid. also supr. 10. circ. fin. 56. init. and τὸν ἐν αὐτοῖς οἰκοῦντα λόγον. 61. init. Also Orat. i. 50 fin. iii. 23–25. and de Decr. 31 fin. Or. i. 48, note 7, §56, n. 5. infr. notes on 79.
+- Gal. iv. 6.
+- §45, note 2.
+- Ch. 20.
+- pp. 367, 374.
+- §48.
+- §6, note 49.
+- Col. i. 18.
+- Rom. viii. 29. Bishop Bull’s hypothesis about the sense of πρωτοτόκος τῆς κτίσεως has been commented on supr. p. 347. As far as Athan.’s discussion proceeds in this section, it only relates to πρωτοτόκος of men (i.e. from the dead), and is equivalent to the ‘beginning of ways.’
+- Marcellus seems to have argued against Asterius from the same texts (Euseb. in Marc. p. 12), that, since Christ is called ‘first-born from the dead,’ though others had been recalled to life before Him, therefore He is called ‘first-born of creation,’ not in point of time, but of dignity. vid. Montacut. Not. p. 11. Yet Athan. argues contrariwise. Orat. iv. 29.
+- §10. n. 7; Orat. iii. 31. note.
+- John xiv. 6; x. 9.
+- Rev. i. 5.
+- Here again, though speaking of the ‘first-born of creation,’ Athan. simply views the phrase as equivalent to ‘first-born of the new creation or “brother” of many;’ and so infr. ‘first-born because of the brotherhood He has made with many.’
+- Bp. Bull considers συγκατάβασις as equivalent to a figurative γέννησις, an idea which (vid. supr. p. 346 sq.) seems quite foreign from Athan.’s meaning. In Bull’s sense of the word, Athan. could not have said that the senses of Only-begotten and First-born were contrary to each other, Or. i. 28. Συγκαταβῆναι occurs supr. 51 fin. of the Incarnation. What is meant by it will be found infr. 78–81. viz. that our Lord came ‘to implant in the creatures a type and semblance of His Image;’ which is just what is here maintained against Bull. The whole passage referred to is a comment on the word συγκατάβασις, and begins and ends with an introduction of that word. Vid. also c. Gent. 47.
+- Vid. Rom. viii. 29.
+- This passage has been urged against Bull supr. Exc. B. All the words (says Athan.) which are proper to the Son, and describe Him fitly, are expressive of what is ‘internal’ to the Divine Nature, as Begotten, Word, Wisdom, Glory, Hand, &c., but (as he adds presently) the ‘first-born,’ like ‘beginning of ways,’ is relative to creation; and therefore cannot denote our Lord’s essence or Divine subsistence, but something temporal, an office, character, or the like.
+- John i. 14.
+- 1 John iv. 9.
+- Ps. cxix. 89.
+- 1 Cor. i. 24.
+- Matt. iii. 17; xvi. 16.
+- This passage is imitated by Theodoret. in Coloss. i. 15, but the passages from the Fathers referable to these Orations are too many to enumerate.
+- We now come to a third and wider sense of πρωτότοκος, as found (not in Rom. viii. 29, and Col. i. 18, but) in Col. i. 15, where by ‘creation’ Athan. understands ‘all things visible and invisible.’ As then ‘for the works’ was just now taken to argue that ‘created’ was used in a relative and restricted sense, the same is shewn as regards ‘first-born’ by the words ‘for in Him all things were created.’
+- i. 52.
+- ἀπολελυμένως; supr. i. 56, note 6, and §§53, 56, and so ἀπολύτως Theophylact to express the same distinction in loc. Coloss.
+- John i. 18.
+- Col. i. 16.
+- It would be perhaps better to translate ‘first-born to the creature,’ to give Athan.’s idea; τῆς κτίσεως not being a partitive genitive, or πρωτότοκος a superlative (though he presently so considers it), but a simple appellative and τῆς κτ. a common genitive of relation, as ‘the king of a country,’ ‘the owner of a house.’ ‘First-born of creation’ is like ‘author, type, life of creation.’ Hence S. Paul goes on at once to say, ‘for in Him all things were made,’ not simply ‘by and for,’ as at the end of the verse; or as Athan. says here, ‘because in Him the creation came to be.’ On the distinction of διὰ and ἐν, referring respectively to the first and second creations, vid. In illud Omn. 2. (Supr. p. 88.)
+- To understand this passage, the Greek idiom must be kept in view. Cf. Milton’s imitation ‘the fairest of her daughters Eve.’ Vid. as regards the very word πρῶτος, John i. 15; and supr. §30, note 3, also πλείστην ἢ ἔμπροσθεν 3 Maccab. 7, 21. Accordingly as in the comparative to obviate this exclusion, we put in the word ‘other’ (ante ‘alios immanior omnes), so too in the Greek superlative, ‘Socrates is wisest of “other” heathen.’ Athanasius then says in this passage, that ‘first-born of creatures’ implies that our Lord was not a creature; whereas it is not said of Him ‘first-born of brethren,’ lest He should he excluded from men, but first-born “among” brethren,’ where ‘among’ is equivalent to ‘other.’
+- Gen. xlix. 3, LXX. Vid. also contr. Gent. 41 sq. where the text Col. i. 15 is quoted.
+- Rom. viii. 29.
+- Col. i. 15.
+- Ib. i. 17.
+- Rom. viii. 19, 21. Thus there are two senses in which our Lord is ‘first-born to the creation;’ viz. in its first origin, and in its restoration after man’s fall; as he says more clearly in the next section.
+- De Decr. 19, n. 3.
+- i. 48, n. 7.
+- §20.
+- He does not here say with Asterius that God could not create man immediately, for the Word is God, but that He did not create him without at the same time infusing a grace or presence from Himself into his created nature to enable it to endure His external plastic hand; in other words, that he was created in Him, not as something external to Him (in spite of the διὰ supr.63, n. 1. vid. supr. de Decr. 19. 3. and Gent. 47. where the συγκατάβασις is spoken of.
+- As God created Him, in that He created human nature in Him, so is He first-born, in that human nature is adopted in Him. Leo Serm. 63. 3.
+- Heb. i. 6.
+- Thus he considers that ‘first-born’ is mainly a title, connected with the Incarnation, and also connected with our Lord’s office at the creation (vid. parallel of Priesthood, §8, n. 4). In each economy it has the same meaning; it belongs to Him as the type, idea, or rule on which the creature was made or new-made, and the life by which it is sustained. Both economies are mentioned Incarn. 13, 14. Orat. i. 51. iii. 20. infr. 76. init. He came τὴν τοῦ ἀρχετύπου πλάσιν ἀναστήσασθαι ἑαυτῷ contr.Apoll. ii. 5. And so again, ἡ ἰδέα ὅπερ λόγον εἰρήκασι. Clem. Strom. v. 3. ἰδέαν ἰδεῶν καὶ ἀρχὴν λεκτέον τὸν πρωτότοκον πάσης κτίσεως Origen. contr. Cels. vi. 64. fin. ‘Whatever God was about to make in the creature, was already in the Word, nor would be in the things, were it not in the Word.’ August. in Psalm xliv. 5. He elsewhere calls the Son, ‘ars quædam omnipotentis atque sapientis Dei, plena omnium rationum viventium incommutabilium.’ de Trin. vi. 11. And so Athan. infr. iii. 9. fin. Eusebius, in commenting on the very passage which Athan. is discussing (Prov. viii. 22), presents a remarkable contrast to these passages, as making the Son, not the ἰδέα, but the external minister of the Father’s ἰδέα. de Eccl. Theol. pp. 164, 5. vid. supr. §31, n. 7.
+- 1 Cor. xv. 20.
+- Ps. cxix. 1; Matt. v. 8.
+- Gen. iii. 19.
+- §31, n. 8.
+- Vid. Or. i. §48, 7, i. 51, 5, supr. 56, 5. Irenæus, Hær. iii. 19, n. 1. Cyril. in Joan. lib. ix. cir. fin. This is the doctrine of S. Athanasius and S. Cyril, one may say, passim.
+- Heb. x. 20.
+- 2 Cor. v. 17.
+- §45, n. 2.
+- Athanasius here says that our Lord’s body was subject to death; and so Incarn. 20, e. also 8, b. 18. init. Orat. iii. 56. And so τὸν ἄνθρωπον σαθρωθέντα. Orat. iv. 33. And so S. Leo in his Tome lays down that in the Incarnation, suscepta est ab æternitate mortalitas. Ep. 28. 3. And S. Austin, Utique vulnerabile atque mortale corpus habuit [Christus] contr. Faust. xiv. 2. A Eutychian sect denied this doctrine (the Aphthartodocetæ), and held that our Lord’s manhood was naturally indeed corrupt, but became from its union with the Word incorrupt from the moment of conception; and in consequence it held that our Lord did not suffer and die, except by miracle. vid. Leont. c. Nest. ii. (Canis. t. i. pp. 563, 4, 8.) vid. supr. i. 43 and 44, notes; also infr. 76, note. And further, note on iii. 57.
+- Ps. cii. 18.
+- Ib. xxii. 32.
+- Gen. ii. 17.
+- John xiv. 3; Eph. ii. 10.
+- Ps. cxxxviii. 8.
+- Cf. Orat. iv. 11.
+- ἀνθ᾽ ἡμῶν τὴν ὀφειλὴν ἀποδιδούς, and so the Lord’s death λύτρον πάντων. Incarn. V.D. 25. λύτρον καθάρσιον. Naz. Orat. 30, 20. fin. also supr. 9, 13, 14, 47, 55, 67. In Illud. Omn. 2 fin.
+- John xvii. 4.
+- Ib. v. 36.
+- Eph. v. 27.
+- Vid. de Decr. 10, 2. 4; Or. i. 49, §16, n. 7. Iren. Hær. iii. 20.
+- Cf. infr. Orat. iv. 6. vid. also iii. 33 init. August. Trin. xiii. 18. Id. in Psalm 129, n. 12. Leon. Serm. 28, n. 3. Basil. in Psalm 48, n. 4. Cyril. de rect. fid. p. 132. vid. also Procl. Orat. i. p. 63. (ed. 1630.) Vigil. contr. Eutych. v. p. 529, e. Greg. Moral. xxiv. init. Job. ap. Phot. 222. p. 583.
+- Mic. vii. 18.
+- Vid. John viii. 36.
+- Vid. also Incarn. 44. In this statement Athan. is supported by Naz. Orat. 19, 13. Theodor. adv. Gent. vi. p. 876, 7. August. de Trin. xiii. 13. It is denied in a later age by S. Anselm, but S. Thomas and the schoolmen side with the Fathers. vid. Petav. Incarn. ii. 13. However, it will be observed from what follows that Athan. thought the Incarnation still absolutely essential for the renewal of human nature in holiness. Cf. de Incarn. 7. That is, we might have been pardoned, we could not have been new-made, without the Incarnation; and so supr. 67.
+- Gal. iv. 4.
+- John xviii. 5.
+- ‘Was it not in His power, had He wished it, even in a day to bring on the whole rain [of the deluge]? in a day, nay in a moment?’ Chrysost. in Gen. Hom. 24, 7. He proceeds to apply this principle to the pardon of sin. On the subject of God’s power as contrasted with His acts, Petavius brings together the statements of the Fathers, de Deo, v. 6.
+- Vid. Matt. xx. 28
+- Athan. here seems to say that Adam in a state of innocence had but an external divine assistance, not an habitual grace; this, however, is contrary to his own statements already referred to, and the general doctrine of the fathers. vid. e.g. Cyril. in Joan. v. 2. August. de Corr. et Grat. 31. vid also infr. §76, note.
+- εἰς ἄπειρον, de Decr. 8.
+- De Decr. 10.
+- 2 Cor. v. 14.
+- διαμείνωσιν, §63, n. 8; §73, Gent. 41, Serm. Maj. de Fid. 5.
+- John xiv. 30. ἔχει t. rec. εὑρίσκει Ath. et al.
+- 1 John iii. 8.
+- Matt. xvi. 23.
+- Mark xii. 25.
+- Gal. vi. 15; iii. 28.
+- ἐν ἑαυτῷ θεοποιήσῃ. supr. p. 65, note 5. vid. also ad Adelph. 4. a. Serap. i. 24, e. and §56, note 5. and iii. 33. De Decr. 14. Orat. i. 42. vid. also Orat. iii. 23. fin. 33. init. 34. fin. 38, b. 39, d. 48. fin. 53. For our becoming θεοὶ vid. Orat. iii. 25. θεοὶ κατὰ χάριν. Cyr. in Joan. p. 74. θεοφορούμεθα. Orat. iii. 23, c. 41, a. 45 init. χριστόφοροι. ibid. θεούμεθα. iii. 48 fin. 53. Theodor. H. E. i. p. 846. init.
+- Vid. also Athan. in Luc. (Migne xxvii. 1393 c). This title, which is commonly applied to S. Mary by later writers, is found Epiph. Hær. 78, 5. Didym. Trin. i. 27. p. 84. Rufin. Fid. i. 43. Lepor. ap Cassian. Incarn. i. 5. Leon. Ep. 28, 2. Cæsarius has ἀειπαῖς. Qu. 20. On the doctrine itself vid. a letter of S. Ambrose and his brethren to Siricius, and the Pope’s letter in response. (Coust. Ep. Pont. p. 669–682.) Also Pearson On the Creed, Art. 3. [§§9, 10, p. 267 in Bohn’s ed.] He replies to the argument from ‘until’ in Matt. i. 25, by referring to Gen. xxviii 15; Deut. xxxiv. 6; 1 Sam. xv. 35; 2 Sam. vi. 23; Matt. xxviii. 20. He might also have referred to Psalm cx. 1; 1 Cor. xv. 25. which are the more remarkable, because they were urged by the school of Marcellus as a proof that our Lord’s kingdom would have an end, and are explained by Euseb. Eccl. Theol. iii. 13, 14. Vid. also Cyr. Cat. 15, 29; where the true meaning of ‘until’ (which may be transferred to Matt. i. 25), is well brought out. ‘He who is King before He subdued His enemies, how shall He not the rather be King, after He has got the mastery over them?’
+- De Syn. 13, n. 4.
+- ὄργανον, note on iii. 31.
+- §12, note.
+- §22, n. 2.
+- Is. lxvi. 2.
+- Ib. cxliii. 5.
+- John i. 3.
+- 1 Cor. viii. 9.
+- Col. i. 17.
+- §31, n. 4.
+- θεολογούμενος. vid. de Decr. 31, n. 5. also Incarn. c. Ar. 3. 19, Serap. i. 28. 29. 31. contr. Sab. Greg. and passim ap. Euseb. contr. Marcell. e.g. p. 42, d. 86, a. 99, d. 122, c. 124, b. &c. κυριολογεῖν, In Illud. Omn. 6, contr. Sab. Greg. §4, f.
+- Ps. xxxiii. 4.
+- Ib. civ. 24.
+- Heb. iv. 12, 13.
+- §1, n. 6.
+- John viii. 35, 36.
+
+## Notes from chapter_026: Texts Explained; Sixthly, the Context of Proverbs viii. 22 Vz. 22-30. It is right to interpret this passage by the Regula Fidei. 'Founded' is used in contrast to superstructure; and it implies, as in the case of stones in building, previous existence. 'Before the world' signifies the divine intention and purpose. Recurrence to Prov. viii. 22, and application of it to created Wisdom as seen in the works. The Son reveals the Father, first by the works, then by the Incarnation.
+
+- Prov. viii. 23.
+- Or. i. 49, n. 2.
+- Prov. iii. 19.
+- Cf. 44, n. 3.
+- §69. 3.
+- Serap. ii. 7, 8.
+- Vid. supr. pp. 74, 172, and notes. vid. also Serap. i. 32 init. iv. fin. contr. Apoll. i. 6, 8, 9, 11, 22; ii. 8, 9, 13, 14, 17–19. ‘The doctrine of the Church should be proved, not announced (ἀποδεικτικῶς οὐκ ἀποφαντικῶς); therefore shew that Scripture thus teaches.’ Theod. Eran. p. 199. Ambros. de Incarn. 14. Non recipio quod extra Scripturam de tuo infers. Tertull. Carn. Christ. 7. vid. also 6. Max. dial. v. 29. Heretics in particular professed to be guided by Scripture. Tertull. Præscr. 8. For Gnostics vid. Tertullian’s grave sarcasm: ‘Utantur hæretici omnes scripturis ejus, cujus utuntur etiam mundo.’ Carn. Christ. 6. For Arians, vid. supr. Or. i. 1, n. 4. And so Marcellus, ‘We consider it unsafe to lay down doctrine concerning things which we have not learned with exactness from the divine Scriptures.’ (leg. περὶ ὧν παρὰ τῶν). Euseb. Eccl. Theol. p. 177, d. And Macedonians, vid. Leont. de Sect. iv. init. And Monophysites, ‘I have not learned this from Scripture; and I have a great fear of saying what it is silent about.’ Theod. Eran. p. 215; also Hilar. ad Const. ii. 9. Hieron. c. Lucif. 27. August. Ep. 120, 13.
+- Matt. xvi. 16.
+- Ep. Æg. 4. Sent. D. 3. c. infr. 59 init. 67. fin. note infr. on iii. 8.
+- Matt. iv. 3.
+- §1, n. 6.
+- πατρικήν, vid. de Syn. 45, n. 1.
+- περιεργάζεσθαι, vid. iii. 18.
+- §60, n. 2.
+- 1 Cor. iii. 10, 11; Didym. Trin. iii. 3. p. 341.
+- §8, note 3a.
+- Letter 59. 6. Leon. Ep. 28. 3.
+- διαμείνωμεν, 69, n. 3.
+- Gen. i. 31.
+- i. 49, n. 10.
+- Didym. Trin. iii. 3. p. 342.
+- 2 Tim. i. 8–10.
+- Eph. i. 3–5.
+- Cf. 64, notes 3, 5.
+- Matt. xxv. 34.
+- The Catholic doctrine seems to be, that Adam innocent was mortal, yet would not in fact have died; that he had no principle of eternal life within him, but was sustained continually by divine power, till such time as immortality should have been given him. vid. Incarn. 4. Cf. Augustine, de pecc. mer. i. 3. Gen. ad lit. vi. 20. Pope Pius V. condemned the assertion of Baius, Immortalitas primi hominis non erat gratiæ beneficium sed naturalis conditio. His decision of course is here referred to only historically.
+- Cf. 31. n. 8.
+- 74, n. 5.
+- §44, n. 1.
+- Cf. 73, n. 2. and reff.
+- αἴνιγμα, supr. i. 41, n. 9.
+- Prov. i. 5, 6.
+- αὐτοσοφία vid. infr. note on iv. 2.
+- Ps. civ. 24. Sept.
+- supr. de Decr. 19, n. 3.
+- Cf. 64, notes 2 and 5.
+- Didymus argues in favour of interpreting the passage of created wisdom at length, Trin. iii. 3. He says that the context makes this interpretation necessary.
+- 1 John ii. 23; Matt. x. 40.
+- Athan. here considers wisdom as the image of the Creator in the Universe. He explains it of the Church, de Incarn. contr. Ar. 6. if it be his [but see Prolegg. ch. iii. §1 (36)]; (and so Didym. Trin. iii. 3 fin.) Cf. Jerome, in Eph. iv. 23, 24. Naz. Orat. 30, 2. Epiphanius says, ‘Scripture has nowhere confirmed this passage (Prov. viii. 22), nor has any Apostle referred it to Christ.’ (vid. also Basil. contr. Eunom. ii. 20.) Hær. 69. pp. 743–745. He proceeds to shew how it may apply to Him.
+- Matt. x. 40.
+- Rom. i. 19, 20.
+- Cf. 45, n. 2.
+- Vid. Epiph. Hær. 69.
+- 1 Cor. i. 21.
+- Vid. Wisd. vi. 24
+- Prov. xiv. 16.
+- Ib. xxiv.
+- Eccles. viii. 1; vii. 10.
+- Ecclus. i. 9, 10.
+- Cf. 78, n. 1.
+- Ps. xix. 1.
+- Cf. contr. Gent. 2, 30, 40, &c. vid. also Basil. de Sp. S. n. 19. Cyril. in Joan. p. 75.
+- De Decr. 31, n. 5.
+- This is drawn out somewhat differently, and very strikingly in contr. Gent. 43. The Word indeed is regarded more as the Governor than the Life of the world, but shortly before he spoke of the Word as the Principle of permanence. 41 fin.
+- τὸ αὐτὸ γὰρ λέγειν οὐκ ὀκνητέον: where Petavius, de Trin. ii. 1. §8. ingeniously but without any authority reads οὐκ ὀκνεῖ θεόν. It is quite a peculiarity of Athan. to repeat and to apologize for doing so. The very same words occur supr. 22, c. Orat. iii. 54, a. Serap. i. 19, b. 27, e. Vid. also 2, c. 41, d. 67, a. 69, b. iii. 39 init. vid. especially supr. p. 47, note 6.
+- Acts ix. 4.
+- Cf. above, 79, n. 8.
+- Isa. i. 22. Infr. iii. 35. Ep. Æg. §17. Ambros. de Fid. iii. 65. p. 157. note 4.
+- Prov. i. 7, LXX.
+- The whole of this passage might be illustrated at great length from the contr. Gent. and the Incarn. V. D. vid. supr. notes on 79. Cf. c. Gent. 34, and Incarn. 11, 41, 42, &c. Vid. also Basil. contr. Eunom. ii. 16.
+- John xiv. 9; 1 John ii. 23. and so Cyril in Joan. p. 864. vid. Wetstein in loc.
+- Vid. Prov. viii. 24–26.
+- Ib. viii. 27.
+- John i. 3.
+- Here again the συγκατάβασις has no reference whatever to a figurative γέννησις, as Bishop Bull contends, but to His impressing the image of Wisdom on the works, or what He above calls the Son’s image, on which account He is πρωτοτόκος
+- Vid. Ps. cxix. 91
+- Rom. i. 19–25
+- John i. 14.
+- Vid. ib. xvii. 3.
+- Prov. viii. 30.
+- Prov. viii. 31.
+- John xiv. 9, 10.
+- ἐνεπομπεύσατε. ‘The ancients said πομπεύειν “to use bad language,” and the coarse language of the procession, πομπεία. This arose from the custom of persons in the Bacchanalian cars using bad language towards by-standers, and their retorting it.’ Erasm. Adag. p. 1158. He quotes Menander, ἐπὶ τῶν ἁμαξῶν εἰσὶ πομπεῖαί τινες σφόδρα λοίδοροι.
+- διάνοιαν, ἐπίνοιαν, supr. Or. i. 52, n. 7.
+
+## Notes from chapter_028: Texts Explained; Seventhly, John xiv. 10. Introduction. The doctrine of the coinherence. The Father and the Son Each whole and perfect God. They are in Each Other, because their Essence is One and the Same. They are Each Perfect and have One Essence, because the Second Person is the Son of the First. Asterius's evasive explanation of the text under review; refuted. Since the Son has all that the Father has, He is His Image; and the Father is the One God, because the Son is in the Father.
+
+- Prov. xviii. 3, LXX.
+- Jer. iii. 3.
+- Supr. ch. xix.
+- Ch. xiii.
+- Ch. xxi.
+- Ch. xiv.
+- ii. 44, n. 1.
+- John xiv. 10.
+- Acts xvii. 28. Vid. supr. ii. 41, note 11. The doctrine of the περιχώρησις, which this objection introduces, is the test of orthodoxy opposed to Arianism. Cf. de Syn. 15, n. 4. This is seen clearly in the case of Eusebius, whose language approaches to Catholic more nearly than Arians in general. After all his strong assertions, the question recurs, is our Lord a distinct being from God, as we are, or not? he answers in the affirmative, vid. supr. p. 75, n. 7, whereas we believe that He is literally and numerically one with the Father, and therefore His Person dwells in the Father’s Person by an ineffable union. And hence the language of Dionysius [of Rome] supr. de Decr. 26. ‘the Holy Ghost must repose and habitate in God,’ ἐμφιλοχωρεῖν τῷ θεῷ καὶ ἐνδιαιτᾶσθαι. And hence the strong figure of S. Jerome (in which he is followed by S. Cyril, Thesaur. p. 51), ‘Filius locus est Patris, sicut et Pater locus est Filii.’ in Ezek. iii. 12. So Athan. contrasts the creatures who are ἐν μεμερισμένοις τόποις and the Son. Serap. iii. 4. Cf. even in the Macrostich Creed, language of this character, viz. ‘All the Father embosoming the Son, and all the Son hanging and adhering to the Father, and alone resting on the Father’s breast continually.’ De Syn. 26 (7), where vid. note 3.
+- This is not inconsistent with S. Jerome as quoted in the foregoing note. Athan. merely means that such illustrations cannot be taken literally, as if spoken of natural subjects. The Father is the τόπος or locus of the Son, because when we contemplate the Son in His fulness as ὅλος θεός, we merely view the Father as that Person in whom God the Son is; our mind abstracts His Essence which is the Son for the moment from Him, and regards Him merely as Father. Thus in Illud. Omn. 4, supr. p. 89. It is, however, but an operation of the mind, and not a real emptying of Godhead from the Father, if such words may be used. Father and Son are both the same God, though really and eternally distinct from each other; and Each is full of the Other, that is, their Essence is one and the same. This is insisted on by S. Cyril, in Joan. p. 28. And by S. Hilary, Trin. vii. fin. vid. also iii. 23. Cf. the quotation from S. Anselm made by Petavius, de Trin. iv. 16 fin. [Cf. D.C.B. s.v. Metangismonitae.]
+- Vid. de Decr. 10, n. 4, 19, n. 3; Or. i. 15, n. 6. On the other hand Eusebius considers the Son, like a creature, ἐξ αὐτῆς τῆς πατρικῆς [not οὐσίας, but] μετουσίας, ὥσπερ ἀπὸ πηγῆς, ἐπ᾽ αὐτὸν προχεομένης πληρούμενον. Eccl. Theol. i. 2. words which are the more observable, the nearer they approach to the language of Athan. in the text and elsewhere. Vid. infr. by way of contrast, οὐδὲ κατὰ μετουσίαν αὐτοῦ, ἀλλ᾽ ὅλον ἴδιον αὐτοῦ γέννημα. 4.
+- De Decr. 15, n. 9.
+- i.e. Son does not live by the gift of life, for He is life, and does but give it, not receive. S. Hilary uses different language with the same meaning, de Trin. ii. 11. Other modes of expression for the same mystery are found infr. 3. also 6 fin. Vid. de Syn. 45, n. 1. and Didymus ἡ πατρικὴ θεότης. p. 82. and S. Basil, ἐξ οὗ ἔχει τὸ εἶναι. contr. Eunom. ii. 12 fin. Just above Athan. says that ‘the Son is the fulness of the Godhead.’ Thus the Father is the Son’s life because the Son is from Him, and the Son the Father’s because the Son is in Him. All these are but different ways of signifying the περιχώρησις
+- συνηγόρου, infr. §60.
+- πάντα γινώσκειν ἐπαγγελλόμενος. Gorgias, according to Cicero de fin. ii. init. was the first who ventured in public to say προβάλλετε, ‘give me a question.’ This was the ἐπάγγελμα of the Sophists; of which Aristotle speaks. Rhet. ii. 24 fin. Vid. Cressol. Theatr. Rhet. iii. 11.
+- 1 Cor. ii. 4.
+- 1 Tim. i. 7.
+- παράνομος. infr. 47, c. Hist. Ar. 71, 75, 79. Ep. Æg. 16, d. Vid. ἄνομος. 2 Thess. ii. 8.
+- ἐν υἱ& 254·, but ἐν τῷ υἱ& 254·. Ep. Æg. 14 fin. vid. Or. ii. 22, note 2.
+- Ps. lxxxv. 8, LXX.
+- 1 Kings viii. 59, or x. 24?
+- 2 Kings v. 8, 15.
+- Or. ii. 19, n. 6.
+- Since the Father and the Son are the numerically One God, it is but expressing this in other words to say that the Father is in the Son and the Son in the Father, for all They have and all They are is common to Each, excepting Their being Father and Son. A περιχώρησις of Persons is implied in the Unity of Essence. This is the connexion of the two texts so often quoted; ‘the Son is in the Father and the Father in the Son,’ because ‘the Son and the Father are one.’ And the cause of this unity and περιχώρησις is the Divine γέννησις. Thus S. Hilary, Trin. ii. 4. vid. Or. ii. 33, n. 1.
+- εἴδους. Petavius here prefers the reading ἰδίου; θεότης and τὸ ἱδιον occur together infr. 6. and 56. εἶδος occurs Orat. i. 20, a. de Syn. 52. vid. de Syn. 52, n. 6. infr. 6, 16, Ep. Æg. 17, contr. Sabell. Greg. 8, c. 12, vid. infr. §§6, 16, notes.
+- In accordance with §1, note 10, Thomassin observes that by the mutual coinherence or indwelling of the Three Blessed Persons is meant ‘not a commingling as of material liquids, nor as of soul with body, nor as the union of our Lord’s Godhead and humanity, but it is such that the whole power, life, substance, wisdom, essence, of the Father, should be the very essence, substance, wisdom, life, and power of the Son.’ de Trin. xxviii. 1. S. Cyril adopts Athan.’s language to express this doctrine in Joan. p. 105. de Trin. vi. p. 621, in Joan. p. 168. Vid. infr. ταὐτότης οὐσίας, 21. πατρικὴ θεότης τοῦ υἱοῦ, 26. and 41. and de Syn. 45, n. 1. vid. also Damasc. F. O. i. 8. pp. 139, 140.
+- John x. 30.
+- De Syn. 45, n. 1.
+- Infr. Orat. iv. 9.
+- Infr. 11.
+- ἀνόμοιον; and so ἀνόμοιος κατὰ πάντα. Orat. i. 6. κατ᾽ οὐσίαν. 17. Orat. ii. 43. τῆς οὐσίας. infr. 14. vid. ἀνομοιότης. infr. 8, c.
+- Cf. in illud. Omn. 4. ‘As the Father is I am (ὁ ὤν) so His Word is I Am and God over all.’ Serap. i. 28, a; ib. ii. 2.
+- Cf. i. 6.
+- Doctrine of the Una Res, de Syn. 45, n. 1.
+- Ib. 49, n. 4.
+- Parallel to de Syn. 49.
+- John i. 1.
+- Rev. i. 8.
+- 1 Cor. viii. 6.
+- John viii. 12.
+- Luke v. 24.
+- John xvi. 15; xvii. 10.
+- John x. 30, 38; xiv. 10.
+- Ib. xiv. 9.
+- Here these three texts, which so often occur together, are recognized as ‘three;’ so are they by Eusebius Eccl. Theol. iii. 19; and he says that Marcellus and ‘those who Sabellianize with him,’ among whom he included Catholics, were in the practice of adducing them, θρυλλοῦντες; which bears incidental testimony to the fact that the doctrine of the περιχώρησις was the great criterion between orthodox and Arian. Many instances of the joint use of the three are given supr. i. 34, n. 7. to which may be added Orat. ii. 54 init. iii. 16 fin. 67 fin. iv. 17, a. Serap. ii. 9, c. Serm. Maj. de fid. 29. Cyril. de Trin. p. 554. in Joann. p. 168. Origen Periarch. p. 56. Hil. Trin. ix. 1. Ambros. Hexaem. 6. August. de Cons. Ev. i. 7.
+- ἀπαράλλακτος, de Syn. 23, n. 1.
+- Vid. Basil. Hom. contr. Sab. p. 192. The honour paid to the Imperial Statues is well known. Ambros. in Psalm cxviii. x. 25. vid. also Chrysost. Hom. on Statues, passim, fragm. in Act. Conc. vii. (t. 4, p. 89. Hard.) Socr. vi. 18. The Seventh Council speaks of the images sent by the Emperors into provinces instead of their coming in person; Ducange in v. Lauratum. Vid. a description of the imperial statutes and their honours in Gothofred, Cod. Theod. t. 5, pp. 346, 7. and in Philostorg. xii. 12. vid. also Molanus de Imaginibus ed. Paquot, p. 197.
+- Athanasius guards against what is defective in this illustration in the next chapter, but independent of such explanation a mistake as to his meaning would be impossible; and the passage affords a good instance of the imperfect and partial character of all illustrations of the Divine Mystery. What it is taken to symbolize is the unity of the Father and Son, for the Image is not a Second Emperor but the same. vid. Sabell. Greg. 6. But no one, who bowed before the Emperor’s Statue can be supposed to have really worshipped it; whereas our Lord is the Object of supreme worship, which terminates in Him, as being really one with Him whose Image He is. From the custom of paying honour to the Imperial Statues, the Cultus Imaginum was introduced into the Eastern Church. The Western Church, not having had the civil custom, resisted. vid. Döllinger, Church History, vol. 3. p. 55. E. Tr. The Fathers, e.g. S. Jerome, set themselves against the civil custom, as idolatrous, comparing it to that paid to Nebuchadnezzar’s statue. vid. Hieron. in Dan. iii. 18. Incense was burnt before those of the Emperors; as afterwards before the images of the Saints.
+- Phil. ii. 6.
+- εἶδος, vid. infr. 16, note.
+- Here first the Son’s εἶδος is the εἶδος of the Father, then the Son is the εἶδος of the Father’s Godhead, and then in the Son is the εἶδος of the Father. These expressions are equivalent, if Father and Son are, each separately, ὅλος θεός. vid. infr. §16, note. S. Greg. Naz. uses the word ὀπίσθια (Exod. xxxiii. 23), which forms a contrast to εἶδος, for the Divine Works. Orat. 28, 3.
+- 2 Cor. v. 19.
+- John xiv. 10; x. 30.
+- Vid. supr. de Decr. 30; Or. i. 33. This is in opposition to the Arians, who said that the title Father implied priority of existence. Athan. says that the title ‘Maker’ does, but that the title ‘father’ does not. vid. supr. p. 76, n. 3; Or. i. 29, n. 10: ii. 41, n. 11.
+- Athan. de Incarn. c. Ar. 19, c. vid. Ambros. de fid. iii. cap. 12, 13. Naz. Orat. 23, 8. Basil. de Sp. S. n. 64.
+- Mark xii. 29.
+- Ex. iii. 14; Deut. xxxii. 39, LXX.; Is. xliv. 6
+- De Decr. 19, n. 6.
+- Vid. supr. 1, note 10; ii. 41 fin. also infr. iv. 1. Pseudo-Ath. c. Sab. Greg. 5–12. Naz. Orat. 40, 41. Synes. Hymn. iii. pp. 328, 9. Ambros. de Fid. i. n. 18. August. Ep. 170, 5. vid. Or. ii. 38, n. 6. and infr. note on 36 fin.
+
+## Notes from chapter_029: Texts Explained; Eighthly, John xvii. 3. and the Like. Our Lord's divinity cannot interfere with His Father's prerogatives, as the One God, which were so earnestly upheld by the Son. 'One' is used in contrast to false gods and idols, not to the Son, through whom the Father spoke. Our Lord adds His Name to the Father's, as included in Him. The Father the First, not as if the Son were not First too, but as Origin.
+
+- Deut. xxxii. 39; vi. 4, &c.
+- θεομάχοι. vid. Acts v. 39.
+- 2 Sam. xv. 13; 1 Kings i. 11.
+- Luke xviii. 19, and vid. Basil. Ep. 236, 1.
+- Mark xii. 29.
+- John vi. 38; xiv. 28.
+- John v. 23, cf. xiii. 20.
+- §58, note.
+- οἱ νῦν, cf. Or. ii. 1, note 6, and Hist. Ar. 61, fin.
+- διαβολικοί. vid. supr. p. 187, and de Decr. 5, note 2. vid. also Orat. ii. 38, a. 73, a. 74 init. Ep. Æg. 4 and 6. In the passage before us there seems an allusion to false accusation or lying, which is the proper meaning of the word; διαβάλλων occurs shortly before. And so in Apol. ad Const. when he calls Magnentius διάβολος, it is as being a traitor, 7. and soon after he says that his accuser was τὸν διαβόλου πρόπον ἀναλαβών, where the word has no article, and διαβέβλημαι and διεβλήθην have preceded. vid. also Hist. Ar. 52 fin. And so in Sent. D. his speaking of the Arians’ ‘father the devil,’ 3, c. is explained 4, b. by τοὺς πατέρας διαβαλλόντων and τῆς εἰς τὸν ἐπίσκοπον διαβολῆς.
+- παρά, vid. §24 end, and John xv. 26
+- οὓς ἤθελον, infr. §10, n. 1.
+- Who worship one whom they themselves call a creature, vid. supr. Or. i. 8, n. 8, ii. 14, n. 7, 21, n. 2, and below, §16 notes.
+- John xiv. 6.
+- Ib. xvii. 3.
+- μαθὼν ἐδίδαξε, de Decr. 7, n. 8; Or. ii. 1, note 6a.
+- 1 John v. 20.
+- Isai. xliv. 24.
+- He says that in ‘I the first’ the question of time does not come in, else creatures would come ‘second’ to the Creator, as if His and their duration admitted of a common measure. ‘First’ then does not imply succession, but is equivalent to ἀρχή; a word which, as ‘Father,’ does not imply that the Son is not from eternity.
+- ii. 62, n. 2.
+- It is no inconsistency to say that the Father is first, and the Son first also, for comparison or number does not enter into mystery. Since Each is ὅλος θεὸς, Each, as contemplated by our finite reason, at the moment of contemplation excludes the Other. Though we ‘say’ Three Persons, Person hardly denotes one abstract ‘idea,’ certainly not as containing under it three individual subjects, but it is a ‘term’ applied to the One God in three ways. It is the doctrine of the Fathers, that, though we use words expressive of a Trinity, yet that God is beyond number, and that Father, Son, and Holy Ghost, though eternally distinct from each other, can scarcely be viewed together in common, except as ‘One’ substance, as if they could not be generalized into Three Any whatever; and as if it were, strictly speaking, incorrect to speak of ‘a’ Person, or otherwise than of ‘the’ Person, whether of Father, or of Son, or of Spirit. The question has almost been admitted by S. Austin, whether it is not possible to say that God is ‘One’ Person (Trin. vii. 8), for He is wholly and entirely Father, and at the same time wholly and entirely Son, and wholly and entirely Holy Ghost. Some references to the Fathers shall be given on that subject, infr. 36 fin. vid. also supr. §6, n. 11. Meanwhile the doctrine here stated will account for such expressions as ‘God from God,’ i.e. the One God (who is the Son) from the One God (who is the Father); vid. supr. de Syn. 52, note 8. Again, ἡ οὐσία αὕτη τῆς οὐσίας τῆς πατρικῆς ἐστὶ γέννημα. de Syn. 48, b. Vid. also infr. Orat. iv. 1 and 2.
+
+## Notes from chapter_030: Texts Explained; Ninthly, John x. 30; xvii. 11, &c. Arian explanation, that the Son is one with the Father in will and judgment; but so are all good men, nay things inanimate; contrast of the Son. Oneness between Them is in nature, because oneness in operation. Angels not objects of prayer, because they do not work together with God, but the Son; texts quoted. Seeing an Angel, is not seeing God. Arians in fact hold two Gods, and tend to Gentile polytheism. Arian explanation that the Father and Son are one as we are one with Christ, is put aside by the Regula Fidei, and shewn invalid by the usage of Scripture in illustrations; the true force of the comparison; force of the terms used. Force of 'in us;' force of 'as;' confirmed by S. John. In what sense we are 'in God' and His 'sons.'
+
+- ὡς αὐτοὶ θέλουσι. vid. §8, n. 12. ‘not as you say, but as we will.’ This is a common phrase with Athan. vid. supr. Or. i. 13, n. 6. and especially Hist. Ar. 52, n. 4. (vid. also Sent. Dion. 4, 14). It is here contrasted to the Church’s doctrine, and connected with the word ἴδιος· for which de Syn. 3, n. 6; Or. i. 37, n. 1. Vid. also Letter 54. fin. Also contr. Apoll. ii. 5 init. in contrast with the εὐαγγελικὸς ὅρος.
+- σύμφωνος. vid. infr. 23, de Syn. 48, and 53, n. 9. the Arian συμφωνία is touched on de Syn. 23, n. 3. Besides Origen, Novatian, the Creed of Lucian, and (if so) S. Hilary, as mentioned in the former of these notes, ‘one’ is explained as oneness of will by S. Hippolytus, contr. Noet. 7, where he explains John x. 30. by xvii. 22. like the Arians; and, as might be expected, by Eusebius Eccl. Theol. iii. p. 193. and by Asterius ap. Euseb. contr. Marc. pp. 28, 37. The passages of the Fathers in which this text is adduced are collected by Maldonat. in loc.
+- Asterius, §2, init.
+- ὥρα. vid. de Syn. 34, n. 4. also Orat. ii. 6, b. iv. 19, c. d. Euseb. contr. Marc. p. 47, b. p. 91, b. Cyril. Dial. p. 456. Thesaur. p. 255 fin.
+- This argument is found de Syn. 48. vid. also Cyril. de Trin. i. p. 407.
+- Is. xiv. 12.
+- Luke vi. 36 (cf. Tisch. in loc.)
+- Eph. v. 1, 2.
+- 1 Cor. xi. 1.
+- John x. 30; xiv. 10.
+- Vid. Ps. lxxxvi. 8; lxxxix. 6.
+- Aug. de Trin. vii. fin.
+- Cf. Serap. i. 16. de Syn. 51. and infr. §19, note. And so S. Cyril, cf. Or. i. 21–24, de Decr. 11, n. 6, Thesaur. p. 133, Naz. Orat. 29, 5. vid. also 23, 6 fin. 25, 16. vid. also the whole of Basil, adv. Eun. ii. 23. ‘One must not say,’ he observes, ‘that these names properly and primarily, κυρίως καὶ πρώτως belong to men, and are given by us but by a figure καταχρηστικῶς (ii. 39, n. 7) to God. For our Lord Jesus Christ, referring us back to the Origin of all and True Cause of beings says, “Call no one your father upon earth, for One is your Father, which is in heaven.”’ He adds, that if He is properly and not metaphorically even our Father (de Decr. 31, n. 5), much more is He the πατὴρ τοῦ κατὰ φύσιν υἱοῦ. Vid. also Euseb. contr. Marc. p. 22, c. Eccl. Theol. i. 12. fin. ii. 6. Marcellus, on the other hand, said that our Lord was κυρίως λόγος, not κυρίως υἱ& 231·ς. ibid. ii. 10 fin. vid. supr. ii. 19, note 3.
+- κατ᾽ οὐσίαν ὅμοιος, Or. i. 21, n. 8.
+- Supr. §6.
+- And so ἐργαζομένου τοῦ πατρὸς, ἐργάζεσθαι καὶ τὸν υἱ& 231·ν. In illud Omn. 1, d. Cum luce nobis prodeat, In Patre totus Filius, et totus in Verbo Pater. Hymn. Brev. in fer. 2. Ath. argues from this oneness of operation the oneness of substance. And thus S. Chrysostom on the text under review argues that if the Father and Son are one κατὰ τὴν δύναμιν, they are one also in οὐσία. in Joan. Hom. 61, 2, d. Tertullian in Prax. 22. and S. Epiphanius, Hær. 57. p. 488. seem to say the same on the same text. vid. Lampe in loc. And so S. Athan. τριὰς ἀδιαίρετος τῇ φύσει, καὶ μία ταύτης ἡ ἐνέργεια. Serap. i. 28, f. ἓν θέλημα πατρὸς καὶ υἱοῦ καὶ βούλημα, ἐπεὶ καὶ ἡ φύσις μία. In illud Omn. 5. Various passages of the Fathers to the same effect (e.g. of S. Ambrose, si unius voluntatis et operationis, unius est essentiæ, de Sp. ii. 12. fin. and of S. Basil, ὦν μία ἐνέργεια, τούτων καὶ οὐσία μία, of Greg. Nyss. and Cyril. Alex.) are brought together in the Lateran Council. Concil. Hard. t. 3, p. 859, &c. The subject is treated at length by Petavius Trin. iv. 15.
+- John xiv. 23.
+- 1 Thess. iii. 11.
+- Vid. Basil de Sp. S. c. 13. Chrysostom on Col. 2. And Theodoret on Col. iii. 17. says, ‘Following this rule, the Synod of Laodicea, with a view to cure this ancient disorder, passed a decree against the praying to Angels, and leaving our Lord Jesus Christ.’ ‘All supplication, prayer, intercession, and thanksgiving is to be addressed to the Supreme God, through the High Priest who is above all Angels, the Living Word and God.…But angels we may not fitly call upon, since we have not obtained a knowledge of them which is above men.’ Origen contr. Cels. v. 4, 5. vid. also for similar statements Voss. de Idololatr. i. 9. The doctrine of the Gnostics, who worshipped Angels, is referred to supr. Orat. i. 56, fin. note 1.
+- Gen. xlviii. 15, 16. vid. Serap. i. 14. And on the doctrine vid. de Syn. 27 (15, 16). Infr. §14, he shews that his doctrine, when fully explained, does not differ from S. Augustine, for he says, ‘what was seen was an Angel, but God spoke in him,’ i.e. sometimes the Son is called an Angel, but when an Angel was seen, it was not the Son; and if he called himself God, it was not he who spoke, but the Son was the unseen speaker. vid. Benedictine Monitum in Hil. Trin. iv. For passages vid. Tertull. de Præscr. p. 447, note f. Oxf. Transl.
+- Is. ix. 6, LXX.
+- Gen. xxxii. 26, 30.
+- Gen. xxviii. 15, LXX.
+- Ib. xxxi. 7; xxxii. 11.
+- Ps. cxx. 1, 2.
+- Ps. xviii. 1, 2.
+- Vid. 2 Tim. iii. 11; 2 Cor. i. 10.
+- Gen. xxviii. 3, 4, LXX.
+- Rom. i. 7, &c.
+- 1 Cor. i. 4.
+- Or. ii. 21, n. 2.
+- Heb. i. 14.
+- τῆς θεοτόκου Μαρίας. [Prolegg. ch. iv. §5.] vid. also infr. 29, 33. Orat. iv. 32. Incarn. c. Ar. 8, 22. supr. Or. i. 45, n. 3. As to the history of this title, Theodoret, who from his party would rather be disinclined towards it, says that the most ancient (τῶν πάλαι καὶ πρόπαλαι) heralds of the orthodox faith taught to name and believe the Mother of the Lord θεοτόκον, according to ‘the Apostolical tradition.’ Hær. iv. 12. And John of Antioch, whose championship of Nestorius and quarrel with S. Cyril are well known, writes to the former. ‘This title no ecclesiastical teacher has put aside; those who have used it are many and eminent, and those who have not used it have not attacked those who used it.’ Concil. Eph. part i. c. 25 (Labb.). Socrates Hist. vii. 32. says that Origen, in the first tome of his Comment on the Romans (vid. de la Rue in Rom. lib. i. 5. the original is lost), treated largely of the word; which implies that it was already in use. ‘Interpreting,’ he says, ‘how θεοτόκος is used, he discussed the question at length.’ Constantine implies the same in a passage which divines, e.g. Pearson (On the Creed, notes on Art. 3.), have not dwelt upon (or rather have apparently overlooked, in arguing from Ephrem. ap. Phot. Cod. 228, p. 776. that the literal phrase ‘Mother of God’ originated in S. Leo). [See vol. 1, p. 569 of this Series.]
+- Vid. Ex. iii. 2–6.
+- §12, note 2.
+- Serap. i. 28 fin. Naz. Orat. 23, 8. Basil. Hom. 24 init. Nyssen. Orat. Catech. 3. p. 481.
+- Infr. §64. Ep. Æg. 14.
+- Infr. §16, notes.
+- εἶδος.
+- And so infr. 25, 36 fin. Serap. i. 20, b. vid. also ibid. 28, f. a. 30, a. 31, d. iii. 1, b. 5 init. et fin. Eulogius ap. Phot. cod. p. 865. Damascen. F. O. i. 7. Basil de Sp. S. 47, e. Cyr. Cat. xvi. 4. ibid. 24. Pseudo-Dion. de Div. Nom. i. p. 403. Pseudo-Athan. c. Sab. Greg. 10, e.
+- πολυειδοῦς
+- Vid. p. 75, note 7; de Syn. 27 (2), and 50, note 5. The Arians were in the dilemma of holding two gods or worshipping the creature, unless they denied to our Lord both divinity and worship. vid. de Decr. 6, note 5, Or. i. 30, n. 1. But ‘every substance,’ says S. Austin, ‘which is not God, is a creature, and which is not a creature, is God.’ de Trin. i. 6. And so S. Cyril in Joan. p. 52. vid. also Naz. Orat. 31, 6. Basil. contr. Eunom. ii. 31.
+- §11, n. 4.
+- ἐπιχείρημα, de Decr. 1, note.
+- Vid. supr. ii. 14, n. 7. Petavius gives a large collection of passages, de Trin. ii. 12. §5. from the Fathers in proof of the worship of Our Lord evidencing His Godhead. On the Arians as idolaters vid. supr. Or. i. 8, n. 8. also Ep. Æg. 4, 13. and Adelph. 3 init. Serap. i. 29, d. Theodoret in Rom. i. 25.
+- Or. i. 30, n. 1.
+- συγκυλίονται, vid. Orat. i. 23. ii. 1 init.; Decr. 9 fin.; Gent. 19, c. cf. 2 Pet. ii. 22.
+- θεοστυγεῖς, infr. Letter 54. 1 fin.
+- εἶδος· also in Gen. xxxii. 30, 31. Sept. [a substitute for Heb. ‘face.’] vid. Justin Tryph. 126. and supr. de Syn. 56, n. 6. for the meaning of the word. It was just now used for ‘kind.’ Athan. says, de Syn. ubi supr. ‘there is but one form of Godhead;’ yet the word is used of the Son as synonymous with ‘image.’ It would seem as if there are a certain class of words, all expressive of the One Divine Substance, which admit of more appropriate application either ordinarily or under circumstances, to This or That Divine Person who is also that One Substance. Thus ‘Being’ is more descriptive of the Father as the πηγὴ θεότητος, and He is said to be ‘the Being of the Son;’ yet the Son is really the One Supreme Being also. On the other hand the words μορφὴ and εἶδος [on them see Lightfoot, Philipp. p. 128] are rather descriptive of the Divine Substance in the Person of the Son, and He is called ‘the form of the Father,’ yet there is but one Form and Face of Divinity, who is at once Each of Three Persons; while ‘Spirit’ is appropriated to the Third Person, though God is a Spirit. Thus again S. Hippolytus says ἐκ [τοῦ πατρὸς] δύναμις λόγος, yet shortly before, after mentioning the Two Persons, he adds, δύναμιν δὲ μίαν, contr. Noet. 7 and 11. And thus the word ‘Subsistence,’ ὑπόστασις, which expresses the One Divine Substance, has been found more appropriate to express that Substance viewed personally. Other words may be used correlatively of either Father or Son; thus the Father is the Life of the Son, the Son the Life of the Father; or, again, the Father is in the Son and the Son in the Father. Others in common, as ‘the Father’s Godhead is the Son’s,’ ἡ πατρικὴ υἱοῦ θεότης, as indeed the word οὐσία itself. Other words on the contrary express the Substance in This or That Person only, as ‘Word,’ ‘Image,’ &c.
+- John v. 37.
+- Gen. xxxii. 31, LXX.
+- John xiv. 9, 10; x. 30.
+- §10, n. 1.
+- John xvii. 11.
+- Ib. 20–23.
+- οἱ δόλιοι. crafty as they are, also infr. 59.
+- Or. i. 21, n. 8, cf. infr. §67.
+- διαβολικήν vid. §8, n. 10., cf. Isa. xiv. 14.
+- Supr. p. 171, note 5.
+- John viii. 44.
+- ii. 73, n. 7.
+- De Decr. 10; Or. i. 26, n. 1.
+- Cf. Hist. Ar. 80, n. 11.
+- περιεργάζεσθαι· vid. Or. ii. 34, n. 5.
+- Orat. ii. 53, n. 4; Orat. iv. 33 init.
+- Ps. xxxii. 9; xlix. 20.
+- Jer. v. 8.
+- Luke xiii. 32.
+- Matt. x. 16.
+- Luke vi. 36.
+- Matt. v. 48.
+- θεοί, §§23 end, 25, and ii. 70, n. 1.
+- ii. 44, n. 1.
+- 1 John v. 20.
+- John i. 12.
+- Ib. xiv. 6; xvii. 17.
+- κατὰ μίμησιν. Clem. Alex. Pædag. i. 3. p. 102. ed. Pott. Naz. Ep. 102. p. 95. (Ed. Ben.) Leo in various places, supr. ii. 55, n. 1. Iren. Hær. v. 1. August. Serm. 101, 6. August. Trin. iv. 17. also ix. 21. and Eusebius, κατὰ τὴν αὐτοῦ μίμησιν. Eccl. Theol. iii. 19, a. For inward grace as opposed to teaching, vid. supr. Orat. ii. 56, n. 5, and 79, n. 10.
+- ἐνάρετοι so πανάρετος Clem. Rom. Ep. i.
+- Acts iv. 4, 32.
+- Cf. ii. 23, 42.
+- διαθέσει, de Decr. 2, note 5; Ep. ad Mon. (1) init. Hipp. c. Noet. 7.
+- Matt. xi. 29.
+- 1 Cor. iv. 6.
+- Vid. 1 Cor. i. 10
+- Ps. lx. 12; xviii. 29.
+- Ps. xliv. 5. Vid. Olear. de Styl. N. T. p. 4. (ed. 1702.) [Winer. xlviii. a.]
+- This remark which comes in abruptly is pursued presently, vid. §23.
+- Cf. de Decr. 31. fin.
+- Vid. Eph. iv. 13
+- Cf. ii. 62, n. 13.
+- Vid. de Decr. 11, n. 5, which is explained by the present passage. When Ath. there says, ‘without all in nature,’ he must mean as here, ‘far from all things in nature.’ S. Clement loc. cit. gives the same explanation, as there noticed. It is observable that the contr. Sab. Greg. 10 (which the Benedictines consider not Athan.’s) speaks as de Decr. supr. Eusebius says the same thing, de Incorpor. i. init. ap. Sirm. Op. p. 68. vid. S. Ambros. Quomodo creatura in Deo esse potest, &c. de Fid. i. 106. and supr. §1, n. 10.
+- Vid. Glass. Phil. Sacr. iii. 5. can. 27. and Dettmars, de Theol. Orig. ap. Lumper. Hist. Patr. t. 10, p. 212. Vid. also supr. ii. 55, n. 8.
+- Matt. xii. 40.
+- ὁμοιότητά πως, and so at the end of 22. κατά τι θεωρούμενον. [A note, discussing certain views of Coplestone, Toplady, and Blanco White, is omitted here.]
+- συμφωνία, 10, n. 2.
+- Cyril in Joan. p. 227, &c.
+- Cf. ii. 65, n. 3.
+- θεοφορουμένους. ii. 70, n. 1.
+- §19. n. 3.
+- σύνδεσμον τῆς ἀγαπῆς, 21. circ. fin.
+- Ez. xxviii. 2; Prov. xxiii. 4, LXX.
+- 1 John iv. 13.
+- Cf. 22, n. 6.
+- [i.e. not by grace] Vid. the end of this section and 25 init. supr. Or. i. 15. also Cyril Hier. Cat. xvi. 24. Epiph. Ancor. 67 init. Cyril in Joan. pp. 929, 930.
+- 1 John iv. 15.
+- βελτιώσει πράξεως, and so ad Afros. τρόπων βελτίωσις. 8. Supr. Or. i. 37, 43. it is rather some external advance.
+- §8, note 11.
+- ἐκ.
+- Cf. ii. 63, n. 8.
+- κατὰ φύσιν, supr. de Decr. 31, n. 5.
+- Rom. viii. 35; vid. xi. 29.
+- θεοί, Or. ii. 70, n. 1.
+- Cf. ii. 59, n. 5.
+- Cf. Or. i. 37, end.
+- 1 Sam. xvi. 14.
+- Prov. xxix. 7. νοεῖ, Ath. συνήσει.
+
+## Notes from chapter_031: Introductory to Texts from the Gospels on the Incarnation. Enumeration of texts still to be explained. Arians compared to the Jews. We must recur to the Regula Fidei. Our Lord did not come into, but became, man, and therefore had the acts and affections of the flesh. The same works divine and human. Thus the flesh was purified, and men were made immortal. Reference to I Pet. iv. 1.
+
+- This Oration alone, and this entirely, treats of texts from the Gospels; hitherto from the Gospel according to St. John, and now chiefly from the first three. Hence they lead Athan. to treat more distinctly of the doctrine of the Incarnation, and to anticipate a refutation of both Nestorius and Eutyches.
+- §1, n. 13.
+- Matt. xxviii. 18; John v. 22; iii. 35, 36; Matt. xi. 27; John vi. 37; infr. §§35–41.
+- John xii. 27, 28.
+- Matt. xxvi. 39; John xiii. 21; infr. §§53–58.
+- Luke ii. 52; infr. §§50–53.
+- Matt. xvi. 13; John xi. 34; Mark vi. 38; infr. §27.
+- Matt. xxvii. 46; John xii. 28; xvii. 5; Matt. xxvi. 41; Mark xiii. 32; infr. §§42–50.
+- διάνοιαν, ii. 44, a. 53, c.; iv. 17, d. &c.
+- De Decr. 1; Or. i. 4.
+- John vi. 42; viii. 58.
+- ἐπακούουσιν. Montfaucon (Onomasticon in t. 2 fin.) so interprets this word. vid. Apol. contr. Ar. 88. note 7.
+- Or. i. 38.
+- Apol. Fug. 27, n. 10.
+- De Decr. 2, n. 9, c. Sab. Greg. 6 fin.
+- Cf. de Decr. 25, n. 4. The peculiarity of the Catholic doctrine, as contrasted with the heresies on the subject of the Trinity, is that it professes a mystery. It involves, not merely a contradiction in the terms used, which would be little, for we might solve it by assigning different senses to the same word, or by adding some limitation (e.g. if it were said that Satan was an Angel and not an Angel, or man was mortal and immortal), but an incongruity in the ideas which it introduces. To say that the Father is wholly and absolutely the one infinitely-simple God, and then that the Son is also, and yet that the Father is eternally distinct from the Son, is to propose ideas which we cannot harmonize together; and our reason is reconciled to this state of the case only by the consideration (though fully by means of it) that no idea of ours can embrace the simple truth, so that we are obliged to separate it into portions, and view it in aspects, and adumbrate it under many ideas, if we are to make any approximation towards it at all; as in mathematics we approximate to a circle by means of a polygon, great as is the dissimilarity between the two figures. [Cf. Prolegg. ch. ii. §3 (2) b.]
+- οὐχ ἁπλῶς ἀ& 188·διος, i.e. ἀΐδιος is not one of our Lord’s highest titles, for things have it which the Son Himself has created, and whom of course He precedes. Instead of two ἀΐδια then, as the Arians say, there are many ἀΐδια; and our Lord’s high title is not this, but that He is ‘the Son,’ and thereby ‘eternal in the Father’s eternity,’ or there was not ever when He was not, and ‘Image’ and ‘Radiance.’ The same line of thought is implied throughout his proof of our Lord’s eternity in Orat. i. ch. 4 6. This is worth remarking, as constituting a special distinction between ancient and modern Scripture proofs of the doctrine, and as coinciding with what was said supr. Or. ii. 1, n. 13, 44, n. 1. His mode of proof is still more brought out by what he proceeds to say about the σκοπός, or general bearing or drift of the Christian faith, and its availableness as a κανὼν or rule of interpretation.
+- Ps. xxiv. 7.
+- Cf. 26, n. 9.
+- σκοπὸς, vid. 58. fin.
+- Rom. ix. 32.
+- Or. i. 28, n. 5.
+- θεοτόκου. vid. supr. 14, n. 3. Vid. S. Cyril’s quotations in his de Recta Fide, p. 49, &c.; and Cyril himself, Adv. Nest. i. p. 18. Procl. Hom. i. p. 60. Theodor. ap. Conc. Eph. (p. 1529. Labbe.) Cassian. Incarn. iv. 2. Hil. Trin. ii. 25. Ambros. Virgin. i. n. 47. Chrysost. ap. Cassian. Incarn. vii. 30. Jerom. in Ezek. 44 init. Capreolus of Carthage, ap. Sirm. Opp. t. i. p. 216. August. Serm. 291, 6. Hippolytus, ap. Theod. Eran. i. p. 55, &c. Ignatius, Ep. ad Eph. 7.
+- John v. 39.
+- Ib. i. 1–3.
+- v. 14.
+- Phil. ii. 6–8.
+- Gen. i. 3, 6, 26; de Syn. 28 (14).
+- Matt. i. 23.
+- John i. 14.
+- τούτῳ χρώμενος ὀργάνῳ infr.42. and ὄργανον πρὸς τὴν ἐνέργειαν καὶ τὴν ἔκλαμψιν τῆς θεότητος. 53. This was a word much used afterwards by the Apollinarians, who looked on our Lord’s manhood as merely a manifestation of God. vid. Or. ii. 8, n. 3. vid. σχῆμα ὀργανικὸν in Apoll. i. 2, 15. vid. a parallel in Euseb. Laud. Const. p. 536. However, it is used freely by Athan. e.g. infr. 35, 53. Incarn. 8, 9, 41, 43, 44. This use of ὄργανον must not be confused with its heretical application to our Lord’s Divine Nature, vid. Basil de Sp. S. n. 19 fin. of which de Syn. 27 (3). It may be added that φανέρωσις is a Nestorian as well as Eutychian idea; Facund. Tr. Cap. ix. 2, 3. and the Syrian use of parsopa Asseman. B. O. t. 4. p. 219. Thus both parties really denied the Atonement. vid. supr. Or. i. 60, n. 5; ii. 8, n. 4.
+- Ad Epict. 11, ad Max. 2.
+- 1 Cor. i. 24.
+- Infr. iv. 33 init.
+- Joel ii. 28; Bel and Dr. 5.
+- Or. i. 39, n. 4.
+- Gal. iv. 4; 1 Pet. iv. 1.
+- κατὰ τὸ βούλημα. vid. Orat. i. 63. infr. §63, notes. Cf. supr. ii. 31, n. 7, for passages in which Ps. xxxiii. 9. is taken to shew the unity of Father and Son from the instantaneousness of the accomplishment upon the willing, as well as the Son’s existence before creation. Hence the Son not only works κατὰ τὸ βούλημα, but is the βουλὴ of the Father. ibid. note 8. For the contrary Arian view, even when it is highest, vid Euseb. Eccl. Theol. iii. 3. quoted ii. 64, n. 5. In that passage the Father’s νεύματα are spoken of, a word common with the Arians. Euseb. ibid. p. 75, a. de Laud. Const. p. 528, Eunom. Apol. 20 fin. The word is used of the Son’s command given to the creation, in Athan. contr. Gent. e.g. 42, 44, 46. S. Cyril. Hier. frequently as the Arians, uses it of the Father. Catech. x. 5, xi. passim, xv. 25, &c. The difference between the orthodox and Arian views on this point is clearly drawn out by S. Basil contr. Eunom. i. 21.
+- Col. ii. 9.
+- Orat. iv. 6. and fragm. ex Euthym. p. 1275. ed. Ben. This interchange [of language] is called theologically the ἀντίδοσις or communicatio ἰδιωμάτων. Nyssen. in Apoll. t. 2. pp. 697, 8. Leon. Ep. 28, 51. Ambros. de fid. ii. 58. Nyssen. de Beat. p. 767. Cassian. Incarn. vi. 22. Aug. contr. Serm. Ar. c. 8 init. Plain and easy as such statements seem, they are of the utmost importance in the Nestorian and Eutychian controversies.
+- θεοῦ ἦν σῶμα. also ad Adelph. 3. ad Max. 2. and so τὴν πτωχεύσασαν φύσιν θεοῦ ὅλην γενομένην. c. Apoll. ii. 11. τὸ πάθος τοῦ λόγου. ibid. 16, c. σὰρξ τοῦ λόγου. infr. 34. σῶμα σοφίας infr.53. also Or. ii. 10, n. 7. πάθος Χριστοῦ τοῦ θεοῦ μου. Ignat. Rom. 6. ὁ θεὸς πέπονθεν. Melit. ap. Anast. Hodeg. 12. Dei passiones. Tertull. de Carn. Christ. 5. Dei interemptores. ibid. caro Deitatis. Leon. Serm. 65 fin. Deus mortuus et sepultus. Vigil. c. Eut. ii. p. 502. vid. supr. Or. i. 45, n. 3. Yet Athan. objects to the phrase, ‘God suffered in the flesh,’ i.e. as used by the Apollinarians. vid. contr. Apoll. ii. 13 fin. [Cf. Harnack, Dogmg. ed. 1. vol. i. pp. 131, 628. notes.]
+- Is. liii. 4.
+- οὐδὲν ἐβλάπτετο. (1 Pet. ii. 24.) Cf. de Incarn. 17, 54, 34; Euseb. de Laud. Const. p. 536. and 538. also Dem. Evang. vii. p. 348. Vigil. contr. Eutych. ii. p. 503. (B. P. ed. 1624.) Anast. Hodeg. c. 12. p. 220 (ed. 1606.) also p. 222. Vid also the beautiful passage in Pseudo-Basil: Hom. in Sanct. Christ. Gen. (t. 2. p. 596. ed. Ben.) also Rufin. in Symb. 12. Cyril. Quod unus est Christus. p. 776. Damasc. F. O. iii. 6 fin. August. Serm. 7. p. 26 init. ed. 1842. Suppl. 1.
+- παθῶν, vid. §33, n. 2.
+- Orat. i. 51.
+- John x. 37, 38. vid. Incarn. 18. Cf. Leo, Serm. 54, 2. ‘Suscepit nos in suam proprietatem illa natura, quæ nec nostris sua, nec suis nostra consumeret, &c.’ Serm. 72, p. 286, vid. also Ep. 165, 6. Serm. 30, 5. Cyril Cat. iv. 9. Amphiloch. ap. Theod. Eran. i. p. 66. also pp. 30, 87, 8. ed. 1614.
+- Cf. Leo’s Tome (Ep. 28.) 4. ‘When He touched the leper, it was the man that was seen; but something beyond man, when He cleansed him, &c.’ Ambros. Epist. i. 46, n. 7. Hil. Trin. x. 23 fin. vid. infr. 56 note, and S. Leo’s extracts in his Ep. 165. Chrysol. Serm. 34 and 35. Paul. ap. Conc. Eph. (p. 1620. Labbe.) These are instances of what is theologically called the θεανδρικὴ ἐνέργεια [a condemned formula], i.e. the union of the energies of both Natures in one act.
+- μὴ φαντασί& 139· ἀλλ᾽ ἀληθῶς. vid. Incarn. 18, d. ad Epict. 7, c. The passage is quoted by S. Cyril. Apol. adv. Orient p. 194.
+- οὐκ ἄλλου, ἀλλὰ τοῦ κυρίου· and so οὐκ ἑτέρου τινός, Incarn. 18; also Orat. i. 45. supr. p. 244. and Orat. iv. 35. Cyril Thes. p. 197. and Anathem. 11. who defends the phrase against the Orientals.
+- Cf. Procl. ad Armen. p. 615, ed. 1630.
+- κοινόν opposed to ἴδιον. vid. infr. §51, Cyril Epp. p. 23, e. communem, Ambros. de Fid. i. 94.
+- Or. i. 5 n. 5, ii. 56 n. 5, 68, n. 1, infr. note 6.
+- Vid. Jer. i. 5. And so S. Jerome, S. Leo, &c., as mentioned in Corn. a Lap. in loc. S. Jerome implies a similar gift in the case of Asella, ad Marcell. (Ep. xxiv. 2.) And so S. John Baptist, Maldon. in Luc. i. 16. It is remarkable that no ancient writer (unless indeed we except S. Austin), [Patrol. Lat. xlvii. 1144?] refers to the instance of S. Mary;—perhaps from the circumstance of its not being mentioned in Scripture.
+- θεοτόκου. For instances of this word vid. Alexandr. Ep. ad Alex. ap. Theodor. H. E. i. 4. p. 745. (al. 20). Athan. (supra); Cyril. Cat. x. 19. Julian Imper. ap. Cyril c. Jul. viii. p. 262. Amphiloch. Orat. 4. p. 41. (if Amphil.) ed. 1644. Nyssen. Ep. ad Eustath. p. 1093. Chrysost. apud. Suicer Symb. p. 240. Greg. Naz. Orat. 29, 4 Ep. 181. p. 85. ed. Ben. Antiochus and Ammon. ap. Cyril. de Recta Fid. pp. 49, 50. Pseudo-Dion. contr. Samos. 5. Pseudo-Basil. Hom. t. 2. p. 600 ed. Ben.
+- Rom. v. 14.
+- ἰδιοποιουμένου. vid. also [Incar. 8.] infr. §38. ad Epict. 6, e. fragm. ex Euthym. (t. i. p. 1275. ed. Ben.) Cyril. in Joann. p. 151, a. For ἴδιον, which occurs so frequently here, vid. Cyril. Anathem. 11. And οἰκείωται. contr. Apoll. ii. 16, e. Cyril. Schol. de Incarn. p. 782, d. Concil. Eph. pp. 1644, d. 1697, b. (Hard.) Damasc. F. O. iii. 3. p. 208. ed. Ven. Vid. Petav. de Incarn. iv. 15.
+- Vid. Or. i. §§45, 46, ii. 65, note. Vid. also iv. 33. Incarn. c. Arian. 12. contr. Apoll. i. 17. ii. 6. ‘Since God the Word willed to annul the passions, whose end is death, and His deathless nature was not capable of them…He is made flesh of the Virgin, in the way He knoweth, &c.’ Procl. ad Armen. p. 616. also Leo. Serm. 22. pp. 69. 71. Serm. 26. p. 88. Nyssen contr. Apoll. t. 2 p. 696. Cyril. Epp. p. 138, 9. in Joan. p. 95. Chrysol. Serm. 148.
+- ii. 69, n. 3, &c.
+- θεοτόκου. supr. 14, n. 3. For ‘mater Dei’ vid. before S. Leo, Ambros. de Virg. ii. 7. Cassian. Incarn. ii. 5. vii. 25. Vincent. Lir. Commonit. 21. It is obvious that θεοτόκος, though framed as a test against Nestorians, was equally effective against Apollinarians [?] and Eutychians, who denied that our Lord had taken human flesh at all, as is observed by Facundus Def. Trium. Cap. i. 4. Cf. Cyril. Epp. pp. 106, 7. Yet these sects, as the Arians, maintained the term. vid. supr. Or. ii. 8, n. 5.
+- ii. 59. n. 5.
+- λογωθείσης τῆς σαρκὄς. This strong term is here applied to human nature generally; Damascene speaks of the λόγωσις of the flesh, but he means especially our Lord’s flesh. F. O. iv. 18. p. 286. (Ed. Ven.) for the words θεοῦσθαι, &c. vid. supr. ii. 70, n. 1.
+- 1 Pet. iv. 1.
+- Cf. Chrysost. in Joann. Hom. 67. 1 and 2. Cyril de Rect. Fid. p. 18. ‘As a man He doubts, as a man He is troubled; it is not His Power (virtus) that is troubled, not His Godhead, but His soul, &c.’ Ambros. de Fid. ii. n. 56. vid. a beautiful passage in S. Basil’s Hom. iv. 5. in which he insists on our Lord’s having wept to shew us how to weep neither too much nor too little.
+- Mat. xxvi. 39.
+- βλαπτόμενος, §31, n. 15.
+- Cf. 33, n. 6.
+- Vid. Or. ii. 56, n. 5. Cf. Cyril. de Rect. Fid. p. 18.
+- 1 John iii. 5.
+- Cf. 31, n. 10.
+- Vid. infr. 39–41. and 56, n. 7. Cf. Procl. ad Armen. p. 615. Leo’s Tome (Ep. 28, 3) also Hil. Trin. ix. 11 fin. ‘Vagit infans, sed in cœlo est, &c.’ ibid. x. 54. Ambros. de Fid. ii. 77. Erat vermis in cruce sed dimittebat peccata. Non habebat speciem, sed plenitudinem divinitatis, &c. Id. Epist. i. 46, n. 5. Theoph. Ep. Pasch. 6. ap. Conc. Ephes. p. 1404. Hard.
+- Vid. Is. i. 22, LXX.; Or. ii. 80; de Decr. 10.
+- Thus heresies are partial views of the truth, starting from some truth which they exaggerate, and disowning and protesting against other truth, which they fancy inconsistent with it. vid. supr. Or. i. 26, n. 2.
+- De Syn. 33; Or. i. 8.
+- Cf. §28, n. 11.
+- Cf. §30, n. 7.
+
+## Notes from chapter_032: Texts Explained; Tenthly, Matthew xi. 27; John iii. 35, &c. These texts intended to preclude the Sabellian notion of the Son; they fall in with the Catholic doctrine concerning the Son; they are explained by 'so' in John v. 26. (Anticipation of the next chapter.) Again they are used with reference to our Lord's human nature; for our sake, that we might receive and not lose, as receiving in Him. And consistently with other parts of Scripture, which shew that He had the power, &c., before He received it. He was God and man, and His actions are often at once divine and human.
+
+- John iii. 35; Matt. xi. 27; John v. 30
+- John xvi. 15; xvii. 10.
+- John x. 18; Mat. xxviii. 18.
+- Or. i. 45; ad Adelph. 4.
+- Or. ii. 19, n. 3.
+- Heb. i. 2.
+- John v. 26.
+- Or. ii. 55, n. 8.
+- πάλιν. vid. Or. i. 15, n. 6. Thus iteration is not duplication in respect to God; though how this is, is the inscrutable Mystery of the Trinity in Unity. Nothing can be named which the Son is in Himself, as distinct from the Father; we are but told His relation towards the Father, and thus the sole meaning we are able to attach to Person is a relation of the Son towards the Father; and distinct from and beyond that relation, He is but the One God, who is also the Father. This sacred subject has been touched upon supr. Or. iii. 9, n. 8. In other words, there is an indestructible essential relation existing in the One Indivisible infinitely simple God, such as to constitute Him, viewed on each side of that relation (what in human language we call) Two (and in like manner Three), yet without the notion of number really coming in. When we speak of ‘Person,’ we mean nothing more than the One God in substance, viewed relatively to Him the One God, as viewed in that Correlative which we therefore call another Person. These various statements are not here intended to explain, but to bring home to the mind what it is which faith receives. We say ‘Father, Son, and Spirit,’ but when we would abstract a general idea of Them in order to number Them, our abstraction really does hardly more than carry us back to the One Substance. Such seems the meaning of such passages as Basil. Ep. 8, 2; de Sp. S. c. 18; Chrysost. in Joan. Hom. ii. 3 fin. ‘In respect of the Adorable and most Royal Trinity, ‘first’ and ‘second’ have no place; for the Godhead is higher than number and times.’ Isid. Pel. Ep. 3, 18. Eulog. ap. Phot. 230. p. 864. August. in Joan. 39, 3 and 4; de Trin. v. 10. ‘Unity is not number, but is itself the principle of all things.’ Ambros. de Fid. i. n. 19. ‘A trine numeration then does not make number, which they rather run into, who make some difference between the Three.’ Boeth. Trin. unus Deus, p. 959. The last remark is found in Naz. Orat. 31, 18. Many of these references are taken from Thomassin de Trin. 17.
+- §§11, n. 4, 15, n. 11.
+- Vid. infr. 46; John xi. 34.
+- Matt. xvi. 13; Mark vi. 38; Matt. xx. 32
+- ii. 44, n. 1.
+- John vi. 6.
+- Petavius refers to this passage in proof that S. Athanasius did not in his real judgment consider our Lord ignorant, but went on to admit it in argument after having first given his own real opinion. vid. §45, n. 2.
+- John xi. 14.
+- John ii. 25; xiv. 11.
+- Or. ii. 8, n. 3.
+- Or. ii. 68.
+- ii. 69, n. 3.
+- ἰδιοποιεῖται, cf. 33, n. 5.
+- Infr. 51.
+- Or. i. 38.
+- Redemption an internal work. vid. supr. ii. 55, n. 1.
+- Luke x. 22.
+- 1 Cor. viii. 6.
+- 1 Cor. ii. 8.
+- Joh. xvii. 5.
+- Luke iv. 8.
+- Luke x. 18, 19.
+- Vid. ib. xiii. 16; Matt. ix. 5; Luke vii. 48.
+- Is. ix. 6, LXX.
+- Or. i. 45.
+- διαμείνῃ, Or. ii. 69, 3.
+- 2 Pet. i. 17; 1 Pet. iii. 22.
+- θεοστυγεῖς, supr. §16, n. 7. infr. §58, de Mort. Ar. 1. In illud Omn. 6.
+- §1, n. 11.
+- John ii. 4. ἐπέπληττε; and so ἐπετίμησε, Chrysost. in loc. Joan. and Theophyl. ὡς δεσπότης ἐπιτιμᾷ, Theodor. Eran. ii. p. 106. ἐντρέπει, Anon. ap. Corder. Cat. in loc. μέμφεται, Alter Anon. ibid. ἐπιτιμᾶ οὐκ ἀτιμάζων ἀλλὰ διορθούμενος, Euthym. in loc. οὐκ ἐπέπληξεν, Pseudo-Justin. Quæst. ad Orthod. 136. It is remarkable that Athan. dwells on these words as implying our Lord’s humanity (i.e. because Christ appeared to decline a miracle), when one reason assigned for them by the Fathers is that He wished, in the words τί μοι καί σοι, to remind S. Mary that He was the Son of God and must be ‘about His Father’s business.’ ‘Repeliens ejus intempestivam festinationem,’ Iren. Hær. iii. 16, n. 7. It is observable that ἐπιπλήττει and ἐπιτιμᾷ are the words used by Cyril, &c. (infr. §54, note 4), for our Lord’s treatment of His own sacred body. But they are very vague words, and have a strong meaning or not, as the case may be.
+
+## Notes from chapter_033: Texts Explained; Eleventhly, Mark xiii. 32 and Luke ii. 52. Arian explanation of the former text is against the Regula Fidei; and against the context. Our Lord said He was ignorant of the Day, by reason of His human nature. If the Holy Spirit knows the Day, therefore the Son knows; if the Son knows the Father, therefore He knows the Day; if He has all that is the Father's, therefore knowledge of the Day; if in the Father, He knows the Day in the Father; if He created and upholds all things, He knows when they will cease to be. He knows not as Man, argued from Matt. xxiv. 42. As He asked about Lazarus's grave, &c., yet knew, so He knows; as S. Paul says, 'whether in the body I know not,' &c., yet knew, so He knows. He said He knew not for our profit, that we be not curious (as in Acts i. 7, where on the contrary He did not say He knew not). As the Almighty asks of Adam and of Cain, yet knew, so the Son knows[as God]. Again, He advanced in wisdom also as man, else He made Angels perfect before Himself. He advanced, in that the Godhead was manifested in Him more fully as time went on.
+
+- Mark xiii. 32. S. Basil takes the words οὐδ᾽ ὁ υἱ& 231·ς, εἰ μὴ ὁ πατήρ, to mean, ‘nor does the Son know, except the Father knows,’ or ‘nor would the Son but for, &c.’ or ‘nor does the Son know, except as the Father knows.’ ‘The cause of the Son’s knowing is from the Father.’ Ep. 236, 2. S. Gregory alludes to the same interpretation, οὐδ᾽ ὁ υἱ& 232·ς ἢ ὡς ὅτι ὁ πατήρ. ‘Since the Father knows, therefore the Son.’ Naz. Orat. 30, 16. S. Irenæus seems to adopt the same when he says, ‘The Son was not ashamed to refer the knowledge of that day to the Father;’ Hær. ii. 28, n. 6. as Naz, supr. uses the words ἐπὶ τὴν αἰτίαν ἀναφερέσθω. And so Photius distinctly, εἰς ἀρχὴν ἀναφέρεται. ‘Not the Son, but the Father, that is, whence knowledge comes to the Son as from a fountain.’ Epp. p. 342. ed. 1651.
+- σκοτοδινιῶντες, de Decr. §18 init.; Or. ii. 40, n. 5.
+- γίγαντας θεομαχοῦντας, ii. 32, n. 4.
+- Cf. §18, n. 3.
+- Rom. xi. 34.
+- Or. i. 45.
+- Cf. ii. 45, n. 2.
+- Prov. viii. 27, LXX.
+- John i. 14.
+- Ib. xvii. 1.
+- Though our Lord, as having two natures, had a human as well as a divine knowledge, and though that human knowledge was not only limited because human, but liable to ignorance in matters in which greater knowledge was possible; yet it is the doctrine of the [later] Church, that in fact He was not ignorant even in His human nature, according to its capacity, since it was from the first taken out of its original and natural condition, and ‘deified’ by its union with the Word. As then (supr. ii. 45, note 1) His manhood was created, yet He may not be called a creature even in His manhood, and as (supr. ii. 14, note 5) His flesh was in its abstract nature a servant, yet He is not a servant in fact, even as regards the flesh; so, though He took on Him a soul which left to itself had been partially ignorant, as other human souls, yet as ever enjoying the beatific vision from its oneness with the Word, it never was ignorant really, but knew all things which human soul can know. vid. Eulog. ap. Phot. 230. p. 884. As Pope Gregory expresses it, ‘Novit in natura, non ex natura humanitatis.’ Epp. x. 39. However, this view of the sacred subject was received by the Church only after S. Athanasius’s day, and it cannot be denied that others of the most eminent Fathers seem to impute ignorance to our Lord as man, as Athan. in this passage. Of course it is not meant that our Lord’s soul has the same perfect knowledge as He has as God. This was the assertion of a General of the Hermits of S. Austin at the time of the Council of Basel, when the proposition was formally condemned, animam Christi Deum videre tam clare et intense quam clare et intense Deus videt seipsum. vid. Berti Opp. t. 3. p. 42. Yet Fulgentius had said, ‘I think that in no respect was full knowledge of the Godhead wanting to that Soul, whose Person is one with the Word: whom Wisdom so assumed that it is itself that same Wisdom.’ ad Ferrand. iii. p. 223. ed. 1639. Yet, ad Trasmund. i. 7. he speaks of ignorance attaching to our Lord’s human nature.
+- Cf. §48.
+- And so Athan. ad Serap. ii. 9. S. Basil on the question being asked him by S. Amphilochius, says that he shall give him the answer he had ‘heard from a boy from the fathers,’ but which was more fitted for pious Christians than for cavillers, and that is, that ‘our Lord says many things to men in His human aspect; as “Give me to drink,”…yet He who asked was not flesh without a soul, but Godhead using flesh which had one.’ Ep. 236, 1. He goes on to suggest another explanation which has been mentioned §42, note 1. Cf. Cyril Trin. pp. 623, 4. vid. also Thes. p. 220. ‘As he submitted as man to hunger and thirst, so.…to be ignorant.” p. 221. vid. also Greg. Naz. Orat. 30, 15. Theodoret expresses the same opinion very strongly, speaking of a gradual revelation to the manhood from the Godhead, but in an argument where it was to his point to do so; in Anath. 4. t. v. p. 23. ed. Schulze. Theodore of Mopsuestia also speaks of a revelation made by the Word. ap. Leont. c. Nest (Canis. i. p. 579.)
+- Or. i. 47; Serap. i. 20 fin.
+- Leporius, in his Retractation, which S. Augustine subscribed, writes, ‘That I may in this respect also leave nothing to be cause of suspicion to any one, I then said, nay I answered when it was put to me, that our Lord Jesus Christ was ignorant as He was man, (secundum hominem). But now not only do I not presume to say so, but I even anathematize my former opinion expressed on this point,’ ap. Sirm. t. i. p. 210. A subdivision also of the Eutychians were called by the name of Agnoetæ from their holding that our Lord was ignorant of the day of judgment. ‘They said,’ says Leontius, ‘that He was ignorant of it, as we say that He underwent toil.’ de Sect. 5. circ. fin. Felix of Urgela held the same doctrine according to Agobard’s testimony, see §46, n. 2. Montfaucon observes on the text, that the assertion of our Lord’s ignorance ‘seems to have been condemned in no one in ancient times, unless joined to other error.’ And Petavius, after drawing out the authorities for and against it, says, ‘Of these two opinions, the latter, which is now received both by custom and by the agreement of divines, is deservedly preferred to the former. For it is more agreeable to Christ’s dignity, and more befitting His character and office of Mediator and Head, that is, Fountain of all grace and wisdom, and moreover of Judge, who is concerned in knowing the time fixed for exercising that function. In consequence, the former opinion, though formerly it received the countenance of some men of high eminence, was afterwards marked as a heresy.’ Incarn. xi. 1. §15.
+- Mat. xi. 27.
+- Or. ii. 41, iii. 9, 46.
+- John xvi. 15.
+- Basil. Ep. 236, 1. Cyril. Thes. p. 220. Ambros. de fid. v. 197. Hence the force of the word ‘living’ commonly joined to such words as εἴκων, σφραγίς, βουλή, ἐνέργεια, when speaking of our Lord, e.g. Naz. Orat. 30, 20, c. Vid. §63, fin. note.
+- Or. i. 50, n. 7.
+- It is a question to be decided, whether our Lord speaks of actual ignorance in His human Mind, or of the natural ignorance of that Mind considered as human; ignorance in or ex natura; or, which comes to the same thing, whether He spoke of a real ignorance, or of an economical or professed ignorance, in a certain view of His incarnation or office, as when He asked, ‘How many loaves have ye?’ when ‘He Himself knew what He would do,’ or as He is called sin, though sinless. Thus it has been noticed, supr. ii. 55, n. 7, that Ath. seems to make His infirmities altogether only imputative, not real, as if shewing that the subject had not in his day been thoroughly worked out. In like manner S. Hilary, who, if the passage be genuine, states so clearly our Lord’s ignorance, de Trin. ix. fin. yet, as Petavius observes, seems elsewhere to deny to Him those very affections of the flesh to which he has there paralleled it. And this view of Athan.’s meaning is favoured by the turn of his expressions. He says such a defect belongs to ‘that human nature whose property it is to be ignorant;’ §43. that ‘since He was made man, He is not ashamed, because of the flesh which is ignorant, to say, “I know not;”’ ibid. and, as here, that ‘as shewing His manhood, in that to be ignorant is proper to man, and that He had put on a flesh that was ignorant, being in which, He said according to the flesh, “I know not;”’ ‘that He might shew that as man He knows not;’ §46. that ‘as man’ (i.e. on the ground of being man, not in the capacity of man), ‘He knows not;’ ibid. and that, ‘He asks about Lazarus humanly,’ even when ‘He was on His way to raise him,’ which implied surely knowledge in His human nature. The reference to the parallel of S. Paul’s professed ignorance when he really knew, §47. leads us to the same suspicion. And so ‘for our profit as I think, did He this.’ §§48–50. The natural want of precision on such questions in the early ages was shewn or fostered by such words as οἰκονομικῶς, which, in respect of this very text, is used by S. Basil to denote both our Lord’s Incarnation, Ep. 236, 1 fin. and His gracious accommodation of Himself and His truth, Ep. 8, 6. and with the like variety of meaning, with reference to the same text, by Cyril. Trin. p. 623. and Thesaur. p. 224. (And the word dispensatio in like manner, Ben. note on Hil. x. 8.) In the latter Ep. S. Basil suggests that our Lord ‘economizes by a feigned ignorance.’ §6. And S. Cyril. Thesaur. p. 224. And even in de Trin. vi. he seems to recognise the distinction laid down just now between the natural and actual state of our Lord’s humanity; and so Hilary, Trin. ix. 62. And he gives reasons why He professed ignorance, n. 67. viz. as S. Austin words it, Christum se dixisse nescientem, in quo alios facit occultando nescientes. Ep. 180, 3. S. Austin follows him, saying, Hoc nescit quod nescienter facit. Trin. i. 23. Pope Gregory says that the text ‘is most certainly to be referred to the Son not as He is Head, but as to His body which we are.’ Ep x. 39. And S. Ambrose de fid. v. 222. And so Cæsarius, Qu. 20. and Photius Epp. p. 366. Chrysost. in Matt. Hom. 77, 3. Theodoret, however, but in controversy, is very severe on the principle of Economy. ‘If He knew the day, and wishing to conceal it, said He was ignorant, see what a blasphemy is the result. Truth tells an untruth.’ l. c, pp. 23, 4.
+- §48.
+- Matt. xxiv. 42, 44.
+- Matt. xxiv. 39.
+- Gen. vii. 1.
+- Matt. xxv. 13.
+- The mode in which Athan. here expresses himself, is as if he did not ascribe ignorance literally, but apparent ignorance, to our Lord’s soul, vid. supr. 45. n. 2; not certainly in the broad sense in which heretics have done so. As Leontius, e.g. reports of Theodore of Mopsuestia, that he considered Christ ‘to be ignorant so far, as not to know, when He was tempted, who tempted Him;’ contr. Nest. iii. (Canis. t. i. p. 579.) and Agobard of Felix the Adoptionist that he held ‘Our Lord Jesus Christ according to the flesh truly to have been ignorant of the sepulchre of Lazarus, when He said to his sisters, ‘Where have ye laid him?’ and was truly ignorant of the day of judgment; and was truly ignorant what the two disciples were saying, as they walked by the way, of what had been done at Jerusalem; and was truly ignorant whether He was more loved by Peter than by the other disciples, when He said, ‘Simon Peter, Lovest thou Me more than these?’ B. P. t. 9. p. 1177. [Cf. Prolegg. ch. iv. §5.]
+- Eph. v. 14.
+- §37.
+- Cf. 44, n. 4.
+- Luke x. 22.
+- 2 Cor. xii. 2. S. Augustine understands the passage differently, i.e. that S. Paul really did not know whether or not he was in the body. Gen. ad lit. xii. 14.
+- παρανομίαν, §2, n. 5.
+- Cf. Jerome, ‘He speaks not in ecstasy, as Montanus, Prisca, and Maximilla rave;’ Præf. in Naum. In like manner Tertullian speaks of ‘amentia, as the spiritalis vis qua constat prophetia;’ de Anim. 21. Cf. Eusebius, Hist. v. 16. Epiphanius too, noticing the failure of Maximilla’s prophecies, says, ‘Whatever the prophets have said, they spoke with understanding, following the sense.’ Hær. 48. p. 403. In the de Syn. 4. Athan. speaks of the Montanists as making a fresh beginning of Christianity; i.e. they were the first heretics who professed to prophesy and to introduce a new or additional revelation.
+- δεσποτὴς, §56, 6.
+- This expression, which repeatedly occurs in this and the following sections, surely implies that there was something economical in our Lord’s profession of ignorance. He said with a purpose, not as a mere plain fact or doctrine. [But see Prolegg. ch. iv. §5.]
+- 43, n. 9; 45, n. 3.
+- Acts i. 7.
+- Vid. Basil. Ep. 8, 6. Cyril. Thes. p. 222. Ambros. de fid. v. 212. Chrysost. and Hieron. in loc. Matt.
+- Vid. Hilar. in Matt. Comment. 26, 4; de Trin. ix. 67; Ambros. de Fid. v. c. 17. Isidor. Pelus. Epp. i. 117. Chrysost. in Matt. Hom. 77, 2 and 3.
+- Vid. Phil. iii. 13.
+- Matt. xxiv. 42; Luke xii. 40.
+- Vid. 2 Thess. ii. 1, 2.
+- Gen. iii. 9; iv. 9. This seems taken from Origen, in Matt. t. 10. §14. vid. also Pope Gregory and Chrysost. infr.
+- S. Chrysostom, S. Ambrose, and Pope Gregory, in addition to the instances in the text, refer to ‘I will go down now, and see whether they have done, &c., and if not, I will know.’ Gen. xviii. 21. ‘The Lord came down to see the city and the tower, &c.’ Gen. xi. 5. ‘God looked down from heaven upon the children of men to see, &c.’ Ps. liii. 3. ‘It may be they will reverence My Son.’ Matt. xxi. 37; Luke xx. 13. ‘Seeing a fig-tree afar off, having leaves, He came, if haply He might find, &c.’ Mark xi. 13. ‘Simon, lovest thou Me?’ John xxi. 15. vid. Ambros. de Fid. v. c. 17. Chrys. in Matt. Hom. 77, 3. Greg. Epp. x. 39. Vid. also the instances, supr. §37. Other passages may be added, such as Gen. xxii. 12. vid. Berti Opp. t. 3. p. 42. But the difficulty of the passage lies in its signifying that there is a sense in which the Father knows what the Son knows not.
+- Or. i. 8, n. 2.
+- νεανιεύησθε, vid. Decr. 18 init. de Fug. 4. b.
+- τονθορύζετε, vid. Decr. 16.
+- διεφθαρμένη, §58 fin.
+- Luke ii. 52.
+- §32, n. 7.
+- De Syn. 24, n. 9, vid. supr. §39; Orat. iv. 11.
+- It is the doctrine of the [medieval and modern] Church that Christ, as man, was perfect in knowledge from the first, as if ignorance were hardly separable from sin, and were the direct consequence or accompaniment of original sin. Cf. Aug. de Pecc. Mer. ii. 48. As to the limits of Christ’s perfect knowledge as man, Petavius observes, that we must consider ‘that the soul of Christ knew all things that are or ever will be or ever have been, but not what are only in posse, not in fact.’ Incarn. xi. 3, 6.
+- Vid. Gen. xxvi. 13.
+- Phil. iii. 13.
+- §4, n. 10.
+- Or. ii. 36, n. 4.
+- Vid. Serm. Maj. de Fid. 18.
+- Or. ii. 12, n. 4.
+- §31, n. 10.
+- It is remarkable, considering the tone of his statements in the present chapter, that here and in what follows Athan. should resolve our Lord’s advance in wisdom merely to its gradual manifestation through the flesh [but he says expressly ‘the Manhood advanced in wisdom!’] and it increases the proof that his statements are not to be taken in the letter, and as if fully brought out and settled. Naz. says the same, Ep. ad Cled. 101. p. 86. which is the more remarkable since he is chiefly writing against the Apollinarians, who considered a φανέρωσις the great end of our Lord’s coming; and Cyril. c. Nest. iii. p. 87. Theod. Hor. v. 13. On the other hand, S. Epiphanius speaks of Him as growing in wisdom as man. Hær. 77. p. 1019–24. and S. Ambrose, Incarn. 71–14. Vid. however Ambr. de fid. as quoted supr. §45, n. 2.
+- Matt. xvi. 16; xxvii. 54.
+- Or. ii. 1, n. 6.
+- Or. ii. 10, n. 7; iii. 58.
+- i. 45.
+- iii. 16, n. 8.
+- §34.
+- ii. 69, n. 3.
+- §31, n. 12.
+- 31, n. 10.
+- Or. ii. 52, n. 6.
+
+## Notes from chapter_034: Texts Explained; Twelfthly, Matthew xxvi. 39; John xii. 27, &c. Arian inferences are against the Regula Fidei, as before. He wept and the like, as man. Other texts prove Him God. God could not fear. He feared because His flesh feared.
+
+- διανοί& 139·, §26 et passim.
+- ἄνω καὶ κάτω, vid. de Decr. 14, n. 1; Or. ii. 34, n. 5.
+- John xi. 35; xii. 27; Matt. xxvi. 39; Mark xv. 34.
+- Cf. ii. 80.
+- §53, n. 2.
+- Luke xii. 4.
+- Gen. xv. 1; xxvi. 24; Exod. iv. 12, &c.; Josh. i. 6.
+- Ps. cxviii. 6.
+- Job xxxviii. 17. LXX.; De Syn. 8, below, §56.
+- John xviii. 5; x. 18.
+- Ib. x. 30.
+- ἄνθρωπον ὅλον, Orat. iv. 35 fin.
+- ἰδίαν, Orat. i. 52 fin.
+- This our Lord’s suspense or permission, at His will, of the operations of His manhood is a great principle in the doctrine of the Incarnation. Cf. Theophylact, in Joh. xi. 34. And Cyril, fragm. in Joan. p. 685. Leon. Ep. 35, 3. Aug. in Joan. xlix. 18. vid. note on §57, sub. fin. The Eutychians perverted this doctrine, as if it implied that our Lord was not subject to the laws of human nature, and that He suffered merely ‘by permission of the Word.’ Leont. ap. Canis. t. i. p. 563. In like manner Marcion or Manes said that His ‘flesh appeared from heaven in resemblance, ὡς ἠθέλησεν.’ Athan. contr. Apoll. ii. 3.
+- John x. 38; xiv. 10.
+- Or. i. 43, 44, notes; ii. 66, n. 7. Serm. Maj. de Fid. 9. Tertull. de Carn. Chr. 6.
+- §44, nn. 2, 6.
+- ii. 56, n. 5.
+- Job xxxviii. 17, LXX.
+- Vid. Matt. xxvii. 52, 53, similar passage supr. p. 88.
+- δεσποτὴν, §14, &c.
+- Vid. Matt. xxvii. 54. Vid. Or. ii. 16; 35, n. 2. Cf. Leo’s Tome (Ep. 28.) 4. Nyssen, contr. Eunom. iv. p. 161. Ambros. Epist. i. 46. n. 7. vid. Hil. Trin. x. 48. Also vid. Athan. Sent. D. fin. Serm. Maj. de Fid. 24.
+- Matt. xvi. 23, cf. §§40, 41.
+- [The human will of the Saviour is in absolute harmony with the Divine, though psychologically distinct.] Cf. Anast. Hodeg. i. p. 12.
+- It is observable that, as elsewhere we have seen Athan. speak of the nature of the Word, and of, not the nature of man as united to Him, but of flesh, humanity, &c. (vid. Or. ii. 45, n. 2.) so here, instead of speaking of two wills, he speaks of the Word’s willing and human weakness, terror, &c. In another place he says still more pointedly, ‘The will was of the Godhead alone; since the whole nature of the Word was manifested in the second Adam’s human form and visible flesh.’ contr. Apoll. ii. 10. Cf. S. Leo on the same passage: ‘The first request is one of infirmity, the second of power; the first He asked in our [character], the second in His own.…The inferior will give way to the superior,’ &c. Serm. 56, 2. vid. a similar passage in Nyssen. Antirrh. adv. Apol. 32. vid. also 31. An obvious objection may be drawn from such passages, as if the will ‘of the flesh’ were represented as contrary (vid. foregoing note) to the will of the Word. The whole of our Lord’s prayer is offered by Him as man, because it is a prayer; the first part is not from Him as man, but the second, which corrects it, from Him as God [i.e. the first part is not human as contrasted with the second]; but the former part is from the sinless infirmity of our nature, the latter from His human will expressing its acquiescence in His Father’s, that is, in His Divine Will. ‘His Will,’ says S. Greg. Naz. ‘was not contrary to God, being all deified, θεωθὲν ὅλον.’
+- νομιζομένῃ, vid. Orat. i. 10.
+- Acts v. 29.
+- John xii. 27; x. 18.
+- This might be taken as an illustration of the ut voluit supr. Or. i. 44, n. 11. And so the expressions in the Evangelists, ‘Into Thy hands I commend My Spirit,’ ‘He bowed the head,’ ‘He gave up the ghost,’ are taken to imply that His death was His free act. vid. Ambros. in loc. Luc. Hieron. in loc. Matt. also Athan. Serm. Maj. de Fid. 4. It is Catholic doctrine that our Lord, as man, submitted to death of His free will, and not as obeying an express command of the Father. Cf. S. Chrysostom on John x. 18. Theophylact. in Hebr. xii. 2; Aug. de Trin. iv. 16.
+- Ps. xvi. 10.
+- Or. ii. 65, n. 3.
+- Ib. 69, n. 3.
+- §53.
+- Thus ends the exposition of texts, which forms the body of these Orations. It is remarkable that he ends as he began, with reference to the ecclesiastical scope, or Regula Fidei, which has so often come under our notice, vid. Or. ii. 35. n. 2. 44, n. 1, as if distinctly to tell us, that Scripture did not so force its meaning on the individual as to dispense with an interpreter, and as if his own deductions were not to be viewed merely in their own logical power, great as that power often is, but as under the authority of the Catholic doctrines which they subserve. Vid. Or. iii. 18, n. 3.
+
+## Notes from chapter_035: Objections continued, as in Chapters vii.--x. Whether the Son is begotten of the Father's will? This virtually the same as whether once He was not? and used by the Arians to introduce the latter question. The Regula Fidei answers it at once in the negative by contrary texts. The Arians follow the Valentinians in maintaining a precedent will; which really is only exercised by God towards creatures. Instances from Scripture. Inconsistency of Asterius. If the Son by will, there must be another Word before Him. If God is good, or exist, by His will, then is the Son by His will. If He willed to have reason or wisdom, then is His Word and Wisdom at His will. The Son is the Living Will, and has all titles which denote connaturality. That will which the Father has to the Son, the Son has to the Father. The Father wills the Son and the Son wills the Father.
+
+- This chapter is in a very different style from the foregoing portions of this Book, and much more resembles the former two; not only in its subject and the mode of treating it, but in the words introduced, e.g. ἐπισπείρουσι, ἐπινοοῦσι, γογγύζουσι, καθ᾽ ὑμᾶς, ἄτοπον, λεξείδιον, εἷς τῶν πάντων, &c. And the references are to the former Orations.
+- See 50, n. 10; Serap. i. 18.
+- θεομάχοι, de Decr. 3, n. 1; Or. ii. 32, n. 4. Vid. Dissert. by Bucher on the word in Acts v. 39. ap. Thesaur. Theol. Phil. N. T. t. 2.
+- θεοστυγεῖς, §40.
+- §64, note.
+- Or. ii. 73, n. 7.
+- περιβομβοῦσι. De Decr. 14, n. 1; also de Fug. 2, 6. Naz. Orat. 27, 2. c.
+- S. Ignatius speaks of our Lord as ‘Son of God according to the will (θέλημα) and power of God.’ ad Smyrn. 1. S. Justin as ‘God and Son according to His will, βουλήν.’ Tryph. 127, and ‘begotten from the Father at His will, θελήσει.’ ibid. 61. and he says, δυνάμει καὶ βουλῇ αὐτοῦ. ibid. 128. S. Clement ‘issuing from the Father’s will itself quicker than light.’ Gent. 10 fin. S. Hippolytus, ‘Whom God the Father, willing, βουληθείς, begat as He willed, ὡς ἠθέλησεν. contr. Noet. 16. Origen, ἐκ θελήματος. ap. Justin. ad. Menn. vid. also cum filius charitatis etiam voluntatis. Periarch. iv. 28.
+- διανοίας interpretation, §26, n. 9.
+- Cf. Ep. Æg. 8. and supr. ii. 3. Also Letter 54 fin. Vid. supr. de Decr. 10, n. 3. And vid. Leont. contr. Nest. iii. 41. (p. 581. Canis.) He here seems alluding to the Semi-Arians, Origen, and perhaps the earlier Fathers.
+- Tatian had said θελήματι προπηδᾷ ὁ λόγος. Gent. 5. Tertullian had said, ‘Ut primum voluit Deus ea edere, ipsum primum protulit sermonem. adv. Prax. 6. Novatian, Ex quo, quando ipse voluit, Sermo filius natus est. de Trin. 31. And Constit. Apost. τὸν πρὸ αἰ& 240·νων εὐδοκί& 139· τοῦ πατρὸς γεννηθέντα. vii. 41. Pseudo-Clem. Genuit Deus voluntate præcedente. Recognit. iii. 10. Eusebius, κατὰ γνώμην καὶ προαίρεσιν βουληθεὶς ὁ θεός· ἐκ τῆς τοῦ πατρὸς βουλῆς καὶ δυνάμεως. Dem. iv. 3. Arius, θελήματι καὶ βουλῇ ὑπέστη. ap. Theod. H. E. i. 4. p. 750. vid. also de Syn. 16.
+- Prov. xii. 5, 6. LXX.
+- De Decr. 20.
+- p. 69. n. 8.
+- And so supr. de Decr. 18, ‘by what Saint have they been taught “at will?”’ That is, no one ever taught it in the sense in which they explained it; that he has just said, ‘He who says “at will” has the same meaning as he who says “Once He was not.”’ Cf. below §§61, 64, 66. Certainly as the earlier Fathers had used the phrase, so those who came after Arius. Thus Nyssen in the passage in contr. Eun. vii. referred to in the next note. And Hilar. Syn. 37. The same father says, unitate Patris et virtute. Psalm xci. 8. and ut voluit, ut potuit, ut scit qui genuit. Trin. iii. 4. And he addresses Him as non invidum bonorum tuorum in Unigeniti tui nativitate. ibid. vi. 21. S. Basil too speaks of our Lord as αὐτοζωὴν καὶ αὐτοάγαθον, ‘from the quickening Fountain, the Father’s goodness, ἀγαθότητος.’ contr. Eun. ii. 25. And Cæsarius calls Him ἀγάπην πατρός. Quæst. 39. Vid. Ephrem. Syr. adv. Scrut. R. vi. 1. Oxf. Tra. and note there. Maximus Taurin. says, that God is per omnipotentiam Pater. Hom. de trad. Symb. p. 270. ed. 1784, vid. also Chrysol. Serm. 61. Ambros. de Fid. iv. 8. Petavius refers in addition to such passages as one just quoted from S. Hilary, which speak of God as not invidus, so as not to communicate Himself, since He was able. Si non potuit, infirmus; si non voluit, invidus. August. contr. Maxim. iii. 7.
+- Matt. iii. 17; Ps. xlv. 1; John i. 1; Ps. xxxvi. 9; Heb. i. 3; Phil. ii. 26; Col. i. 15.
+- προηγουμένην and 61 fin. The antecedens voluntas has been mentioned in Recogn. Clem. supr. note 11. For Ptolemy vid. Epiph. Hær. p. 215. The Catholics, who allowed that our Lord was θελήσει, explained it as a σύνδρομος θέλησις, and not a προηγουμένη; as Cyril. Trin. ii. p. 56. And with the same meaning S. Ambrose, nec voluntas ante Filium nec potestas. de Fid. v. 224. And S. Gregory Nyssen, ‘His immediate union, ἄμεσος συνάφεια, does not exclude the Father’s will, βούλησιν, nor does that will separate the Son from the Father.’ contr. Eunom. vii. p. 206, 7. vid. the whole passage. The alternative which these words, σύνδρομος and προηγουμένη, expressed was this; whether an act of Divine Purpose or Will took place before the Generation of the Son, or whether both the Will and the Generation were eternal, as the Divine Nature was eternal. Hence Bull says, with the view of exculpating Novatian, Cum Filius dicitur ex Patre, quando ipse voluit, nasci. Velle illud Patris æternum fuisse intelligendum. Defens. F. N. iii. 8. §8.
+- προβάλλειν, de Syn. 16, n. 8.
+- ἐπιγέγονε, Or. i. 25, 28 fin. iii. 6.
+- Ps. cxv. 3; cxi. 2. LXX.; cxxxv. 6.
+- Cf. ii. n. 1.
+- Cf. ii. 18–43.
+- 1 Cor. i. 1, &c.
+- Eph. i. 5.
+- ii. 31 seqq.
+- James i. 18.
+- 1 Thess. v. 18.
+- 64, note 4.
+- Thus he makes the question a nugatory one, as if it did not go to the point, and could not be answered, or might be answered either way, as the case might be. Really Nature and Will go together in the Divine Being, but in order, as we regard Him, Nature is first, Will second, and the generation belongs to Nature, not to Will. And so supr. Or. i. 29; ii. 2. In like manner S. Epiphanius, Hær. 69, 26. vid. also Ancor. 51. vid. also Ambros. de Fid. iv. 4. vid. others, as collected in Petav. Trin. vi. 8. §§14–16.
+- Two distinct meanings may be attached to ‘by will’ (as Dr. Clark observes, Script. Doct. p. 142. ed. 1738), either a concurrence or acquiescence, or a positive act. S. Cyril uses it in the former sense, when he calls it σύνδρομος, as quoted §60, n. 1; and when he says (with Athan. infr.) that ‘the Father wills His own subsistence, θεληγής ἐστι, but is not what He is from any will, ἐκ βουλήσεως τινός,’ Thes. p. 56; Dr. Clark would understand it in the latter sense, with a view of inferring that the Son was subsequent to a Divine act, i.e. not eternal; but what Athan. says leads to the conclusion, that it does not matter which sense is taken. He does not meet the Arian objection, ‘if not by will therefore by necessity,’ by speaking of a concomitant will, or merely saying that the Almighty exists or is good, by will, with S. Cyril, but he says that ‘nature transcends will and necessity also.’ Accordingly, Petavius is even willing to allow that the ἐκ βουλῆς is to be ascribed to the γέννησις in the sense which Dr. Clark wishes, i.e. he grants that it may precede the γέννησις, i.e. in order, not in time, in the succession of our ideas, Trin. vi. 8, §§20, 21; and follows S. Austin, Trin. xv. 20. in preferring to speak of our Lord rather as voluntas de voluntate, than, as Athan. is led to do, as the voluntas Dei.
+- Vid. Or. i. 25, n. 2. Also Serap. i. 15, 16 init. 17, 20; iv. 8, 14. Ep. Æg. 11 fin. Didym. Trin. iii. 3. p. 341. Ephr. Syr. adv. Hær. Serm. 55 init. (t. 2. p. 557.) Facund. Tr. Cap. iii. 3 init.
+- ἐπιγεγονώς, §60, n. 3.
+- λογίσασθαί τινα βούλησιν, as §66 (Latin version inexact).
+- ἀγαθοῦ πατρὸς ἀγαθὸν βούλημα. Clem. Ped. iii. circ. fin. σοφία, χρηστότης, δύναμις, θέλημα παντοκρατορικόν. Strom. v. p. 547. Voluntas et potestas patris. Tertull. Orat. 4. Natus ex Patri quasi voluntas ex mente procedens. Origen. Periarch. i. 2. §6. S. Jerome notices the same interpretation of ‘by the will of God’ in the beginning of Comment. in Ephes. But cf. Aug. Trin. xv. 20. And so Cæsarius, ἀγάπη ἐξ ἀγάπης. Qu. 39.
+- Prov. viii. 14.
+- 1 Cor. i. 24.
+- ζῶσα βουλή. supr. Ορ. ii. 2. Cyril in Joan. p. 213. ζῶσα δύναμις. Sabell. Greg. 5. c. ζῶσα εἴκων. Naz. Orat. 30, 20. c. ζῶσα ἐνέργεια. Syn. Antioch. ap. Routh. Reliqu. t. 2. p. 469. ζῶσα ἴσχυς. Cyril. in Joan. p. 951. ζῶσα σοφία. Origen. contr. Cels. iii. fin. ζῶν λόγος. Origen. ibid. ζῶν ὄργανον (heretically) Euseb. Dem. iv. 2.
+- Is. ix. 6.
+- Or. ii. 33, n. 12.
+- Ps. lxxiii. 23, 24.
+- δι᾽ ἑτέρου τινος. This idea has been urged against the Arians again and again, as just above, §61; e.g. de Decr. 8, 24; Or. i. 15, below 65, sub. fin. vid. also Epiph. Hær. 76. p. 951. Basil. contr. Eunom. ii. 11. c. 17, a. &c.
+- §60.
+- πολυκέφαλος αἵρεσις. And so πολυκ. πανουργία, §62. The allusion is to the hydra, with its ever-springing heads, as introduced §58, n. 5. and with a special allusion to Asterius who is mentioned, §60, and in de Syn. 18. is called πολυκ. σοφιστής.
+- Or. ii. 43, n. 4.
+- §16, n. 4.
+- Or. i. 57; ii. 23.
+- περὶ τὸν θεόν. vid. de Decr. 22, n. 1; Or. i. 15. Also Orat. i. 27, where (n. 2 a.), it is mistranslated. Euseb. Eccl. Theol. iii. p. 150. vid. de Syn. 34, n. 7.
+- ἕξιν. vid. Or. ii. 38, n. 6; iv. 2, n. 7.
+- συμβαινούσαν καὶ ἀποσυμβαινούσαν, vid. de Decr. 11, n. 7, and 22, n. 9, σύμβαμα, Euseb. Eccl. Theol. iii. p. 150. in the same, though a technical sense. vid. also Serap. i. 26; Naz. Orat. 31, 15 fin.
+- Acts viii. 20.
+- Prov. iii. 19; Ps. xxxiii. 6; cxxxv. 6, cxv. 3; 1 Thess. v. 18.
+- Read ‘a word,’ cf. p. 394, n. 6.
+- De Syn. 53, n. 9.
+- οὐσία and ὑπόστασις are in these passages made synonymous; and so infr. Orat. iv. 1, f. And in iv. 33 fin. to the Son is attributed ἡ πατρικὴ ὑπόστασις. Vid. also ad Afros. 4. quoted supr. Exc. A, pp. 77, sqq. ῾Υπ. might have been expected too in the discussion in the beginning of Orat. iii. did Athan. distinguish between them. It is remarkable how seldom it occurs at all in these Orations, except as contained in Heb. i. 3. Vid. also p. 70, note 13. Yet the phrase τρεῖς ὑποστάσεις is certainly found in Illud Omn. fin. and in Incarn. c. Arian. 10. (if genuine) and apparently in Expos. Fid. 2. Vid. also Orat. iv. 25 init.
+- Heb. i. 3.
+- John iii. 35; v. 20.
+- 63, n. 3.
+- Or. i. 14, n. 4; ii. 2, n. 3.
+- Ps. xlv. 1; John xiv. 10.
+- §2, n. 6, &c.
+- De Decr. i. n. 6.
+- Or. i. 26.
+- τῆς οὐσίας ὅμοια, vid. Or. i. 21, n. 8. Also ii. 42, b. iii. 11, 14 sub. fin., 17, n. 5.
+- Or. ii. 1, n. 13.
+- 65, n. 8.
+- De Decr. 3, n. 2; Orat. i. 27, ii. 4; Apol. c. Ar. 36.
+- Cf. 63, n. 9.
+- John x. 38, 30; xiv. 9; cf. §5, n. 3.
+- Ps. cxlvi. 8.
+
+## Notes from chapter_036: Excursus C. Introductory to the Fourth Discourse against the Arians.
+
+- The above Excursus is substituted for the longer introduction of Newman (republished in Latin in his Tracts, Theological and Ecclesiastical, 1872), and is in the main a condensation of the more recent and final discussion of Zahn (Marcellus, 1867, pp. 198 seqq.). The result of the latter is to confirm the main contention of Newman, viz. that the system, rather than the person, of Marcellus is throughout in view. Earlier discussions pointing the same way are cited: ‘In Eusebii contra Marcellum libros Observationes, auctore K.S.C.,’ Lips. 1787 (cited by Newman); Rettberg, Marcelliana, Præf. p. 7; Kuhn, Kathol. Dogm. ii. p. 344, note 1 (by Zahn).
+- The Articles Sabellianism and Sabellius (both sub. fin.) in D.C.B. vol. iv., state the contrary, but the present writer follows the standard discussion of Zahn, of which the learned articles in question do not seem to take account.
+
+## Notes from chapter_038: The substantiality of the Word proved from Scripture. If the One Origin be substantial, Its Word is substantial. Unless the Word and Son be a second Origin, or a work, or an attribute (and so God be compounded), or at the same time Father, or involve a second nature in God, He is from the Father's Essence and distinct from Him. Illustration of John x. 30, drawn from Deut. iv. 4.
+
+- John i. 1.
+- Rom. ix. 5.
+- Exod. iii. 14.
+- 1 Cor. xiv. 9.
+- Or. ii. 7.
+- Or. ii. 19, n. 3, and below, §4.
+- §9.
+- Cf. ad Afros. 8.
+- Cf. Euseb. Eccl. Theol. p. 121. His opinion was misstated supr., p. 164 sq. note 9.
+- Cf. ii. 38, n. 2.
+- Cf. i. 52, n. 1.
+- John x. 30.
+- Ib. xiv. 10.
+- Or. i. 19, n. 5.
+- John i. 3; Ps. civ. 24.
+- John i. 14.
+- §2.
+- §9, fin.
+- §10.
+- John xiv. 20.
+- iii. 66, n. 3.
+- Ps. cxix. 91.
+- Or. ii. 2, n. 3.
+- Or. ii. 41; iii. 11, n. 4.
+- Deut. iv. 4.
+- i. 26, n. 2.
+- Deut. iv. 7, LXX.
+- Jer. xxiii. 23, LXX.
+- Deut. xiii. 4.
+
+## Notes from chapter_039: When the Word and Son hungered, wept, and was wearied, He acted as our Mediator, taking on Him what was ours, that He might impart to us what was His.
+
+- Matt. xxviii. 18; John x. 18; Phil. ii. 9; Eph. i. 20.
+- De Decr. 14; Or. ii. 8, 9.
+- Or. iii. 33, n. 6, and 34.
+- Or. i. 43.
+- Or. i. 43; ii. 65, 67.
+- Or. i. 42, 45.
+- Or. i. 48; iii. 38.
+- Or. i. 41, 42.
+- John i. 14.
+- iii. 38.
+- Or. ii. 60; iii. 37.
+- John xvii. 7–9.
+- Phil. ii. 9.
+- John xvii. 7, 8.
+
+## Notes from chapter_040: Arians date the Son's beginning earlier than Marcellus, &c.
+
+- Euseb. c. Marcell. pp. 6, 32, 49, &c. &c.
+
+## Notes from chapter_041: Unless Father and Son are two in name only, or as parts and so each imperfect, or two gods, they are coessential, one in Godhead, and the Son from the Father.
+
+- John x. 30.
+- Here again is the word ὁμοούσιον. Contrast the language of Orat. iii. when commenting on the same text, in the same way; e.g. ἓν τῇ ἰδιότητι καὶ οἰκειότητι τῆς φύσεως, καὶ τῇ ταὐτότητι τῆς μιᾶς θεότητος, §4.
+- Cf. Or. iii. 10, note 4.
+
+## Notes from chapter_042: Marcellus and his disciples, like Arians, say that the Word was, not indeed created, but issued, to create us, as if the Divine silence were a state of inaction, and when God spake by the Word, He acted; or that there was a going forth and return of the Word; a doctrine which implies change and imperfection in Father and Son.
+
+- De Syn. 24, n. 9; Or. i. 14, n. 7.
+- John xiv. 10.
+- i. 21, n. 1.
+- ii. 19, n. 3.
+- ὁμοούσιος, 9, n. 2.
+- παῦλα. cf. ii. 34, 35.
+- εἰς ἄπειρον, ii. 68.
+
+## Notes from chapter_043: Such a doctrine precludes all real distinctions of personality in the Divine Nature. Illustration of the Scripture doctrine from 2 Cor. vi. 11, &c.
+
+- i.e. Marcellus, cf. §§14, 25, &c.
+- Cf. §25.
+- 2 Cor. vi. 12, 13.
+- Ib. vi. 11.
+- Gen. ix. 27, LXX.
+- ἐνέργεια [Prolegg. ch. ii. §3 (2) c.]
+- Or. i. 19.
+
+## Notes from chapter_044: Since the Word is from God, He must be Son. Since the Son is from everlasting, He must be the Word; else either He is superior to the Word, or the Word is the Father. Texts of the New Testament which state the unity of the Son with the Father; therefore the Son is the Word. Three hypotheses refuted--1. That the Man is the Son; 2. That the Word and Man together are the Son; 3. That the Word became Son on His incarnation. Texts of the Old Testament which speak of the Son. If they are merely prophetical, then those concerning the Word may be such also.
+
+- Vid. §20.
+- Vid. §21.
+- Vid. §22 fin.
+- Cf. Ritt. and Prell. (Ed. 5) §398 (?).
+- §§8, 13.
+- Cf. i. 29.
+- Or. i. 14, n. 4.
+- John i. 18.
+- Matt. xi. 27.
+- John x. 32–38
+- John xii. 45; Matt. x. 40; John xii. 46–48.
+- John xv. 22.
+- John xii. 47.
+- Ib. iii. 16–19.
+- Ib. iii. 18, 19.
+- Ib. xxii. 45.
+- Ib. i. 9.
+- Ib. xxii. 36, 46.
+- Ib. i. 8.
+- Ib. i. 10.
+- John x. 30; i. 18; xii. 45.
+- Ib. xiv. 9–13.
+- John viii. 58.
+- Vid. Matt. i. 17
+- John iii. 36.
+- Cf. iii. 11, n. 1.
+- John v. 17; xvi. 28.
+- Or. ii. 60. n. 5.
+- Gal. iv. 6.
+- Below, §29.
+- Is. i. 2, LXX.; Gen. vi. 2; Deut. xxxii. 6
+- Or. ii. 19, n. 3.
+- Matt. xi. 27; John i. 18.
+- John xiv. 9.
+- 1 Sam. ii. 27, LXX.
+- Cf. i. 53, n. 7; iii. 35, n. 5.
+- John x. 30; i. 18; xiv. 9.
+- Ps. ii. 7.
+- Ib. ix. title xlv. title.
+- Is. v. 1.
+- Ps. cx. 3, LXX.
+- Prov. viii. 25, LXX.; Dan. iii. 25.
+- Cf. Exp. in Ps. xcii.
+- Ps. xxxiii. 6; xciii. 1; xlv. 1; Matt. iii. 17.
+- Gen. xxii. 2.
+
+## Notes from chapter_045: Marcellian illustration from 1 Cor. xii. 4, refuted.
+
+- §13.
+- ὑποστάσει, iii. 65, n. 9.
+- i.e. Marcellus.
+- (1 Cor. xii. 4.) So Marcellus, §13.
+- §21.
+- ii. 24, n. 6; iv. 11, n. 4.
+
+## Notes from chapter_046: That the Son is the Co-existing Word, argued from the New Testament. Texts from the Old Testament continued; especially Ps. cx. 3. Besides, the Word in Old Testament may be Son in New, as Spirit in Old Testament is Paraclete in New. Objection from Acts x. 36; answered by parallels, such as 1 Cor. i. 5. Lev. ix. 7. &c. Necessity of the Word's taking flesh, viz. to sanctify, yet without destroying, the flesh.
+
+- 1 John i. 1, 2.
+- Ib. v. 20.
+- John i. 1.
+- Ib. xiv. 6.
+- Ib. i. 18.
+- ii. 31, n. 4.
+- Ps. lxxiv. 11, LXX.
+- Vid. Is. lxvi. 2; Deut. vii. 8.
+- Ps. lxxvii. 10, LXX.; xlv. title.
+- Ib. cx. 3, LXX.
+- §24.
+- Ps. cxix. 73; cxlviii. 5.
+- ἐξαιρέτου, ii. 19, n. 6.
+- Ps. xxii. 9.
+- Rev. xxii. 13–17
+- Cf. i. 39, n. 4.
+- Ib. xiv. 26.
+- Ib. i. 14.
+- μοῦνος ἐ& 241·ν ἀγαπητός, line 365.
+- Cf. ii. 1, n. 13.
+- Acts x. 36.
+- 1 Cor. i. 7, 8.
+- Lev. ix. 7.
+- Cf. iii. 29, init.
+- John i. 14.
+- ii. 44, n. 1.
+- 1 Cor. i. 24.
+- 2 Cor. v. 4.
+- John xi. 25.
+- Luke i. 35.
+- Matt. xxviii. 19.
+- Cf. ii. 53, n. 4.
+- σαθρωθέντα, cf. ii. 66, n. 7.
+- Vid. 2 Esdr. vii. 28, 29; Acts iii. 20.
+- Prov. ix. 1.
+- Heb. iii. 6.
+- John ii. 19.
+- Vid. Ps. cxxvii. 1.
+- Vid. Matt. vii. 25; xvi. 18.
+- ἐκείνων, John x. 33
+- De Decr. 1; Or. i. 4, iii. 27; de Syn. 50.
+- Eph. iv. 20–24
+- Acts x. 38; ii. 22.
+- Acts xvii. 31.
+- John x. 30; xiv. 9.
+- ξυνωρίς.
+- Luke xxiv. 39.
+- Ib. xxiv. 42, 43, vid. Wetstein in loc.
+- John xx. 27.
+- Cf. iii. 33, n. 5.
+- Vid. 1 John i. 1
+- i.e. τὸν Χρ. vid. Matt. xxvi. 26.
+- Or. i. 47, n. 11.
+- John vi. 44, viii. 42.
+- §35, line 8.
+- De Syn. 27 (15).
+- ἐνεργεία, §14, n. 5.
+
+## QA G018 omitted heading-only source pages
+
+Recorded: 2026-05-24T18:44:26Z
+
+The following source pages were removed from the primary chapter lane because they contained only frontmatter and headings after cleanup. Source URLs remain here and in the manifest/source cache; no source wording was discarded.
+
+- `chapters/chapter_001.md` — Against the Arians. (Orationes contra Arianos IV.) — https://ccel.org/ccel/schaff/npnf204.xxi.ii.html
+- `chapters/chapter_002.md` — Discourse I — https://ccel.org/ccel/schaff/npnf204.xxi.ii.i.html
+- `chapters/chapter_017.md` — Discourse II — https://ccel.org/ccel/schaff/npnf204.xxi.ii.iii.html
+- `chapters/chapter_027.md` — Discourse III — https://ccel.org/ccel/schaff/npnf204.xxi.ii.iv.html
+- `chapters/chapter_037.md` — Discourse IV — https://ccel.org/ccel/schaff/npnf204.xxi.ii.vi.html

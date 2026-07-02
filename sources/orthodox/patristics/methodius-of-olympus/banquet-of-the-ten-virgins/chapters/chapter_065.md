@@ -1,0 +1,19 @@
+---
+title: The Virgins, the Righteous Ancients; The Church, the One Only Spouse, More
+  Excellent Than the Others.
+author: Methodius of Olympus
+work: The Banquet of the Ten Virgins
+source: ANF06 (CCEL public-domain source layer)
+source_url: https://ccel.org/ccel/schaff/anf06.xi.iii.viii.vii.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-26T04:16:16Z'
+no_ingestion_performed: true
+sequence: 65
+---
+
+# The Virgins, the Righteous Ancients; The Church, the One Only Spouse, More Excellent Than the Others.
+
+Chapter VII.—The Virgins, the Righteous Ancients; The Church, the One Only Spouse, More Excellent Than the Others.
+
+Now he calls by the name of virgins, who belong to a countless assembly, those who, being inferior to the better ones, have practised righteousness, and have striven against sin with youthful and noble energy. But of these, neither the queens, nor the concubines, nor the virgins, are compared to the Church. For she is reckoned the perfect and chosen one beyond all these, consisting and composed of all the apostles, the Bride who surpasses all in the beauty of youth and virginity. Therefore, also, she is blessed and praised by all, because she saw and heard freely what those desired to see, even for a little time, and saw not, and to hear, but heard not. For “blessed,” said our Lord to His disciples, “are your eyes, for they see; and your ears, for they hear. For verily I say unto you, That many prophets have desired to see those things which ye see, and have not seen them; and to hear those things which ye hear, and have not heard them.” For this reason, then, the prophets count them blessed, and admire them, because the Church was thought worthy to participate in those things which they did not attain to hear or see. For “there are threescore queens, and fourscore concubines, and virgins without number. My dove, my undefiled, is but one.”

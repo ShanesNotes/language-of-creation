@@ -1,0 +1,58 @@
+saint: Maximus the Confessor
+saint_slug: maximus-the-confessor
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2026/01/21/100249-venerable-maximus-the-confessor
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Venerable Maximus the Confessor.
+- source: CatholicLibrary PG91 table of contents
+  url: https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+  accessed_at: '2026-05-24'
+  evidence: PG91 table of contents maps this text as Hymni Varii.
+authorship_tier: tier_a_direct
+work_title: Hymni Varii
+work_slug: hymni-varii
+genre: hymnography
+language_original: grc
+language_text: grc
+translator: ''
+edition: Migne Patrologia Graeca 91 / CatholicLibrary public HTML recovered text / DCO image PDF provenance
+translation_context: original_language_text_no_translation_generated
+source_urls:
+- https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+download_urls:
+- https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 5
+file_layout: single
+raw_files:
+- path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Hymni_(MPG_091_1417_1424),_GM.pdf
+  sha256: 40da72ec4a90c1153896f326c7a7ee0462f1f6364f092bc3bfeabbac36f70815
+  bytes: 1034768
+- path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Hymni_(MPG_091_1417_1424),_GM.txt
+  sha256: 009391559b2777d7003b4a8f2ac076416b66eee634361c208c85dae6d174cda0
+  bytes: 4
+- path: .local/patristics_raw/g011/maximus-the-confessor/hymni-varii-catholiclibrary-pg91-fragments.jsonl
+  sha256: d70f33d39be9c8f904e7167ffac4ddac0fda181ba51bbc88f38c9535933a8bf6
+  bytes: 34285
+cleaned_files:
+- path: text.md
+  sha256: e7080ed01036ad3091e4a2f98a3811d03c4c12fef636c554c481ef810c8f4cf1
+- path: notes.md
+  sha256: 9c859f0b791c486842341f4b9063c2bb2b2ccf2b0480616f4f59ed75aa93812d
+cleanup_status: cleaned
+cleanup_operations:
+- dco_pg91_image_pdf_retained_as_local_provenance
+- catholiclibrary_pg91_html_fragments_downloaded
+- original_greek_blocks_filtered_from_parallel_greek_latin_layout
+- latin_translation_and_editorial_apparatus_separated_to_notes_policy
+- markdown_normalized
+notes_policy: Latin parallel translation and Migne editorial apparatus documented in notes.md; original
+  Greek body only promoted
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+candidate_id: CAND-0032
+dco_source_label: Hymni (MPG 091 1417-1424)
+generated_at: '2026-05-24T15:13:55Z'

@@ -1,0 +1,86 @@
+saint: Athanasius of Alexandria
+saint_slug: athanasius-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/201540/05/02/101269-saint-athanasius-the-great-patriarch-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Athanasius of Alexandria; this batch records a normally downloadable public
+    CCEL/NPNF source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: Encyclical Letter
+work_slug: encyclical-letter
+genre: letter
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-04 Athanasius: Select Works and Letters (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf204.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.pdf
+source_page_count: 8
+source_page_sha256: a817387c8edaaff98768e30c0b9499fd041823ab25cb2f5e08e898b71462225f
+source_pages:
+- title: Epistola Encyclica. (Encyclical Letter.)
+  url: https://ccel.org/ccel/schaff/npnf204.xii.ii.html
+- title: Circular Letter.
+  url: https://ccel.org/ccel/schaff/npnf204.xii.ii.i.html
+- title: Violent and Uncanonical Intrusion of Gregory.
+  url: https://ccel.org/ccel/schaff/npnf204.xii.ii.ii.html
+- title: Outrages which took place at the time of Gregory's arrival.
+  url: https://ccel.org/ccel/schaff/npnf204.xii.ii.iii.html
+- title: Outrages on Good Friday and Easter Day, 339.
+  url: https://ccel.org/ccel/schaff/npnf204.xii.ii.iv.html
+- title: Retirement of Athanasius, and tyranny of Gregory and Philagrius.
+  url: https://ccel.org/ccel/schaff/npnf204.xii.ii.v.html
+- title: All the above illegalities were carried on in the interest of Arianism.
+  url: https://ccel.org/ccel/schaff/npnf204.xii.ii.vi.html
+- title: Appeal to the bishops of the whole Church to unite against Gregory.
+  url: https://ccel.org/ccel/schaff/npnf204.xii.ii.vii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf204.pdf
+  sha256: de5e95573b7910292b4b07c02b5cfd834fe63dd5daf4056e9a947c96cb81bc75
+  bytes: 11963985
+- path: .local/patristics_raw/g017/athanasius-of-alexandria/encyclical-letter/raw_manifest.json
+  sha256: 72023cbab6ac0d9dd5bb74b730ad5210a8245dbc542805c7e485d9c28ed14224
+  bytes: 2054
+cleaned_files:
+- path: chapters/chapter_002.md
+  sha256: cff7cb25ca182912a26a8e548c46e2b6c3c9396402047ce0b8b37f8bc225832c
+- path: chapters/chapter_003.md
+  sha256: 6939dca26da2fa9cbd60c6705e04db84b8de380fab8d0b57b7bd5fa214fe7294
+- path: chapters/chapter_004.md
+  sha256: ae82dde0ea4b13461b110ab38b660a5df3aa889c9f721118be5b7268f501cc61
+- path: chapters/chapter_005.md
+  sha256: 149a00dcfcc91ebc53f620941d14c2d45858a99b5e20e43578c9f0af32eeeaf1
+- path: chapters/chapter_006.md
+  sha256: 3a1b27965f57a5cd8563d386f01b27f77e536c7bf3898785bc3040e13bea2a5c
+- path: chapters/chapter_007.md
+  sha256: 70d0aa9c0a0926abd15e9e4754074ac9f0d6747c296c98f1d2c3f847f73947b2
+- path: chapters/chapter_008.md
+  sha256: b396c422940e951d80df4c2c8b3b49d1e0098a1b6751c36044526b551d167a45
+- path: notes.md
+  sha256: cb93ad87975f5bbcd51bd85a65b2f04ea06420e82fcb5cad4e2ae634f457c633
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g018_heading_only_primary_pages_pruned_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Athanasius of Alexandria in a public-domain CCEL/NPNF translation.
+generated_at: '2026-05-24T17:55:20Z'
+content_qa:
+  heading_only_chapters_pruned: 1
+  checked_at: '2026-05-24T18:44:26Z'
+  run_id: G018

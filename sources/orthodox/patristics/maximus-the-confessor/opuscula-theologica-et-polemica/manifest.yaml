@@ -1,0 +1,58 @@
+saint: Maximus the Confessor
+saint_slug: maximus-the-confessor
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2026/01/21/100249-venerable-maximus-the-confessor
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Venerable Maximus the Confessor.
+- source: CatholicLibrary PG91 table of contents
+  url: https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+  accessed_at: '2026-05-24'
+  evidence: PG91 table of contents maps this text as Opuscula Theologica et Polemica.
+authorship_tier: tier_a_direct
+work_title: Opuscula Theologica et Polemica
+work_slug: opuscula-theologica-et-polemica
+genre: theological_polemical_texts
+language_original: grc
+language_text: grc
+translator: ''
+edition: Migne Patrologia Graeca 91 / CatholicLibrary public HTML recovered text / DCO image PDF provenance
+translation_context: original_language_text_no_translation_generated
+source_urls:
+- https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+download_urls:
+- https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 5
+file_layout: single
+raw_files:
+- path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Ad_Presbyterum_Marinum_(MPG_091_0009_0286),_GM.pdf
+  sha256: 18f275b364e431395cde317f23b1345812165b4900306cc3d912cf479b802832
+  bytes: 41231590
+- path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Ad_Presbyterum_Marinum_(MPG_091_0009_0286),_GM.txt
+  sha256: cfb88cff69c6ee34e30a3b3d6a5a60b6d3b26d8e2f505653a159589d3b908b0f
+  bytes: 142
+- path: .local/patristics_raw/g011/maximus-the-confessor/opuscula-theologica-et-polemica-catholiclibrary-pg91-fragments.jsonl
+  sha256: ab5609d8652c4d6e3093e5237589cdd02d4ea574353b40793607238d1c300f0e
+  bytes: 1014892
+cleaned_files:
+- path: text.md
+  sha256: 0fc3ad3f1773b9fddb96f7c1f39f5bfff925440d378888bab6e2a031e080af25
+- path: notes.md
+  sha256: b3f28bb7a2e79dd608573630522e432b9882f2ebbfed7e49cceb845bfc3ce5e1
+cleanup_status: cleaned
+cleanup_operations:
+- dco_pg91_image_pdf_retained_as_local_provenance
+- catholiclibrary_pg91_html_fragments_downloaded
+- original_greek_blocks_filtered_from_parallel_greek_latin_layout
+- latin_translation_and_editorial_apparatus_separated_to_notes_policy
+- markdown_normalized
+notes_policy: Latin parallel translation and Migne editorial apparatus documented in notes.md; original
+  Greek body only promoted
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+candidate_id: CAND-0032
+dco_source_label: Ad Presbyterum Marinum / Opuscula Theologica et Polemica (MPG 091 0009-0286)
+generated_at: '2026-05-24T15:13:55Z'

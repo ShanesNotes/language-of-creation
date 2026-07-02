@@ -1,0 +1,82 @@
+saint: Athanasius of Alexandria
+saint_slug: athanasius-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/201540/05/02/101269-saint-athanasius-the-great-patriarch-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Athanasius of Alexandria; this batch records a normally downloadable public
+    CCEL/NPNF source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: Defence Against the Arians
+work_slug: defence-against-the-arians
+genre: apologetic_treatise
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-04 Athanasius: Select Works and Letters (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf204.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.pdf
+source_page_count: 8
+source_page_sha256: ef9f737e70423c419720e3639f52ca013ad10e067f19270e78d7924305e8068c
+source_pages:
+- title: Apologia Contra Arianos. (Defence Against the Arians.)
+  url: https://ccel.org/ccel/schaff/npnf204.xiii.ii.html
+- title: Part I
+  url: https://ccel.org/ccel/schaff/npnf204.xiii.ii.i.html
+- title: Letter of Julius to the Eusebians at Antioch.
+  url: https://ccel.org/ccel/schaff/npnf204.xiii.ii.i.ii.html
+- title: Letters of the Council of Sardica to the Churches of Egypt and of Alexandria, and to all Churches.
+  url: https://ccel.org/ccel/schaff/npnf204.xiii.ii.i.iii.html
+- title: Imperial and Ecclesiastical Acts in Consequence of the Decision of the Council of Sardica.
+  url: https://ccel.org/ccel/schaff/npnf204.xiii.ii.i.iv.html
+- title: Part II
+  url: https://ccel.org/ccel/schaff/npnf204.xiii.ii.ii.html
+- title: Documents connected with the charges of the Meletians against S. Athanasius.
+  url: https://ccel.org/ccel/schaff/npnf204.xiii.ii.ii.i.html
+- title: Documents connected with the Council of Tyre.
+  url: https://ccel.org/ccel/schaff/npnf204.xiii.ii.ii.ii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf204.pdf
+  sha256: de5e95573b7910292b4b07c02b5cfd834fe63dd5daf4056e9a947c96cb81bc75
+  bytes: 11963985
+- path: .local/patristics_raw/g017/athanasius-of-alexandria/defence-against-the-arians/raw_manifest.json
+  sha256: 7d1c7fa6f733e35492b5cad5af1a35868c01ac40c764bc1fe197f29ecac4a08b
+  bytes: 2089
+cleaned_files:
+- path: chapters/chapter_003.md
+  sha256: cb73f7034cb7e7b84f4c72171fb3cdfd6740c1239b002975a51f8d3b8813a487
+- path: chapters/chapter_004.md
+  sha256: 7ad2cec112da76f66db45b44ba422f25b532ba7ee6535b4dfaa28ec837856a8a
+- path: chapters/chapter_005.md
+  sha256: 95c99dd6efdac44494381c19526371bb36a988a92f9e0f0109d63f434f44662d
+- path: chapters/chapter_007.md
+  sha256: 419dd512431103e910237418734366d878622b680b3712c719ee03d29f631917
+- path: chapters/chapter_008.md
+  sha256: 9800a61b215152ba62d11a670d1141ae708faf215417aff921cf99b04ca7cb53
+- path: notes.md
+  sha256: ea13aec7b239401434636a60d4051615325d7c68c899fa245397063f44d3aaf3
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g018_heading_only_primary_pages_pruned_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Athanasius of Alexandria in a public-domain CCEL/NPNF translation.
+generated_at: '2026-05-24T17:55:20Z'
+content_qa:
+  heading_only_chapters_pruned: 3
+  checked_at: '2026-05-24T18:44:26Z'
+  run_id: G018

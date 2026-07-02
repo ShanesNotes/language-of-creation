@@ -1,0 +1,55 @@
+saint: Athanasius of Alexandria
+saint_slug: athanasius-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/201540/05/02/101269-saint-athanasius-the-great-patriarch-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Athanasius of Alexandria; this batch records a normally downloadable public
+    CCEL/NPNF source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: Defence of Dionysius
+work_slug: defence-of-dionysius
+genre: dogmatic_treatise
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-04 Athanasius: Select Works and Letters (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf204.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.pdf
+source_page_count: 1
+source_page_sha256: e73a41000bbf20fb3385502b7b597b4ddbc4096bf1be9c61a8f1fca827747a0f
+source_pages:
+- title: De Sententia Dionysii. (Defence of Dionysius.)
+  url: https://ccel.org/ccel/schaff/npnf204.xv.ii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf204.pdf
+  sha256: de5e95573b7910292b4b07c02b5cfd834fe63dd5daf4056e9a947c96cb81bc75
+  bytes: 11963985
+- path: .local/patristics_raw/g017/athanasius-of-alexandria/defence-of-dionysius/raw_manifest.json
+  sha256: 6fadbe1af7bbc9c85f8630df541293b0ce8645e3ffac0dcb52294d14df633572
+  bytes: 533
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: e4a345d496668f50415144c89a84f456179252b2b2371968cacf60e0a765f83b
+- path: notes.md
+  sha256: e0ec72dbd8d195188223985e0107f3fc356cf3cbade5086f103dc52514248fd5
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Athanasius of Alexandria in a public-domain CCEL/NPNF translation.
+generated_at: '2026-05-24T17:55:20Z'

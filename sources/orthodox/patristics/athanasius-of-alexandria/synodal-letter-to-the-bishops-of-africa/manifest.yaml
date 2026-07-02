@@ -1,0 +1,55 @@
+saint: Athanasius of Alexandria
+saint_slug: athanasius-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/201540/05/02/101269-saint-athanasius-the-great-patriarch-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Athanasius of Alexandria; this batch records a normally downloadable public
+    CCEL/NPNF source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: Synodal Letter to the Bishops of Africa
+work_slug: synodal-letter-to-the-bishops-of-africa
+genre: synodal_letter
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-04 Athanasius: Select Works and Letters (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf204.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.pdf
+source_page_count: 1
+source_page_sha256: c3e9163d7170953ab6b6790ec682cacf02a87636f04eb676d2afa978ec508e8e
+source_pages:
+- title: Synodal Letter to the Bishops of Africa. (Ad Afros Epistola Synodica.)
+  url: https://ccel.org/ccel/schaff/npnf204.xxiv.ii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf204.pdf
+  sha256: de5e95573b7910292b4b07c02b5cfd834fe63dd5daf4056e9a947c96cb81bc75
+  bytes: 11963985
+- path: .local/patristics_raw/g017/athanasius-of-alexandria/synodal-letter-to-the-bishops-of-africa/raw_manifest.json
+  sha256: b5ce67c77ed5ff5fa88ebac213164cf5f4f3e4585972bcb575fd88177505ccd3
+  bytes: 602
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: de590713b781af79c7b0a083d167ff0b0a19d1adff6587b6721e8d958ecf56b9
+- path: notes.md
+  sha256: 73897d020675e0d272642554506f1213bb403e6c22962696a7c2e3cc32933dc4
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Athanasius of Alexandria in a public-domain CCEL/NPNF translation.
+generated_at: '2026-05-24T17:55:20Z'

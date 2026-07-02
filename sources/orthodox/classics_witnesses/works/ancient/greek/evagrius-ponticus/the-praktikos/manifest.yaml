@@ -1,0 +1,51 @@
+author: Evagrius Ponticus
+author_slug: evagrius-ponticus
+work_title: The Praktikos
+work_slug: the-praktikos
+tradition: greek
+era: ancient
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://evagriusponticus.net/cpg2430/cpg2430.eng.1990.dysinger.html
+cleaned_files:
+- path: text.md
+  sha256: 46fc99b594d7636f2a3ef3d3019efa04de7caa99834bedfe875d734ee061254b
+  bytes: 40597
+- path: notes.md
+  sha256: 7e62e62d654b99e6c0891d3ba925db74596bc8869fb43bf5aaec15379d378266
+  bytes: 494
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: Luke Dysinger
+  translator_slug: luke-dysinger
+  edition: Luke Dysinger, English translation of the Praktikos (evagriusponticus.net),
+    CC BY 4.0
+  file_layout: single
+  source_urls:
+  - https://evagriusponticus.net/cpg2430/cpg2430.eng.1990.dysinger.html
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: Luke Dysinger's freely available English translation of Evagrius's
+    Praktikos hosted on evagriusponticus.net (Joel Kalvesmaki), released CC BY 4.0.
+  cleaned_files:
+  - path: text.md
+    sha256: 46fc99b594d7636f2a3ef3d3019efa04de7caa99834bedfe875d734ee061254b
+    bytes: 40597
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-evagrius/cpg2430.eng.1990.dysinger.html
+  sha256: 0bfff1e47b09f1d161e3783fc81a7a69436765d4ad00a2597841a662d4aa54aa
+  bytes: 39952
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

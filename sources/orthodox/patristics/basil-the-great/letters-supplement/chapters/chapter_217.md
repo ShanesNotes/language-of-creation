@@ -1,0 +1,20 @@
+---
+title: To the presbyters of Antioch.
+author: Basil the Great
+work: Letters Supplement
+source: 'NPNF2-08 Basil: Letters and Select Works (CCEL)'
+source_url: https://ccel.org/ccel/schaff/npnf208.ix.ccliv.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-24T17:55:20Z'
+no_ingestion_performed: true
+sequence: 217
+---
+
+# To the presbyters of Antioch.
+
+Letter CCLIII.
+
+To the presbyters of Antioch.
+
+The anxious care which you have for the Churches of God will to some extent be assuaged by our very dear and very reverend brother Sanctissimus the presbyter, when he has told you of the love and kindness felt for us by all the West. But, on the other hand, it will be roused afresh and made yet keener, when he has told you in person what zeal is demanded by the present position of affairs. All other authorities have told us, as it were, by halves, the minds of men in the West, and the condition of things there. He is very competent to understand men’s minds, and to make exact enquiry into the condition of affairs, and he will tell you everything and will guide your good will through the whole business. You have matter before you appropriate to the excellent will which you have always shewn in your anxiety on behalf of the Churches of God.

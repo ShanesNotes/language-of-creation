@@ -1,0 +1,52 @@
+campaign_id: G022-GREGORY-THAUMATURGUS-TERTULLIAN
+title: Gregory Thaumaturgus acknowledged writings from Tertullian.org ANF page set
+description: >-
+  Non-CCEL campaign wave A: a Roger Pearse/Tertullian.org public page-set
+  source for the acknowledged English writings of Saint Gregory Thaumaturgus
+  from the public-domain Ante-Nicene Fathers volume VI mirror.
+defaults:
+  lane: patristics
+  adapter: tertullian_html
+  saint: Gregory Thaumaturgus
+  saint_slug: gregory-thaumaturgus
+  recognized_by_evidence:
+    - source: Orthodox Church in America Lives of the Saints
+      url: https://www.oca.org/saints/all-lives/2024/11/17
+      accessed_at: '2026-05-25'
+      evidence: OCA commemorates Saint Gregory the Wonderworker of Neocaesarea on November 17.
+  authorship_tier: tier_a_direct
+  genre: collected_patristic_writings
+  language_original: grc
+  language_text: en
+  translator: S. D. F. Salmond and ANF editors
+  edition: Ante-Nicene Fathers, Vol. VI, Tertullian.org public-domain mirror
+  translation_context: public_domain_anf_translation
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+  source_urls:
+    - https://www.tertullian.org/fathers2/ANF-06/
+  download_urls:
+    - https://www.tertullian.org/fathers2/ANF-06/
+works:
+  - candidate_id: CAND-0078
+    work_title: Acknowledged Writings of Gregory Thaumaturgus
+    work_slug: acknowledged-writings
+    target_dir: patristics/gregory-thaumaturgus/acknowledged-writings
+    attribution_note: >-
+      The ANF section labels these as acknowledged writings of Gregory
+      Thaumaturgus; editorial introductions/elucidations are excluded from the
+      source page list.
+    reason: >-
+      Adds a new Orthodox saint-authored corpus through the hardened
+      Tertullian/Roger Pearse page-set adapter without relying on CCEL.
+    source:
+      pages:
+        - title: A Declaration of Faith
+          url: https://www.tertullian.org/fathers2/ANF-06/anf06-06.htm
+        - title: A Metaphrase of the Book of Ecclesiastes
+          url: https://www.tertullian.org/fathers2/ANF-06/anf06-08.htm
+        - title: Canonical Epistle
+          url: https://www.tertullian.org/fathers2/ANF-06/anf06-09.htm
+        - title: The Oration and Panegyric Addressed to Origen
+          url: https://www.tertullian.org/fathers2/ANF-06/anf06-11.htm

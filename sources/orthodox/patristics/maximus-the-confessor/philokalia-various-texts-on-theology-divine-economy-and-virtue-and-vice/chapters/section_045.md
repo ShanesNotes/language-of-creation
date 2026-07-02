@@ -1,0 +1,29 @@
+---
+title: 'Various Texts on Theology, the Divine Economy, and Virtue and Vice — anchors
+  00441-00450: Fourth Century attaching itself through such pleasure to the very root
+  of nature'
+author: Maximos the Confessor
+work: Various Texts on Theology, the Divine Economy, and Virtue and Vice
+source: 'The Philokalia: The Complete Text, English translation; Archive.org PDF/text
+  derivatives'
+source_url: https://jbt.name/library/orthodoxy/philokalia.pdf.html
+status: cleaned
+cleanup_status: archive_cleaned
+segmented_from: patristics/maximus-the-confessor/philokalia-various-texts-on-theology-divine-economy-and-virtue-and-vice/text.md
+anchor_start: '00441'
+anchor_end: '00450'
+sequence: 45
+no_ingestion_performed: true
+---
+
+# Various Texts on Theology, the Divine Economy, and Virtue and Vice — anchors 00441-00450: Fourth Century attaching itself through such pleasure to the very root of nature
+[00441] Fourth Century attaching itself through such pleasure to the very root of nature, it brought the sentence of death on all nature, since through man it impels all created things towards death. All this was contrived by the devil, that spawn of sin and father of iniquity who through pride expelled himself from divine glory, and through envy of us and of God expelled Adam from paradise (cf. Wisd. 2:24), in order to destroy the works of God and dissolve what had been brought into existence.
+[00442] 48. Since the devil is jealous both of us and of God, he persuaded man by guile that God was jealous of him (cf. Gen. 3:6), and so made him break the commandment. The devil is jealous of God lest His power should be seen actually divinizing man: and he is jealous of man lest through the attainment of virtue man should become a personal participant in divine glory. The foul thing is jealous not only of us, because of the glory which we attain with God through virtue, but also of God, because of that power, worthy of all praise, with which He accomplishes our salvation.
+[00443] 49. In Adam the sentence of death was imposed on nature (cf. Gen. 2:17), since sensual pleasure had become the principle of its generation. In Christ it was on sin that the sentence of death was imposed (cf. Rom. 8:3), for in Christ nature was given a new form of generation, unconditioned by sensual pleasure.
+[00444] 50. If we who have been given the honor of becoming the house of God (cf. Heb. 3:6) by grace through the Spirit must patiently endure suffering for the sake of righteousness (cf. Heb. 10:36) in order to condemn sin, and must readily submit like criminals to insolent death even though we are good, ‘what will be the fate of those who refuse to obey the Gospel of God?’ (1 Pet. 4:17). That is to say, what will be the fate or sentence of those who not only have diligently kept that pleasure-provoked, nature-dominating Adamic form of generation alive and active in their soul and body, will and nature, right up to the end; but who also accept neither God the Father, who summons them through His incarnate Son, nor the Son and Mediator Himself, the ambassador of the Father (cf. 1 Tim. 2:5)? To reconcile us with the Father, at His Father’s wish the Son deliberately gave Himself to death on our behalf so that, just as He consented to be dishonored for our sake by assuming our passions, to an equal degree He might glorify us with the beauty of His own divinity.
+[00445] Fourth Century
+[00446] 51. God is the limitless, eternal and infinite abode of those who attain salvation. He is all things to all men according to their degree of righteousness; or, rather, He has given Himself to each man according to the measure in which each man, in the light of spiritual knowledge, has endured suffering in this life for the sake of righteousness. Thus He resembles the soul that reveals its activity in the members of the body according to the actual capacity of each member, and that itself keeps the members in being and sustains their life. This being the case, ‘where will the ungodly and the sinner appear’ (1 Pet. 4:18) if he is deprived of such grace? For if a man cannot receive the active presence of God on which his well-being depends, and so fails to attain the divine life that is beyond age, time and place, where will he be?
+[00447] 52. If a person refuses to allow God, the abode of all who are saved and source of their well-being, to sustain his life and to assure his well-being, what will become of him? And if the righteous man will be saved only with much difficulty (cf. Prov. 11:31. LXX; 1 Pet. 4:18), what will become of the man who has not attained any principle of devotion and virtue in this present life?
+[00448] 53. By a single infinitely powerful act of will God in His goodness will gather all together, angels and men, the good and the evil. But, although God pervades all things absolutely, not all will participate in Him equally: they will participate in Him according to what they are.
+[00449] 54. All, whether angels or men, who in everything have maintained a natural justice in their disposition, and have made themselves actively receptive to the inner principles of nature in a way that accords with the universal principle of well-being, will participate totally in the divine life that irradiates them; for they have submitted their will to God’s will. Those who in all things have failed to maintain a natural justice in their disposition, and have been actively disruptive of the inner principles of nature in a way that conflicts with the universal principle of well-being, will lapse completely from divine life, in accordance with their dedication to what lacks being; for they have opposed their will to God’s will. It is this that separates them from God, for the principle of wellbeing, vivified by good actions and illumined by divine life, is not operative in their will.
+[00450] 55. The scales on which the disposition of each being, whether

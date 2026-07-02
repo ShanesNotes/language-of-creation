@@ -1,0 +1,29 @@
+---
+title: 'Various Texts on Theology, the Divine Economy, and Virtue and Vice — anchors
+  00451-00460: Fourth Century angel or man, will be weighed at the last judgment is
+  the princip'
+author: Maximos the Confessor
+work: Various Texts on Theology, the Divine Economy, and Virtue and Vice
+source: 'The Philokalia: The Complete Text, English translation; Archive.org PDF/text
+  derivatives'
+source_url: https://jbt.name/library/orthodoxy/philokalia.pdf.html
+status: cleaned
+cleanup_status: archive_cleaned
+segmented_from: patristics/maximus-the-confessor/philokalia-various-texts-on-theology-divine-economy-and-virtue-and-vice/text.md
+anchor_start: '00451'
+anchor_end: '00460'
+sequence: 46
+no_ingestion_performed: true
+---
+
+# Various Texts on Theology, the Divine Economy, and Virtue and Vice — anchors 00451-00460: Fourth Century angel or man, will be weighed at the last judgment is the princip
+[00451] Fourth Century angel or man, will be weighed at the last judgment is the principle of nature, which shows clearly whether that angel or man inclines towards well-being or its opposite. It is in accordance with this inclination that each being participates or fails to participate in divine life. For God will gather together into His presence all angels and men according to their being and their eternal being. But He will gather together in a special way according to their eternal well-being only those who are holy, leaving to those who are not holy eternal lack of well-being as the mixed fruit of their disposition.
+[00452] 56. In the mystery of the divine incarnation the distinction between the two natures, divine and human, in Christ does not imply that He is divided into two persons. On the one hand, a fourth person is not added to the Trinity, which would be the case if the incarnate Christ was divided into two persons; while on the other hand, since nothing can be coessential or cognate with the Divinity, there must be a distinction between the divine and human natures in Him. In other words, in the incarnation the two natures have united to form a single person, not a single nature. Thus not only does the hypostatic union formed by the coming together of the two natures constitute a perfect unity, but also the different elements which come together in the indivisible union retain their natural character, free from all change and confusion.
+[00453] 57. With regard to Christ, we do not speak of a distinction of persons, because the Trinity remained a Trinity after the incarnation of the Logos. A fourth person was not added to the Holy Trinity as a result of the incarnation. We speak of a distinction of natures to avoid asserting that the flesh is coessential in its nature with the Logos.
+[00454] 58. He who does not distinguish the two natures in Christ has no basis for affirming that the Logos became flesh without change. He does not acknowledge that after the union that which assumed and that which was assumed are preserved according to their nature in the single person of the one Christ, our God and Savior.
+[00455] 59. There is after the union a distinction in Christ between the nature of His flesh and that of His divinity, for divinity and flesh are never identical in their essence. Hence the union of the two elements, divine and human, which have come together has generated not a single nature, but a single person. With regard to this person, there is no distinction in Christ of any kind whatsoever, for
+[00456] Fourth Century as a person the Logos is identical with His own flesh. Had there been such a distinction in Christ, He could not be one person in every way. Where the person of Christ is concerned, His oneness does not admit of any kind of distinction whatsoever, and in every way it is, and is affirmed to be, a unity for all eternity.
+[00457] 60. With the help of hope, faith perfects our love for God. By making us keep the commandments, a clear conscience gives substance to our love for our neighbor. For a clear conscience cannot be charged with the breaking of a commandment. Only those who seek true salvation believe in their hearts in these three things, faith, hope and love.
+[00458] 61. Nothing is swifter than believing, and nothing is easier than to confess orally the grace that comes from what has been believed. It is his belief that reveals the believer’s living love for his Creator; it is his confession of the grace received that reveals his godly affection for his neighbor. Love and genuine affection - that is, faith and a clear conscience - are clearly the result of a hidden impulse of the heart; for the heart is fully able to generate without using external matter.
+[00459] 62. If a person’s will is not directed towards what is good, it is inevitably directed towards evil; for it cannot be stationary with regard to both. Because it implies obduracy with regard to virtue Scripture describes the soul’s sluggishness in pursuing what is good as ‘stones’; while it describes as ‘timber’ the soul’s readiness to commit evil (cf. Zech. 5:4). But sense perception allied with the activity of the intellect produces virtue with spiritual knowledge.
+[00460] 63. By ‘dividing wall’ (Eph. 2:14) Scripture means the natural law of the body, and by ‘barrier’ (ibid.) that attachment to the passions according to the law of the flesh which constitutes sin. For attachment to shameful passions is a barrier set up by the law of nature - of the passible aspect of nature - walling off soul from body, and preventing a person from practicing the virtues in such a way that by means of the soul their principle passes into the flesh. Once their principle has passed into the flesh and has overthrown the law of nature - of the passible aspect of nature - it destroys the attachment to unnatural passions which that law imposes.

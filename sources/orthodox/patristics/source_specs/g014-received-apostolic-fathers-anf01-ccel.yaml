@@ -1,0 +1,86 @@
+campaign_id: G014-RECEIVED-APOSTOLIC-FATHERS-ANF01-CCEL
+title: G014 received Apostolic Fathers additions from CCEL ANF I
+description: >-
+  Received-texts parity wave II: three Apostolic Fathers / early received
+  Church texts from the public-domain Ante-Nicene Fathers volume I CCEL text
+  layer. The campaign keeps these received collection texts under
+  received_texts/apostolic-fathers/ and uses the same manifest, notes, QA, and
+  checkpoint discipline as prior received_texts campaigns.
+defaults:
+  lane: received_texts
+  adapter: ccel_toc
+  saint: Received Church text
+  saint_slug: received-church-text
+  recognized_by_evidence:
+    - source: Orthodox Phronema received_texts lane
+      url: received_texts/README.md
+      accessed_at: '2026-05-26'
+      evidence: The received_texts lane is for conciliar, apostolic, liturgical, and other ecclesial texts received by the Orthodox Church.
+  authorship_tier: tier_c_received_collection
+  language_original: grc
+  language_text: en
+  translator: ANF editors
+  edition: Ante-Nicene Fathers, Vol. I (CCEL)
+  translation_context: western_public_domain_translation
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+  source_urls:
+    - https://ccel.org/ccel/schaff/anf01.toc.html
+  download_urls:
+    - https://ccel.org/ccel/s/schaff/anf01/cache/anf01.pdf
+works:
+  - candidate_id: CAND-0155
+    work_title: Martyrdom of Polycarp
+    work_slug: martyrdom-of-polycarp
+    genre: martyr_act
+    target_dir: received_texts/apostolic-fathers/martyrdom-of-polycarp
+    attribution_note: Received Apostolic Fathers martyr text as transmitted in the public-domain ANF I CCEL source layer.
+    reason: >-
+      G014 received_texts parity wave converts a queued Apostolic Fathers source
+      candidate into a repeatable source-spec campaign with reviewed CCEL TOC
+      boundaries.
+    source:
+      toc_url: https://ccel.org/ccel/schaff/anf01.toc.html
+      include_prefixes:
+        - anf01.iv.iv
+      include_exact: true
+      min_extra_segments: 1
+      skip_aux: true
+      sort_roman: false
+  - candidate_id: CAND-0156
+    work_title: Epistle to Diognetus
+    work_slug: epistle-to-diognetus
+    genre: apostolic_fathers
+    target_dir: received_texts/apostolic-fathers/epistle-to-diognetus
+    attribution_note: Received Apostolic Fathers apologetic epistle as transmitted in the public-domain ANF I CCEL source layer.
+    reason: >-
+      G014 received_texts parity wave converts a queued Apostolic Fathers source
+      candidate into a repeatable source-spec campaign with reviewed CCEL TOC
+      boundaries.
+    source:
+      toc_url: https://ccel.org/ccel/schaff/anf01.toc.html
+      include_prefixes:
+        - anf01.iii.ii
+      include_exact: true
+      min_extra_segments: 1
+      skip_aux: true
+      sort_roman: false
+  - candidate_id: CAND-0157
+    work_title: Fragments of Papias
+    work_slug: fragments-of-papias
+    genre: apostolic_fathers_fragments
+    target_dir: received_texts/apostolic-fathers/fragments-of-papias
+    attribution_note: Received Apostolic Fathers fragments as transmitted in the public-domain ANF I CCEL source layer.
+    reason: >-
+      G014 received_texts parity wave converts a queued Apostolic Fathers source
+      candidate into a repeatable source-spec campaign with reviewed CCEL TOC
+      boundaries.
+    source:
+      toc_url: https://ccel.org/ccel/schaff/anf01.toc.html
+      include_prefixes:
+        - anf01.vii.ii
+      include_exact: true
+      min_extra_segments: 1
+      skip_aux: true
+      sort_roman: false

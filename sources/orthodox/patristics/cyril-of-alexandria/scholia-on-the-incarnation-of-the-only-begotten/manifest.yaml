@@ -1,0 +1,181 @@
+saint: Cyril of Alexandria
+saint_slug: cyril-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/0202/01/18/100220-saint-cyril-archbishop-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Saint Cyril, Archbishop of Alexandria, with Saints Athanasius and Cyril on
+    January 18.
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/0200/06/09/101595-saint-cyril-archbishop-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Saint Cyril, Archbishop of Alexandria, on June 9 and identifies him as a
+    champion of Orthodoxy and great teacher of the Church.
+authorship_tier: tier_a_direct
+work_title: Scholia on the Incarnation of the Only-Begotten
+work_slug: scholia-on-the-incarnation-of-the-only-begotten
+genre: dogmatic_treatise
+language_original: grc
+language_text: en
+translator: P. E. Pusey
+edition: A Library of Fathers of the Holy Catholic Church, vol. 47 (Oxford, 1881), pp.185-236, transcribed
+  at Tertullian.org
+translation_context: western_public_domain_translation
+source_urls:
+- https://www.tertullian.org/fathers/cyril_scholia_incarnation_01_text.htm
+download_urls:
+- https://www.tertullian.org/fathers/cyril_scholia_incarnation_01_text.htm
+source_page_count: 1
+promoted_section_count: 37
+source_page_sha256: 39c04cb9b30efb6cccde364ebe647a3c9755b989d3c35e4e5b55df71155417b5
+source_pages:
+- title: Cyril of Alexandria, Scholia on the incarnation of the Only-Begotten. Oxford (1881) pp.185-236.
+  url: https://www.tertullian.org/fathers/cyril_scholia_incarnation_01_text.htm
+  local_path: .local/patristics_raw/g016/cyril-of-alexandria/scholia-on-the-incarnation-of-the-only-begotten/scholia-on-the-incarnation-of-the-only-begotten.html
+  promoted_to_body: true
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/g016/cyril-of-alexandria/scholia-on-the-incarnation-of-the-only-begotten/scholia-on-the-incarnation-of-the-only-begotten.html
+  sha256: 39c04cb9b30efb6cccde364ebe647a3c9755b989d3c35e4e5b55df71155417b5
+  bytes: 140814
+  role: source_cache
+- path: .local/patristics_raw/g016/cyril-of-alexandria/scholia-on-the-incarnation-of-the-only-begotten/raw_manifest.json
+  sha256: 6f5527e168893fb2b5176307469eb349978fee3dee88d696c1a55e83d6c60a98
+  bytes: 588
+  role: raw_page_manifest
+cleaned_files:
+- path: chapters/chapter_001-1-what-is-christ.md
+  sha256: ae05d6eb2859b3b539b4b91a837ed8466e1081ba5eca0eeb190cc9a89ae3395b
+  role: patristic_body
+- path: chapters/chapter_002-2-how-we-must-understand-emmanuel.md
+  sha256: f4d8110a03774e726875aa45c0db06de8538a5ba2a523a4b22a2b39230119ca4
+  role: patristic_body
+- path: chapters/chapter_003-3-what-is-jesus.md
+  sha256: ac2a43fc12cb4d40a61523ea84ccfda7214a853afe1d84ef69e9183fcb471804
+  role: patristic_body
+- path: chapters/chapter_004-4-why-the-word-of-god-was-called-man.md
+  sha256: 74d079055e38dca6110f51e78c9b80278f48739c2d576e1a7f5a98aaaae04940
+  role: patristic_body
+- path: chapters/chapter_005-5-in-what-way-the-word-of-god-is-said-to-have-been-emptied.md
+  sha256: ecdd370a07fd1e17603b0d616eaea92df38cdeb104ae793d39e67ab5cfb0f717
+  role: patristic_body
+- path: chapters/chapter_006-6-how-christ-is-one.md
+  sha256: 88d399f6c970106f6d1c823cd2a145383961b4488931fd839268c055e6375eec
+  role: patristic_body
+- path: chapters/chapter_007-7-how-emmanuel-is-one.md
+  sha256: 70725b7853991a534a944913a14981b032feef2573058016540b64a86afc3ce3
+  role: patristic_body
+- path: chapters/chapter_008-8-what-we-say-the-union-is.md
+  sha256: ed553a52dcb016bcc3385eaa1143800bb7241e0b97c92c1951ef7315d5338c52
+  role: patristic_body
+- path: chapters/chapter_009-9-of-the-coal.md
+  sha256: 61c5e8d30cacbcf50852eba4cd88608fd381da60420c1bf08bf7e46d26e467fd
+  role: patristic_body
+- path: chapters/chapter_010-10-that-the-flesh-having-a-reasonable-soul-hath-become-the-b.md
+  sha256: 6f57ccb4c70d9ba5f8cb69575e344a835b59c80e28b8f8b40a0ec04c36e2528c
+  role: patristic_body
+- path: chapters/chapter_011-11-that-the-word-being-co-brought-to-true-union-with-the-hum.md
+  sha256: 6639335b42c3b1a240be36d61b0353f24d1f1783d506ee39a6b8be0ec0ffadd6
+  role: patristic_body
+- path: chapters/chapter_012-12-that-the-word-being-god-was-made-man-and-that-not-man-mer.md
+  sha256: 5a1d264c675b5668da65c8b12d8c374598b249017265909228d0f60a6ee3a4b8
+  role: patristic_body
+- path: chapters/chapter_013-13-that-the-word-of-god-made-man-is-called-christ-jesus.md
+  sha256: 03b968a2c06c551803ac6fe11cb5a45d71f5ee205b0c3dbc81b7fc6528b9b7e7
+  role: patristic_body
+- path: chapters/chapter_014-14-proofs-of-divine-scripture-that-the-word-of-god-even-when.md
+  sha256: 595938cd2e143802ae87c69f855157e52c685d610bd2e67cacbacc9f037a32fb
+  role: patristic_body
+- path: chapters/chapter_015-15-another.md
+  sha256: c9a6cc8ba5ceb20f8e79377e83ad7e03c822ee83f52dcd284d3c4e380bf67def
+  role: patristic_body
+- path: chapters/chapter_016-16-another.md
+  sha256: 6bf4dc7c7d1dd57ff3cbea84e1d7212449a7f76c6fbc22aee28876be4a402f34
+  role: patristic_body
+- path: chapters/chapter_017-17-that-christ-was-not-a-god-clad-man-nor-did-the-word-of-go.md
+  sha256: ede0460cf005d5e3a06dbb57fc1ec0151bb263da8e52c0eaa62ba7fae283d60d
+  role: patristic_body
+- path: chapters/chapter_018-18-ideas-or-thoughts.md
+  sha256: 2a1ef2103a812baa0807f285a34fb79d9a6e8f5cfd935f5487c231f7796fc13b
+  role: patristic_body
+- path: chapters/chapter_019-19-apostolic-sayings-wherein-christ-is-called-god.md
+  sha256: b619d1c5761c23386925b110bb1c477db724caeb440e88b1e8cee41e1ef7d0d1
+  role: patristic_body
+- path: chapters/chapter_020-20-another.md
+  sha256: 1face49eb22f2f66f671a57c6dbc977b9a7e807c91bae616a82c68d85a1cbf6d
+  role: patristic_body
+- path: chapters/chapter_021-21-another.md
+  sha256: 2dba9bbf1995f6e966c7497f6830bea8d2c8c60cd8a8407e44ee06b78f1023cb
+  role: patristic_body
+- path: chapters/chapter_022-22-another.md
+  sha256: a08686b6a8f207dba1d2dd853a27728624157fc0912eb3c72ebf3189b7b73c92
+  role: patristic_body
+- path: chapters/chapter_023-23-another.md
+  sha256: ff132c416029ce6b2b8d922873b137da560d57ed41b8e491907bc9efb76c057c
+  role: patristic_body
+- path: chapters/chapter_024-24-another.md
+  sha256: d602d6ad1377107e5dcbf0160ad553e82a59be6780bd1b5f2fe72c8b1f3b842d
+  role: patristic_body
+- path: chapters/chapter_025-25-another.md
+  sha256: b8e8f42490c7c15ad7a314216696e932597f275849aa4db569e5cb03211fd4f8
+  role: patristic_body
+- path: chapters/chapter_026-26-if-he-were-a-god-clad-man.md
+  sha256: 4cc9e1537d728e3dc875c0c52dfcb77e776c77538cb013c04c981363a44e10b7
+  role: patristic_body
+- path: chapters/chapter_027-27-how-we-must-understand-the-word-was-made-flesh-and-dwelt-.md
+  sha256: 5cd3998eac97c7e2c65f04ee2eebfdb044fcbbe124176352719e92c04c819bf4
+  role: patristic_body
+- path: chapters/chapter_028-28-how-the-holy-virgin-is-conceived-of-as-mother-of-god.md
+  sha256: 068194b3f86ef3b34db5ad5f9fd65d3bf71941d161d39264b2aa1db841383c40
+  role: patristic_body
+- path: chapters/chapter_029-29-sayings-about-christ.md
+  sha256: 8963d2b05a956543cf1063692c217076db21a1c9e85e3bd1bb8ab854a9de0971
+  role: patristic_body
+- path: chapters/chapter_030-30-another.md
+  sha256: 81ceb7563a3f66274adb2a9f26c5ebd10c2b168bad0d8dc9e1dad838104dbab6
+  role: patristic_body
+- path: chapters/chapter_031-31-another.md
+  sha256: 4d1d914f9022bddf521b334ece8dc8da8dfe84ae1f3b58ef53e8c528f7bb0046
+  role: patristic_body
+- path: chapters/chapter_032-32-that-the-only-begotten-is-called-god-even-when-appearing-.md
+  sha256: f25ce27cac336d90fc0393e74a72fcc26547d62ea476e3eea572fcacc756bf83
+  role: patristic_body
+- path: chapters/chapter_033-33-another.md
+  sha256: 7553ed61306eadb2cd7bf372d90917d53bc32c157e94a3fab4b80cba096cf98f
+  role: patristic_body
+- path: chapters/chapter_034-34-another.md
+  sha256: c7f8c519740491d6dfd04dac0bef098b9b0614394239626d55d97e67bdce67e2
+  role: patristic_body
+- path: chapters/chapter_035-35-another.md
+  sha256: dc77af1863f0fabeb90e0cd4f6c29d2551720402d5d78dd16b5fe27708dacc13
+  role: patristic_body
+- path: chapters/chapter_036-36-of-the-passion-of-christ-and-that-it-is-profitable-that-w.md
+  sha256: b58fb05274ac01c7448698829794609a19479f84ab0ef6d7726f3dc890b2458d
+  role: patristic_body
+- path: chapters/chapter_037-37-against-those-who-say-the-human-befit-god-the-word-by-ref.md
+  sha256: 9e8259974f7a2369a6aa2e8135146167d77d88b160a7c7c5f4cbf3a0d7755eee
+  role: patristic_body
+- path: notes.md
+  sha256: f6e5baa8f017699d5ff846789402cdf5007ce4d72946e0c9e185c2e407d3c091
+  role: source_boundary_notes
+cleanup_status: cleaned
+cleanup_operations:
+- tertullian_public_html_downloaded
+- navigation_chrome_removed
+- source_headers_separated
+- editorial_notes_and_footnotes_separated
+- page_markers_removed
+- markdown_normalized
+- manifest_added
+notes_policy: source headers, editor/translator notes, footnotes, and page headings separated from patristic
+  body
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+candidate_id: CAND-0047
+future_ingestion_policy: Use only cleaned chapter files as prepared body; keep notes.md as source-boundary
+  notes.
+generated_at: '2026-05-24T17:37:46Z'

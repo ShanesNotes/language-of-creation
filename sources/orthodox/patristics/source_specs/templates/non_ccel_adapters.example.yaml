@@ -1,0 +1,79 @@
+campaign_id: example-non-ccel-adapters
+title: Example non-CCEL adapter declarations
+description: >-
+  Example only; do not run as a real campaign. This file documents the G007
+  non-CCEL source-family contracts without adding live candidates.
+defaults:
+  lane: patristics
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+  saint: Example Saint
+  saint_slug: example-saint
+  recognized_by_evidence:
+    - source: Orthodox recognition evidence source
+      url: https://example.invalid/saint
+      accessed_at: '2026-05-25'
+      evidence: Example recognition evidence.
+  authorship_tier: tier_a_direct
+  genre: homily
+  language_original: grc
+  language_text: en
+  translator: Public-domain translator
+  edition: Public-domain edition
+  translation_context: public_domain_translation
+  source_urls:
+    - https://example.invalid/
+  download_urls: []
+works:
+  - candidate_id: CAND-EXAMPLE-WIKISOURCE
+    adapter: wikisource_html
+    work_title: Example Wikisource Work
+    work_slug: example-wikisource-work
+    target_dir: patristics/example-saint/example-wikisource-work
+    source:
+      toc_url: https://en.wikisource.org/wiki/Example_Work
+      href_regex: '/wiki/Example_Work/Chapter_(\d+)$'
+      sort_numeric_regex: 'Chapter_(\d+)'
+      skip_aux: true
+
+  - candidate_id: CAND-EXAMPLE-GUTENBERG
+    adapter: gutenberg_html
+    work_title: Example Gutenberg Work
+    work_slug: example-gutenberg-work
+    target_dir: patristics/example-saint/example-gutenberg-work
+    source:
+      title: Example Gutenberg Work
+      html_url: https://www.gutenberg.org/cache/epub/99999/pg99999-images.html
+
+  - candidate_id: CAND-EXAMPLE-TERTULLIAN
+    adapter: tertullian_html
+    work_title: Example Tertullian Page-set Work
+    work_slug: example-tertullian-work
+    target_dir: patristics/example-saint/example-tertullian-work
+    source:
+      index_url: https://www.tertullian.org/fathers/example.htm
+      href_regex: 'example_(\d+)\.htm$'
+      skip_aux: true
+
+  - candidate_id: CAND-EXAMPLE-INDEXED-INSPECTED
+    adapter: indexed_public_html
+    work_title: Example Tiny Inspected Index
+    work_slug: example-tiny-inspected-index
+    target_dir: patristics/example-saint/example-tiny-inspected-index
+    source:
+      index_url: https://example.invalid/tiny-index.html
+      # Use only after manually verifying that every link on the index page is
+      # a source page for this work.
+      select_all_links: true
+      max_pages: 5
+
+  - candidate_id: CAND-EXAMPLE-DCO
+    adapter: dco_html
+    work_title: Example Source-edition Work
+    work_slug: example-source-edition-work
+    target_dir: patristics/example-saint/example-source-edition-work
+    source:
+      pages:
+        - title: Example source-edition page
+          url: https://example.invalid/source-edition/page.html

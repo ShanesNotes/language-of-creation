@@ -1,0 +1,82 @@
+saint: Athanasius of Alexandria
+saint_slug: athanasius-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/201540/05/02/101269-saint-athanasius-the-great-patriarch-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Athanasius of Alexandria; this batch records a normally downloadable public
+    CCEL/NPNF source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: On Luke 10:22
+work_slug: on-luke-10-22
+genre: dogmatic_fragment
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-04 Athanasius: Select Works and Letters (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf204.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.pdf
+source_page_count: 7
+source_page_sha256: 4455ec397dfbab5a769461a2e58298e8d4741db8e680e53eed3a1f2127a7b183
+source_pages:
+- title: Illud Omnia, &c. (On Luke x. 22.)
+  url: https://ccel.org/ccel/schaff/npnf204.xi.ii.html
+- title: This text refers not to the eternal Word but to the Incarnate.
+  url: https://ccel.org/ccel/schaff/npnf204.xi.ii.i.html
+- title: Sense in which, and end for which all things were delivered to the Incarnate Son.
+  url: https://ccel.org/ccel/schaff/npnf204.xi.ii.ii.html
+- title: By 'all things' is meant the redemptive attributes and power of Christ.
+  url: https://ccel.org/ccel/schaff/npnf204.xi.ii.iii.html
+- title: The text John xvi. 15, shews clearly the essential relation of the Son to the Father.
+  url: https://ccel.org/ccel/schaff/npnf204.xi.ii.iv.html
+- title: The same text further explained.
+  url: https://ccel.org/ccel/schaff/npnf204.xi.ii.v.html
+- title: The Trisagion wrongly explained by Arians. Its true significance.
+  url: https://ccel.org/ccel/schaff/npnf204.xi.ii.vi.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf204.pdf
+  sha256: de5e95573b7910292b4b07c02b5cfd834fe63dd5daf4056e9a947c96cb81bc75
+  bytes: 11963985
+- path: .local/patristics_raw/g017/athanasius-of-alexandria/on-luke-10-22/raw_manifest.json
+  sha256: 31eb799e0f29164a63a5eb27d899f2bb30f16cb3ea9b8431ff8095ee7210c7d0
+  bytes: 1964
+cleaned_files:
+- path: chapters/chapter_002.md
+  sha256: 45344828a1dceb7eab56d67c4202eb9d7b370b536c0ddb0f7ccedab11fee787b
+- path: chapters/chapter_003.md
+  sha256: bdafcd3920b0c67c0abbf77aad6852ce4051d4aef229a4b0d6d48b44d54cb627
+- path: chapters/chapter_004.md
+  sha256: 31caa1b57996b025b5b182c9668d8e6f6bcddb562c75c462704156f3c3640ad8
+- path: chapters/chapter_005.md
+  sha256: 6fb6ad1bab9baf20348fc607b48c2e56567f023ad3906cb0314d0006e3fd5698
+- path: chapters/chapter_006.md
+  sha256: 32c8bbf5da6ccabfba5f1c09455a1178f022e8894e120433af56eb9c57461250
+- path: chapters/chapter_007.md
+  sha256: 9395c083176dfcb1819a1b309e8ee4ebe287cde0d13072ded38e67b28a391734
+- path: notes.md
+  sha256: 1fbab7870432b29887e9e76e5d3ea311681663fd93cb554e883e34597f90cf5b
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g018_heading_only_primary_pages_pruned_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Athanasius of Alexandria in a public-domain CCEL/NPNF translation.
+generated_at: '2026-05-24T17:55:20Z'
+content_qa:
+  heading_only_chapters_pruned: 1
+  checked_at: '2026-05-24T18:44:26Z'
+  run_id: G018

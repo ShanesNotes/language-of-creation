@@ -1,0 +1,50 @@
+author: John Chrysostom
+author_slug: john-chrysostom
+work_title: On the Priesthood
+work_slug: on-the-priesthood
+tradition: greek
+era: ancient
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://ccel.org/ccel/schaff/npnf109/npnf109.toc.html
+cleaned_files:
+- path: text.md
+  sha256: 6a2199d6cac84147f74750e6b454c595c931d28f9c946653eeec0d90d609c309
+  bytes: 243529
+- path: notes.md
+  sha256: a12680b193700838042ee0f5832a9f288615878db92444884e4479feff309256
+  bytes: 47186
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: W. R. W. Stephens
+  translator_slug: w-r-w-stephens
+  edition: Nicene and Post-Nicene Fathers, Series 1, Vol. 9 (NPNF1-09)
+  file_layout: single
+  source_urls:
+  - https://ccel.org/ccel/schaff/npnf109/npnf109.toc.html
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: Public-domain NPNF1-09 English translation by W. R. W. Stephens,
+    via CCEL plaintext of the volume.
+  cleaned_files:
+  - path: text.md
+    sha256: 6a2199d6cac84147f74750e6b454c595c931d28f9c946653eeec0d90d609c309
+    bytes: 243529
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-chrysostom/npnf109.txt
+  sha256: d6a51d22d996e02c47b88462f7222737b26d2363212f24e34834cfc6b580da57
+  bytes: 2752950
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

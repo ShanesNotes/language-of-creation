@@ -1,0 +1,129 @@
+saint: Evagrius Ponticus
+saint_slug: evagrius-ponticus
+recognized_by_evidence:
+- source: Documenta Catholica Omnia Evagrius index
+  url: https://www.documentacatholicaomnia.eu/20_20_0345-0399-_Evagrius_Ponticus.html
+  accessed_at: '2026-05-24'
+  evidence: Source index maps Evagrius Ponticus writings; Orthodox reception is caveated in manifest attribution
+    tier.
+authorship_tier: tier_b_traditional
+work_title: De oratione
+work_slug: de-oratione
+genre: ascetical_text
+language_original: grc
+language_text: grc
+translator: ''
+edition: Documenta Catholica Omnia / Migne Patrologia Graeca excerpts
+translation_context: original_language_text_no_translation_generated
+source_urls:
+- https://www.documentacatholicaomnia.eu/04z/z_0345-0399__Evagrius_Ponticus__De_oratione__MGR.pdf.html
+download_urls:
+- https://www.documentacatholicaomnia.eu/02g/0345-0399,_Evagrius_Ponticus,_De_oratione,_MGR.pdf
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 3
+file_layout: single
+raw_files:
+- path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_oratione,_MGR.pdf
+  sha256: 9d56ff65b536919cb5c1382143c89464804c268b060383911af0f633920ef6a0
+  bytes: 1617407
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_oratione,_MGR.txt
+  sha256: 490f79022102bffb9a699266be19d0e0679f6cc2d80fac1b8e4be4e22ff1ed8c
+  bytes: 161692
+  role: g010_local_first_source_depth_sidecar
+cleaned_files:
+- path: text.md
+  sha256: f26911c9284e291e9e26d2eea76292e51a32f6ba5498813e8a07f3dff2e15b03
+- path: notes.md
+  sha256: c915fb9e2c353e420a5b82778c41942a3e124b5d3b128ec0f00ec30ebd0db98b
+cleanup_status: cleaned
+cleanup_operations:
+- documenta_catholica_omnia_pdf_downloaded
+- pdftotext_layout
+- dco_page_chrome_removed
+- markdown_normalized
+- g010_local_first_source_depth_mapping_recorded
+- g013_maximus_evagrius_source_edition_anchor_recorded
+notes_policy: source notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Evagrius is promoted with Orthodox-reception caveat as tier_b_traditional/user-requested
+  ascetical source material.
+generated_at: '2026-05-24T14:41:08Z'
+source_depth:
+  g010_local_first_cleanup_wave:
+  - candidate_id: CAND-0133
+    campaign_id: G010-PRIORITY-LOCAL-FIRST
+    source_spec: patristics/source_specs/g009-wave-b-evagrius-local-source-depth.yaml
+    source_campaign_id: G009-WAVE-B-EVAGRIUS-LOCAL-SOURCE-DEPTH
+    work_title: De oratione original-language alignment
+    type: local_first_source_depth_mapping
+    review_status: existing_clean_text_preserved_source_depth_attested
+    source_urls:
+    - https://www.documentacatholicaomnia.eu/20_20_0345-0399-_Evagrius_Ponticus.html
+    selected_pages:
+    - title: De oratione original-language alignment DCO source-depth landing page
+      url: https://www.documentacatholicaomnia.eu/04z/z_0345-0399__Evagrius_Ponticus__De_oratione__MGR.pdf.html
+    local_raw_files:
+    - path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_oratione,_MGR.pdf
+      exists: true
+      sha256: 9d56ff65b536919cb5c1382143c89464804c268b060383911af0f633920ef6a0
+      bytes: 1617407
+    - path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_oratione,_MGR.txt
+      exists: true
+      sha256: 490f79022102bffb9a699266be19d0e0679f6cc2d80fac1b8e4be4e22ff1ed8c
+      bytes: 161692
+    notes_policy: source-depth declaration only; keep Orthodox reception and attribution caveats visible
+      before later execution
+    recorded_at: '2026-05-26T05:03:26Z'
+    no_ingestion_performed: true
+  source_edition_anchors:
+  - anchor_id: G013-SD-EVAGRIUS-DE-ORATIONE-DCO-MGR
+    candidate_id: CAND-0133
+    campaign_id: G013-MAXIMUS-EVAGRIUS-DEEPENING
+    source_spec: patristics/source_specs/g009-wave-b-evagrius-local-source-depth.yaml
+    manifest_path: patristics/evagrius-ponticus/de-oratione/manifest.yaml
+    work_title: De oratione original-language alignment
+    type: original_language_source_edition_anchor
+    source_family: documenta_catholica_omnia_migne
+    source_title: Evagrius Ponticus, De oratione (Migne Greek source edition)
+    language: grc
+    source_url: https://www.documentacatholicaomnia.eu/04z/z_0345-0399__Evagrius_Ponticus__De_oratione__MGR.pdf.html
+    local_raw_path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_oratione,_MGR.pdf
+    sha256: 9d56ff65b536919cb5c1382143c89464804c268b060383911af0f633920ef6a0
+    bytes: 1617407
+    raw_exists: true
+    local_raw_files:
+    - path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_oratione,_MGR.pdf
+      exists: true
+      sha256: 9d56ff65b536919cb5c1382143c89464804c268b060383911af0f633920ef6a0
+      bytes: 1617407
+    - path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_oratione,_MGR.txt
+      exists: true
+      sha256: 490f79022102bffb9a699266be19d0e0679f6cc2d80fac1b8e4be4e22ff1ed8c
+      bytes: 161692
+    segmentation_review: short_single_file_dco_text_no_segmentation_required_now
+    notes: 'G013 story-specific local source-depth campaign: source-edition sidecars verified; no source
+      body ingestion, no text rewrite, no chunking/downstream wiring.'
+    added_at: '2026-05-26T05:36:39Z'
+    no_ingestion_performed: true
+g010_local_first_cleanup:
+  campaign_id: G010-PRIORITY-LOCAL-FIRST
+  candidate_id: CAND-0133
+  source_spec: patristics/source_specs/g009-wave-b-evagrius-local-source-depth.yaml
+  status: source_depth_attested_existing_clean_text_preserved
+  recorded_at: '2026-05-26T05:03:26Z'
+  no_text_body_changed: true
+  no_ingestion_performed: true
+g013_maximus_evagrius_deepening:
+  campaign_id: G013-MAXIMUS-EVAGRIUS-DEEPENING
+  candidate_id: CAND-0133
+  anchor_id: G013-SD-EVAGRIUS-DE-ORATIONE-DCO-MGR
+  status: source_edition_anchor_recorded_existing_text_preserved
+  quality_status: pass
+  segmentation_review: short_single_file_dco_text_no_segmentation_required_now
+  recorded_at: '2026-05-26T05:36:39Z'
+  no_text_body_changed: true
+  no_ingestion_performed: true

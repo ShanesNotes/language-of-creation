@@ -1,0 +1,106 @@
+saint: Received Liturgical text
+saint_slug: received-liturgical-text
+recognized_by_evidence:
+- source: Orthodox Phronema received_texts lane
+  url: received_texts/README.md
+  accessed_at: '2026-05-25'
+  evidence: The received_texts lane is for conciliar, apostolic, liturgical, and other ecclesial texts
+    received by the Orthodox Church.
+authorship_tier: tier_c_received_collection
+work_title: The Liturgy of the Blessed Apostles
+work_slug: liturgy-of-the-blessed-apostles
+genre: liturgical_text
+language_original: syr
+language_text: en
+translator: ANF editors
+edition: Ante-Nicene Fathers, Vol. VII, Early Liturgies (CCEL)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/anf07.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/anf07/cache/anf07.pdf
+source_page_count: 1
+source_page_sha256: 8787ad31d95dd09507cdd6e2499e230da037abc2e23144bc5e7b735a08b8dca5
+source_pages:
+- title: The Liturgy of the Blessed Apostles
+  url: https://ccel.org/ccel/schaff/anf07/anf07.xii.iv.html
+accessed_at: '2026-05-25'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/G024-RECEIVED-EARLY-LITURGIES-CCEL/received_texts/received-liturgical-text/liturgy-of-the-blessed-apostles/raw_manifest.json
+  sha256: 5691970e25b184c8e3e9a8c859906bc85c99081b79e1c27a4d8ea444996a1b41
+  bytes: 535
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: fef913d0a1f620075f0b06f9ae68a589dc73eb0ec3854f6b5838597731c30a17
+- path: notes.md
+  sha256: 0de26cd609237567662252cd9f12eeedb799dd198cf1d53feb852092edca4d0c
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g015_source_depth_page_set_anchor_recorded
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Ancient eastern liturgical received text as transmitted in the public-domain ANF VII
+  Early Liturgies section.
+generated_at: '2026-05-25T01:54:12Z'
+source_depth:
+  source_edition_anchors:
+  - anchor_id: G015-SD-LITURGY-BLESSED-APOSTLES-ANF07-PAGESET
+    candidate_id: CAND-0082
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    source_spec: patristics/source_specs/g024-early-liturgies-ccel.yaml
+    manifest_path: received_texts/liturgical/liturgy-of-the-blessed-apostles/manifest.yaml
+    work_title: The Liturgy of the Blessed Apostles
+    type: source_page_set_anchor
+    source_family: ccel_anf07_pageset
+    source_title: Liturgy of the Blessed Apostles in Ante-Nicene Fathers, Vol. VII (CCEL page set)
+    language: en
+    original_language: syr
+    source_url: https://ccel.org/ccel/schaff/anf07/anf07.xii.iv.html
+    source_page_count: 1
+    source_pages_count_in_manifest: 1
+    source_pages_count_in_raw_manifest: 1
+    source_page_sha256: 8787ad31d95dd09507cdd6e2499e230da037abc2e23144bc5e7b735a08b8dca5
+    raw_manifest_source_sha256: 8787ad31d95dd09507cdd6e2499e230da037abc2e23144bc5e7b735a08b8dca5
+    local_raw_path: .local/patristics_raw/G024-RECEIVED-EARLY-LITURGIES-CCEL/received_texts/received-liturgical-text/liturgy-of-the-blessed-apostles/raw_manifest.json
+    sha256: 5691970e25b184c8e3e9a8c859906bc85c99081b79e1c27a4d8ea444996a1b41
+    bytes: 535
+    raw_exists: true
+    raw_manifest_sha256_matches: true
+    raw_manifest_bytes_match: true
+    raw_manifest_no_ingestion_performed: true
+    source_pages_match: true
+    source_sha256_matches: true
+    raw_files_count: 1
+    local_raw_files:
+    - path: .local/patristics_raw/G024-RECEIVED-EARLY-LITURGIES-CCEL/received_texts/received-liturgical-text/liturgy-of-the-blessed-apostles/raw_manifest.json
+      exists: true
+      sha256: 5691970e25b184c8e3e9a8c859906bc85c99081b79e1c27a4d8ea444996a1b41
+      bytes: 535
+      manifest_sha256: 5691970e25b184c8e3e9a8c859906bc85c99081b79e1c27a4d8ea444996a1b41
+      manifest_bytes: 535
+    notes: 'G015 page-set source-depth anchor: existing local raw_manifest verified; cleaned bodies preserved;
+      no source-body ingestion, embeddings, graph integration, DuckDB import, R1 extraction, production
+      retrieval registration, semantic/retrieval chunking, downstream consumption, canon promotion, split-repo
+      creation, or access-control bypass.'
+    added_at: '2026-05-26T06:14:32Z'
+    no_ingestion_performed: true
+    hard_prohibitions_preserved: true
+  g015_source_depth_anchors_wave_ii:
+  - anchor_id: G015-SD-LITURGY-BLESSED-APOSTLES-ANF07-PAGESET
+    candidate_id: CAND-0082
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    recorded_at: '2026-05-26T06:14:32Z'
+    quality_status: pass
+    status: source_page_set_anchor_recorded_existing_text_preserved
+    no_text_body_changed: true
+    no_ingestion_performed: true

@@ -1,0 +1,102 @@
+---
+title: "De Spiritu Sancto, Chapter II: The origin of the heretics' close observation of syllables."
+author: "Basil the Great"
+translator: "Blomfield Jackson"
+source: "NPNF2-08 (CCEL)"
+source_file: "src.texts/[complete]Basil-The-Great.txt"
+work: "De Spiritu Sancto"
+chapter: 2
+total_chapters: 30
+sections: 1
+date_extracted: "2026-03-22"
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: "2026-05-24T01:27:59Z"
+---
+
+# Chapter II — The origin of the heretics' close observation of syllables.
+
+*The origin of the heretics' close observation of syllables.*
+
+### Section 4
+
+4. The petty exactitude of these men about syllables and words is not,
+as might be supposed, simple and straightforward; nor is the mischief
+to which it tends a small one. There is involved a deep and covert
+design against true religion. Their pertinacious contention is to show
+that the mention of Father, Son, and Holy Ghost is unlike, as though
+they will thence find it easy to demonstrate that there is a variation
+in nature. They have an old sophism, invented by Aetius, the champion
+of this heresy, in one of whose Letters there is a passage to the
+effect that things naturally unlike are expressed in unlike terms, and,
+conversely, that things expressed in unlike terms are naturally
+unlike. In proof of this statement he drags in the words of the
+Apostle, "One God and Father of whom are all things,...and one Lord
+Jesus Christ by whom are all things." [713] "Whatever, then," he goes
+on, "is the relation of these terms to one another, such will be the
+relation of the natures indicated by them; and as the term of whom' is
+unlike the term by whom,' so is the Father unlike the Son." [714] On
+this heresy depends the idle subtilty of these men about the phrases in
+question. They accordingly assign to God the Father, as though it were
+His distinctive portion and lot, the phrase "of Whom;" to God the Son
+they confine the phrase "by Whom;" to the Holy Spirit that of "in
+Whom," and say that this use of the syllables is never interchanged, in
+order that, as I have already said, the variation of language may
+indicate the variation of nature. [715] Verily it is sufficiently
+obvious that in their quibbling about the words they are endeavouring
+to maintain the force of their impious argument.
+
+By the term "of whom" they wish to indicate the Creator; by the term
+"through whom," the subordinate agent [716] or instrument; [717] by the
+term "in whom," or "in which," they mean to shew the time or place.
+The object of all this is that the Creator of the universe [718] may be
+regarded as of no higher dignity than an instrument, and that the Holy
+Spirit may appear to be adding to existing things nothing more than the
+contribution derived from place or time.
+
+
+follows: "Constantius, on his return from the west, passed some time
+at Constantinople" (i.e. in 360, when the synod at Constantinople was
+held, shortly after that of the Isaurian Seleucia, "substance" and
+"hypostasis" being declared inadmissible terms, and the Son pronounced
+like the Father according to the Scriptures). The Emperor was urged
+that "Eudoxius should be convicted of blasphemy and lawlessness.
+Constantius however...replied that a decision must first be come to on
+matters concerning the faith, and that afterwards the case of Eudoxius
+should be enquired into. Basilius (of Ancyra), relying on his former
+intimacy, ventured boldly to object to the Emperor that he was
+attacking the apostolic decrees; but Constantius took this ill, and
+told Basilius to hold his tongue, for to you, said he, the disturbance
+of the churches is due. When Basilius was silenced, Eustathius (of
+Sebasteia) intervened and said, Since, sir, you wish a decision to be
+come to on what concerns the faith, consider the blasphemies uttered
+against the Only Begotten by Eudoxius; and, as he spoke, he produced
+the exposition of faith, wherein, besides many other impieties, were
+found the following expressions: Things that are spoken of in unlike
+terms are unlike in substance; there is one God the Father of Whom are
+all things, and one Lord Jesus Christ by Whom are all things. Now the
+term of Whom' is unlike the term by Whom;' so the Son is unlike God the
+Father. Constantius ordered this exposition of the faith to be read,
+and was displeased with the blasphemy which it involved. He therefore
+asked Eudoxius if he had drawn it up. Eudoxius instantly repudiated
+the authorship, and said that it was written by Aetius. Now
+Aetius...at the present time was associated with Eunomius and Eudoxius,
+and, as he found Eudoxius to be, like himself, a sybarite in luxury as
+well as a heretic in faith, he chose Antioch as the most congenial
+place of abode, and both he and Eunomius were fast fixtures at the
+couches of Eudoxius....The Emperor had been told all this, and now
+ordered Aetius to be brought before him. On his appearance,
+Constantius shewed him the document in question, and proceeded to
+enquire if he was the author of its language. Aetius, totally ignorant
+of what had taken place, and unaware of the drift of the enquiry,
+expected that he should win praise by confession, and owned that he was
+the author of the phrases in question. Then the Emperor perceived the
+greatness of his iniquity, and forthwith condemned him to exile and to
+be deported to a place in Phrygia." St. Basil accompanied Eustathius
+and his namesake to Constantinople on this occasion, being then only in
+deacon's orders. (Philost. iv. 12.) Basil of Ancyra and Eustathius in
+their turn suffered banishment. Basil, the deacon, returned to the
+Cappadocian Cæsarea.
+
+
+hupourgos.

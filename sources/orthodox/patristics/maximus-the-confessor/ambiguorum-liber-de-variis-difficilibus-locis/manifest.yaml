@@ -1,0 +1,291 @@
+saint: Maximus the Confessor
+saint_slug: maximus-the-confessor
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2026/01/21/100249-venerable-maximus-the-confessor
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Venerable Maximus the Confessor.
+- source: CatholicLibrary PG91 table of contents
+  url: https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+  accessed_at: '2026-05-24'
+  evidence: PG91 table of contents maps this text as Ambiguorum Liber.
+authorship_tier: tier_a_direct
+work_title: Ambiguorum Liber (De variis difficilibus locis)
+work_slug: ambiguorum-liber-de-variis-difficilibus-locis
+genre: scriptural_theological_commentary
+language_original: grc
+language_text: grc
+translator: ''
+edition: Migne Patrologia Graeca 91 / CatholicLibrary public HTML recovered text / DCO image PDF provenance
+translation_context: original_language_text_no_translation_generated
+source_urls:
+- https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+download_urls:
+- https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 5
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_De_Variis_Difficilibus_Locis_(MPG_091_1031_1418),_GM.pdf
+  sha256: 283de7e592f05d16e438a23b9c67a1dbe914027410586249316ae1256152c662
+  bytes: 56476039
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_De_Variis_Difficilibus_Locis_(MPG_091_1031_1418),_GM.txt
+  sha256: fe9b050eb8133f4afbe7accf176e5f6b73bf401ce27f7d47388043dabc576891
+  bytes: 194
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g011/maximus-the-confessor/ambiguorum-liber-de-variis-difficilibus-locis-catholiclibrary-pg91-fragments.jsonl
+  sha256: 9e5770cdb80417940c5b895bd466dd7ffd2213b99d09e7e4b11231be7329c56f
+  bytes: 1940019
+  role: g010_local_first_source_depth_sidecar
+cleaned_files:
+- path: chapters/section_001.md
+  sha256: 400d6f4fe0abeab29f33d7a1764bebfc6280d05484ead68f86d5f093891440bc
+- path: chapters/section_002.md
+  sha256: 3ba964004647a24150d3df09685209722b0690539c006d1fce5ed1aa0ff9318a
+- path: chapters/section_003.md
+  sha256: 7c9110ed382ec214d6f2677878a4b8ba214572872922484a46fe8b6ce0676a6b
+- path: chapters/section_004.md
+  sha256: f44f89a243b98aa2800c7a3a94f56ccb79ffc51ece1dd32965166b44e818b03d
+- path: chapters/section_005.md
+  sha256: c88bb7fd21066ca581e1a5b02002e95a7b211c9bd75520740df7e6023b7db79e
+- path: chapters/section_006.md
+  sha256: bec654d29985fb96ad9b91288b700da650ec638077ee0d4dfff41f06df045cd5
+- path: chapters/section_007.md
+  sha256: 8205dd80225a61cba36ef6956f31773ed9c52462fbbaa01c64c8c96ccea3475f
+- path: chapters/section_008.md
+  sha256: 689e14e44e78de009ab27a151fa45d08384aa16449c04aed226494eb89945691
+- path: chapters/section_009.md
+  sha256: 89f9fb7f14dcea83306f09e2473770644e6fa5d38e2088657735455155bcfcb8
+- path: chapters/section_010.md
+  sha256: a46a94f804b66833dcac57b4ae1eff5d5577713a2de7b66d0392ebbb7c83c4c9
+- path: chapters/section_011.md
+  sha256: c7ed1ebf301858c62107aba0868eb51dc273040bbea71e2c65ec463b3f408497
+- path: chapters/section_012.md
+  sha256: 8e98189732cb97a12b73313a9ff042724309c31d07dd48d0ceba0260bd7160f3
+- path: chapters/section_013.md
+  sha256: 9d8a3f8e7eacc880ca2727b85306c0cd10674d685a4f14b9352d6e71a3ef3204
+- path: chapters/section_014.md
+  sha256: 30664df02181381162ec12d61881eb23a35d77c0ea51aabeee2db15745ac629e
+- path: chapters/section_015.md
+  sha256: a558f1d44f106d0eabd0efea34b8d949f552d7204940ce262a429f9d6f431145
+- path: chapters/section_016.md
+  sha256: 8c59266b8ae318bfe3d3e6d0fb4532475d9ffd233e74a6a170321d9c3d662a26
+- path: chapters/section_017.md
+  sha256: 82be87c43f1d3d8348c675e9e7d904900030b2df82672823fa443eb9fc4cf712
+- path: chapters/section_018.md
+  sha256: ec28fae1eb61af331cb99bb59744d342fb790d2438e8e9eef1c523f535ca6a49
+- path: chapters/section_019.md
+  sha256: 22b08477f8693163e878a2fb675bc1edf17623b28feed663f0f62af3d65df8f9
+- path: chapters/section_020.md
+  sha256: ddae22fd6b04a2a6864512daacf8743cdf725a31ce12ded41ab2ed3f1d5757ea
+- path: chapters/section_021.md
+  sha256: bda43633f1dd26d127f6092e3eca93399872a6926ad4084c15191506d4cecc4e
+- path: chapters/section_022.md
+  sha256: 64644e2717cf8ff6e90985683393258c334b19359b1f4f8ff25049d193dbc82c
+- path: chapters/section_023.md
+  sha256: 8917c6e18c2f003fa91934f3fff430ea95c99759717dd200c6e43c14bd9ce3da
+- path: chapters/section_024.md
+  sha256: a50cc1aeb258a98099c417d90bc8e923bc7d29284fcac39fac2a221a3b0c24bb
+- path: chapters/section_025.md
+  sha256: 4d9359cfe50ffde83bc06f79203d647bf25dab8cafef5fc500fc7f34415b534e
+- path: chapters/section_026.md
+  sha256: b1b8dc63d818decb26731578faef36d0869959b52abfb5ce24e7f2618494a701
+- path: chapters/section_027.md
+  sha256: 2c4d84319017c396ca28614212c8f26fd3d0865df3525b7ed316f98f7734ab9e
+- path: chapters/section_028.md
+  sha256: 51e28707bbdceb376b3774a6dc90ae6f147967bd3f1c37d16431ad61b2ba50b0
+- path: chapters/section_029.md
+  sha256: 2ce895356e21cea547a69603d2c27c18d59be84862e8f5cc628c19867b47495f
+- path: chapters/section_030.md
+  sha256: e3894e7fd87e2fb2b592c02db75dd8383a5cdd03424848ae86d5c20f495525cc
+- path: chapters/section_031.md
+  sha256: aa69cd8a3e005185ecc257f95983cc21bcf25fc5cad0c7feee437d53851433d3
+- path: chapters/section_032.md
+  sha256: 7929bc655156179ec0ca62d9d61f7e0e78837c149870b7f609da41e6afb61c36
+- path: chapters/section_033.md
+  sha256: 0fb57fc9e08ce6ad6b428c701be2a2813aa7f493f89fcfa98cfb351254a5059d
+- path: chapters/section_034.md
+  sha256: dadaa93b62cc116a678daf4539881206b62c7ccec462783691fb94825775dd9a
+- path: chapters/section_035.md
+  sha256: b7708e36e6a4099186ac320691f4fda913693185896d97964862ca4568806bab
+- path: chapters/section_036.md
+  sha256: b694600a2148625d075989152fc83bcc176a87ec0880a9e017fe41f200a47ced
+- path: chapters/section_037.md
+  sha256: 4ac2704a6c17f873ed4dc4eec0d112058b398fd142c410df74eb1dd650a539f8
+- path: chapters/section_038.md
+  sha256: 09d8e51ab34a4920347ca0e47e79dd8baa94a5a04db0837ebf5d1cb5b35c2d2b
+- path: chapters/section_039.md
+  sha256: 8a51002e41710a785cd53630919726ddb65280e4f1ba3da085dc115853923e87
+- path: chapters/section_040.md
+  sha256: aa4d014f6975338268b8a53c433b7b5a38f3d3908c940c20b95686241c70028d
+- path: chapters/section_041.md
+  sha256: d14fda2bf6fd348f82ff1f0547cae6f382ed74ded20c63ea3d68d98873e27aed
+- path: chapters/section_042.md
+  sha256: 30e8b445d57fc8ebfea718276f5163898d4c08d768d0c1295a88a88344b4c438
+- path: chapters/section_043.md
+  sha256: d72a9b8b3c5988c073b364b93b81285af0bb8825d2b1e6fa00fddae252aafe6b
+- path: chapters/section_044.md
+  sha256: 6ba3050db54aaa59735ea27513337b0baf354d2168c99b014dd91b995ec5844a
+- path: chapters/section_045.md
+  sha256: 834ec152ef0e20a892d6b6700069d31ce15057ee4d593feede38364fb0b21541
+- path: chapters/section_046.md
+  sha256: 03f702241fd7dc9a2df6b3d573d06ffe5b9f46c36eaf57961cae6d2c10ceaa25
+- path: chapters/section_047.md
+  sha256: c0b8d3929262b2a43a89512ed119e9efd2bc24cd641db1ce22b5869380a5ce6a
+- path: chapters/section_048.md
+  sha256: 4b384032a90e31304da12016437d2f2d9075cc9813d7fda05a41dffe6c660521
+- path: chapters/section_049.md
+  sha256: 7df4f376d155b26fea716b766ff73d41ddbc2495223804027704281a159bbc56
+- path: chapters/section_050.md
+  sha256: 69262f80a58d5959e8509c20e6094b5c58c48db097c0b460477a55fd3c899dd4
+- path: chapters/section_051.md
+  sha256: 8ebd4f0a4531201d193ab8acacaf12b04a85292b2abfd37718b2bf63b298d174
+- path: chapters/section_052.md
+  sha256: 7edf0335c6b6582073106e7bfd7b745a3bb562776ebc0e6913bf1ff7bca3be6e
+- path: chapters/section_053.md
+  sha256: 7df97e127ac1cb589e1afafc6091a2e418f70dc466a5e9a81c5dfc24a3559f06
+- path: chapters/section_054.md
+  sha256: 9a836c66d1d1afec540deea5e5a81fb660cd2cf04378b328b3314419c4fdffdb
+- path: chapters/section_055.md
+  sha256: 7d94a224220de489f606e03f70838a731a1cfc8ee37d9987a6f6698f25778812
+- path: chapters/section_056.md
+  sha256: a654a56457562d8d8d491851b5144160e796f394b0af6a4aa659a09164300aa5
+- path: chapters/section_057.md
+  sha256: 4b23a03d9a94dfa31b5a150fd7a06c8691f14980e48209940f89b49824ef3bd8
+- path: chapters/section_058.md
+  sha256: 10ed95c08504e0ac37dc2aadfef4a1e0ee9ffd1f6b8f7c7c78eafa9cd026d8d0
+- path: chapters/section_059.md
+  sha256: 04391c9d29ae9b6d4982fbda5f80160d8c73788cef1fbf234bc7a6c8fdd4ca56
+- path: chapters/section_060.md
+  sha256: 4a61b9a295f2374d6a6fbfcdba725299a5264bf61e8ceffe5ec1f4945f34a620
+- path: chapters/section_061.md
+  sha256: 481412361bce7af55e808016b4efd9e02b2be7c919e301a0f5b74e1ed97a9b89
+- path: chapters/section_062.md
+  sha256: 86c9b24c5f6d060349c84684c184cbdf8d18a50dacf6c25898daea2bc8b81598
+- path: chapters/section_063.md
+  sha256: bf9e05135cb46bacdca268332f751ca682816ac0ebc2d1576a92f75d8143d99c
+- path: chapters/section_064.md
+  sha256: 7105db6c419e546b4aac09017e2db709f0cece8aa7b596eaf5720d93a9dba03f
+- path: chapters/section_065.md
+  sha256: 3255dcb243120ed461c1fd8bb21c9caa21f8aecd688b18b1dce52c79e61ba13e
+- path: chapters/section_066.md
+  sha256: ec7c36ed314a1b94a0520da4ba59f58afd04b59d32d0fffcc433babfe6772066
+- path: chapters/section_067.md
+  sha256: 28425f304d5942a4b49ce5b9d63fb7fb6dd008c2cae966e9a68cb4dbc1e617c9
+- path: chapters/section_068.md
+  sha256: 69c39520e692ec006a508e33fa7d7de6bbaa44ca55a01c84c42a8a262642e9d9
+- path: notes.md
+  sha256: b0e89fd68d6813045f16bd8e9243be9024a2e33e393ed6070faf9877dc031469
+cleanup_status: cleaned
+cleanup_operations:
+- dco_pg91_image_pdf_retained_as_local_provenance
+- catholiclibrary_pg91_html_fragments_downloaded
+- original_greek_blocks_filtered_from_parallel_greek_latin_layout
+- latin_translation_and_editorial_apparatus_separated_to_notes_policy
+- markdown_normalized
+- g006_manifest_stable_huge_file_segmentation
+- g010_local_first_source_depth_mapping_recorded
+- g013_maximus_evagrius_source_edition_anchor_recorded
+notes_policy: Latin parallel translation and Migne editorial apparatus documented in notes.md; original
+  Greek body only promoted
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+candidate_id: CAND-0032
+dco_source_label: De Variis Difficilibus Locis / Ambiguorum Liber (MPG 091 1031-1418)
+generated_at: '2026-05-24T15:13:55Z'
+content_qa:
+  g006_huge_file_segmentation:
+    checked_at: '2026-05-25T00:44:41Z'
+    segmented_from: patristics/maximus-the-confessor/ambiguorum-liber-de-variis-difficilibus-locis/text.md
+    original_sha256: e2e554e9b0bdb772774904c7f52a155723b3aa4c428dc7931a334d2b7c135bf9
+    source_visible_anchor_count: 680
+    segment_count: 68
+    anchor_start: '00001'
+    anchor_end: 00680
+    group_size: 10
+source_depth:
+  g010_local_first_cleanup_wave:
+  - candidate_id: CAND-0129
+    campaign_id: G010-PRIORITY-LOCAL-FIRST
+    source_spec: patristics/source_specs/g009-wave-b-maximus-local-source-depth.yaml
+    source_campaign_id: G009-WAVE-B-MAXIMUS-LOCAL-SOURCE-DEPTH
+    work_title: Ambigua / Difficult Passages source-depth alignment
+    type: local_first_source_depth_mapping
+    review_status: existing_clean_text_preserved_source_depth_attested
+    source_urls:
+    - https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+    selected_pages:
+    - title: Ambigua / Difficult Passages source-depth alignment source-depth landing page
+      url: https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+    local_raw_files:
+    - path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_De_Variis_Difficilibus_Locis_(MPG_091_1031_1418),_GM.pdf
+      exists: true
+      sha256: 283de7e592f05d16e438a23b9c67a1dbe914027410586249316ae1256152c662
+      bytes: 56476039
+    - path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_De_Variis_Difficilibus_Locis_(MPG_091_1031_1418),_GM.txt
+      exists: true
+      sha256: fe9b050eb8133f4afbe7accf176e5f6b73bf401ce27f7d47388043dabc576891
+      bytes: 194
+    - path: .local/patristics_raw/g011/maximus-the-confessor/ambiguorum-liber-de-variis-difficilibus-locis-catholiclibrary-pg91-fragments.jsonl
+      exists: true
+      sha256: 9e5770cdb80417940c5b895bd466dd7ffd2213b99d09e7e4b11231be7329c56f
+      bytes: 1940019
+    notes_policy: source-depth declaration only; existing notes/manifests must remain authoritative until
+      a later reviewed campaign
+    recorded_at: '2026-05-26T05:03:26Z'
+    no_ingestion_performed: true
+  source_edition_anchors:
+  - anchor_id: G013-SD-MAXIMUS-AMBIGUA-PG91-GM
+    candidate_id: CAND-0129
+    campaign_id: G013-MAXIMUS-EVAGRIUS-DEEPENING
+    source_spec: patristics/source_specs/g009-wave-b-maximus-local-source-depth.yaml
+    manifest_path: patristics/maximus-the-confessor/ambiguorum-liber-de-variis-difficilibus-locis/manifest.yaml
+    work_title: Ambigua / Difficult Passages source-depth alignment
+    type: original_language_source_edition_anchor
+    source_family: catholiclibrary_pg91_dco_migne
+    source_title: Maximus Confessor, De Variis Difficilibus Locis / Ambigua (MPG 91 1031-1418)
+    language: grc/lat
+    source_url: https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+    local_raw_path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_De_Variis_Difficilibus_Locis_(MPG_091_1031_1418),_GM.pdf
+    sha256: 283de7e592f05d16e438a23b9c67a1dbe914027410586249316ae1256152c662
+    bytes: 56476039
+    raw_exists: true
+    local_raw_files:
+    - path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_De_Variis_Difficilibus_Locis_(MPG_091_1031_1418),_GM.pdf
+      exists: true
+      sha256: 283de7e592f05d16e438a23b9c67a1dbe914027410586249316ae1256152c662
+      bytes: 56476039
+    - path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_De_Variis_Difficilibus_Locis_(MPG_091_1031_1418),_GM.txt
+      exists: true
+      sha256: fe9b050eb8133f4afbe7accf176e5f6b73bf401ce27f7d47388043dabc576891
+      bytes: 194
+    - path: .local/patristics_raw/g011/maximus-the-confessor/ambiguorum-liber-de-variis-difficilibus-locis-catholiclibrary-pg91-fragments.jsonl
+      exists: true
+      sha256: 9e5770cdb80417940c5b895bd466dd7ffd2213b99d09e7e4b11231be7329c56f
+      bytes: 1940019
+    segmentation_review: segmented_source_visible_anchor_groups_attested
+    notes: 'G013 story-specific local source-depth campaign: source-edition sidecars verified; no source
+      body ingestion, no text rewrite, no chunking/downstream wiring.'
+    added_at: '2026-05-26T05:36:39Z'
+    no_ingestion_performed: true
+g010_local_first_cleanup:
+  campaign_id: G010-PRIORITY-LOCAL-FIRST
+  candidate_id: CAND-0129
+  source_spec: patristics/source_specs/g009-wave-b-maximus-local-source-depth.yaml
+  status: source_depth_attested_existing_clean_text_preserved
+  recorded_at: '2026-05-26T05:03:26Z'
+  no_text_body_changed: true
+  no_ingestion_performed: true
+g013_maximus_evagrius_deepening:
+  campaign_id: G013-MAXIMUS-EVAGRIUS-DEEPENING
+  candidate_id: CAND-0129
+  anchor_id: G013-SD-MAXIMUS-AMBIGUA-PG91-GM
+  status: source_edition_anchor_recorded_existing_text_preserved
+  quality_status: pass
+  segmentation_review: segmented_source_visible_anchor_groups_attested
+  recorded_at: '2026-05-26T05:36:39Z'
+  no_text_body_changed: true
+  no_ingestion_performed: true

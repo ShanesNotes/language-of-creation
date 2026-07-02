@@ -1,0 +1,103 @@
+campaign_id: G019-SPEC-LEO-GREGORY-CCEL
+title: Leo the Great and Gregory Dialogus CCEL source-spec expansion
+description: >-
+  First real source-spec campaign for the deepened ingestion pipeline. It targets
+  public-domain CCEL NPNF2-12 pages for Orthodox-venerated pre-schism western
+  saints, using a mix of direct-page and CCEL-TOC adapter selection.
+defaults:
+  lane: patristics
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+  translation_context: western_public_domain_translation
+works:
+  - candidate_id: CAND-0073
+    adapter: direct_pages
+    saint: Leo the Great
+    saint_slug: leo-the-great
+    recognized_by_evidence:
+      - source: Orthodox Church in America Lives of the Saints
+        url: https://www.oca.org/saints/lives/0202/02/18
+        accessed_at: '2026-05-24'
+        evidence: OCA commemorates Saint Leo the Great, Pope of Rome, on February 18.
+    authorship_tier: tier_a_direct
+    work_title: Tome to Flavian
+    work_slug: tome-to-flavian
+    genre: dogmatic_letter
+    language_original: lat
+    language_text: en
+    translator: NPNF editors
+    edition: NPNF2-12 Leo the Great, Gregory the Great (CCEL)
+    source_urls:
+      - https://ccel.org/ccel/schaff/npnf212/npnf212.ii.iv.xxviii.html
+    download_urls:
+      - https://ccel.org/ccel/s/schaff/npnf212/cache/npnf212.pdf
+    target_dir: patristics/leo-the-great/tome-to-flavian
+    attribution_note: Direct dogmatic letter of Saint Leo the Great in public-domain NPNF translation.
+    source:
+      pages:
+        - title: To Flavian commonly called “the Tome”
+          url: https://ccel.org/ccel/schaff/npnf212/npnf212.ii.iv.xxviii.html
+  - candidate_id: CAND-0074
+    adapter: ccel_toc
+    saint: Leo the Great
+    saint_slug: leo-the-great
+    recognized_by_evidence:
+      - source: Orthodox Church in America Lives of the Saints
+        url: https://www.oca.org/saints/lives/0202/02/18
+        accessed_at: '2026-05-24'
+        evidence: OCA commemorates Saint Leo the Great, Pope of Rome, on February 18.
+    authorship_tier: tier_a_direct
+    work_title: Selected Sermons
+    work_slug: selected-sermons
+    genre: homily_collection
+    language_original: lat
+    language_text: en
+    translator: NPNF editors
+    edition: NPNF2-12 Leo the Great, Gregory the Great (CCEL)
+    source_urls:
+      - https://ccel.org/ccel/schaff/npnf212.toc.html
+    download_urls:
+      - https://ccel.org/ccel/s/schaff/npnf212/cache/npnf212.pdf
+    target_dir: patristics/leo-the-great/selected-sermons
+    attribution_note: Direct sermons of Saint Leo the Great in public-domain NPNF translation.
+    source:
+      toc_url: https://ccel.org/ccel/schaff/npnf212.toc.html
+      include_prefixes:
+        - npnf212.ii.v
+      include_exact: false
+      min_extra_segments: 1
+      skip_aux: true
+  - candidate_id: CAND-0075
+    adapter: ccel_toc
+    saint: Gregory Dialogus
+    saint_slug: gregory-dialogus
+    recognized_by_evidence:
+      - source: Orthodox Church in America Lives of the Saints
+        url: https://www.oca.org/saints/lives/2021/03/12/100789-saint-gregory-dialogus-pope-of-rome
+        accessed_at: '2026-05-24'
+        evidence: OCA commemorates Saint Gregory Dialogus, Pope of Rome, on March 12.
+    authorship_tier: tier_a_direct
+    work_title: Book of Pastoral Rule
+    work_slug: book-of-pastoral-rule
+    genre: pastoral_treatise
+    language_original: lat
+    language_text: en
+    translator: NPNF editors
+    edition: NPNF2-12 Leo the Great, Gregory the Great (CCEL)
+    source_urls:
+      - https://ccel.org/ccel/schaff/npnf212.toc.html
+    download_urls:
+      - https://ccel.org/ccel/s/schaff/npnf212/cache/npnf212.pdf
+    target_dir: patristics/gregory-dialogus/book-of-pastoral-rule
+    attribution_note: Direct pastoral treatise of Saint Gregory Dialogus in public-domain NPNF translation.
+    source:
+      toc_url: https://ccel.org/ccel/schaff/npnf212.toc.html
+      include_prefixes:
+        - npnf212.iii.iv.ii
+        - npnf212.iii.iv.iii
+        - npnf212.iii.iv.iv
+        - npnf212.iii.iv.v
+      include_exact: false
+      min_extra_segments: 1
+      skip_aux: true

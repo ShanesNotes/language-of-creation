@@ -1,0 +1,1431 @@
+---
+title: "Notes for Apostolic Constitutions"
+work: "Apostolic Constitutions"
+note_type: "source_and_translator_notes"
+generated_at: "2026-05-26T05:51:01Z"
+---
+
+# Notes for Apostolic Constitutions
+
+- Source extraction generated from public HTML pages on 2026-05-26.
+- Attribution note: Received canonical/liturgical collection as transmitted in the public-domain ANF VII CCEL source layer; ANF introductory and elucidation apparatus are excluded from the primary body.
+- Translator/editor/source notes are kept here when detected; the chapter files preserve source wording as text.
+
+## Omitted heading-only source page 001: Constitutions of the Holy Apostles
+
+- Source URL: https://ccel.org/ccel/schaff/anf07.ix.html
+- Reason: after source-chrome cleanup this page contained no non-heading body text, so it was not promoted as a primary chapter.
+
+## Omitted heading-only source page 002: Book I. Concerning the Laity
+
+- Source URL: https://ccel.org/ccel/schaff/anf07.ix.ii.html
+- Reason: after source-chrome cleanup this page contained no non-heading body text, so it was not promoted as a primary chapter.
+
+## Notes from chapter_001: Sec. I.—General Commandments
+
+- Isa. v. 7, 2.
+- The reading of the V. mss. The others read, “Christ our God.”
+- Ex. xx. 17.
+- “To whom” in V. mss., and “to God” is omitted.
+- Matt. v. 28
+- Isa. v. 8
+- Deut. xxvii. 17.
+- Deut. xix. 14.
+- Omitted in V. mss.
+- Tob. iv. 16.
+- Num. xxiv. 9.
+- Luke vi. 28.
+- Prov. xx. 22.
+- Matt. v. 44, 45.
+
+## Notes from chapter_002: Sec. II.—Commandments to Men.
+
+- Omitted in V. mss.
+- Ex. xx. 14, 17.
+- The V. mss. add: “didst abstain from her, and didst not sin against her.”
+- Matt. xviii. 7.
+- Not in V. mss.
+- Lev. xix. 27, xxi. 5
+- Josh. i. 8; Deut. vi. 7.
+- Omitted in V mss.
+- Matt. xi. 28.
+- Prov. vii. 1, etc.
+- Prov. v. 3, 4
+- Prov. vii. 25, 26
+- Prov. v. 11, etc.
+
+## Notes from chapter_003: Sec. III.—Commandments to Women.
+
+- 1 Cor. xi. 3.
+- “To whom be glory,” V. mss.
+- [The incorrect rendering of the LXX. is here cited, as given in the text.—R.]
+- Prov. xxxi. 10, etc.
+- Prov. xii. 4
+- [A.V., “Every wise woman buildeth her house.”—R.] Prov. xiv. 1.
+- Prov. xviii. 3.
+- Eccles. vii. 26.
+- Prov. xi. 22.
+- Prov. xii. 4 in LXX.
+- Prov. xxi. 9, 19
+- Isa. lii. 5
+- Prov. xxi. 19
+
+## Omitted heading-only source page 006: Book II. Of Bishops, Presbyters, and Deacons
+
+- Source URL: https://ccel.org/ccel/schaff/anf07.ix.iii.html
+- Reason: after source-chrome cleanup this page contained no non-heading body text, so it was not promoted as a primary chapter.
+
+## Notes from chapter_004: Sec. I.—On Examining Candidates for the Episcopal Office.
+
+- Matt. xii. 36.
+- Matt. xii. 37.
+- The words in italics occur only in the V. mss.
+- The V. mss. read: “But if in a small parish one advanced in years is not to be found whom his neighbours testify to be worthy of the office of bishop, and wise enough to be appointed to it, and if there be a young man who has carried,” etc.
+- 1 Kings xii. (LXX.).
+- 2 Kings xxii. 1.
+- 2 Chron. xxiv. 1; 2 Kings xi. 3, 4.
+- Isa. lxvi. 2.
+- Matt. v. 5.
+- Matt. v. 7.
+- From the V. mss.; Matt. v. 9.
+- Matt. v. 8.
+- 1 Tim. iii. 6; Luke xiv. 11.
+- 1 Tim. iii. 2.
+- 1 Tim. iii. 4.
+- Eph. vi. 4.
+- Lev. xxi. 17, etc.
+
+## Notes from chapter_005: Sec. II.—On the Character and Teaching of the Bishop
+
+- Prov. xv. 1 (LXX.).
+- John xiii. 35.
+- Prov. xix. 24.
+- Eccles. iv. 5.
+- Not in V. mss. Prov. xxiii. 21.
+- Prov. xxiii. 31 (LXX.). The word translated “pestle” has also been rendered “upper room,” and some suppose it corrupt.
+- Lev. xix. 15; Ex. xxiii. 3.
+- Deut. i. 17, xvi. 20.
+- John v. 39.
+- John v. 46.
+- Hos. x. 12.
+- Lev. xv. 31.
+- Hos. iv. 9.
+- Not in V. mss.
+- Acts i. 1.
+- Matt. v. 19.
+- Ezek. xxxiii. 7, etc.
+- Ezek. xxxiii. 2, etc.
+- Jer. xxvi.
+- Ezek. ii. 7, iii. 11.
+- Ex. xv. 26.
+- Deut. vi. 4; Mark xii. 29.
+- Matt. xi., xiii.
+- Prov. i. 8.
+
+## Notes from chapter_006: Sec. III.—How the Bishop is to Treat the Innocent, the Guilty, and the Penitent
+
+- Matt. v. 11, 12.
+- This passage is not found in Scripture. Some compare Jas. i. 12 and Heb. xii. 8.
+- Matt. xxiii. 3.
+- Deut. xvi. 20, i. 17.
+- Ex. xxiii. 7, LXX.
+- Ex. xxiii. 8.
+- Deut. xxvii. 25, xvi. 19, xvii. 7.
+- Prov. xxii. 10.
+- 1 Sam. xv.
+- 1 Sam. ii.
+- Matt. xviii. 6, 7.
+- 1 Kings xii.
+- Num. xvi.
+- 2 Sam. vi.
+- Josh. vii.
+- 2 Kings v.
+- Matt. xviii. 18.
+- Ezek. xxxiii. 11.
+- Not in V. mss.
+- Ps. vi. 5.
+- Prov. xxiv. 27.
+- Matt. xxv.
+- Deut. i. 17.
+- Luke xv. 7.
+- Ps. lxxiv. 19.
+- Jer. viii. 4, 5.
+- Jer. iii. 22.
+- Ezek. xviii. 20.
+- Ezek. xiv. 13, 14.
+- Matt. v. 45.
+- 2 Tim. ii. 5.
+- A various reading gives: “Ham, one of his sons, who alone was found wicked, received punishment.”
+- Prov. v. 22.
+- Isa. lxii. 11.
+- One V. ms. reads: “those who are sick. ”
+- Matt. ix. 12.
+- Matt. xviii. 14.
+- Ezek. xviii. 2, etc.
+- Nah. i. 3.
+- Jer. xii. 10.
+- Zech. x. 3.
+- Mal. i. 6.
+- Luke xxiii. 34.
+- Ps. cxxx. 3.
+- Gen. iv. 7, LXX.
+- [Num. xii. 14.—R.]
+- Isa. i. 23.
+- Luke vi. 41.
+- Gal. v. 9.
+- Eccles. x. 1.
+- Prov. xxix. 12.
+- Matt. xxi. 13.
+- Lev. xv. 31.
+- Hos. x. 13, LXX.
+- Matt. xviii. 10.
+- 2 Sam. xii. 13.
+- Luke xii. 48.
+- Job xiv. 4, LXX.
+- Prov. xx. 9.
+- Num. xviii. 1.
+- Ezek. xxxiv. 2, etc.
+- Luke x. 16.
+- Ezek. xxxiii . 10.
+- John x. 11, 12.
+- Matt. xviii. 12.
+- Luke xv. 4, etc.
+- Luke v. 20; Matt. ix. 2; Mark v. 34.
+- Matt. ix. 12; Luke xix. 10.
+- Ezek. xxxiv. 4.
+- Matt. xx. 25; Isa. xl. 11.
+- John viii. 44.
+- Prov. i. 16; Isa. lix. 7, 8; Ps. xxxvi. 1; Rom. iii. 15.
+- Luke vi. 37, 38.
+- Matt. vi. 12.
+- Gen. iv. 10.
+- Jonah i. 17, and ii.
+- From “said” to “ever” is not in Scripture.
+- Taken from 2 Chron. xxiii. 3, LXX., instead of the reading of the mss. “Gebanai.”
+- Not in mss.
+- Kings xx., xxi.; 2 Chron. xxxii., xxxiii.
+- Luke vii. 47.
+- John viii. 11.
+
+## Notes from chapter_007: Sec. IV.—On the Management of the Resources Collected for the Support of the Clergy, and the Relief of the Poor
+
+- Luke x. 7.
+- Ezek. xxxiv. 3.
+- Isa. v. 8.
+- Lev. xix. 18.
+- Deut. xxv. 4; 1 Cor. ix. 9.
+- Isa. liii. 4.
+- Isa. liii. 12.
+- Num. xviii. 1.
+- Num. xviii. 8, etc.
+- Num. xviii. 12, etc.
+- Ex. xix. 5, 6.
+- Heb. xii. 23.
+- 1 Pet. ii. 9.
+- Inserted from V. mss.
+- Ps. lxxxii. 6.
+- Ex. xxii. 28.
+- The V. mss. read, “as the powers do to God,” which, Ültzen remarks, is an orthodox correction of an Arian opinion.
+- Matt. xxviii. 19.
+- One V. ms. reads “priest.”
+- 1 Sam. xiii. 13.
+- 2 Chron. xxvi.
+- Heb. v. 5.
+- Ps. cx. 4.
+- Num. xvi.
+- Luke xiv. 13.
+- [Compare Teaching, chap. xiii. p. 381.—R.]
+- Mal. ii. 7.
+- Ex. vii. 1.
+- Num. xii. 8.
+- Ex. xvi. 8.
+- Matt. v. 22.
+- Capellius reads, “the law of Christ.”
+- Ps. ii. 7.
+- Ex. xx. 12.
+- Ex. xxi. 17.
+- 1 Sam. viii.
+- One V. ms. reads “olives” instead of “wool.”
+- Prov. xi. 26.
+- Matt. v. 20.
+- Ps. cxii. 9.
+- Prov. xvi. 6.
+- Prov. xi. 25.
+- Prov. iii. 9.
+- The V. mss. read: “Casting into the treasury whatever you can bestow.”
+- Matt. vi. 20.
+- Deut. i. 16, xvi. 18.
+- Zech. vii. 9.
+- Luke vi. 37 .
+
+## Notes from chapter_008: Sec. V.—On Accusations, and the Treatment of Accusers
+
+- John vii. 24.
+- Luke xii. 57.
+- Hist. Susanna.
+- Gen. xxxix.
+- The mss. read, “the accused.”
+- Matt. xviii. 15.
+- Prov. xiv. 32.
+- Matt. xviii. 17.
+- Luke iii. 13.
+- Matt. ix. 12.
+- Isa. xxxv. 3.
+- Prov. xiv. 29, LXX.
+- Luke xv. 21.
+- Ps. li.
+- Deut. xvii. 7.
+- Lev. xv. 31.
+- Deut. i. 17; Lev. xix. 15.
+- Ex. xxiii. 3.
+- Ex. xxiii. 7, 8.
+- Deut. xxvii. 25, xvi. 19.
+- Isa. v. 23.
+- Isa. v. 20.
+- This sentence follows the passage from Isa. v. 23 in most mss. One V. ms. has the order adopted In the text.
+- Matt. vii. 2; Luke vi. 37.
+- Deut. xix. 19.
+- Gen. ix. 6.
+- Deut. xix. 13.
+- 2 Tim. iii. 3, 4.
+
+## Notes from chapter_009: Sec. VI.—The Disputes of the Faithful to Be Settled by the Decisions of the Bishop, and the Faithful to Be Reconciled
+
+- Lev. xxvi. 27, 28.
+- Ps. xviii. 26.
+- 1 Cor. i. 10; Eph. iv. 4.
+- Ex. xviii.
+- 1 Cor. vi. 1, etc.
+- Matt. xxii. 21.
+- Matt. xvii. 24, etc.
+- One V. ms. reads “God” instead of “Christ.”
+- Matt. xviii. 21, 22.
+- Matt. v. 9.
+- [i.e., Saturday.]
+- Deut. xix. 17.
+- Deut. xvi. 20.
+- Matt. vii. 2.
+- Deut. xix. 15.
+- Susanna 28.
+- 1 Kings xxi.
+- Matt. xxvi.
+- Acts vi. and vii.
+- Ex. xxiii. 2.
+- Prov. xxvi. 17.
+- Susanna 48.
+- Matt. v. 22.
+- Eph. iv. 26.
+- Ps. iv. 4.
+- Prov. xii. 28, LXX.
+- Matt. v. 23, 24.
+- Lev. xix. 17.
+- Deut. xxiii. 7.
+- Ps. vii. 4.
+- Isa. lviii. 6.
+- Matt. xviii. 22.
+- Zech. viii. 17.
+- Matt. v. 45.
+- Matt. x. 12.
+- Isa. lvii. 19; Eph. ii. 17; 2 Tim. ii. 19.
+- One V. ms. inserts, “of the Holy Spirit and.”
+- Matt. iii. 2.
+- Rom. xii. 2.
+- Matt. vi. 10.
+- “And adore him with one consent” is omitted in one V. ms.
+- Matt. xii. 30.
+- Jer. xv. 19.
+
+## Notes from chapter_010: Sec. VII.—On Assembling in the Church
+
+- Deut. xxvii. 9.
+- Deut. v. 31.
+- Deut. xxiii. 1. “And in the temple of God” is omitted in one V. ms.
+- One V. ms. inserts, “and pity thee: the Lord lift His countenance upon thee.”
+- Num. vi. 24, etc.
+- Ps. xxviii. 9; Acts xx. 28; 1 Pet. i. 19, ii. 9.
+- [Note all this as bearing upon the ceremonial of the Latin Mass, which reverses these primitive precepts in divers points.]
+- Luke iv. 24; John iv. 44 .
+- Matt. xii. 30.
+- Matt. xxviii. 20. [Compare vol. i. pp. 185, 186, this series.]
+- Ezek. xvi. 52.
+- Ezek. v. 7, xvi. 47.
+- Jer. iii. 11.
+- One V. ms. inserts here, “and elsewhere through another.”
+- Jer. ii. 11, 10.
+- John vi. 27.
+- John vi. 29.
+- Ps. xxvi. 5, 4.
+- Ps. i. 1, 2.
+- Jer. xv. 17.
+- Job xxxi. 5, 6.
+- Vid. Acts xx. 28; Col. i. 15.
+- Eph. v. 27.
+- Num. xxiii. 23.
+- 1 Sam. xv. 23, LXX.
+- Lev. xix. 26; Deut. xviii. 10.
+- Jer. x. 2. [Slaves were bought to be baptized. Elucid., p. 425.]
+
+## Notes from chapter_011: Sec. VIII.—On the Duty of Working for a Livelihood
+
+- Prov. vi. 6, etc., LXX.
+- Prov. xii. 11.
+- Eccles. iv. 5.
+- Prov. xix. 24.
+- Eccles. x. 18.
+- 2 Thess. iii. 10.
+
+## Omitted heading-only source page 015: Book III
+
+- Source URL: https://ccel.org/ccel/schaff/anf07.ix.iv.html
+- Reason: after source-chrome cleanup this page contained no non-heading body text, so it was not promoted as a primary chapter.
+
+## Notes from chapter_012: Sec. I.—Concerning Widows
+
+- Vid. 1 Tim. v. 9.
+- 1 Tim. v. 11.
+- Not in one V. ms.
+- Eccles. v. 5.
+- 1 Kings xvii. 9.
+- Luke ii. 36, etc.
+- Gen. ii. 24.
+- Luke vi. 30
+- Isa. lviii. 7
+- Dan. iv. 27
+- Prov. xvi. 6
+- Ps. xli. 1
+- Ps. cxii. 9.
+- Instead of “Lord,” one V. ms. reads “God.”
+- Prov. xix. 17.
+- Prov. xxi. 13.
+- Matt. xiii. 31.
+- Matt. vii. 6.
+- Isa. lii. 5.
+- 1 Cor. xiv. 34.
+- 1 Cor. xi. 3.
+- “On the Lord’s day” not in one V. ms.
+- Isa. vi. 9, 10.
+- Inserted from one V. ms.
+- Probably the reading should be, “they go round the houses of the rich.”
+- Isa. xxii. 13; 1 Cor. xv. 32
+- Matt. vi. 21
+- Judith ix. 1, etc.
+- Isa. lviii. 9
+- Mark xii. 42; Luke xxi. 3, 4
+- Ex. xx. 17
+- Deut. xxiii. 18
+- 1 Cor. xi. 3
+- Gen. iii. 16.
+- [“The eternal fitness of things.”]
+- Heb. v. 4.
+- 2 Chron. xxvi.
+- Num. xvi.
+- Instead of “holy,” one V. ms. reads “divine.”
+- Matt. vi. 3, 4.
+- Instead of “Christ,” one V. ms. reads “of God.”
+- Gen. xxvii. 29.
+- Luke x. 5, 6; Matt. x. 12, 13.
+- Prov. xxvi. 2.
+- Prov. x. 18.
+- Ps. vii. 15.
+- Prov. xxvi. 27.
+- Tob. iv. 16.
+
+## Notes from chapter_013: Sec. II.—On Deacons and Deaconesses, the Rest of the Clergy, and on Baptism
+
+- [Compare Jas. v. 14.]
+- 1 Pet. ii. 9; 1 Tim. iii. 15.
+- The words from “upon whom” to the end of the chapter are omitted in one V. ms.
+- Isa. lxii. 2
+- Vid Rom. vi. 3
+- Matt. vi. 9, etc.
+- Isa. liii. 11, LXX.
+- Matt. xx. 28.
+- John xv. 13.
+- Matt. xx. 26, 27.
+- Isa. liii. 11.
+- John xiii. 4, 5.
+- The portions in italics are not in one V. ms.
+
+## Omitted heading-only source page 018: Book IV
+
+- Source URL: https://ccel.org/ccel/schaff/anf07.ix.v.html
+- Reason: after source-chrome cleanup this page contained no non-heading body text, so it was not promoted as a primary chapter.
+
+## Notes from chapter_014: Sec. I.—On Helping the Poor
+
+- Isa. i. 7.
+- Acts xx. 35.
+- [The early Church had a constant struggle with professional paupers. This entire book is a valuable contribution to social ethics. The problems of to-day confronted the Church then. Few wiser counsels have been recorded.—R.]
+- Job xx. 18, LXX.; Prov. xi. 4.
+- Job xx. 15, LXX.
+- Eccles. ii. 25, LXX.; Ps. cxlv. 16; Zech. ix. 17, LXX.; Ps. civ. 14, 15.
+- One V. ms. reads, “Thus also did the Lord exhort His disciples, saying.”
+- The words in italics are not in one V. ms.
+- Matt. vi. 26, 31, 32.
+- One V. ms. reads, “with whom be glory to Him, with the Spirit.”
+- Ecclus. xxvi. 29
+- Isa. i. 22
+- Deut. xxiii. 18.
+- 1 Kings xiii.
+- Ps. xxxvii. 16.
+- Jer. xv. 1.
+- Jer. vii. 16.
+- 2 Kings viii. [Offerings to God are privileges of saints.]
+- 1 Kings xiv.
+- Acts viii.
+- Isa. liv. 14.
+- Ps. cxli. 5
+- Prov. iii. 9., etc
+- Prov. xxiv. 11
+- Lev. xix. 6
+
+## Notes from chapter_015: Sec. II.—On Domestic and Social Life
+
+- Prov. xxix. 17, xix. 18, xxiii. 14
+- Prov. xiii. 24
+- Ecclus. xxx. 12
+- Ecclus. xxx. 11
+- See Eph. vi. 5; 1 Pet. ii. 18.
+- Col. iv. 1. See 1 Tim. vi. 2.
+- Eph. vi. 6; Col. iii. 22, 24.
+- See 1 Pet. ii. 13; Tit. iii. 1.
+- Rom. xiii. 1, 4, 7.
+- Rom. xiii. 8.
+- See 1 Cor. vii. 25.
+- Eccles. v. 5.
+- 1 Cor. vii. 34.
+- [The absence of any marked ascetic tone in this passage is in sharp contrast with the pseudo-Clementine Epistles concerning virginity. See vol. viii.—R.]
+
+## Omitted heading-only source page 021: Book V
+
+- Source URL: https://ccel.org/ccel/schaff/anf07.ix.vi.html
+- Reason: after source-chrome cleanup this page contained no non-heading body text, so it was not promoted as a primary chapter.
+
+## Notes from chapter_016: Sec. I.—Concerning the Martyrs
+
+- Matt. x. 32.
+- Matt. xxv. 34, etc. Portions of the passage from Matthew are omitted in one V. ms.; and the conclusions beginning with “Then shall they also,” is entirely omitted. [The citation is quite accurate; ver. 46 is divided, doubtless for the sake of emphasis, and slightly modified.—R.]
+- Acts iv. 6; v. 40, 41.
+- Vid. Luke vi. 22, 23.
+- Matt. x. 23.
+- Matt. v. 11, 12.
+- John xv. 20.
+- Matt. x. 23, 17; John xvi. 33.
+- Matt. x. 22.
+- Matt. x. 33; Luke ix. 26.
+- Matt. x. 37, xvi. 26.
+- Matt. x. 28.
+- Job xxxv. 7, 8. One V. ms. reads “piety,” instead of “wickedness,” in the last sentence.
+- John xii. 43.
+- Matt. xxvi. 41. [See De Fuga, vol. iv. p. 119.]
+- Matt. viii. 12.
+- Luke vi. 40.
+- Luke xxiii. 46.
+- Dan. iii.
+- Luke xxi. 18.
+- Luke xxi. 19.
+- Dan. xii. 2, 3.
+- Eccles. xii. 14.
+- Ezek. xxxvii. 11, etc.
+- Isa. xxvi. 19.
+- Isa. lxvi. 24.
+- 1 Kings xvii.
+- 2 Kings iv.
+- Gen. ii. 7.
+- Gen. iii. 19.
+- The part within parentheses is not in one of the V. mss.
+- John v. 25.
+- John xi.
+- Mark v.
+- Luke vii.
+- John xi. 25.
+- Jonah ii.
+- Dan. iii., vi
+- [Compare pp. 256, 257, supra.]
+- Orac. Sibyl., , l. iv. in fin. [See p. 324, supra.]
+- Gen. i. 1.
+- Jer. i. 5.
+- Zech. xii. 1.
+- Gen. i. 26, 27.
+- In fin. Job in LXX.
+- Job x. 10.
+- The words from “Wherefore also” to “possible with God” are omitted in one V. ms., and noticed as spurious in the other.
+- Luke xviii. 27.
+- Ps. cxix. 73.
+- Ps. ciii. 14.
+- Ps. cxxxix. 5, 6.
+- Ps. cxxxix. 16.
+- Isa. lxiv. 8.
+- Dan. xii. 3.
+- Ps. cxlv. 17.
+- Num. xvii. 8
+- Matt. ix. 2, etc.
+- Mark iii. 1, etc.
+- John ix. 1, etc.
+- Matt. xiv. 17, etc.
+- John ii. 3, etc.
+- Matt. xvii. 24, etc.
+- Acts i. 3.
+- Matt. xxviii. 19.
+- Acts i. 9.
+- Ps. cxvi. 15.
+- Prov. x. 7.
+- Isa. lvii. 1, LXX.
+- Prov. xiv. 5.
+
+## Notes from chapter_017: Sec. II.—All Association with Idols is to Be Avoided
+
+- Ps. ii. 11.
+- Jer. v. 7.
+- Zech. xiii. 2.
+- Deut. xxxii. 21
+- Deut. iv. 19
+- Jer. x. 2
+- Rom. i. 25
+- Ex. xxxii. 4
+- Num. xxv. 3
+- Judg. ii. 13
+- Ezek. viii. 14.
+- 1 Kings xi. 5.
+- 1 Kings xi. 7.
+- Ezek. viii. 16.
+- Ezek. viii. 17, 18.
+- Matt. v. 34, xxiii. 16.
+- Rom. i. 28.
+
+## Notes from chapter_018: Sec. III.—On Feast Days and Fast Days
+
+- John xii. 6.
+- Matt. xxvi. 21, 22; John xiii. 21, etc.
+- Matt. xxvi. 15.
+- The words from “And they took” to “house of the potter” are wanting in one V. ms. The other reads “field” of the potter, instead of “house.”
+- Matt. xxvii. 9, 10.
+- John xvi. 32; Matt. xxvi. 31.
+- Luke xxii. 34.
+- John xviii. 1.
+- Matt. xxvi. 30.
+- “Not far,” the reading of the V. mss. The others read: “And being separated from us, He prayed earnestly.”
+- I.uke xxii. 42; Matt. xxvi. 39, 42.
+- Luke xxii. 47; Matt. xxvi. 47.
+- Ps. xxii. 12, 16.
+- Luke xxiii. 14; John xviii. 38.
+- Luke xxiii. 2.
+- Luke xxiii. 21.
+- Ps. xxvii. 12.
+- Ps. xxii. 16.
+- Jer. xii. 8.
+- Ps. lxix. 21.
+- Ps. xxii. 18.
+- Isa. liii. 12.
+- Zech. xiv. 7. The V. mss. read: “On that day there will not be light, but there will be cold and frost for one day.”
+- The words from “All which things” to “mystical good things” are omitted in one V. ms.
+- Luke xxiii. 39, etc.
+- Matt. xxvii. 46
+- Luke xxiii. 34
+- Luke xxiii. 46
+- Matt. xii. 40
+- Mark xvi. 9; John xx. 11, etc.; Luke xxiv. 18; Mark xvi. 14
+- Luke xix. 44
+- Ps. lxxiv. 4
+- Isa. lxv. 1
+- Dan. vii. 10.
+- The words from “A thousand” to “of the prosperous” are not in the V. mss.
+- Ps. xci. 7.
+- Ps. lxviii. 17.
+- Isa. lxv. 2.
+- Isa. lxiii. 10.
+- One V. ms. omits “ages,” and the other “begotten of Him.”
+- Isa. vii. 14; Matt. i. 23
+- Isa. ix. 6 [Justin Martyr, p. 236, n. 8, vol. i., this series.]
+- Isa. liii. 1
+- Isa. vi. 9, 10
+- Gal. iv. 9
+- John i. 9.
+- John xvii. 3.
+- Rom. vi. 3.
+- 1 Pet. ii. 2.
+- 1 Cor. vi. 19, 20.
+- Matt. xxi. 43.
+- Matt. xxi. 28, etc.
+- Matt. xxi. 35
+- Heb. xi. 37
+- Matt xxiii. 35
+- Matt. xxi. 39
+- Matt. xxi. 42.
+- Ps. xviii. 43, 44.
+- This italicized passage does not occur in the mss., but is taken from Epiphanius. It is believed to be genuine, in which case what follows must be regarded as the work of the interpolator. [See Epiphanius, tom. iv. p. 29, ed. Oehler, 1861.]
+- Matt. ix. 15; Mark ii. 20; Luke v. 35.
+- Matt. xxvii. 24, 25.
+- John xix. 15, 6, 12.
+- Ps. ii. 1, 2.
+- Isa. xiv. 19.
+- Ps. lxxxii. 8.
+- Ps. xii. 5.
+- Ps. xli. 10.
+- Luke xxii. 19.
+- John xx. 25.
+- Zech. xii. 10; John xix. 37.
+- The words “and their wives apart” are not in one V. ms.
+- Lam. iv. 20.
+- Bar. iii. 35–37.
+- Acts ii. 4.
+- Acts x. 42.
+- Gen. xix. 24.
+- Gen. xxxii. 30
+- Gen. xviii. 25, 27
+- Ex. iii. 2
+- Deut. xviii. 15.
+- Josh. v. 14.
+- 1 Sam. xii. 3.
+- Ps. xlv.
+- Prov. viii. 22–25.
+- Prov. ix. 1.
+- Isa. xi. 1, 10.
+- One V. ms. inserts: “Rejoice greatly, O daughter of Zion.”
+- Zech ix. 9
+- Dan. vii. 13
+- Dan. ii. 34
+- Lam. iv. 20
+- John iii. 36.
+- Ex. xxxiv. 28; 1 Kings xix. 8; Dan. x. 2, 3.
+- 1 Sam. i. 15.
+- Jonah iii. 5.
+- Esth. iv. 16; Judith viii. 6
+- Ps. cix. 24
+
+## Omitted heading-only source page 025: Book VI
+
+- Source URL: https://ccel.org/ccel/schaff/anf07.ix.vii.html
+- Reason: after source-chrome cleanup this page contained no non-heading body text, so it was not promoted as a primary chapter.
+
+## Notes from chapter_019: Sec. I.—On Heresies
+
+- Num. xvi
+- Num. xii. 1
+- 2 Chron. xxvi.
+- 2 Sam. xviii.-xx.
+- Num. xvi.
+- 2 Sam. xv. 3.
+- 2 Sam. xx. 1.
+- Acts xiii. 22.
+- Num. xvi. 13, xii. 2, xvi. 3.
+- Ex. ii. 14.
+- Num. xii. 3.
+- The words from “and affronted” to “by his holiness” are not in one V. ms.
+- The words from “who had” to “Egyptians” are not in one V. ms.
+- Ex. vii., etc.
+- Ex. xiv. 28
+- Ex. xvii. 6
+- Ex. xvi
+- Ex. xiii. 21
+- Ex. xxxi., etc.
+- Ex. xxxiii. 11
+- Deut. xxxiv. 10
+- Num. xiv. 10
+- Num. xvi. 15
+- Num. xiv. 5
+
+## Notes from chapter_020: Sec. II.—History and Doctrines of Heresies
+
+- Num. xvi. 21
+- 2 Cor. vi. 17
+- Jer. xxiii. 15
+- Jer. xii. 7
+- Isa. v. 6.
+- Isa. i. 8.
+- See Ecclus. xxiv. 25.
+- Ps. lxviii. 16.
+- Jer. xvii. 12.
+- Isa. ii. 2.
+- Matt. xxiii. 38.
+- Joel ii. 28.
+- Job i., etc.
+- Zech. iii. 1.
+- Luke xxii. 31
+- Zech. iii. 2, etc.
+- Luke xxii. 32.
+- Acts viii.
+- [Either an ignorant error or a peculiar use of a technical word (p. 383, supra) to signify a missionary. See the note, book viii. sec. 3, cap. 17, infra.]
+- [Were sent, rather. See Acts viii. 14.]
+- Acts viii. 19.
+- “The devil:” this reading is adopted from the V. mss.
+- The V. mss. insert here: “Simon, therefore, being moved by the devil, brought the money.”
+- Acts viii. 20, etc.
+- Acts viii. 24.
+- [2 Cor. xi. 13. See p. 457, infra.]
+
+## Notes from chapter_021: Sec. III.—The Heresies Attacked by the Apostles
+
+- Gen. i. 31.
+- Gen xlix. 10.
+- Gen. xlix. 9
+- Isa. xi. 1, ix. 6
+- Acts xv
+- Ps. cix. 8; Acts i. 20. [The name common to apostles and elders.]
+- Acts xv. 1.
+- Acts. xv. 7, 8.
+- Acts x.
+- Acts x. 13, etc.
+- Joel ii. 32
+- Ps. xxii. 27, 28
+- Acts xi. 15, x. 34, 35, 45, xv. 9, 10
+- Amos ix. 11
+- Acts xv. 13, etc.
+- [Compare Elucidation III. vol. v. p. 411, this series.]
+- Acts xv. 23, etc.
+- Matt. xxiv. 12, 13.
+- Matt. vii. 15, xxiv. 24.
+- Matt. x. 2.
+- One V. ms. reads as follows: “And our Lord Jesus Christ, and the most holy Spirit.”
+- Prov. xix. 14.
+- Matt. xix. 4, 5.
+- The words from “for she is the partner” to “made her” are omitted in one V. ms.
+- Mal. ii. 15, 14
+- Matt. xix. 6
+- Prov. xviii. 22
+- Ecclus. xxv. 26
+- Jer. iv. 4
+- Matt. xxviii. 19.
+- Hos. iv. 6. [Compare vol. v. p. 565, this series.]
+- John iii. 5.
+- Mark xvi. 16.
+- Ecclus. v. 7; Prov. xxvii. 1, iii. 28.
+- Matt. xix. 14.
+- 1 Tim. iii. 2, 12; Tit. i. 6.
+- [See Elucidation XIII. vol. v. p. 160, this series.]
+- Lev. xxi. 7, 14; 1 Tim. v. 9.
+- Prov. xiv. 12.
+- Matt. xxiv. 24.
+- Matt. xii. 32.
+- Vid. Cant. ii. 15.
+- Prov. xiii. 20
+- Ps. cxxxix. 21, 22
+- 2 Chron. xix. 2
+- 2 Chron. xx. 37
+- Vid Isa. lvii. 21
+- Luke xviii. 8.
+- Matt. xxiv. 12, 24.
+- Rom. xvi. 21.
+
+## Notes from chapter_022: Sec. IV.—Of the Law
+
+- 2 Cor. v. 17.
+- Isa. viii. 20, LXX.
+- Deut. xii. 5
+- Ps. xix. 7
+- Mal. iv. 4
+- Matt. viii. 4; Mark i. 44.
+- Luke xvii. 14.
+- Matt. v. 18, 17.
+- Luke ix. 30
+- Ex. xx
+- Ex. xxxii.
+- Ex. xx. 24
+- Ps. l. 12
+- Ex. xxxii. 4
+- Ex. iv., etc.
+- Num. xi. 31
+- Ex. xxxii. 1
+- Deut. vi. 4
+- Matt. xiii. 16.
+- One V. ms. reads: “Thus also said the Lord to us His disciples.”
+- John xv. 15.
+- Ezek. xx. 25.
+- Matt. xvi. 24.
+- John vi. 67.
+- Jer. vi. 20.
+- Jer. vii. 21, 22.
+- Isa. i. 11, etc.
+- Amos v. 23
+- 1 Sam. xv. 22
+- Ps. l. 9, 12, etc.
+- Prov. xxi. 27
+- Hos. ix. 4
+- Ps. li. 10, 17
+- John xvii. 3.
+- Lev. xix. 18.
+- John xiii. 34.
+- Matt. v. 22.
+- Acts xx. 35.
+- Matt. v. 7.
+- Matt. v. 43.
+- Matt. v. 38.
+- Luke ii. 51.
+- Gen. xlix. 10.
+- Matt. v. 33.
+- Ps. cxiii. 3; Mal. i. 11
+- Deut. vi. 6
+- Ps. i. 2
+- Ps. cxix. 1, 2.
+- Bar. iv. 4.
+- John xiii. 17.
+- John xix. 15.
+- John xi. 48.
+- Deut. xxvii. 26; Gal. iii. 10
+- Deut. xii. [See on Liturgies, infra.]
+
+## Notes from chapter_023: Sec. V.—The Teaching of the Apostles in Opposition to Jewish and Gentile Superstitions, Especially in Regard to Marriage and Funerals
+
+- Lev. xv.
+- Prov. vi. 22.
+- Matt. xix. 4; Gen. i. 28.
+- Lev. xviii. 22
+- Lev. xx. 13
+- Ex. xxii. 19
+- Lev. xx. 10; Deut. xxii. 22
+- Deut. xxiii. 17, 18
+- Prov. xix. 13, LXX.
+- Gen. i. 28
+- Prov. xix. 14
+- Ps. cxxviii. 3, 4
+- Heb. xiii. 4
+- Matt ix. 22
+- Lev. xviii. 19; Ezek. xviii. 6.
+- [But if this be otherwise done, it may be well to compare Lactantius as to a question of actual crime. See p. 190, n. 1, supra.]
+- 1 Pet. iii. 6
+- Prov. v. 18, etc.
+- Mal. ii. 14, 15, 16
+
+## Notes from chapter_024: Sec. VI.—Conclusion of the Work
+
+- Ps. cxvi. 15.
+- Ps. cxvi. 7.
+- Prov. x. 7.
+- Wisd. iii. 1.
+- Ex. iii. 6; Luke xx. 38.
+- 2 Kings xiii. 21
+- Gen. l. 1
+- Ex. xiii. 19; Josh. xxiv. 32.
+- Ps. cx. 1.
+- Acts vii. 56.
+- One V. ms. reads: “to Him be worship, and majesty, and glory, along with the Father and the co-eternal Spirit, for ever and ever. Amen.”
+
+## Omitted heading-only source page 032: Book VII. Concerning the Christian Life, and the Eucharist, and the Initiation into Christ
+
+- Source URL: https://ccel.org/ccel/schaff/anf07.ix.viii.html
+- Reason: after source-chrome cleanup this page contained no non-heading body text, so it was not promoted as a primary chapter.
+
+## Notes from chapter_025: Sec. I.—On the Two Ways,—The Way of Life and the Way of Death
+
+- [See pp. 377, etc., supra]
+- Deut. xxx. 15
+- Deut. xxx. 19
+- 1 Kings xviii. 21.
+- Matt. vi. 24.
+- 1 Tim. iv. 10.
+- [See Teaching, i. 1.—R.]
+- [Teaching, i. 1.—R.]
+- The Greek words properly mean: “Introduced was the way of death; not of that death which exists according to the mind of God, but that which has arisen from the plots of the adversary.”
+- [The larger half of chap. i., Teaching, is found in the first half of this chapter; but the matter peculiar to each is of about the same extent.—R.]
+- Deut. vi. 5; Mark xii. 32
+- Lev. xix. 18
+- Tob. iv. 15.
+- Matt. v. 44.
+- Luke vi. 32; Matt. v. 46, 47.
+- Deut. xxiii. 7
+- 1 Pet. ii. 11
+- Matt. v. 39; Luke vi. 29
+- Ps. vii. 4.
+- Matt. v. 41.
+- Matt. v. 40; Luke vi. 29.
+- Luke vi. 30.
+- Matt. v. 42.
+- Ps. cxii. 5.
+- Matt. v. 45.
+- Prov. iii. 9
+- Gal. vi. 10
+- [Ex. xx. 13 Five brief precepts, of which this is the first, are common to Teaching, ii. 2, and the rest of this chapter.—R.]
+- Gen. ii. 24.
+- Lev. xviii. 22.
+- Gen. xix.
+- Deut. xxvii.
+- Deut. xxiii. 17.
+- Josh. vii.
+- 2 Kings v.
+- John xii. 6.
+- Matt. xxvii. 5; Acts i. 18.
+- Acts v.
+- [Seven brief clauses of Teaching, ii. 2, 3, are found in this chapter.—R.]
+- Ex. xxii. 18
+- Ex. xxi. 23., LXX.
+- Matt. v. 34.
+- Ps. lxiii. 11.
+- Prov. xiv. 31.
+- [Chap. iv. also contains seven clauses found in Teaching (ii. 3–6), while chap. v. has but five and a verbal resemblance; chap. ii. of the Teaching is, however, almost entirely given in these passages.—R.]
+- Prov. xii. 28., LXX.
+- Prov. vi. 2.
+- Ps. cxl. 11.
+- Matt. xii. 36; Lev. xix. 11.
+- Ps. v. 6.
+- Hab. ii. 9.
+- Matt. xxiv. 51
+- 1 Pet. v. 5
+- Deut. i. 17; Lev. xix. 17
+- Prov. ix. 8
+- Isa. liv. 14
+- Gen. iv
+- 1 Sam. xvii., xviii
+- 2 Sam. iii., xx
+- [Chaps. vi.-viii. contain passages parallel to nearly one-half of chap. iii., Teaching, and in the same order.—R.]
+- 1 Sam. xv. 23.
+- Num. xxiii. 23.
+- Lev. xix. 26, 31; Deut. xviii. 10, 11.
+- Ps. cxxxi. 1.
+- Num. xii. 3; Ps. cxxxi. 1.
+- Matt. v. 5.
+- Prov. xiv. 29., LXX.
+- Matt. v. 7.
+- Isa. lxvi. 2.
+- Luke xviii. 14.
+- Luke xvi. 15.
+- Prov. xiii. 17., LXX.
+- The words from “for he that walketh” to “be known” are omitted in one V. ms.
+- Prov. xiii. 20.
+- Job xlii.; Luke xvi.
+- [Chaps. ix.-xvii. contain nearly every clause of Teaching, chap. iv., in the same order, and with every appearance of a designed enlargement of that passage.—R.]
+- Num. xvi
+- Ex. ii. 13
+- Deut. i. 17
+- 1 Kings xviii., xxi., xxii.; 2 Sam. xii.; Matt. xiv.
+- Matt. xiv. 31.
+- Ecclus. iv. 31.
+- Prov. xvi. 6; Dan. iv. 27.
+- Prov. xix. 17.
+- Prov. xxi. 13.
+- Prov. xix. 18.
+- Eph vi. 5.
+- Eph. vi. 7.
+- Prov. xxx. 6.
+- Isa. lviii. 7.
+- [For the remarkable agreement of this chapter with Teaching, chap. v., see the latter; comp. also Barnabas, xx.—R.]
+- [Chaps. xix.-xxi. have few parallels with the Teaching.—R.]
+- Deut. v. 32
+
+## Notes from chapter_026: Sec. II.—On the Formation of the Character of Believers, and on Giving of Thanks to God
+
+- Isa. i. 19
+- Gen. ix. 3
+- Deut. xv. 23
+- Matt. xv. 11
+- Mark vii. 22
+- Zech. ix. 17
+- Eccles. ii. 25, LXX.
+- The words from “Wise Ezra” to “sorrowful” are not in one V. ms.
+- Neh. viii. 10.
+- 1 Cor. x. 20.
+- [Comp., with this chapter, Teaching, chap. vii.—R.]
+- Matt. xxviii. 19.
+- Matt. iii., iv.
+- [Comp. the few but remarkable resemblances of Teaching, chap. viii., with chaps. xxiii., xxiv., here.—R.]
+- Matt. vi. 5
+- Matt. vi. 9,. etc.
+- Mal. i. 6.
+- Isa. lii. 5.
+- [See the eucharistic prayer in Teaching, chap. ix. The correspondences and divergences are alike interesting.—R.]
+- 1 Cor. xi. 26.
+- 1 Cor. xi. 59.[See Elucidation I. p. 382, supra.]
+- [Comp. Teaching, chap. x.—R.]
+- [“Maran atha,” as in Teaching.—R.]
+- 1 Cor. xvi. 22; Matt. xxi. 9; Mark xi. 10 [Comp. John xii. 13.—R.]
+- [Comp. Teaching, chap. xi., where, however, only a few phrases correspond. R.]
+- [This sentence is found in Teaching, chap. xii.—R.]
+- [Part of this sentence has a parallel in Teaching, chap. xiii., but there is an obvious difference of circumstances. Chap. xxix. presents more parallel passages.—R.]
+- Matt. x. 41.
+- Num. xviii.
+- [The resemblance to Teaching, chap. xiv., is marked.—R.]
+- Mal. i. 11, 14.
+- [Comp. text and notes, Teaching, chap. xv.—R.]
+- 2 Tim. ii. 15.
+- [This clause is found verbatim in Teaching, chap. xvi. There is a resemblance also, in order of topics, from this point down to the phrase “above the clouds;” see chap. xxxii. No further correspondences appear.—R.]
+- Luke xii. 35, 37; Mark xiii. 35.
+- 2 Thess. ii.
+- Isa. xi. 4; Matt. xxiv.
+- 1 Thess. iv. 16.
+- [Zech. xiv. 5.—R.]
+- Matt. xvi. 27.
+- Matt. xxv. 46.
+- 1 Cor. ii. 9.
+- A conjecture of Cotelerius is adopted. The mss. read “nourishment” instead of “joy.”
+- Gen. xiii. 16, xxii. 17.
+- Gen. xxvi. 3.
+- Gen. xvii. 7, xxviii. 15, xlviii. 4.
+- Ex. iii. 14, 15.
+- Job xxxviii. 11.
+- Gen. i. 26.
+- Ps. civ. 24.
+- [i.e., “the wonderful Numberer;” Eng., marg.]
+- Dan. viii. 13. [Not according to Heb. nor LXX. as now.]
+- Isa. vi. 3.
+- Ezek. iii. 12.
+- Ps. lxvii. 17.
+- Deut. iv. 39.
+- One V. ms. reads, “with whom.”
+- Prov. viii. 22, LXX.
+- Lev. xxiii., xxv.
+- [Vol. vi. p. 149, note 8, this series.]
+- [Justin Martyr, vol. i. p. 186, this series.]
+- Gen. iv.
+- Gen. viii.
+- Gen. xii.
+- Gen. xxvi
+- Gen. xxxv
+- Ex. iii
+- Num. xvi.
+- Josh. v.
+- Judg. vi., viii.
+- Judg. xiii., xv., xvi.
+- Judg. xi., iv.
+- 1 Sam. vii.
+- 1 Chron. xxi.
+- 1 Kings iii., viii.
+- 1 Kings xviii.
+- 2 Kings ii.
+- 2 Chron. xviii.
+- 2 Kings xx., xix. [Curiously enough, the chronological order, according to the best recent authorities, is that indicated above; the sickness (2 Kings xx.) preceded the invasion of Sennacherib (chap. xix.). Monumental evidence confirms this view.—R.]
+- 2 Chron. xxxiii.
+- 2 Chron. xxxv. Cotelerius conjectures “in his Passover,” instead of “in Phassa.” [A very probable textual emendation.—R.]
+- Ezra viii.
+- Dan. vi. 16.
+- Jonah ii.
+- Dan. iii.
+- 1 Sam. i.
+- Neh. iii
+- 1 Macc. i.,. etc.
+- One V. ms. reads, “with Christ and the Holy Spirit.”
+- Rom. viii. 21.
+
+## Notes from chapter_027: Sec. III.—On the Instruction of Catechumens, and Their Initiation into Baptism
+
+- 2 Cor. vii. 1.
+- Rom. vi. 5.
+- Matt. xxviii. 19.
+- [Compare Justin Martyr, vol. i. p. 183, this series.]
+- One V. ms. has “Son” instead of “God.” Cotelerius remarks that this change was made in the interests of orthodoxy; for the expression “only begotten God” had become common with the Arians. [Comp. John i. 18., where the most weighty ancient authorities read μονογενὴς θεός instead of ὁ μονογενὴς υιός; see Revised Version, margins in loco.—R.]
+- [Compare vol. ii. p. 535 and vol. iii. p. 31.]
+- 2 Chron. v. 13.
+- One V. ms. reads, “with whom glory be to Thee, along with the Holy Spirit.”
+
+## Notes from chapter_028: Sec. IV.—Enumeration Ordained by Apostles
+
+- [An incidental proof of the early origin of this compilation is furnished by the clear distinction it makes between James the son of Alphæus and James the brother of our Lord. The theory of Jerome, which identifies them, was later.—R.]
+- 2 Tim. iv. 21.
+- [Noteworthy, and to be recalled hereafter. See vol. iii. p. 258.]
+- 2 Tim. i. 5.
+- [Comp. Col. iv. 16, 17., whence this is probably derived.—R.]
+- Philem. 1.
+- [Philem. 10.—R.]
+- [Comp. 2 Tim. iv. 10.—R.]
+- Matt. xxviii. 20.
+
+## Notes from chapter_029: Sec. V.—Daily Prayers
+
+- Luke ii. 14.
+- One V. ms. gives a more orthodox form to this prayer: “O Lord, only begotten Son, and Holy Spirit, Lord God, the Lamb of God, the Son of the Father, who takest away the sins of the world, receive our prayer. Thou who sittest at the right hand of the Father, have mercy upon us, for Thou only art holy; Thou only art Christ, Jesus Christ, to the glory of God the Father. Amen.”
+- Ps. cxiii. 1.
+- One V. ms. omits “the God and;” then reads, “to Father, Son, and Holy Ghost.”
+- Luke ii. 29., etc.
+- One V. ms. reads, “with whom.”
+- Beginning p. 479, infra.
+
+## Omitted heading-only source page 038: Book VIII. Concerning Gifts, and Ordinations, and the Ecclesiastical Canons
+
+- Source URL: https://ccel.org/ccel/schaff/anf07.ix.ix.html
+- Reason: after source-chrome cleanup this page contained no non-heading body text, so it was not promoted as a primary chapter.
+
+## Notes from chapter_030: Sec. I.—On the Diversity of Spiritual Gifts
+
+- The words “one and only” are omitted in the Syriac and Coptic.
+- One V. ms. omits “His Father.” The Syriac amd Coptic have “the only Father.”
+- John xvii. 6, 4.
+- John xvii. 11, 25.
+- Mark xvi. 17, 18.
+- The Coptic reads “our God.”
+- Luke x. 20.
+- Isa. xxviii. 11; 1 Cor. xiv. 21.
+- Ex. vii. and iv.
+- Deut. xviii. 15, etc.
+- Matt. xi. 5
+- 2 Tim. iii. 8
+- Instead of “Christ,” the Coptic reads, “through His Holy Son.”
+- The Coptic reads, “and in Christ and the Holy Spirit.”
+- The Coptic reads, “and His only begotten Son, who was with the Father and the life-giving Holy Spirit before all the ages.”
+- The Coptic reads, “spotless virgin.”
+- 1 Cor. xii. 8
+- Ex. vii. 1
+- Josh. x
+- 1 Kings xix. 18; Rom. xi. 4.
+- 2 Kings vi.
+- Dan vi. 16, iii.
+- Num. xxiii; xxiv.
+- John xi. 51. [See on the Sibyllina, passim.]
+- Jer. xxviii; xxix
+- Num. xxv; xxxi
+- Acts xix. 14
+- Mal. i. 6
+- Jer. xxix. 22
+- 1 Pet. v. 5
+- Acts [xi. 28;] xv. 32, xxi. 10
+- Ex. xv. 20.
+- Judg. iv. 4.
+- 2 Kings xxii. 14.
+- Judith viii..
+- Luke i. and ii.
+- Acts xxi. 9.
+- [The compiler has forgotten that few of these had husbands, at least at the time when they are reported to have prophesied.—R.]
+- Isa. lxvi. 2.
+
+## Notes from chapter_031: Sec. II.—Election and Ordination of Bishops: Form of Service on Sundays
+
+- We have adopted the reading of one V. ms., ἀπεχαρήσατο. It means more than is in the text—that God used the wicked in a way in which they would not be naturally used; lit., “abused,” or “misused.” The other mss. and the Coptic read ἀπεχαρίσατο, “gave His gifts to the wicked for prophecy.” Whiston has tried to make sense by giving a new meaning to ἀπεχαρίσατο, “taking away His grace from the wicked.”
+- Luke x. 16.
+- The Coptic and one V. ms. omit from the commencement of the chapter to “deacons.” The V. ms. has: “Peter, the chief of the apostles, proclaimed the Gospel to Pontus, Galatia, Cappadocia, Asia, Bithynia, and finally in Rome, where he was crucified by the prefect in the reign of Nero, and where also he is buried.”
+- From this to the end of ch. xxvi., only small portions of what is now in the received text occur in the Coptic version. The Oxford ms. is also deficient. It has only a portion of the fifth, nothing of ch. vi. to xvi., and only a single sentence in ch. xxii. The portions in Coptic are printed in italics.
+- Omitted in one V. ms.
+- Matt. xviii. 16.
+- The Coptic has, “let the bishop pray for him.”
+- 2 Cor. i. 3.
+- Ps. cxiii. 5.
+- One V. ms. reads, “with whom.”
+- The Coptic inserts, “let the holy Gospels be read.”
+- The Coptic reads “Gospel” instead of “Law.”
+- One V. ms. has the following note: “Andrew the brother of Peter preaches the Gospel to the Scythians, Sogdiani, and Thracians, who on account of preaching Christ is crowned with the martyrdom of the cross by Ægæa the proconsul, and was buried in Patræ. Afterwards he was removed to Constantinople by the Emperor Constantine.”
+- The Oxford ms. has this chapter in an abbreviated form as in the parallel columns.
+- 2 Cor. vii. 1, vi. 6; Ps. cxxi. 8.
+- One V. ms. has προβολεύς, “the sender forth,” or “producer,” instead of “God.”
+- Ps. li. 10.
+- Mark v. 9; Zech. iii. 2.
+- Matt. xii. 29; Luke x. 19.
+- Job xl. 24, LXX.
+- Luke x. 18
+- Ps. cvi. 9; Isa. li. 10; Ps. xcvii. 5; Isa. lxiv. 1, Ps. cxvii. 2, viii. 2, xcvii. 4, civ. 32; Nah. i. 4, 3; Job ix. 8, LXX.
+- [Comp. note 1, p. 477, book vii. chap. xliii.—R.]
+- Isa. i. 16.
+- Rom. xvi. 20.
+- Col. ii. 13, 14.
+- Phil. iv. 3.
+- 2 Cor. vii. 1.
+- Prov. xx. 9.
+- Luke xv. 7.
+- The V. mss. read, “restore them to their former position, and give then the joy,” etc.
+- Ps. li. 12.
+- The V. mss. add, “in their footsteps, but may be deemed worthy to be admitted,” etc.
+- Ezek. xviii. and xxxiii.
+- Jonah iii.; 1 Tim. ii. 4.
+- Luke xv.
+- [Ps. cxxx. 3, 4.—R.]
+- [This is “James, the Lord’s brother;” Gal. i. 19. An incidental proof of the Eastern and Ante-Nicene origin of book viii. also.—R.]
+- Matt. xix. 29.
+- The V. mss. insert, “whom Thou hast selected out of myriads.”
+- John x. 29.
+- John xvii. 17.
+- Ps. lxiv. 1; xci. 5, 6.
+- The meaning in Coptic seems to be uncertain.
+- The Coptic reads, “sub-deacons.”
+- One V. ms. gives the following note: “James the son of Zebedee, brother of John, preached the Gospel in Judea, was slain with the sword by Herod the tetrarch, and lies in Cæsarea.”
+- [N.B.—No non-communicating attendance permitted.]
+- The Coptic adds, “over the oblation, that the Holy Spirit may descend upon it, making the bread the body of Christ, and the cup the blood of Christ; and prayers being ended.” It then goes on with the words in italics in ch. xiii.
+- The common text has, “before all the people,” omitted by one V. ms.
+- Eph. iii. 15.
+- Col. i. 15; Isa. ix. 6, LXX.
+- Gen. i.; 4 Esd. xvi. 60; Ps. civ. 2.
+- Job xxxviii.
+- Jer. v. 22.
+- Gen. i. 26.
+- Gen. ii. 8.
+- Gen. iv.
+- Ecclus. xlix. 16.
+- Gen. iv. and v.
+- Gen. vi. and vii.
+- 1 Pet. iii. 20.
+- Gen. xix.; Wisd. x. 6; Ps. cvii. 34
+- Gen. xii., etc.
+- Gen. xlvi. 27, LXX.
+- Ex. 1, etc.
+- See Isa. viii. 20, LXX.
+- Josh. iii. 10, etc.
+- Ps. lxxiv. 15
+- Josh. vi
+- Isa. vi. 2
+- Dan. vii. 10
+- Isa. vi. 3; Rom. i. 25.
+- Ps. cv. 16.
+- John xvii. 6, 4.
+- 1 Cor. xi. 23.
+- Matt. xxvi.; Mark xiv.; Luke xxii.
+- 1 Tim. ii. 2.
+- 1 Pet. ii. 9.
+- Ps. cxxxvi. 25.
+- This is not a fair translation of the Greek which, as the text stands, does not make sense. One V. ms. reads, “Let us beseech in behalf of one another.”
+- Luke ii. 14; Matt. xxi. 9.
+- The Coptic adds, “the rest of the clergy in their order.”
+- The Coptic has, “and let them sing psalms during the distribution, until the whole congregation has received it.”
+- The Coptic has, “let all the women receive it also.”
+- The Coptic, “these His holy and immortal mysteries, which are numbered in heaven.”
+- The Coptic has, “the Lord.”
+- 1 Tim. vi. 16.
+- Ps. cxxi. 8.
+- The Coptic adds: “And let the presbyters and deacons watch the few fragments that are left, that they may perceive that there is nothing superfluous; lest they fall into the great judgment, like the sons of Aaron and Eli, whom the Holy Spirit destroyed, because they did not refrain from despising the sacrifice of the Lord: how much more those who despise the body and blood of the Lord, thinking that to be merely material food which they receive, and not spiritual!”
+- The Coptic inserts, “when they have been blessed.”
+
+## Notes from chapter_032: Sec. III.—Ordination and Duties of the Clergy
+
+- One V. ms. has this note: “John the evangelist, the brother of James, was banished by Domitian to the island of Patmos, and there composed the Gospel according to him. He died a natural death, in the third year of Trajan’s reign, in Ephesus. His remains were sought, but have not been found.”
+- The Coptic adds: “While you pray, he is ordained; and thou shalt ordain the deacon also according to this constitution alone.”
+- Ex. xviii., , xxviii
+- One V. ms. has the following note: “Philip having proclaimed the life-giving word to the Asiatic diocese, has been buried in Hierapolis of Phrygia along with his daughters, having been crowned with martyrdom in the reign of the Emperor Domitian. Philip, who has the daughters, is one of the seven; it was he also who baptized the eunuch.”
+- Acts vi. and vii.
+- One V. ms. has the following note: “Bartholomew preached the Gospel according to Matthew to the Indians, who also has been buried in India.”
+- Ex. xv. 20; Judg. iv. 4; Luke ii. 36; 2 Kings xxii. 14.
+- 2 Cor. vii. 1.
+- One V ms. has the following note: “Thomas preached to the Parthians, Medes, Persians, Germans, Hyrcanians, Bactrians, Bardians, who also, having been a martyr, lies in Edessa of Osdroene.”
+- The words “for you the bishops” are omitted in the Oxford ms.
+- [See vol. v. Elucidation XIV. p. 417.]
+- Num. iii.; 1 Chron. vi.
+- The Oxford ms. has no part of this chapter. It reads: “A reader is appointed when the bishop gives him a book; for there is no imposition of hands.”
+- Neh. viii.
+- The Coptic reads, “let him be ordained.”
+- 1 Tim. v. 8.
+- 1 Cor. vii. 25.
+- The two V. mss. have the following note: “Thaddæus, also called Lebbæus, and who was surnamed Judas the Zealot, preached the truth to the Edessenes and the people of Mesopotamia when Abgarus ruled over Edessa, and has been buried in Berytus of Phoenicia.”
+- Judith xvi. 21, 23
+- Luke ii. 36, etc.
+- The Coptic has, “let him be ordained.”
+- Ch. xxvii., xxviii., xxx.-xxxiv., and ch. xlii.-xlvii., occur in Syriac and Coptic, as well as in the Greek mss.
+- One V. ms. has the following note: “Simon the Canaanite, preacher of the truth, is crowned with martyrdom in Judea in the reign of Domitian.”
+- The words from “concerning” to “constitution” are omitted in the Oxford ms., in Syriac, and Coptic.
+
+## Notes from chapter_033: Sec. IV.—Certain Prayers and Laws
+
+- This chapter is not found in the Coptic and Syriac. One V. ms. has the following note: “Matthew (probably a mistake for Matthias) taught the doctrines of Christ in Judea, and was one of the seventy disciples. After the ascension of Christ he was numbered with the twelve apostles, instead of Judas, who was the betrayer. He lies in Jerusalem.”
+- Ps. civ. 15.
+- The Oxford ms. reads: “I the same, Simon the Canaanite, make a constitution.”
+- “Deacons” omitted in Oxford ms. and in Coptic.
+- “Two,” Oxford ms.
+- “One,” Oxford ms.
+- One V. ms. has the following instead of the title: “Paul, the teacher of the Gentiles, having proclaimed the Gospel of Christ to the Gentiles from Jerusalem even to Illyricum, was cut off in Rome while teaching the truth, by Nero and King Agrippa, being beheaded, and has been buried in Rome itself.”
+- [Note this uniform testimony of antiquity against theatricals in all forms ]
+- [Purveyors to the play-house.]
+- Luke iii. 14.
+- [Compare vol. v. p. 130, note 1.]
+- John vi. 45.
+- Eph. vi.; Col. iv.; Philem.
+- The Coptic adds, “the holy mother of God.”
+- [Compare vol. iii. pp. 164, 352.]
+- One V. ms., Coptic, and Syriac omit “first.”
+- The Syriac and Coptic add: “and His side being wounded, blood and water came forth.”
+- Matt. xviii. 20. [A token that much of these constitutions is truly primitive.]
+- 2 Cor. vi. 14. [Compare p. 483, supra: Energumens?]
+- The words from “I, James” to “ordain thus” are omitted in the V. mss., and the following words are given instead in the two V. mss.: “James, the brother of the Lord, has been killed with stones (the other ms. reads, ‘with sticks’) by the Jews in Jerusalem on account of the doctrines of Christ.” Ch. xxxv.-xli. are omitted in the Oxford ms., and in Syriac and Coptic.
+- “Before all” is omitted in one V. ms.
+- One V. ms. reads “sender forth” instead of “Lord.”
+- Ps. lxxiv. 16.
+- One V. ms. reads “with” instead of “in.”
+- Ps. xliv. 20.
+- Ex. xxxiv. and xx.
+- Ps. xvii. 8.
+- One V. ms. reads, “with whom,” and “with the Holy Spirit.”
+- [They are “at rest.” Yet this prayer, and wherefore? See St. Augustine, Confessions (ed. Migne), p. 765, Nebridius.]
+- Matt. xxii. 32; Wisd. iii. 1.
+- “With whom,” one V. ms.
+- Ps. xxviii. 9.
+- 2 Tim. iv. 7.
+- The Syriac and a Greek marginal reading give “the thirtieth.”
+- Deut. xxxiv. 8. [Comp. Aug., Confess. (ed. Migne), p. 778.]
+- [The “month’s mind” was anciently of this sort, with no reference to purgatorial penalties. “Credo jam feceris quod rogo.”—Aug.]
+- The Syriac and the Oxford ms. read “God” instead of “Lord.”
+- Ps. xi. 7.
+- Isa. lxii. 11.
+- Prov. xxxi. 4, LXX.
+- The Syriac, the Coptic, and the Oxford ms. add, “the bishops.” The Coptic omits “the deacons.”
+- The Coptic adds, “Jesus Christ and the Holy Spirit.”
+- Prov. xxiii.; Ecclus. xxxi. 25–31; Eph. v. 18; Prov. xxvi. 9.
+- Prov. xxiii. 29, 30.
+- [A token of the early origin of what is genuine in these interpolated Constitutions.]
+- Matt. x. 23.
+- Matt. xxvi. 41.
+
+## Notes from chapter_034: Sec. V.—All the Apostles Urge the Observance of the Order of the Church
+
+- Luke x. 16; Matt. x. 40; John xiii. 20.
+- Ps. civ. 9.
+- Job xxxviii. 10, 11.
+- Num. xvi.; 2 Chron. xxvi.
+- Num. xii. 7, 8; Ex. xxxiii. 11, 17
+- 1 Sam. xiii
+- 2 Chron. xxvi.
+- 1 Kings xiii. 33.
+- 1 Cor. xiv. 33. [See p. 500, note 6, infra.]
+- Acts ix. 5. [See Acts xxvi. 14, where the clause is genuine. In ix. 5 it is a later interpolation of the Vulgate and Erasmus.—R.]
+- The Coptic adds, “the Son of God, and true God.”
+- Ex. xxviii. and xxix.
+- The Coptic adds “God.”
+- Acts vi. and vii.
+- One V. ms. has the following note: “That he who baptized the Ethiopian eunuch was not the Apostle Philip, but one of those who were chosen along with St. Stephen to be deacons, and who also had four daughters, as says Luke in the Acts.” [See pp. 452, 492, supra.]
+- Acts viii. and ix.
+
+## Notes from chapter_035: The Ecclesiastical Canons of the Same Holy Apostles
+
+- [The brief notes on these canons have been mainly derived from the text and notes appended to Hefele’s History of Christian Councils, vol. i. pp. 450–492, Edinburgh translations.—R.]
+- [Comp. Apostolic Constitutions, iii. 20, viii. 4, 27, on these two canons.—R.]
+- [This canon, and the two following ones, which explain it, point to some early heretical customs The Apostolic Constitutions furnish no exact parallel. Canon 4 was joined with 3 in the Greek text. Dionysius divided them: hence a variation in number exists from this point.—R.]
+- [Dionysius omits aut diaconus.—R.]
+- Comp. Apostolic Constitutions, ii. 6.—R.]
+- This points to a discussion in the third century.—R.]
+- [Canons 9–16 agree with those of the Council of Antioch, a.d. 341; but there is a difference of opinion on the question of priority.]
+- Dionysius Exiguus translates “communicans,” in which case the Greek reading must be δεκτός, or, “who can be received.”
+- [Canons 17, 18, 20, agree with Apostolic Constitutions, vi.. 17, ii. 6.—R.]
+- [After Origen. Comp. Melito, vol. viii., this series.]
+- [Canons 21–24 agree with the first of the Nicene Council (Hefele, Christian Councils, i. pp. 375, 376). Some hold that canon to refer to these, others find in the enlarged application of Canon 24 a proof of the later date of this collection.—R.]
+- Nah. i. 9. [Canons 25, 26, are referred to by Basil the Great (Ad Amphilochium, iii.). In the Greek collection 26 is joined with 25.—R.]
+- [Apostolic Constitutions, vi. 17.—R.]
+- 1 Pet. ii. 23. [This canon seems of late origin, probably from Synod of Constantinople, a.d. 394.—R.]
+- [The closing clause points to a comparatively late date, as do the contents of Canon 31.—R.]
+- [Canons 32–41 also agree with those of Antioch; see note on Canon 9. Some of the regulations have, however, an earlier date: whether they existed in this form before that time, is open to discussion.—R .]
+- [This canon is divided by most editors of the Greek text; forming, in their enumeration, Canons 38 and 39.—R.]
+- [Hefele and others regard Canons 42–44 as among the most ancient of this collection, and of unknown origin.—R.]
+- [The substance of this canon is very ancient, Hefele thinks; but Drey derives it from Canons 9, 33, 34, of the Synod of Laodicea, about a.d. 363.—R.]
+- 2 Cor. vi. 5. [Drey regards this as very ancient; but Hefele derives it and the following one from the Apostolic Constitutions, vi. 15.—R.]
+- [Very ancient, of unknown origin; repeated in canons of Elvira and Arles.—R.]
+- From Apostolic Constitutions, vi. 11, 26.—R]
+- [This canon, the last of those in the collection of Dionysius, is regarded as among the most recent. Of unknown origin.—R.] At the end of this canon, in the collection of John of Antioch, the following words are added: “Let him that is baptized be taught that the Father was not crucified, nor endured to be born of man, nor indeed that the Holy Spirit became man, or even endured suffering, for He was not made flesh; but the only begotten Son ransomed the world from the wrath which lay upon it: for He became man through His love of man, having fashioned a body for Himself from a virgin. For Wisdom built a house for herself as a Creator; but He willingly endured the cross, and rescued the world from the wrath that lies on it, namely, those who are baptized into the name of the Father, and the Son, and the Holy Spirit. But let those who do not thus baptize be suspended, as being ignorant of the mystery of piety.” The same collection gives the following as Canon 51: “He who says that the Father suffered is more impious than the Jews, nailing along with Christ the Father also. He who denies that the only begotten Son was made flesh for us, and endured the cross, fights with God, and is an enemy of the saints. He that names the Holy Spirit Father or Son, is ignorant and foolish; for the Son is Creator along with the Father, and has the same throne, and is Lawgiver along with Him, and Judge, and the cause of the resurrection; and the Holy Spirit is the same in substance: for the Godhead has three Persons, the same in substance. For in our day Simon the magician gave forth his doctrines, drawing the speechless, delusive, unstable, and wicked spirit to himself, and babbling that there is one God with three names, and sometimes erasing the passion and birth of Christ. Do you, then, most beloved ones, baptize into one Father, and Son, and the Holy Spirit as third, according to the will of the Lord, and our constitution made in the spirit.”
+- Gen. i. 31.
+- Gen. i. 26.
+- [Canons 51–53 are from the Apostolic Constitutions: the first from vi. 8, 10, 26; the second from ii. 12, 13; the third from v. 20.—R.]
+- Luke xv. 7.
+- 1 Tim. iv. 2.
+- [Canons 54–57 are of unknown origin; the first is deemed ancient, while the conduct forbidden in the others points to a more recent date. Drey thinks the distinctions of the clergy also point to a later date.—R.]
+- Ex. xxii. 28.
+- [Canon 58 is supposed to refer to the absence of bishops at the imperial city, which prevailed in the middle of the fourth century.—R.]
+- [Canon 59 resembles the twenty-fifth canon of Synod of Antioch; see on Canon 9.—R.]
+- [Of doubtful origin, but resembling Apostolic Constitutions vi. 16, though probably of later date.—R.]
+- [Canons 61, 62, are of unknown origin.—R.]
+- Gen. ix.; Lev. xvii.
+- [Canon 63 is regarded as very ancient.—R.]
+- [Canon 64 is numbered as 66 In Hefele’s edition, being preceded by Canons 65 and 66 as given above. It is from Apostolic Constitutions, v. 20.—R.]
+- [Canon 65 is from Apostolic Constitutions, ii. 61.—R.]
+- [Of unknown but probably late origin.—R.]
+- [Drey makes this one of the most recent canons of the collection.—R.]
+- [Of unknown origin, probably recent.—R.]
+- [Drey considers Canon 69 to be very ancient, but also intimates that it and Canon 70 were taken from the pseudo-Ignatian Epistle to the Philippians; see the same, chap. xiii., latter half, vol. i. p. 119, of this series.—R.]
+- [With Canons 70, 71, compare Synod of Elvira (a.d. 305 or 306), Canons 49, 50, in Hefele, vol. i. pp. 158, 159. Drey, however, derives them from Canons 37–39 of Laodicea (a.d. 363).—R.]
+- Lev. v. 16. [It is argued from the theft forbidden that this canon is more recent; its origin is unknown.—R.]
+- [The wealth here implied points to a comparatively late origin; Hefele assigns it to the second half of the third century, but Drey gives a later date.—R.]
+- [Hefele thinks both this and the following canon to be later than the Nicæan Council. Drey, however, derives Canon 74 from the council at Chalcedon (a.d. 451), a view opposed by both Bickell and Hefele.—R.]
+- Deut xix. 15. [According to Drey this canon is from the Council of Constantinople (sixth canon), in a.d. 381.—R.]
+- [Drey derives this from Canon 23, Synod of Antioch, a.d. 341.—R.]
+- [Hefele: “The Canons 77–79, inclusive, belong to the first three centuries of the Church; their origin is unknown.”—R.]
+- [Comp. Apostolic Constitutions, viii. 32, p. 495, from which this may have been taken.—R.]
+- [Drey regards Canon 80 as an imitation of the second canon of Nicæa, which is, however, much fuller; comp. Hefele, i. p. 377. On the principle, comp. 1 Tim. iii. 6 and similar passages.—R.]
+- Can. iv. prius.
+- Matt. vi. 24.
+- [The contents of this canon point to a late date. Drey regards it as an abridgment of the third canon of Chalcedon (a.d. 451).—R.]
+- [Of unknown origin and date.—R.]
+- Matt. xxii. 21. [This also Drey traces to the Council of Chalcedon, a.d. 451 (Canon 7); but Hefele opposes this view here, as in the case of the other canons (30, 67, 74, 81) which Drey derives from that source.—R.]
+- [Or rather, “the emperor” (βασιλἐα having that sense). Hefele refers this to the time of the Arian struggle, when the emperors were involved in ecclesiastical controversies.—R.]
+- [Hefele: “This is probably the least ancient canon in the whole collection.” With this opinion there is general concurrence, since the mention of the Constitutions among the canonical books indicates the hand of the last compiler of that collection of writings. Whoever he was, he was not Clement of Rome.—R.]
+
+## Editorial notice moved from chapter_029: Sec. V.—Daily Prayers
+
+- Source URL: https://ccel.org/ccel/schaff/anf07.ix.viii.v.html
+- Reason: the source page includes a CCEL/ANF general notice comparing the Teaching/Didache and citing Dr. Riddle and Elucidations; it is editorial/source apparatus, not the received-text body.
+- Moved text: Comparing the Teaching with chapters xxv. and xxvi. of these Constitutions, it seems to me that the nature of the eucharistic (thanksgiving) prayers becomes apparent. They presuppose the formulas to be found in the eighth book of the Constitutions, and are such instructions as were imparted only to catechumens; the part peculiar to presbyters being withheld, of course, as esoteric mysteries, until further knowledge was canonically appropriate. See Elucidation IV. vol. vi. p. 236; and in this volume, Elucidation I. p. 382. The Bryennios ms. is cleared from nearly all difficulties by Dr. Riddle’s lucid notes, when compared with corresponding passages in the Constitutions, or illustrated by such as are supplementary.

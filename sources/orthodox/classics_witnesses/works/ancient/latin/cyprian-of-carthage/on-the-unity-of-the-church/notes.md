@@ -1,0 +1,14 @@
+---
+work_title: "On the Unity of the Church"
+author: "Cyprian of Carthage"
+notes_for: primary_translation
+source: Ante-Nicene Fathers, Vol. V (1886)
+---
+
+# Notes
+
+Source: https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_V/Cyprian/The_Treatises_of_Cyprian/On_the_Unity_of_the_Church — public-domain/free full text, downloaded locally for personal-use archival. Source/project boilerplate and editorial apparatus were separated from the work text during cleaning.
+
+## Editorial apparatus (ANF Argument and notes, excluded from work text)
+
+The Treatises of Cyprian. Treatise I. On the Unity of the Church. [Written a.d. 251. Although, in order of time, this treatise would be the third, I have placed it here because of its dignity, and because of its importance as a key to the entire writings of Cyprian; for this theory is everywhere the underlying principle of his conduct and of his correspondence. It illustrates the epistles of Ignatius as well as his own, and gives the sense in which the primitive Christians understood these words of the Creed, “the Holy Catholic Church.” This treatise has been subjected to falsifying interpolations, long since exposed and detected, to make it less subversive of the countertheory of Rome as developed by the school doctors. Elucidation I.] Argument. On the Occasion of the Schism of Novatian, to Keep Back from Him the Carthaginians, Who Already Were Not Averse to Him, on Account of Novatus and Some Other Presbyters of His Church, Who Had Originated the Whole Disturbance, Cyprian Wrote This Treatise. And First of All, Fortifying Them Against the Deceits of These, He Exhorts Them to Constancy, and Instructs Them that Heresies Exist Because Christ, the Head of the Church, is Not Looked To, that the Common Commission First Entrusted to Peter is Contemned, and the One Church and the One Episcopate are Deserted. Then He Proves, as Well by the Scriptures as by the Figures of the Old and New Testament, the Unity of the Church. Describing in few words the ambition and dissimulation of Novatian in invading the episcopate of Rome, he argues at length, that neither on the one hand is the passage in Matthew xviii. of any avail to compensate for their fewness as against the Church: “Wherever two or three are gathered together in my name,” etc.; nor, on the other, could martyrdom be of any benefit to them outside the Church. Then he tells them that they need not marvel that heresies flourished, since they had been foretold by Christ; nor that certain Roman confessors acquiesced in the schism, because before one’s death no one is blessed, and the traitor Judas was found in the very company of the apostles. Yet he charges them to shun the association of schismatics and heretics, and finally exhorts them by the Scriptures to peace and unanimity.

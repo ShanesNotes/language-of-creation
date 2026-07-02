@@ -1,0 +1,55 @@
+saint: Athanasius of Alexandria
+saint_slug: athanasius-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/201540/05/02/101269-saint-athanasius-the-great-patriarch-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Athanasius of Alexandria; this batch records a normally downloadable public
+    CCEL/NPNF source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: Synodal Letter to the People of Antioch
+work_slug: synodal-letter-to-the-people-of-antioch
+genre: synodal_letter
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-04 Athanasius: Select Works and Letters (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf204.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.pdf
+source_page_count: 1
+source_page_sha256: 63d45ebe503b5e2bc064cbf97f2568032afd5e9f1b94e519cf7903b2ffbfebe1
+source_pages:
+- title: Synodal Letter to the People of Antioch. (Tomus ad Antiochenos.)
+  url: https://ccel.org/ccel/schaff/npnf204.xxiii.ii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf204.pdf
+  sha256: de5e95573b7910292b4b07c02b5cfd834fe63dd5daf4056e9a947c96cb81bc75
+  bytes: 11963985
+- path: .local/patristics_raw/g017/athanasius-of-alexandria/synodal-letter-to-the-people-of-antioch/raw_manifest.json
+  sha256: 09643e3ef1314503f8163de68f3a64b54f1244630c5737a4c68ece334f3ba918
+  bytes: 591
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: d13bb42f7b4fbfcb6aa7907fdbe26266211a47ac06acf37a455c7d7a2dbfaf60
+- path: notes.md
+  sha256: 99b5f57174628f469abec841f9ae56646cd0a10a0eb155b39274e97e78fa5e73
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Athanasius of Alexandria in a public-domain CCEL/NPNF translation.
+generated_at: '2026-05-24T17:55:20Z'

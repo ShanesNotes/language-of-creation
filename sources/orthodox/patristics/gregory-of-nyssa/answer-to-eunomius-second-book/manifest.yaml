@@ -1,0 +1,62 @@
+saint: Gregory of Nyssa
+saint_slug: gregory-of-nyssa
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2026/01/10/100140-saint-gregory-bishop-of-nyssa
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Gregory of Nyssa; this batch records a normally downloadable public CCEL/NPNF
+    source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: Answer to Eunomius' Second Book
+work_slug: answer-to-eunomius-second-book
+genre: dogmatic_treatise
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-05 Gregory of Nyssa: Dogmatic Treatises, etc. (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf205.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf205/cache/npnf205.pdf
+source_page_count: 2
+source_page_sha256: 06011726d35b27a5c8683545829bd14a85f91d4fca5b27738e6f18888a54ac7f
+source_pages:
+- title: Answer to Eunomius' Second Book.
+  url: https://ccel.org/ccel/schaff/npnf205.viii.ii.html
+- title: Answer to Eunomius' Second Book.
+  url: https://ccel.org/ccel/schaff/npnf205.viii.ii.ii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf205.pdf
+  sha256: bfe197bae23f41dd1e568db0071441f977208fe03321976bc385b804bb42cdfd
+  bytes: 8933704
+- path: .local/patristics_raw/g017/gregory-of-nyssa/answer-to-eunomius-second-book/raw_manifest.json
+  sha256: 1320bfe11c504ab1712624dc7dda661654577d5d00791aa6c142c94f3e98e7b2
+  bytes: 699
+cleaned_files:
+- path: chapters/chapter_002.md
+  sha256: ce749f81037b9bc1bb6a2fdf5ec55328d0eb0abfe2955efdb7407bae3293c81f
+- path: notes.md
+  sha256: 3bb0ede681e93730aec9552632551d628e2ec8bcc695649695a74aed6edebd34
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g018_heading_only_primary_pages_pruned_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Gregory of Nyssa in a public-domain CCEL/NPNF translation.
+generated_at: '2026-05-24T17:55:20Z'
+content_qa:
+  heading_only_chapters_pruned: 1
+  checked_at: '2026-05-24T18:44:26Z'
+  run_id: G018

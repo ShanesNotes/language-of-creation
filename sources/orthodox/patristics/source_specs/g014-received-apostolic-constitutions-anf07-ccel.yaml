@@ -1,0 +1,53 @@
+campaign_id: G014-RECEIVED-APOSTOLIC-CONSTITUTIONS-ANF07-CCEL
+title: G014 received Apostolic Constitutions from CCEL ANF VII
+description: >-
+  Received-texts parity wave II: Apostolic Constitutions from the
+  public-domain Ante-Nicene Fathers volume VII CCEL text layer. The campaign
+  prepares this canonical/liturgical received collection under received_texts/
+  while excluding ANF introductory/elucidation apparatus from the primary body.
+defaults:
+  lane: received_texts
+  adapter: ccel_toc
+  saint: Received Church text
+  saint_slug: received-church-text
+  recognized_by_evidence:
+    - source: Orthodox Phronema received_texts lane
+      url: received_texts/README.md
+      accessed_at: '2026-05-26'
+      evidence: The received_texts lane is for conciliar, apostolic, liturgical, and other ecclesial texts received by the Orthodox Church.
+  authorship_tier: tier_d_conciliar_received
+  work_title: Apostolic Constitutions
+  work_slug: apostolic-constitutions
+  genre: canonical_liturgical_collection
+  language_original: grc
+  language_text: en
+  translator: ANF editors
+  edition: Ante-Nicene Fathers, Vol. VII, Constitutions of the Holy Apostles (CCEL)
+  translation_context: western_public_domain_translation
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+  source_urls:
+    - https://ccel.org/ccel/schaff/anf07.toc.html
+  download_urls:
+    - https://ccel.org/ccel/s/schaff/anf07/cache/anf07.pdf
+works:
+  - candidate_id: CAND-0158
+    target_dir: received_texts/canons/apostolic-constitutions
+    attribution_note: Received canonical/liturgical collection as transmitted in the public-domain ANF VII CCEL source layer; ANF introductory and elucidation apparatus are excluded from the primary body.
+    reason: >-
+      G014 received_texts parity wave converts a queued canonical/liturgical
+      received-text candidate into a repeatable source-spec campaign with
+      reviewed CCEL TOC boundaries.
+    source:
+      toc_url: https://ccel.org/ccel/schaff/anf07.toc.html
+      include_prefixes:
+        - anf07.ix
+      include_exact: true
+      min_extra_segments: 1
+      skip_aux: true
+      sort_roman: false
+      exclude_prefixes:
+        - anf07.ix.i
+        - anf07.ix.iii.ix
+        - anf07.ix.ix.vii

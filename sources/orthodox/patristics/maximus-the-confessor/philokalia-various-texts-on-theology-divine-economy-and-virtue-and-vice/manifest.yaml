@@ -1,0 +1,215 @@
+saint: Maximos the Confessor
+saint_slug: maximus-the-confessor
+recognized_by_evidence:
+- source: The Philokalia received Orthodox anthology source page/table of contents
+  url: https://jbt.name/library/orthodoxy/philokalia.pdf.html
+  accessed_at: '2026-05-24'
+  evidence: The local source attributes this bounded work to Maximos the Confessor; authorship tier records
+    direct/traditional/received status.
+authorship_tier: tier_a_direct
+work_title: Various Texts on Theology, the Divine Economy, and Virtue and Vice
+work_slug: philokalia-various-texts-on-theology-divine-economy-and-virtue-and-vice
+genre: theological_texts
+language_original: grc
+language_text: en
+translator: G. E. H. Palmer, Philip Sherrard, Kallistos Ware
+edition: 'The Philokalia: The Complete Text, English translation; Archive.org PDF/text derivatives'
+translation_context: Philokalia English translation; user rights approved; translator/editorial material
+  separated from promoted body
+source_urls:
+- https://jbt.name/library/orthodoxy/philokalia.pdf.html
+- https://archive.org/details/Philokalia-TheCompleteText
+download_urls:
+- https://archive.org/download/Philokalia-TheCompleteText/Philokalia-Complete-Text.pdf
+- https://archive.org/download/Philokalia-TheCompleteText/Philokalia-Complete-Text_djvu.txt
+- https://archive.org/download/Philokalia-TheCompleteText/Philokalia-Complete-Text.epub
+- https://archive.org/metadata/Philokalia-TheCompleteText
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/g010/philokalia/philokalia-complete-text.pdf
+  sha256: 05474282931ba7adee62ee6691a5002e4784f206c56281cc9d146367146ba74d
+  bytes: 5723522
+- path: .local/patristics_raw/g010/philokalia/philokalia-complete-text-djvu.txt
+  sha256: 14c2d68f33279916ed3b3aad847b19c1ad478234c0b0e8b6dd205cf4e72e2eef
+  bytes: 3816178
+- path: .local/patristics_raw/g010/philokalia/source-page.html
+  sha256: faebece94e40818f01456acd2e3ab98d6df234d40bacb954cfb3da134b40f08f
+  bytes: 6523
+- path: .local/patristics_raw/g010/archive-metadata/philokalia-metadata.json
+  sha256: 5b39ee19295c774baceba99bfde61dd8480c8a3a5a02795cb8c08cc4a001e874
+  bytes: 11830
+- path: .local/patristics_raw/g012/philokalia/Philokalia-Complete-Text.epub
+  sha256: 832a68c04e196aa66999aef057af24b3ac03a7ad7a801127664211683bac535f
+  bytes: 2286788
+- path: .local/patristics_raw/g012/philokalia/philokalia-pdftotext-layout.txt
+  sha256: 25562fbd26265e3b00098944b71fed10671a0dc02e29d74dfc92967bcd9489c3
+  bytes: 4033236
+- path: .local/patristics_raw/g012/philokalia/philokalia-pdftotext-layout-deduped.txt
+  sha256: 5af22926980bae0e54898721180b1e80bfcdcb15a74deab26d77208ed7fd9c14
+  bytes: 3836722
+cleaned_files:
+- path: chapters/section_001.md
+  sha256: 84f4ea4a6e994ecad041271a48b1286af857866a95feffd2198453c8ef877f85
+- path: chapters/section_002.md
+  sha256: 18f7f7a528f5badaa05d2f1525a52dfdae6025c38c152a5b73edf627d34504f3
+- path: chapters/section_003.md
+  sha256: 263e58bde5486bf5416780de668de9bbc7c47bb2ddb0ae4405892179abc93aff
+- path: chapters/section_004.md
+  sha256: ae57f44dd4a07ce06b7c5a96066e05c6a317120a5711755be79900ae34ae8598
+- path: chapters/section_005.md
+  sha256: 1f115ff6dc436aa86b7a741ee9afae3868d590daaca92e789ae39f87ce7facee
+- path: chapters/section_006.md
+  sha256: 3cfcda237cf8fbdc4591d989d79113edd0c71f9fd2d813d919ff823e25b02530
+- path: chapters/section_007.md
+  sha256: 2c3b9aa48dfd1e00b3f464424bb053dce64f4916567c01c666237c7283613c4c
+- path: chapters/section_008.md
+  sha256: 8e97fd1027df97283101cc2340030a6f8a2d4e6efa96efb208ff40e437fb5730
+- path: chapters/section_009.md
+  sha256: 5822b3a695ffe87163248a8eaa5ed8656173eba24b038a6b0868cffe3ab4b337
+- path: chapters/section_010.md
+  sha256: 1e0263dc7462bf812cacc520f7b53a050e88de96436c4a3e8d9357c393eeb68d
+- path: chapters/section_011.md
+  sha256: 4c5bf249136774d50607feb29490621a1ba903ec78df31d6d9ae493cd9f62319
+- path: chapters/section_012.md
+  sha256: 89e97ea4e7b5da12345f5b4c5d67f4356a7351303d6fee89353dd691bb2c1ba5
+- path: chapters/section_013.md
+  sha256: ddd93f8baa4710b35a6dd729180b21ac4d188ddf3e52325d2fc00a1d8a99de5c
+- path: chapters/section_014.md
+  sha256: 5129aac40cbaa943ecd1c95b333bbec9ba4cc62af6d79e614531bb4090801653
+- path: chapters/section_015.md
+  sha256: 56fdbe09a0268b8b6cdde7da6d43e9e05d544a97df4c8ed4eec48d498374d36e
+- path: chapters/section_016.md
+  sha256: 61792587a50527eb4341d4268b1dbfd45f27aafdd1c657ee91b90eddb3c7040a
+- path: chapters/section_017.md
+  sha256: 805f8089d1c0913069feca31e39b679f68873dffe3fcc5c99e355ece66eb73c9
+- path: chapters/section_018.md
+  sha256: 93a13aacc6453a3600ca368ae7f0e1c748bd2ea0d0bc94a1e1cbfd092e3851e5
+- path: chapters/section_019.md
+  sha256: f03f431767ae5fdbbd42392e62a08a4b4a69b9d6cc4d87149d51559330fa1c70
+- path: chapters/section_020.md
+  sha256: 746d7955d5b51a77c20b55bb17c0148ca8418f7cb332d995a808e9dac6d7dbf6
+- path: chapters/section_021.md
+  sha256: c07286e0aa89181298cb9aa8cb2ed5269371494a8a2f2694b379a0f79d79428b
+- path: chapters/section_022.md
+  sha256: 0e016c987bd1388061fb930e9bd00157778cbd7e54de07b182931c11952ab1c9
+- path: chapters/section_023.md
+  sha256: 93670f9b00267fc411b382f589364bc22acb390e4c0690d18cba32eb871ff451
+- path: chapters/section_024.md
+  sha256: 589ddd63adb6147739baffd306b69655f63ff5c50baf387cf74d4bacacc2c2aa
+- path: chapters/section_025.md
+  sha256: cc0d2c22626d417335583103fc21d43ff6f2e79e671ac3c36e3568b56a436452
+- path: chapters/section_026.md
+  sha256: 7f2c282b98419164b399e373165022ccd3d24aaf950d7a6aa2e113eedbe95674
+- path: chapters/section_027.md
+  sha256: 284400802cd6ab8cdafefcbc88fc53d5d55832e78989f171cbf4db30e30f650e
+- path: chapters/section_028.md
+  sha256: 9cc57ba13f9d5c2ff7ba2435f296a7c4c38e80ea78a3b86a9053b79ba7e04aed
+- path: chapters/section_029.md
+  sha256: 51967a3b3f1cb811d4b21007e4056d3659bc61e6174372ac8423f734861c8ad1
+- path: chapters/section_030.md
+  sha256: 66fae04077a983a6301e45eec275764b47960c6469b322d31928e60bbdcec105
+- path: chapters/section_031.md
+  sha256: ab3cefc48b9d4f1c994750a9224c13073a9aa2272feef2a82c9a373c0863672d
+- path: chapters/section_032.md
+  sha256: aaa0e716a919cbb29a0cc2ccc75c65cb312d05899da1849bd03259c5333b9eea
+- path: chapters/section_033.md
+  sha256: d8e2f03c6f8e224424d6cc4bdeb0c358ea5325bf71fa7545fd6f704fe3a34d1a
+- path: chapters/section_034.md
+  sha256: 141d609cf50b3c502f67f45709e2930212dd1bdf8518b16fe5e779df85ce3e08
+- path: chapters/section_035.md
+  sha256: 9e4fdf96a1ca0e9b452a66c477820ec006f349b49c23a6cb00da9386e6e03e37
+- path: chapters/section_036.md
+  sha256: ec624cb7107869653e93ff7ed5869516f56072f0bb80f0d268fee17f4bd6e578
+- path: chapters/section_037.md
+  sha256: c0a0ebf252a87b2e621d2af91fefc1402968ad6df00f1cf1036511928f334669
+- path: chapters/section_038.md
+  sha256: 29a85efca31660d202af4b388aa01fce18fcb4dc7d675e10bcf5c50e779866ce
+- path: chapters/section_039.md
+  sha256: 155af1eba00ba6538e21dcb6ee28a43e8253ac858d6c517cab6b015eb5329f5e
+- path: chapters/section_040.md
+  sha256: fe278751d2de6750c9d907cfe7044d262128bfbd35574230ab6c301c0b67b564
+- path: chapters/section_041.md
+  sha256: f58d0b6bb56e926ea0d0783a82e3fe979e118e60b4af3799643f59be2b6e94ed
+- path: chapters/section_042.md
+  sha256: 6af9ca63eb28ecfcabc99e8f97f225a21dd64ed0e83b0f326c5f51556f8674a7
+- path: chapters/section_043.md
+  sha256: c0e478418122f3aa7acd205067418a904271f6000cd26d557925984387ec2b42
+- path: chapters/section_044.md
+  sha256: 75c468494de5073dd9cc755810f28a5eebe4ba3742a9fd2dbf44816ae062fff7
+- path: chapters/section_045.md
+  sha256: 89a668930ca54f27bd78a678f8cf58ec576f08d870c5744908526876641c4c9a
+- path: chapters/section_046.md
+  sha256: e328adf8ab0d812665872674b185100de3593ccc7b88f4c4d0d060335190206d
+- path: chapters/section_047.md
+  sha256: 33222254fe55d8267f1815b8af7a1b636839ab1e4cdaf40c01bbd6da0cb211be
+- path: chapters/section_048.md
+  sha256: 15742fbedd79cd32a12654afa11331c8dc6ba72607d4441748e8ba8f9d2461d5
+- path: chapters/section_049.md
+  sha256: 57e3b725e858282bcf0cd414cf39265a4cd51489ebb224a2e48e22d27155288f
+- path: chapters/section_050.md
+  sha256: 9caf90e066146d0f113fce262a02e3578e575b5f0b722d61d676c17968350dfc
+- path: chapters/section_051.md
+  sha256: ea7f50e9e6af69ab241134c4125557bf1214271e6c5db386abe74359e382c952
+- path: chapters/section_052.md
+  sha256: 4765b86e4dc42fc6a362d021d4cda2ea4fa17f0fbdeed9bd985d2b00b0d834df
+- path: chapters/section_053.md
+  sha256: 15c9fd0aa2cac267e165f4ca5bb683a9889d1fef84eaf79a8ba85ed71bce14a1
+- path: chapters/section_054.md
+  sha256: 69a1578b34f642cb8576da19390c1c17f382163f9525c16e8916a6eedf04cbb4
+- path: chapters/section_055.md
+  sha256: d6be8d30d50363bf79f0dd54b403ae6093c0c6d8c93f8ad7bd0b2ac87e837146
+- path: chapters/section_056.md
+  sha256: c799d3cce5d5de153325b454805db765cf07b4a07931ca8de663ed14f1464557
+- path: chapters/section_057.md
+  sha256: 88f132b8f729bb4ea90a52c32040f544fbd07d092fc29ea75e664c2fe57c63ac
+- path: chapters/section_058.md
+  sha256: 1e35cb43468887dcaaf4326faa0ce26f4b0f752564350a024b84671f713a35f9
+- path: chapters/section_059.md
+  sha256: 665f8c0b1b6bca88b527c319379e8a16b019c94a5981adbd6bd5b3dcd2387fb1
+- path: chapters/section_060.md
+  sha256: 6f19d94175ea8e5db626d354b4e2e40927d8f8537c6ac692362a9307dc64ef83
+- path: chapters/section_061.md
+  sha256: 99c7f17250f80be875e682803ee6ea3b62af12d0134b65237abb51ab3e42c11c
+- path: chapters/section_062.md
+  sha256: 0bfabdda4d58468074d122799f9fc1ee68408b201d8a654fabca0df1eedde5ad
+- path: chapters/section_063.md
+  sha256: 25213ed480194e0e97a427173f0b7cfdee66c522a4516e7d9471ef44aaeb7e1d
+- path: chapters/section_064.md
+  sha256: 672e00e7b67c9efd6d84a6e1b46afd9bf6f91a27d1bec3e2aac109f1f2d33047
+- path: notes.md
+  sha256: efb9d5fa62c200645e52790fb4ab614024b42aeb731116a2b77e605c2f6f50e3
+cleanup_status: cleaned
+cleanup_operations:
+- archive_org_pdf_and_derivatives_retained_as_local_provenance
+- pdftotext_layout_derived_source_created
+- known_duplicate_gregory_sinai_page_run_removed_before_segmentation
+- per_author_per_work_boundaries_split_from_source_contents
+- page_markers_and_repeated_headers_removed
+- editorial_intro_contents_and_source_notices_separated_to_notes_policy
+- conservative_ocr_artifact_repairs
+- markdown_normalized
+- g006_manifest_stable_huge_file_segmentation
+notes_policy: translator/editorial introductions, source notices, anthology contents, and page headers
+  separated; cleaned body text only in text.md
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+candidate_id: CAND-0033
+philokalia_volume: 2
+source_start_page: 164
+source_end_before: '[V2] 285'
+attribution_note: Philokalia received collection attribution; promoted as a bounded anthology work.
+generated_at: '2026-05-24T15:55:37Z'
+content_qa:
+  g006_huge_file_segmentation:
+    checked_at: '2026-05-25T00:44:42Z'
+    segmented_from: patristics/maximus-the-confessor/philokalia-various-texts-on-theology-divine-economy-and-virtue-and-vice/text.md
+    original_sha256: 33a8bf201899e729418cf22c5baa8a91201c64f6f70a5e28871366687a6c8d41
+    source_visible_anchor_count: 637
+    segment_count: 64
+    anchor_start: '00001'
+    anchor_end: '00637'
+    group_size: 10

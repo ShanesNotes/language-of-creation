@@ -1,0 +1,92 @@
+saint: Received Apostolic Fathers collection
+saint_slug: apostolic-fathers-collection
+recognized_by_evidence:
+- source: Wikisource Didache translation landing page
+  url: https://en.wikisource.org/wiki/Didache
+  accessed_at: '2026-05-24'
+  evidence: Wikisource describes Didache translations and PD-old status for this early Christian text.
+authorship_tier: tier_c_received_collection
+work_title: Didache
+work_slug: didache
+genre: received_canon
+language_original: grc
+language_text: en
+translator: Charles H. Hoole
+edition: Didache (Hoole translation), Wikisource
+translation_context: public_domain_translation
+source_urls:
+- https://en.wikisource.org/wiki/Didache_(Hoole_translation)/Translation
+- https://el.wikisource.org/wiki/%CE%94%CE%B9%CE%B4%CE%B1%CF%87%CE%AE
+download_urls: []
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/g010/didache/didache-hoole-translation.html
+  sha256: 8981606dfc7fb718b9b45adb948515e045c9f7286d849ec0b530c7ef6dc45a9f
+  bytes: 77287
+- path: .local/patristics_raw/g009/didache-greek/didache-el-wikisource.html
+  sha256: f337aba471e361f30c37f7949ff7d86a47f806ee30665e565a0ba9858e7abefd
+  bytes: 95028
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: 0eba14f64f5ff33ec9ef3cd60e913a09704a4e70ff3e09f0a20ef634a51c69cd
+- path: chapters/chapter_002.md
+  sha256: d3fd64171f37e0246728bc94ed65c65c75a9f1470e05731ed9dce1e954be83ca
+- path: chapters/chapter_003.md
+  sha256: af9afa3bcbebc662e0fea628b3526fe4d06464ee52929f5df8a58ae725b9f9e6
+- path: chapters/chapter_004.md
+  sha256: 4e0ed41a68c7c6613d15755358d181ab956b417333b394e4b5ed1a60c49c0b1e
+- path: chapters/chapter_005.md
+  sha256: fda9bc1bb8b7316b485918891653e052105afc6a4d9d23b57fa2b4d3ad790b24
+- path: chapters/chapter_006.md
+  sha256: 9e0d9ae74f0c10662884b776f29a42e2283767a8fdcfd3a357e52568ab17f54a
+- path: chapters/chapter_007.md
+  sha256: fe6869e83b7005a7994ffa53eb60bd8de78784ec06df9e3dabac784a21c964fa
+- path: chapters/chapter_008.md
+  sha256: 8ce96bda2d4eef2f408be94e9b1b8ed4a20fecfc2d7bcc18123b699c2a76bd5a
+- path: chapters/chapter_009.md
+  sha256: afc0b7298670269b3302d5adf32dfb57e14d2852af5d5e37bb67b64e21ca38d0
+- path: chapters/chapter_010.md
+  sha256: 5c31aca2ecb4c9960f66974094af1509ceec0ad3aa696f91e8e2d125bd9928df
+- path: chapters/chapter_011.md
+  sha256: 933815c96100b702e002874b399d29d53c90fa5c00f3894bffa1f5065ec0c723
+- path: chapters/chapter_012.md
+  sha256: 6675766e57066a3bf8b30fe24c0809d88febca705165244d71172245c5831c18
+- path: chapters/chapter_013.md
+  sha256: b4f96f33c23ec454a7ea1d304b90b12dd4628245f63f5846f78aca9d819e07dc
+- path: chapters/chapter_014.md
+  sha256: 70173185a89379339340f1e79415964cda6151f30b5afb2ab4bfdbbede20540a
+- path: chapters/chapter_015.md
+  sha256: 4c3531bd19c3b846ceb38d1cb3ce1286dee4f0686916a97ee59efe4e638e2355
+- path: chapters/chapter_016.md
+  sha256: 1628a12de075cfb917c9475c1cc263f8f0fa741af05269e554b67652f46abb07
+- path: original/didache_greek.md
+  sha256: 8296276890a2fc59bbc4a141db54a9c2da5b7cbea2103fd92b981286c042bd39
+- path: notes.md
+  sha256: 19c42399319a78f0602974b3539598409d5f5c983e66d774a59005f715c53cdf
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- wikisource_boilerplate_removed
+- roman_sections_split
+- markdown_normalized
+- g009_original_language_sidecar
+- greek_wikisource_boilerplate_removed
+- original_language_markdown_normalized
+notes_policy: source notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Anonymous received early Christian church-order text.
+generated_at: '2026-05-24T20:52:46Z'
+source_depth:
+  original_language:
+    language: grc
+    path: original/didache_greek.md
+    source_url: https://el.wikisource.org/wiki/%CE%94%CE%B9%CE%B4%CE%B1%CF%87%CE%AE
+    source_spec: patristics/source_specs/g021-didache-greek-wikisource.yaml
+    body_chars: 13846
+    added_at: '2026-05-24T20:52:46Z'
+    no_ingestion_performed: true

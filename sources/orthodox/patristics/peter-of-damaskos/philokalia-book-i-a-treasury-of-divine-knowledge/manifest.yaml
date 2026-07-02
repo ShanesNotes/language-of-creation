@@ -1,0 +1,155 @@
+saint: Peter of Damaskos
+saint_slug: peter-of-damaskos
+recognized_by_evidence:
+- source: The Philokalia received Orthodox anthology source page/table of contents
+  url: https://jbt.name/library/orthodoxy/philokalia.pdf.html
+  accessed_at: '2026-05-24'
+  evidence: The local source attributes this bounded work to Peter of Damaskos; authorship tier records
+    direct/traditional/received status.
+authorship_tier: tier_b_traditional
+work_title: 'Book I: A Treasury of Divine Knowledge'
+work_slug: philokalia-book-i-a-treasury-of-divine-knowledge
+genre: ascetical_text
+language_original: grc
+language_text: en
+translator: G. E. H. Palmer, Philip Sherrard, Kallistos Ware
+edition: 'The Philokalia: The Complete Text, English translation; Archive.org PDF/text derivatives'
+translation_context: Philokalia English translation; user rights approved; translator/editorial material
+  separated from promoted body
+source_urls:
+- https://jbt.name/library/orthodoxy/philokalia.pdf.html
+- https://archive.org/details/Philokalia-TheCompleteText
+download_urls:
+- https://archive.org/download/Philokalia-TheCompleteText/Philokalia-Complete-Text.pdf
+- https://archive.org/download/Philokalia-TheCompleteText/Philokalia-Complete-Text_djvu.txt
+- https://archive.org/download/Philokalia-TheCompleteText/Philokalia-Complete-Text.epub
+- https://archive.org/metadata/Philokalia-TheCompleteText
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/g010/philokalia/philokalia-complete-text.pdf
+  sha256: 05474282931ba7adee62ee6691a5002e4784f206c56281cc9d146367146ba74d
+  bytes: 5723522
+- path: .local/patristics_raw/g010/philokalia/philokalia-complete-text-djvu.txt
+  sha256: 14c2d68f33279916ed3b3aad847b19c1ad478234c0b0e8b6dd205cf4e72e2eef
+  bytes: 3816178
+- path: .local/patristics_raw/g010/philokalia/source-page.html
+  sha256: faebece94e40818f01456acd2e3ab98d6df234d40bacb954cfb3da134b40f08f
+  bytes: 6523
+- path: .local/patristics_raw/g010/archive-metadata/philokalia-metadata.json
+  sha256: 5b39ee19295c774baceba99bfde61dd8480c8a3a5a02795cb8c08cc4a001e874
+  bytes: 11830
+- path: .local/patristics_raw/g012/philokalia/Philokalia-Complete-Text.epub
+  sha256: 832a68c04e196aa66999aef057af24b3ac03a7ad7a801127664211683bac535f
+  bytes: 2286788
+- path: .local/patristics_raw/g012/philokalia/philokalia-pdftotext-layout.txt
+  sha256: 25562fbd26265e3b00098944b71fed10671a0dc02e29d74dfc92967bcd9489c3
+  bytes: 4033236
+- path: .local/patristics_raw/g012/philokalia/philokalia-pdftotext-layout-deduped.txt
+  sha256: 5af22926980bae0e54898721180b1e80bfcdcb15a74deab26d77208ed7fd9c14
+  bytes: 3836722
+cleaned_files:
+- path: chapters/section_001.md
+  sha256: e13b024cdd6d0a94bc7a2d26eb9ad55604e106e295b04ca013a2c676945c8e85
+- path: chapters/section_002.md
+  sha256: 297fe643b238dff6b76290fb8e21a58ad990b02d6deed0da19a73f26dd50d4b6
+- path: chapters/section_003.md
+  sha256: 5b31760f6bfbcf64516940a2cb5a77757767fb5cc207c2f587a4ac35cf310ced
+- path: chapters/section_004.md
+  sha256: 7831c42efa651dc645dd47c9a54df216b1ec925132c1029a439fc2df428262dd
+- path: chapters/section_005.md
+  sha256: 8d7df2d990d5c256e8e772ce5fab2d66e095c5e8ccd48502367cc72f435043a1
+- path: chapters/section_006.md
+  sha256: c45603162105277b5a2c0ff124cc585f429b7f0220db9588dd580b9ed98402c7
+- path: chapters/section_007.md
+  sha256: cf49aac301e35f2c93349d1ebe62f915e6f5ed91ef6f57a1f91176f2b6153e57
+- path: chapters/section_008.md
+  sha256: d8228f1aea8ab664dafe7226d3dee06dfd65a2f8f342e11d38f7b8a3fa31ce7a
+- path: chapters/section_009.md
+  sha256: ef7ebdbbed9cb8b9107b071263bb668a06b1ecf2283eff579a7803899098dcdd
+- path: chapters/section_010.md
+  sha256: fdd0f06c7fe2f48c7e27bcdd41ddc6711e70f420b57d8c5da629eaf7d86e25e5
+- path: chapters/section_011.md
+  sha256: 961ee75cfcc70996d467d68a973063ee73c622651ca5611691fe574cd8d9eedb
+- path: chapters/section_012.md
+  sha256: 2fc15ef12ebb236630a723c5983741a0287d98ee2496d8532c38644624a67d99
+- path: chapters/section_013.md
+  sha256: babe5e842c023fc367ba53be6da4ffc21b6e10b7f8996d537de798defd4583a7
+- path: chapters/section_014.md
+  sha256: 463d4d818c647e6641cb97f190d7180410a19e5f945485e07892c890abcb8bef
+- path: chapters/section_015.md
+  sha256: 28a058b086992719608020728216171d6ff66e236754ca0cf067ab47d81a1d8c
+- path: chapters/section_016.md
+  sha256: 2105da779b28d3fdcd72a47bbe4cdef4a9549a9474539dc9860bdaf12d2a1cd0
+- path: chapters/section_017.md
+  sha256: 8ba08ce3513790368dbe935f67f1bccce353dc03917362646d64308734cffeb0
+- path: chapters/section_018.md
+  sha256: bc2abf255ade0d70b08a960cb39a51409cda3fb4eda8a68b50d390f7bff95112
+- path: chapters/section_019.md
+  sha256: 6bd1a71b0e1019b4ae3abb91ab82e829808166632ef566e5c535114d7dd46b76
+- path: chapters/section_020.md
+  sha256: 8b6761639bddfe10a6c55a2cb36e0719c90a4632b4efd28d9d585bbefae11e51
+- path: chapters/section_021.md
+  sha256: 74bcaf48160be83ad5474df82ba623b0531ced43dbf67c1eb5c3fdf3e3645ee7
+- path: chapters/section_022.md
+  sha256: a467636b00ba9ed367e9616d61f2cc881f379f9233d9d281916320ce9bfde716
+- path: chapters/section_023.md
+  sha256: 88275775f3f7b4a127bd75422166e2d3e88143606fbd2871f3a3fddbe54a1d1f
+- path: chapters/section_024.md
+  sha256: a64e33c9dd0fde091abbbd7bc5d884ecd2e201975cf88a94c3d4720b5083c688
+- path: chapters/section_025.md
+  sha256: 31c4ef29319798775fb10c3538c91d3f97d8fe6cc869ce46b0e0788521092849
+- path: chapters/section_026.md
+  sha256: dd378fb964cb20f7e0d89781f0d45ad906a7fdff959e9bf1cd254535e98c5fd1
+- path: chapters/section_027.md
+  sha256: b58f622432ac5add832be92545e26e166603a125676748d13cc856d4cb42f62c
+- path: chapters/section_028.md
+  sha256: 7cec994afe96060e431c7d542d10c4ba389fbb78cb28f49d2899bb86c7849e57
+- path: chapters/section_029.md
+  sha256: 01887b119512e904ac63d3896506a41f5996c932005b200c50cfd208cb7131ee
+- path: chapters/section_030.md
+  sha256: 2de6f65be4e92dae3f1130b097a899541df8c5e62ac16901e93fa60a36241532
+- path: chapters/section_031.md
+  sha256: 2f288942d909fac7501ad13f154a96268f31292508bf4b9fe995aecd2e442466
+- path: chapters/section_032.md
+  sha256: 67cdc43a70735b1cb42a3bb85d9b6489e62157972e294497b5187203dcd7c45e
+- path: chapters/section_033.md
+  sha256: fc86263db0e7e3d3f2440cb63f8a4f485e4b8304d2e153cb3f89856f01451ee7
+- path: chapters/section_034.md
+  sha256: a82dab4a6374f42878da37031ebe9447df0be0c9e28e63df8ca2ca6f89cf5cfd
+- path: notes.md
+  sha256: d724337d921e90223071e666610f27a7a394bc5f1835651922a16afa535347c3
+cleanup_status: cleaned
+cleanup_operations:
+- archive_org_pdf_and_derivatives_retained_as_local_provenance
+- pdftotext_layout_derived_source_created
+- known_duplicate_gregory_sinai_page_run_removed_before_segmentation
+- per_author_per_work_boundaries_split_from_source_contents
+- page_markers_and_repeated_headers_removed
+- editorial_intro_contents_and_source_notices_separated_to_notes_policy
+- conservative_ocr_artifact_repairs
+- markdown_normalized
+- g006_manifest_stable_huge_file_segmentation
+notes_policy: translator/editorial introductions, source notices, anthology contents, and page headers
+  separated; cleaned body text only in text.md
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+candidate_id: CAND-0033
+philokalia_volume: 3
+source_start_page: 74
+source_end_before: '[V3] 211'
+attribution_note: Philokalia received collection attribution; promoted as a bounded anthology work.
+generated_at: '2026-05-24T15:55:37Z'
+content_qa:
+  g006_huge_file_segmentation:
+    checked_at: '2026-05-25T00:44:43Z'
+    segmented_from: patristics/peter-of-damaskos/philokalia-book-i-a-treasury-of-divine-knowledge/text.md
+    original_sha256: 87126f0e9717d6042c72e93b7ae44b98948d7f8c31677f17fb9b49439d5927d1
+    source_visible_anchor_count: 338
+    segment_count: 34
+    anchor_start: '00001'
+    anchor_end: 00338
+    group_size: 10

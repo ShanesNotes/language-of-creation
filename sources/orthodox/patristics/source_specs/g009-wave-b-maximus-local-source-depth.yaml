@@ -1,0 +1,96 @@
+campaign_id: G009-WAVE-B-MAXIMUS-LOCAL-SOURCE-DEPTH
+title: G009 Wave B Maximus local source-depth declarations
+description: List-only declarations mapping local PG91/DCO/CatholicLibrary source
+  sidecars for reviewed Maximus works; no cleanup execution in G009.
+declaration_mode: source_depth_or_local_sidecar_review
+execution_policy: list_only_for_G009; do_not_run_as_cleanup_campaign_without a later
+  story-specific review because most targets already have manifests
+defaults:
+  lane: patristics
+  adapter: direct_pages
+  rights_status: user_rights_approved
+  source_trust_tier: 3
+  no_ingestion_performed: true
+  translation_context: original_language_source_depth_review_only
+  saint: Maximus the Confessor
+  saint_slug: maximus-the-confessor
+  recognized_by_evidence:
+  - source: Orthodox Church in America Lives of the Saints
+    url: https://www.oca.org/saints/lives/2026/01/21/100249-venerable-maximus-the-confessor
+    accessed_at: '2026-05-24'
+    evidence: OCA commemorates Venerable Maximus the Confessor.
+  authorship_tier: tier_a_direct
+  genre: source_depth_anchor
+  language_original: grc
+  language_text: grc
+  translator: ''
+  edition: Migne PG91 / DCO image PDF / CatholicLibrary public HTML source-depth sidecars
+  source_urls:
+  - https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+  download_urls:
+  - https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+  notes_policy: source-depth declaration only; existing notes/manifests must remain
+    authoritative until a later reviewed campaign
+works:
+- candidate_id: CAND-0129
+  work_title: Ambigua / Difficult Passages source-depth alignment
+  work_slug: ambigua-source-depth
+  target_dir: patristics/maximus-the-confessor/ambiguorum-liber-de-variis-difficilibus-locis
+  existing_manifest_path: patristics/maximus-the-confessor/ambiguorum-liber-de-variis-difficilibus-locis/manifest.yaml
+  pdf_raws:
+  - .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_De_Variis_Difficilibus_Locis_(MPG_091_1031_1418),_GM.pdf
+  - .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_De_Variis_Difficilibus_Locis_(MPG_091_1031_1418),_GM.txt
+  - .local/patristics_raw/g011/maximus-the-confessor/ambiguorum-liber-de-variis-difficilibus-locis-catholiclibrary-pg91-fragments.jsonl
+  attribution_note: G009 local source-depth declaration for existing Maximus manifest;
+    not a cleanup execution.
+  source:
+    pages:
+    - title: Ambigua / Difficult Passages source-depth alignment source-depth landing
+        page
+      url: https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+- candidate_id: CAND-0130
+  work_title: Mystagogia source-depth alignment
+  work_slug: mystagogia-source-depth
+  target_dir: patristics/maximus-the-confessor/mystagogia
+  existing_manifest_path: patristics/maximus-the-confessor/mystagogia/manifest.yaml
+  pdf_raws:
+  - .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Mystagogia_(MPG_091_0657_0718),_GM.pdf
+  - .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Mystagogia_(MPG_091_0657_0718),_GM.txt
+  - .local/patristics_raw/g011/maximus-the-confessor/mystagogia-catholiclibrary-pg91-fragments.jsonl
+  attribution_note: G009 local source-depth declaration for existing Maximus manifest;
+    not a cleanup execution.
+  source:
+    pages:
+    - title: Mystagogia source-depth alignment source-depth landing page
+      url: https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+- candidate_id: CAND-0131
+  work_title: Disputation with Pyrrhus source-depth alignment
+  work_slug: disputation-with-pyrrhus-source-depth
+  target_dir: patristics/maximus-the-confessor/disputatio-cum-pyrrho
+  existing_manifest_path: patristics/maximus-the-confessor/disputatio-cum-pyrrho/manifest.yaml
+  pdf_raws:
+  - .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Disputatio_cum_Pyrrho_(PGM_091_0287_0362),_GM.pdf
+  - .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Disputatio_cum_Pyrrho_(PGM_091_0287_0362),_GM.txt
+  - .local/patristics_raw/g011/maximus-the-confessor/disputatio-cum-pyrrho-catholiclibrary-pg91-fragments.jsonl
+  attribution_note: G009 local source-depth declaration for existing Maximus manifest;
+    not a cleanup execution.
+  source:
+    pages:
+    - title: Disputation with Pyrrhus source-depth alignment source-depth landing
+        page
+      url: https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+- candidate_id: CAND-0132
+  work_title: Epistles source-depth alignment
+  work_slug: epistles-source-depth
+  target_dir: patristics/maximus-the-confessor/epistolae
+  existing_manifest_path: patristics/maximus-the-confessor/epistolae/manifest.yaml
+  pdf_raws:
+  - .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Epistolae_(MPG_091_0361_0650),_GM.pdf
+  - .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Epistolae_(MPG_091_0361_0650),_GM.txt
+  - .local/patristics_raw/g011/maximus-the-confessor/epistolae-catholiclibrary-pg91-fragments.jsonl
+  attribution_note: G009 local source-depth declaration for existing Maximus manifest;
+    not a cleanup execution.
+  source:
+    pages:
+    - title: Epistles source-depth alignment source-depth landing page
+      url: https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html

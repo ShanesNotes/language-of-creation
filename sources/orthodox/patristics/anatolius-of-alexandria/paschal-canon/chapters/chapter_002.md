@@ -1,0 +1,18 @@
+---
+title: Chapter II.
+author: Anatolius of Alexandria
+work: Paschal Canon
+source: ANF06 (CCEL public-domain source layer)
+source_url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.ii.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-26T04:16:16Z'
+no_ingestion_performed: true
+sequence: 2
+---
+
+# Chapter II.
+
+II.
+
+There is, then, in the first year, the new moon of the first month, which is the beginning of every cycle of nineteen years, on the six and twentieth day of the month called by the Egyptians Phamenoth. But, according to the months of the Macedonians, it is on the two-and-twentieth day of Dystrus. And, as the Romans would say, it is on the eleventh day before the Kalends of April. Now the sun is found on the said six-and-twentieth day of Phamenoth, not only as having mounted to the first segment, but as already passing the fourth day in it. And this segment they are accustomed to call the first dodecatemorion (twelfth part), and the equinox, and the beginning of months, and the head of the cycle, and the starting-point of the course of the planets. And the segment before this they call the last of the months, and the twelfth segment, and the last dodecatemorion, and the end of the circuit of the planets. And for this reason, also, we maintain that those who place the first month in it, and who determine the fourteenth day of the Paschal season by it, make no trivial or common blunder.

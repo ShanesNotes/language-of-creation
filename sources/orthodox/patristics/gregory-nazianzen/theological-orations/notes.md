@@ -1,0 +1,396 @@
+---
+title: "Notes for Theological Orations"
+work: "Theological Orations"
+note_type: "source_and_translator_notes"
+generated_at: "2026-05-24T13:22:16Z"
+---
+
+# Notes for Theological Orations
+
+- Source extraction generated from public HTML pages on 2026-05-24.
+- Attribution note: Direct orations of Saint Gregory the Theologian in public-domain NPNF translation.
+- Translator/editor/source notes are kept here when detected; the chapter files preserve source wording as text.
+
+## Notes from chapter_001: The First Theological Oration. A Preliminary Discourse Against the Eunomians.
+
+- Jer. l. 31.
+- 2 Tim. iv. 3.
+- Ib. ii. 16.
+- Rom. ix. 28.
+- S. Paul is called a disciple of the fishermen, as having been in some sense their follower (though in fact he was never a literal disciple of any of them); and their teacher as having taught such Successors of the Apostles as SS. Timothy and Titus.
+- i.e. be thrown into the shade by something more serious which caused them by comparison to be scarcely felt any longer.
+- κατάσκοποι quasi ψευδεπίσκοποι.
+- Jer. iv. 19.
+- Ecclus. xxv. 9.
+- S. Mark iv. 3 and 14. “He that soweth the Word soweth upon,” etc. So Billius and the Benedictines, but the rendering in the text seems preferable.
+- i.e. Should not only fail to be strengthened thereby, but be actually weakened, through their inability to understand the argument. A bad defence weakens a good cause.
+- Ps. i. 2.
+- Ps. lv. 17.
+- Ps. xxxiv. 1.
+- Deut. vi. 7.
+- Prov. xxv. 16.
+- Eccles. iii. 1.
+- The course of the chariot races in the Greek Games was round the Hippodrome a certain number of times. To facilitate this arrangement, a party wall was built down the middle, and at either end of it certain posts were set up called νύσσαι, or in Latin Metæ, round which the cars were to turn. The object of the charioteers was to turn round these as close as possible, to save distance; and to do this well it was necessary to have the horses under perfect control, as well as perfectly trained, to make the semicircle at full gallop almost on the axis of the car. The horses that got out of hand and galloped wildly round a large circle would almost certainly lose distance enough to lose the race, while the driver would be laughed at for his unskilfulness.
+- Dan. iii. 12.
+- The allusion is to the Arian and Eunomian habit of gossiping about the most sacred subjects in every sort of place or company or time, in order to promote their heresy.
+- Such expressions as Generation and the like would certainly be understood in a material sense by the heathen; and so would place an unnecessary stumbling-block in the way of their conversion.
+- Luke viii. 31.
+- S. John Chrysostom, consecrated Archbishop of Constantinople in 397, incurred much unpopularity among his clergy by insisting on the revival of the Night Hours of prayer.
+- Jer. ix. 21.
+- Job xxxviii. 3.
+- Job xxxviii. 1.
+- Matt. vii. 14.
+- 1 Cor. xii. 29.
+- The disciples of Pythagoras were made to keep silence absolutely for five years as a qualification for initiation into the mysteries of his order. Further, they were bidden to abstain from eating beans, as these were said to be one receptacle of human souls in the course of their peregrinations; and when asked for proof of their peculiar doctrines, contented themselves with the reply, “αὐτὸς ἔθα” “the master said so.”
+- Plato taught that all things that exist are copies of certain objective archetypal Forms, emanations from the Mind of God, which God copied in creation. He also taught a doctrine of transmigration of souls.
+- Epicurus, an Athenian philosopher, of a materialistic type, taught that God had no existence, and that the world was made by a fortuitous concourse of innumerable atoms of matter, which are self-existent; and he placed the highest good in pleasure, which he defined as the absence of pain.
+- The Stoa, a school of philosophers opposed to the Epicureans, took their name from a certain Colonnade at Athens, in which Zeno, their founder, used to teach. Their highest good consisted in the complete subdual of all feeling; and so they were not unnaturally characterized by a haughty affectation of indifference.
+- The Cynics, so called from their snarling way, were a school founded by Antisthenes. They professed to despise everything human.
+
+## Notes from chapter_002: The Second Theological Oration.
+
+- A marginal reading noted by the Benedictines gives “sobbing” or “panting,” which is a better sense.
+- Jerem. iv. 3.
+- Matt. xiii. 7.
+- Isa. xxviii. 25.
+- Exod. xxiv. 1.
+- Ib. xix. 14.
+- Ib. xix. 16–18.
+- Jer. xiii. 23.
+- 1 Pet. v. 8.
+- Matt. vii. 6.
+- Arabian: So the LXX. renders the word which in A.V. Jer. v. 6, is translated “of the evening,” and in the Vulg. “at evening.” R.V. gives as an alternative, “of the deserts.”
+- The LXX. in Cant. xi. 15, admits of this translation as well as of that followed by A.V.
+- Exod. xxxiii. 23.
+- This veil of the Mercy Seat, spoken of in Exod. xxvi. 31, signifies in Gregory’s sense the denial of contemplation of that Highest Nature.
+- Ps. viii. 1.
+- The Face of God signifies His Essence and Deity, which were before all worlds: His back parts are Creation and Providence, by which He reveals Himself.
+- Exod. iv. 2.
+- 2 Cor. xii. 2.
+- Plato, Tim., 28 E.
+- No one doubts, say the Benedictine Editors, that the Angels do see God, and that men, too, will see Him, when they attain to Eternal Bliss. S. Thomas (Summa I. qu. xii. 4) argues that the Angels have cognition of God’s Essence not by nature but by grace: but yet (Ib. qu. lvi. 3) that they have by nature a certain cognition of Him, as represented and as it were mirrored in their own essence; though not the actual vision of His Essence. The Angel, he says again (Ib. qu. lxiv. 1) has a higher cognition of God than man has, on account of the perfection of his intellect; and this cognition remains even in the fallen Angels.
+- Phil. iv. 7.
+- Isa. lxiv. 4; 1 Cor. ii. 9.
+- Ps. viii. 3.
+- 1 Cor. xv. 19.
+- Ps. cxix. 21.
+- 1 Cor. ii. 10.
+- Jer. xxiii. 24.
+- Wisd. i. 7.
+- Epicurus taught that Matter is eternal, and consists of an indefinite number of Atoms or indivisible units, floating about in space, and mutually attracting and repelling each other; and that all that exists is due to some chance meeting and coalition of these atoms.
+- This is a speculation of Aristotle, who imagined a Fifth Element, consisting of formless matter.
+- Petavius (De Trin. IV. ii. 7) notes that ὑπόστασις seems used here of the Essence and Nature common to the Three Persons of the Blessed Trinity.
+- Nowhere is in this passage used in an ambiguous sense. As asserted of God, it means that His being is in no way limited by place: not that He has no existence in place, for He is everywhere, and He transcends all place. Before the creation of the Universe He existed, and He created Place, which therefore cannot be the seat of His Being.
+- v. 1. Affected. The allusion is especially to the ostentatious dialectics and tedious arguments of Aëtius and his followers, Eunomius and others.
+- Luke vi. 44.
+- cf. Dan. v. 12.
+- Plato, Tim., 10.
+- v. 1. Most Akin to Himself. Combefis.
+- Isa. i. 11.
+- Rom. xi. 33.
+- Exod. xiv. 20.
+- Ps. xviii. 11.
+- Lam. iii. 34.
+- Referring to the mythical partition of the Universe, which gave heaven to Zeus, the sea to Poseidon, and the infernal regions to Aidoneus.
+- Rom. i. 23.
+- It was a very general belief in the early Church that the gods whom the heathen worshipped were in reality actual evil spirits; and this belief is certainly supported by S. Paul’s argument about εἰδωλόθυτον in 1 Cor. x. 19–21.
+- 1 Cor. xiii. 12, but with a reading ἐπιγνώσεσθε, which is not in the New Testament.
+- Gen. iv. 26. The verb has by some been taken as passive, and not middle, “hoped that the Name of the Lord would be called upon.”
+- Ib. v. 24, Ecclus. xlix. 14.
+- Gen. vi. 8.
+- Ib. xviii. 18.
+- Ib. xxviii. 2.
+- Gen. xviii. 2. Elias Cretensis sees in this occurrence a foreshadowing of the Incarnation; and also with many others, a revelation of the Trinity, in that Abraham saw Three and conversed with One.
+- Gen. xxxii. 28.
+- Ib. ver. 28.
+- v. l. The Form of God, which would refer to the occasion cited below. The reading is grammatically easier, as an accusative is required; but in that case we might have expected the wrestling with the Angel to have been mentioned first, as the name Penuel was given by Jacob on the day following the night in which he wrestled, and received his own change of name. The Benedictines, while retaining House in text and version, express a preference for Form, because the subject of the argument is the Vision of God.
+- 1 Kings xix. 11, 12. LXX. has a Sound of a Light breeze.
+- Judg. xiii. 22.
+- Luke v. 8.
+- Matt. xvi. 16, 17.
+- Isa. vi. 1 sqq.
+- Ezek. i. 4–28.
+- v. l. Orders, i.e. of angels.
+- This is a quotation from the LXX. of Jer. xxiii. 18, where for ὑποστήματι Aquila has ἀπορρήτῳ, and Symmachus ὁμιλίᾳ, (according to Trommius). ὑπόστημα properly means a Station of troops, and such is the meaning in the other two places where the word occurs in the LXX., viz.:—2 Sam. xxiii. 14, and 1 Chron. xi. 16. The Hebrew word which it represents in this passage is one of frequent use, and means “a Council,” or, in a sense derived from this, Familiar Intercourse. In Job xv. 8 it is rendered in A.V. The Secret of God, where the LXX. has σύνταγμα. The Vulgate in both cases has Concilium Dei; the Benedictines however render it Substance. A.V. has Counsel, and in marg. Secret; while R.V. reads Council, with no marginal alternative.
+- 1 Cor. xiii. 9.
+- 2 Cor. xi. 6.
+- 1 Cor. xiii. 12.
+- John xvi. 12.
+- S. John xxi. 25. By a curious slip of the tongue S. Gregory here attributes to the Baptist words of the Evangelist.
+- cf. Petav. de Deo, iii., c. 7.
+- 1 Kings iii. 12.
+- Ecc. vii. 23.
+- Rom. xi. 23.
+- Ps. xxxvi. 7.
+- Ib. cxxxix. 6.
+- v. l. And how the soul is carried round.
+- v. l. Invisible.
+- Gregory is not here speaking of the immorality of the individual soul, but of that of the Race, which it shares with other animals, and which is effected by continual succession.
+- The Benedictines here insert Some well protected; but it is their own conjecture, and is not found in the Manuscripts.
+- Job xxxviii. 36. LXX.
+- The allusion is to a group made by Dædalus for Ariadne, representing a chorus of youths and maidens, which seemed to be moving in musical rhythm. It is described by Homer (Il., xviii., 592 sqq.).
+- Job xxvi. 10. LXX.
+- Exod. xvi. 18.
+- Job xxxvii. 9, 10.
+- 1 Kings xviii. 44.
+- Job xii. 14.
+- Ps. xix. 5.
+- Plato.
+- Job xxxviii. 31.
+- Ps. cxlvii. 4.
+- 1 Cor. xv. 41.
+- Ps. civ. 4.
+
+## Notes from chapter_003: The Third Theological Oration. On the Son.
+
+- Heb. ii. 4; x. 38.
+- Billius and others here read Authority, which is not supported by the best mss., or by the context.
+- Elias explains this to mean that of old men knew only One Person in the Godhead: and until the Incarnation this knowledge was sufficient; but from that time forward they acknowledged a Second Person, and through Him a Third also, the Holy Ghost. But this explanation falls far short of Gregory’s meaning, which certainly is that the movement of self-consciousness in God from all Eternity made the Generation of the Son, and the Procession of the Holy Ghost, a necessity. All is objective in God. cf. Petav. de Deo, II., viii., 16; also, Greg. Naz., Or. xxiii. 5.
+- προβολεὺς-προβολὴ was a term used by the Gnostics to describe the Emanations by which the distance between the Finite and the Infinite was according to them bridged over; and on this account it fell under suspicion, and was rejected by both Arius and Athanasius. Tertullian used it with an explanation which is satisfactory as regards the προβολὴ of the Son; but when he comes to apply it to the Procession of the Holy Ghost he uses an illustration which is in almost the very words rejected by Gregory (c. Prax., 7, 8. See Swete, p. 56). Origen did not admit it. Later when this danger was past, the word came into use again as the equivalent of ἐκπόρευσις, at first with reserve and explanations in the text, but later on as an accepted term. See Swete ,“On The Doctrine Of The Holy Spirit,” p. 36.
+- The expression is from Plato.
+- Elias explains this to refer to the fact that children leave and are left by parents; or else to the death of either one or the other.
+- Ps. ii. 1.
+- Ps. lxvi. 6.
+- This is the Arian dilemma, “Did the Son exist before he was begotten?”
+- Heb. vii. 10.
+- cf. Petavius De Trin., V. ii., 2.
+- The Manichæans, who believed in two eternal principles of good and evil, light and darkness, held that darkness too was unbegotten (Elias).
+- Because “Son” implies “begotten.” But (ex hyp.) “Unbegotten” is synonymous with “God.”
+- Prov. viii. 25.
+- The Benedictines here translate λόγῳ by “Scripture,” on the ground that Reason is not competent to assert the Divinity of the Word.
+- Or as the schoolmen say the fallacy is, A dicto secundum quid ad dictum simpliciter, one of the many forms of Undistributed Middle Term. Petavius, however (De Trin.. II., v., 12), pronounces the argument of this section unsatisfactory.
+- John i. 1.
+- Ps. cx. 3.
+- Isa. xli. 4.
+- John i. 18.
+- John vii. 12; ix. 5; xiv. 6.
+- 1 Cor. i. 24.
+- Heb. i. 3 R.V.
+- Wisd. vii. 26.
+- John vi. 27.
+- Gen. xix. 24.
+- Ps. xlv. 6.
+- Rev. i. 8.
+- John xx. 17, 28.
+- Prov. viii. 22; John x. 36; Acts ii. 36.
+- Phil. ii. 7.
+- Phil. ii. 8.
+- John i. 12.
+- Heb. v. 8.
+- John x. 18; xiv. 31.
+- Ib. iv. 34; v. 23, sq.
+- Ib. v. 19, 30.
+- Mark xiii. 32.
+- 1 Cor. xv. 28.
+- Luke vi. 12.
+- John xiv. 16.
+- Luke ii. 52.
+- Heb. v. 9, etc.
+- Matt. viii. 24; Mark iv. 38.
+- Matt. iv. 2; Luke iv. 2.
+- Luke xxii. 44.
+- Heb. v. 7.
+- S. Gregory often speaks of Human Nature as our composite being; and here he means the Sacred Humanity exclusively; there is no shadow of suspicion of Nestorianism or Eutychianism attaching to his name.
+- The word οἰκονομία is used in four principal senses: (a) The ministry of the Gospel, cf. Ephes. iii. 2; Col. i. 25; etc., and S. Cyril Hieros., has the expression “Economy of the Mystery” (Cat. xxv.). It is also used absolutely by S. Chrysostom and others. (b) The Providence of God, as by Epiphanius, Greg. Nyss., and others. (c) The Incarnation, as in the text, without any epithet—in which use it is opposed to ἡ θεότης. Sometimes however epithets are added. (d) The whole Mystery of Redemption, including the Passion.
+- cf. S. Leo, Serm. xxi., De Nativ. Dei, c. ii. “Remaining what He was, and putting on what He was not, He united the true form of a servant to that form in which He was equal to God the Father, and combined both natures in a union so close that the lower was not consumed by receiving glory, nor the higher lessened by assuming lowliness.
+- “Mediante anima,” cf. Orat. xxxviii., 13. S. T. Aq., Summa, III., vi. Jungmann, de Verbo Incarn., c. 68. Forbes, On Nicene Creed, p. 188. Petav. de Incarn, IV., xiii., 2.
+- γενόμενος ἄνθρωπος ὁ κάτω θεός. The passage is one of great difficulty. Elias Cretensis renders the words as follows:—“Becoming Man, the inferior God, because humanity was” etc.; but his rendering is rejected as impossible by Petavius (de Incarn., IV., ix., 2, 3). (i.) It is grammatically possible (Madvig, Gk. Syntax, 9 a. rem. 3) for ὁ κάτω, standing as it does, to qualify ἄνθρωπος. (ii.) But the καὶ γενόμενος …θεός may be taken as a nom. absolute, which would have been expressed by a gen. if ἄνθρωπος had not been the same Person as ὁμιλήσας.
+- As by the Incarnation He who was God was made perfect Man, so Man was made perfect God, and each nature retained its own qualities. Or it may mean that God Incarnate was made Man in respect of body, soul, and mind; that is, in all points: and the Humanity which He assumed was in all these points Deified; and therefore they who are His kindred and imitators share to that extent the Deification (Elias). In the First Epistle to Cledonius (v. infra) the Priest, against Apollinarius, which is sometimes reckoned as the 51st Oration, S. Gregory says, “The Godhead and the Manhood are two natures, just as soul and body are. But there are not two Sons or two Gods; although Paul did thus entangle the outward man and the inward. And, to speak succinctly, the Natures which make our Saviour are distinct, for the Invisible is not the same as the visible, nor the Timeless as that which is subject to time; but He is not two Persons, God forbid, for both these are one in the union, God being made Man, and Man being made God, or however else you may express it.” And upon this S. Thomas Aquinas remarks that it is true, if by Man you understand simply Human Nature, and not a Human Person; in this sense it was brought to pass that Man was God; or in other words Human Nature was made that of the Son of God. (Summa, III., xvi., 7.)
+- “If any does not admit Mary to be the Mother of God (θεοτόκον), he is separated from God. If any say that He passed through the Virgin as through a conduit, and that He was not formed in her both divinely and humanly (divinely, because without a human father; humanly, because in accordance with the laws of gestation), he is in like manner atheistic. If any assert that the Humanity was thus formed, and the Deity subsequently added, he is condemned; for this is not a generation of God, but an evasion of generation” (S. G. N. ad Cled., Ep. i.) S. Thomas Aquinas explains the fitness of the title thus: The Blessed Virgin could be denied to be the Mother of God only if either His Humanity had been conceived and born before That Man was the Son of God:—which was the position taken up by Photinus; or else if the Humanity had not been assumed into the unity of the Person (or Hypostasis) of the Son of God;—which was the position of Nestorius. Both these positions are erroneous. Therefore to deny that the Blessed Virgin is the Mother of God is heretical (Summa, III.. xxxv. 4). In the text S. Gregory merely means that the Godhead of our Lord was not derived from His Blessed Mother, just as his Manhood was not derived from any man; but, as the extract at the beginning of this Note shews, he would be the last to take up the Nestorian notion, which was afterwards condemned at the Council of Ephesus.
+- Both These, i.e., the being without Father, and without Mother is a condition which belongs only to the Godhead.
+- S. John the Baptist (S. Luke i.).
+- Luke ii. 41.
+- Referring, perhaps, to the tradition that at the coming of Christ into Egypt all the Idols in the land fell down and were broken.
+- Isa. liii. 2.
+- Ps. xlv. 2.
+- Matt. xvii. 2.
+- Matt. iii. 13; ix. 6.
+- John xvi. 33.
+- Ib. vi. 10.
+- Ib. vii. 37.
+- Matt. xi. 28.
+- Ib. viii. 24.
+- Ib. xiv. 25, 30.
+- Ib. xvii. 24.
+- John xix. 19.
+- Ib. viii. 48.
+- Luke x. 30, etc.
+- Luke viii. 28–33.
+- Ib. x. 18.
+- John xi. 43.
+- Matt. xxvi. 15.
+- 1 Pet. i. 19.
+- Isa. liii. 7.
+- John i. 23.
+- Isa. liii. 23.
+- Luke xxiii. 43.
+- John ii. 1–11.
+- Cant. v. 16.
+- John x. 18.
+- Matt. xxvii. 51.
+- 1 Cor. i. 17.
+- 2 Cor. v. 20.
+- 1 Thess. v. 19.
+
+## Notes from chapter_004: The Fourth Theological Oration, Which is the Second Concerning the Son.
+
+- Prov. viii. 22. The A.V. has in the place Possessed, and this has very high authority: but the Hebrew word in almost every case signifies to Acquire. It is used, says Bp. Wordsworth (ad h. l.), about eighty times in the O.T., and in only five places is it rendered in our Translation by Possess;—in two of which (Gen. xiv. 10, 22, and Ps. cxxxix. 13) it might well have the sense of Creating, and in two (Jer. xxxii. 15, and Zech. xi. 5) of Getting. In some ancient Versions (LXX. and Syr.) it is rendered by Create. S. Jerome in his Ep. ad Cypr. (ii. 697) says that the word may here be understood of possession, but in his Comm. on Ephes. ii. (p. 342) he adopts the rendering Create, which he applies to the Incarnation, as in several places does S. Athanasius. But Wordsworth thinks it better to apply the words to the Eternal Generation, as S. Hilary expounds it (c. Arianos, who argued from it that Christ was a creature); “quia Filius Dei non corporalis parturitionis est genitus exemplo, sed ex perfecto Deo perfectus Deus natus; et ideo ait creatam se esse Sapientia; omnem in generatione sua notionem passionis corporalis excludens.”
+- Is. xxiii. 4.
+- Job xxviii. 14.
+- Ps. xix. 1.
+- Zech. xiii. 7.
+- Ps. cxiv. 6.
+- Ps. cxi. 7.
+- Ps. xiv. 7.
+- Isa. xlix. 6; liii. 11. The LXX. here mistranslates; the Hebrew and the Latin have the same word in all the passages quoted below, while the LXX. varies, as follows: Isa. xlii. 1. παῖς. 19. παἴδες, δοῦλοι. xliv. 2. παῖς. 21. παῖς. xlviii. 29. δοῦλον. xlix. 3. δοῦλος. 5. δοῦλον. 6. παῖδα. 7. δοῦλον. lii. 13. παῖς. liii. 11. δοῦλεύοντα.
+- See Prolegomena, sec. ii. and 2 Pet. i. 4.
+- Luke i. 78.
+- Phil. ii. 9.
+- Acts ii. 36.
+- 1 Cor. xv. 35.
+- Acts iii. 21.
+- Ps. cx. 1.
+- Luke i. 33. Cf. Nic. Creed.
+- Matt. xxviii. 20.
+- Ps. lxxxii. 1.
+- S. Gregory would here shew that the subjection of Christ of which S. Paul speaks in the passage quoted, is that of the Head of the Church, representing the members of His body. Cf. S. Ambrose, de Fide V. vi., quoted by Petavius, de Trin. III. v. 2.
+- Gal. iii. 13.
+- 2 Cor. v. 21.
+- 1 Cor. xv. 45.
+- Ps. xxii. 1.
+- I.e. Ps. xxii. A.V.
+- Heb. v. 8, etc.
+- Leuvenclavius translates “The art of this lovingkindness gauges,” etc.
+- The Benedictines render, “In darkness, that is, in this life, because of the veil of the body.”
+- Heb. ii. 18.
+- The Benedictines take παρα φθειρέσθωσαν in an active sense: “I would not let even the Sabellians wrest such an expression.”
+- John xiv. 28.
+- Ib. xx. 17.
+- Ephes. i. 17.
+- John viii. 54.
+- John v. 22.
+- Ps. ii. 8.
+- John xvii. 2.
+- 2 Pet. i. 17, etc.
+- John v. 19.
+- Matt. v. 14.
+- Mark ii. 19.
+- John xv. 3.
+- Mark vi. 5.
+- Note with the Benedictines that S. Gregory is here speaking of our Lord alone, not of ordinary Physicians; hence he uses the singular.
+- John vii. 7.
+- Matt. xii. 34.
+- Matt. xix. 26.
+- John iii. 4.
+- Matt. xix. 24.
+- One ms. reads “to be fourteen.”
+- Ib. xvi. 15.
+- Ib. vi. 57.
+- John v. 17.
+- Ps. civ. 4, 5, LXX.
+- cf. Amos iv. 13, where A.V. reads, He That formed the mountains and created the wind.
+- John vi. 38.
+- Matt. xxvi. 39.
+- Observe that S. Gregory expressly limits this paraphrase to the Divine Nature of our Lord, and is not in any way denying to Him a Human Will also;—indeed in the preceding sentence he distinctly asserts it. The whole passage makes very strongly against the heresy of Apollinarius, which adopted the Arian tenet that in our Lord the Divine Logos supplied the place of the human soul.
+- John iii. 34.
+- Ps. lix. 3.
+- Dan. ix. 18.
+- John vi. 40.
+- V. l. Restoration.
+- John xiv. 24.
+- Ib. xvii. 3.
+- Luke xviii. 19.
+- 1 Tim. i. 17.
+- Ib. vi. 16.
+- Ib. i. 17.
+- Mat. xii. 35.
+- 1 Sam. xv. 28.
+- Ps. cxxv. 4.
+- Baruch iii. 35, 37.
+- Heb. vii. 25.
+- Rom. viii. 26.
+- 1 Tim. ii. 5.
+- 2 Cor. v. 16.
+- 1 John ii. 1.
+- Mark xiii. 32.
+- 1 Cor. ii. 11.
+- Elias thinks that the great S. Basil is here referred to. Petavius thinks the first argument of c. xvi. forced and unsatisfactory.
+- John xii. 49.
+- Heb. v. 7., etc.
+- Luke xii. 44.
+- Exod. iii. 14.
+- The derivation of Θεός from Θέειν (to run) is given by Plato (Crat., 397c). That from Αἴθειν (to blaze) is found also in S. John Damascene (De Fide Orth., I., 12), who however may have borrowed it from S. Gregory, or from the source whence the latter took it. S. Athanasius also admits it (De Defin., 11). Other definitions are, according to Suicer, (1) Θεᾶσθαι (to see), e.g. Greg. Nyss. in Cant. Hom., V. (2) Θεωρεῖν (to contemplate), Athan. Quæst Misc., Qu. XI. Θεὸς λέγεται ἀπὸ τὸ θεωρεῖν τὰ πάντα, οἱονεὶ θεωρὸς καὶ θεος, ἤγουν θεάτης πάντων. (3) Τιθέναι (to place), Clem., Al. Strom., l. s. fin., θεὸς παρὰ τὴν θέσιν εἴρηται.
+- Deut. iv. 24.
+- Lord (Κύριος) is simply the LXX. rendering of the word which in reading Hebrew is substituted for the Ineffable Name. Thus in the passages quoted, had the original language been used, the Four-Lettered Name would have appeared.
+- Isa. xlii. 8.
+- Amos ix. 6.
+- Of the oration on Christmas Day, where He is called ὁ τοῦ Πατρὸς ὅρος καὶ λόγος, and see Note there.
+- Ratio (relation; sometimes reason) Sermo (discourse) and Verbum (Word) are all renderings of Λόγος.
+- John xiv. 9.
+- Gen. v. 3.
+- Acts xvii. 28.
+- Gen. ii. 7.
+- Ps. xxiii. 2.
+
+## Notes from chapter_005: The Fifth Theological Oration. On the Holy Spirit.
+
+- Luke iv. 29, 30.
+- Exod. xix. 13.
+- E.g. S. Basil and S. Gregory of Nyssa.
+- Ps. liii. 5.
+- πρεσβεύειν is not commonly used in this sense, but there are classical instances of it (e.g. Æsch. Choeph., 488; Soph., Trach., 1065, and it occurs also in Plato), and this is the sense in which it is here rendered by Billius; but a V. L. of some mss. gives the meaning, whose cause we are pleading, which is more frequent use of the word.
+- John i. 9.
+- Ps. xxxvi. 9.
+- Al. The Confession.
+- Isa. xxi. 2.
+- Ib. xl. 9.
+- Ps. cxli. 5.
+- Irenæus. I., 6.
+- It would seem that S. Gregory commonly confused Marcion with Marcus, one of the leaders of the Gnostic School of Valentinus. In another place he speaks of the Æons of Marcion and Valentinus, evidently meaning Marcus; for the system of Marcion is characterized by an entire absence of any theory of Emanations (Æons). Similarly there is no trace in Marcion of this notion of a hermaphrodite Deity, but there is something very like it in the account of Marcus given by S. Irenæus.
+- John xv. 26. “It did not fall within this Father’s (Greg. Naz.) province to develop the doctrine of the Procession. He is content to shew that the Spirit was not Generated, seeing that according to Christ’s own teaching He Proceeds from the Father. The question of His relation to the Son is alien to S. Gregory Nazianzen’s purpose; nor does it seem to have once been raised in the great battle between Arianism and Catholicity which was fought out at Constantinople during Gregory’s Episcopate” (Swete on the Procession, p. 107).
+- Ecclus. i. 2.
+- Sabellius, who taught at Rome during the Pontificate of Callistus, was by far the most important heresiarch of his period, and his opinions by far the most dangerous. While strongly emphasizing the fundamental doctrine of the Divine Unity, he also admitted in terms a Trinity, but his Trinity was not that of the Catholic dogma, for he represented it as only a threefold manifestation of the one Divine Essence. The Father, Son, and Holy Ghost are in his view only temporary phænomena, which fulfil their mission, and then return into the abstract Monad. Dr. Schaff (Hist. of the Church, Ante-Nicene Period, p. 582) gives the following concise account of his teaching: “The unity of God, without distinction in itself, unfolds or extends itself in the course of the word’s development in three different forms and periods of revelation, and after the completion of redemption returns into Unity. The Father reveals Himself in the giving of the Law or the Old Testament Economy (not in the creation also, which in his view precedes the Trinitarian revelation); the Son in the Incarnation; the Holy Ghost in inspiration; the revelation of the Son ends with the Ascension; that of the Spirit goes on in generation and sanctification. He illustrates the Trinitarian revelation by comparing the Father to the disc of the sun, the Son to its enlightening power, the Spirit to its warming influence. He is also said to have likened the Father to the body, the Son to the soul, the Holy Ghost to the spirit of man: but this is unworthy of his evident speculative discrimination. His view of the Logos too is peculiar. The Logos is not identical with the Son, but is the Monad itself in its transition to Triad; that is, God conceived as vital motion and creating principle; the Speaking God, as distinguished from the Silent God. Each Person (or Aspect—the word is ambiguous) is another Uttering; and the Three Persons together are only successive evolutions of the Logos, or world-ward aspect of the Divine Nature. As the Logos proceeded from God, so He at last returns into Him, and the process of Trinitarian development closes.”
+- Isa. viii. 19.
+- i.e. the Phœnix. Hdt., ii. 37.
+- John iv. 24.
+- Rom. viii. 26.
+- 1 Cor. xiv. 15.
+- John i. 2.
+- “Similarly it is clear concerning the Angels, that they have a being incapable of change, so far as pertains to their nature, with a capacity of change as to choice, and of intelligence and affections and places, in their own manner” (S. Thomas Aq., Summa, I., x., 5).
+- Homer, Il., xiv., 189.
+- Jer. x. 16.
+- Petavius praises this dictum, De Trin., IV., xiii., 9.
+- συναριθμεῖται, as when you say Three Gods, or Three Men, and the like, as you do when you reckon up things of the same sort. On the other hand, you must use the plural number in reckoning up things which differ in kind.
+- Prov. xxx. 29, 30. 31.
+- Exod. xxxvii. 7.
+- This is the famous passage of the Witnesses in 1 John v. 8. In some few later codices of the Vulgate are found the words which form verse 7 of our A.V. But neither verse 7 nor these words are to be found in any Greek ms. earlier than the Fifteenth Century; nor are they quoted by any Greek Father, and by very few and late Latin ones. They have been thought to be cited by S. Cyprian in his work on the Unity of the Church; and this citation, if a fact, would be a most important one, as it would throw back their reception to an early date. But Tischendorf (Gk. Test., Ed. viii., ad. loc.) gives reasons for believing that the quotation is only apparent, and is really of the last clause of verse 8.
+- i.e. Though the things referred to many differ essentially, yet if the name by which they are known is the same, one utterance of it with one numeral is enough to express a collection of them all.
+- var. lect., receiving.
+- Isa. xli. 4.
+- Ib. xliii. 10.
+- Heb. xii. 26.
+- Referring to the earthquake at the giving of the Law on Mt. Sinai (Heb. xiii.), and to the prophesy of Haggai (ii. 6), with reference to the Incarnation. The third great earthquake is that of the end of the world (Heb. xii. 26).
+- Acts xvi. 3.
+- Ib. xxi. 26.
+- Galat. vii. 7–17.
+- Theology is here used in a restricted sense, as denoting simply the doctrine of the Deity of the Son or Logos. It is very frequently used in this limited sense; examples of which may readily be found in Gregory of Nyssa, Basil, Chrysostom, and others. A similar use occurs in Orat. XXXVIII., c. 8, in which passage θεολογία is contrasted with οἰκονομία, the doctrine of our Lord’s Divinity with that of the Incarnation.
+- Ps. lxxxiv. 7, and 2 Cor. iii. 18.
+- John xiv. 16, 17.
+- John xvi. 7.
+- Ib. xvi. 8.
+- Ib. xvi. 12.
+- Ib. xiv. 26.
+- Perhaps S. Gregory Thaumaturgus is meant. He was born about a.d. 210. The date of his death is uncertain, but was probably not before 270. He was Bishop of Neocæsarea in Pontus. Amongst his works was an Exposition of the Faith, which he is said to have received by direct revelation, and in it the words in the text were contained. S. Gregory in another Oration refers to the closing sentences as the substance of the Formula itself: “There is nothing created or servile in the Trinity, nor anything superinduced, as though previously non-existing and introduced afterwards. Never therefore, was the Son wanting to the Father, nor the Spirit to the Son; but there is ever the same Trinity, unchangeable and unalterable”(Reynolds, in Dict. Biog.).
+- Job iii. 9.
+- Luke i. 35; iii. 22; iv. 1.
+- Luke iv. 1, 18.
+- Acts ii. 4.
+- v. l. Yea, even disorder.
+- Viz.:—where we are told that Blasphemy against Him hath never forgiveness.
+- As in the case of the Centurion Cornelius, Acts x. 9.
+- i.e. in Confirmation.
+- Matt. xii. 31.
+- Acts v. 3, etc.
+- As before in the case of the Son. See above, Theol., iii. 18.
+- Elias Cretensis says that the Eye in this passage is not to be understood of the member of the body so called, but as the Eye or the centre of a spring, the point from which the water flows.
+

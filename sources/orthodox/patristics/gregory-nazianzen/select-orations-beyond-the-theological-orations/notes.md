@@ -1,0 +1,1855 @@
+---
+title: "Notes for Select Orations Beyond the Theological Orations"
+work: "Select Orations Beyond the Theological Orations"
+note_type: "source_and_translator_notes"
+generated_at: "2026-05-24T17:55:20Z"
+---
+
+# Notes for Select Orations Beyond the Theological Orations
+
+- Source extraction generated from public HTML pages on 2026-05-24.
+- Attribution note: Direct orations of Saint Gregory the Theologian in public-domain NPNF translation; the five Theological Orations are excluded because they were already promoted.
+- Translator/editor/source notes are kept here when detected; the chapter files preserve source wording as text.
+
+## Notes from chapter_002: On Easter and His Reluctance.
+
+- Isa. lxvi. 5.
+- Ex. iv. 10.
+- Jer. i. 6.
+- Ex. iv. 27.
+- Isa. i. 6.
+- Mystery, according to Nicetas, is frequently used by S. Gregory in the sense of Festival. He also explains the Anointing as meaning the Imposition of hands at Ordination.
+- Ex. xii. A fine piece of mystical interpretation.
+- 1 Cor. v. 8.
+- 2 Cor. viii. 9.
+- Nicetas says that this refers to S. Gregory’s Father, who had ordained him Priest, to assist him in the Cure of Souls, and whose one desire was that his Son might succeed him in the Bishopric.
+- S. Gregory’s father had, according to the same authority, rebuilt the Church at Nazianus with great splendour. He thinks that the expression “heavenly” may refer to the great dome. The “living temple” is of course S. Gregory himself.
+- S. Gregory had an elder sister Gorgonia, and a younger brother Cæsarius, so that this expression must not be taken too literally, but is rather to be read in connection with the “promise,” his Mother having looked upon his birth as a special answer to prayer, and having dedicated him to God from his infancy.
+- Ps. xxiii. 2.
+- John x. 14.
+- Ezek. xxxiv. 6.
+
+## Notes from chapter_003: In Defence of His Flight to Pontus, and His Return, After His Ordination to the Priesthood, with an Exposition of the Character of the Priestly Office.
+
+- Ps. xxxvii. 7 (LXX).
+- Begin from God. Possibly an adaptation of the exordium of Theocr. Idyll, xvii. 1. ἐκ Διὸς ἀρχώμεσθα, καὶ ἐις Δία λήγετε, μοῖσαι. “Let Zeus inspire our opening strain, And Muses, end your song in Zeus again.” Cf. Demosth. Epist. 1.
+- Ps. lv. 7.
+- S. Matt. xviii. 6.
+- 2 Cor. xi. 16.
+- One member. The Ben. editors object to this translation (which is that of Rufinus, Billius and Gabriel) as inconsistent with the following allusion to the relation of the soul to the body. It seems, however, more in harmony with the figure of S. Paul, who compares the arrangement of the members of the body to the hierarchy of the Church.
+- Rom. xii. 4; 1 Cor. xii. 12.
+- Eph. iv. 11.
+- 1 Cor. xii. 20; Eph. iv. 15.
+- Eph. iv. 15.
+- Anarchy, &c. Comp. Plato Legg. XII. 2.
+- A great thing. The Ben. editors note the obscurity of the original here.
+- Accept, δέχεσθαι. Many mss have ἅρχεσθαι, preserving the play upon the word ἄρχειν. The latter reading, the Ben. editors suggest, may have an active sense, as Hom. Il. II. 345.
+- Eph. i. 23.
+- Hos. iii. 4.
+- Philosophy. φιλοσοφία is used by S. Greg. and other Fathers in various senses, not always clearly distinguishable. Sometimes it refers to the ancient philosophical teachers and schools: sometimes to the Christian philosophy, which inculcates Divine truth, and teaches the principles of a good and holy life: sometimes to the practice of these principles, either in regard to some special virtue, e.g. patience, or, in general, in the lives of individual Christians, and further, as involving the most careful and extensive reduction of these principles to practice—the discipline of the monastic life. Cf. Suicer, in verb.
+- Eager longing. Nearly all mss. read “pity”—which would have to be understood in the sense of “regretful affection.”
+- 1 Cor. xiv. 28.
+- S. Mark vii. 5.
+- The sanctuary. i.e. That which gave the right to a place in the sanctuary,—the priesthood. Billius wrongly takes it of the episcopate.
+- Piety—for it is a mere external pretence, deceiving themselves as well as others. εἰσέβαια here has the double sense of piety and orthodoxy—the former being the more prominent.
+- Is. liv. 13; S. John vi. 45.
+- Numb. xi. 29; 1 Cor. xiv. 24.
+- 1 Sam. x. 11; xix. 24.
+- The finale of the question, or “the main conclusion of my subject,” lit. “the colophon of my reason.” λόγος cannot here mean “of my speech,” for it has only just begun.
+- Cf. 1 Cor. iii. 12.
+- Hagg. ii. 12 et seq.
+- Job xxi. 18; Ps. lxxxiii. 13; Isai. v. 24; Joel ii. 5.
+- Painters, i.e. in our discourses; models by our lives and examples.
+- S. Luke iv. 23.
+- Ps. xxxvii. 27.
+- Rom. xi. 35.
+- A plant. Cf. Orat. vi. 8, xxiii. 1. A favourite figure of S. Gregory.
+- 1 Pet. v. 2.
+- The art of arts. This is the original of the frequently quoted commonplace, which in S. Gregory the Great’s Pastoral Care, i. 1, takes the form “ars artium est regimen animarum.”
+- Gen. iii. 19.
+- Eph. vi. 12.
+- 1 Pet. i. 7.
+- Our will. Clémencet compares S. Bernard, de Gratia et Libero Arbitrio, xiv. 47 (tom. i. 1397, Gaume). Petavius, de Incarn., tom. v., p. 416, lib. IX., iii., 11, comments on this passage in treating of free will.
+- Its subject matter, i.e. the affection of the sick body, which it is the object of medicine to change to its opposite. So Combefis.
+- This treatment: the treatment of the spiritual physician.
+- Ps. cxli. 4 (LXX.).
+- Ps. lviii. 5, 6 (LXX.).
+- Amos v. 10.
+- 1 Pet. iii. 4.
+- Gen. i. 26.
+- Eph. iii. 17.
+- Gal. iii. 24.
+- Heb. xii. 2.
+- Phil. ii. 7.
+- Heb. ii. 14.
+- One consisting, &c. “These words,” says Gabriel, “are indeed a two-edged sword against the heretics, for one clause mortally wounds Nestorius who separates the Divine from the Human Nature—the other Eutyches, who empties the human into the Divine.”
+- Was united, ἀνεκράθη, lit., “was blended”—cf. Orat. xxxviii. 13. This and similar terms used by Gregory and his contemporaries in an orthodox sense were laid aside by later Fathers, in consequence of their having been perverted in favor of the Eutychian heresy.
+- By means of the soul, Cf. Orat. xxix. 19; xxxviii. 13; Epist. 101 (tom. 2, p. 90 A.): Poem. Dogmat., x., 55–61 (tom. 2, p. 256); Petavius de Incarn. IV. xiii. 2.
+- Heb. viii. 8–13.
+- Lit. “of the formation”—the substantive here corresponds to the verb in Gen. ii. 7 (LXX.).
+- Gen. ii. 7.
+- S. Luke ii. 7.
+- S. Luke ii. 14.
+- 1 Cor. xv. 49.
+- S. Matt. ii. 9, 11.
+- S. Matt. iii. 13, 17.
+- S. Matt. iv. 2.
+- S. Matt. x. 7, 8.
+- Ps. ii. 1.
+- Gen. iii. 3. Why tree, &c. A striking contrast of the means of Redemption by the Cross of Christ with the circumstances of the Fall.
+- S. John xix. 17.
+- Gen. iii. 6–23.
+- S. Matt. xxvii. 35.
+- For the sake of resurrection. One translator carries on the contrast, and renders “to atone for the insurrection,” sc. of Adam. The preposition ὑπερ seems decisive against this.
+- Rev. ii. 7; xxii. 14.
+- 1 Cor. iii. 9; iv. 1; 2 Cor. vi. 1.
+- One of their wise men, the author of the treatise περὶ φυσῶν, ascribed to Hippocrates.
+- Those who, &c. μιγάδας, cf. xxi., 10, where μοναδικοὶ and οἱ τῆς ἐρηυίας are distinguished from μιγάδες and οἱ τῆς ἐπιμιξίας. Clémencet here holds that οἱ τῆς ἐρημίας are hermits as distinguished from cœnobites, but does not hint at any further subdivision between the κοινωνικοὶ and the μιγάδες. Cf. also xliii. 62; xxi. 19. Montaut, “Revue Critique, &c.” (pp. 48–52) attempts to distinguish between the μιγάδες and the κοινωνικοί. But although he confirms the overthrow by Clémencet of the views of previous translators, he leaves Clémencet’s own position really unweakened. S. Gregory uses the two terms as practically convertible. In xxi., § 19, (which Montaut misinterprets) he explains that the life of the cœnobite is a hermit-life in its relation to the world which he has forsaken, while it has opportunities in community-life for the growth of those virtues which are required by the relation of man to man. Cf. Bened. edition (Clémencet), Præf. Gener., Pars. II., § iii. sub finem.
+- The source of persuasiveness, lit., “the medicine of persuasion.”
+- condescension, lit., ‘equity,’ dealing gently with their weakness, not exacting the literal fulfilment of the law.
+- Are requisite to form, lit., by ‘actual…they become clear to.’
+- Numb. xx. 17.
+- Prov. iv. 27.
+- S. Luke xii. 42.
+- Worlds, i.e. the invisible and visible, of which S. Greg. held that the former was created before the latter. cf. Orat. xviii. 3; xxvii. 10; xxviii. 31; xxxviii. 10; xl. 45.
+- Dissolution; some translate ‘return’—i.e. of the Ascension; referring the ‘resurrection, &c.’ to mankind in general.
+- Original. Perhaps better ‘supreme.’
+- Illumination. Some apply this to Holy Baptism, with its preliminary instruction.
+- Contracting, i.e. by the Sabellian heresy. A parallel passage in almost identical terms is Orat. xx. 6.
+- Atheism. This term is used of Sabellianism xviii. 16. xx. 6. xxi. 13. xliii. 30, in the sense in which it is here explained. Cf. Petav. de Trin. I. vi. 3, sqq.
+- Madness of Arianism, xxi. 13. xxxiv. 8. xliii. 30. This term is applied in a letter of Constantine after the Council of Nicæa. It is called Judaism also Orat. xx. 6 as frequently by S. Athanasius. Cf. Petav. de Trin. I. ix. 8.
+- Piety, εὐλάβεια. i.e. The pious readily and attentively receive instruction in morality or generally received truth, but are more suspicious and intolerant than ordinary people, if, at a time when any theological question is hotly debated, a preacher touches upon any point connected with it, and so stirs party feeling or personal prejudice.
+- The primary hope. This term is used of the full knowledge and confession of the doctrine of the Holy Trinity, Orat. xxxii. 23; where its necessary connection with Christianity and the life of the soul is insisted on. For its vital importance cf. Liddon, Bamp. Lect. pp. 435, 6, and its bearing on the Mediatorial Work of Christ, and so on our salvation. Ibid. Lect. VIII. esp. pp. 472–9 (5th ed.). S. Cyr. Hier. Catech. 13. 2. S. Cyr. Alex. de S. Trin. dial. 4. tom v. pp. 508, 509. S. Proclus Hom. in Incarn. 5. 6. 9. Bright. Hist. of the Church. p. 149.
+- Rom. x. 2.
+- Luke xii. 47.
+- Ps. lxxiii. 8. (LXX.).
+- 2 Tim. iii. 8.
+- S. Matt. vii. 6; viii. 32.
+- Eph. iv. 14.
+- Doctrines and dogmas. Elias takes the former to refer to morality and the latter to belief.
+- 1 Cor. iii. 1, 2; Heb. v. 12–14.
+- Our material bodies, lit., “matter.” This, together with “dust,” “mire” or “clay” and other similar terms, is often used by S. Gregory as a synonym of “the body.”
+- 1 Cor. ii. 6.
+- Heb. v. 14.
+- Rom. xiv. 2.
+- Col. i. 11, 16, 17.
+- Eph. iv. 13.
+- 2 Cor. ii. 16, 17.
+- Isai. i. 22.
+- Ps. civ. 15.
+- Ventriloquists. Isai. viii. 19, “Wizards.”
+- Ezek. iii. 20; xxxiii. 8.
+- I.e., venerable for wisdom due to experience.
+- Law. Not definitely enacted, but a custom constantly observed. It applied to the earlier and later chapters of Ezekiel and the Song of Solomon.
+- Exterior, Origen, Hom. 5, in Levit., speaks of the ‘body, soul, and spirit of Scripture.’
+- Alone. If, as many mss. we read μόλις, “with difficulty.” This is preferred by the Bened. note.
+- Degrees, etc. Heb. v. 14 V. “use” (in the singular), the sense is “any rule for confining the use of difficult passages of Holy Scripture to those whose experience is a guarantee against their abuse.”
+- 1 Sam. ii. 11.
+- S. Matt. xxiii. 7.
+- “More spiritual and noble.”—This is ironical.
+- S. Luke viii. 6.
+- Ecclus. xxv. 9.
+- Eccles. x. 5.
+- Prov. xxvi. 12.
+- Their grace, τὸ χάρισμα. Elias takes this of the power to heal diseases. Tillemont of miracles in general. Perhaps better of the special position as Apostles to the Jews and to the Gentiles (Gal. ii. 8, 9) where the term is χάρις.
+- 1 Cor. ix. 22.
+- 2 Cor. xi. 23 et seq.
+- 1 Cor. iv. 12; ix. 18.
+- Ib. iv. 9.
+- His cause reading τοῦ: v. 1. τῶν.
+- Tit. ii. 14.
+- 2 Cor. xi. 28, 29.
+- Pressure ἐπιστασίαν, 2 Cor. xi. 28, ἐπίστασιν.
+- Eph. vi. 5, 9.
+- Rom. xiii. 1–3.
+- Eph. v. 25, 22.
+- Eph. vi. 1–4.
+- 1 Cor. vii. 3, 8, 25, 31.
+- Rom. xiv. 3, 6.
+- 1 Cor. i. 27; iii. 18.
+- Rom. ii. 25, 29.
+- Gal. v. 16.
+- Phil. iv. 1.
+- Gal. iii. 1.
+- 1 Cor. v. 5.
+- 2 Cor. ii. 8.
+- 1 Cor. ii. 7; iii. 2.
+- Ib. iv. 21.
+- Ib. xv. 9.
+- 2 Cor. xiii. 3.
+- Phil. i. 23; ii. 17.
+- 1 Cor. x. 33.
+- Ib. iv. 15.
+- 2 Cor. iv. 10; xii. 9, 10.
+- Rom. v. 3; Phil. iii. 4.
+- 2 Cor. xi. 6.
+- 1 Cor. xiii. 12.
+- Ib. ix. 27.
+- 2 Tim. i. 11.
+- Rom. ix. 3.
+- Gal. iii. 13.
+- S. Matt. viii. 17.
+- Gal. vi. 14.
+- Phil. iii. 8.
+- Rom. xv. 19.
+- 2 Cor. xii. 2, 4.
+- Isa. xix. 11.
+- Ib. ix. 16.
+- Ib. iii. 12.
+- Ib. iii. 4.
+- Ib. iii. 7.
+- Ib. ix. 15.
+- Ib. i. 23.
+- Ib. viii. 21.
+- Ib. xl. 2.
+- Ib. vi. 6, 7.
+- Prov. xiv. 30.
+- Hos. v. 1, 2.
+- Ib. vi. 5.
+- Ib. vii. 7.
+- Ib. viii. 4.
+- Mic. iii. 10–12.
+- Ib. vii. 1–4.
+- Ps. xii. 1.
+- Joel i. 13, seq.
+- Isa. lviii. 5.
+- Hab. i. 2 et seq.
+- Ib. ii. 15.
+- Mal. i. 6.
+- Ib. i. 13.
+- Ib. ii. 5–7.
+- Strongly worded, βλάσφημον, perh. “ill omened.”
+- Ib. ii. 13.
+- Zech. v. 1 (LXX.).
+- Ib. iii. 1 et seq.
+- A greater, &c. i.e. they refer to the Person of Jesus Christ Himself.
+- Heb. vii. 23.
+- Zech. xi. 3.
+- Zech. xi. 5, 6.
+- Ib. xiii. 7.
+- Ib. x. 3.
+- Hist. Susann., 5.
+- Ezek. xxxiii. 2.
+- Ib. vii. 26.
+- Ib. xxii. 24 seq.
+- Ib. xxii. 26.
+- Ib. xiii. 14.
+- Ezek. xiv. 5.
+- Ib. xxxiv. 2 et seq.
+- Ib. xxxix. 17.
+- Ib. xxxiv. 8.
+- Jer. i. 5.
+- Ib. ix. 1.
+- Ib. ii. 8.
+- Ib. x. 21.
+- Ib. xii. 10.
+- Ib. xxiii. 1, 2.
+- Ib. xxv. 34.
+- 1 Tim. iii. 2. 3; Tit. i. 7.
+- S. Matt. x. 9; S. Luke ix. 3.
+- S. Matt. xxiii. 13 et seq.
+- Ib. v. 15.
+- Ib. xxv. 15.
+- “The grace” i.e. the grace of the priesthood.
+- S. Matt. xiii. 5.
+- Eccles. x. 16.
+- Prov. xxix. 20.
+- Ib. xxv. 3.
+- Ps. xxiv. 3.
+- Isai. xl. 12.
+- Ib. lxvi. 1.
+- Ib. xl. 18, 25.
+- Ps. xxxiii. 6.
+- Eccles. vii. 24.
+- Ib. i. 18.
+- Ps. xxvi. 7 (LXX.).
+- Ib. xviii. 12; civ. 6.
+- 1 Tim. vi. 16.
+- Exod. xxxiii. 19.
+- S. Matt. xxii. 13.
+- Ps. xxii. 11.
+- Ib. xix. 10; cxix. 103.
+- Prov. ii. 3.
+- 2 Cor. xi. 23.
+- Ps. cvii. 40.
+- Princes, ἄρχοντας. i.e. The office of the priesthood, which is one of dignity, has been brought into contempt by the unworthiness of those ordained to it, who have, by their want of the virtues requisite for their office, made it an empty name—and, not only so, but have been actively vicious.
+- Knowledge, &c. cf. the ironical passage, §§ 49, 50.
+- 1 Cor. ii. 10.
+- Ib. vi. 1, 7.
+- S. Matt. vii. 6.
+- Ps. cvi. 39.
+- Deut. xxiii. 3.
+- Ps. cxviii. 19.
+- Ib. x. 7; cxl. 3.
+- Gen. i. 2.
+- Isai. xxiv. 2; Hos. iv. 9.
+- Ps. cxxix. 3 (LXX.).
+- 1 Cor. iv. 9.
+- S. James ii. 19.
+- Isai. lii. 5; Rom. ii. 24.
+- Phil. iii. 3.
+- Eph. vi. 11.
+- Exod. xvii. 11.
+- Josh. v. 14.
+- 1 Sam. xvi. 16; xvii. 49.
+- Ps. xviii. 39.
+- Ib. cxliv. 1.
+- 1 Sam. vii. 5.
+- Joel ii. 17.
+- Ezek. xiv. 14, 20.
+- Judah, etc., cf. Orat. vi. 7; xxxii. 4.
+- Lam. iii. 28.
+- Ib. iii. 19.
+- Mic. ii. 3.
+- Deut. xxxii. 15.
+- Jer. iii. 14.
+- Hos. x. 1.
+- Jer. ii. 21; x. 16.
+- Ps. lxv. 10.
+- Isai. lxii. 3.
+- Ezek. xxviii. 12.
+- Ib. xxiii. 42.
+- Phil. iii. 21.
+- Ps. xl. 2; lxix. 2.
+- Rom. vii. 23.
+- Exod. xxiv. 1, 2.
+- Ib. xix. 16.
+- Heb. xii. 18.
+- Exod. xxiv. 15, 18.
+- 2 Cor. iii. 6, 7.
+- Lev. x. 1.
+- 1 Sam. ii. 12, 15, 23.
+- 2 Sam. vi. 6.
+- Lev. xxi. 17.
+- Ib. xxii. 19.
+- Ib. viii. 31.
+- Exod. xxx. 33, 38.
+- Lev. xvi. 34; Heb. ix. 7.
+- Rom. xii. 1.
+- Ps. l. 14.
+- The great mysteries, i.e., the Sacrificial Death of Christ upon the Cross.
+- Isai. l. 4; vi. 10.
+- Prov. xxv. 12.
+- Ps. cxix. 131.
+- Ib. lxxxi. 10.
+- 1 Cor. xiv. 2.
+- Prov. xv. 7 (LXX.).
+- Ps. lvii. 9.
+- Ib. cxxxvii. 6.
+- Ib. xviii. 33; xl. 3.
+- Ib. lxxiii. 2.
+- Rom. vi. 13.
+- 2 Cor. v. 4.
+- S. Luke xxiv. 32.
+- Ps. xii. 7.
+- Triple, a quotation from Prov. xxii. 20. The meaning of the Hebrew is doubtful. Clémencet, not noticing this, suggests that the allusion is to the law being twice inscribed on tables of stone, once on the heart by the Spirit.
+- Prov. xxii. 20 (LXX.).
+- 1 Cor. ii. 16.
+- Isai. xlv. 3.
+- 1 Cor. ii. 13.
+- Ps. xxvii. 4.
+- 2 Cor. vi. 16.
+- Eph. ii. 22.
+- Ib. vii. 6.
+- Rom. vi. 6.
+- Titles. These are more fully dealt with Orat. xxx. 17–21.
+- 1 Cor. ii. 17.
+- Ib. iii. 2.
+- Numb. i. 3.
+- S. Luke xiv. 28.
+- Gen. xxvii. 21, sq.
+- Eccles. iii. 1.
+- Ps. cxliii. 5.
+- S. Matt. v. 18.
+- Jonah i. 3.
+- A man. A Greek scholiast says that this was Origen (ob. a.d. 235), who gives this interpretation in his commentary on the prophecy of Jonah. Elias says that he had read it in the commentary of Methodius (fl. a.d. 300), who usually combats Origen’s interpretations. We know that Origen did comment on the book of Job, and that Methodius wrote on one at least of the Minor Prophets: but both these works have been lost, so that we cannot absolutely decide the question, though the assurance with which both the notes are written makes us hesitate to consider either of them merely a happy guess. Combefis thinks that S. Greg. alludes to one of his own instructors: the gen. with ἀκόυω (cf. Plato, Gorg., 503, c.) favours this view, but the interpretation may well have been derived from one of the earlier writers.
+- Rom. xi. 33.
+- Ps. cxxxix. 8 et seq.
+- Shall be worked out. This promise, as Elias tells us, was fulfilled by S. Gregory in his History of Ezekiel the Prophet, a work no longer extant.
+- Of the Church. S. Gregory seems to describe a series of three steps, (1) the Church, of which all should be worthy members, (2) the Sanctuary, reserved for the Priests, (3) the Throne of the Bishop. Clémencet refers both 1 and 2 to the ministry. If we suppose S. Gregory’s own position to be referred to, the third would be applicable to his office under his father, which is held by Thomassin to have been that of Vicar-General (Disc. Eccles., I., ii., 7 §§ 2, 3). A similar post was offered to him by S. Basil (Orat., xliii., 39).
+- 1 Sam. x. 22.
+- Ezek. iii. 18.
+- 1 Sam. xv. 26; cf. Hos. iv. 6.
+- Zech. vii. 11, 13.
+- Ps. ci. 1.
+- Exod. iv. 10, 13, 27.
+- Isai. vi. 8.
+- Jer. i. 6.
+- Ps. cxix. 24.
+- Isai. l. 6.
+- Ib. liii. 7.
+- 1 Pet. v. 6.
+- Isai. xlii. 14.
+- Ib. xxvi. 20.
+- Ps. cvii. 32.
+- 1 Pet. v. 4.
+- Of the land, lit., “external,” i.e. the Roman laws, which gave absolute power to a father over his children.
+- Ecclus. iii. 9.
+- Ps. cxxxii. 13, 14.
+- Heb. xii. 23.
+- Heb. xiii. 20.
+- Eph. ii. 14.
+- 1 Sam. ii. 8; Ps. cxiii. 7.
+- Ps. lxxviii. 70.
+- 1 Sam. xvii. 14.
+- Ps. lxviii. 11.
+- Ps. lxxiii. 23, 24.
+- Ezek. xxxiv. 12.
+- Jer. iii. 15.
+- Zech. xi. 15.
+- Ps. lxviii. 35.
+- Eph. v. 27.
+- Ps. lxxxvii. 7 (LXX.).
+- Ps. cx. 3 (LXX.).
+- Ps. xxix. 9.
+
+## Notes from chapter_004: To Those Who Had Invited Him, and Not Come to Receive Him.
+
+- S. Gregory very frequently uses this very strong expression to bring out the reality and intimacy of the Christian’s Union with Christ as the result of the sanctifying grace by which all the Baptized are made “partakers of the Divine Nature” (2 Pet. i. 4).
+- The passage might also be rendered “had preferred to every other kind of life.”
+- Isa. i. 14.
+- S. Luke xiv. 16.
+- S. Matt. xxii. 10.
+- Ps. xvi. 6.
+- 1 Sam. xxiii. 23.
+- Mic. v. 2.
+- 1 Cor. iv. 15. I.e., the Elder Gregory.
+- Gen. i. 27.
+- 1 Cor. iii. 12.
+- Phil. ii. 15.
+- Num. xxi. 22; Isa. xl. 3.
+
+## Notes from chapter_005: Panegyric on His Brother S. Cæsarius.
+
+- Prov. x. 7 (LXX.).
+- Ecclus. xxxviii. 16.
+- His father. S. Gregory the elder. Cf. Orat. xviii., 5, 6, 12–29, 32–39. Also viii., 4, 5; xii., 2, 3; xvi., 1–4, 20.
+- Exod. xxiv. 1, 2.
+- Exod. xx. 19; Deut. v. 27.
+- In mien. v. l. “in disposition.”
+- His mother. S. Nonna. Cf. Orat. xviii., 7–12, 30, 31, 42, 43. Also viii. 4, 5.
+- Rom. xi. 16.
+- The Chief Good. τὸ κρειττον, lit. “that which is better.”
+- S. Matt. vi. 19: S. John x. 1.
+- S. John xiv. 30.
+- 1 Tim. vi. 19.
+- Here, at Nazianzus.
+- Though, etc. The Ben. ed. translates “Although his teaching was exceedingly sublime and abstruse.”
+- Dangerous, as being so closely connected with astrology.
+- East and West, ἑῶά τε ὅμοῦ λῆξις καὶ ἑσπέριος—λῆξις significat regionem, locum: culmen item, seu fastigium. Cf. S. Greg. Naz. Orat. xxv. 13. p. 464. S. Chrys. Hom. LVI. in Ioan. p. 786.
+- Our mother. For further detail cf. Orat. xviii. 31.
+- The Emperors. Constantius II., a.d. 337–361. Julian, a.d. 361–363. Jovian, a.d. 363–4. Valens, a.d. 364–378.
+- The Emperor, i.e., Julian the Apostate.
+- Some edd. read “in the spectacle,” which would make better sense, but has not ms. authority.
+- A dreadful tyrant. The Evil One: with Billius and Clémencet. Julian was antagonist, not Judge—unless we consider that he combined unfairly the two offices.
+- S. John xvi. 33.
+- Godliness, εὐσέβειαν: here, as often, used in the sense of “orthodoxy.”
+- A further trial. Which Julian did not survive to carry out. S. Greg. may allude to Cæsarius’ later return to Court.
+- Persians. The expedition in which he met his death. Ammian, Marcellin. xxv. 3, 7. Soz. vi. 2. Socr. iii. 21.
+- Matt. x. 23.
+- Wisd. iii. 15.
+- The earthquake, described by Theodoret, H.E. ii. 26.
+- S. Greg. Epist. xx.
+- 2 Cor. viii. 3; ix. 7.
+- Job xx. 8.
+- Wisd. v. 10 et seq.
+- Ps. ciii. 15.
+- Ps. xxxix. 4, 5.
+- Jer. xv. 10.
+- Eccles. i. 14.
+- Ib. xii. 8.
+- Ib. xii. 13.
+- 2 Cor. iv. 18.
+- Heb. xii. 27.
+- Heirs, Cf. S. Basil Ep. 26 (32). Cæsarius left all his property to the poor. This passage shows that his own family welcomed and approved the bequest, which S. Gregory was at much pains to carry out, but was greatly embarrassed by the rapacity of his brother’s servants.
+- Ezek. xxxvii. 3 et seq.
+- 2 Cor. v. 1, 6; Phil. i. 23.
+- 1 Thess. iv. 16.
+- 1 Cor. xv. 52.
+- 2 Pet. iii. 10.
+- Ps. iv. 3.
+- Ib. cxx. 4.
+- Ib. xliv. 19 (LXX.); lxix. 2.
+- Ib. xliv. 20.
+- Ib. lxxii. 6, 7.
+- Ib. cxix. 81.
+- Col. iii. 5.
+- S. Matt. vii. 13.
+- Ps. viii. 5.
+- 2 Cor. viii. 9.
+- Rom. viii. 11.
+- S. Luke xv. 9; 1 Cor. xv. 49.
+- Col. iii. 10.
+- Gal. iii. 28.
+- 1 Cor. xv. 28.
+- Col. iii. 11.
+- Rom. xi. 36.
+- 1 Cor. ii. 9.
+- Ib. xiii. 7.
+- 1 Thess. v. 18.
+- 1 Pet. iv. 19.
+- Amos v. 8 (LXX.).
+- Ps. xxxiii. 6.
+- Ib. xxxii. 6.
+- Ib. cxix. 60 (LXX.).
+
+## Notes from chapter_006: On his Sister Gorgonia.
+
+- Rom. iv. 18.
+- His father’s gods. These words, together with the reference to idols and idolators in § 5 and the lines (Poem, Hist. I. i. 123–4, tome 2. p. 636) ὑπ᾽ εἰδώλοις πάρος ἦεν ζώων have led some writers (esp. Ullmann and Clericus) to attribute the worship of idols to the Hypsistarii, and Clémencet points out that ζώων is only the Ep. and Ion. partic. of ζάω, and does not mean “of animals.” The weakness of a reliance on a poetical expression is shown in Dict. Christ. Biog. Here the words are the mystical application of the actual experience of Abraham, and ἐίδωλον does not necessarily connote material idols. It is applied by S. Greg. Nyssen, Orat. funebr. de Placilla, p. 965. B (ed. 1615) to the worship of Jesus Christ by the Arians. Cf. Introd. to Orat. xviii.
+- Gen. xii. 1; Heb. xi. 8.
+- Heb. xii. 22, 23.
+- Job i. 3.
+- Prov. xxxi. 10.
+- Job xxix. 15; xxxi. 32.
+- Ps. cxii. 9.
+- Her dust, i.e. her body.
+- Ps. cxxvi. 5.
+- Ps. xxxvii. 24.
+- Ib. cxlvi. 8 (LXX.).
+- Hos. vi. 1, 2.
+- O best, &c. Faustinus, bishop of Iconium, must have been present, and S. Gregory, having asked his permission to relate the incident, looks towards him awaiting some sign of his assent.
+- S. Matt. ix. 20.
+- S. Luke vii. 38.
+- Antitypes, i.e. the reserved Sacrament.
+- Phil. i. 23.
+- δευτέρον, lit. “second.”
+- Ps. cxlv. 19.
+- Ps. iv. 8.
+- Ib. cxxvii. 2.
+- Ib. xlii. 4.
+
+## Notes from chapter_007: To His Father, When He Had Entrusted to Him the Care of the Church of Nazianzus.
+
+- Carmina Hist., xi., 487.
+- Ib., 492–525.
+- Ps. cxix. 131.
+- Ps. cxli. 3.
+- Ib. cxxxiii. 2.
+- Lev. viii. 2.
+- Ib. x. 1.
+- Exod. xvii. 12.
+- The Cross. The stretching out of Moses’ hands was a type of the outstretched hands of our Lord Jesus, and His “intercession for the transgressors,” upon the Cross.
+- Gen. xxvii. 28.
+- Made, by the manner in which they have sought for and exercised it.
+- 1 Cor. xiii. 12.
+- 1 Pet. ii. 9.
+- Phil. ii. 4.
+- Ib. ii. 7.
+- Heb. xii. 2.
+- Ib. ii. 14.
+- 1 Tim. iii. 16.
+- The same point, i.e. from which it started, § 1.
+- Hide, etc. S. Gregory here alludes to the “economy” which refrained from distinctly declaring the Divinity of the Holy Ghost. Cf. Or. xliii., 68. This declaration of his was afterwards commented on by his audience and others, cf. Epist. 58, in which his mode of teaching is contrasted with that of S. Basil.
+- S. Matt. v. 15.
+
+## Notes from chapter_008: On His Father's Silence, Because of the Plague of Hail.
+
+- Aaron, S. Gregory the elder. Eleazar, S. Gregory Nazianzen.
+- Ps. lxxxi. 11.
+- Ib. l. 23; li. 19.
+- 2 Cor. v. 17.
+- Eph. iv. 24.
+- 1 Cor. xiv. 19.
+- Ib. xiv. 8.
+- Isai. x. 22, 23 (LXX.); Rom. ix. 28.
+- 1 Cor. ii. 6.
+- S. Matt. xxiii. 27.
+- Ps. cxi. 10.
+- Prov. xvi. 31.
+- Eccles. xi. 28.
+- Prov. xxvii. 1.
+- Phil. iii. 21.
+- Isai. xlix. 18.
+- 1 Cor. iv. 15.
+- Loss, i.e., the death of his father, which, from his age, could not be long delayed.
+- Exod. xiv. 15.
+- Ps. xxxvi. 6.
+- Is. xxviii. 17. (LXX.).
+- S. Matt. xx. 12.
+- Ps. lxxv. 9.
+- Isai. li. 17 (LXX.).
+- Ib. xxvi. 18.
+- Ps. lxxv. 10.
+- Exod. v. 6; vii. 22.
+- Rom. ix. 17.
+- Isai. xl. 2.
+- Ps. lxxix. 12.
+- Gen. xv. 16.
+- 1 Pet. v. 6.
+- Ps. cxxix. 7.
+- Joel i. 10.
+- Another. Either this is a wrong reading, or S. Gregory’s memory fails him. The second quotation is also from Joel.
+- Joel ii. 3.
+- Deut. xxxii. 34; Jer. l. 25.
+- Hos. vi. 6.
+- Ps. xviii. 8.
+- Ib. cv. 32.
+- Ib. lxxviii. 50.
+- Ezek. xxi. 9.
+- Hos. xiii. 7, 8.
+- Isai. xxvi. 11 (LXX.).
+- Hos. viii. 3.
+- Nahum ii. 10.
+- Ps. vi. 5 (LXX.).
+- Isai. x. 3.
+- Ps. l. 21.
+- Gen. i. 26.
+- S. Matt. xxv. 8.
+- S. Luke xvi. 24.
+- Dan. vii. 9.
+- S. John v. 29.
+- Col. iii. 3.
+- S. John iii. 18; xii. 48.
+- Isai. xxix. 9.
+- Hab. ii. 16.
+- Ps. lx. 2, 3; Isai. xxix. 10.
+- Hab. i. 5; Acts xiii. 41.
+- Deut. xxxii. 5.
+- Ps. xviii. 46.
+- Exod. vii. 19.
+- Amos iv. 7.
+- Jer. xviii. 12 (LXX.).
+- Isai. xlviii. 4.
+- Ib. xxi. 2 (LXX.).
+- Jer. vi. 29.
+- Exod. ix. 10.
+- Lev. xxvi. 27, 28.
+- Lev. xxvi. 1 (LXX.); Amos iv. 9.
+- Deut. xxxii. 25.
+- Isai. v. 1.
+- Dan. ix. 5.
+- Isai. lxv. 2.
+- Ps. xiv. 3.
+- Ib. lxxvi. 7.
+- Isai. lxiv. 5.
+- Ps. lxxix. 4.
+- Ib. 6, 13.
+- Jer. x. 24.
+- Joel ii. 15.
+- Joel ii. 17.
+- Ps. xcv. 6.
+- Ib. xcv. 2 (LXX.).
+- Joel ii. 14.
+- Ps. cxxvi. 5.
+- Gen. xix. 17, 23; Jonah iii. 5.
+- To do no wrong. etc. Clémencet quotes this as an aphorism from Demosth. de Cor.
+- Wisd. ix. 15.
+- Prov. iii. 12.
+- Jer. v. 3.
+- Isai. ix. 13.
+- Jer. viii. 5.
+- Heb. x. 31.
+- Ps. xxxiv. 16.
+- Jer. xxiii. 24.
+- Ps. cxxxix. 7, 8.
+- Nahum i. 1, 2.
+- Isai. i. 10.
+- Isai. i. 5 (LXX.).
+- Ib. i. 6.
+- 2 Sam. i. 21.
+- Ps. lxv. 9.
+- Hag. i. 9.
+- Deut. xxviii. 39.
+- Isai. v. 10.
+- Ib. xxi. 6; lxii. 6; Habak. ii. 1.
+- Ezek. xxxiii. 3.
+- Isai. v. 8.
+- S. Matt. xxv. 26.
+- Mal. iii. 8.
+- S. Luke xii. 18.
+- Amos ii. 7.
+- Isai. xxix. 21.
+- Amos v. 10.
+- Habak. i. 16.
+- Isai. iii. 14.
+- Zech. xi. 5.
+- Eph. v. 6.
+- Gen. xli. 39.
+- Amos viii. 5.
+- Prov. xx. 10.
+- Zech. v. 8.
+- 1 Kings xi. 33.
+- Prov. xxx. 15.
+- Amos vi. 4–6.
+- Zech. xi. 2.
+- Isai. lviii. 7.
+- Exod. xxxii. 11.
+- Ps. cvi. 23, 30.
+- 1 Pet. ii. 5.
+- Rom. xii. 1.
+- Joel ii. 23.
+- Ps. lxxxv. 13.
+- Ib. lxvii. 6.
+
+## Notes from chapter_009: On the Death of His Father.
+
+- Cf. Orat. viii. § 4, note.
+- Josh. xiv. 6.
+- Numb. xii. 7.
+- 1 Cor. iv. 1.
+- Dan. ix. 23 (LXX.).
+- The first words are addressed to S. Basil, who was present.
+- Exod. vii. 1.
+- 1 Tim. vii. 15.
+- Isai. lxii. 4. (LXX.).
+- Phil. ii. 16.
+- Prov. xvi. 31.
+- Ps. xxiii. 2.
+- Ezek. xxxiv. 14.
+- S. John x. 11.
+- Ps. xcii. 13.
+- Humours. This word is used Aristoph. Plut. 581, of the obscuring effect of old prejudices.
+- Reward. Faith is, as Clémencet remarks, “the gift of God”—but cf. S. John vii. 17.
+- Prov. xxxi. 10, 7.
+- Hesiod: Works and Days, 700.
+- Gen. ii. 18.
+- Except, etc. Lit., “except the necessary and mystical (i.e., liturgical) [words].”
+- Deut. xxvii. 5.
+- The drop. A familiar proverb. Choerilus, 9.
+- Conviction. Lit., “healing.”
+- Ps. cxxii. 1.
+- The wonder. S. Gregory the elder ought, according to the rite of admission to the ranks of the Catechumens, to have remained standing, and in that position have had his ears anointed. He fell upon his knees and the Bishop, in forgetfulness, pronounced over him the form of ordination to the Priesthood.
+- Exod. xix. 10, 15.
+- The gift of faith. One of the questions in some ancient rites of administering Holy Baptism was, “What seekest thou of the Church?” to which the answer was “Faith.”
+- The baptiser. The Bishop of Nazianzus—not Leontius of Cæsarea, who had much to do with Gregory’s instruction and had, possibly, admitted him to the order of Catechumens.
+- Exod. iii. 4.
+- Ib. xiv. 22.
+- Ib. xvi. 4.
+- Ib. xvii. 6.
+- Isai. vi. 1 et seq.
+- Jer. i. 10.
+- 1 Tim. ii. 7; 2 Tim. i. 11.
+- Acts ix. 3.
+- Eccles. i. 17; LXX.
+- Purpose, etc. A.V. “Vexation of Spirit.” R.V. “Striving after wind.”
+- Sabellianising, etc. Cf. II. 36, 37 (notes).
+- Degrees. The heretics asserted that the Father, Son and Holy Ghost were arranged in this order according to a real difference in rank.
+- A document. Benoît (I. p. 179) gives reasons for believing that this was the creed of the council of Antioch, a.d. 363—which accepted the Creed of Nicæa, but explained it in terms capable of a semiarian construction. The “over zealous part” were the monks.
+- Partner. S. Gregory had a considerable share in the explanations which made clear his father’s real orthodoxy, and re-established peace. Orat. vi. was pronounced by him on the occasion.
+- Eccles. xi. 2.
+- Isai. lviii. 9. (LXX.).
+- Better. Clémencet compares Dem. De Corona.
+- Eccles. xi. 1.
+- Prov. xxx. 15.
+- To the Sanctuary, i.e., To the Priesthood.
+- Ps. xxiii. 5. Rod and Staff, i.e., Punishment and support.
+- Ps. ci. 6.
+- Job i. 21.
+- Numb. xii. 3.
+- Ps. cxxxii. 1 (LXX.).
+- 1 Sam. ix. 9.
+- Numb. xxxv. 7.
+- Gal. ii. 7.
+- S. Mark iii. 17.
+- Acts vii. 59.
+- Dregs. Cf. Orat. xvi. 4.
+- Ps. lxxv. 8; xciv. 1.
+- Ib. lviii. 4. (LXX.).
+- The poet. Pindar.
+- My Miriam. S. Nonna.
+- Exod. xv. 20.
+- On behalf of, or perhaps “at the head of.” The passage does not mean that he actually celebrated the Holy Mysteries, but that he used some of the prayers of the service, and united himself in intention with the service being at the time performed in the church, and invoked the Divine blessing upon his people in his absence.
+- The new day. On this feast (in another year) Orat. xliv. was preached.
+- 2 Kings xx. 1 et seq.
+- Isai. xxxviii. 8.
+- Exod. xvi. 14; xvii. 6.
+- Ps. lxxviii. 24, 15.
+- 1 Kings xvii. 6.
+- Dan. xiv. 33 (sc. Hist. of Bel. v. 33).
+- One, i.e. Dianius.
+- One of, etc., Eusebius.
+- Their, i.e., of the Bishops.
+- The Emperor, Julian.
+- In imminent peril, lit. “on a razor’s edge.” Homer Il. x. 173.
+- Nazarites, i.e., “the monks.”
+- Your divine, etc., addressed to S. Basil.
+- There was lacking. The Council of Nicæa ordered that a Bishop should be consecrated by at least three Bishops.
+- Ps. xc. 10.
+- Job xl. 4.
+- Stone, i.e. the tomb in which his father was buried.
+- Which I have resigned, i.e., Sasima. Accepted, i.e., Nazianzus.
+- He who has. S. Gregory the elder was the principal mover in S. Basil’s election and consecration.
+- Gen. i. 16.
+
+## Notes from chapter_010: On the Great Athanasius, Bishop of Alexandria.
+
+- S. Matt. xxii. 32.
+- 1 John i. 5.
+- S. John i. 23; v. 35.
+- Antony, “the founder of asceticism,” the most celebrated of the monks and hermits of the Thebaid desert. His life by S. Athanasius is certainly genuine, and even if, as some suspect, interpolations have been inserted, its substantial integrity is undoubted. (Newman, Ch. of the Fathers, p. 176.)
+- Body of Christ, i.e., the Church, His mystical body.
+- Gen. xxi. 19.
+- 1 Kings xvii. 4.
+- Isai. i. 9.
+- Gen. xix. 24.
+- S. Luke i. 69.
+- Isai. xxviii. 16.
+- Mal. iii. 2, 3.
+- 1 Cor. iii. 13, 15.
+- S. Matt. iii. 12.
+- The throne, etc., as Patriarch of Alexandria. The date of his consecration is a.d. 326.
+- The Sanctuary, or “the Sacraments.” Exod. xxvi. 33.
+- To offer more sacrifices, i.e., These priests are not only “men which have infirmity,” who need to offer for their own sins, as well as for those of the people; but because they are even more sinful than their flocks, they need a greater and more frequent atonement.
+- Heb. vii. 27; ix. 7.
+- 1 Cor. iv. 21.
+- St. Paul. To whom here the Ep. to the Hebrews is assigned.
+- Heb. iv. 14.
+- Ps. cv. 15.
+- Christs. i.e., Ps. cv. 15. “Touch not Mine anointed.” (LXX.) and Vulg. “my Christs.”
+- 1 Tim. iii. 2 et seq.
+- Cenobites μιγάδες. Cf. Orat. ii. 29; xliii. 62.
+- S. John iii. 29.
+- Under the yoke, i.e. “Married.” Cf. Orat. xlii. 11.
+- 2 Cor. iii. 10.
+- Acts vi. 2.
+- Sextuses. Sextus Empiricus (cent. 3 a.d.) a leader of the later Sceptic school. Pyrrho of Elis (cent. 4 b.c.) was the founder of the earlier.
+- Acts xvii. 21.
+- Lam. i. 1.
+- Frenzy. Cf. Orat. ii. 37; xxxiv. 8.
+- A profane spot, lit. “profane places”—plural as contrasted with the ἐν τόπῳ ἁγίῳ, Lev. vi. 16. etc., etc.: in which the priests must eat of the sacrifices. The meaning of the phrase is “Arius died excommunicated”—indeed on the eve of the day on which the Emperor Constantine had ordered him to be restored to communion.
+- Like Judas. Cf. Epiph. Hær. 68. 7; Socr. i. 38. Theodoret i. 4.
+- Acts i. 18.
+- In name, etc., i.e., They used the name Trinity, although it was rendered meaningless by their false doctrine as to the inequality of the Three Blessed Persons.
+- To contract, etc. On this whole passage cf. Orat. ii. 36, 37, notes.
+- Which refers, etc., or “which consists in personal relations.” Cf. on ἰδιότῆς. Orat. xliii. 30. note.
+- Nicæa, a.d. 325. Athanasius was present as theological assistant to Alexander of Alexandria.
+- Isai. v. 2 (LXX.); vii. 23, v. l. “in a vineyard.”
+- S. Luke vi. 16.
+- Namesake. Gregory, a Cappadocian, nominated to the see of Alexandria, by the Arian Bishops at Antioch, after the banishment of Athanasius, a.d. 340.
+- ἡ χὲιρ ᾽Αβεσσαλὤμ. “The hand of Absalom,” prob. a misquotation of 2 Sam. xiv. 19. “The hand of Joab.” 2 Sam. xv. 5.
+- Corpse, etc. Athanasius was charged with having murdered Arsenius, and his enemies produced a hand which, they said, had belonged to the dead man.
+- Monster. George of Cappadocia, Arian intruder into the see of Alexandria, a.d. 356–361.
+- Job ix. 24.
+- Ib. ix. 23.
+- Ps. lxxxii. 8.
+- Dan. xii. 9.
+- Job ii. 7 et seq.
+- Ib. xvi. 2.
+- His lot, lit. “the dreadful (thing)” i.e. “reproach him, as having brought his sufferings upon himself”—or “reproach him with impiety”—the cause of his sufferings.
+- Envy, i.e., of the devil. Wisdom ii. 24. Cf. § 32 of this Oration.
+- Job xxxviii. 1.
+- Ps. cxxv. 3.
+- Job xl. 3 (LXX.).
+- Homes, etc. The monasteries of lower Egypt and the Thebaid. This was a.d. 356.
+- 1 Cor. xiv. 28.
+- Col. i. 20.
+- Ps. cxli. 10 (LXX.).
+- Exod. xxxii. 15; xxxiv. 1.
+- Eccles. iii. 1.
+- Rom. x. 2.
+- Unmanly men, the Eunuchs, the chamberlains of Constantius.
+- Servant, etc., probably Acacius.
+- Gen. xi. 4.
+- S. John xi. 47 et seq.
+- χάρακα lit. “a pale”—one of the many which formed the palisade. Perhaps there is play on the word χαρακτηρα “a letter” in reference to the insertion of the letter iota in the Nicene formula—which then became Homoiousion, i.e., “Like in substance.” This action on the part of the Semi-Arians (who formed the majority of the Council of Seleucia a.d. 359), was the first step to the Homoion of the Acacian party, who prevailed at the council of Constantinople, a.d. 360, and professed great devotion to the use of Scriptural terms.
+- Eccles. v. 9.
+- Jer. iv. 22.
+- Condemnation, i.e., of Aetius, who was banished by Constantius after the Council.
+- Deposed. Cyril of Jerusalem, Eustathius of Sebaste, Basil of Ancyra and others.
+- To sign, etc. Cf. Orat. xviii. 18.
+- The smoke, etc. Cf. Orat. xvi. 6; Ps. xviii. 9; cv. 32.
+- Jer. x. 21.
+- Ib. ii. 10.
+- Ib. xxxvii. 31 (LXX.).
+- Everyone. This was the time of which S. Jerome wrote “Ingemuit totus orbis, et miratus est se Arianum esse.”
+- Hagg. ii. 7; Heb. xii. 26.
+- Heb. xii. 27.
+- In which, etc. This sentence probably alludes to the excessive zeal of the monks of Nazianzus.
+- Judges xvi. 19.
+- The Supporter, Constantius, who died a.d. 360.
+- The hostile shepherd, George.
+- Crowning, Clémencet renders “Appointing an evil head over an empire which was not evil,” sc. Julian the Apostate.
+- Camel. On the death of Constantius, the pagans of Alexandria murdered George, and carried his mangled body through the streets on the back of a camel.
+- We ought, etc. S. Gregory seems to imply that the deed had been done by Christians. Historical writers and Julian’s letter to the people make it clear that this was not really the case.
+- Acts v. 15.
+- S. Luke xix. 35.
+- S. John ii. 15.
+- τὸ βούλεσθαι, lit. “to will”—i.e. be willing to listen to, and understand the interests for which others were contending, in a conciliatory spirit—for the sake of truth, not of victory.
+- He…a rebel like himself. Envy, personifying the Evil one. Cf. supra § 18.
+- In three struggles. He was thrice banished. a.d. 336 by Constantine, a.d. 356 under Constantius, and a.d. 362 by Julian.
+- The offender, Julian.
+- Another king—the Emperor Jovian.
+- Exod. i. 8.
+- A written account. A synodal letter drawn up in council, probably at Alexandria, and conveyed and presented to Jovian at Antioch by S. Athanasius.
+- Properties. Cf. Orat. xliii. 30. note.
+- The Italians, etc. Cf. Newman’s Arians, pp. 376–384. S. Athanasius’ Orations against the Arians, Ed. Bright, p. lxxxi. Pelav. de Trin. IV. ii. 5–10 and iv.
+- Bound them, etc. At the Council of Alexandria, a.d. 362. Newman’s Arians, pp. 364, sqq.
+- Acts of discipline. χαμευνιῶν, “lying on the ground.”
+- Hospitable, etc., titles given to Zeus, and other Greek gods.
+- Closed his life a.d. 373.
+
+## Notes from chapter_011: Against The Arians, and Concerning Himself.
+
+- Shewing the absurdity of defining the Church by counting heads.
+- This refers to the distinction drawn by the Arians in degree as to the Godhead, asserting the Spirit to be great, the Son greater, and the Father greatest (cf. Or. xlii., 16).
+- The beginning of the Oration was apparently disturbed by hostile demonstrations on the part of Arian hearers.
+- Mic. vi. 3.
+- Valens.
+- Theodosius and Gratian.
+- Dr. Ullmann makes this passage refer to outrages perpetrated in Constantinople itself on Gregory, by his Arian opponents. On one occasion, he says, in the night time the meetingplace of the Orthodox was assailed; a mob of Arians, and in particular women of the lowest stamp, set on by monks, armed themselves with sticks and stones, and forced an entrance into the peaceful place of holy worship. The champion of orthodoxy well nigh became a martyr to his convictions; the Altar was profaned, the consecrated wine was mixed with blood; the house of prayer was made a scene of outrage and unbridled licentiousness. The Benedictine Editors, however, whom Benoit follows, think the reference is to the disturbances in Alexandria when the Arian Lucius was forcibly intruded into the Chair of Athanasius by the Prefect Palladius. A full account of the atrocities by which his installation was marked is to be found in a letter of Peter, the expelled or orthodox Patriarch, preserved in Theodoret (H. E. IV. 22). This Lucius was living in Constantinople and abetting the Arian party there at the time when Gregory pronounced this Oration.
+- 2 Kings xxv. 11.
+- Dan. v. 3.
+- Hos. viii. 11 (LXX.).
+- Socrates (H. E. IV. 16) gives an account of the murder of eighty Priests by order of Valens. The Prefect of Nicomedia, being afraid to execute the Emperor’s commands by a public action, put these men on board a ship, as if to send them into exile, but gave orders to the crew to set the vessel on fire on the high seas, and leave the prisoners to their fate. Billius, however, thinks that the reference is to the martyrdom of a single Priest, whose death in this way is described by S. Gregory in his panegyric on Maximus (Or. xxv. 10, p. 461, 462).
+- S. Athanasius was accused by the Arians of having murdered a Meletian Bishop named Arsenius, and cut off his hand to use for magical purposes; and at a Synod held at Tyre in 334 they produced the alleged hand in a box. Athanasius, however, was able to produce Arsenius alive and unmutilated; but even so his accusers were not satisfied.
+- Heb. xi. 38.
+- The reference is perhaps to Eusebius of Samosata, who was killed by a tile thrown at him by an Arian woman. In dying he bound his friends by an oath not to allow the murderess to be punished.
+- Jer. v. 7.
+- Prov. xviii. 17.
+- Valens had constructed an Aqueduct, partly subterranean, partly raised on arches, for the supply of water to the Capital.
+- A magnificent column on which stood an equestrian statue of Constantine the Great.
+- Hagg. ii. 8.
+- It is not certain what is the allusion here. Some think a great Circus or Hippodrome for chariot races; others say an institution in which were heretical schools; others again, the great baths of Zeuxippus.
+- Galat. ii. 9.
+- Acts vii. 59.
+- 1 Cor. iv. 12.
+- Mark xiv. 51.
+- Jer. xxii. 14.
+- Ps. cxlvii. 4.
+- Valentinus, a celebrated Gnostic leader of the Second Century, was one of the first Gnostics who taught in Rome. He was probably of Ægypto-Jewish descent, and was educated at Alexandria. He died in Cyprus about 160. His system is a very curious one, giving the reins to the wildest vagaries of the imagination. The original eternal Being, or Absolute Existence, he called Bythos or Depth; and to this he assigned as a wife Sige or Silence. From this union there sprang thirty Æons or Emanations, who unfolded the Attributes of the Deity and created the world.
+- Marcion was a contemporary of Valentinus. He was a native of Sinope in Pontus, of which city his father was Bishop. He supposed Three Principles, the Good God, Who was first revealed by Christ; the Just Creator, Who is the “hot tempered and imperfect” God of the Jews; and the intrinsically evil Hyle or Matter, which is ruled by the Devil. He also distinguished two Messiahs; one a mere warrior prince sent by the Jewish God to restore Israel; the other sent by the Good God for the delivery of the whole human race.
+- Montanus, a Phrygian enthusiast of the middle of the Second Century, imagined himself the inspired Organ of the Paraclete. Connected with him were two Prophetesses, Priscilla and Maximilla, who left their husbands to follow him. His heresy, or rather his schism, spread to Rome and Northern Africa, and threw the whole Church into confusion. He was very early anathematized by Bishops and Synods of Asia, but he carried the great African, Tertullian, away by his frenzy.
+- Manes or Mani, a Persia philosopher, astronomer, and painter of the Third Century, who introduced into Christianity some elements drawn from the religion of Zoroaster, especially its πρῶτον ψεὺδος. Dualism, the co-eternity of two contradictory principles, Light and Darkness, Spirit and Matter, Good and Evil. This heresy flourished till the Sixth Century, S. Augustine himself having been for nine years led away by it. It is believed not to be wholly extinct even now in some parts of Eastern Christendom.
+- Novatus was a Carthaginian Priest, who at first rebelled against his Bishop, S. Cyprian, on account of his severity in the treatment of persons who had lapsed in the Decian persecution. At Rome, however, this same Novatus, either out of simple antagonism to constituted authority, or because he had really changed his views, adopted the extremest rigorism, and became one of the most violent partisans of the Priest Novatian, whom his followers contrived to get consecrated as a rival Bishop of Rome, in opposition to Cornelius, the reigning Pope. They set up a new “church,” and arrogated to themselves an exclusive claim to the title of Cathari, the Pure.
+- Sabellius, a native of the Libyan Pentapolis, rejected the Catholic Faith of the Trinity of Persons in God, and would only allow a Trinity of manifestations.
+- It is hardly necessary here to dwell on the Arian tenets; cf. Prolegomena to the Theological Oration.
+- Photinus was a n by birth, and flourished in the fourth century, a little earlier than S. Gregory. He seems to have taught that our Lord Jesus Christ was a mere man, and had no existence previous to His Birth of the Virgin Mary. He made Jesus rise on the basis of His human nature, by a course of moral improvement, to the divine dignity, so that the Divine in Him is a thing of growth: cf. Schaff, H. E. Nicene Period, vol. ii. p. 653.
+- Ps. xlv. 4.
+
+## Notes from chapter_012: On the Arrival of the Egyptians.
+
+- Matt. ii. 13.
+- John vi. 33.
+- Hos. xi. 1.
+- Amos viii. 11.
+- Matt. xxiv. 12.
+- Gen. xli. 29 sq.
+- Athanasius.
+- Galat. ii. 9.
+- Isa. lxii. 4.
+- Isai. lxiv. 12, etc.
+- Prov. ix. 5.
+- Exod. xxxii. 26.
+- Ps. cxlix. 6.
+- Luke xii. 46.
+- Ezek. xviii. 31.
+- Isai. vi. 3.
+- Ps. xxxvi. 9.
+- John i. 1.
+- Ib. x. 30.
+- John xiv. 23.
+- Josh. vii. 21.
+- 2 Cor. xii. 2.
+- 1 Cor. viii. 6.
+- Rom. xi. 36.
+
+## Notes from chapter_013: On the Words of the Gospel, 'When Jesus Had Finished These Sayings,' Etc.--S. Matt. xix. 1.
+
+- Gal. iii. 10, 13.
+- Isa. ix. 1.
+- John i. 1.
+- Exod. xx. 21; xxxiii. 20, 23.
+- 1 Cor. xiii. 7.
+- Matt. iii. 3.
+- Ecclus. iii. 11.
+- Gen. iii. 6.
+- Rom. i. 3.
+- Ephes. v. 32.
+- Ib. v. 22 seq.
+- Prov. xxx. 33.
+- An indication that S. Gregory was himself unmarried.
+- Prov. v. 17.
+- Matt. xix. 10.
+- Heb. xiii. 4.
+- The passage is obscure. Combefis reads, “Though she be not a mother” but the mss are against him.
+- Ps. xlv. 14.
+- Luke viii. 14.
+- Rom. ix. 16.
+- Ps. cxxvii. 1.
+- Eccles. ix. 11.
+- Matt. xx. 20, etc.
+- Galat. i. 10.
+- Prov. x. 1.
+- Ecclus. iii. 10.
+- Ps. cvi. 39.
+- Jer. iii. 9 (Libere).
+- Ps. xxxvii. 27.
+- Heb. xii. 15.
+
+## Notes from chapter_014: On the Theophany, or Birthday of Christ.
+
+- H. E., Nic. Per., p. 399.
+- Ps. xcvi. 1, 11.
+- Exod. xiv. 20.
+- Isa. ix. 6.
+- 1 Cor. v. 17.
+- The meaning clearly is that the type presented by Melchisedec (Heb. vii. 3) is fulfilled in Christ. The explanation here given by S. Gregory is the ordinary one found in the Fathers. Thus, e.g., Theodoret says, “Christ our Lord is without Mother as God, for He was begotten of the Father alone; and without Father as Man, for He was born of a pure Virgin.” Œcumenius has almost the exact words of Gregory. So also S. Augustine (Tract in Joann, 8), “Christ was singularly born of a Father without a Mother, of a Mother without a Father; without Mother as God, without Father as Man.”
+- Ps. xlvii. 1.
+- Matt. iii. 3.
+- Heb. xiii. 8.
+- 1 Cor. i. 23.
+- Ephes. iv. 22, 24.
+- 1 Cor. xv. 22.
+- Col. ii. 11.
+- Rom. v. 20.
+- Rom. xiii. 13.
+- Alluding to his own recent arrival at Constantinople, after a life spent in the distant country of Cappadocia, and in ministering in small and insignificant places like Nazianzus.
+- The whole of this passage occurs again verbatim in the second Oration for Easter Day, cc. iii.–ix.
+- John x. 15.
+- The Holy of Holies here means the Holy Trinity.
+- The reference is to the Ter Sanctus or Triumphal Hymn, which is found in every Liturgy. The previous writer referred to is thought by some to be S. Athanasius, but by others S. Dionysius the Areopagite, who has some words on this point in his treatise De Cœlest. Hier., c. 7. But the most competent scholars deny the authenticity of the works attributed to S. Dionysius, and place them from one hundred to one hundred and fifty years later than S. Gregory’s time.
+- S. Thomas Aquinas (Summa I., qu. 63, art. 7) gives reasons for thinking that Satan was originally the highest of all the angelic hosts. This, however, is an opinion in which many high authorities differ from him. At any rate, Satan as Lucifer must have held a very high place.
+- Evil, says Nicetas here, has no positive existence, but is the negation of good. “The faculties of mind and body which are used in a sinful action are indeed things, and are the creatures of God; but the sin itself is not a thing, and consequently not a creature. God is indeed the Author of all that is, of every substance; but sin is not a substance, and is not. It is a declination from substance and from being, and not a part of it.” (Mozley, Treatise on the Augustinian doctrine of predestination.)
+- Ps. xix. 1, 3.
+- Gen. ii. 7.
+- Sc. a microcosm.
+- Heb. v. 12.
+- Gen. iii. 5.
+- Rom. i. 22–31.
+- Cf. Light of Light begotten. Christ our Lord is called “The Beginning of the Creation of God, because by Him all things were made; and He is of the Beginning, inasmuch as God the Father is the Unoriginate Principle of all, and the Origin and Fount of Godhead. The Scholiast here refers to Ps. cx. 3, which in the Vulgate and LXX. runs “With Thee is the Beginning in the day of Thy Power.”
+- Cf. Theol.: IV. xx., where S. Gregory says “Perhaps this Relation might be compared to that between the Definition and the thing defined.” Nicetas remarks that, just as the definition declares the nature of the defined, so the Personal Word shows forth the Nature of the Father. Suidas (in voce ὃρος) says that the phrase is used to show the Unity of Nature between the Father and the Son. It is not, however, of frequent occurrence.
+- Luke i. 35.
+- S. Gregory does not seem to have been aware of the doctrine of the “Immaculate Conception.”
+- See note on In Sancta Lumina, c. xiv.
+- John x. 11.
+- Luke xv. 4, sq.
+- Ib. xv. 8, 10.
+- Luke v. 29.
+- S. Gregory is referring to the provision of the Law, which orders a man, if he see his friend’s or his enemy’s ox or ass fallen under a burden or going astray, to lend assistance; but the terms of his reference are rather to the reasoning of our Lord with the Pharisees about the Sabbath. Luke xiii. 15 and xiv. 5.
+- Cf. ἐν τῇ νυκτὶ ἐν ᾗ παρεδίδοτο, μᾶλλον δε ἑαυτὸν παρεδίδου. Canon of Liturgy of S. Mark (Swainson p. 517). Ea nocte qua tradidit seipsum. Lit. Copt. S. Basil (Ib.). Cum statuisset se tradere. Coptic S. Basil (Hammond, p. 209) Rot. Vatic. and Cod. Ross. of S. Mark, has only τ. ν. ᾗ ἑαυτ, παρεδ. (Swainson, 50); so too S. Basil (Ib., 81) in Cod. B. M., 22749 and Barberini of S. Chrys. (Ib., 91); but the whole expression is in Chrys. (cent. xi., ib., 129) and Greek S. James (78. 272–3), but Syriac S. James has “in qua nocte tradendus erat.” (Canon Univ., Æthiop. Hammond, 258). Pridie quam patereturis the form in the Canon of the Roman, Ambrosian, and Sarum Missals; but the Mozarabic, which is largely of an Eastern character, has in qua nocte tradebatur. (Hammond, 333).
+- The Sabellian heresy may be briefly described as the doctrine of One God exercising three offices, as opposed to the Catholic Faith of One God in three Persons. Sabellius himself was a Priest of the Libyan Pentapolis, who at Rome in the time of Pope Zephyrinus embraced the heresy of Notus, which maintained that God the Father suffered for us on the cross in the form of Christ. His followers, who openly declared themselves first about a.d. 357, thought that God, to Whom as the Source of all things the name of Father is given, is called the Son when He united Himself to the humanity of Jesus for the work of our redemption; and in like manner He is the Holy Spirit when manifested for the work of sanctification. Sabellius was condemned by a Council held at Rome, probably in 258; again at Nicæa, and again at Constantinople, where Sabellian Baptism was pronounced invalid.
+- Arianism was the result of a strong opposition to Sabellianism, coupled with a misunderstanding of the argument against it. There was, no doubt, a danger of falling into the opposite error of Tritheism, to avoid which Arianism “divided the Substance” and virtually—and in the end explicity—denied the Godhead of our Lord Jesus Christ. Arius was a Priest of Alexandria, and it was there that he began to publish his opinions, in the early years of the Fourth Century (318); but Newman traces the origin of the heresy to Antioch and its Judaizing tendency. At a meeting of the clergy in Alexandria the Bishop, S. Alexander, gave an address on the coeternity, and coequality of the Father and the Son, and used the expression τὴν αὐτὴν οὐσίαν ἔχειν, that They had the same Substance. Arius protested against this as a Sabellian statement, and used the words κτίσμα (creature) and ποίημα (a thing made) of the Son, adding the sentence which became so famous, ἦν ὅτε οὐκ ἦν,—there was a time when the Son did not exist. Having ineffectually tried private remonstrance, S. Alexander brought the matter in 321 before his Provincial Synod, in which were present about 100 Egyptian and Pentapolitan Bishops, who after giving the matter a patient hearing, excommunicated Arius and his principal adherents. But it was too late to undo the mischief. The heresy spread widely, and the whole Eastern Church was stirred by the controversy. At last a great Council of the whole Church met at Nicæa in 325, summoned by the Emperor; and there the heresy was unequivocally condemned, and the great Creed propounded with its watchword, the Homoousion. The false teaching had however struck its roots deep and wide; and though now banned by the anathema of the Church, it was long in dying; and indeed at one time, it seemed as if—humanly speaking—it must swamp the whole Catholic Church. Under various forms the Semi-Arians who claimed to differ from the faith of Nicæa only by a single letter, the Aetians and Eunomians, who went to the furthest extreme of the Falsehood (Anomœans), and many others, the heresy spread far and wide: and when S. Gregory came to Constantinople there was not one Catholic Church or Priest to be found in the place, and only a few scattered folk who still held to the Faith of the Consubstantial. Gregory’s wonderful discourses however came to their aid, and partly under his presidency was held the Second Œcumenical Synod, which condemned the heresy of Macedonius, a still further development of Arianism, which denied also the Deity of the Holy Ghost. Arianism survived for another two centuries among the Goths and Vandals, the Burgundians and Lombards; but it never rose again as a power in the Church.
+- Matt. iii. 13, 17.
+- Ib. iv. 1–11.
+- Ib. iv. 23.
+- Nicetas distinguishes between Νόσος and Μαλακία, saying that the first is actual disease, and the second the premonitory failing of health which prognosticates a disease. And, so he says, in reference to the soul, Νόσος is actual sin, while Μαλακία is the relaxation of the will which leads and assents to actual sin.
+- Ib. ix. 33.
+- Ib. ix. 14.
+- Ib. ix. 25.
+- Luke i. 41.
+- 2 Sam. vi. 14.
+- Luke ii. 1–5.
+- I.e., original sin (Ps. li. 5).
+- Isa. i. 3.
+- Matt. ii.
+- Luke ii. 14, 15.
+- The Liturgy.
+- Ps. xxiv.
+- Matt. ii. 16.
+- Ib. v. 13.
+- John ii. 15.
+- Ib. viii. 59.
+- Luke xxiii. 9.
+- John xix. 1.
+- Matt. xxvii. 34.
+- John xix. 29.
+- Matt. xxvi. 67, and xxvii. 28.
+
+## Notes from chapter_015: Oration on the Holy Lights.
+
+- John i. 9.
+- John viii. 12.
+- Ps. xxxiv. 5.
+- John iii. 3.
+- I.e., the condition of man before the fall.
+- Ib. i. 5.
+- This is the same word which in S. John i. 5., is rendered by “comprehend.”
+- Heb. vii. 13.
+- I.e. Zeus, who was said by some to be a deified man, once tyrant of Crete, where his tomb was shown.
+- The allusion is to the birth of Zeus. Kronos the Titan, father of the gods, was the husband of Rhea, who bore him children. But an oracle having declared that Kronos should be dethroned by his children, he swallowed them immediately after they were born. Rhea, however, on the birth of Zeus, aided by the Curetes, a wild band of Cretan Priests, concealed the child, and substituted a stone, which Kronos swallowed in his haste without perceiving the difference. The stone made him very sick, and he vomited forth the children whom he had previously swallowed; and by them and Zeus the prophecy was fulfilled. Kronos was deposed and imprisoned in Tartarus.
+- There was a temple of Rhea in Phrygia, in which at her festivals people mutilated themselves to do her honour. The flutes alluded to served to turn the thoughts of the sufferers from the pain of the operation. The Corybantes were the ministers of the goddess, who led the wild orgies of her worship. It is believed that there is an allusion to this practice of self-mutilation in Galat. v. 12. So at least S. Jerome, S. Ambrose, and all the Greek Fathers take the passage. S. Thomas Aquinas, understanding the word in the same sense, applies it mystically; and Estius, who here follows Erasmus, refers the “cutting off” merely to excommunication, a sense which he calls “Apostolico sensu dignior,” though why “dignior” it is not easy to see. Yet he acknowledges that those who interpret it literally do so “non immerito.”
+- The mythus of the Rape of Persephone and its consequences.
+- Dionysus was said to have been born from the thigh of Zeus, as Athene to have sprung full-grown and armed at all points from his head.
+- These myths and practices are too shameful to be described.
+- See the Iphigenia In Tauris of Euripides.
+- It was a custom of the Spartans that at their great festival of Artemis the youths who were just coming of age (Ephebi) should scourge themselves cruelly on her altar in honour of the goddess, and to prove their manhood.
+- The gods came to dine with Tantalus, and he, to do them honour, boiled his son Pelops for their food. They, however, found it out, and restored him to life; not, however, before Demeter had unwittingly eaten his shoulder, in the place of which they substituted one of ivory.
+- S. Jerome, commenting on Isaiah xli. 22, says: “Why could they never predict anything concerning Christ and His Apostles, or the ruin and destruction of their own temples? If then they could not foretell their own destruction, how can they foretell anything good or bad?”
+- These Mysteries were of Persian origin, connected it is said with the worship of the Sun. The neophytes were made to undergo twelve different kinds of torture.
+- The Egyptian Mysteries.
+- Zeus fell in love with Isis, and carried her off in the form of a heifer. Here, discovering the fraud, sent a gadfly, which drove Isis mad.
+- Apis, the sacred bull, worshipped at Memphis.
+- i.e., that the prosperity of the country was proportionate to the annual rise of the River.
+- Rom. i. 27.
+- cf. Orat. in Theoph. c. 12. The explanation seems to be, that the “Knowledge of good and evil” was a necessary part of the development of man’s intellect, but that a premature attempt to attain it per saltum instead of by a gradual progress would prove fatal. Had human nature gone through its originally intended educational stages, it might have reached to the knowledge of evil without having that knowledge alloyed and deteriorated by the experience of evil, but might have known it, as God does, without taint. (Blount, Ann. Bible on Gen. ii. 7.)
+- Ibid. i. 28.
+- Eph. ii. 10; Phil. i. 11.
+- Prov. iv. 7.
+- Ib. i. 7 sq.
+- Exod. xxxiv. 30.
+- 2 Cor. iii. 7.
+- Judg. xiii. 23.
+- Luke v. 8.
+- Matt. xiv. 29.
+- Acts ix. 3–8.
+- Matt. viii. 8.
+- Luke xix. 3.
+- Col. iii. 5.
+- Luke xix. 9.
+- Ps. lxxxiv. 5.
+- Jer. iv. 3.
+- Prov. xi. 18.
+- 2 Cor. ii. 6.
+- The sense of Person (here πρόσωπον), which is the usual post-Nicene equivalent of ὑπόστασις, was by no means generally attached to that word during the first Four Centuries, though here and there there are traces of such a use. Throughout the Arian controversy a great deal of trouble and misunderstanding was caused by the want of a precise definition of the meaning of ὑπόστασις. It seems to have been at first understood by the Eastern Church to mean Real Personal Existence—Reality being the fundamental idea. In this fundamental sense it was used in Theology as expressing the distinct individuality and relative bearing of the Three “Persons” of the Blessed Trinity to each other (τὸ ἴδίον πὰρα τὸ κοινόν, Suidas). But Arius gave it a heretical twist, and said that there are Three Hypostases, in the sense of Natures or Substances; and this doctrine was anathematized by the Nicene Council, which, apparently regarding the term ὑπόστασις as exactly equivalent to οὐσία (as Arius tried to make it) condemned the proposition that the Son is ἐξ ἑτέρας ὑποστάσεως ἢ οὐσίας (Symb. Nic.). Similar is the use of the word in S. Athanasius. As against Sabellius, however, who taught that in the Godhead there are τρία πρόσωπα (using this word in the sense of Aspects only) but would not allow τρεῖς ὑποστάσεις (i.e., Self-existent Personalities), the post-Nicene Church regarded ὑπόστασις as designating the Person, and spoke freely of τρεῖς ὑποστάσεις. The Western Church increased the confusion by continuing to regard ὑπόστασις as equivalent to οὐσία, and translating it by Substantia or Subsistentia. It was not till the word Essentia came into use to express οὐσία that the Western Church grasped the difference, so long accepted in the East, so as to use the words accurately. Meantime, however, there would seem to have grown up a difference in the use of the two words supposed to represent ὑπόστασις, of the same kind as that between ὑπόστασις and οὐσία; Substantia being appropriated to the Essence of a thing, that which is the foundation of its being; while Subsistentia came rather to connote a limitation, i.e., Personality. Thus the West also became confused, and Substantia was held to be the true equivalent of ὑπόστασις. Hence the condemnation at Sardica (a.d. 347) by the Western Bishops of the doctrine of Three Hypostases as Arian. The confusion lasted long, but in 362 a Council was held at Alexandria, when this difference was seen to be a mere logomachy, and it was pronounced orthodox to confess either τρεῖς ὑποστάσεις in the sense of “Persons,” or μἰαν ὑπόστασιν in that of “Substance.” Our author in his Oration to the Fathers of the Council of Constantinople fully acknowledges this. “What do you mean,” he says, “by ὑποστάσεις or πρόσωπα? You mean that the Three are distinct, not in Nature, but in Personality.” And in the Panegyric on S. Athanasius (Or. xxi. c. 35), he remarks on the orthodoxy of the phrase μία οὐσία, τρεῖς ὑποστάσεις, that the first expression refers to the Nature of the Godhead, the second to the special properties of the Persons. With this, he says, the Italians agree, but the poverty of their language is such that it does not admit of the distinction between οὐσία and ὑπόστασις, and therefore has to call in the word πρόσωπον, which if misunderstood is liable to be charged with Sabellianism.
+- 2 Cor. viii. 6.
+- Rom. xi. 36.
+- The Coining is simply of the adverbial form; the Substantive is found in earlier writings. S. Gregory himself uses it Orat. Theol. V. He uses other words also, as ἔκπεμψις, πρόοδος, and the verbs προέρχεσθαι, προϊέναι. As to the question of the Double Procession (Filioque) see Introd. to Orat. Theol. V. Dr. Swete (Doctr. of H. S. p. 118) says, “It is instructive to notice how at this period the two great Sees of Rome and Constantinople seem to have agreed in abstaining from a minuter definition of the Procession. Both in East and West the relations of the Spirit to the Son were being examined by individual theologians; but S. Gregory and S. Damasus appear to have alike refrained from entering upon a question which did not touch the essentials of the Faith.” He adds in a note “This is the more remarkable because Damasus was of Spanish origin.”
+- “The rest of the Creation was made by the command of God, but Man was formed by the hand of God.” (Wordsworth in Gen. ii. 7.) “There was a peculiar glory in the creation of Man, distinguishing him from the rest of the creatures. The creatures inferior to man were called into being by a simple act of the Divine Will; but in the case of man, bearing as he does the nature and the form which God was about to assume as His own, and which, once assumed, was never again to be laid aside, the process of creation was markedly different. Then for the first time the Most Holy Persons of the Blessed Trinity appear upon the scene. They are manifested as in mutual consultation and common action personally engaged.…‘Let Us make Man in Our Image after Our Likeness’…Then followed the exercise of creative power as a personal act, the putting forth the Hand of God to fashion the body of Man; ‘The Lord God formed Man of the dust of the earth.’ Afterwards came the yet higher work in the infusion of the immaterial invisible life enshrined in the body, perfecting the work of God; ‘He breathed into his nostrils the breath of life and Man became a living soul.’” (T. T. Carter, The Divine Dispensations, p. 44.)
+- Ps. lxviii. 4.
+- Ullman comments on this passage as follows: There is in it, as follows especially from what comes after, the double sense that the Infinite Godhead entered in Christ into the limitations of a finite human life; and in consequence of this, since otherwise as an infinite Being it was not fully cognisable by the finite human soul, became in this limitation cognisable in some degree to it, as it was not before this special manifestation in Christ.
+- “In this and several places πνεῦμα and νοῦς evidently denote the Divine the Spiritual, taken in the highest and purest sense, in which it is lifted above the σάρξ, and generally above all that is material; in which sense S. John says, πνεῦμα ὁ θεός.” Ullmann.
+- “In a double sense;—either that the Godhead is, in union with the Man Jesus, subjected to suffering (cf. Or. XXI. 24), or that the Divine Substance, which is unapproachable by any passion or suffering, combined itself with a Man, whose nature cannot be free from such emotions.” Ullmann.
+- i.e., human nature, which was severed from and made hostile to God by sin.
+- i.e., Sasima.
+- That the All-pure was baptized is to remind us of our need of preparation. That He was baptized by John is to teach us humility towards the Priesthood, even if the Priest be socially our inferior. That He was baptized at thirty years of age shews that the Teachers and Rulers of the Church ought not to be very young men. Scholiast.
+- Matt. iii. 14.
+- John v. 35.
+- Matt. iii. 17.
+- John iii. 39.
+- Matt. xi. 11.
+- Col. i. 5.
+- Luke i. 41.
+- “He who was the forerunner on earth, and was to be the forerunner in Hades of Christ, Who manifested Himself on earth, and manifested Himself also in Hades.” Elias Cretensis.
+- John xiii. 9.
+- Luke xiii. 8.
+- Heb. iv. 12.
+- Matt. x. 35.
+- Micah vii. 6.
+- John i. 27.
+- Luke vii. 26.
+- One important ms. reads “Us Who.”
+- Gen. iii. 24.
+- Ib. viii. 11.
+- Matt. xiii. 31.
+- Zech. iv. 7.
+- The word Leviathan does not occur in the LXX., though it is found twice in other Greek Versions of the Book of Job, viz.:—iii. 8 and xl. 20.
+- Isa. liii. 7.
+- Matt. xiii. 46.
+- Ps. lxxii. 6.
+- Lev. xi.
+- 1 Cor. x. 2.
+- Ps. vi. 6.
+- Ib. xxxviii. 5.
+- 2 Chron. xxxviii. 12.
+- Jon. iii. 7–10.
+- Luke xviii. 13.
+- Matt. xv. 27.
+- Heb. v. 2.
+- Matt. vii. 2.
+- The Novatians were known as Cathari or Puritans.
+- In a.d. 251 Novatus, a Presbyter of the Church of Carthage, who with others had formed a party against S. Cyprian, their Bishop, came to Rome, and excited Novatian to become leader in a similar schism against Cornelius, the recently elected Bishop of the Apostolic See. The plea urged on behalf of the schism was that Cornelius, who was of one accord with Cyprian, had lapsed in the time of the persecution under Decius, a.d. 250, and that he had relaxed the discipline of the Church by admitting to Communion on too easy terms those who had been guilty of a similar offence; and that therefore he ought not to be recognized as a true Bishop of the Church, but a faithful Pastor should be chosen in his place. Consequently Novatian was elected by some who held these views, and was consecrated by three Bishops. There seem to have been a good many of his followers in Constantinople at this time. There had been at one time a disposition among them to reunite themselves to the Catholic Church, for they were orthodox in faith; but it had been hindered by the malevolence of their party leaders; so that the schism continued, and the Novatians must be added to the opponents with whom S. Gregory had to deal.
+- Matt. viii. 17.
+- Ib. ix. 13.
+- Ib. xviii. 22.
+- John xxi. 15. sq.
+- 2 Cor. ii. 7.
+- “This too often ignored page gives a solemn contradiction to those who, falsifying history as well as theology, pretended two centuries ago to revive by their extravagant rigour the spirit of the primitive Church. The spirit of the Church never changes. Inflexible against error, it is full of gentleness and kindliness for repentant sinners. The spirit of the Church is that of the Saints of all times; or rather it is that of the Divine Shepherd, Who made Himself known above all by His unspeakable tenderness and His inexhaustible mercy to lost sheep.” (Benoit S. G. de N.)
+- i.e., their proper class among the Penitents.
+- 1 Cor. iii. 12–19.
+- Isa. i. 17, 18.
+
+## Notes from chapter_016: The Oration on Holy Baptism.
+
+- Enlightenment (φωτισμός) is one of the most ancient names for Holy Baptism; the name, in fact, which S. Gregory uses throughout this Oration, and which his Latin translator almost invariably renders by Baptismus.
+- This Veil is Original Sin, by which the soul is darkened and as it were covered.
+- All Mankind (πᾶν τὸ πλάσμα). πλάσμα would not be correctly rendered by Creation. It is a word belonging solely to Man, who was formed by the Hand of God, and who, alone among creatures, has to give an account of his past life to his Creator at the Last Day. (Edd. Bened.)
+- Gen. ii. 7.
+- Rom. viii. 29.
+- Col. i. 18.
+- This is the literal version of the passage, which is somewhat loosely quoted from 1 S. Peter iii. 21, where the A.V. renders “the answer of a good conscience towards God,” and the R.V., “The interrogation (Marg. inquiry) of a good conscience, etc.” The passage is usually explained as referring to the Interrogatories in Holy Baptism, answered by the threefold Vow which enlists us “under Christ’s banner against sin, the world, and the Devil,” professes the Faith, and promises obedience.
+- 1 John i. 5.
+- 1 Tim. vi. 16.
+- John i. 9.
+- S. Thomas Aquinas (Summa I qu. 108) seems to solve this question in accordance with the second of these alternatives.
+- φώς (masc) is a common poetical word for Man. It is probably derived from the root (Indo-Eur. Bha) of φάω, which also appears in φημί and modified in φαίνω.
+- Prov. vi. 23.
+- Ps. cxix. 105.
+- Exod. xxxiv. 30.
+- Ib. iii. 2.
+- Ex. xiii. 21.
+- 2 Kings ii. 11.
+- Luke ii. 9.
+- Matt. ii. 9.
+- Luke ix. 32, 34.
+- Acts ix. 3.
+- Matt. xiii. 43.
+- Wisd. iii. 7.
+- Prov. xviii. 3 (LXX.).
+- Luke xiii. 8.
+- Rom. vi. 4; Col. ii. 12.
+- i.e., the Sacred Manhood.
+- Ephes. vi. 16.
+- 1 Kings xix. 11.
+- 2 Cor. ii. 11.
+- John vi. 33.
+- Matt. iv. 6.
+- Ps. xci. 14.
+- Heb. x. 4.
+- There is here an untranslatable play upon words.
+- Again a play upon words. Βαπτἰζεσθαι is sometimes used in the sense of to be drowned. The word primarily means to Immerse, and this of course, when applied to a ship, is to sink her. The practice of immersion in Holy Baptism was undoubtedly universal in the primitive ages, except where in cases of necessity persons were baptized in sickness, or in prison under sentence of death; and in such cases this “Clinic” Baptism, though recognized as valid, and therefore not to be repeated, was viewed as irregular, and disqualified its recipient from subsequently receiving Holy Orders. Affusion was gradually allowed, probably for climatic reasons, to become the prevailing practice of the West, though immersion predominated as late as the Twelfth Century. It is, however, a remarkable fact that the Didache, a Manual of instruction which some date within the lifetime of the Apostles, and nearly all are agreed in placing not later than the early years of the Second Century, expressly permits affusion, without any hint of irregularity, or mention of any circumstance of necessity except scarcity of water.
+- 2 Cor. vi. 2.
+- Ephes. v. 14.
+- Isa. xxviii. 19, LXX.
+- Eccl. iii. 1. sq.
+- Some mss. read “A flooded river.”
+- Exod. xii. 22.
+- Prov. iii. 24.
+- Ps. xci. 5.
+- Billius suggests, though without adopting it in his text, a slight conjectural alteration, which would read “Than funeral games and libations;” but this, though it gives a very good sense, is a needless departure from the mss.
+- Luke ix. 60.
+- The Benedictine Editors punctuate differently, and render “Stand against passions with the assistance (of Baptism), be numbered in the army of God.” remarking that David fought Goliath without allies, leaning on God’s assistance; and that S. Gregory here certainly means that a Christian who relies on the aid of his Baptism is to stand firm in the battle against the Devil.
+- 1 Sam. xvii. 32.
+- Ib. xviii. 7.
+- 1 Sam. i. 10.
+- Ecclus. xxxii. 3.
+- John ii. 1–11.
+- ἐν ἐξουσιᾳ evidently means Tui juris—your own master.
+- Gen. xix. 26.
+- Josh. vi. 25; James ii. 25.
+- Luke xviii. 14.
+- Matt. xx. 1 sq.
+- That S. Gregory did not reject infant Baptism is clear, from the directions given later on in this Oration (c. xxviii; and cf. c. xvii. s. fin.). He is here referring simply to the inability of infants to bring themselves to the font whereby through the mistaken scruples of parents many must have died unbaptized.
+- i.e., The sins which are due altogether to external tyranny do not involve guilt, inasmuch as they are involuntary, whereas the guilt of sin is in the will.
+- Ps. xxxiv. 5.
+- John xii. 35.
+- Ib. i. 4.
+- Prov. vi. 9.
+- Ps. cxli. 4.
+- The Festivals of Easter and Pentecost were set apart as early as the Second Century for the solemn administration of Holy Baptism; and S. Siricius Bishop of Rome about the time of S. Gregory of Nazianzus, states that all the Churches agreed in keeping these exclusively. But this is a mistake (though Van Espen says (II., c. i., tit. 2, c. 4) that S. Siricius acknowledges the existence of the different custom, but condemns it, and gives reference to ad. Himerum Tarraconensem, c. 2), for there is evidence that in many Churches the Epiphany also was thus observed, and in some Christmas also. But Tertullian (De Bapt.) says that no time is unsuitable. In the Western Church, however, Papal decrees, Conciliar Canons, and Imperial Capitularies from the VIth to the XIIIth. Centuries abound, limiting the administration, except in cases of sickness, to the two seasons of Easter and Pentecost, on the Vigils of which it is still provided for in the Missals. No doubt it was felt to be a very useful limitation, when most persons who were presented for Baptism were adults, and required preparation. When this ceased to be the case the rule gradually became obsolete, and has long ceased to be observed.
+- Matt. xxiv. 50.
+- Ps. xlii. 1.
+- Gen. xix. 15. sqq.
+- The allusion is to the well known story of Tantalus, whose punishment in hell was said to be that, being tormented with hunger and thirst, he was condemned to stand for ever in water up to his lips, but to be unable to drink, and to have a tree laden with luscious fruit within easy reach, but to be unable to gather of it.
+- Matt. xi. 12.
+- Prov. i. 11.
+- Ps. xcv. 1.
+- Mic. iv. 2.
+- Matt. xi. 28.
+- The A.V. is here used, as more accurate than the LXX. The passage is quoted freely from Lam. iv. 7.
+- John xx. 3.
+- Prov. iii. 28.
+- Acts viii. 36.
+- 1 Sam. xvi. 7.
+- 1 Kings x. 1.
+- Matt. xii. 42.
+- Isa. lv. 1.
+- Acts xx. 35.
+- John iv. 7.
+- Isa. xxxii. 20.
+- Joel iii. 18; The Hebrew word rendered “rushes” by the LXX is in our Hebrew text Shittim—acacia trees.
+- i.e. when there is no danger.
+- Luke iii. 23.
+- “All the City was moved.” A.V., lit. “shaken as by earthquake.”
+- Matt. xxi. 10.
+- i.e., the reasons why He was not baptized till He was thirty.
+- Here is an indication that the Forty Days of Lent were a well known observance in S. Gregory’s time. At the Council of Nicæa this period was taken for granted. The Great Fast of the Eastern Church begins on the Monday after the Sunday corresponding to our Quinquagesima, and the Fast is kept to some extent even on Sunday.
+- Note the rule of Fasting Communion here recognized as universal.
+- Luke xvi. 19 sq.
+- Note that this allusion implies that Communion in both Kinds was given separately, as in the Anglican Church, not by intinction, as in the present Orthodox Eastern Church.
+- John i. 11.
+- Luke xix. 1 sq.
+- Galat. iii. 27.
+- Matt. xviii. 23, &c.
+- Ps. xxxii. 1.
+- Luke xiii. 11, which S. Gregory has apparently mixed with a recollection of Matt. xv. 21.
+- Matt. ix. 20.
+- John v. 1, &c.
+- Ib. v. 14.
+- John xi. 43.
+- Mark v. 3.
+- Ps. lxviii. 9.
+- Eccles. xii. 14.
+- Luke xvii. 12, &c.
+- Ib. vi. 6.
+- Ps. cxii. 9.
+- 1 Kings xvii. 8, &c.
+- Mark vii. 32.
+- Ps. lviii. 4, 5.
+- Ib. xiii. 3.
+- Ib. xxxvi. 9.
+- Matt. xiii. 25.
+- Ps. lxxxiv. 6. So LXX. and Vulgate. Various interpretations are given of these Steps, but they differ only by indicating different virtues and good works as especially intended, and may well be summed up under the three heads of the purgative, illuminative, and unitive ways of salvation. A man can set in his heart such a “going up” by the co-operation of grace and free will.—Neale & Littledale in Pss.
+- Luke xi. 24.
+- Mark v. 13.
+- Ps. xcvii. 11.
+- Prov. xiii. 9.
+- Ps. lxxvi. 4.
+- Ib. xliii. 3.
+- Ib. iv. 7.
+- Isa. l. 11.
+- Luke xii. 49.
+- Anagoge is one of the three methods of mystical interpretation, according to the distich, Littera scripta docet: Quid credas allegoria: Quid speres anagoge; Quid agas tropologia.
+- cf. Isa. xlvii. 14. LXX.
+- Gen. xix. 24.
+- Ps. xi. 6.
+- Matt. xxv. 41.
+- Ps. xcvii. 3.
+- Mark ix. 44, &c.
+- i.e. To view the Fire there spoken of as Temporal punishment, with a purpose of correcting and reforming the sinner. This is not S. Gregory’s own view of the meaning of the passage, though he admits it to be tenable.
+- Isa. xvi. 3.
+- A strange paraphrase of the last clause of Ps. cxxxix. 11, in the LXX., “And I said, then the darkness shall swallow me, and night is enlightenment in my luxury.”
+- Thus LXX. in Hosea x. 12, where we read “Break up your fallow ground.”
+- Matt. v. 14.
+- Phil. ii. 15, 16.
+- Jer. xlii. 16.
+- Rom. xiii. 13.
+- Prov. iv. 25.
+- Matt. vii. 2.
+- Ps. lxxxv. 8.
+- Ib. cxliii. 8.
+- Ib. li. 8.
+- Ib. lvii. 4; lii. 2.
+- Ib. x. 7.
+- 1 Cor. ii. 7.
+- Acts ii. 3.
+- Isa. iii. 34.
+- Cant. i. 3.
+- John xx. 28.
+- Quia gula est parens immunditiæ et luxuriæ.
+- Ps. xxxiv. 8.
+- Ps. cxix. 103.
+- Ephes. iv. 16.
+- 1 Tim. ii. 8.
+- Ps. ii. 12.
+- Hag. i. 1.
+- Mal. i. 1 sq.; Prov. i. 16.
+- Phil. iii. 14.
+- John vi. 27.
+- Jer. iv. 19.
+- Ps. li. 10.
+- Exod. xii. 11.
+- Ps. xxxviii. 9.
+- Job xvii. 16.
+- Dan. x. 11.
+- Job xxxix. 16.
+- 1 Cor. xii. 23.
+- Col. iii. 5.
+- Levit. iii. 4. The Mosaic Law ordered that the upper part of the liver and the kidneys, together with the fat, should in creation sacrifices be consecrated to God; signifying that anger (which was intimated by the liver, which produces bile), and lust (signified by the kidneys and the fat) should especially be sacrificed to God. Again Moses assigned the shoulder and the breast of some sacrifices to the Priests, hinting obscurely at this, that we ought to take care to offer our hearts to the Priests by confession (for the heart is signified by the breast which protects it) and also our actions, which are intended by the shoulder, that by the Priest they may be presented to God. But the Apostle bids us mortify all our members which are upon the earth, and offer ourselves entire as a sacrifice to God, destroying with the sword of the Word of God all our evil and corrupt affections.—Nicetas.
+- Rom. xii. 1.
+- Levit. vii. 34.
+- i.e. If I think of One Blessed Person, the other Two are not in my mind, and so the greater part of God escapes me.
+- S. Gregory Thaumaturgus.
+- Galat. i. 10.
+- Amos v. 26.
+- 1 Sam. xvii. 49.
+- 1 Kings xvii. 21.
+- Ib. xviii. 33.
+- 1 Tim. v. 21.
+- Supposing S. Gregory’s birth to have been in 325, the earliest date which seems at all probable, he would be under 60 in 381, when this Oration was delivered; so that the expression on the text must be held to be a rhetorical exaggeration. Suidas, however, pushes back the date of his birth as far as 299 or 300; which does not fit in well with the chronology of his life, as given by himself.
+- John xix. 22.
+- Ps. xl. 9.
+- Exod. xxxviii. 28.
+- Ib. xix. 13.
+- Matt. xxviii. 19.
+- Rev. i. 7.
+- James ii. 17.
+- The word here used is Bema, which properly means a Platform. In an Oriental Church the East end of the building is raised by one or more steps above the choir. A little distance East of these steps is a great Screen called the Iconostasis, from the picture (Icons) with which it is covered. It has three doors, one in the centre, called the Royal Gates, leading to the Altar; one on the left hand, leading to the Prothesis, or Credence; and one on the right to the Sacristy. The whole raised portion is called the Bema, or sometimes the Altar, the Altar proper being known as the Throne.
+- Luke xiv. 16 &c.
+
+## Notes from chapter_017: On Pentecost.
+
+- They deify bad passions, and then act as if the gratification of them were an honour to the gods in whom they have personified them.
+- The followers of Pythagoras swore by their master, who taught them the mystic properties of the number Four, which he called the Fountain of the Universe, because all things were made of four elements.
+- The Simonians and Marcionites were two Gnostic sects, the one deriving its name from Simon Magus, the other from Marcion of Sinope. Simon, of whom we read in the Acts c. viii., is generally regarded by the Fathers as the precursor of the Gnostic Heresies. He maintained a system of Emanations from God, of which he claimed to be himself the chief. In his teaching the first cause of all things was an Ineffable Existence or Non-existence, which he sometimes called Silence and sometimes Fire, from which the Universe was generated by a series of six Emanations called Roots, which he arranged in pairs, male and female; and these six contained among them the whole Essence of his first Principle Silence. These Roots with Simon himself and his consort Helena, make up the Ogdoad referred to in the text. Marcion was a native of Sinope in Pontus, and flourished about the middle of the Second Century. His system of teaching was mainly rationalistic, and did not recognize (Dr. Mansel tells us, “Gnostic Heresies,” p. 203) any theory of Emanations as connecting links between God and the world; for from his point of view the Supreme God was not, even indirectly, the Author of the world. It would seem that S. Gregory is confusing Marcion with Valentinus, and Egyptian heresiarch who flourished about the same time. In his theory we first find a system of “Æons,” divided into an Ogdoad, a Decad, and a Dodecad. Or he may mean Marcus, a follower of Valentinus, and founder of the subordinate sect of the Marcosians.
+- Exod. xii. 15.
+- Ib. xxi. 2.
+- Eccles. xi. 2. S. Gregory himself (Or. xviii. “in laudem Patris,” c. 20) comments upon this passage as enjoining liberal almsgiving. S. Ambrose (in Luc. vi.) has a mystical interpretation somewhat resembling that here referred to: but I cannot find a predecessor of Gregory on the verse. Some later commentators, according to Cornelius and Lapide, take the Seven of the poor in this life, and the Eight of the souls in Purgatory, following a common interpretation of these numbers.
+- Isa. xi. 2.
+- Ps. xix. 6.
+- Job v. 19.
+- Matt. xviii. 22.
+- Gen. iv. 24.
+- It will be worth while, says Nicetas, to add S. John Chrysostom’s account of the sevenfold punishment which was inflicted on Cain. The number Seven he says (Hom. in Gen. xix. 5, p. 168 c.) is often used in Holy Scripture in the sense of multitude, as e.g., in such places, as, “The barren hath borne seven,” and the like. So here; the greatness of the crime is implied, and that it is not a simple and single crime, but seven sins; and those of such a sort that every one of them must be avenged by a very severe punishment. First, that he envied his brother when he saw that God loved him, a sin which without any other added to it was sufficient to be deadly. The next was that this sin was against a brother. The third that he compassed a deceit. The fourth that he perpetrated a murder. The fifth that it was his brother that he slew. The sixth that he was the first man to commit a murder. The seventh that he lied to God. You have followed these steps with your mind, or do you desire that I should repeat the enumeration in a fuller way, to make you understand how each of these sins would be visited with a very severe penalty, even if it stood alone. Who would judge a man worthy of pardon who envies another simply because he enjoys the favour and love of God? Here then is one very great and inexpiable sin. And this is shewn to be even more atrocious when he who is envied is a brother, and has done him no wrong. Further, he contrived a deceit, bringing his brother out by a trick into the field, without reverence for nature herself. The fourth crime is the murder which he committed. The fifth is that it was his brother whom he put to death; his brother, I say, that came out of the same womb. Sixthly, he was the first inventor of murder. Seventhly, when questioned by God he did not hesitate to lie. And therefore because he dared to lay hands on his brother, he draws upon himself severe punishments. He then proceeds to shew how Lamech’s crime was worse than Cain’s, and is therefore said to be punished seventy times; that is, in manifold ways. Lamech slew a man and a young man, and this, after the law against murder had been given; that is, after God had punished Cain. Cain’s punishment he says was sevenfold, corresponding to his seven sins:—1. Cursed is the ground for thy sake. 2. Thou shalt till the ground; i.e., thou shalt never rest from the toils of husbandry. 3. It shall not yield unto thee its strength; 4. thy labours shall be barren, and 5. “sighing and trembling” shalt thou be. And the sixth is from the lips of Cain himself:—“If Thou castest me out from the earth,” i.e., from all earthly conveniences, “from Thy face shall I be hid.” And God put a mark upon Cain; this is the seventh punishment—a mark of infamy declaring his guilt and shame to all that should see him. Others according to the same authority (and Bishop Wordsworth adopts the explanation) explains it thus. From Cain to the Deluge are seven generations, and then the world was punished because sin had spread far and wide. But Lamech’s sin could not be cured by the Deluge, but only by Him Who taketh away the sin of the world. Then count all the generations from Adam to Christ, and according to the Genealogy in Luke, you will find that our Lord was born in the seventieth generation. This is S. Jerome’s explanation.
+- Ps. lxxix. 12.
+- Prov. ix. i.
+- Zech. iii. 9.
+- Ps. cxix. 164.
+- 1 Sam. ii. 5.
+- Peninnah who had “many” children is called Imperfect in her children, because Many is an indefinite word; where Hannah’s one child Samuel was so perfect a man that he was as it were seven to his mother. For Seven is mystically, as Six or Ten is arithmetically, the perfect number. (Six because it is the sum of its own factors, 1, 2, 3; Ten, because it is the basis of numeration; Seven because it is the number of Creation; for God rested on the Sabbath Day.).
+- Jude 14.
+- Gen. v. 22.
+- Luke iii. 34.
+- Josh. vi. 4. &c.
+- 1 Kings xvii. 21.
+- Ib. xviii. 33.
+- 2 Kings iv. 25, where the LXX. has “he contracted himself upon the child until seven times, and the child opened his eyes;” saying nothing about the sneezing of the child, which the Hebrew and Vulgate mention, while they omit the number in the case of Elisha’s similar action. S. Bernard has a curious explanation of the seven sneezes of the child (in Cant. xvi).
+- Ex. xxv. 32, 37.
+- Levit. viii. 33.
+- Ib. xiv. 8.
+- 1 Kings viii. 6.
+- 2 Chron. xxxvi. 32.
+- Different words are used here as in the New Testament for Baskets. The second implies a larger size; it is the word used for the “basket” in which St. Paul was let down from the wall of Damascus, Acts ix. 25.
+- S. Gregory makes this explanation because there were certain heretics who taught that our Lord at His Ascension laid aside His Humanity. It is said that this was held by certain Manichæans, who based their idea on Ps. xix. 4, where the LXX. and Vulgate read, “He hath set His Tabernacle in the Sun.”
+- Ephes. iii. 13.
+- The reference is to the Macedonians or Pneumatomachi, followers of Macedonius, Patriarch of Constantinople, who had passed from extreme or Anomœan Arianism to Semi-Arianism, and was forcibly intruded on the See by order of Constantius in 343, but was afterwards deposed. After his deposition he broached the heresy known by his name, denying the Deity of the Holy Ghost; some of its adherents, with Macedonius himself, maintaining Him to be a mere creature; others stopping short of this; and others calling Him a creature and servant of the Son. The heresy was formally condemned in the Ecumenical Council of Constantinople in 381.
+- John iii. 8.
+- S. Gregory here commends the practice of reserve in respect of the Deity of the Holy Ghost. To believe it is necessary to salvation, he would say; but in view of the prevailing ignorance it is well to be careful before whom we give Him the Name of God. But he demands that his hearers should give to the Holy Ghost all the Attributes of Godhead, and should bear with those who, like himself, gave Him also the Name, as he prays that they all may have grace to do (Bénoît).
+- Heb. v. 12.
+- Isa. viii. 14; Rom. ix. 33; 1 Pet. ii. 8.
+- i.e., inasmuch as He has granted you a right faith in the Consubstantiality and Unity of the Trinity, I am sure He will in time grant you the grace also to call Him by the Name of God.
+- 2 Tim. ii. 5.
+- The Constantinopolitan followers of Macedonius at the period were noted for their strict asceticism. The attempt to revive the Night Office among the secular Clergy of the Diocese brought great odium on S. John Chrysostom a few years later.
+- i.e., by Isaiah.
+- Job xxxviii. 4, Ps. v. 10, xxxvi., cxxxix. 7–15, cxlii., Isa. xi. 1–3, xlviii. 16, Mal. iii. 6, Wisd. i. 2, John i. 14, iii. 24, xv. 26, xvi. 14, 15, Acts xiii. 2, Rom. iv. 17, xv. 16, 19, 1 Cor. ii. 10, vi. 19, viii. 2, 2 Cor. iii. 1, 6, xiii. 4, 2 Thess. iii. 5, 1 Tim. vi. 10, Heb. ix. 14.
+- Heb. xii. 20.
+- Deut. iv. 24.
+- Ps. civ. 3.
+- Ps. cxlviii. 4.
+- ἐπὶ περιοπῆς; Billius renders “In specula sua,” “On His watch tower,” and the meaning is admissible, but the context seems rather to point to the passive sense of Majesty or Glory. The word is not in the Lexicon, and Suicer does not notice it; but the corresponding adjective has only the passive sense. Specula, however, is used in the sense of Eminence, but apparently only geographically.
+- Isa. lxi. 1.
+- Ib. xi. 2; lxiii. 14.
+- Exod. xxxi. 3.
+- Isa. lxiii. 10.
+- 2 Kings ii. 11.
+- Ps. li. 12; cxliii. 10.
+- Joel ii. 28.
+- John xiv. 16.
+- Ps. xxxiii. 6.
+- Job xxxiii. 4.
+- Ps. civ. 30.
+- John iii. 3.
+- Wisd. i. 6.
+- 1 Sam. xvi. 23.
+- The Hebrew word means “a cultivator of sycamores.” The LXX. rendering is due to the process of maturing the fruit, which grows on the stem of the trunk, and is made to mature by puncturing it with an iron instrument, when after three days the fruit is fit to eat. The Hebrew word occurs only this once in the Bible; Aquila renders it by “Looking for;” Symmachus by “propping with stakes.”
+- Amos vii. 14.
+- Susannah.
+- Dan. vi. 22.
+- 1 Cor. xiv. 22.
+- Isa. xxviii. 11.
+- The actual order of the words in the Greek of Acts ii. 6 is, They heard each individual in his own dialect them speaking; so that the position of the comma affects the meaning.
+- Gen. xi. 7.
+- Ps. lv. 9.
+- Ib. lii. 4.
+- Arians, Macedonians, and kindred sects.
+
+## Notes from chapter_018: The Last Farewell in the Presence of the One Hundred and Fifty Bishops.
+
+- Isai. lii. 7; Rom. x. 15.
+- S. Matt. xviii. 12.
+- Gal. v. 22.
+- 2 Tim. i. 14.
+- Acts xvii. 28.
+- Gal. ii. 2.
+- 1 Cor. xiv. 32.
+- 1 Cor. ix. 3.
+- On behalf of, i.e., the Christians of Constantinople, whose Pastor he had been, who were present at the time in the church.
+- 1 Thess. ii. 19.
+- Heb. xi. 38.
+- Ezek. xxxi. ii.
+- Ib. xxxiv. 6.
+- Exod. x. 21.
+- Isai. lxiii. 16.
+- Ib. xxvi. 13 (LXX.).
+- Jer. xii. 1.
+- Isai. lxiii. 19.
+- Nebuchadnezzar, i.e., Julian.
+- Jer. li. 34.
+- Ps. lv. 6 (LXX.).
+- Ps. xciv. 17.
+- Ib. xciv. 17.
+- The second, i.e. Valens.
+- Joel i. 19.
+- Ib. i. 4.
+- Ps. lxvi. 12.
+- Ib. cxxix. 6 sqq.
+- Mic. vii. 1 (LXX.).
+- Hos. ix. 10 (LXX.).
+- Isai. lxv. 8.
+- Ib. xxx. 17.
+- 1 Sam. ii. 6 sqq.
+- Amos v. 8.
+- 1 Kings xviii. 42.
+- S. James v. 16, 17.
+- Ps. cxlvii. 6.
+- Exod. iii. 7.
+- Ps. cxxxvi. 12.
+- Ib. lxxvii. 20.
+- Gen. xxxvii. 28.
+- Exod. xii. 37.
+- Gen. xlix. 22.
+- Hos. x. 1.
+- Ps. lxxx. 8 et seq.
+- Rom. iv. 17.
+- Ezek. xxxvii. 7, 10.
+- Ps. lxvi. 7.
+- Ps. lxxiii. 20.
+- Wisd. v. 9 sqq.
+- Zech. xi. 2.
+- Ps. ix. 18.
+- Hab. iii. 13.
+- Isai. liv. 2.
+- Ib. liv. 8.
+- 1 Sam. ii. 30.
+- Deut. xxxii. 21, 34.
+- S. Matt. xviii. 20.
+- Gen. xii. 6; xiii. 12.
+- Ib. xix. 1.
+- Exod. ii. 15.
+- Judg. vii. 5.
+- Gen. xiv. 14.
+- Isai. x. 22; Rom. ix. 27.
+- 1 Kings xix. 18; Rom. xi. 4.
+- 1 Cor. viii. 6.
+- Jer. xxiii. 24.
+- Isai. lxvi. 1.
+- Ib. i. 12.
+- To tread, etc. The Arians for a time had been in possession of the churches of Constantinople.
+- Isai. xxvi. 6 (LXX.).
+- Ib. lvii. 13; lxv. 9.
+- 1 Sam. vi. 1.
+- Hos. iv. 6.
+- Go through, etc. This passage refers to the restoration of the churches to the orthodox by Theodosius, Jan. 10, a.d. 381.
+- Isai. lxii. 10.
+- Rev. ii. 1.
+- Ib. lvii. 14.
+- Acts vii. 48.
+- Gal. iv. 26.
+- Heb. ix. 3, 24.
+- Rom. i. 6.
+- 1 Pet. ii. 9.
+- S. Matt. xiii. 21.
+- 2 Cor. vi. 10.
+- Isai. lx. 4.
+- Ib. xxviii. 1 (LXX.).
+- 2 Tim. ii. 3.
+- 2 Cor. xi. 17.
+- S. Matt. xi. 29.
+- Ib. viii. 17; Isai. liii. 4.
+- With three faces (or masks). A play upon the word πρόσωπον which is used in theology in the sense of Person.
+- Properties. Cf. xliii. 30, note.
+- Deut. xxiii. 3.
+- 2 Cor. xii. 17.
+- 1 Kings xii. 2.
+- A Holy War. That against the Phocians to avenge their sacrilege at Delphi.
+- § 22 is a comparison of Ecclesiastical partisanship to the emulation and party spirit connected with the horse races in the amphitheatre.
+- Narrow strait, lit. Euripus.
+- Acts ii. 4.
+- The burning, etc., cf. This was by order of Valens.
+- Demand. After all these persecutions, some thought S. Gregory ought to have used his influence with Theodosius to requite or punish the former persecutors of the orthodox.
+- Perhaps, an ironical passage.
+- 2 Cor. xii. 13.
+- 1 Cor. ix. 22.
+- Gen. xxii. 8.
+- Anastasia. The little church “of the Resurrection” in which the orthodox Christians worshipped with S. Gregory at first on his arrival, while the churches of the city were held by the heretics.
+- Josh. xviii. 1.
+- 1 Chron. xi. 4.
+- 1 Cor. xv. 10.
+- Apostles. The Church of the Holy Apostles, to which Constantius translated the relics of SS. Andrew, Luke and Timothy.
+- Satan, i.e., “thorn in the flesh, a messenger of Satan”—in S. Gregory’s case serious ill health.
+- 2 Cor. xii. 7.
+- S. James iv. 8.
+- Rom. x. 2.
+- 1 Tim. vi. 20.
+- Col. iv. 18.
+
+## Notes from chapter_019: Funeral Oration on the Great S. Basil, Bishop of Cæsarea in Cappadocia.
+
+- For when, etc. This seems to be the sense of an admittedly difficult sentence.
+- As priests, or, more generally, “as those who approach our temples.” In the E. there were lavers at the entrance to the churches for the ablutions of intending worshippers.
+- Of the task, i.e., of restoring the orthodox faith in Constantinople.
+- Fetter, i.e., the body.
+- History and poesy, e.g., Xenophon, Polybius, and Apollonius.
+- Renowned, etc. Cf. Homer, Od. ix. 27.
+- Trainers, lit. “anointers”—those who physically and by their advice prepared athletes for their exercises.
+- Exod. xvi. 2 et seq.
+- 1 Cor. x. 10.
+- Exod. xvi. 13.
+- Ib. xiv. 21.
+- Josh. iii. 16; x. 12.
+- Huntresses, esp. Artemis, a passion for whom was fatal to Orion and Actæon.
+- The maiden, Iphigenia, daughter of Agamemnon.
+- Rom. i. 20, 25.
+- 2 Cor. x. 5.
+- Ps. cxxxix. 16.
+- Centaur. Alluding to Chiron, the tutor of Achilles.
+- Cæsarea, the Cappadocian city, as seems plain from the context. Yet Tillemont and Billius incline to think Cæsarea in Palestine is meant.
+- Chair, etc., Before he had studied rhetoric and philosophy.
+- 1 Sam. ix. 3.
+- They leap, etc. This passage refers to the spectators who unite in sympathy with, and imitate as far as possible, in their excitement, the actions of, those who drive the chariots in the races.
+- Homer Il. xi. 72.
+- Ib. xi. 496.
+- Philosophy, here, a truly Christian life.
+- Olymp. Od. vi. 1.
+- All things, etc., i.e. Empedocles and Anaxagoras.
+- Gyges is said to have had a ring by means of which he could make himself invisible, and by thus using it was able to seize on the Kingdom of Lydia.
+- Midas, said to have had the power granted of turning everything he touched to gold. Accordingly, as this power took effect on his food, he died of hunger.
+- Abaris, a Hyperborean priest of Apollo, who was said to have given him an arrow, on which he rode through the air.
+- Pegasus, called Argive, because caught near to Argos, the winged horse, by the aid of which Bellerophon was said to have destroyed the Chimæra.
+- A river, etc. The Alpheus, a river of Arcadia.
+- Animal. The salamander, a lizard said to be impervious to the action of fire. Plin. N. H. x. 67.
+- Lydian car, proverbial expression for anything whose speed distances all competitors.
+- Orestes and Pylades, types of close comradeship in Greek tragedies.
+- Sons of Molione, Eurytus and Cteatus, Hom. Il. ii. 621. Their father was Actor.
+- Wisd. iv. 8.
+- Which breathes, a phrase used Hom. Il. vi. 182 of the Chimæra.
+- Labyrinths, the mythical mazes of Crete, the home of the Minotaur.
+- Minos and Rhadamanthus, Kings of Crete and Lycia, fabled to have been made judges in the lower world because of their justice when on earth.
+- Beyond Cadiz. The Atlantic Ocean beyond Cadiz was reputed impassable by the ancients.
+- Tit. iii. 4.
+- The legend, i.e., of Cadmus who sowed at Thebes the dragon’s teeth from which sprung giants.
+- This rank, i.e., the office of Lector, or Reader.
+- Ps. cvii. 32.
+- His predecessor, Eusebius, Archbishop of Cæsarea.
+- Nazarites, i.e., the monks.
+- Their chief, i.e., Basil.
+- His opponent, lit. “the man who was vexing him,” i.e., Eusebius.
+- Bishops. It is uncertain who these bishops were. Clémencet thinks they were Lucifer and Eusebius of Vercellæ. But a separation had ere this taken place between them in consequence of Lucifer’s rash action at Antioch. Nor is it certain that Eusebius had not already returned to Italy.
+- One, a monastery. The rule of S. Basil is widely observed to this day in Eastern monasteries. Cf. § 34.
+- John, Saint John Baptist.
+- An Emperor, Valens.
+- Madness, cf. ii. 37, Note.
+- Glory. The word δόξα means both “doctrine” and “glory.”
+- Properties. ἰδιότητες. Petav. de Trin. iv. Proem. § 2 gives other Greek equivalent terms. The Latin terms are “notiones” (S. Thom. Aq. Summa. I. xxxii. qu. 2), “proprietates” or relationes. They denote those relative “attributes ad intra” which distinguish the Persons, if they do not actually constitute the Personality of each of the Three Divine Persons. They are five in number, Unbegottenness, Paternity, Filiation, active and passive Spiration. Perhaps the nearest English equivalent is “characteristic (or distinctive) relations.”—Cf. Orat. xlii. 15.
+- Jer. i. 18.
+- Ib. xxiii. 29.
+- Ps. cxviii. 12.
+- Legislation. Cf. § 30.
+- Prayers. The liturgy of S. Basil together with that of S. Chrysostom are still the authorized liturgies of the Eastern Church.
+- Prov. xix. 17.
+- Ib. xi. 26.
+- Exod. xvi. 15.
+- Ps. lxxviii. 24.
+- 1 Kings xvii. 14.
+- S. Matt. xiv. 19.
+- 1 Cor. xiv. 22.
+- Isai. lviii. 7.
+- Ps. cxxxii. 15.
+- Ib. xxxiii. 19.
+- Ib. cvii. 9; S. Luke i. 53.
+- Gen. xli. 1 et seq.
+- Ps. lxxviii. 25.
+- Ib. lxiii. 1; S. Matt. v. 6.
+- Amos viii. 11.
+- Name, Eusebius, i.e., “pious,” “godly.”
+- Men. Eusebius of Samosaba and S. Gregory the Elder.
+- S. Luke ii. 52.
+- Dignified position, known later as that of Vicar General. Thomassin. Disc. Eccl. I. ii. 7. § 3.
+- 1 Pet. ii. 9.
+- Ps. lxxx. 9.
+- Prov. xiv. 30 (LXX.).
+- Jonah iv. 8.
+- Ps. cxxxii. 4.
+- Heb. ix. 10.
+- 2 Tim. iv. 2.
+- Exod. xxxi. 2.
+- Emperor. Valens.
+- S. Luke xi. 24.
+- King. Xerxes.
+- Ps. lxxiii. 9.
+- Burnings, a.d. 370. Eighty ecclesiastics, sent on a mission to Valens at Nicomedia, were by his orders sent to sea off the coast of Bithynia, and, the vessel being set on fire, were burnt to death.
+- Jacob, i.e., Athanasius. Esau = George.
+- Rom. ix. 11.
+- Nebuzaradan. Demosthenes, a creature of Valens, sent to persuade Basil to yield to the Emperor.
+- Prefect. Modestus.
+- 1 Sam. xix. 20.
+- Exod. xii. 29.
+- 2 Sam. xii. 16.
+- 1 Kings xi. 14.
+- The prefect. Eusebius.
+- S. James iv. 6.
+- The one, i.e., Anthimus, Bishop of Tyana.
+- The other, i.e., Basil.
+- Revenues. The dues and offerings of the people of the diocese.
+- Orestes. A chapel dedicated to S. Orestes at the foot of Mt. Taurus, where the offerings were collected.
+- The mean, etc. A saying of Cleobulus, one of the seven Sages.
+- Crates. He made this proclamation when he had stripped himself of all his possessions.
+- In a tub, like Diogenes, the Cynic.
+- S. Matt. vi. 26.
+- 2 Cor. viii. 9.
+- Enacted by his religious rule, or as some say by a treatise on Virginity.
+- S. Matt. xxv. 2.
+- Cells, etc. This passage strongly favours the view of Clemencet that S. Gregory uses μοναστήρια in the literal sense of “the abodes of solitaries,” and that there is no great distinction between κοινωνικοί and μιγάδες. Cf. ii. 29. xxi. 10–19.
+- New city—a hospital for the sick.
+- S. Matt. vi. 19.
+- Thebes, etc. The “seven wonders of the world.”
+- The vices. This was the doctrine of Menander and Aristotle.
+- 1 Cor. ix. 22.
+- Eccles. iii. 1.
+- 1 Cor. ii. 10.
+- Ps. xix. 6.
+- Ps. xix. 5.
+- Rom. x. 18.
+- Gen. xix. 24.
+- Chalane. LXX. for Babel.
+- Gen. xi. 4.
+- Ps. xlii. 8.
+- Ib. cxii. 5.
+- Economy. In refraining from the express assertion “The Holy Ghost is God”—some have blamed S. Basil for this: but his conduct has the approval of S. Athanasius. Ep. ad Palladium.
+- Gen. i. 27.
+- Ib. ii. 8.
+- Ib. ii. 16.
+- Ib. iv. 26.
+- Ib. v. 21.
+- Gen. vi. 13.
+- Ib. xxii. i.
+- Ib. xviii. 10.
+- Ib. xxiv. 3.
+- Ib. xxviii. 12.
+- Defeat or “loss of generative power.”
+- Gen. xli. 40.
+- Job i. 1.
+- Ps. xcix. 6.
+- Exod. vii. 8. et seq.
+- Ib. xxix. 4.
+- Heb. viii. 2.
+- Ib. xi. 9.
+- Tit. ii. 14.
+- 2 Cor. iii. 3.
+- Exod. xxiv. 8; Heb. ix. 19.
+- Josh. i. 2.
+- Exarch or Metropolitan.
+- Eph. ii. 8.
+- Ps. xvi. 6.
+- Ib. xxxi. 16.
+- Ib. cxix. 6.
+- 1 Sam. i. 20.
+- Ib. xvi. 13.
+- Cf. 1 Sam. ii. 19.
+- 2 Sam. v. 1.
+- Ps. cxxxii. 1 (LXX.).
+- 1 Kings iv. 29.
+- 2 Kings i. 1.
+- Ib. ii. 11.
+- Ib. ii. 13, 15.
+- Exod. iii. 1.
+- Dan. iii. 5.
+- Jonah ii. 1.
+- Dan. vi. 22.
+- 2 Macc. vii. 1.
+- S. Luke i. 76.
+- Ib. iii. 4.
+- S. John v. 35; i. 8.
+- S. Luke ii. 41.
+- S. Matt. xiv. 10.
+- S. Matt. xi. 11.
+- Ib. iii. 5.
+- Acts iv. 8.
+- S. Matt. xvi. 1.
+- Rom. xv. 1.
+- Acts vii. 58.
+- 2 Tim. iv. 7.
+- Phil. i. 23.
+- Deut. xxxii. 49.
+- Ps. xxxi. 6.
+- S. Luke viii. 44.
+- Acts v. 15.
+- 2 Cor. xii. 7.
+
+## Notes from chapter_020: The Second Oration on Easter.
+
+- Hab. ii. 1.
+- Judg. xiii. 6.
+- 2 Cor. v. 17.
+- The reading εὐδοκία of the Received Text is pronounced by Tischendorf to have less authority than εὐδοκίας, which he adopts on the testimony of important mss., but chiefly on the strength of a citation and comment three times in Origen, and because all the Latin Fathers read bonæ voluntatis. Lachmann, Tregelles, Westcott, and with some hesitation Alford follow him; though Tregelles and Westcott allow εὐδοκίας a place in the margin. Wordsworth (giving no reason); and Scrivener because he thinks it makes better sense, read εὐδοκία, and scout εὐδοκίας; which, however, is found in four of the five oldest mss., and in all the Latin versions and Fathers. The Greek Fathers, however, all but unanimously support the Received Text.
+- ἑορτὴ ἑορτῶν, καὶ πανήγυρις πανηγύριον. ἑορτή says Nicetas, is one thing, πανήγυρις another. ἑορτή is the Commemoration of a Saint; πανήγυρις is Easter, or Ascension, or some other mystical festival. Thus Synesius calls the Paschal Letters of the Alexandrian Patriarch πανηγυρικὰ γράμματα.
+- This passage to the end of c. ix. occurs verbatim in the oration on the Theophany, cc. vii.–xiii.
+- “There is no Past in Eternity, and no Future; for that which is past has ceased to be, and that which is future has not yet come into existence; but Eternity is only Present; it has no Past which does not still exist nor any Future which does not yet exist” (S. Augustine de Vera Rel., c. 49).
+- The Environment here spoken of seems to mean those created Existences of which God is the Self-Existent Cause.
+- John x. 15; 1 Cor. xiii. 12.
+- Wisd. ii. 24.
+- Pascha represents the Hebrew PHSKH. Throughout 2 Chron. the LXX. represents the word by Phasek, which like Pascha is a transliteration of the Hebrew word. The form which the transliteration takes is due to the fact that the Greek language does not tolerate these two aspirates in juxtapostion. S. Gregory is correct in remarking that Pascha has no real connection with πάσχω (to suffer), though it might appear to unlearned ears that it has.
+- Heb. x. 1.
+- Exod. xxv. 40.
+- ἀφαίρεμα is given by the Lexicons as the Heave-Offering, and it is certainly used in that sense among others (all sacrificial) in the LXX. Suicer, however, follows Suidas in regarding the word as quite general; he also quotes Zonaras’ definition, “Quod offertur ἀφαίρεμα dicitur, quod a toto mactatæ animantis corpore abstractum sit.” Balsamon, according to the same authority, makes it the portion which was severed from the carcase of the victim and set apart for the Priest (i.e., the heave-offering, Lev. vii. 14, 32).
+- Rom. xi. 33.
+- The Jewish Sacrifices had a deep inner meaning and mystery. In a limited sense they may be called Sacraments of the future Atonement, which they prefigured and appealed to. But only in a limited sense can they be so called, because they did not convey grace to the soul, but only appealed to the grace to come; and so the Sin-offerings of the Law are only said to cover, not to take away sin. They removed the spiritual disqualification for worship; but they did not restore full Spiritual Communion with God. Still they were not altogether unhallowed or useless like those of the heathen, inasmuch as they did point forward and plead the merits of the One true Sacrifice.
+- Isa. xiii. 3.
+- Mal. iv. 2.
+- The Greek here is very obscure. The meaning seems to be that which Nicetas suggests, viz.:—that our Lord in coming to earth and becoming Incarnate did not in His Divine Nature leave Heaven, but was, while still here on earth in His own words, “The Son of Man Which is in Heaven.”
+- Christ is “a blessed crown of goodness” according to the saying of David, Thou shalt bless the crown of the year with Thy goodness (Ps. lxv. 11). The idea of a year is taken from the Sun; that of the crown from the year (for the year is a circle guarded with four seasons), and from the circle again equality. Therefore the crown is Christ, as adorning and beautifying the minds of believers. But the year of Goodness was that time when Christ moved by goodness was declaring the Gospel, as Isaiah saith of Him, “He hath sent Me to preach the Gospel to the poor, to proclaim the acceptable year of the Lord” (Isa. lxi. 1, 2). Thus the Crown is on every side equal. For if one draw a line from the upper side to the lower, and the same in a transverse direction, all the intervals will be equal. And the Crown is like itself, because its figure is seen alike on every side, for on every side it is seen as a round. Therefore Christ as to His Humanity is called a Crown of Righteousness, as composed of all the virtues, and having no end of His goodness and righteousness; and of that righteousness one quality is equality, that is, it allows neither excess nor defect. For excess and defect do not arise from virtue and righteousness, but from fault and unrighteousness (Nicetas).
+- Isa. liii. 4.
+- Heb. iv. 15.
+- Matt. xxv. 33.
+- Judith v. 6.
+- Ps. cxxxviii. 9.
+- We are to part with leaven for seven days (Exod. xii. 15), that is, with sin for the whole week of this life. The number Seven Days signifies the passing of time which revolves in weeks. And this number is mystical, because it is virgin and signifies virginity and the angelic life; for it alone, as arithmeticians teach, of all the numbers within the decade, is neither a multiple nor a measure, and also contains in itself the Four and the Three. For there are four elements of the world, and the Trinity is their Creator. He calls it co-ordinate with the world, because the world was made in seven days, and again because when seven thousand years are completed the end of the world is to come (Nicetas). S. Augustine (Civ. Dei. c. ii. 31) says that the number Seven often stands for the Universe, because it is made up of Four which is altogether even (2 and 2 the sum of two even numbers) and Three which is altogether uneven (1 and 1 and 1).
+- Isa. vi. 6.
+- Luke xii. 49.
+- Ephes. iv. 26.
+- S. Gregory does not mean to say that our Lord’s death was actually hastened by violent actions on the part of the Jews, which we know was not the case; but that they were anxious that it should take place before the Sabbath began. The two thieves, who were still living, received the coup de grace from the Roman soldiers, who broke their legs; but our Lord, much to their astonishment was dead already, so this course was not taken with Him, but His side was pierced with a spear.
+- Matt. vii. 6.
+- Exod. xxxii. 20.
+- Gen. xix. 17.
+- Matt. xi. 20.
+- Isa. v. 8.
+- Mark x. 21.
+- Jer. v. 8.
+- Col. iii. 5.
+- Matt. iii. 4.
+- The expression is often used in the LXX. to represent the word דודג, translated A Band, especially in 2 Kings.
+- Job xxxviii. 3.
+- Ps. xviii. 32.
+- Ib. xciii. 1.
+- Ib. civ. 2.
+- Eph. v. 14.
+- Exod. iii. 5.
+- Matt. x. 9.
+- Isa. lii. 7.
+- Gen. iii. 15.
+- Luke x. 19.
+- Ps. cxxii. 2.
+- ἐξελθεῖν c. acc. loci; a very rare use, but found in classical authors.
+- Exod. xi. 2.
+- Ps. ix. 6.
+- Hag. ii. 8.
+- Matt. xx. 14.
+- Luke xvi. 9.
+- Gen. xxxi. 19.
+- Exod. xiii. 20.
+- Ib. xiv. 21.
+- Exod. xiv. 28.
+- Ib. xvi. 15.
+- Ib. xvii. 6.
+- Ib. xvii. 10, 11.
+- Josh. iii. 15, 16.
+- Ib. x. 13.
+- Ib. vi. 20.
+- Ib. xxiv. 12.
+- Gen. xxii. 11, &c.
+- Have we not here the germ of the idea, afterwards known as the Scotist, that the Incarnation was the purpose of God independently of the Fall, for the perfecting of Humanity; but that the Passion and death of Incarnate God were the direct result of the sin of man?
+- Num. xxi. 9.
+- Hos. xiii. 14 and 1 Cor. xv. 55.
+- Heb. xii. 22.
+- Luke xxi. 20–24.
+- Ps. lxiv. 32.
+- Heb. xiii. 15 and x. 20.
+- Mark xv. 21.
+- Luke xxiii. 42.
+- Isa. liii. 12.
+- Luke xxiii. 43.
+- Rev. ii. 5.
+- Luke xxiii. 52.
+- 1 John i. 7.
+- John xix. 39.
+- Ib. xx. 11, etc.
+- Ib. xxi. 17.
+- Ib. xx. 3, 4.
+- Ib. xx. 25.
+- 1 Pet. iii. 19.
+- Luke xxiv. 51.
+- Ps. xxiv. 7, 10.
+- Isa. lxiii. 1.
+- This passage, to nearly the end of c. XXVII., is taken from the Oration on the Nativity, cc. XIII–XIV.
+- John x. 11.
+- John v. 35.
+- Hos. iv. 13.
+- Luke xv. 4, 5.
+- Ib. xv. 8, 9.
+- Ib. i. 23; iii. 9, 29.
+- A reminiscence of S. Luke i. 17.
+- Matt. iii. 11.
+- John xiii. 4, 5.
+- Matt. xxiii. 12.
+- Luke xiii. 10, etc.
+- Mark ii. 15, 16.
+- Luke xv. 2.
+- John viii. 48.
+
+## QA G018 omitted heading-only source pages
+
+Recorded: 2026-05-24T18:44:26Z
+
+The following source pages were removed from the primary chapter lane because they contained only frontmatter and headings after cleanup. Source URLs remain here and in the manifest/source cache; no source wording was discarded.
+
+- `chapters/chapter_001.md` — Select Orations of Saint Gregory Nazianzen. — https://ccel.org/ccel/schaff/npnf207.iii.html

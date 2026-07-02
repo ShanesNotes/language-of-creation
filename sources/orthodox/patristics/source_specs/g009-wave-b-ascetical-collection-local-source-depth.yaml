@@ -1,0 +1,174 @@
+campaign_id: G009-WAVE-B-ASCETICAL-COLLECTION-LOCAL-SOURCE-DEPTH
+title: G009 Wave B ascetical and collection local source-depth declarations
+description: List-only local source-depth declarations for John Climacus, Isaac, Desert
+  Fathers, and Philokalia source-map work; no cleanup execution in G009.
+declaration_mode: source_depth_or_local_sidecar_review
+execution_policy: list_only_for_G009; do_not_run_as_cleanup_campaign_without a later
+  story-specific review because most targets already have manifests
+defaults:
+  lane: patristics
+  adapter: direct_pages
+  rights_status: user_rights_approved
+  source_trust_tier: 2
+  no_ingestion_performed: true
+  translation_context: local_source_depth_review_only
+  genre: source_depth_anchor
+  language_original: grc
+  language_text: en
+  translator: ''
+  edition: Local raw/downloaded source sidecars mapped in G008
+  source_urls:
+  - https://example.invalid/g009-local-source-depth-placeholder
+  download_urls:
+  - https://example.invalid/g009-local-source-depth-placeholder
+  notes_policy: source-depth declaration only; later execution must preserve existing
+    notes/editorial boundaries
+works:
+- candidate_id: CAND-0137
+  saint: John Climacus
+  saint_slug: john-climacus
+  recognized_by_evidence:
+  - source: Orthodox Church in America Lives of the Saints
+    url: https://www.oca.org/saints/all-lives/2022/03/30
+    accessed_at: '2026-05-24'
+    evidence: OCA commemorates Venerable John Climacus of Sinai, author of The Ladder.
+  authorship_tier: tier_a_direct
+  work_title: Ladder of Divine Ascent source-depth and step-boundary review
+  work_slug: ladder-source-depth
+  target_dir: patristics/john-climacus/ladder-of-divine-ascent
+  existing_manifest_path: patristics/john-climacus/ladder-of-divine-ascent/manifest.yaml
+  pdf_raws:
+  - .local/patristics_raw/g010/john-climacus/ladder-of-divine-ascent-english.pdf
+  - .local/patristics_raw/g010/john-climacus/ladder-of-divine-ascent-english.txt
+  source_urls:
+  - https://orthodox-europe.org/wp-content/uploads/2020/03/Ladder-of-Divine-Ascent-English.pdf
+  download_urls:
+  - https://orthodox-europe.org/wp-content/uploads/2020/03/Ladder-of-Divine-Ascent-English.pdf
+  translator: Archimandrite Lazarus Moore
+  edition: Orthodox Europe PDF mirror / local text layer
+  source:
+    pages:
+    - title: Ladder source PDF landing
+      url: https://orthodox-europe.org/wp-content/uploads/2020/03/Ladder-of-Divine-Ascent-English.pdf
+- candidate_id: CAND-0136
+  saint: Isaac the Syrian
+  saint_slug: isaac-the-syrian
+  recognized_by_evidence:
+  - source: Orthodox Church in America Lives of the Saints
+    url: https://www.oca.org/saints/lives/2019/01/28/100333-saint-isaac-the-syrian-bishop-of-nineveh
+    accessed_at: '2026-05-24'
+    evidence: OCA commemorates Saint Isaac the Syrian, Bishop of Nineveh.
+  authorship_tier: tier_a_direct
+  work_title: Mystic Treatises source-depth and caveat review
+  work_slug: mystic-treatises-source-depth
+  target_dir: patristics/isaac-the-syrian/mystic-treatises
+  existing_manifest_path: patristics/isaac-the-syrian/mystic-treatises/manifest.yaml
+  pdf_raws:
+  - .local/patristics_raw/g010/isaac-the-syrian/isaac-of-nineveh-mystic-treatises-djvu.txt
+  - .local/patristics_raw/g010/isaac-the-syrian/isaac-of-nineveh-mystic-treatises.pdf
+  - .local/patristics_raw/g010/archive-metadata/isaac-metadata.json
+  language_original: syr
+  source_urls:
+  - https://archive.org/details/IsaacOfNinevehMysticTreatises
+  download_urls:
+  - https://archive.org/details/IsaacOfNinevehMysticTreatises
+  translator: A. J. Wensinck
+  edition: Archive.org Mystic Treatises local PDF/text sidecars
+  source:
+    pages:
+    - title: Isaac Archive.org source landing
+      url: https://archive.org/details/IsaacOfNinevehMysticTreatises
+- candidate_id: CAND-0138
+  saint: Desert Fathers
+  saint_slug: desert-fathers
+  recognized_by_evidence:
+  - source: Source title page
+    url: https://stmichaeltravis.org/wp-content/uploads/2023/02/Sayings-of-the-Desert-Fathers-Alphabetical.pdf
+    accessed_at: '2026-05-24'
+    evidence: 'The source identifies the work as The Sayings of the Desert Fathers:
+      The Alphabetical Collection.'
+  - source: Received collection lane
+    url: patristics/local_archive_blockers.md
+    accessed_at: '2026-05-24'
+    evidence: The archive treats the Alphabetical Collection as a tier_c received
+      Desert Fathers collection.
+  authorship_tier: tier_c_received_collection
+  work_title: Alphabetical Sayings Ldysinger source alignment
+  work_slug: alphabetical-sayings-ldysinger-source-alignment
+  target_dir: patristics/desert-fathers/sayings-alphabetical-collection
+  existing_manifest_path: patristics/desert-fathers/sayings-alphabetical-collection/manifest.yaml
+  pdf_raws:
+  - .local/patristics_raw/g014/desert-fathers/ldysinger-00a_start.htm
+  - .local/patristics_raw/g014/desert-fathers/ldysinger-00b_nav.htm
+  - .local/patristics_raw/g014/desert-fathers/ldysinger-01_Introd_alpha-gamma.htm
+  - .local/patristics_raw/g014/desert-fathers/ldysinger-02_delta-iota.htm
+  - .local/patristics_raw/g014/desert-fathers/ldysinger-03_kappa-nu.htm
+  - .local/patristics_raw/g014/desert-fathers/ldysinger-04_xi-pi.htm
+  - .local/patristics_raw/g014/desert-fathers/ldysinger-05_rho-omegai.htm
+  - .local/patristics_raw/g014/desert-fathers/stmichaeltravis-sayings-alphabetical.pdf
+  - .local/patristics_raw/g014/desert-fathers/stmichaeltravis-sayings-alphabetical.txt
+  - .local/patristics_raw/g014/desert-fathers/desert-fathers-alphabetical-cleaning-manifest.jsonl
+  - .local/patristics_raw/g014/desert-fathers/archive-normal-access-probe.json
+  genre: sayings_collection_source_depth
+  language_original: grc/copt/syr
+  source_urls:
+  - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/01_Introd_alpha-gamma.htm
+  - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/02_delta-iota.htm
+  - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/03_kappa-nu.htm
+  - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/04_xi-pi.htm
+  - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/05_rho-omegai.htm
+  download_urls:
+  - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/01_Introd_alpha-gamma.htm
+  - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/02_delta-iota.htm
+  - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/03_kappa-nu.htm
+  - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/04_xi-pi.htm
+  - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/05_rho-omegai.htm
+  translator: Benedicta Ward / Ldysinger source alignment sidecars
+  edition: Ldysinger Apophthegmata pages plus existing local PDF/text sidecars
+  source:
+    pages:
+    - title: Ldysinger introduction/alpha-gamma
+      url: http://www.ldysinger.com/@texts/0400_apophth/greek_alph/01_Introd_alpha-gamma.htm
+    - title: Ldysinger delta-iota
+      url: http://www.ldysinger.com/@texts/0400_apophth/greek_alph/02_delta-iota.htm
+    - title: Ldysinger kappa-nu
+      url: http://www.ldysinger.com/@texts/0400_apophth/greek_alph/03_kappa-nu.htm
+    - title: Ldysinger xi-pi
+      url: http://www.ldysinger.com/@texts/0400_apophth/greek_alph/04_xi-pi.htm
+    - title: Ldysinger rho-omega
+      url: http://www.ldysinger.com/@texts/0400_apophth/greek_alph/05_rho-omegai.htm
+- candidate_id: CAND-0139
+  saint: Philokalia authors
+  saint_slug: philokalia-authors
+  recognized_by_evidence:
+  - source: Philokalia received anthology source page
+    url: https://jbt.name/library/orthodoxy/philokalia.pdf.html
+    accessed_at: '2026-05-26'
+    evidence: The source page maps the local Philokalia anthology raw package; per-author
+      recognition remains in existing segment manifests.
+  authorship_tier: tier_c_received_collection
+  work_title: Philokalia anthology volume-level source map
+  work_slug: philokalia-volume-source-map
+  target_dir: patristics/philokalia-authors/philokalia-anthology-source-map
+  pdf_raws:
+  - .local/patristics_raw/g010/philokalia/philokalia-complete-text.pdf
+  - .local/patristics_raw/g010/philokalia/philokalia-complete-text-djvu.txt
+  - .local/patristics_raw/g010/philokalia/source-page.html
+  - .local/patristics_raw/g010/archive-metadata/philokalia-metadata.json
+  - .local/patristics_raw/g012/philokalia/Philokalia-Complete-Text.epub
+  - .local/patristics_raw/g012/philokalia/philokalia-pdftotext-layout.txt
+  - .local/patristics_raw/g012/philokalia/philokalia-pdftotext-layout-deduped.txt
+  genre: anthology_source_map
+  language_original: grc
+  language_text: en/grc
+  source_trust_tier: 5
+  source_urls:
+  - https://jbt.name/library/orthodoxy/philokalia.pdf.html
+  download_urls:
+  - https://jbt.name/library/orthodoxy/philokalia.pdf.html
+  translator: Philokalia translators; per-segment manifests remain authoritative
+  edition: Local Philokalia PDF/text/EPUB source package mapped in G008
+  source:
+    pages:
+    - title: Philokalia source table of contents
+      url: https://jbt.name/library/orthodoxy/philokalia.pdf.html

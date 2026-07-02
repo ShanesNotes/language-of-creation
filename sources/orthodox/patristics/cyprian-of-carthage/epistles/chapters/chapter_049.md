@@ -1,0 +1,22 @@
+---
+title: Maximus and the Other Confessors to Cyprian, About Their Return from Schism.
+author: Cyprian of Carthage
+work: Epistles
+source: ANF05 (CCEL public-domain source layer)
+source_url: https://ccel.org/ccel/schaff/anf05.iv.iv.xlix.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-26T04:02:58Z'
+no_ingestion_performed: true
+sequence: 49
+---
+
+# Maximus and the Other Confessors to Cyprian, About Their Return from Schism.
+
+Epistle XLIX.
+
+Maximus and the Other Confessors to Cyprian, About Their Return from Schism.
+
+Argument.—They Inform Cyprian that They Had Returned to the Church.
+
+Maximus, Urbanus, Sidonius, and Macharius, to Cyprian their brother, greeting. We are certain, dearest brother, that you also rejoice together with us with equal earnestness, that we having taken advice, and especially, considering the interests and the peace of the Church, having passed by all other matters, and reserved them to God’s judgment, have made peace with Cornelius our bishop, as well as with the whole clergy. You ought most certainly to know from these our letters that this was done with the joy of the whole Church, and even with the forward affection of the brethren. We pray, dearest brother, that for many years you may fare well.

@@ -1,0 +1,50 @@
+saint: Evagrius Ponticus
+saint_slug: evagrius-ponticus
+recognized_by_evidence:
+- source: Documenta Catholica Omnia Evagrius index
+  url: https://www.documentacatholicaomnia.eu/20_20_0345-0399-_Evagrius_Ponticus.html
+  accessed_at: '2026-05-24'
+  evidence: Source index maps Evagrius Ponticus writings; Orthodox reception is caveated in manifest attribution
+    tier.
+authorship_tier: tier_b_traditional
+work_title: De vitiis quae opposita sunt virtutibus
+work_slug: de-vitiis-quae-opposita-sunt-virtutibus
+genre: ascetical_text
+language_original: grc
+language_text: grc
+translator: ''
+edition: Documenta Catholica Omnia / Migne Patrologia Graeca excerpts
+translation_context: original_language_text_no_translation_generated
+source_urls:
+- https://www.documentacatholicaomnia.eu/04z/z_0345-0399__Evagrius_Ponticus__De_vitiis_quae_opposita_sunt_virtutibus__MGR.pdf.html
+download_urls:
+- https://www.documentacatholicaomnia.eu/02g/0345-0399,_Evagrius_Ponticus,_De_vitiis_quae_opposita_sunt_virtutibus,_MGR.pdf
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 3
+file_layout: single
+raw_files:
+- path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_vitiis_quae_opposita_sunt_virtutibus,_MGR.pdf
+  sha256: 208a63bfc458a6b91ac9df021af69dbb37e7f248ae70dc6b7d62fe77161c4e36
+  bytes: 1038278
+- path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_De_vitiis_quae_opposita_sunt_virtutibus,_MGR.txt
+  sha256: 74c83dbecda3d8a0d13e4305a99196b29447b57de9182fae83a8c710528a529e
+  bytes: 38559
+cleaned_files:
+- path: text.md
+  sha256: a0cbbcd92df7a8f09c5ca04e9b38beb10dbd98d21f07aca876df4aa911bab5ff
+- path: notes.md
+  sha256: 4819fee9fd0bd8972089c47720a66b24f9917d8f5b409d3152b1b12fb1f11a9a
+cleanup_status: cleaned
+cleanup_operations:
+- documenta_catholica_omnia_pdf_downloaded
+- pdftotext_layout
+- dco_page_chrome_removed
+- markdown_normalized
+notes_policy: source notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Evagrius is promoted with Orthodox-reception caveat as tier_b_traditional/user-requested
+  ascetical source material.
+generated_at: '2026-05-24T14:41:08Z'

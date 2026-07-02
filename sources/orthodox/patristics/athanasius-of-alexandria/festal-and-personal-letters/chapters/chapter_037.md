@@ -1,0 +1,24 @@
+---
+title: First Letter to Lucifer.
+author: Athanasius of Alexandria
+work: Festal and Personal Letters
+source: 'NPNF2-04 Athanasius: Select Works and Letters (CCEL)'
+source_url: https://ccel.org/ccel/schaff/npnf204.xxv.iii.iv.v.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-24T17:55:20Z'
+no_ingestion_performed: true
+sequence: 37
+---
+
+# First Letter to Lucifer.
+
+Letter L.—First Letter to Lucifer.
+
+To our lord, and most beloved brother the Bishop and Confessor Lucifer. Athanasius greeting in the Lord.
+
+Being well in body by God’s favour, we have now sent our most beloved deacon Eutyches, that your most pious holiness, as is much desired by us, may be pleased to inform us of the safety of yourself and those with you. For we believe it is by the life of you Confessors and servants of God that the state of the Catholic Church is renewed; and that what heretics have assayed to rend in pieces, our Lord Jesus Christ by your means restores whole.
+
+For although the forerunners of Antichrist have by the power of this world done everything to put out the lantern of truth, yet the Deity by your confession shews its light all the clearer, so that none can fail to see their deceit. Heretofore perhaps they were able to dissimulate: now they are called Antichrists. For who can but execrate them, and fly from their communion like a taint, or the poison of a serpent? The whole Church everywhere is mourning, every city groans, aged bishops are suffering in exile, and heretics dissembling, who while denying Christ have made themselves publicans, sitting in the Churches and exacting revenue. O new kind of men and of persecution which the devil has devised, namely to use such cruelty, and even ministers as the agents of evil. But although they act thus, and have gone all lengths in pride and blasphemy, yet your confession, your piety and wisdom, will be the very greatest comfort and solace to the brotherhood. For it has been reported to us that your holiness has written to Constantius Augustus; and we wonder more and more that dwelling as it were among scorpions you yet preserve freedom of spirit, in order, by advice or teaching or correction, to bring those in error to the light of truth. I ask then, and all confessors join me in asking, that you will be good enough to send us a copy; so that all may perceive, not by hearsay only but by letters, the valour of your spirit, and the confidence and firmness of your faith. Those who are with me salute your holiness. I salute all those who are with you. May the deity ever keep you safe and sound and mindful of us, most beloved lord, and true man of God.
+
+Upon receiving this letter, blessed Lucifer sent the books which he had addressed to Constantius; and when he had read them Athanasius sent the following letter:

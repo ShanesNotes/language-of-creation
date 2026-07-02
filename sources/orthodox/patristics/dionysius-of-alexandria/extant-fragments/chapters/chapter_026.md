@@ -1,0 +1,18 @@
+---
+title: From the Fourth Book.
+author: Dionysius of Alexandria
+work: Extant Fragments
+source: ANF06 (CCEL public-domain source layer)
+source_url: https://ccel.org/ccel/schaff/anf06.iv.iii.i.iv.viii.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-26T04:16:16Z'
+no_ingestion_performed: true
+sequence: 26
+---
+
+# From the Fourth Book.
+
+From the Fourth Book.
+
+14. Even as our mind emits from itself a word,—as says the prophet, “My heart hath uttered forth a good word,”—and each of the two is distinct the one from the other, and maintaining a peculiar place, and one that is distinguished from the other; since the former indeed abides and is stirred in the heart, while the latter has its place in the tongue and in the mouth. And yet they are not apart from one another, nor deprived of one another; neither is the mind without the word, nor is the word without the mind; but the mind makes the word and appears in the word, and the word exhibits the mind wherein it was made. And the mind indeed is, as it were, the word immanent, while the word is the mind breaking forth. The mind passes into the word, and the word transmits the mind to the surrounding hearers; and thus the mind by means of the word takes its place in the souls of the hearers, entering in at the same time as the word. And indeed the mind is, as it were, the father of the word, existing in itself; but the word is as the son of the mind, and cannot be made before it nor without it, but exists with it, whence it has taken its seed and origin. In the same manner, also, the Almighty Father and Universal Mind has before all things the Son, the Word, and the discourse, as the interpreter and messenger of Himself.

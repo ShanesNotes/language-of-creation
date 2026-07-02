@@ -1,0 +1,70 @@
+saint: Athanasius of Alexandria
+saint_slug: athanasius-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/201540/05/02/101269-saint-athanasius-the-great-patriarch-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Athanasius of Alexandria; this batch records a normally downloadable public
+    CCEL/NPNF source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: On the Councils of Ariminum and Seleucia
+work_slug: on-the-councils-of-ariminum-and-seleucia
+genre: dogmatic_historical_treatise
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-04 Athanasius: Select Works and Letters (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf204.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.pdf
+source_page_count: 4
+source_page_sha256: a25b41389689bd813a333ee42855a7f5744aef65a92be63f4106e9dd6dcc4d5e
+source_pages:
+- title: On the Councils of Ariminum and Seleucia. (De Synodis.)
+  url: https://ccel.org/ccel/schaff/npnf204.xxii.ii.html
+- title: History of the Councils.
+  url: https://ccel.org/ccel/schaff/npnf204.xxii.ii.i.html
+- title: History of Arian Opinions.
+  url: https://ccel.org/ccel/schaff/npnf204.xxii.ii.ii.html
+- title: On the Symbols 'Of the Essence' And 'Coessential.'
+  url: https://ccel.org/ccel/schaff/npnf204.xxii.ii.iii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf204.pdf
+  sha256: de5e95573b7910292b4b07c02b5cfd834fe63dd5daf4056e9a947c96cb81bc75
+  bytes: 11963985
+- path: .local/patristics_raw/g017/athanasius-of-alexandria/on-the-councils-of-ariminum-and-seleucia/raw_manifest.json
+  sha256: 74598aeea3b4e4efa025ef869b55b318aaadd76d2d042330bb5438cb69f2c4bb
+  bytes: 1117
+cleaned_files:
+- path: chapters/chapter_002.md
+  sha256: 402c3f1759273bf30c050635338a264898301359c9658f26664ae718df8d9af4
+- path: chapters/chapter_003.md
+  sha256: 597a63d2fe5b46ff20f3d6b2c026694d1e489094d829e6133f085ed8fe1f098a
+- path: chapters/chapter_004.md
+  sha256: 34dbbf980828b20fe88e78881590323e4084271c0ea1ea5be94623acc4357faa
+- path: notes.md
+  sha256: cf010f1471393041b878d69a70c38e608564451b010b2c0bd8c60ee500928c09
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g018_heading_only_primary_pages_pruned_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Athanasius of Alexandria in a public-domain CCEL/NPNF translation.
+generated_at: '2026-05-24T17:55:20Z'
+content_qa:
+  heading_only_chapters_pruned: 1
+  checked_at: '2026-05-24T18:44:26Z'
+  run_id: G018

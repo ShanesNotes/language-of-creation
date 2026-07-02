@@ -1,0 +1,2892 @@
+---
+title: "Notes for Homilies on the Gospel of John"
+work: "Homilies on the Gospel of John"
+note_type: "source_and_translator_notes"
+generated_at: "2026-05-24T13:22:16Z"
+---
+
+# Notes for Homilies on the Gospel of John
+
+- Source extraction generated from public HTML pages on 2026-05-24.
+- Attribution note: Direct homilies of Saint John Chrysostom in public-domain NPNF translation.
+- Translator/editor/source notes are kept here when detected; the chapter files preserve source wording as text.
+
+## Notes from chapter_002: John 1.1
+
+- φιλοσοφίας.
+- πατρίδος.
+- One ms. “not even distinguished by name had he not been of it. His,” &c.
+- [On the other hand, the facts that John’s father Zebedee had hired servants, that his mother Salome aided in the support of Jesus, that John was acquainted with the high-priest, and seems to have possessed a home in Jerusalem into which he took the mother of our Saviour after the crucifixion, prove that he was not the poorest among the fishermen, but in tolerably good circumstances. Comp. Mark ii. 20; Luke v. 10; viii. 3; Mark xvi. 1; John xviii. 15; xix. 27.—P.S.]
+- ἰ διώτης.
+- ἀ γράμματος.
+- See above, p. 2 [4]. [From one ms. in the Bened. ed.—P.S.]
+- βίον.
+- Empedocles said this. Vid. Diog. Laert. viii. 2. ῎ Ηδη γάρ ποτ̓ ἐγὼ γενόμην κοῦρός τε κόρη τε Θάμνος τ̓ οἵωνός τε καὶ ἐξ ἁλὸς ἔμπυρος ἰχθύς.
+- οὐδὲ ὄναρ.
+- Lit. “quenching.”
+- τὴν μεγίστην ῞Ελλαδα.
+- ἀ νήπλωται.
+- Plat. Apol. Socr. § 1, in init.
+- μετέωρον.
+- al. “to you.”
+- ἴ λιγγιάσαντας.
+- al. “rub off.”
+- al. “is set.”
+- al. “hence.”
+- ὑ ποθέσεις.
+- al. “their.”
+- al. “to be thankful.”
+- al. “to change.”
+
+## Notes from chapter_003: John 1.1
+
+- ἔ ρανον, a feast to which all the guests contributed.
+- al. “study.”
+- al. “beginning.”
+- i.e. Man is more tractable than brutes, the words of the Spirit more powerful than words of reason.
+- al. “one ever and through all time.”
+- τὰ ὄντα are opposed to τὰ γενόμενα in the Platonic philosophy. The reading here should be γενητῇ for γεννητῇ, as in the ms. Baroc. no. 210, in the Bodl. Library. Our Lord is γεννητὸς ἀγενητῶς.
+- al. “trifle not.”
+- al. “is now contained in them.”
+- προφορικὸν.
+- ἐ νδιάθετον.
+- ὑ πόστασιν.
+- ἀ γένητον.
+- γενητός.
+- κτισθεὶς.
+- οἰκονομία signifies all that Christ did and suffered on earth for the salvation of mankind. Vide Euseb. Hist. Ecc. i. 1, Not. 11, ed. Heinichen.
+- ἐ ξουσία.
+- οὕτω τὰ πράγματα ᾠκονόμει.
+- al. “and Christ, simply a Man.”
+- “made,” E.V.
+- παρείληπται ἐπὶ τῆς οἰκονομίας, “adopted in reference to.”
+- προαιώνιος.
+- συγκατάβασις.
+- ἀ γέννητον.
+- τὴν πρὸς αὐτὸν ἀπαραλλαξίαν.
+- al. “love of rule.”
+- ἀ λείφει.
+- προέτειναν.
+- i.e. gave up their salvation rather than offend others.
+- κατακρημνίζεται.
+- al. “but it may be seen from this.”
+- δόξα.
+- κενοδοξία, lit. “empty glory.”
+- εὐγενεία, “high birth.”
+
+## Notes from chapter_004: John 1.1
+
+- οἰκονομίας.
+- αἰῶνος.
+- λόγον.
+- οὐσία ἐνυπόστατος.
+- προελθοῦσα.
+- ἀ παθῶς.
+- ὑ ποστάσει.
+- al. “God with God.”
+- χρονικὴ.
+- νοητῶν.
+- ἀ τοπώτερα.
+- φύσέως.
+- τὸ αὐτὸ δὴ τοῦτο ἔστιν οὕτως ὡς ἐκείνῃ οὐσίᾳ πρέπον ἦν.
+- διάστημα.
+- μσον.
+- ἀ ναβαλλόμεθα, “put off.”
+- LXX. ἔ στιν.
+- τὸ, al. ὁ.
+- γίνεται.
+- Heathens.
+- ἄ νωθεν, “a parte ante.”
+- ἀ πὸ τοῦ αἰῶνος.
+- συνεχῶς.
+- συγκροτεῖ, al. συγκρατεῖ.
+- λατρεύειν.
+- ̔ Ελληνικὸν.
+- δραπετεύσει.
+- ἄ ρχειν χειρῶν ἀδίκων.
+- τρόπος.
+- τρόπου τὸ εἶδος.
+
+## Notes from chapter_005: John 1.3
+
+- i.e. the visible creation.
+- ὁ ρατὸν.
+- νοητὸν.
+- ἐ κκυλίσθη, lit. “been rolled away.”
+- γεγονε.
+- δημιουργίας.
+- ἐ κ περιουσίας.
+- αὐτοζωή.
+- Sav. and ms. Bodl. προῃρῆσθαι.
+- ἐ ξήγησιν.
+- ὑ φορμοῦντα, lit. “blockading.”
+- i.e. the things of the invisible world, opposed to ὁ ρατὰ.
+- Or, through διὰ.
+- ἐ κ.
+- ἐ ν ᾧ.
+- ἐ ν.
+- i.e. applied alike to the different Persons in the Holy Trinity.
+- ἄ ρχεται.
+- Or, “Gospels,” Acts xvii. 28.
+- Isa. xi. 10 , as quoted Rom. xv. 12; Rev. xxii. 16.
+- 1 Cor. iii. 11.
+- σύνθεσιν.
+- ἐ νυπόστατος.
+- κοινὸν προύκειτο.
+- Lit. “having been in death.”
+- βουλήσει καὶ γνώμῃ.
+- τρυφῆς, “spiritual enjoyment.”
+- ἀ γωνίας.
+- εὐσχημόνως, “decently.”
+- πλεονεξίας.
+- ἰ ταμευόμενοι.
+- ἐ πισπασώμεθα.
+- ἀ κτῖνα.
+
+## Notes from chapter_006: John 1.6
+
+- τὰ κατεπείγοντα.
+- al. προηγόρευται, “is foretold.”
+- Vid. supra, Hom. iv. 3.
+- ἀ παραλλαξία vid. supra, Hom. iii. 4 ad fin.
+- i.e. to Θεοῦ.
+- ἰ λιγγιῶν, “dizzy.”
+- [καὶ πρὸς αὐτὸν], perhaps “and with reference to him (the Baptist), Sav. al. καὶ πρὸς σέ.
+- περιπίπτειν.
+- αὐτοῦ ἣν μαρτυρεῖ περὶ ἐμοῦ G. T.
+- δἰ ὑμᾶς (not in G. T.)
+- γνήσιος, “genuine.”
+- τῶν πολλῶν.
+- εὐκολωτέρα.
+- ἠ φάνισε.
+- Lit. “unapproachable encounter of that light.”
+- ἐ πραγματεύσατο.
+- ὁ μόφυλοι.
+- ὑ φορμοῦν.
+- al. “goes on and instills.”
+- πολιτεία.
+- al. “living worthily of.”
+
+## Notes from chapter_007: John 1.9
+
+- ὑ φαίνει.
+- al. “let us imitate.”
+- θεωρημάτων.
+- νῦν.
+- μετὰ ταῦτα
+- ὑ περακοντίσαι.
+- al. “holds.”
+- πάθη.
+- αἰώνων.
+- ἀ παύγασμα.
+- Hom. ii. 4.
+- κατανυγῶμεν.
+- Slightly varied from LXX.
+- al. “forgiven.”
+- ἐ ντεύξεσιν.
+- λύσιν τῶν ἡμαρτημένων.
+
+## Notes from chapter_008: John 1.9
+
+- ἐ θελοκακοῦντες.
+- προαιώνιον.
+- Paul of Samosata, Bishop of Antioch, denied the Personality of our Lord before His Birth of the Virgin Mary. His opinions were condemned, and himself deposed, at the second Council of Antioch, A.D. 270.
+- Zenobia, Queen of Palmyra, who supported Paul against the Catholics after his deposition.
+- προστετηκὸς, “melted to.”
+- χυδαῖον.
+- θαυμαστοὶ.
+- οἰκονομήσοντα, lit. “would dispense as He did dispense.”
+- μετ̓ ἀδείας.
+- al. “for they had both heard His voice, and seen Him, but not in the flesh.”
+- i.e. that the power which maintains the universe is a power opposed to the True God. The Gnostics accounted for the existence of evil, by supposing an evil Principle, to which they attributed the creation and support of the material world. The opinions here spoken of were maintained by Basilides, Valentinus, Marcion, Manes, and other supporters of that heresy.
+- χαρακτηρίζειν.
+- ῞Αγις (δίκαις G. T.).
+- θολοῖ from θολὸς, “the ink of the cuttle fish.”
+- προστετηκέναι.
+- γνησίως, perhaps “as befits a rightful heir.”
+- al. ἀ μβλυτέραν, “duller.”
+- καθάπαξ.
+- προσηλώσας.
+- ἐ κεῖ.
+- Or “with much openness,” i.e. before angels and men.
+
+## Notes from chapter_009: John 1.11
+
+- al. “the dispensing.”
+- δυσανασχετῶν
+- “lied unto me.” LXX.
+- al. “conversing with.”
+- ἄ νω καὶ κάτω
+- ἀ νελίττοντες, “unrolling.”
+- πολιτείας.
+- ̔ Ελλήνων.
+- κηδεμονίας.
+- παῤῥησίας.
+- τοῦ Θεοῦ G. T.
+- al. “again.”
+- al. “he does all things that he may empty.”
+- al. “may relax.”
+- τῶν ̔Ελληνίκων.
+- διαστροφή.
+- al. “then.”
+- φιλοσοφεῖν.
+- ᾅ δου.
+- γεέννης.
+- “Unclean,” LXX.
+- 1 Tim. iii. 6, 7 (partially quoted).
+- κρίμα, “condemnation,” E.V.
+- al. “calculating.”
+- ἐ πᾶραι.
+- ὑ ποσκελίσαι (a gymnastic term like the preceding).
+
+## Notes from chapter_010: John 1.11
+
+- δεσποτείας, i.e. “the law of master and slave.”
+- κυρίους.
+- al. “submit.”
+- al. “hear.”
+- al. “they.”
+- al. “For, when the former way is disregarded, the introduction of the second is necessary.” Ben.
+- “Writings,” al. “trouble.”
+- al. “as those.”
+- al. “settled state.”
+- al. “beyond all thought.”
+- στηλιτεύεσθαι. lit. “set on a pillar.” al. στίζεσθαι, “be branded.”
+- ἐ κπομπεῦσαι.
+- ἄ νω καὶ κάτω.
+- παρουσία, commonly so used in N.T.
+- al. “there is reason to wonder that.”
+- παροινήθεντος, “insulted by men heated with wine.”
+- al. “sets them in brief before us in these words.”
+- ἀ νέπαφον.
+- ἀ πλῶς.
+- i.e. of Baptism.
+- Lit. “bloods.”
+- παστάδος.
+- al. “think.”
+- ἐ μπαροινοῦντας.
+- ἰ ταμοὺς.
+
+## Notes from chapter_011: John 1.14
+
+- al. “let him mark what is clear, &c.”
+- al. “very plain.”
+- al. “to be contradictory.”
+- διακωδωνίσαντες, “having tried by ringing.”
+- ἁ πλῶς.
+- ἐ κ παρέργου.
+- συνέδρια.
+- ἀ ποτείνεσθαι.
+- μυρία.
+- i.e. having come to the assembly.
+- ἀ φοσιωσάμενοι.
+- al. “for the day.”
+- γνήσιος.
+- al. “descent.”
+- al. “possesses.”
+- μετέπεσεν, “fall from what It was into.”
+- al. “truly impious.”
+- The Docetæ, who maintained that our Lord appeared only to act and suffer in the Flesh, and that His Body was a phantom. Perhaps they are the heretics specially alluded to by St. John, 1 Ep. iv. 2, and 2 Ep. 7.
+- οὐσιώθη.
+- μεταπεσεῖν.
+- Lit, “tabernacling.”
+- Lit. “which tabernacles.”
+- ἑ νώσει.
+- συναφείᾳ.
+- ἀ φράστου.
+- al. “seek not accurately.”
+- al. “ineffable mystery.”
+- κατορθώματα.
+- al. “let us.”
+- παρεγγυάσαντες.
+- ἀ ναπέμψωμεν.
+
+## Notes from chapter_012: John 1.14
+
+- πρώην
+- φιλοστοργίας.
+- al. “speaking.”
+- παραρρυῆναι.
+- al. “that it was not otherwise than by.”
+- συντρόφου.
+- ἄ κρατον.
+- Morel. “make the intolerable (brightness) of his countenance bearable to them.”
+- ἐ σκήνωσεν.
+- [were glorified.]
+- παρανοίξαντες.
+- al. “all but saying.”
+- al. “and Master.”
+- παράστησαι.
+- Morel. “and heavenly multitudes appearing on earth of Angels ministering.”
+- al. “coming together.”
+- ἐ πτερώθησαν, “made winged.”
+- μετέωροι.
+- al. “nature.”
+- “Throughout,” E.V.
+- ἐ γκαλυψάμενος.
+- al. “and death itself.”
+- τοὺς μεμήνοτας.
+- σαγηνεύσασα from σαγήνη, “a seine net.”
+- al. “brought them out.”
+- πάθη.
+- al. “we.”
+- στοιχείοις.
+- i.e. His Crucifixion.
+- al. “then again.”
+- al. “a certain irresistible and divine.”
+- Or “of their whole nature.”
+- οὗτοι κἀκεῖνοι (G. T.).
+- al. “how.”
+- προστασία.
+- There are places where he allows that the prayers of others may avail a man in the Judgment, when they are the consequence of his good deeds. See on Statues, Hom. ii. § 17.
+
+## Notes from chapter_013: John 1.15
+
+- al. “nothing.”
+- al. “is.”
+- al. “shall be.”
+- al. “this may be learnt from Ezekiel.”
+- al. “in a far greater way.”
+- Lit. “wipe out.”
+- al. “very much a servant.”
+- al. “and others again with these.”
+- πολιτείας.
+- λήμη, al. λύμη, “defilement.”
+- al. “said to.”
+- No such passage is extant in Josephus. Probably the place alluded to is Antiq. b. xviii. c. 5, § 2, where the destruction of the troops of Herod the tetrarch by Aretas is attributed to the death of John the Baptist.
+- Ben. “the war through which the city of the Jews, which was once the mother city, is no city.”
+- al. “raises.”
+- Morel. καὶ πάντα τὰ αὐτοῦ ὄντως ἀνεζήτη, ὡς καὶ περὶ τῆς ἀώρου ἡλικίας τῆς σφαττομένης.
+- al. “produce.”
+- Morel. inserts “hence, away with the thought.”
+- al. “of babes.”
+- al. “would not so.”
+- al. “because the many.”
+- γέγονεν.
+- al. “those therefore.”
+- Morel. “as obeying it in all things: but they who yet moved below, needed also many other (things), because of their groveling on the ground, and being wrapt.”
+- al. “all the.”
+- al. “men for inst.”
+- ὑ ποστολὴ.
+- Lit. “shaded over.”
+- Morel. and ms. Savile reads προστιθέασι τῇ πτήσει πάλιν καὶ … πλείονα συνάπτουσιν.
+- al. “make believe.”
+- Matt. iii. 11, and Luke iii. 16.
+- Some mss. add, “but being able to possess the souls of the many with much fearlessness.”
+- al. “Christ Himself.”
+- σχῆμα.
+- Ben. “provoked (to curiosity) by.”
+- Matt. iii. 11 not verbally quoted.
+- Not found in Matt.
+- γενόμενος ἔμπροσθεν.
+- πρῶτος ἢν.
+- ὑ πάρξεως.
+- οὐσιώσεως.
+- al. “the reference is.”
+- al. “has magnified.”
+- al. “not much ground.”
+- al. “more soaring.”
+- lit. “flourished.”
+- ἔ λεον. St. Chrysostom plays on the word, which was pronounced nearly as ἔ λαιον, “oil.” Thus on 2 Tim. ii. 25, Hom. vi.
+- the “service,” λειτουργία.
+- al. “only such.”
+- τὰ δευτερεῖα προσενεγκών. St. Chrysostom implies, that the offering of Cain was not of his best.
+- εἶδος.
+- ἐ λεημοσύνη, (lit. “mercifulness,”) whence our alms.
+- Morel. “sit down in the heavenly bride-chamber.”
+
+## Notes from chapter_014: John 1.16
+
+- μεθεκτἡν δωρεὰν.
+- al. “little.”
+- or, “just so much.”
+- lit. “salt.”
+- or, “sight,” ἐ κεῖθεν.
+- in Orig. “the house of Israel and Judah.”
+- in Orig. “their.”
+- al. “with black on white colors.”
+- or, “from above.”
+- ἀ ναστοιχειωθέντες, made up of fresh elements.
+- So Morel. Ben. and ms. in Bodleian. Savile reads οὐ πολλὴν.
+- μείζονος πολιτείας.
+- or, “purify yourselves,” φοιβάσεσθε.
+- Perhaps from Deut. xviii. 10.
+- al. “sung.”
+- Morel. and ms. in Bodleian read the passage thus: “are holy, but the (Holiness) of God is greater than their holiness, and surpassing, as in comparison with us, so also with the powers which are above us.”
+- κατορθωμάτων.
+- al. “stronger.”
+- al. “our.”
+- παραχαράτοντας.
+- al. “clearly.”
+- al. “accused.”
+- al. “see.”
+- Morel. and ms. in Bodleian, read, “and the adoption through the Spirit, given to us.”
+- οἰκονομίας.
+- al. “having from a few learned the whole.”
+- αὐτὸς αὐτὸ γίγνεται.
+- al. “senseless.”
+- αἰῶνα.
+
+## Notes from chapter_015: John 1.18
+
+- εἰς σύνεσιν מַשְׂכִּיל Maschil, σύνεσις, intellectus, et ut Hieron. reddit, eruditio, aliqui, erudiens, vel intellectum præstans. Lorin. in tit. Ps. 31 (32).
+- Some mss. read “silver, and search for it as treasure; He would not have said Search, &c.”
+- γνωστῶς.
+- Augus. De Civ. Dei, lib. 16, 39.
+- lit. “been likened.”
+- al. “only singing.”
+- al. “they shall answer again.”
+- ἐ ξαίρετον.
+- al. therefore saith (Paul), “Who was manifested in the flesh,” for the manifestation, &c.
+- al. “many say.”
+- ἄ γρυπνον.
+- al. “many prophets.”
+- περιουσίας, al. “exactness.”
+- ἐ νδιαιτᾶσθαι.
+- τρέφεσθαι, al. στρέφεσθαι, versari.
+- lit. “uses.”
+- lit. “He Who Is.” Another reading of the passage is, “if he were asked…and should answer, he is bidden to say that, &c.”
+- ἀ νάρχως καὶ ἀϊδίως.
+- al. “allows to be applied.”
+- ἄ νω καὶ κάτω.
+- ἐ ξηγήσατο.
+- or, “Messenger.”
+- μεγάλης βουλῆς ἄγγελος. The LXX. version of the titles of Christ, Isa. ix. 6.
+- φιλοσοφίαν.
+- ὁ μόσκηνος, “tent-fellow.”
+- al. “care.”
+- al. “let us then so care for our neighbors, as not neglecting each his own flesh.”
+- ἀ νῆκεν.
+- ὁ μοτίμως.
+- al. “passions.”
+- al. “union with Him.”
+
+## Notes from chapter_016: John 1.19
+
+- ἐ πτοημένοι.
+- al. “these therefore.”
+- Morel, “in like manner one may see in Luke, (iii. 16 ,) John saying to those who reasoned concerning him whether he was the Christ, that “One mightier than I cometh,” and by his answer again removing such a suspicion.”
+- διακρούεσθαι.
+- ἐ τύρευον.
+- Morel. and ms. in Bodl. “seest thou how, disguising what they had, they add.”
+- ὑ ποσκελίσαι.
+- Morel. and ms. in Bodl. “they attempt to involve him in an accusation, compelling him.”
+- al. “will ye.”
+- τὴν δόξαν τοῦ πέμψαντος αὐτὸν, G. T.
+- ἐ ξέστη.
+- “is preferred,” E.V.
+- Morel. and ms. in Bodl. “for thus Paul speaks of the saints concerning whom he writes, ‘of whom,’ etc.”
+- Morel. and ms. in Bodl. “boldly speaking out, (ἀ παυθαδιαζομένους,) say that, &c.”
+- Ecclus. x. 12 , LXX. ἀ νθρώπου ἀφισταμένου ἀπὸ τοῦ K. Eng. ver. “when one departeth.”
+- παῤῥησίας.
+- or, “received them before.”
+- al. “pass them on.”
+- ἄ θροον.
+- ἀ ληθεῖς διαθήκαι.
+- διάδοχοι κλήρων.
+
+## Notes from chapter_017: John 1.28,29
+
+- al. “how then doth he this? adding and saying.”
+- al. “to redeem.”
+- ἀ πόφασιν.
+- or, “of any other man.”
+- χορηγία.
+- συνεχῶς.
+- ἔ πελκον.
+- εὐγνωμονέστερον.
+- al. “were thought worthy.”
+- σύλληψιν.
+- al. “mind.”
+- al. “have made room for others.”
+- lit. “Greeks.”
+- λόγων ὑποθέσει.
+- ὑ πόθεσις.
+- παρήχθημεν.
+- al. “irrational.”
+- “uprightly,” E.V.
+- al. “to hear.”
+
+## Notes from chapter_018: John 1.35—37
+
+- al. “want of taste.”
+- νεώσει.
+- al. “a kind of”
+- πεπιλημένην.
+- Morel and ms. in Bodleian, “much more would the disciples have been thus affected, and when they had come would have been subdued by His words.”
+- al. “to release ourselves from.”
+- i.e. their baptism.
+- al. “depart.”
+- al. “even any.”
+- ἀ εὶ.
+- τὸ ἐξαίρετον.
+- or, “stomachs.”
+- al. “is retained.”
+- Morel. reads: καὶ ὑποψίας ἦν μετὰ τὸ κήρυγμα λοιπόν.
+- al. “these same.”
+- Morel. and ms. in Bodl. “this also may be seen with Paul.”
+- ἐ υβατεύων.
+- λογισμὸν.
+- al. “for the present.”
+- i.e. with the foxes and birds.
+- al. “the door.”
+- πάρεργα.
+- Morel. and ms. in Bodl. “and David also glances at this, saying.”
+- ἐ ξίτηλον.
+- δείλην.
+- ναυτιῶμεν.
+- ὑ πογραφὰς.
+- μαλάττεσθαι.
+
+## Notes from chapter_019: John 1.41,42
+
+- ἐ νδεὴς.
+- αὐτάρκης.
+- Ben. Morel. and ms. in Bodl. read the passage thus: “For this cause also marriage is arranged, in order that what is wanting,” &c.
+- καθάπερ οὖν καὶ θνητὴν γενομένην. Ben. and ms. in Bodl. read, ὡ ς αὔτην ἔχειν και θ. γ.
+- εἰλικρινοῦς.
+- al. “shared.”
+- Morel. and ms. in Bodl. “conversed with them, when they straightway followed and abode with Him.”
+- Ben. Morel. and ms. in Bodl. “he showed hence, for he both establishes the wisdom,” &c.
+- ἄ νωθεν.
+- ὠ δινούσης.
+- al. “has appeared.”
+- Anointed one.
+- ἐ κεῖνον.
+- τὸ τυχόν.
+- i.e. those mentioned above, v. 40 , who were present when St. John Baptist gave his testimony, one of whom was Andrew.
+- al. “consider.”
+- al. “reproving with earnestness.”
+- αὐθεντίας.
+- al. “And I say unto thee, ‘Thou art Simon, thou shalt be called Cephas, which is by interpretation a stone.’”
+- ὅ περ δήπου καὶ ̔Ηλίας πεποίηκε, and there are no various readings. Savile has in the margin ὅ περ οὖν καὶ ̔Ηλία. We may venture to read “ἡ Λεία,” as he praises her for this, Hom. lvi. on Genesis. “Observe how she gave names to those she bore, not lightly nor at random.”
+- ἐ πιδίδοναι.
+- al. “the being called.”
+- al. “more ready.”
+- al. “consider at least.”
+- ἀ φίημι.
+- al. “to use.”
+- χρήματα.
+- al. “more.”
+
+## Notes from chapter_020: John 1.43,44
+
+- παντὶ τῷ μεριμνῶντι ἔνεστί περισσόν. In the next sentence Morel. Ben. and most mss. read ὅ θεν καὶ ἔπεισί μοι. Savile ὅ θ. οὐδὲ ἔπ. μ. which seems the better reading.
+- μεμερινημένην.
+- ἀ κριβὴς.
+- or, “rule.”
+- al. “this.”
+- προοιμίων.
+- εὐτονίαν.
+- βεβήκοτα.
+- ὡ ς ἄνθρωπον ἐξήταζεν. So Morel. and mss. in Bodleian. Savile and the Bened. read ὡ ς ἄνθρωπος, “he enquired as a man.”
+- ἄ νωθεν.
+- ἐ πιεικείαν.
+- One ms. reads, οὐ γὰρ εἴπεν, ἄνωθέν σε οἶδα, καὶ τὸν τρόπον, καὶ τὴν ἐπ.
+- ἵ να μάθῃ. Savile conjectures ἵ να μάθῃς, but without authority.
+- πρόῤῥησιν.
+- ἀ κρίβειαν.
+- Ben. Conj. καλοῦντι for καλῶν τις. “But if he mind not when he calls.”
+- ἄ ριστον.
+- προαιρέσει.
+
+## Notes from chapter_021: John 1.49,50
+
+- Morel. and ms. in Bodleian read the passage thus: πολλοὶ τῶν ἀναγινωσκόντων τὸ ῥητὸν τοῦτο διαποροῦντες φάσι· τί δήποτε Πέτρος κ.τ.λ.
+- al. “led forward.”
+- Matt. xiii. 24, 25 , slightly varying from G. T.
+- The reading is different in G. T.
+- al. “and all that took place after His birth.”
+- This is the common reading, but the passage ( Luke ii. 51 ) is not so found in G. T.; Morel. and ms. in Bodleian read: τοῦτο καὶ ὁ Λουκᾶς ἡμῖν δείκνυσι λέγων· ἡ δὲ Μαριὰμ συνετήρει τὰ ῥήματα πάντα συμβάλλουσα ἐν τῇ κ.
+- i.e. as she spoke at the marriage.
+- σφοδρότερον.
+- lit. “hanging on the hearing.”
+- [and tiresome] Morel.
+- ἀ κούοντες τὸν λόγον τοῦ Θεοῦ, G. T.
+- or “next to,” μετὰ ; with acc.
+- [the Virgin] Morel. and ms.
+- Δεσπόσυνοι, Eus. H. E. i. 7.
+- al. “relationship.”
+- lit. “Greeks.”
+- al. “apply.”
+
+## Notes from chapter_022: John 2.4
+
+- κομῶντα.
+- al. “our.”
+- lit. “numb,” al. “be weary.”
+- οὐδεὶς ἐπίασεν αὐτόν, G. T.
+- Ben. Morel. and ms. in Bodl. read: ἀ λλὰ διὰ τῶν οὕτως εἰρημένων τοῦτο δηλῶσαι κ.τ.λ.
+- Morel. and ms. in Bodl. read: ἀ λλὰ ̓Ιωάννης ἐνταῦθα τὸ Οὔπω ἤκει ἡ ὥρα μου εἰσάγει τὸν Χριστὸν λέγοντα δεικνὺς ὅτι κ.τ.λ.
+- al. “beside.”
+- This passage is wanting in the ms. in Bodleian.
+- βαλεῖν, G. T.
+- al. “wisely.”
+- ἁ πλῶς.
+- ἐ πιῤῥίπτειν.
+- Morel. and ms. in Bodl. read: δἰ ὁ καὶ τὴν ὑπακοὴν ἀναβάλλεται.
+- lit. “clips round.”
+- ὑ ποκειμένων.
+- al. “impeach.”
+- ἀ ντιλάβεσθαι.
+- διακονίαν.
+- al. “examined.”
+- lit. “showed.”
+- lit. “flowing away.”
+- διαῤῥεῖν.
+- τὸ ἐπεστυμμένον, “astringency.”
+- διασπώμενος.
+- lit. “has burst his stomach.”
+- χορηγίαν.
+- ἀ ποξύει, “abrades.”
+- λιτὴ.
+- lit. “children of phys.”
+- ἐ νδεία.
+- φιλοσόφου.
+
+## Notes from chapter_023: John 2.11
+
+- ἀ φορμῆς.
+- or “sacred enclosure,” σηκῶ.
+- al. “words.”
+- Morel. and ms. in Bodl. read the passage thus: κινῶ, πᾶσιν ἀνθρώποις ὁμοίως ἀρμόζοντα, καὶ πᾶσιν ἐπιτήδειον πάθεσιν.
+- πολυειδὴς.
+- Morel. and ms. in Bodleian read: οὕτω τοῖς θείοις λόγοις προσβάλλωμεν, καὶ οὕτω μετὰ συντετριμμένης σφόδρα τῆς διανοίας κ.τ.λ.
+- Morel. and ms. in Bodleian read: τὶ γὰρ ἄτοπον προσκεῖσθαι ἐν Κανᾷ, καὶ μὴ ἀρχὴν εἶναι ταύτην τῶν τοῦ ̓Ιησοῦ σημείων.
+- [admired and believed] Morel. and ms.
+- ἐ πισύρεσθαι.
+- Luke xix. 46 , ὑ μεῖς ἐποιήσατε κ.τ.λ. G. T.
+- lit. “called it.”
+- Or, “that He did this.” ὅ θεν εἰκὸς δεύτερον τοῦτο γεγενῆσθαι. al. πεποιηκέναι
+- or, “adversary of God.”
+- or, “base persons,” ἀ γοραίων.
+- τὴν πρὸς αὐτὸν συμφωνίαν.
+- ἁ πλῶς.
+- εὐγνώμονες.
+- al. “took to Him.”
+- ὕ πουλον.
+- al. “were proposed to.”
+- Savile, ̔ Ο Θεὸς, “whether He was the One God”; but the article is not found in Ben. Morel. or mss.
+- [ὅ ταν ὑψωθῶ] Ben.
+- αὐτῇ [γενεᾷ] G. T.
+- al. “were drawn away.”
+
+## Notes from chapter_024: John 2.23
+
+- εἰς τὸ ὄνομα αὐτοῦ, G. T.
+- ἀ κριβέστεροι, al. ἀ σφαλέστεροι.
+- πάντα [πάντας, G. T.].
+- εὐρίπιστοι.
+- μὴ ὁ νόμος ἡμῶν κ.τ.λ. G. T.
+- ̓ Ιησοῦν, G. T.
+- περὶ τὸν Χ.
+- Φαρισαίους, G. T.
+- στρέφεται.
+- ἐ νεργούμενον αὐτὸν.
+- μετριάζων.
+- al. “of truth.”
+- or, “laver.”
+- ψυχικὴ, “belonging to the natural life,” opposed in N.T. to πνευματική.
+- or, “strike.”
+- ἄ νωθεν (“again,” or “from above”).
+- lit. “introduces.”
+- Ben. transposes the clauses.
+- ἰ λιγγιᾷ.
+- ψυχικὸς.
+- lit. “shook.”
+- al. “dreadful darkness.”
+- ἐ μπαθῆ.
+- λήμης.
+- lit. “with.”
+- νεῦρα.
+
+## Notes from chapter_025: John 3.5
+
+- ἀ ποδίδωσι.
+- al. [by you].
+- διαξαίνομεν
+- lit. “things in heaven.”
+- ἀ ψῖδας.
+- i.e. unbaptized.
+- ἀ πόφασις.
+- σύμβολον.
+- or, “which is below.”
+- al. “this.”
+- i.e. submit to the teaching of faith concerning them.
+- διεστράφη.
+- κατὰ τὰ εἰρημένα. This seems to be the best reading, and is found in Morel. Ben. and mss. Savile reads the passage thus: τὸ σῶμα ; τὰ εἰρημένα λογισμῷ μὲν εὐρεῖν, κ.τ.λ.
+- παρὰ.
+- ὑ πεκεῖτο στοιχεῖον.
+- τὸ πᾶν, i.e. the fabric of the human body.
+- i.e. the new man.
+- ὁ τελῶν εἰς τὸ σῶμα.
+- ἥ νωσε.
+- δίαιταν.
+- αἰὼν.
+- al. “were the first-fruits of.”
+- καταστάσεως.
+- ἐ φίκεσθαι.
+- παχύτατα.
+- νοητῆς.
+- γεννήσεως.
+- Morel. and ms. in Bodl. “but if it is impossible to reply to these questions, how shall it not be more impossible to speak concerning the unseen and far higher Generation? or rather, how is it not superfluous to demand reasons,” &c.
+- λοχείας.
+- al. “of Christ.”
+- ἀ ναγκαία καὶ ἀπαραίτητος.
+- [as it is allowed me from above] Morel.
+- θεῖα τελεῖται ἐν αὐτῷ σύμβολα. So in Euseb. Hist. Ecc. x. 3. Baptism is said to be σωτηρίου πάθους ἀπόῤῥητα σύμβολα. See also Rufinus. de Constant. 9. 9.
+- Morel. “having been immersed below, is hidden wholly once for all.” [The whole passage is important for the patristic view of the mode of baptism.—P.S.]
+- πάλιν.
+- πολιτείαν.
+- al. “the delight.”
+- i.e. “were we twins.”
+- ὑ περορίας.
+- ἀ ποτηγανιζομένῃ.
+
+## Notes from chapter_026: John 3.6
+
+- al. “precious.”
+- τρυφὴν.
+- κατασκευὴ.
+- or, “begotten.”
+- οὐσίαν.
+- or, “from above.”
+- φωνὴν.
+- or, “spirit.”
+- lit “of bloods,” as in c. i. 13.
+- τρόποι.
+- οὐ λαμβάνετε, G. T.
+- lit. “shouting.”
+- lit. “tie the feet of.”
+- or, “unpleasing.”
+- κράζειν.
+- φιλοσοφίαν.
+
+## Notes from chapter_027: John 3.12,13
+
+- al. “touch.”
+- καθεῖναι.
+- i.e. the new Birth.
+- i.e. how is this connected with what has gone before?
+- τὸ πᾶν.
+- i.e. of the Passion.
+- i.e. the Crucifixion.
+- νοητοῦ.
+- θηρίων.
+- ἐ γγὺς τοῦ τύπου.
+- al. “clearly and openly.”
+- ἀ νυπαρξιὰν.
+- πάλιν.
+- lit. “sweetly.”
+- ὑ πόθεσιν.
+- al. “the hungry.”
+
+## Notes from chapter_028: John 3.17
+
+- [εἰς τὸν κόσμον, G. T.]
+- ἵ να σωθῆ ὁ κόσμος δἰ αὐτοῦ, Γ. Τ.
+- τὰ ἡμέτερα
+- αἰωνας
+- or, “laver.”
+- μυσταγωγίαν
+- Morel. “he then will be more severely punished who has sinned after grace.”
+- προθεσμίαν ἀπολογίας
+- τῇ δοξῇ αὐτοῦ. G. T.
+- εἰς αὐτὸν, G. T.
+- or, “condemned,” E.V.
+- lit. “walls off.”
+- Morel. “therefore they fled to their own hurt.”
+- lit “flaccid.”
+- ἐ πισκώπτων
+- ἐ ν φιλοσοφίᾳ
+- φιλοσοφοῦντα
+- al. “doctrine.”
+- παρεσαλεύθησαν
+- al. “shifted themselves.”
+- ὑ πογράψας. al. ἐ πιγράψας
+- or, “glory.”
+- or, “thou sayest.”
+- i.e. his one great object.
+- κρίνεσθαι
+- παρυφέστηκε
+- κόπτεσθαι
+
+## Notes from chapter_029: John 3.22
+
+- διάθεσιν
+- ̓ Ιουδαίου τινός. This reading is found in the Complut. and in most of the Greek commentators: the plural in G. T., Vulgate, and Latin writers.
+- παρακνίζειν
+- Morel. “but he speaks in a manner reservedly.”
+- ἐ χαρισάμην
+- c. i. 27
+- al. “implied.”
+- or “affairs.”
+- So Savile and mss. Morel.’s reading has the same sense, but is less clear and concise.
+- or, “obey.”
+- i.e. “if they believed not.”
+- al. “vainglory.”
+- Ben. “so does it everywhere extend.”
+- ἀ ξίαν
+- al. “of men.”
+
+## Notes from chapter_030: John 3.31
+
+- ὅ σα ἐπᾴδει
+- ἐ παντλεῖ, lit. “foments.”
+- ἄ νω καὶ κάτω στρέφετε
+- ὃ ἑώρ καὶ ἤκ τοῦτο μ. G. T.
+- i.e. the credibility of Christ.
+- ἐ γνώρισα ὑμῖν, G. T.
+- μαρτυροῦμεν, G. T.
+- or, “at the comm. of the Gospel.”
+- τοῦ Θεοῦ λόγου
+- or, “he.”
+- ἀ τελεστέρων
+- οὐδὲ ὄναρ μετέχοντας, al. οὔδενα λόγον ποιουμένους
+- ἀ πολογήσομαι
+- εὐδοκίμησιν
+
+## Notes from chapter_031: John 3.35,36
+
+- lit. “condescension.”
+- διακρατοῦμεν
+- [ἐ ὰ ν μὴ ᾖ δεδ. αὐτῷ.] G. T.
+- ἄ νωθεν, G. T.
+- al. “of the mention of punishment.”
+- i.e. believing.
+- lit. “sits upon.”
+- ὠ θῶν
+- ὁ Κύριος, G. T.
+- lit. “cut out.”
+- τῆς ὑπὲρ ἡμῶν σωτ
+- οἰκονομῶν τὰ ἀνθρώπινα
+- i.e. without an object, ἁ πλῶς
+- or, “became.”
+- [οὐκ ἀπεστάλην] G. T.
+- [βάλλειν] G. T.
+- Morel. “having thus hinted that which he wished, he again begins, saying, Jesus therefore cometh,” &c.
+- This account does not agree with the history, (2 Kings xv. 29, 30 ,) but there is no other reading.
+- i.e. the Egyptians.
+- βαρβάρους
+- lit. “started away from.”
+- lit. “registered.”
+- al. “truly little.”
+- εὐσεβείαν
+- βάναυσον καὶ ὑγρὸν
+- lit. “introducing.”
+- or “active.”
+- παρέργως
+- ἀ ριστοποιοῦνται. See on Stat. Hom. ix. 1, and note
+- πάρεργον
+- al. “having departed.”
+- ἄ θροον
+- al. “so great.”
+- συνεστάλθαι
+- ἐ κάθητο [ἐ καθέζετο] G. T.
+- ἐ πὶ τῇ πηγῇ
+- ὡ ς ἔτυχεν
+- al. “had not yet come.”
+- al. being asked for water by Christ; for, “Give Me to drink,” the Evangelist tells us, was what Christ said to her. What then saith she? “How is it,” &c.
+- al. “sin.”
+- i.e. custom.
+- al. “introduction.”
+- i.e. conversion.
+- i.e. of salvation.
+- Κύριε, “Sir,” E.V.
+- διέσυρε
+- al. “not even he.”
+- al. “having seen.”
+- or, “coolness.”
+- ἀ ποκναίοντες, al. ἀ ποκνοῦντες
+- al. “to enter in.”
+- c. vii. 49. al. “is not this people,” &c.
+- al. “an account.”
+- al. “live only for the present,” κατὰ τὸ π
+- al. “incorrupt.”
+
+## Notes from chapter_032: John 4.13,14
+
+- al. “saith the same now.”
+- al. “some flourishing.”
+- al. “as quenching easily.”
+- al. “of God.”
+- al. “leads up.”
+- or, “to remember.”
+- or, “see clearly.”
+- al. “things given.”
+- κατηχεῖν
+- εὐγνώμονος
+- al. “readiness.”
+- ὁ ἐρχόμενος πρός με, G. T.
+- al. “not finite.”
+- ἔ λεγχον
+- or, “is the work of.”
+- οἰκειοῦσθαι
+- al. “to be hidden.”
+- al. “the thing which.”
+- καὶ ὑμ. λέγετε, G. T.
+- παρέλκον
+- πυκτίον
+- al. “this Law was not given.”
+- i.e. on the Day of Pentecost.
+- al. “the reality of the matters.”
+- lit. “nature of sin.”
+- al. “the actions,” i.e. of the Gospel.
+- Morel. [let us prepare].
+- al, “it were meet to be.”
+- Morel. “beholding the devil shamed by means of the Divine oracles, and greatly striving.” Below Morel. reads, “run to such a sight.”
+- σκάμματα, διαύλους, λαβὰς, terms of the wrestling school. σκάμμα, the place dug out for the exercise, hence the exercise itself. δίαυλος, the double course. λαβὴ, the gripe of the wrestler. Thus of Job, on Stat. Hom. i. 16; of the Three Children, ib. Hom. iv. 8, &c.
+- This clause is not found in Ben.
+- al. “of the Eternal Goods.”
+
+## Notes from chapter_033: John 4.21,22
+
+- διαβαλεῖν, al. διαλαβεῖν, al. διαπερᾶν
+- ὑ μεῖς λέγετε, G. T.
+- πολὺ μέγα
+- πάρελκον
+- al. “favor.”
+- al. “at this rate.”
+- al. “removed (her) reasoning from such things.”
+- συγκροτεῖ
+- ὑ πόθεσιν
+- lit. “removing this.”
+- al. “truth.”
+- or, “this.”
+- The passage is read differently in the ms. in Bodl. “not willing them to continue in those ancient (practices).”
+- al. “by these means.”
+- al. “in spirit. where? in,” &c.
+- ms. in Bodl. “this is to worship in truth.”
+- ἀ πηγόρευσε
+- ms. in Bodl. “the law of Moses.”
+- ᾧ ἀπόκειται
+- al. “this.”
+- ἐ σαγήνευσε
+- ms. in Bodleian, “for, saith the Evangelist, Peter looks on the disciple.”
+- ἐ ξαίρετον
+- κορυφαῖος
+- al. “all places.”
+- Σίμων ̓Ιωνᾶ, G. T.
+- i.e. St. Peter loved his Lord, and therefore we infer that he was loved of Him; of St. John Scripture speaks expressly, as being “the Disciple whom Jesus loved.”
+- al. “all.”
+- μετριάζωμεν
+- τὸ εὐόλισθον
+- al. “that sinneth.”
+- ἀ δρανὴς
+- δραπετεύοντα
+
+## Notes from chapter_034: John 4.28,29
+
+- ὃ ς οὐ λαμβάνει κ.τ.λ. G. T.
+- Ben. “in a higher degree.”
+- al. “by grace.”
+- i.e. to their infirmity.
+- al. “more fearful.”
+- ἠ ρώτων. E.V. prayed: Ben and ms. in Bodl. ἠ ρώτων ἐνταῦθα παρεκαλοῦν ἐστὶ, τῇ ἐγχωρίῳ αὐτῶν φωνῇ
+- ms. in Bodl. “our salvation.”
+- i.e. given by means of things which are objects of experience. ὑ πογραφὴ πείρας, al. πείρα
+- εὐκολία, al. ῥ αστώνη
+- al. “by this.”
+- There is no authority for a different reading, but it seems to be rightly conjectured by Savile and Ben. that the names “Daniel” and “David” should be transposed. The proverb is that used by David, 1 Sam. xxiv. 13 , and the other passage alluded to may be Dan. xii. 10 , “the wicked shall do wickedly.” ms. in Bodl. reads, ἀ νομία ἐκ βαβυλῶνος for ἐ ξ ἀνόμων πλημμελεία
+- al. “more.”
+- al. “awaits.”
+- ms. in Bodl. “alluding to these.”
+- ms. in Bodl. “as soon as they heard the woman they believed, for they,” &c.
+- ms. in Bodleian reads here, “and be more careful than thy (present) self.”
+- ms. in Bodl. reads, “My Heavenly Father will also forgive you, but if ye forgive not, neither will He forgive you.”
+- καταχωννύμενα
+- i.e. sins done after Baptism.
+- Εἰς πῦρ ξαίνοντι. Plat. Legg. vi. p. 750. “And like,” &c. is not in the text of Savile.
+- al. “speaking evil.”
+- al. “four hundred.”
+- or, “confess to Thee.”
+
+## Notes from chapter_035: John 4.40—43
+
+- lit. “brought up with.”
+- al. “to be.”
+- Ben. “that coming.”
+- κηδεμονίας
+- al. “elected.”
+- al. “instituted.”
+- i.e. of Redemption. πᾶσαν τὴν πραγματείαν συνεστήσατο
+- al. “them,” i.e. the Prophets.
+- al. “seeking.”
+- ἀ γνωμοσύνην
+- ἐ πὶ διορθώσει
+- ms. in Bodl. reads, “and why say I of a lost world? of a world which was in evils great exceedingly.”
+- or, “messengers.”
+- al. “suppose.”
+- i.e. who had wrought deliverances.
+- ms. in Bodl. “and this is, that ‘ a prophet hath no honor in his own country. ’”
+- ms. in Bodl. reads, “and why, saith some one, went He again to Cana?”
+- al. “brings on.”
+- al. “witnesses it.”
+- θαυμάζων
+- Mark ix. 24 [not found in St. Luke].
+- ms. in Bodl. adds, “of things belonging to carefulness.”
+- ἐ κ παρέργου
+- i.e. in a true believer.
+- Morel. “and regarded only what was taking place concerning his son.”
+- ἄ νω καὶ κάτω
+- οἴκοθεν
+- ms. in Bodl. reads, “He said this as (He said) to the disciples, ‘ Believe, ’” &c.
+- ἐ γὼ ἐν τῷ Πατρὶ καὶ ὁ Πατὴρ ἐν ἐμοί. G. T. and Ben.
+- ἐ νεργείας
+- διέκυψε
+- lit. “been aroused.”
+- εὐλαβεστέρους
+- al. “are stanch.”
+- al. “all.”
+- al. “from.”
+
+## Notes from chapter_036: John 4.54; 5.1
+
+- lit. “distracting.”
+- lit. “wonder.”
+- al. “feasts.”
+- προβατικὴ κολυμβήθρα [ἐ πὶ τῇ π. G. T.].
+- [ἀ σθενούντων] G. T. and Ben.
+- ὑ πογράφει, al. προϋπ
+- al. “harm the faith of the hearers.”
+- ἀ πὸ κηδείας, Num. v
+- lit. “faith of,” al. “the gift of.”
+- Morel. and ms. in Bodl. “have more power to lead by the hand than the archetypes.”
+- al. “afar.”
+- al. “hindrances.”
+- ἐ πὶ τῇ ἐνεργείᾳ, al. “at the coming down.”
+- λύει
+- al. “teach.”
+- al. “lay in wait.”
+- i.e. the manifest hopelessness of his being able to go down first into the pool.
+- ἐ νάρκα
+- al. “the kind.”
+- al. “worth.”
+- Morel and ms. in Bodl. “but hear also the explanation, for this we will now say for love of you. What then,” &c.
+- ἀ ργίας
+- τρυφᾷν
+- Morel. and ms. in Bodl. “therefore I have done that which remained to do, I have encompassed (or clothed) you with labors and toils.”
+- al. “thoughtest thou.”
+- Some mss. read, “was it then meet to work without toil? yea,” &c.
+- i.e. during the abode in Paradise.
+- or, “releases.”
+
+## Notes from chapter_037: John 5.6,7
+
+- al. “held by.”
+- or, “throw him down.”
+- lit. “the tragedy.”
+- al. “endurance.”
+- al. “and go to thine house.”
+- ἔ σφιγξε
+- i.e. not by real eating, ἁ πλῶς
+- The reference seems to be to Luke viii. 55
+- φαντασιοκόπος
+- Morel. and mss. read, “as He did in the case of the blind men, (Matt. ix. 28 ,) saying, ‘ Believe ye, ’” &c.
+- Morel. and ms. in Bodl. read, “for having heard that with authority, and as one commanding, He said to him, ‘ Arise, ’” &c.
+- Morel and ms. “who had commanded, ‘ Arise, ’” &c.
+- Morel and ms. “accusing, as the Evangelist shows by what follows, saying, ‘ And on the same day was the Sabbath. The Jews therefore said unto him that was cured, It is the Sabbath day, it is not lawful, ’” &c.
+- al. “not only disregarded.”
+- lit. “theater.”
+- see p. 132.
+- ἐ ξέκλινεν ἐξένευσεν, G. T. and Mor.
+- i.e. that which Jesus did.
+- al. “pain.”
+- ἐ πᾴδοντος
+
+## Notes from chapter_038: John 5.14
+
+- Sav. omits “because we are sensible of the infirmity.”
+- al. “learn.”
+- Ben. and ms. in Bodl. read the passage thus: “For the chastisement was of itself sufficient…but when not being sobered by the application of punishment, he again dares the same things, such an one will reasonably suffer some penalty, calling this as he does upon his own self.”
+- al. “have been punished here.”
+- al. “at this.”
+- ἐ φόδιον γίγνεται. So Euseb. H. E. viii. 10, ἐ φ. τῆς εἰς τὴν ζωὴν εἰσόδου
+- lit. “there.”
+- al. “from loose living,” ῥ αθυμίας
+- See p. 129.
+- al. “from another reason.”
+- al. “chased thence by all.”
+- ἀ προσώπως, i.e. not referring to Himself.
+- σφίγξαι
+- al. “proofs.”
+- ἰ διαζόντως
+- Jericho was taken on the seventh day by command of God. Josh. vi. 4, 15
+- lit. “weldeth.” συγκροτεῖ. Sav. conjectures συγκρατεῖ, but the word is not uncommon for holding together a system.
+- εἰς κλίβανον, G. T.
+- Matt. xii
+- πρᾶγμα
+- τῆς αὐτῆς γνώμης ἀπόφασίς, i.e. in saying that He was making Himself “equal to the Father,” the Evangelist asserts a truth which had before been signified by His breaking the Sabbath, and saying that God was His Father.
+- al. “given.”
+- lit. “to clench.”
+- i.e. nothing by Himself.
+- al. “testifies.”
+- ἀ νεγχώρητον
+- τὸ ἀπαράλλακτον
+- γνώμης
+- ̓ Εκεῖνος, G. T.
+- Morel. and ms. in Bodl., “that the ‘ likewise ’ (τὸ ὁμοίως) may remain.”
+- καθυφεὶς
+- ἀ γνώμοσι
+- al. “heal.”
+- ἐ νεργείαν
+- διάπλασιν
+- lit. “Greeks.”
+- τῆς οὔσης sub. ὁ δοῦ
+- i.e. as well as of earthly things.
+
+## Notes from chapter_039: John 5.23,24
+
+- βεβηλοῦνται
+- τὴν φύσιν ἄπασαν
+- al. “since men being benefited are not so sensible of it, He saith ‘ hath given all judgment to ’ Him, in order that,” &c.
+- al. “to punish and honor all whomsoever He will.”
+- al. “all things which belong to the Father, belong also to the Son.”
+- παραλλαγήν
+- al. “high Birth.”
+- ἀ κηράτῳ
+- οἰκονομίας τινὸς
+- al. “folly.”
+- al. “Besides.”
+- διὰ μεσίτου
+- τὸν αἴτιον
+- νόσον
+- For from their extreme senselessness He was counted among them an enemy of God. Morel.
+- al. “not that He might by this show any lessening,” &c.
+- al. “absolute power.”
+- κιρνᾶ, generally of mixing wine with water.
+- al. “correcting.”
+- παχύτερα
+- Morel. reads: “for this reason He doth not decline to use a more earthly expression, declaring,” &c.
+- τότε
+- σὺ λέγεις, G. T.
+- Morel. reads: “He spake those great things in words, afterwards He desireth to prove them by works also.”
+- al. “truth.”
+- 1 Thess. iv. 16 [not verbally quoted].
+- τὸ ἀπαράλλακτον καὶ ἑνὶ μόνῳ τὴν διαφορὰν ἐμφαῖνον
+- ἄ νω καὶ κάτω
+- τούτῳ
+- As in our Auth. Version.
+- τοῦτο, G. T.
+- πάντες, G. T.
+- τὰ μέρη
+- γενναίως
+- δικαστήριον
+- τὰ ἐκ τοῦ βίου
+- τοὺ Πατρὸς, G. T.
+- σφίγξας
+- al. “even thus too gross.”
+- al. “shamelessness.”
+- al. “I am [He] who judge.”
+- παρηλλαγμένον
+- So Morel. and ms. in Bodl. Savile reads, “having shown that they,” &c.
+- According to Savile’s conjectural reading, παρὰ τὸ τοῦ Π. in place of παρὰ τοῦ Π. for which there is also ms. authority.
+- al. “each sentence.”
+- ἐ κέρασε
+- al. “brings forward.”
+- κατασκευάζει
+- ἐ κ προχείρου
+- κατορθωμάτων
+- ἕ πεται
+
+## Notes from chapter_040: John 5.31,32
+
+- lit. “consequence.”
+- ἰ διώματα
+- Savile reads, “and to the Jews, How say ye,” &c.
+- al. “let us see then with what intent these words were said.”
+- σὺ μαρτυρεῖς, G. T.
+- al. “ever.”
+- al. with the addition “to their,” &c.
+- al. “in every way.”
+- ὁ ρμᾶν, al. χωρεῖν
+- Morel. reads, “a ll but conclusively refuting them by what He saith.”
+- χάριτι
+- al. “showing that.”
+- clause omitted in Ben.
+- εὐκολίαν
+- al. “nearer.”
+- This passage is read variously in Ben. and ms. but without any variety of meaning.
+- λύχνον
+- ἀ ντιδιαστολὴν
+- al. “reaches.”
+- ἀ πέστειλε [ἀ πέσταλκε, G. T.].
+- φιλοσοφεῖν
+- ἐ ν ἐμοὶ ὁ Πατὴρ, κἀγὼ ἐν αὐτῷ, G. T.
+- al. “the Prophets said.”
+- al. “said.”
+- al. “deems worthy of mention,”
+- The latter words heard at the Transfiguration.
+- al. “teach.”
+- al. “believe.”
+- ἐ ντεύθεν
+- al. “they would have disbelieved them.”
+- al. “of the Spirit.”
+- ἐ μπορικὸς
+- al. “for Paul has said,” &c.
+- or, “revolted,” ἀ νάστατον
+- οὐ δύνασθε, G. T.
+- al. “stand.”
+- τότε
+- al. “shall.”
+- al. “almsgiving and a clear conscience.”
+
+## Notes from chapter_041: John 5.39,40
+
+- not in G. T.
+- al. “inquisitive.”
+- al. “being destitute of.”
+- al. “and promised all those things so as to draw them to Himself.”
+- al. “they often.”
+- al. “veiling.”
+- al. “whom also He putteth.”
+- al. “ought ye to do this.”
+- al. “enviousness.”
+- al. “kindness, saying.”
+- al. “wickedness.”
+- ἀ ναδέχεσθαι
+- or, “to take on them such hostility as they would have incurred by following Him.”
+- ἐ κεινος
+- or, “before Me.”
+- al. “accuse.”
+- al. “profess.”
+- Not in all copies.
+- Not found in so many words. The command is given with this test, Deut. xviii. 18–22; see also Deut. xiii. 1
+- al. “more horrible.”
+- al. “to enquire even if He held His peace.”
+- σοφίας
+- ἀ γνώμων
+
+## Notes from chapter_042: John 6.1,4
+
+- εἰς τὰ μέρη, not in G. T.
+- αὐτοῦ, G. T.
+- ἀ πῆλθε [ἀ νῆλ.] G. T.
+- [ἡ ἑορτὴ τῶν ̓Ι.] G. T.
+- al. “be content.”
+- ἐ ντεταμένον, al. διατ
+- Ben. “wherefore also.”
+- al. “dost thou.”
+- al. “this kind of following belongs not to a settled mind.”
+- Not exactly quoted from 1 Cor. xiv. 22 , where the words relate the gift of tongues.
+- al. “was not such.”
+- τῆς ἐν μέσῳ
+- ἀ ναβλέψας τοῖς ὀφθαλμοῖς ὁρᾶ ὄχλον πολύν. In G. T. the words are: ἐ πάρας οὖν ὁ ̓Ιησοῦς τοὺς ὀφθαλμοὺς, καὶ θεασάμενος ὅτι πολὺς ὄχλος ἔρχεται πρὸς αὐτόν
+- ἁ πλῶς
+- al. “teaching.”
+- Ben. Ed. reads: οὗ μάλιστα καὶ ἐντεῦθεν τὴν κηδεμονίαν ἔστι μαθεῖν
+- ἐ ῤ ῥ ύ θμιζεν
+- Ben. “and see what he saith.”
+- In G. T. πόθεν ἀγοράσομεν ἄρτους ἵνα ἔρχεται, κ.τ.λ
+- ἀ θρόον
+- πρὶν γενέσεως, Hist. Susann. ver. 42
+- Ps. vii. 9 , or St. Paul, Rom. viii. 27
+- al. “expels.”
+- i.e. the Equality of The Son with The Father.
+- γνωμὴν
+- ψῆφον
+- Σιμῶνος Πέτρου, G. T.
+- al. “for I think that the miracles of the Prophets had entered his mind.”
+- al. “farther.”
+- al. “hence.”
+- [of that which is set on.] Morel. and Ben.
+- πηγασαι
+- See note, p. 30.
+- In Ben. the reading is: “for when the loaves had not yet appeared, He doth the miracle.” This looks like the gloss of a transcriber, surprised at the suspension of the sense.
+- al. “when.”
+- al. “before the miracle.”
+- These words, which are not found in G. T., are quoted in place of v. 10. 11. “And Jesus said, Make the men sit down. Now there was much grass in the place. So the men sat down, in number about five thousand. And Jesus took the loaves; and when He had given thanks, He distributed to the disciples, and the disciples to them that were set down; and likewise of the fishes as much as they would.”
+- “When they were filled, He said.” N.T.
+- “That nothing be lost. Therefore they gathered them together, and filled twelve baskets with the fragments of the five barley loaves, which remained over and above unto them that had eaten.” N.T.
+- δημιουργεῖ
+- or, “had been made.”
+- ὑ ποβάθρας
+- i.e. the Gnostics, see note, p. 30.
+- In place of ver. 14. “Then those men, when they had seen the miracle that Jesus did, said, This is of a truth that Prophet which should come into the world.”
+- al. “wherefore elsewhere they said, Is this,” &c.
+- [Himself alone] G. T.
+- παραλύσεως, al. παραβάσεως
+- al. “showed.”
+- βοῶν
+- al. “seems to be.”
+- νέκρωσίς
+- al. “‘ let, ’ He saith.”
+- al. “how? for.”
+- Sav. reads “to be.”
+- or, “love of praise.”
+- or, “consent with.”
+- διὰ τῶν πραγμάτων
+- al. “couldest reply nothing.”
+
+## Notes from chapter_043: John 6.16–18
+
+- ἐ πὶ [εἰς, G. T.].
+- ἀ ναβάντες [ἐ μβ. G. T.].
+- πέραν [εἰς τὸ π. G. T.].
+- ἐ γένετο [ἐ γεγόνει, G. T.].
+- Ben. “they having been left behind by their Master, when,” &c.
+- Ben. “not to go to seek Him.”
+- al. “inflamed.”
+- al. “signifies.”
+- al. “and retire.”
+- al. “but rather.”
+- προστασίαν
+- “five and twenty or thirty,” N.T.
+- “they see Jesus,” N.T.
+- al. “is shown (or It shows by the Evangelist, saying,” &c.).
+- [into the ship,] N.T.
+- “at the land whither they went,” N.T.
+- al. “withdrew from them.”
+- al. “so that the beholders might both marvel, and not count them very strange.”
+- i.e. that it was really Christ.
+- lit. “more nakedly,” al. “more clearly.”
+- N.T. ver. 22–24. “The day following, when the people which stood on the other side of the sea saw that there was none other boat there save that one whereinto His disciples were entered and that Jesus went not with His disciples into the boat, but that His disciples were gone away alone; (howbeit there came other little boats from Tiberias nigh unto the place where they did eat bread, after that the Lord had given thanks;) when the people therefore saw that Jesus was not there, neither His disciples, they also took shipping, and came to Capernaum seeking for Jesus.” The readings here vary, without variety of meaning.
+- al. “came.”
+- al. “hence.”
+- εὔθραυστον ὁρμὴν, al. εὔκολον γνώμην
+- lit. “all.”
+- a strong east wind.
+- lit. “back.”
+- al. “much.”
+- al. “lack.”
+- ἐ πιουσίον, i.e. εἰς τὴν ἐπίουσαν ἡμ
+- al. “no pains, but rather neither to have nor to desire them.”
+- Ben. omits “but by plundering, and taking more than their due.”
+
+## Notes from chapter_044: John 6.26,27
+
+- al. “use towards him.”
+- al. For He all but saith this in what He directeth against them: “It was not,” &c.
+- “shall give,” N.T.
+- κατὰ τὸ ῥητὸν
+- al. “none.”
+- al. “unschooled.”
+- al. “fall down.”
+- al. “are called by God a way, for there is one broad, and one strait and narrow ; but things to come,” &c.
+- al. “ceases.”
+- al. “that we may also be able to attain them.”
+
+## Notes from chapter_045: John 6.28—30
+
+- ποιῶμεν [ποιοῦμεν, G. T.].
+- al. “in their eyes.”
+- al. “when your soul is.”
+- al. “up.”
+- al. “and ye receive not our witness,” as in N.T.
+- al. “remain and are not.”
+- Ben. “But they.”
+- al. “one of another?”
+- Ben. “him.”
+- Ben. “as appears from,” &c.
+- al. “So that.”
+- clauses transposed.
+- ἐ πὶ τοῖς ἀγαθοῖς
+- al. “thou wilt see Him doing.”
+- al. “all the world.”
+- δἰ οὗ
+- al. “that is.”
+- al. “all but this.”
+- ῥ οπῆς
+- ὑ πῆλθον
+- S. C. here instead of τί θέλω ; reads τί ἤθελον ἰδεῖν
+- In place of the passage which follows, Savile notices in the margin another reading: “Besides at a later time He said, (Luke xiii. 34 ,) ‘ How often would I have gathered thy children together, and ye would not! ’ what is it then that He saith? Nothing else but,” &c.
+- al. “ministering.”
+- al. “show.”
+- “that speaketh of himself,” N.T.
+- ἀ πολαύωσι
+- al. “one to another.”
+- διακεχυμένον
+- al. “none of the things present and perishable will be able to occupy us.”
+- al. “seized.”
+- al. “him only.”
+- προοίμιον
+- lit. “fair weather.”
+- al. “dost thou not confess?”
+
+## Notes from chapter_046: John 6.41,42
+
+- al. “speaking concerning the Jews.”
+- Sav. ἄ κοντα, Ben. τυχόντα
+- “The Father,” N.T.
+- Ben. “he foretold they shall.”
+- ἰ σοστάσιον, al. ἰ σότιμον
+- ἐ κ Θεοῦ [παρὰ Θ v. 46].
+- i.e. with reference, not to men who are “of God” as being their Cause by creation, but to Himself who is “of God” by His Essence.
+- συγκρατεῖ, al. συγκροτεῖ
+- Ver. 58 , ὃ ς ἂν φάγῃ, [ὁ τρώγων, G. T.].
+- “keep,” N.T.
+- “If any man eat,” N.T.
+- al. “And observe how He bound the disciples to Himself; for these are they who say, ‘ Thou hast the words of life, whither shall we depart? ’ but here He bringeth in Himself giving, not the Father.”
+- al. “‘ The bread which I will give. ’ But the multitudes not so, but contrariwise, ‘ This is a hard saying, ’ wherefore they go back. Yet it was no strange or unusual doctrine, for John,” &c.
+- or, “risen.”
+- i.e. communicants.
+- ἀ νακερασθῶμεν
+- ἀ νέφυρε
+- ἕ ν π
+- al. “is proof of.”
+- i.e. by the New Birth.
+- ἀ νθηρὰν
+- al. “this mystical blood.”
+- ἐ χειροτονεῖ
+- al. “washed away.”
+- al. “is delighted.”
+- al. “pouring forth.”
+- al. “cooleth.”
+- or, “slayings.”
+- al. “what is there.”
+
+## Notes from chapter_047: John 6.53,54
+
+- “no life,” N.T.
+- “eternal life,” N.T.
+- al. “but having renounced all these things, and having banished all these things from our minds, let us,” &c.
+- Ben. adds, “in a city.”
+- al. “we must needs hear with.”
+- εἰς τέλος
+- “truly,” N.T.
+- al. “but what is the, ‘ is true meat ’ ?” &c.
+- ἀ νακιρνᾶται
+- ἐ νεργείας
+- εὐδόκιμον
+- Ben. “both because He had said eternal life, and also showing.”
+- al. “it was possible.”
+- ἀ κολουθίας
+- or, “those before.”
+- πολιτείας
+- ἴ δητε θεωρῆτε, G. T.
+- ἀ ποκλήρωσιν
+- al. “Christ.”
+- or, “anything that is.”
+- or, “rest,” ληξιν
+- al. “often say.”
+- “Him (the Son),” N.T.
+- al. “Is not this.”
+- διαθεσεως
+- al. “for what is to come.”
+- προτρεπτικὴ
+- γνώμῃ
+- ἐ φόδια γέγονε
+- al. “vengeance.”
+- lit. “throttle.”
+
+## Notes from chapter_048: John 7.1,2
+
+- οὔ γὰρ εἶχεν ἐξουσίαν
+- al. “they are not riddles, God forbid! but this may be said, that,” &c.
+- p. 30.
+- al. “both.”
+- al. “when he showed Him sitting.”
+- “The Passover was nigh,” c. vi. 4
+- al. “to be followed.”
+- al. “we have often heard.”
+- al. “what a word of unbelief, spake they, exhorting.”
+- al. “was fitting.”
+- al. “bitterness.”
+- al. “deliberate choice.”
+- “one of another,” N.T.
+- al. “desiring their company and honor.”
+- καθάπαξ
+- αὑτοὺς ἐπήρωσε
+- al. “He would have displayed greater signs of the Godhead, and revealed It in greater degree.”
+- al. “at once a dispensation and a confidence.”
+- al. “cut up.”
+- al. “to it.”
+- al. “laugh at.”
+- al. “so also do ye; if rather.”
+- al. “unbearable.”
+
+## Notes from chapter_049: John 7.9,10
+
+- al. “but secretly.”
+- lit. “dispensed.”
+- lit. “economize somewhat.”
+- al. “were eager.”
+- al. “it behooved.”
+- al. “besides, because.”
+- σφαδαζόντων, al. ἀ κμαζόντων
+- “at the feast,” N.T.
+- al. “they were always eager for murder, and by means of these (feasts) desired to catch Him.”
+- or, “directly after.”
+- al. “and at the same time.”
+- al. “showed.”
+- al. “opinion.”
+- al. “which thing is especially characteristic of the multitude.”
+- “into the Temple,” N.T.
+- al. “they who seek Him and say.”
+- al. “was wicked.”
+- χαλάσας, al. χαυνώσας
+- lit. “took.”
+- al. “knoweth he.”
+- al. “reveal.”
+- “all Mine are Thine,” &c.
+- i.e. from the Father’s.
+- ὑ ποστάσις
+- al. “He that desires to speak of himself, desires it on no other account, but only to reap glory from this.”
+- i.e. other than He willeth.
+- γνώμης
+- i.e. of their error.
+- “go to thine house,” N.T.
+- i.e. to meet the charge of.
+- προκαταπληττομένης αὐτῶν ὡς ᾠόντο. This appears to be the meaning, if the text is correct. The passage is suspected, but there is no other reading.
+- or, “when.”
+- al. “to admit what had taken place as a charge against Himself.”
+- i.e. by ver. 22. “Moses therefore gave you circumcision (not because it is of Moses, but the fathers) and ye on the Sabbath day circumcise a man.”
+- κυριώτερα
+- κατὰ τοῦ ν
+- al. “but hinted by saying.”
+- ver. 23. “If a man on the Sabbath day receive circumcision, that the Law of Moses should not be broken; are ye angry at Me, because I have made a man every whit whole on the Sabbath day? ”
+- al. “soul of man.”
+- al. “but this is.”
+- ἐ λεήσεις
+- al. “for how great is, &c. little.”
+- al. “and afterwards we perish miserably.”
+- al. “offend against.”
+- al. “escorts.”
+
+## Notes from chapter_050: John 7.25–27
+
+- al. “perplexity.”
+- ἐ ξεκάλυπτον
+- “of God,” N.T.
+- χυδαίου
+- “murmuring such things concerning Him,” N.T.
+- “the Pharisees and Chief Priests sent,” N.T.
+- or, “sent their s. to be exposed” (ἐ κδότους).
+- ἐ νήργει
+- τὶ ὑστερῶ ἐγὼ, LXX., thus rendered in margin of E.V.
+- i.e. one prediction.
+- lit. “Greeks.”
+- i.e. in baptism.
+
+## Notes from chapter_051: John 7.37,38
+
+- ἐ φόδια
+- i.e. not of the Scripture.
+- al. “He dwelt desiring,” &c.
+- lit. “unspeakable.”
+- lit. “the Cross.”
+- i.e. after the Crucifixion.
+- i.e. before the Crucifixion.
+- al. “divine.”
+- In Ben. the reading is different, and the sense seems incomplete. “Since then speaking of this grace, the Ev.”
+- “as saith the Scripture,” ver. 38
+- not verbally quoted.
+- ver. 12
+- al. “not well ordered.”
+- al. “bringing up.”
+- al. “disputed.”
+- or, “hinder.”
+- al. “the heavens.”
+- al. “hope of p.”
+- or, “display.”
+
+## Notes from chapter_052: John 7.45,46
+
+- “Hath any,” N.T.
+- “or of the Pharisees,” N.T.
+- “this,” N.T.
+- al. “your.”
+- ᾠ κειοῦντο
+- The history of the woman taken in adultery is omitted by St. Chrysostom, and all the Greek commentators.
+- S. C. seems to refer to c. vii. 28. “Then cried Jesus in the Temple,” &c.
+- i.e. the Pharisees.
+- ῞ Οπερ φθάσας εἶπε, according to Savile’s conjecture and a Vatican ms. The common reading is εἶπον
+- προηγουμένως
+- ἐ θελοκακεῖτε
+- Ben. “just.”
+- Ben. omits “and.”
+- αὐθεντίαν
+- Sav. “judgest.”
+
+## Notes from chapter_053: John 8.20
+
+- i.e. at the Crucifixion.
+- al. “must have.”
+- “do nothing,” N.T.
+- φέρων καὶ ἄγων
+- i.e. to The Father.
+- Savile connects these words with the clause preceding: with this reading it is difficult to see the sense of the clause which follows. The Bened. reading is as rendered above. The reference may be to c. vii. 33, 35
+- The Tephillim.
+
+## Notes from chapter_054: John 8.31,32
+
+- ἐ πτοῆσθαι
+- some omit “openly.”
+- Sav. “Gently and by help of the Law He casts them down.”
+- or, “forgive.”
+- This reading is from a Vatican ms. which has εἰ μὴ. Savile’s is not grammatical. Ben. reads, “Then desiring to show that if they were not slaves, by repudiating that former slavery they were slaves the more, He straightway added.”
+- χωρεῖτε
+- “seen with,” N.T.
+- κατὰ προαίρεσιν
+- “a man that hath,” N.T.
+- “of God,” N. T
+- “because there is no truth in him,” omitted.
+- al. “be murderously minded.”
+- al. “are murderously minded.”
+- i.e. that this assertion of theirs being false is from the devil.
+- i.e. cannot understand.
+- i.e. that God was their Father.
+- i.e. “from God.”
+- al. “empty.”
+- i.e. at the Kingdom.
+- al. “these present things.”
+
+## Notes from chapter_055: John 8.48,49
+
+- ἰ ταμὸν
+- ἀ κολουθίαν
+- “My Father that,” Ben.
+- al. “insult.”
+- al. “gone forth.”
+- “The Son of Man,” N.T.
+- c. vi. 39, 40
+- i.e. the Jews.
+- “It is My Father,” N.T.
+- “that He is your God,” N.T.
+- i.e. the Father.
+- “fifty,” N.T.
+- ὡ ς λοιπὸν
+- i.e. so that they could not stone Him.
+- οἱ τύλοι, a very happy emendation of Mr. Field’s for στῦλοι, “pillars,” of which former editors could make no sense. One ms. gives οἱ τυφλοὶ τοὺς ὀφθαλμοὺς, “ those blind in their eyes,” but the sense even so is not perfect.
+- πηροῦνται, a conjecture of Dr. Heyse, for πειρῶνται
+
+## Notes from chapter_056: John 9.1,2
+
+- not in N.T.
+- Amaziah, 2 Kings xiv. 6
+- i.e. show not the children.
+- “the works,” N.T.
+- “in Him,” N.T.
+- i.e. “that the glory,” &c.
+- πηρώματα
+- i.e. The Father’s.
+- al. “noble birth.”
+- τότε
+- not verbally quoted.
+- διὰ τὸ τῶν ἁμαρτημάτων ἀνενέργητον. Meaning, perhaps, “Because there is no place for the ‘ work ’ of repentance, faith, and obedience in the next world, when any through sin have neglected it in this.”
+- om. in some mss.
+- δῆμον
+- or, “for all these reasons.”
+- al. “those [things].”
+
+## Notes from chapter_057: John 9.6,7
+
+- αὐτόθεν
+- “is being interpreted,” N.T.
+- τὸ ἀθρόον τῆς παρουσίας
+- “which before,” N.T.
+- “was blind,” N.T. Vulgate, mendicus erat
+- lit. “dispensed.”
+- τὸ ἀκόμπαστον
+- These words occur later, ver. 26. The account of the first examination of the blind man is different; ver. 15. “Then again the Pharisees asked him how he had received his sight.”
+- al. “taught.”
+- “one of another,” N.T.
+- “pluck it out,” N.T.
+- κακῶς ἡνωμένων
+- al. “often are.”
+- “provide,” N.T.
+- πολιτείας
+- Morel. “from among.”
+
+## Notes from chapter_058: John 9.17,18
+
+- “How can a man,” &c., N.T.
+- al. “the judgment amazed him not.”
+- “the Jews,” N.T.
+- “the parents of him,” &c., N.T.
+- al. “who envied.”
+- al. “was a sinner.”
+- μικροψυχίαν. The Bened. editor observes, that by the Fathers the word is used to signify “grudging” ; “quarreling.”
+- ver. 9 , “He is like him.”
+- al. “establishing what had been done.”
+- ἀ γωνίαν
+- τὰ τοῦ Χριστοῦ συγκροτούντων, al. κατὰ τοῦ Χ
+- σκαιώρημα
+- al. “a witness worthy.”
+- ἀ τελὴς
+- “his parents,” N.T.
+- Another reading has this sense: “For although that was the opinion of the Jews, yet he hath also added the judgment of Christ; and hath said that the sentence of the Jews was to put out of the synagogue those who confessed Him to be the Christ.”
+- N.T. ver. 22–24. “For the Jews had agreed already, that if any man did confess that He was Christ, he should be put out of the synagogue. Therefore said his parents, He is of age, ask him. Then again called they the man that was blind, and said unto him.”
+- lit. “that ye begot him.”
+- al. “Son of Man.”
+- Mor. “and by.”
+- al. “dogs.”
+- al. “surely enclosed.”
+- “already,” N.T.
+- al. “weaker.”
+- al. “trouble.”
+- al. “reckoned.”
+- “as for this fellow, we know not whence He is,” N.T.
+- “and yet He hath opened mine eyes,” N.T.
+- “him He heareth,” N.T.
+- al. “he (al. they) said that Christ was a worshiper of God.”
+- ver. 33. “If this Man were not of God, He could do nothing.”
+- al. “Then he draws an inference also. ‘ If this Man were not of God He could do nothing. ’ If therefore it is acknowledged,” &c.
+- or, “prevailed in all by.”
+- al. “if they,” &c.
+- i.e. through a good conscience.
+- al. “heavy and violent.”
+- al. “desire.”
+- al. “lawlessness.”
+- al. “are not even ashamed at what takes place at the theaters, but raise.”
+- al. “alms-deeds.”
+- βίον
+- al. “that thou wilt rather have required of thee the husbandry of time than any other thing.”
+- al. “an artist.”
+- i.e. in the theater.
+- al. “or rather, both to us and.”
+
+## Notes from chapter_059: John 9.34–36
+
+- lit. “to.”
+- i.e. before revealing Himself.
+- μέσως, al. μέσος
+- not in G. T.
+- “And some of the Pharisees which were with Him heard these words, and said unto Him,” N.T.
+- “ye say, We see, therefore your sin remaineth,” N.T.
+- or, “unlawful.”
+- or, “It saith.”
+- “and leadeth them out,” N.T.
+- “Hath any,” N.T.
+- ver. 4 “for they know his voice. and,” N.T.
+- τύραννοι, assuming royalty.
+- “Verily, verily, I say unto you, I am,” &c., N.T.
+- “he shall be saved, and,” &c., N.T.
+- or, “power over them.”
+- περισσὸν ἔχωσι. E.V. “have (it) more abundantly.”
+- “good shepherd.”
+- “life for the sheep.”
+- “them, and scattereth the sheep,” N.T.
+- νοητὸν
+- “your,” N.T.
+- “I give you power to tread,” N.T.
+- lit. “low birth.”
+- al. “with whom to the Father and the Holy Ghost be glory.”
+
+## Notes from chapter_060: John 10.14,15
+
+- al. “O.”
+- ψυχὴν
+- ζωὴν
+- Ben. “I.”
+- “who the Son is,” &c., N.T.
+- “and there shall be one fold, one shepherd,” N.T.
+- al. “Which Paul also himself.”
+- Ben. “you.”
+- i.e. as He died.
+- τὸ κατόρθωμα
+- “therefore again,” N.T.
+- “the Jews for these sayings,” N.T.
+- “many of them,” N.T.
+- “is mad, why hear ye him?” N.T.
+- πάλιν ἐπέστη
+- al. “groans.”
+- ἀ ναπεπτωκώς, lit “reclined,” or “despondent.”
+- “I was,” &c., N.T.
+- πλευρὰς διωρυγμένους
+- λειτουργίαν seems to mean a daily contribution demanded by the keepers out of the sum which prisoners gained by begging.
+- lit. “winged.”
+- ἄ πλαστος, possibly a corrupt form for ἀ πέλαστος. Dr. Heyse conjectures ἄ πλατος, “unapproachable.”
+- εὐδαίμονες
+- “That ye may be the children of,” &c., N.T.
+- προξενεῖ
+- al. “most.”
+- i.e. “in prison.”
+- i.e. the prison.
+- al. “feed,” al. “bury.”
+- διακεχυμένοι
+- al. “we mix.”
+
+## Notes from chapter_061: John 10.22–24
+
+- lit. “at the doors.”
+- or, “What seek ye.”
+- “I told you,” N.T.
+- “How can,” &c., N.T.
+- “But ye,” &c.
+- “as I said unto you.”
+- “and I know them.”
+- “and they shall never perish.”
+- “shall.”
+- “My Father,” N.T.
+- i.e. of the Father and the Son.
+- Ver. 31, 32 , omitted. “Then the Jews took up stones again to stone Him. Jesus answered them, Many good works have I showed you from My Father; for which of those works do ye stone Me? ”
+- Ver. 34 , omitted. “Jesus answered them, Is it not written in your Law, I said, Ye are gods?”
+- “It called.”
+- “And the Scripture cannot be broken: say ye of Him whom the Father hath sanctified and sent into the world, Thou blasphemest,” &c., N.T. The comment looks as if this had been read.
+- “that ye may know and believe that the Father is in Me, and I in Him,” N.T.
+- Ben. omits, “if He knoweth the Father.”
+- “and there He abode,” N.T.
+- al. “we.”
+- al. “the testimony unworthy.”
+- “on Him there,” N.T.
+- al. “after the proof of his testimony and,” &c.
+- ἄ πλαστος
+- al. “bound.”
+- σκαμμάτων, “the arena,” hence any severe labor.
+- Ben. “you.”
+- al. “goes forward.”
+
+## Notes from chapter_062: John 11.1,2
+
+- [“and wiped His feet with her hair, whose brother Lazarus was sick.”] N.T.
+- al. “make a question.”
+- Transposed.
+- “Therefore his sisters sent unto Him, saying,” &c., N.T.
+- “our brother,” N.T.
+- al. “to the Lord.”
+- v. 6. “When He had heard therefore that he was sick, He abode two days still in the same place where He was.” N.T.
+- καταγωγἡ
+- [“again”] N.T.
+- al. “more cowardly.”
+- ver. 9, 10. “If any man walk in the day, he stumbleth not, because he seeth the light of this world. But if a man walk in the night, he stumbleth, because there is no light in him.” N.T.
+- al. “and this He said desiring to show.”
+- al. “shall be.”
+- ver. 13–15. “Howbeit, Jesus spake of his death, but they thought that He had spoken of taking of rest in sleep. Then said Jesus unto them plainly, Lazarus is dead. And I am glad for your sakes that I was not there, to the intent ye may believe; nevertheless, let us go to him.” N.T.
+- ἄ ληπτος
+- al. “alone ran.”
+- ver. 17. “Then when Jesus came, He found that he had lain in the grave four days already.”
+- i.e. that Lazarus was sick.
+- “nigh unto Jerusalem,” N.T.
+- [“To Martha and Mary”] N.T.
+- [“concerning their brother”] N.T.
+- Ben. has a different reading, with no variety of sense.
+- ver. 20. “Then Martha, when she heard that Jesus was coming, went and met Him, but Mary sat in the house.”
+- al. “had not yet heard.”
+- al. “but believed, saying.”
+- The words are used by Martha also; but she afterwards implies want of faith.
+- al. “they know not yet.”
+- al. and that they knew not, is manifest from their saying, “If Thou,” &c., and from their adding, “Whatsoever,” &c.
+- “But I know that even now, whatsoever,” &c., N.T.
+- Ben. “fitly made the saying of a middle character.”
+- [“in the Resurrection”] N.T.
+- al. “other help,” al. “helper.”
+- al. “she.”
+- from ver. 25
+- or, “of this death.”
+- or, “one who has risen.”
+- al. “making bloody.”
+- al. “and raise loud wailings, and leap.”
+- lit. “Greeks.”
+- al. “have been thus inflamed.”
+- i.e. about to sacrifice.
+- al. “loose n.”
+- al. “bewail.”
+- al. “to mourn, and we mourn it.”
+- al. “why, do I.”
+- al. “I forbid not to grieve, but I forbid to act unseemly.”
+- or, “is overcome.”
+- al. “give.”
+- see Hom. XII. p. 43, and note.
+- al. “more.”
+- al. “folly,” al. “madness.”
+- λειτουργίας
+- al. “thought.”
+- al. “consider the spiritual.”
+- al. “for of grief.”
+- al. “it darkens.”
+- al. “without meat.”
+
+## Notes from chapter_063: John 11.30,31
+
+- ver. 31. “The Jews then which were with her, when they saw Mary that she rose up hastily and went out, followed her, saying, She goeth unto the grave to weep there.”
+- al. “any real wisdom.”
+- ἐ ντεῦθεν
+- al. “good.”
+- al. “senseless.”
+- al. “but rising straightway went to meet Him.”
+- al. “the place.”
+- al. “being.”
+- al. “speak to.”
+- al. “perhaps it is proved.”
+- Ver. 32, 33. “Then when Mary was come where Jesus was, and saw Him, she fell down at His feet, saying unto Him, Lord, if Thou hadst been here, my brother had not died. When Jesus therefore saw her weeping, and the Jews also weeping which came with her, He groaned in the spirit, and troubled Himself.”
+- al. “they were about to gain much.”
+- τὴν θήραν
+- al. “showeth for a time.”
+- ̓ Ενεβριμήσατο
+- Ver. 38. “Jesus therefore, again groaning in Himself, cometh to the grave. It was a cave, and a stone lay upon it.”
+- al. “rebuked.”
+- al. “all things more humble.”
+- i.e. the other Evangelists.
+- Ben. omits “the trembling.”
+- i.e. which raised the stone.
+- al. “garments.”
+- al. “saith gently.”
+- Ben. “great and causing many blessings.”
+- “Jesus.”
+- “if ye believe,” It saith, &c.
+- φίλτρου
+- al. “discover, but slips off.”
+- al. “strip off by.”
+- τὴν ἔξωθεν
+- al. “who were familiar with.”
+- al. “had got together.”
+- al. “these they cast as dust, and.”
+- al. “so that these appeared henceforward to be truly philosophers, but those fools by nature and out of their senses.”
+- al. “devices.”
+- lit. “having only the natural life,” ψυχικὸς, opposed in G. T. to πνευματικὸς
+- al. “is the ridiculous thing.”
+- al. “the many.”
+- al. “right.”
+- al. “Christ discourseth the more about this, and saith.”
+- al. “I never knew you” : and again, “Rejoice not that the devils are subject to you” : for, &c.
+- al. “often turn aside.”
+- al. “attend to.”
+- i.e. after marriage.
+- al. “lie with.”
+- al. “for of such saith God.”
+- “dieth not,” &c.
+- al. “stupidity.”
+- “the woman which hath.”
+- “whosoever shall.”
+- προξενοῦσα, al. ἐ πάγουσα
+- al. “introducing himself.”
+- al. “everywhere.”
+- al. “give diligence to be.”
+- al. “will.”
+- al. “sanctuary.”
+- al. “place.”
+
+## Notes from chapter_064: John 11.41,42
+
+- lit. “overflow.”
+- αὐτὰ
+- αὐτὰ, i.e. higher sayings.
+- al. “have passed to perfection,” al. “have passed from low-mindedness.”
+- ταῦτα
+- al. “have been held.”
+- “so I do,” N.T.
+- al. “I speak nothing.”
+- al. “caused.”
+- ἀ πεσοβεῖ
+- al. “not to reckon.”
+- or, “because.”
+- al. for when we are persuaded from the actions that the men are offended at high sayings, and when He saith Himself, that “on this account I speak in a lowly way, lest they should be offended,” who will yet suspect, &c.
+- al. “to look to.”
+- al. and the maliciousness of the hearers, and its being continually said in the Old (Covenant), “The Lord thy God is One Lord.”
+- al. “hath no cause at all that is specious.”
+- “My Father,” N.T.
+- al. “now to show that,” &c.
+- al. “if.”
+- al. “put not on.”
+- al. “enduring mean things.”
+- al. “greatness.”
+- al. “admired.”
+- al. “to enter on the passage itself.”
+- ῥ οπὴν
+- al. “upon.”
+- al. some mss. add, “for Thou doest all things, whatsoever I will, He saith.”
+- al. “meaner.”
+- al. again, “why look ye,” &c., “we also,” &c.
+- al. but He even saith the contrary “because,” &c.
+- al. so then the “hearing Me always” meaneth, &c.
+- i.e. a mere superiority of the Father.
+- i.e. to use prayer.
+- Ver. 44. “And he that was dead came forth, bound hand and foot with grave clothes: and his face was bound about with a napkin.” N.T. “Jesus saith unto them, Loose him.” N.T.
+- al. “walk.”
+- Ver. 45–47. “Then many of the Jews which came to Mary, and had seen the things which Jesus did, believed on Him. But some of them went their ways to the Pharisees, and told them what things Jesus had done. Then gathered the Chief Priests and Pharisees a council.” N.T.
+- al. “are coming.”
+- N.T. “All men will believe on Him, and the Romans shall come and take away both our place and nation.”
+- al. “which they mean to say?”
+- al. “see.”
+- al. “us about a kingdom.”
+- al. “exhibit.”
+- al. “plain.”
+- al. “did He surround Himself with.”
+- σοβοῦντας
+- ἀ πὸ παθοῦς τοῦ ἐαυτῶν. Sav. reads τὸ π. τοῦ ἑ
+- al. “vainglory.”
+- al. “the roads and the sea are beset.”
+- εἰσεκώμασε
+- al. “misfortune.”
+- al. “not the common.”
+- προξενοῦσα
+
+## Notes from chapter_065: John 11.49,50
+
+- “Being High Priest that year, he prophesied that Jesus should die for that nation,” ver. 52, “and not for that nation only, but that also He should gather together in one the children of God that were scattered abroad.” G. T.
+- De Bell. Jud . l. 6, 31. “During the Festival called Pentecost, the Priests having come by night into the Inner temple to perform their services, as was their custom, reported that they perceived a motion and noise, and after that a voice as of a multitude, Let us depart hence.”
+- πάντα ἐγίνετο
+- “Caiaphas.”
+- al. “and.”
+- “they,” N.T.
+- Ver. 54. “Jesus therefore walked no more openly among the Jews; but went thence unto a country near to the wilderness, into a city called Ephraim, and there continued with his disciples.” 55. “And the Jews’ Passover was nigh at hand.” N.T.
+- i.e. the disciples.
+- Luke xxii. 28. “Ye are they which have continued with Me in My temptations.”
+- ῥ οπῆς
+- Ver. 55–57. “And many went out of the country up to Jerusalem before the Passover to purify themselves. Then sought they for Jesus, and spake among themselves as they stood in the Temple, What think ye, that He will not come to the feast? Now both the Chief Priests and Pharisees had given a commandment, that if any man knew where He were, he should show it, that they might take Him. ” N.T.
+- al. “wish.”
+- Ch. xii. ver. 1, 2. “Then Jesus, six days before the Passover, came to Bethany, where Lazarus was which had been dead, whom He raised from the dead. There they made Him a supper, and Martha served, but Lazarus was one of them that sat at the table with Him.” N.T.
+- περιίστησι
+- Ver. 3–6. “Then took Mary a pound of ointment of spikenard, very precious, and anointed the feet of Jesus, and wiped His feet with her hair: and the whole house was filled with the odor of the ointment. Then saith one of His disciples, Judas Iscariot, Simon’s son, which should betray Him, Why was not this ointment sold for three hundred pence, and given to the poor? This he said, not that he cared for the poor, but because he was a thief, and had the bag, and bare what was put therein.”
+- These words are from St. Matthew or St. Mark. In St. John we read, ver. 7 , “Then said Jesus, Let her alone, against the day of My burying hath she kept this.”
+- ἐ ντρέπειν
+- i.e. the betrayal.
+- “kept,” N.T.
+- al. “nor will the expression check.”
+- “For the poor always ye have with you, but Me,” &c., N.T.
+- or, “bent.”
+- τυραννίς
+- τοὺς περὶ
+- al. “as one the graven image of stone, so thou,” &c.
+- i.e. in itself.
+
+## Notes from chapter_066: John 12.8
+
+- ἐ κτραχηλίζειν
+- or, “is it not the multitude.”
+- “the Law,” N.T.
+- οἰκείοις ακοῖς, i.e. in matters affecting themselves.
+- Ver. 10, 11. “But the Chief Priests consulted that they might put Lazarus also to death, because that by reason of him many of the Jews went away, and believed on Jesus.”
+- i.e. that of the blind man.
+- Ben. “did not so much as think they were.”
+- i.e. the second Table.
+- Ver. 12–15. “On the next day, much people that had come to the feast, when they heard that Jesus was coming to Jerusalem, took branches of palm trees, and went forth to meet Him, and cried Hosanna, Blessed is the King of Israel that cometh in the name of the Lord. And Jesus, when He had found a young ass, sat thereon as it is written, Fear not, daughter of Sion; behold, thy King cometh, sitting on an ass’s colt.”
+- “in the way,” N.T.
+- “Fear not,” N.T.
+- Ver. 16. “These things understood not the disciples at the first: but when Jesus was glorified, then remembered they that these things were written of Him, and that they had done these things unto Him.” N.T.
+- al. “neither did they know this.”
+- ἐ ν κατηφείᾳ
+- Ver. 17, 18. “The people therefore that was with Him when He called Lazarus out of his grave, and raised him from the dead, bare record. For this cause the people also met Him, for that they heard that He had done this miracle.” N.T.
+- E.V. “host.”
+- “cannot hate,” N.T.
+- perhaps, “went to,” ᾔ εσαν, conj. for ἦ σαν
+- Ver. 21, 22. “The same came therefore to Philip, which was of Bethsaida in Galilee, and desired him, saying, Sir, we would see Jesus. Philip cometh and telleth Andrew, and again Andrew and Philip tell Jesus.” N.T.
+- i.e. to the Jews.
+- i.e. that they did not understand.
+- i.e. the body.
+- βάλε [φέρε, G. T.].
+- “flesh and bones,” N.T.
+- i.e. which heretics say it is.
+- al. “if He rose.”
+- δημιουργὸς
+- al. “almighty.”
+- κώμῃ
+- ἰ χῶρος
+- al. “and all.”
+- or, “unwind.”
+- or, “about.”
+- al. “To whom with the Father and the Holy Ghost be glory now and for the endless ages of eternity.”
+
+## Notes from chapter_067: John 12.25,26
+
+- “shall be,” N.T.
+- al. “looking down,” or, “disdainful.”
+- lit. “in battle array.”
+- “honor,” N.T.
+- τὸ γνήσιον
+- al. “is no longer.”
+- ἀ γωνιῶν αὐτὸν
+- i.e. “Save Me,” &c.
+- Ben. omits “and by saying.”
+- Ver. 29 omitted. “The people therefore that stood by, and heard it, said that it thundered; others said, An Angel spake to Him.”
+- Ben. omits “only.”
+- “cast out,” N.T.
+- i.e. the prince of this world.
+- i.e. Satan.
+- “how can,” &c., N.T.
+
+## Notes from chapter_068: John 12.34
+
+- i.e. temporary.
+- “Lest darkness come upon you,” N.T.
+- Savile reads κατηγοροῦντες, conject. τηροῦντες, which is the Ben. reading.
+- “While ye have light, believe in the light,” N.T.
+- i.e. Christ.
+- “departed and did hide Himself from them,” N.T.
+- “before them,” N.T.
+- i.e. that Christ withdrew from the malice of the Jews.
+- “Esaias the prophet,” N.T.
+- “therefore they,” N.T.
+- “said again,” N.T.
+- Ver. 40. “He hath blinded their eyes, and hardened their heart: that they should not see with their eyes, nor understand with their heart, and be converted, and I should heal them.” N.T.
+- “said Esaias,” N.T.
+- Ben. “and if ‘ they could not ’ is put, it is put instead of ‘ they would not. ’ And do not marvel.”
+- al. “saith one.”
+- al. “the Father’s.”
+- παρὰ
+- ἀ πένειμε τοῖς ἔθνεσι. The words are found in Deut iv. 19 , LXX., but are there spoken concerning the heavenly bodies.
+- al. “being about to destroy Jerusalem even weepeth.”
+- al. “which.”
+- al. “persons suffering many.”
+
+## Notes from chapter_069: John 12.42,43
+
+- “Pharisees,” N.T.
+- i.e. in respect of that of the Father.
+- “on God,” N.T.
+- al. “He showeth.”
+- “that whosoever believeth on Me should not abide in darkness,” N.T.
+- οὐδὲν τὸ μέσον
+- The sense seems to require, “is not punished,” and so Sav. and Ben. conjecture.
+- al. “in the last day.” N.T.
+- al. “thus showing.”
+- Morel. “such like works.”
+- al. “pretext.”
+- al. “what then, saith one, meaneth this saying, that he hath not?”
+- οὐκ ἔχει φύσιν τὸ πρᾶγμα
+- “I am not, &c. He saith, but themselves.”
+- al. “a thing peculiar (to Myself).”
+- παραχαράττωσι
+- i.e. between Himself and the Father.
+- al. “yet this is true, for Paul showeth by what he saith.”
+- al. “drew to.”
+- χρείαν
+- addressed to women.
+- al. “we might be content if ye did but.”
+- al. “with him by actions.”
+- πομπεύουσα
+- ἀ κηράτους
+
+## Notes from chapter_070: John 13.1
+
+- lit. “our lump.”
+- al. “and Himself.”
+- al. “in order to kill.”
+- al. “doeth.”
+- ἐ χρῆν
+- al. “magniloquently.”
+- al. “added.”
+- οἱ κατ̓ ἐκείνους
+- “Judas Iscariot, Simon’s son,” N.T.
+- al. “hath put in by the way.”
+- διαβαστάζοντα
+- al. “given over.”
+- al. “either he saith this.”
+- E.V. “delivered.”
+- “delivered up,” E.V.
+- al. “what then is added?”
+- al. “went to God,” that is, did what was worthy.
+- ἀ ναστὰς (ἐ γείρεται, G. T.).
+- “He riseth,” &c., “and took a towel, and girded Himself.” 5. “After that He poureth water into a basin.” N.T.
+- ἀ φοσιουμένους
+- “and to wipe them with the towel wherewith He was girded,” N.T.
+- ἀ π̓ ἐκείνου, al. ὑ π̓ ἐκ. “by him.”
+- “He cometh therefore,” οὐν, N.T.
+- i.e. of Judas.
+- i.e. in dignity.
+- κορυφαίου
+- “that be far from Thee,” E.V.
+- “lay down,” N.T.
+- al. “Him again.”
+- Ben. and mss. Sav. “the Father.”
+- Sav. “He sitteth.”
+- al. “clean through the word which I have spoken unto you” (from c. xv. 3 ).
+- “Him, therefore said He, Ye are not all clean,” N.T.
+- al. “washest thou.”
+- μετριάζειν
+- al. “yet they had not.”
+- from c. xv. 3
+- τέως
+- al. “of the creation.”
+- or, “It.”
+- al. “but we shall not undergo them if we lay up.”
+- al. “putting around.”
+- οὗ, al. ἧ ς, “which boldness.”
+
+## Notes from chapter_071: John 13
+
+- “So when He had washed their feet, and had taken,” &c., N.T.
+- τὴν ἀρχήν
+- al. “fall away.”
+- al. “the Christ.”
+- “Master and Lord,” N.T.
+- al. “among them.”
+- “be not ye called Rabbi,” N.T.
+- καθηγητὴς
+- i.e. one Master, one Father.
+- ἐ νταῦθα
+- i.e. this humble office.
+- τότε
+- al. “purgeth.”
+- κενώσειε
+- ἀ στραγάλους, square bones used as dice.
+- “I speak not of you all, I know whom I have chosen,” N.T.
+- αὐτὰ
+- lit. “to many.”
+- “the children of,” N.T.
+- ἐ θεράπευσε
+- al. “by this.”
+- or, in its own way, καθ̓ ἑαυτὴν
+- ἀ νερμάτιστος
+- i.e. Benjamin’s.
+
+## Notes from chapter_072: John 13.20
+
+- Ver. 19 omitted. “Now I tell you before it come, that when it is come to pass ye may believe that I am.”
+- al. “return.”
+- ἐ ντεῦθεν
+- al. “one may see even a close connection, since,” &c.
+- i.e. the traitor’s.
+- “Then the disciples looked one on another, doubting of whom He spake.” N.T.
+- al. “The laying, &c. would.”
+- Ver. 23–25. “Now there was leaning on Jesus’ bosom one of His disciples, whom Jesus loved. Simon Peter therefore beckoned to him, that he should ask who it should be of whom He spake. He then, lying on Jesus’ breast, saith unto Him, Lord, who is it?”
+- ἐ ντρυφῶν
+- i.e. speaks of himself.
+- St. John.
+- not in St. John, but see Matt. iv. 21
+- of Jairus.
+- “Simon, son of Jonas.”
+- or, “Christ,” αὐτόν
+- al. “on this account then.”
+- i.e. that Jesus loved him.
+- i.e. in his Gospel history.
+- Sav. conject. “him.”
+- ἀ γάπης
+- ἐ φίλε
+- χωρίῳ
+- or, “Christ.”
+- “And when He had dipped the sop, He gave it to Judas Iscariot, the son of Simon.” N.T.
+- “after the sop,” N.T.
+- al. “put forward.”
+- al. “went forth out.”
+- “unto him, That,” &c., N.T.
+- Ver. 29, 30. “For some of them thought, because Judas had the bag, that Jesus had said unto him, Buy those things that we have need of against the feast, or that he should give something to the poor. He then having received the sop, went immediately out.”
+- al. “more plainly.”
+- Judas.
+- al. “have gone out.”
+- al. “thought it saith.”
+- the carrying of money.
+- οἰκονομῶν
+- κατεδέξετο
+- al. “far more grievous.”
+- al. “His Cross.”
+- “And God is glorified in Him.” N.T.
+- “When ye have lifted up the Son of Man.” N.T.
+- “this generation,” N.T.
+- “If God be glorified in Him, God shall also glorify,” &c., N.T.
+- διὰ
+- al. “turned away.”
+- “Ye shall seek Me, and,” &c., N.T. and Ben.
+- i.e. they who were to take Him.
+- or, “the glory of.”
+- i.e. by the Spirit.
+- μετάθεσις ἀμείνων
+- al. “I.”
+- “That ye love one another; as I have loved you, that ye also love one another.” N.T.
+- “if ye have love one to another,” N.T.
+- i.e. of Christian people, χορὸς
+- “are subject to,” N.T.
+- the working of miracles.
+- love.
+- καλοὺς κἀγαθοὺς, beautiful and good.
+- al. “and to have.”
+- lit. “Greeks.”
+- “because,” N.T.
+- so read in some copies.
+- i.e. “certain” foolish ones.
+- al. “lay hold on.”
+
+## Notes from chapter_073: John 13.36
+
+- al. “a great good.”
+- al. “whence neither shall there be.”
+- ῥ αγδαῖον
+- τῶν γνησἰων
+- ῥ οπῆς
+- al. “Thou shalt never do this thing.”
+- in the Greek, “He said.”
+- al. “shalt know.”
+- al. “the consciousness.”
+- al. “was not.”
+- the words occur later, c. xv. 13
+- “Jesus answered him, Wilt thou lay down thy life for Me? Verily, verily, I say unto thee, the cock shall not crow till thou hast denied Me thrice.” N.T.
+- ἀ λύοντα
+- al. “shall go.”
+- Ver. 3. “And if I go and prepare a place for you, I will come again, and receive you unto Myself; that where,” &c. N.T.
+- i.e. the preparing a place for disciples.
+- ἤ δη ἄν τούτου ἐγενόμην
+- al. “had showed.”
+- i.e. that the disciples should follow.
+- “Thomas saith unto Him, Lord,” &c.
+- “and how shall we know the way?” N.T.
+- or, “these” (the disciples).
+- i.e. if He had so spoken.
+- al. “cast off.”
+- al. “that is, that ye come by Me.”
+- Κύριος εἰμὶ τοῦ ἄγειν
+- κατεσκεύασεν
+- al. “showing that.”
+- the Son.
+- after baptism.
+- Ben. “ways of various.”
+- al. “not knowing that we.”
+- al. “abominable.”
+- i.e. of communicants.
+- al. “offers.”
+- E.V. “How long shall thy vain thoughts lodge within thee?”
+- al. “the poor.”
+- al. “given.”
+- ὑ πόθεσις
+- al. “Cain would have been better if he had not.”
+- Ben. omits, “with the Father and the Holy Ghost.”
+
+## Notes from chapter_074: John 14.8,9
+
+- “And how sayest thou then, Show us the Father?” N.T.
+- i.e. Jerusalem.
+- al. “to do this.”
+- i.e. eyes given by means of the clay.
+- “and the Father in Me?” N.T.
+- the Father.
+- i.e. those of the Father and the Son.
+- “Believe Me,” N.T.
+- τῆς κατὰ τὴν οὐσίαν συγγενείας
+- “If ye shall ask anything in My Name, I,” &c., N.T.
+- lit. “maladies.”
+
+## Notes from chapter_075: John 14.15–17
+
+- “But ye know Him, for He dwelleth with you, and shall be with you.” N.T.
+- “in My Name,” N.T.
+- al. “depart.”
+- Sabellius was a bishop in Upper Egypt in the third century. The heresy which bears his name denies the Personality of the Son and the Holy Spirit, and holds that they are manifestations or characters of the Godhead.
+- The objection is met by other questions.
+- i.e. of Himself.
+- ἀ λείφοντα
+- al. “remaineth in you.”
+- “may abide,” N.T.
+- “My,” N.T.
+- “If ye love Me, keep,” &c.
+- “He that taketh not,” &c.
+- “and he that loveth Me shall be loved of My Father, and I will love him, and will manifest,” &c. N.T.
+- “not Iscariot,” N.T.
+- “and not unto the world,” N.T.
+- πεπιλημένην, “crushed like felt.”
+- Ver. 23. “Jesus answered and said unto him, If a man love Me, he will keep My words; and My Father will love him, and We will come,” &c.
+- i.e. after the Resurrection.
+- κατεχόμενου
+- Ver. 26. “But the Comforter, the Holy Ghost, whom the Father will send in My Name, He shall teach you all things, and bring all things to your remembrance whatsoever I have said unto you.”
+- ἐ κεῖνος
+- Ver. 27. “Peace I leave with you. My peace I give unto you; not as the world giveth give I unto you,” N.T.
+- πρὸς
+- The words “that I Am” are not read here, but in c. xiii. 19.
+- καθ̓ ὃ
+- Gr. “we are.”
+- i.e. to the Father.
+- “talk much,” N.T.
+- “And as the Father gave Me commandment, even so I do.” N.T.
+- al. “concerning It.”
+- i.e. the Holy Spirit.
+- i.e. keeping God’s commands.
+- al. “I cannot master the toils.”
+- al. “prisons.”
+
+## Notes from chapter_076: John 14.31; 15.1
+
+- from ver. 5
+- προαίρεσιν
+- al. “a brave darer.”
+- al. “to persons present.”
+- al. “and it was not even possible to give.”
+- al. “having led them away, He saith.”
+- ἐ νεργείας
+- “He,” N.T.
+- “that it may bring forth more fruit,” N.T.
+- μέσον
+- al. “teaching.”
+- Ver. 4. “Abide in Me, and I in you. As,” &c. N.T.
+- “so neither can ye, except ye abide in Me.” N.T.
+- Ver. 5. “I am the Vine, ye are the branches. He that abideth in Me, and I in him, the same bringeth forth much fruit; for without Me ye can do nothing.” N.T.
+- i.e. to the Father and the Son.
+- Ver. 6. “If a man abide not in Me, he is cast forth as a branch and is withered; and men gather them, and cast them into the fire, and they are burned.” N.T.
+- “If ye abide in Me, and My words,” &c. N.T.
+- “If ye love me, keep,” &c. N.T.
+- al. “suitably to a man.”
+- Ver. 10. “If ye keep,” &c., “ye shall abide in My love; even as,” &c., “and abide in His love.” N.T.
+- i.e. the disciples.
+- al. “no time for.”
+- ἀ λόγοις
+- Τοὺς ὀχετοὺς τῶν ἀμαρῶν ἕλκειν. An instance of employment requiring skill and practice. v. Iliad xxi. 257.
+- ̓ Επωλεῖτο. So Morel. Ben. and mss. Sav. reads ἐ πολεμεῖτο, “was warred against.”
+
+## Notes from chapter_077: John 15.11,12
+
+- “On these two commandments,” &c.
+- Ver. 13. “Greater love hath no man than this, that a man lay down his life for his friends.” N.T.
+- τὸ συγκροτοῦν τὴν ἀρ
+- “if ye do whatsoever I command you,” N.T.
+- “But I have called you friends, for,” &c. N.T.
+- “ordained,” E.V.
+- What follows seems to be a commentary on ver. 18 , omitted. “If the world hate you, ye know that it hated Me before it hated you.”
+- i.e. persecution.
+- “But because ye are not of the world, but I have chosen you out of the world, therefore the world hateth you.” N.T.
+- Ver. 20. “Remember the word that I said unto you, The servant,” &c., adding, “If they have kept My saying, they will keep yours also.” N.T.
+- “but now they have no cloke for their sin,” N.T.
+- al. “did He.”
+- Implied in Deut. xiii. where it is written, that the prophet or dreamer who teaches idolatry is not to be followed.
+- Ver. 24. “If I had not done among them the works that none other man did, they had not had sin; but now have they both seen and hated both Me and My Father.” N.T.
+- Ben. “new and beyond.”
+- ἠ θικώτερον
+- Ver. 25. “But that the word might be fulfilled that is written in their law, They,” &c, N.T.
+- i.e. the Holy Ghost.
+- al. “think of.”
+- “do unto you,” N.T.
+- “may remember that I told you of them,” N.T.
+- ἀ ρχηγὸν, so rendered in margin of E.V.
+- al. “nor let us.”
+- i.e. as well as Abraham.
+- lit. “all life.”
+- Ben. omits “all things so near their end.”
+- ἐ ρευγομένων
+
+## Notes from chapter_078: John 16.4—6
+
+- or, “gift.”
+- “The truth; it is expedient for you that I go away.” N.T.
+- “come unto you,” N.T.
+- or, “convince.”
+- “Will reprove the world of sin, and righteousness, and of judgment.” N.T.
+- “Of sin, because they believe not in Me.” N.T.
+- “My,” N.T.
+- ἄ ληπτον
+- al. “he can.”
+- ἕ ωλα, lit. “stale.”
+- Ver. 13. “Howbeit when He, the Spirit of Truth, is come, He will guide you into all truth; for He shall not speak,” &c. N.T.
+- “are Mine, therefore said I, that He shall take of Mine, and shall show it unto you.” N.T.
+- λίχνον
+- i.e. the Jews.
+- ἐ κείνῳ
+- al. “concedeth that It should work,” &c.
+- i.e. the Spirit’s.
+- al. “nobleness.”
+- al. “upon the Throne” (βήματος).
+- “your mortal bodies,” N.T.
+- “Lord Jesus,” N.T.
+- i.e. heretical objectors.
+- al. “foretell.”
+- Gr. “It.”
+- χαρίσματος
+- or “maintain my glory.”
+- “as We,” N.T.
+- or, “edges,” στομάτων
+- al. “bears.”
+- al. “than all riches.”
+- Sav. edition has, ἵ να μετὰ ἀσφαλείας ἀσφαλείᾳ ἀρχῇ, which seems to be an error of the press.
+- i.e. might perfect love.
+- γεωργοῦσι, lit. “till.”
+- i.e. the objection does not shake my argument.
+- i.e. non-communicants.
+
+## Notes from chapter_079: John 16.16,17
+
+- al. “ye no longer see.”
+- Part of ver. 17 and ver. 18. “A little while, and ye shall not see Me: and again, a little while, and ye shall see Me: and, Because I go to the Father. They said therefore, What is this that He saith, A little while? we cannot tell what He saith.”
+- “to the Father,” N.T.
+- al. “is of consolation.”
+- al. “to strike into.”
+- Ver. 19 , omitted. “Now Jesus knew that they were desirous to ask Him, and said unto them, Do ye enquire among yourselves of that I said, A little while, and ye shall not see Me: and again, a little while, and ye shall see Me?” N.T.
+- “And ye shall be sorrowful, but,” &c., N.T.
+- lit. “worldly.”
+- “hath sorrow, because her hour is come; but as soon as she is delivered of the child, she remembereth no more the anguish, for joy that a man is born into the world.” N.T.
+- ἀ πογεννηθῆναι
+- Ver. 22. “And ye now therefore have sorrow, but I will see you again, and your heart shall rejoice, and your joy no man,” &c.
+- from ver. 10
+- “In My Name, He will give it you.” N.T.
+- lit. “admired.”
+- “nothing in My Name; ask, and ye shall receive, that your joy may be full,” N.T. The words, “Hitherto,” &c., are inserted by Savile.
+- Ver. 26. “At that day ye shall ask in My Name; and I say not unto you, that I will pray the Father for you.” N.T.
+- “For the Father Himself loveth you, because,” &c. N.T.
+- Ver. 29. “His disciples said unto Him, Lo, now speakest Thou plainly, and speakest no parable.” N.T.
+- ὑ φορμοῦν
+- “ask Thee; by this we believe that Thou camest forth from God.” N.T.
+- Ver. 31, 32. “Jesus answered them, Do ye now believe? Behold, the hour cometh, yea, is now come, that ye shall be scattered every man to his own, and shall leave Me alone; but I am not alone, because, ” &c. N.T.
+- al. “he,” or, “one.”
+- “have peace. In the world ye shall have tribulation; but be of good cheer, I have overcome the world.” N.T.
+- “shall I stay your dangers.”
+- i.e. our death.
+- al. “a trophy for Him.”
+- al. “into.”
+- al. “and if the.”
+- al. “then hang.”
+- al. “we touch.”
+- i.e. in being insulted.
+- al. “thence.”
+- μακρῶν λόγων ἀνελίττοντες διαύλους. The δίαυλος was the double course, which ended where it began.
+- al. “your.”
+- This seems to be the meaning of τοῦ μετ̓ ἐκείνων πλυνομένου
+- the prodigal, Luke xv.
+
+## Notes from chapter_080: John 17.1
+
+- “Whosoever shall do,” &c., N.T.
+- i.e. the Father.
+- N.T. “That He should give eternal life to as many as Thou hast given Him.”
+- Morel. “had been made flesh.”
+- Some mss. add, “and setting right some who turn.”
+- i.e. the heretics: some mss. τὸ μόνον
+- al. “even reject God.”
+- i.e. the Father’s.
+- Ben. “and His being.”
+- i.e. to His death.
+- παρὰ σεαυτῷ
+- al. “Thou wast.”
+- i.e. the flesh.
+- al. “seekest Thou.”
+- al. “all.”
+- one ms. “the precious.”
+- al. “have received.”
+- i.e. receives so much help from them.
+- τὸν ὅτε ἐκρατοῦντο μάτην, ἢ τὸν ὅτε αὐτῶν κρατοῦσι νῦν. There may be some words omitted.
+- ἀ κριρῆς
+- “such shall have,” &c., N.T.
+- χρήματα
+- al. “rise up to.”
+- εὐτελείας
+
+## Notes from chapter_081: John 17.6
+
+- [ὁ μοῦνται] LXX.
+- i.e. the Father’s.
+- “The Father which hath sent Me,” &c., N.T.
+- βούλεται διδάξαι, Ben. and mss. Savile omits βούλεται
+- i.e. those given.
+- al. “by these words then He declareth.”
+- παρὰ σοί, i.e. in the Godhead, or with God. However, one Vatican ms. and Catena favor Savile’s conjecture, παρά σε, “beside Thee,” since the Father is in a peculiar manner His own.
+- τὸ γὰρ ἴδιον ὡς ἐπ̓ ἀλλοτρίῳ τὰ πολλὰ τίθησι, i.e. when one thing is specified as peculiar to a person, it is implied that other things not specified do not belong to him.
+- Ver. 8. “For I have given unto them the words which Thou gavest Me; and they have received them, and have known surely that I came out from thee, and they have believed that Thou didst send Me.”
+- Ver. 9. “I pray for them; I pray not for the world, but for them which Thou hast given Me; for they are Thine.”
+- i.e. the Father and the Son.
+- μείζονός εἰσιν ἰσοτιμίας. If this be the right reading, the sense is, that the Father and the Son are more Equal in honor than human father and son. Sav. reads μεῖζον. Ben. μείζονός ἐστιν, omitting ἰ σ
+- ἀ ντιστρέφει
+- al. “shows.”
+- “in the world, and I come to Thee. Holy Father, keep through Thine own Name those whom Thou hast given Me, that they may be one as we are.” N.T.
+- al. “how now.”
+- Ben. “suspicion.”
+- “to Thee, and these things I speak in the world, that they might have My joy fulfilled in themselves.” N.T.
+- “which He hath given,” N.T.
+- i.e. the traitor.
+- οὐ μὴ ἀπ
+- Ben. “is.”
+- ὡ ς αἰτιολογίαν τιθεμένης τὰ ἐκ τῆς ἐκβάσεως συμβαίνοντα
+- or, “to read (and understand),” ἀ ναγινώσκειν
+- Ben. “not at all.”
+- al. “the lead.”
+- not found in the Chald. or LXX.
+- κἂν μἡ καταβάλῃ. One ms. καταλάβῃ, “if it get it not.”
+- λιπαίνει
+
+## Notes from chapter_082: John 17.14
+
+- σαφηνίζει
+- i.e. the words refer to the mission of the Ap. on the day of Pentecost.
+- al. “is no longer.”
+- διὰ τὸ τὴν κεφαλὴν τοῦτο γίνεσθαι, al. γίνεται
+- “believe on Me through their word,” N.T.
+- καταλύσας, al. τελευτήσας
+- “that they also may be one in Us,” N.T.
+- “given them, that they may be one, even as We are One,” N.T.
+- al. “teaching.”
+- al. “we.”
+- al. “hold them.”
+- i.e. with him who keeps the commandments.
+- al. “there stopping the mouths of the Sabellians, here removing the folly of Arius.” The earlier passage, c. xiv. 23 , proves the distinct Personality, the latter, c. xvii. 23 , the Consubstantiality of the Son.
+- al. “division.”
+- “and hast loved,” N.T.
+- Sav. conject. “departure hence.”
+- al. “all is said.”
+- “For Thou lovedst Me before,” &c., N.T.
+- ὑ φεστῶτι
+- al. “will cause us greater pleasure.”
+- “known Thee; but I know Thee,” N.T.
+- i.e. knowing the Father.
+- “may be,” N.T.
+- ἀ πήντησεν, according to Sav. conject. and some mss. for ἀ πήρτησεν
+- i.e. the infidel.
+- εἰσεκώμασε
+- σαγηνεύσῃ, “sweep as with a seine net.”
+- for mosaic work, ψηφῖδας
+- lit. “bent.”
+- ὀ ρχήστρας, al. ὀ ρχηστὰς, “dancers.”
+- al. “putting.”
+- or, “robbing the State,” κλοπὴν δεδημοσιευμένην
+- lit. “have the reality of.”
+- or, “intention.”
+- or, “do not things like them.”
+- i.e. “no less than the actions.”
+
+## Notes from chapter_083: John 18.1
+
+- i.e. death, lit. “the action.”
+- addressed to St. John.
+- τὰ πολλὰ
+- ἔ ξω
+- or, “not once, but often,” &c.
+- στρατιῶται, mercenaries.
+- Ver. 5, 6. “They answered Him, Jesus of Nazareth. Jesus saith unto them, I Am. And Judas also which betrayed Him stood with them. As soon then as He had said unto them, I Am, they went backward, and fell to the ground.” N.T.
+- “Whom seek ye? And they said, Jesus of Nazareth.” N.T.
+- τὸ ἀνεπαχθὲς
+- more exactly, “perdition.”
+- Ver. 10. “Then Simon Peter, having a sword, drew it, and smote the high priest’s servant, and cut off his right ear. The servant’s name was Malchus.”
+- lit. “tension.”
+- Ver 11. “Then said Jesus unto Peter, Put up thy sword into the sheath; the cup,” &c. N.T.
+- Ver. 12, 13. “Then the band and the captain and officers of the Jews took Jesus, and bound Him, and led Him away to Annas first; for he was father-in-law to Caiaphas, which was the high priest that same year.” N.T.
+- or, “made a show of Him in.”
+- Ver. 15, 16. “And Simon Peter followed Jesus, and so did that other disciple; that disciple was known unto the high priest, and went in with Jesus into the palace of the high priest. But Peter stood at the door without. Then went out that other disciple, which was known unto the high priest, and spake unto her that kept the door, and brought in Peter.” N.T.
+- al. “retired.”
+- al. “gave in charge.”
+- Ver. 17. “Then saith the damsel that kept the door unto Peter, Art not,” &c. N.T.
+- θρασεῖα
+- lit. “bent,” κατακαμπτομένης
+- Ver. 18. “And the servants and officers stood there, who had made a fire of coals; and they warmed themselves; and Peter stood with them, and warmed himself.”
+- “Jesus answered him, I spake openly to the world; I ever taught in the synagogue, and in the temple, whither the Jews always resort; and in secret have I said nothing.” N.T.
+- “which heard Me, what I have said unto them; behold, they know what I said.” N.T.
+- al. “the disciples as disciples.”
+- “Of his hand, saying, Answerest thou the high priest so?” N.T.
+- “of the evil; but if well, why smitest thou Me? ” N.T.
+- Ver. 24. “Annas sent (ἀ πέστειλεν) Him bound to Caiaphas the high priest.” St. C. makes this the order of the narrative, but most commentators refer the words to an earlier period.
+- κάρῳ
+- Part of ver. 25. “They said therefore unto him, Art not thou also one of his disciples? He denied it, and said, I am not.”
+- Ver. 26. “one of the servants of the high priest, being his kinsman,” &c., “saith.” N.T.
+- “in the garden with him?” ver. 27. “Peter then denied again; and immediately the cock crew.” N.T.
+- al. “had been said.”
+- εἰς δάκρυα καθέλκων
+- Ver. 28. “Then led they Jesus from Caiaphas unto the hall of judgment; and it was early; and they themselves went not into the judgment-hall, lest they should be defiled; but that they might eat the Passover.” N.T.
+- or, “waiting for His,” &c., “on.”
+- al. “from their.”
+- al. “but in certain.”
+- Ben. “not for,” &c., “but for.”
+- “Then Pilate entered into the judgment hall again, and called Jesus, and said unto Him.” N.T.
+- i.e. against heathen law also.
+- Ver. 30. “Jesus answered him, Sayest thou this thing of thyself or did others tell it thee of Me?” N.T.
+- ἕ πεται
+- “to the Jews; but now in My kingdom not from hence,” N.T.
+- Ben. omits “also.”
+- al. “hide.”
+- “came I into the world,” N.T.
+- μιμηταὶ
+- διέσυρον
+- al. “this is to be laughed at.”
+- Sav. conj. “shall proclaim.”
+- “whosoever shall,” &c., N.T.
+- Sav. conj. “evil speaking.”
+
+## Notes from chapter_084: John 18.37
+
+- or, “waves,” or, “winds.”
+- Sav. conj. “up.”
+- al. “hinting.”
+- i.e. the things of truth.
+- “And when he had said this, he went out again unto the Jews and saith unto them, I find in him no fault at all.” N.T.
+- lit. “grant him to the feast.”
+- “Barabbas. Now Barabbas was a robber.” N.T.
+- Chap. xix. 1–3. “Then Pilate therefore took Jesus, and scourged Him. And the soldiers plaited a crown of thorns, and put it on His head, and they put on Him a purple robe, and said, Hail, King of the Jews! and they smote Him with their hands.”
+- i.e. to the garden.
+- Ver. 4, 5. “Pilate therefore went forth again, and saith unto them, Behold, I bring him forth to you, that ye may know that I find no fault in him. Then came Jesus forth, wearing the crown of thorns and the purple robe, and Pilate saith unto them, Behold the man.” N.T.
+- Ver. 6. “When the chief priests therefore and officers saw Him, they cried out, saying, Crucify Him.” N.T.
+- Ver. 8, 9. “When Pilate therefore heard that saying, he was the more afraid; and went again into the judgment-hall, and saith unto Jesus, Whence art thou? But Jesus gave him no answer. ” N.T.
+- εἰκῇ πάντα ἐρωτῶντα. Savile reads ἐ ρωτῶν, with the conjecture ἐ ρῶν. The reading rendered above best suits the sense, and is supported by mss.
+- Ver. 10. “Then saith Pilate unto Him, Speakest thou not unto me? Knowest thou not that I have power to crucify thee, and have power to release thee?” N.T.
+- “no power against Me, except it were given thee from above: therefore he that,” &c. N.T.
+- τὴν τῶν πολλῶν ἀκολουθίαν, al. τῶν ἄλλων
+- Ver. 12. “And from thenceforth Pilate sought to release Him; but the Jews cried out, saying.” N.T.
+- al. “the chariot.”
+- Ver. 13. “When Pilate therefore heard that saying, he brought Jesus forth, and sat down in the judgment seat in a place that is called the Pavement, but in the Hebrew, Gabbatha ” N.T.
+- al. “taking pains for.”
+- Ver. 14, 15. “And it was the preparation of the Passover, and about the sixth hour; and he saith unto the Jews, Behold your king! But they cried out, Away with him, away with him, crucify him! Pilate saith unto them, Shall I crucify your king? The chief priests answered, We have no king but Cæsar.” N.T.
+- al. “one saith.”
+- or, “using every means.”
+- ὥ στε τὰ μετὰ ταῦτα λυμήνασθαι
+- “I,” N.T.
+- or, “the case admits,” ἔ χει
+- or, “to peep,” διακύψαι
+- Ben. “mysteries releasing from sins.”
+- i. e. their heathen worship.
+- al. “they are made.”
+- καθαράν
+- ἔ ξοδον
+- ἐ φοδίων
+
+## Notes from chapter_085: John 19.16–18
+
+- “place of a skull, which is called in the Hebrew, Golgotha.” N.T.
+- “Him, and two others with Him, on either side one, and Jesus in the midst.” N.T.
+- ῥ οπῆς
+- i.e. only showed Abraham’s willingness.
+- al. “ordered.”
+- ἕ ωλος, lit. “stale.”
+- al. “the Crucified.”
+- Ver. 19, 20. “And Pilate wrote a title, and put it on the Cross, and the writing was, Jesus of Nazareth the King of the Jews. This title then read many of the Jews, for the place where Jesus was crucified was nigh to the city, and it was written in Hebrew, and Greek, and Latin.”
+- lit. “inscribed on a pillar.”
+- Ver. 21, 22. “Then said the chief priests of the Jews to Pilate, Write not, The King of the Jews, but that he said, I am King of the Jews. Pilate answered, What I have written, I have written.” N.T.
+- to the Jews.
+- Ver. 23, 24. “Then the soldiers, when they had crucified Jesus, took His garments, and made four parts, to every soldier a part; and also His coat; now the coat was without seam, woven from the top throughout. They said therefore among themselves, Let us not rend it, but cast lots for it, whose it shall be, that the Scripture might be fulfilled which saith, They parted My raiment among them, and for My vesture they did cast lots.” N.T.
+- al. “of the prophetical.”
+- or, “from the first,” ἄ νωθεν
+- lit. “little coat.”
+- λιτόν
+- Ver. 25–27. “Now there stood by the Cross of Jesus His mother, and His mother’s sister, Mary the wife of Cleophas, and Mary Magdalene. When Jesus therefore saw His mother, and the disciple standing by whom He loved, He saith unto His mother, Woman, behold thy son. Then saith He to the disciple, Behold thy mother. And from that hour that disciple took her to his own home.”
+- al. “all things are.”
+- “that the Scripture might be fulfilled, saith, I thirst,” N.T.
+- Ver. 29. “Now there was set a vessel full of vinegar: and they filled a sponge with vinegar, and put it upon hyssop, and put it to His mouth.”
+- ἀ φῆκε, [παρέδωκε,] G. T.
+- i.e. naturally.
+- “Upon the cross on the Sabbath day, (for that day was a high day.)” N.T.
+- “Be broken, and that they might be taken away.” N.T.
+- ἑ τέρα αὐτοῖς αὕτη προαναφώνησῖς
+- Ver. 32–34. “Then came the soldiers and brake the legs of the first, and of the other which was crucified with him. But when they came to Jesus, and saw that He was dead already, they brake not His legs, but one of the soldiers with a spear pierced His side, and forthwith came thereout blood and water.” N.T.
+- ἐ ντεῦθεν
+- ἐ ξ ἀμφοτέρων τούτων ἡ ̓Εκκλησία συνέστηκε
+- i.e. to teach thee that.
+- “is true; and he knoweth that he saith true, that ye might believe,” N.T.
+- Ver. 36, 37. “For these things were done, that the Scripture should be fulfilled, A bone,” &c. “And again, another Scripture saith, They shall look on Him whom they pierced.” N.T.
+- σεμνολογήματα
+- Ver. 38–40. “And after this Joseph of Arimathæa, being a disciple of Jesus, but secretly for fear of the Jews, besought Pilate that he might take away the body of Jesus; and Pilate gave him leave. He came therefore, and took the body of Jesus. And there came also Nicodemus, which at the first came to Jesus by night, and brought a mixture of myrrh and aloes, about an hundred pound weight. Then took they the body of Jesus, and wound it in the linen clothes with the spices, as the manner of the Jews is to bury.”
+- al. “such.”
+- i.e. Joseph and Nicodemus.
+- al. “that the greatly despising them effected this.”
+- al. “known in some way.”
+- Ver. 41, 42. “Now in the place where He was crucified there was a garden, and in the garden a new sepulcher, wherein was never man yet laid. There laid they Jesus therefore because of the Jews’ preparation; for the sepulcher was nigh at hand.”
+- lit. “dispensed.”
+- ὄ ρθρου βαθέος om. in Ben. N.T. “early, when it was yet dark, unto the sepulcher and seeth,” &c.
+- al. “saw the stone.”
+- Ver. 2. “Then she runneth, and cometh to Simon Peter, and to the other disciple whom Jesus loved.”
+- “the Lord out of the sepulcher,” N.T.
+- Ver. 3–7. “Peter therefore went forth, and that other disciple, and came to the sepulcher. So they ran both together: and the other disciple did outrun Peter, and came first to the sepulcher. And he stooping down, saw the linen clothes lying; yet went he not in. Then cometh Simon Peter following him, and went into the sepulcher, and seeth the linen clothes lie; and the napkin that was about His head, not lying with the linen clothes, but wrapped together in a place by itself.” N.T.
+- Ver. 8, 9. “Then went in also that other disciple which came first to the sepulcher, and he saw, and believed. For as yet they knew not the Scripture, that He must rise again from the dead.” N.T.
+- al. “senseless.”
+- ἰ χὼρ
+- i.e. in His burial.
+- al. “body of the dead.”
+- or, “given over to,” lit. “spent upon.”
+- al. “stood by.”
+- or, “burial dress,” τὰ ἐντάφια
+- i.e. by persuading.
+- Sav. reads, κληρονόμον ἀφιέναι τὸν Χ. ἀφίεντα may be conjectured. The Ben. ed. reads, πειθέτω καὶ κλ. κ.τ.λ
+- Ben. “leave very great safety.” One ms. has a slight variety of sense: “If they who write kings their heirs among their relations, leave that portion for the safety of the children.”
+- καλὰ
+- ἐ πιτύχωμεν without any conjunction preceding. Sav. conject. ἐ πιτευξόμεθα
+
+## Notes from chapter_086: John 20.10,11
+
+- i.e. more than men.
+- Ver. 11 , latter part. “And as she wept, she stooped down, and looked into the sepulcher.” N.T.
+- Ver. 12. “And seeth two Angels in white sitting, the one at the head, and the other at the feet, where the body of Jesus had lain.” N.T.
+- or, and the appearance, τὸ σχῆμα
+- φαιδρότητος
+- “because they,” N.T.
+- θέσιν
+- “Turned herself back, and saw Jesus standing, and knew not that it was Jesus.” N.T.
+- Δεσπότην
+- Κύριον
+- “She, supposing Him to be the gardener, saith unto Him, Sir,” &c. N.T.
+- al. “but nothing lofty from her.”
+- ἄ δηλος
+- Ver. 16. “Jesus saith unto her, Mary.”
+- “and saith unto Him, Rabboni, which is to say, Master,” N.T.
+- “to My,” N.T.
+- “Go to My brethren, and say unto them, I ascend,” &c. N.T.
+- i.e. the Incarnation.
+- παρέσταναι. So Ben. and mss. and it seems the best reading. Savile reads περιστῆναι
+- or, “surpassed.”
+- Ver. 18. “Mary Magdalene came and told the disciples that she had seen the Lord, and that He had spoken these things unto her.” N.T.
+- or, “distracted.”
+- al. “presents.”
+- Ver. 19. “Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst.” N.T.
+- Ver. 20. “And when He had so said, He showed unto them His hands and His side.”
+- “give.”
+- “that in Me ye might have,” N.T.
+- al. “this therefore He.”
+- Ver. 21. “Then said Jesus to them again, Peace,” &c.
+- Matt. xxviii. 9. “Jesus met them (the women) saying, Rejoice.” G. T. Χαίρετε. E.V. “All hail.”
+- or, “perfect actions,” κατορθώματα
+- al. “all hindrances had been removed, and He had made His.”
+- Ver. 22. “And when He had said this, He breathed on them, and saith unto them,” &c., N.T.
+- al. “having the power of casting,” &c., “gives it.”
+- “The Comforter,” N.T.
+- ἐ κεῖ
+- The sense seems to require “fifty,” but there is no other reading than the above.
+- or, “of the Holy Ghost coming.”
+- “call Jesus Lord,” N.T.
+- al. “wilt give.”
+- al. “attention.”
+- “bid you observe, that observe and do,” N.T.
+- Sav. adds in brackets, “and especially by those altogether the simplest.” The words found in some mss.
+- al. “not even be harmed a little.”
+- Sav. “to him.”
+- al. “ill-minded,” or, “ungrateful.”
+- “is yours,” N.T.
+
+## Notes from chapter_087: John 20.24,25
+
+- “But he said unto them, Except I shall see in His hands the print of the nails, and put my finger into the print of the nails, and thrust my hand into His side.” N.T.
+- “will not,” N.T.
+- Ver. 26. “And after eight days again His disciples were within, and Thomas with them; then came Jesus, the door being shut, and stood in the midst, and said, Peace be unto you.” N.T.
+- παχύτητος
+- al. “raiseth Himself,” or, “is raised.”
+- or, “henceforth,” λοιπὸν
+- According to Savile’s conject. and two mss. πῶς ἂν ταῦτα for πῶς ἐνταῦθα
+- “of His disciples, which are not written in this book,” N.T.
+- Ver. 31. “But these are written, that ye might believe that Jesus is the Christ, the Son of God, and that,” &c. N.T.
+- “of Tiberias; and on this wise showed He Himself,” N.T.
+- ἀ κήρατον
+- “Thomas, called Didymus.”
+- “Nathanael of Cana in Galilee.”
+- “two other of His disciples,” N.T.
+- Ver. 3, 4. “Simon Peter saith unto them, I go a fishing. They say unto him, We also go with thee. They went forth, and entered into a ship immediately; and that night they caught nothing. But when the morning was now come, Jesus stood on the shore, but the disciples knew not that it was Jesus.” N.T.
+- Luke xxiv. 37. “But they were terrified and affrighted.”
+- al. “dispose.”
+- “Children, have ye,” N.T.
+- or, “fish,” προσφάγιον, that which is eaten with the bread.
+- Ver. 5, 6, and 8. “They answered Him, No. And He said unto them, Cast the net on the right side of the ship, and ye shall find. They cast therefore, and now they were not able to draw it for the multitude of fishes. And the other disciples came in a little ship, for they were not far from land, but as it were two hundred cubits, dragging the net with fishes.” N.T.
+- Ver. 7. “Therefore that disciple whom Jesus loved saith unto Peter, It is the Lord. Now when Simon Peter heard that it was the Lord, he girt his fisher’s coat unto him, (for he was naked,) and did cast himself into the sea.” N.T.
+- Ver. 11. “Simon Peter went up, and drew the net to land full of great fishes, an hundred and fifty and three: and for all there were so many, yet was not the net broken.” N.T.
+- Ver. 9, 10. “As soon then as they were come to land, they saw a fire of coals there, and fish laid thereon, and bread. Jesus saith unto them, Bring of the fish which ye have now caught.” N.T.
+- “ask him, Who art Thou?” N.T.
+- “knowing that,” N.T.
+- Ver. 13. “Jesus then cometh, and taketh bread, and giveth them, and fish likewise.” N.T.
+- “was manifested to His disciples.” N.T.
+- συναλιζόμενος αὐτοῖς ἦν. The words are rendered as above in the margin of the Auth. Version, and St. Chrys. seems to have so understood them. The Vulgate has, “convescens ” The literal sense is either “eating salt with them,” or, as in the text of Auth. Version, “ being assembled with.”
+- al. “increase that longing.”
+- ἀ γάπην
+- ὁ ἔρως
+- ἀ γάπης
+- al. “much more those (i.e. the opposite) when not done.”
+- i.e. our members in Christ.
+- al. “will not.”
+- al. “From his riches? he will.”
+- al. “get together all.”
+- lit. “forward.”
+- al. “the better things.”
+
+## Notes from chapter_088: John 21.15
+
+- “My lambs,” N.T.
+- lit. “driven away.”
+- προστασίαν
+- Ver. 16. “He saith to him again the second time, Simon, son of Jonas, lovest thou Me? He saith unto Him, Yea, Lord, Thou knowest that I love Thee. He saith unto him, Feed my sheep.” N.T.
+- Ver. 17. “He saith unto him the third time, Simon, son of Jonas, lovest thou Me? Peter was grieved because He said unto him the third time, Lovest thou Me; and he said unto Him, Lord, Thou knowest all things; Thou knowest that I love Thee. Jesus saith unto him, Feed my sheep. ” N.T.
+- “when thou art old thou shalt stretch forth thy hands, and another shall gird thee,” &c. N.T. and some mss.
+- al. “given him.”
+- i.e. weakness inseparable from.
+- lit. “a perfect man.”
+- “saith unto him,” N.T.
+- lit. “this man.”
+- “at supper, and said, Lord, which is he that betrayeth Thee? Peter seeing him saith.” N.T.
+- “to thee? Follow thou Me.” N.T.
+- i.e. St. John.
+- “said not unto him,” N.T.
+- al. “on account of.”
+- al. “God.”
+- i.e. by his love.
+- al. “conceal.”
+- “His witnesses of these words.”
+- “Holy Spirit which God hath given.” N.T.
+- lit. “admired.”
+- or, “all other things.”
+- i.e. in wronging thee, have not wronged thee, because thou deservest punishment.
+- al. “diseases.”
+- συρίγγων
+- i.e. by the alms.
+- al. “undo.”
+- lit. “recover breath.”
+- lit. “expand ourselves.”
+- Sav. and Ben. “everlasting goods.” But mss. omit αἰωνίων
+
+## QA G018 omitted heading-only source pages
+
+Recorded: 2026-05-24T18:44:26Z
+
+The following source pages were removed from the primary chapter lane because they contained only frontmatter and headings after cleanup. Source URLs remain here and in the manifest/source cache; no source wording was discarded.
+
+- `chapters/chapter_001.md` — The Homilies of St. John Chrysostom on the Gospel of St. John. — https://ccel.org/ccel/schaff/npnf114.iv.html

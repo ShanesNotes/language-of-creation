@@ -1,0 +1,270 @@
+saint: Desert Fathers
+saint_slug: desert-fathers
+recognized_by_evidence:
+- source: Source title page
+  url: https://stmichaeltravis.org/wp-content/uploads/2023/02/Sayings-of-the-Desert-Fathers-Alphabetical.pdf
+  accessed_at: '2026-05-24'
+  evidence: 'The source identifies the work as The Sayings of the Desert Fathers: The Alphabetical Collection.'
+- source: Received collection lane
+  url: patristics/local_archive_blockers.md
+  accessed_at: '2026-05-24'
+  evidence: The archive treats the Alphabetical Collection as a tier_c received Desert Fathers collection.
+authorship_tier: tier_c_received_collection
+work_title: Sayings of the Desert Fathers, Alphabetical Collection
+work_slug: sayings-alphabetical-collection
+genre: sayings_collection
+language_original: grc
+language_text: en
+translator: Benedicta Ward, SLG
+edition: Cistercian Publications text, direct public PDF mirror, user-rights-approved
+translation_context: user_rights_approved_modern_translation
+source_urls:
+- https://stmichaeltravis.org/wp-content/uploads/2023/02/Sayings-of-the-Desert-Fathers-Alphabetical.pdf
+- https://archive.org/metadata/sayingsofdesertf0000unse_r4z8
+download_urls:
+- https://stmichaeltravis.org/wp-content/uploads/2023/02/Sayings-of-the-Desert-Fathers-Alphabetical.pdf
+source_chapter_count: 25
+separated_editorial_headnote_count: 42
+source_page_sha256: 7a71de630bec64d00e99d7e860326df121b19eb22e657138b0b3c492899b5153
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 4
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/g014/desert-fathers/archive-normal-access-probe.json
+  sha256: 38fd4c7f10958832397147ed72476f5bb53f44bbd394fce235a448b1099bdcca
+  bytes: 2694
+  role: excluded_archive_access_probe
+- path: .local/patristics_raw/g014/desert-fathers/desert-fathers-alphabetical-cleaning-manifest.jsonl
+  sha256: 3e8b1d886d513de54d2ae3e72672b02d36653f83cff620ee16f7f0ea13f8dd45
+  bytes: 3700
+  role: cleaning_manifest
+- path: .local/patristics_raw/g014/desert-fathers/ldysinger-00a_start.htm
+  sha256: 480d0a670ad9c870bfbae3cdac09eca1e886e0be6f7d60ca5a5718006dd5edcb
+  bytes: 1152
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g014/desert-fathers/ldysinger-00b_nav.htm
+  sha256: 89f712fb0fe02881df440538f1c4609967a6f32afd1aa05b5a8abbc1d1282b5d
+  bytes: 22548
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g014/desert-fathers/ldysinger-01_Introd_alpha-gamma.htm
+  sha256: c196ff9dc79b174be37d9c6af26f03ce21874f8e4ae565862b5a4e6e52bbc41b
+  bytes: 943375
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g014/desert-fathers/ldysinger-02_delta-iota.htm
+  sha256: 953945d8f9bdb4890e7ae66d6ae40c979c88e6cbb7610e90c35704ec92c71de9
+  bytes: 1281168
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g014/desert-fathers/ldysinger-03_kappa-nu.htm
+  sha256: 198995ee866c43f81e3f4ef204f0f0b2f81fe7c601c0e5c8a142ca090c2b4232
+  bytes: 690352
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g014/desert-fathers/ldysinger-04_xi-pi.htm
+  sha256: d091643a26433d8e8d0db1d573282e44b4950f1f26cd58aa5566ce83a0cbfb00
+  bytes: 806992
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g014/desert-fathers/ldysinger-05_rho-omegai.htm
+  sha256: 9b97e9e88525df88063c930dea2601ba5ed17e639e4d31db8f412759b4819e98
+  bytes: 811167
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g014/desert-fathers/stmichaeltravis-sayings-alphabetical.pdf
+  sha256: 7a71de630bec64d00e99d7e860326df121b19eb22e657138b0b3c492899b5153
+  bytes: 1644346
+  role: promoted_source_pdf
+- path: .local/patristics_raw/g014/desert-fathers/stmichaeltravis-sayings-alphabetical.txt
+  sha256: 60bd688306dbb9bede4d37af7d90ab8d0e2f2949552f9ef6a61a6afa4e52add7
+  bytes: 603903
+  role: promoted_source_text_layer
+cleaned_files:
+- path: chapters/chapter_001_prologue.md
+  sha256: 6faa3d21ce56f012ae6f0873a4e7214a8c9b54b14e7aab49723196a386fa875b
+  role: patristic_body
+- path: chapters/chapter_002_alpha.md
+  sha256: 223851e47f1c7b3b4105f27840b698802756063009595bb4dc2e303b803c34ff
+  role: patristic_body
+- path: chapters/chapter_003_beta.md
+  sha256: 3da5bdb5d1876273bb669a078aecc9a1a0ba372590925ea61c54d0dfea10fcf8
+  role: patristic_body
+- path: chapters/chapter_004_gamma.md
+  sha256: 0dba4e90d65d7c51f862f5edea8e735fab9e2c5d55edf23ec85a7c0bc7d87bb9
+  role: patristic_body
+- path: chapters/chapter_005_delta.md
+  sha256: 24b65e9924c041ffb2f041fa1ea8170e66245c641eac931a186ec7c7398824cd
+  role: patristic_body
+- path: chapters/chapter_006_epsilon.md
+  sha256: 26f6720ed71f2f35126df671fba153a6091a8b2eb2faf20a5909b9bda096d302
+  role: patristic_body
+- path: chapters/chapter_007_dzeta.md
+  sha256: 62f46a877e66a19a86b66207551b8977de8e9fad31b3cff3b75d420eb3f732f8
+  role: patristic_body
+- path: chapters/chapter_008_eta.md
+  sha256: 96cb36cccbbb78f9cf2d329aaacb7fcbf0e21d48cfb9543b620f06d6ff855519
+  role: patristic_body
+- path: chapters/chapter_009_theta.md
+  sha256: e72ec49525f124195292d256470ab23d5bd09fd2cb4dc3c82e4f645370565abe
+  role: patristic_body
+- path: chapters/chapter_010_iota.md
+  sha256: 80d9eacf79a0b7e4a3911daeabcc64fa9f4889728affb4aea3a0774331e19bcf
+  role: patristic_body
+- path: chapters/chapter_011_kappa.md
+  sha256: 9000220b43df256d405dd105955c480edf05da932784eb3bf8e326e5af52455d
+  role: patristic_body
+- path: chapters/chapter_012_lambda.md
+  sha256: 652a094d5c80a2f817639e106c03f2c16ed555a3d8fa1aeedf343cbc9359db27
+  role: patristic_body
+- path: chapters/chapter_013_mu.md
+  sha256: c8fd49166ca6cecd2eb02e155913c29eb373e39f80bfcfa3bc98c0be2db57341
+  role: patristic_body
+- path: chapters/chapter_014_nu.md
+  sha256: fc752973461148cd8390e919a8bfe514303c40e237870788903e71325803274e
+  role: patristic_body
+- path: chapters/chapter_015_xi.md
+  sha256: 442aef53fc883ce3df7d557d91c917b2b5eb44ffaae03c6f1cb437f0b4853faa
+  role: patristic_body
+- path: chapters/chapter_016_omicron.md
+  sha256: 704b00ca2bf93e8fff46374bdb42d95fae25e74c5bc72518112304401def8673
+  role: patristic_body
+- path: chapters/chapter_017_pi.md
+  sha256: 46ff497f9a2623a4d388a48c92f265457e8227096a0360115e3e1548d66c5133
+  role: patristic_body
+- path: chapters/chapter_018_rho.md
+  sha256: e0d5295b0a8ec2f483ffe3e38142e2f887db5332b287e3a7f915f6d921bd02aa
+  role: patristic_body
+- path: chapters/chapter_019_sigma.md
+  sha256: d9ba3cb7d9eb21b30d8b997d8c5df20a70c425e0e687c751a77d997acafc18f3
+  role: patristic_body
+- path: chapters/chapter_020_tau.md
+  sha256: 7a6e48bafb1b1d5ee7fd1106cb8192cc51ed8651e4bb76651aca1db66a79a22a
+  role: patristic_body
+- path: chapters/chapter_021_upsilon.md
+  sha256: 449c655706be7d6a4978eae0b9e4ec0e3dd371d7479fde154a70951eebad96c8
+  role: patristic_body
+- path: chapters/chapter_022_phi.md
+  sha256: 6fb7edc44d31b40be16a26dd768558c34c1153278d27590ce0e46661d22e0199
+  role: patristic_body
+- path: chapters/chapter_023_chi.md
+  sha256: b067c370478f99e9dcf8931a1d8d6fbbb790ef0fdbed00696051c3f35e8e7603
+  role: patristic_body
+- path: chapters/chapter_024_psi.md
+  sha256: d887985286157223e4868f90c8ccd27964f663541ee36280ab2f697bfa7a198d
+  role: patristic_body
+- path: chapters/chapter_025_omega.md
+  sha256: 853c1b722317a33f28688560b5a9f959fd3eea26c929d0280632184f2d24b78d
+  role: patristic_body
+- path: notes.md
+  sha256: fd3a713e2fc40ff12a6e921c2f3c8691f65ef332dab44d98ecf6b96d7e242e18
+  role: source_boundary_notes
+- path: editorial_headnotes.md
+  sha256: 539acd064f89996429a5e29f84c94247a346c14545fa8dded008cde56917ce4c
+  role: editorial_headnotes
+cleanup_status: cleaned
+cleanup_operations:
+- original_archive_controlled_item_rechecked_without_bypass
+- normal_access_public_pdf_downloaded
+- pdftotext_layout_extracted
+- publisher_frontmatter_foreword_glossary_bibliography_indices_separated
+- biographical_editorial_headnotes_separated_from_body_chapters
+- ancient_prologue_and_alphabetical_sayings_retained
+- page_headers_and_page_numbers_removed
+- markdown_normalized
+- g010_local_first_source_depth_mapping_recorded
+- g011_desert_fathers_false_pagebreak_collapsed
+notes_policy: Front matter, foreword, glossary, bibliography, and indices documented in notes.md; edition
+  headnotes/preambles preserved in editorial_headnotes.md; numbered sayings promoted in body chapters
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+future_ingestion_policy: Use chapter Markdown as prepared body only; do not ingest editorial_headnotes.md
+  unless a future policy explicitly includes edition context.
+candidate_id: CAND-0034
+generated_at: '2026-05-24T17:01:53Z'
+source_depth:
+  g010_local_first_cleanup_wave:
+  - candidate_id: CAND-0138
+    campaign_id: G010-PRIORITY-LOCAL-FIRST
+    source_spec: patristics/source_specs/g009-wave-b-ascetical-collection-local-source-depth.yaml
+    source_campaign_id: G009-WAVE-B-ASCETICAL-COLLECTION-LOCAL-SOURCE-DEPTH
+    work_title: Alphabetical Sayings Ldysinger source alignment
+    type: local_first_source_depth_mapping
+    review_status: existing_clean_text_preserved_source_depth_attested
+    source_urls:
+    - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/01_Introd_alpha-gamma.htm
+    - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/02_delta-iota.htm
+    - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/03_kappa-nu.htm
+    - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/04_xi-pi.htm
+    - http://www.ldysinger.com/@texts/0400_apophth/greek_alph/05_rho-omegai.htm
+    selected_pages:
+    - title: Ldysinger introduction/alpha-gamma
+      url: http://www.ldysinger.com/@texts/0400_apophth/greek_alph/01_Introd_alpha-gamma.htm
+    - title: Ldysinger delta-iota
+      url: http://www.ldysinger.com/@texts/0400_apophth/greek_alph/02_delta-iota.htm
+    - title: Ldysinger kappa-nu
+      url: http://www.ldysinger.com/@texts/0400_apophth/greek_alph/03_kappa-nu.htm
+    - title: Ldysinger xi-pi
+      url: http://www.ldysinger.com/@texts/0400_apophth/greek_alph/04_xi-pi.htm
+    - title: Ldysinger rho-omega
+      url: http://www.ldysinger.com/@texts/0400_apophth/greek_alph/05_rho-omegai.htm
+    local_raw_files:
+    - path: .local/patristics_raw/g014/desert-fathers/ldysinger-00a_start.htm
+      exists: true
+      sha256: 480d0a670ad9c870bfbae3cdac09eca1e886e0be6f7d60ca5a5718006dd5edcb
+      bytes: 1152
+    - path: .local/patristics_raw/g014/desert-fathers/ldysinger-00b_nav.htm
+      exists: true
+      sha256: 89f712fb0fe02881df440538f1c4609967a6f32afd1aa05b5a8abbc1d1282b5d
+      bytes: 22548
+    - path: .local/patristics_raw/g014/desert-fathers/ldysinger-01_Introd_alpha-gamma.htm
+      exists: true
+      sha256: c196ff9dc79b174be37d9c6af26f03ce21874f8e4ae565862b5a4e6e52bbc41b
+      bytes: 943375
+    - path: .local/patristics_raw/g014/desert-fathers/ldysinger-02_delta-iota.htm
+      exists: true
+      sha256: 953945d8f9bdb4890e7ae66d6ae40c979c88e6cbb7610e90c35704ec92c71de9
+      bytes: 1281168
+    - path: .local/patristics_raw/g014/desert-fathers/ldysinger-03_kappa-nu.htm
+      exists: true
+      sha256: 198995ee866c43f81e3f4ef204f0f0b2f81fe7c601c0e5c8a142ca090c2b4232
+      bytes: 690352
+    - path: .local/patristics_raw/g014/desert-fathers/ldysinger-04_xi-pi.htm
+      exists: true
+      sha256: d091643a26433d8e8d0db1d573282e44b4950f1f26cd58aa5566ce83a0cbfb00
+      bytes: 806992
+    - path: .local/patristics_raw/g014/desert-fathers/ldysinger-05_rho-omegai.htm
+      exists: true
+      sha256: 9b97e9e88525df88063c930dea2601ba5ed17e639e4d31db8f412759b4819e98
+      bytes: 811167
+    - path: .local/patristics_raw/g014/desert-fathers/stmichaeltravis-sayings-alphabetical.pdf
+      exists: true
+      sha256: 7a71de630bec64d00e99d7e860326df121b19eb22e657138b0b3c492899b5153
+      bytes: 1644346
+    - path: .local/patristics_raw/g014/desert-fathers/stmichaeltravis-sayings-alphabetical.txt
+      exists: true
+      sha256: 60bd688306dbb9bede4d37af7d90ab8d0e2f2949552f9ef6a61a6afa4e52add7
+      bytes: 603903
+    - path: .local/patristics_raw/g014/desert-fathers/desert-fathers-alphabetical-cleaning-manifest.jsonl
+      exists: true
+      sha256: 3e8b1d886d513de54d2ae3e72672b02d36653f83cff620ee16f7f0ea13f8dd45
+      bytes: 3700
+    - path: .local/patristics_raw/g014/desert-fathers/archive-normal-access-probe.json
+      exists: true
+      sha256: 38fd4c7f10958832397147ed72476f5bb53f44bbd394fce235a448b1099bdcca
+      bytes: 2694
+    notes_policy: source-depth declaration only; later execution must preserve existing notes/editorial
+      boundaries
+    recorded_at: '2026-05-26T05:03:26Z'
+    no_ingestion_performed: true
+g010_local_first_cleanup:
+  campaign_id: G010-PRIORITY-LOCAL-FIRST
+  candidate_id: CAND-0138
+  source_spec: patristics/source_specs/g009-wave-b-ascetical-collection-local-source-depth.yaml
+  status: source_depth_attested_existing_clean_text_preserved
+  recorded_at: '2026-05-26T05:03:26Z'
+  no_text_body_changed: true
+  no_ingestion_performed: true
+g011_desert_fathers_collection_normalization:
+  status: one_safe_slice_normalized
+  target: chapters/chapter_001_prologue.md
+  false_blank_lines_collapsed: 1
+  recorded_at: '2026-05-26T05:16:05Z'
+  no_ingestion_performed: true
+  no_wording_changed: true

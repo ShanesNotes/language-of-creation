@@ -1,0 +1,51 @@
+author: John of Damascus
+author_slug: john-of-damascus
+work_title: An Exact Exposition of the Orthodox Faith
+work_slug: an-exact-exposition-of-the-orthodox-faith
+tradition: greek
+era: medieval
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://www.ccel.org/ccel/schaff/npnf209.html
+cleaned_files:
+- path: text.md
+  sha256: 38d93797a2594f7d2c4e461301117aaccc52157f4bc5ce189d57dc9387126cf1
+  bytes: 428853
+- path: notes.md
+  sha256: 601017e7f617c0c8ba15ed4e3f46b497901d0adbaab1f8dfecfff7a865049f15
+  bytes: 60719
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: S. D. F. Salmond
+  translator_slug: s-d-f-salmond
+  edition: Nicene and Post-Nicene Fathers, Second Series, Vol. 9 (Schaff, ed.; T&T
+    Clark, 1898)
+  file_layout: single
+  source_urls:
+  - https://www.ccel.org/ccel/schaff/npnf209.html
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: Full English text from CCEL NPNF2-09 (Salmond translation), public
+    domain (T&T Clark 1898).
+  cleaned_files:
+  - path: text.md
+    sha256: 38d93797a2594f7d2c4e461301117aaccc52157f4bc5ce189d57dc9387126cf1
+    bytes: 428853
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-john-damascus/npnf209.txt
+  sha256: 859ba34cc5998f2761b801aa5de724b2ea741a54d98e21614faeb89cc40f8ad4
+  bytes: 2606804
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

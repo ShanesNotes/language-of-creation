@@ -1,0 +1,50 @@
+author: Clement of Alexandria
+author_slug: clement-of-alexandria
+work_title: The Stromata
+work_slug: the-stromata
+tradition: greek
+era: ancient
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://www.newadvent.org/fathers/0210.htm
+cleaned_files:
+- path: text.md
+  sha256: 07cb52857fcc9ab32a49f20bddeca604ef73fc16b46a3cb635843689f4da4143
+  bytes: 1235279
+- path: notes.md
+  sha256: 162cc396fee9ed3ff70d04721ffc3ccfad1f238d3bb94184c0c790a5fd275cf7
+  bytes: 421
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: William Wilson
+  translator_slug: william-wilson
+  edition: Ante-Nicene Fathers, Vol. 2 (1885)
+  file_layout: single
+  source_urls:
+  - https://www.newadvent.org/fathers/0210.htm
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: New Advent Church Fathers, William Wilson translation from Ante-Nicene
+    Fathers Vol. 2 (1885), public domain.
+  cleaned_files:
+  - path: text.md
+    sha256: 07cb52857fcc9ab32a49f20bddeca604ef73fc16b46a3cb635843689f4da4143
+    bytes: 1235279
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-clement-alexandria/02101.htm
+  sha256: 7735029ab53b8b01ae85a80e78a70a4b88f361a5862fc04986c52ed4b490271c
+  bytes: 1708493
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

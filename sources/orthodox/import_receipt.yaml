@@ -1,0 +1,96 @@
+artifact: orthodox_witness_import_receipt
+status: active
+imported_at: "2026-06-27"
+imported_by: codex
+
+source:
+  project: /home/ark/orthodoxphronema
+  git_ref: e64fe2b666ab3c7572abcaf7b6703d111d1c69b9
+  git_status_at_import: clean
+  validation_command: PYTHONDONTWRITEBYTECODE=1 python3 patristics/scripts/validate_patristics.py .
+  validation_result:
+    ok: true
+    manifests: 167
+    markdown_files: 5181
+    jsonl_rows: 706
+    warnings: 0
+    errors: 0
+
+additional_sources:
+  - project: /home/ark/classics
+    source_root: /home/ark/classics/archive/works
+    role: public Orthodox/patristic parallel witnesses
+    selection_index: corpus/orthodox/classics_crosswalk.jsonl
+    imported_records: 16
+
+clean_room_export_inventory:
+  source_path: /home/ark/orthodoxphronema/.local/patristics_export_scratch/g019-clean-room/EXPORT_INVENTORY.json
+  copied_to: sources/orthodox/EXPORT_INVENTORY.json
+  raw_files_included: false
+  externalized_raw_files: 624
+
+copied_lanes:
+  - from: /home/ark/orthodoxphronema/patristics
+    to: sources/orthodox/patristics
+    role: saint-authored, saint-attributed, and traditional patristic works
+  - from: /home/ark/orthodoxphronema/received_texts
+    to: sources/orthodox/received_texts
+    role: conciliar, canonical, apostolic-fathers, and liturgical received texts
+  - from: /home/ark/orthodoxphronema/reference
+    to: sources/orthodox/reference
+    role: liturgical, prayer, lectionary, glossary, and OSB reference companions
+  - from: /home/ark/orthodoxphronema/study
+    to: sources/orthodox/osb_study
+    role: OSB study footnotes, articles, and lectionary notes
+  - from: /home/ark/orthodoxphronema/iconography
+    to: sources/orthodox/iconography
+    role: local Orthodox image witnesses needing provenance manifests
+  - from: /home/ark/orthodoxphronema/Fathers
+    to: sources/orthodox/legacy_fathers
+    role: legacy OPA Fathers extractions preserved as source witnesses
+    imported_files: 100
+    indexed_work_dirs: 4
+  - from: /home/ark/classics/archive/works
+    to: sources/orthodox/classics_witnesses/works
+    role: selected public Orthodox/patristic Classics Work Records
+    selection:
+      source_index: corpus/orthodox/classics_crosswalk.jsonl
+      review_status: same_author_missing_or_parallel_work
+      excluded_rights_status: in_copyright_local_use_only
+      imported_records: 16
+
+excluded:
+  - /home/ark/orthodoxphronema/research
+  - /home/ark/orthodoxphronema/metadata
+  - /home/ark/orthodoxphronema/.local/patristics_raw
+  - /home/ark/orthodoxphronema/.local/patristics_pending
+  - /home/ark/orthodoxphronema/src.texts
+  - graph materializations
+  - embeddings
+  - R1 extraction outputs
+  - OPA Pageau symbolic maps and old chapter analyses
+  - /home/ark/classics/.local/classics_raw
+  - Classics in-copyright liturgy records pending explicit review
+  - Classics modern/devotional Orthodox candidates pending scope review
+
+local_validation:
+  commands:
+    - python3 tools/build_orthodox_source_index.py
+    - PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py
+    - PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox
+    - PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/summarize_archive.py sources/orthodox
+  result:
+    index_records: 183
+    legacy_fathers_index_records: 4
+    source_files: 5786
+    loc_archive_validate_ok: true
+    validate_ok: true
+    validate_warnings: 0
+    summarize_ok: true
+
+policy:
+  source_hierarchy: OSB Scripture remains primary; this archive is second-order Orthodox witness material.
+  phase_boundary: Source preparation is authorized after Pageau council synthesis completion and explicit user direction.
+  no_symbolic_ingestion: true
+  no_embeddings_or_graph: true
+  private_remote_only: true

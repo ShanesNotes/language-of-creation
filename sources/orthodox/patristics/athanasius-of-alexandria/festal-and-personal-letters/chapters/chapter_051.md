@@ -1,0 +1,20 @@
+---
+title: To Diodorus (fragment).
+author: Athanasius of Alexandria
+work: Festal and Personal Letters
+source: 'NPNF2-04 Athanasius: Select Works and Letters (CCEL)'
+source_url: https://ccel.org/ccel/schaff/npnf204.xxv.iii.iv.xix.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-24T17:55:20Z'
+no_ingestion_performed: true
+sequence: 51
+---
+
+# To Diodorus (fragment).
+
+Letter LXIV.—To Diodorus (fragment).
+
+To my lord, son, and most beloved fellow-minister Diodorus [bishop of Tyre], Athanasius greeting in the Lord.
+
+I thank my Lord, Who is everywhere establishing His doctrine, and chiefly so by means of His own sons, such as actual fact shews you to be. For before your Reverence wrote, we knew how great grace has been brought to pass in Tyre by means of your perseverance. And we rejoice with you that by your means Tyre also has learned the right word of piety. And I indeed took an opportunity of writing to you, longed-for and beloved: but I marvel at your not having replied to my letter. Be not then slow to write at once, knowing that you give me refreshment, as a son to his father, and make me exceeding glad, as a herald of truth. And enter upon no controversy with the heretics, but overcome their argumentativeness with silence, their ill-will with courtesy. For thus your speech shall be ‘with grace, seasoned with salt,’ while they [will be judged] by the conscience of all.…

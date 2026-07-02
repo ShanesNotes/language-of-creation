@@ -1,0 +1,52 @@
+campaign_id: example-local-raw-sidecar
+# Example only; do not run directly.
+title: Example local cached raw-sidecar declaration
+description: >-
+  Documents how a repeatable source spec can point to already-downloaded local
+  public-domain/source-review raw sidecars while still fetching or selecting
+  public HTML pages through the normal campaign runner. Sidecars stay under
+  .local/ and are recorded as manifest raw_files provenance only.
+defaults:
+  lane: patristics
+  adapter: ccel_toc
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+  translation_context: western_public_domain_translation
+  saint: Example Saint
+  saint_slug: example-saint
+  recognized_by_evidence:
+    - source: Orthodox recognition evidence source
+      url: https://example.invalid/saint
+      accessed_at: '2026-05-26'
+      evidence: Example recognition evidence.
+  authorship_tier: tier_a_direct
+  genre: homily_collection
+  language_original: grc
+  language_text: en
+  translator: Public-domain translator
+  edition: Public-domain edition with local cached PDF sidecar
+  source_urls:
+    - https://example.invalid/toc.html
+  download_urls:
+    - https://example.invalid/example.pdf
+works:
+  - candidate_id: CAND-EXAMPLE-LOCAL-RAWSIDECAR
+    work_title: Example Local Sidecar Work
+    work_slug: example-local-sidecar-work
+    target_dir: patristics/example-saint/example-local-sidecar-work
+    # Accepted sidecar prefixes are .local/patristics_raw/ and
+    # .local/patristics_pending/ only. Do not use src.texts/ here; that prefix
+    # is a source-inventory/provenance exception in manifests, not a raw
+    # sidecar campaign lane.
+    pdf_raws:
+      - .local/patristics_raw/example/example-volume.pdf
+      - .local/patristics_pending/example/example-appendix.pdf
+    attribution_note: Example source-spec declaration with local raw sidecars.
+    source:
+      toc_url: https://example.invalid/toc.html
+      include_prefixes:
+        - example.volume.i
+      include_exact: false
+      min_extra_segments: 1
+      skip_aux: true

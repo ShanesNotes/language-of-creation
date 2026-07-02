@@ -1,0 +1,3331 @@
+---
+title: "Notes for Homilies on the Gospel of Matthew"
+work: "Homilies on the Gospel of Matthew"
+note_type: "source_and_translator_notes"
+generated_at: "2026-05-24T13:22:16Z"
+---
+
+# Notes for Homilies on the Gospel of Matthew
+
+- Source extraction generated from public HTML pages on 2026-05-24.
+- Attribution note: Direct homilies of Saint John Chrysostom in public-domain NPNF translation.
+- Translator/editor/source notes are kept here when detected; the chapter files preserve source wording as text.
+
+## Notes from chapter_002: Matthew I. 1.
+
+- [κα γρ; but there is some variation in the readings.—R.]
+- Heb. xii. 18. [Here the Greek text agrees more closely with that of the received text in Hebrews than with that of the earliest mss.—R.]
+- [φιλοσοφαν.]
+- Heb. xii. 22, 23, 44. [The citation is free; but it is evident that Chrysostom accepts the view indicated in the R.V. margin: “the general assembly of angels.”—R.]
+- [τ κροθνια, “the chief spoils,” see Heb. vii. 4.—R.]
+- See 1 Pet. iii. 19, 20; iv. 6; St. Iren. iv. 45; iii. 23; iv. 39, 56, 66; v. 31; Orig. in Joan, t. ii. 30; contr. Cels. ii. 43; in Rom. lib. 5, l. t. iv. 551. B; Tert. de Anim. 7; St. Greg. Naz. Or. 42, p. 693. Ed. Morell; and others cited by Cotelerius on St. Hermas. iii. 16.
+- Wisd. xviii. 15.
+- [Literally, “for.”]
+- Isaiah liii. 8. [Here γενεν occurs; not the term used by Matthew, but in the phrase “that other generation,” γννησιν, occurs.—R.]
+- Baruch iii. 37.
+- Or Unapproachable ἀπρσιτο, according to some mss. Savil.
+- [Chrysostom uses the imperative: “Because of this very thing especially marvel,” etc.—R.]
+- John i. 13.
+- ἀστραπν. [Used of a flash of lightning, or dazzling brightness.—R.]
+- [κα γρ.]
+- Gen. ii. 4.
+- John vii. 42.
+- Ezek. xxxiv. 23, 24; xxxvii. 24, 25; Jer. xxx. 9; Hos. iii. 5.
+- 2 Kings xix. 34.
+- 1 Kings ii. 11, 12, 13.
+- [Κα.]
+- Luke i. 27. [The words, “and lineage” occur in some mss. of the New Testament. But the citation here is probably made with freedom.—R.]
+- Gen. xlix. 10, from LXX. Our translation preserving the Hebrew word renders it “until Shiloh come.” [Comp. the marginal renderings of the R.V. in loco.—R.]
+- [The labored argument here suggests that Chrysostom was not sure of his exegetical position. In Luke i. 27, the phrase “of the house of David” is most naturally joined with “Joseph,” and so Chrysostom himself implies.—R.]
+- παραχαρττειν. [This word is the technical one for counterfeiting or forging.—R.]
+- See Hom. iii. sec. 1.
+- εχαριστα.
+- [φιλοσοφωτρα is rendered, “more endued with practical wisdom.”—R.]
+- Ps. cii. 3, LXX. [R.V., “My days consume away like smoke.” The LXX. has the aorist, hence, “have failed” is the rendering here adopted. Some editions of Chrysostom read the imperfect here. The Oxford edition has a second note, the meaning of which is not clear: “Rather have failed, LXX.”—R.]
+- [εζνου, “well-girded,” then figuratively, “unencumbered.”—R.]
+- [παρλκοντα .]
+- [παρλκοντα.]
+- [ἐν μσ στρεφομνοι .]
+- 1 Cor. x. 11.
+- 1 Cor. xv. 33.
+- Amos viii. 11.
+- [2 Cor. vii. 11 is here cited, but in abridged form. All the mss. and editions of Chrysostom, except the Benedictine, give the briefer reading, but in Migne’s edition, αλλ φβον, λλ πιπθησιν (“yea, what fear, yea, what vehement desire”) are supplied in brackets. In the New Testament passage there is no variation in text, so far as these phrases are concerned. Like most patristic authors, this great Homilist was quite free in his method of citing Scripture.—R.]
+- [Literally, “will condemn himself.”—R.]
+
+## Notes from chapter_003: Matthew I. 1.
+
+- St. Ignatius ad Ephes. xix. init. Κα λαθεν τον ρχοντα το ανο τουτο παρθενα Μαρα, κα τοκετς ατ, μοω κα θνατο το Κυρου τρα μυστρια κραυγ τινα ν συχ Θεο πρχθη. “Now the virginity of Mary, and her delivery, was kept in secret from the prince of this world, as was also the Lord’s death; three most notable mysteries, yet done in Secret of God.” [See Ante-Nicene Fathers, Vol. I., p. 57. The Greek given in this note is from the “briefer” form of the Ignatian Epistles. But the “longer” form differs very little, and the Syriac version, brief as it is, contains this sentence.—R.] And Origen, 6th Homily on St. Luke, says, “It has been well written in one of the epistles of a certain martyr, I mean Ignatius, the next Bishop of Antioch after the blessed Peter, him who fought with wild beasts in the persecution at Rome, ‘Now the virginity of Mary was kept in secret from the prince of this world.’ It was concealed because of Joseph, because of her espousals, because she was supposed to have a husband. For, had she had no spouse or supposed husband, it could not have been concealed from the prince of this world. For presently the thought would have silently occurred to the evil one, ‘How is she with child, who knoweth not a man? This conception must be divine, it must be something higher than human nature.’ On the contrary, our Saviour had purposed that the devil should be ignorant of his Œconomy and Incarnation: for which cause He both in His birth concealed the same, and commanded His disciples afterwards that they should not make Him known. Also when tempted by the devil in person, He no where owned Himself Son of God.” Origen then quotes 1 Cor. ii. 6–8, to the same effect. And in answer to the objection, How the devils which were from time to time cast out knew Him to be the Son of God, he suggests that it might be owing to their inferiority in malice and mischief: according to the rule among men, that the worse they are, the less they can know of Christ. [The Homilies of Origen are not included in the Ante-Nicene Fathers.] See also a supposed Homily of St. Basil’s, De Christi generatione, Ed. Ben. ii. 598, c.; and St. Jerome on St. Matt. i. 18.
+- [θαυμαστν τι κα μγα οκονομνκακουργοντε .
+- φανερ ναισχντουν.
+- [Κα γρ.]
+- [ἐκενην.]
+- Luke ii. 48.
+- Matt. i. 3.
+- [More accurately, “But why is this? one may say.”—R.]
+- [τν Αβραμ νω κα κτω παρφερον.]
+- Gen. xxxviii. 27.
+- Our marginal translation is, “Wherefore hast thou made this breach against thee?” Gen. xxxviii. 29. [R.V. text: “Wherefore hast thou made a breach for thyself,” with the margin: “Or, How hast thou made a breach ! A breach be upon thee!” The LXX. rendering, which Chrysostom cites, misses the suggestion of the original Hebrew.—R.]
+- τ ανιγμα.
+- [τ προηγοπα το παιδου. The terms seem to be chosen to suggest that the name of the child came from the greeting given it by the midwife.—R.]
+- i.e., The Jewish and the Christian. Compare the 62d Homily on Genesis, t. i. 478, ed. Sav. “Zara being interpreted, is ‘the East.’ And that these things did not take place at random, but were a type of what was to come, the facts themselves indicate. For that which happened was not in the order of nature. For how was it possible, when the hand had been bound with the scarlet thread, for it to be again drawn back to afford passage to him who came after had there not been some divine power which before ordained these things, and as in a kind of shadow drew out this figure; that at first and from the beginning Zara (that is the East, which is the type of the Church) began to increase, and after it had made a little progress and then retired, the observance of the Law, represented by Phares, came in: and after prevailing a long time, on a second advance of Zara, who had before retired, made room on the contrary for the Church; I mean, the whole Jewish polity did so.” “Perhaps, however, it is necessary now to state the matter more briefly and clearly. There was a beginning, like the putting forth of Zara’s hand, in Abel, Enoch, Noah, Melchisedek, Abraham, making extreme account of what might please God. Afterwards, when they had grown into a multitude, and had heaped on themselves heavy burdens of sin, and needed the benefit of some slight consolation, the Law was given as a kind of shadow, not as taking away sins, but as declaring and making them manifest: that as imperfect children living on milk they might be capable of attaining full age. But when even thus they failed of profiting, yea, kept mingling themselves up again with their sins, all the while that the Law was pointing out the greatness of the same, He came who is our common Lord, and freely bestowed on mankind this present spiritual polity, full of all virtue, whereof Zara was to stand as a type. For this cause the evangelist also both mentioned Thamar and her children, saying, ‘Judas begat Pharez and Zarah of Thamar.’” Compare also St. Cyr. of Alex. 6 lib. in Gen. t. i. 201, ed. Aubert; Theod. in Gen. qu. 96; St. Aug. in Ps. 61, t. iv. 442, D. [A good specimen of the allegorizing exegesis which even such an expositor as Chrysostom could indulge in. The detailed account of the birth of Pharez is justified by the importance attached to the position of first-born.—R.]
+- Ps. lxxx. 12.
+- Is. v. 2, where the marginal translation is, He made a wall about it: the word hedge occurs verse 5. [R.V., verse 2. “He made a trench about it,” with margin, “Or, digged it.” In the LXX. φραγμν occurs, however.—R.]
+- Eph. ii. 14, where this word is translated “partition.” [Retained in the R.V.]
+- [The entire paragraph is based on the LXX. rendering, which by introducing φραγμς suggests an idea foreign to the original Hebrew.—R.]
+- Hos. i. 2; Jer. iii.; Ezek. xxiii. 4, 5, 11.
+- [The Greek text has simply ττε, a term that is usually paraphrased by the translator.—R.]
+- Ps. xlv. 11, 12.
+- [That is, no proud thought.—R.]
+- [“Thyself” is supplied by the translator.—R.]
+- Ezek. xxxvi. 22.
+- το συλλγοντο.
+- Song of the Three Children, Vers. 6, 8, 4.
+- ὁμολογεν—ὁμολογοντα. There seems an allusion to the two meanings of confiteor and the kindred words.
+- Luke xvii. 10.
+- Matt. viii. 8.
+- 1 Cor. xv. 9.
+- Mark i. 7; Luke iii. 16; John i. 27, iii. 29.
+- Alluding to Matthew iii. 14, 15; and to the custom of the ancient Church of adding imposition of hands for the gift of the strengthening Spirit immediately on baptism, if the bishop were present. See Bingham, xii. 1, 1, and the writers quoted by him, especially Tertullian, de Bapt. 7. “As soon as we are come out of the water, we are anointed with the consecrated oil…Then we receive imposition of hands, summoning and inviting the Holy Spirit in the way of solemn benediction.” [Ante-Nicene Fathers, vol. iii. p. 672. The second sentence is the beginning of chap. 8 in Tertullian’s treatise.—R.]
+- Luke v. 8.
+- [φιλοσοφα.]
+- [ψυχν.]
+- [τ φιλοσοφια.]
+- ἐπεμβανοντα ατο τ καιρ.
+- 2 Sam. xvi. 10.
+- [The words “of God” are supplied by the translator.—R.]
+- Or, “Carry back the ark of God into the city, and put it in its place: if I shall find favor in the eyes of the Lord,” &c. Benedict. and Savil. 2 Sam. xv. 25, 26.
+- ἐπιεκεαν.
+- Acts. xiii. 22; 1 Sam. xiii. 14.
+- Matt. xi. 29.
+
+## Notes from chapter_004: Matthew I. 17.
+
+- See St. Jerome in loc.
+- [St. Augustin’s Harmony of the Gospels, ii. 4; Nicene Fathers, vol. vi. pp. 105, 106, where the sum of the names (forty) is given a symbolical significance.—R.]
+- [But see Homily I. 5, 6, where the independence of the evangelists is emphasized.—R.]
+- Exod. xii. 38; Jer. l. 37.
+- [Ε δ κα μετ τατα γγονεν.]
+- “The tyrant commanded the sacred vessels to be delivered up to the imperial treasury.…Into the Temple of God then,” at Antioch, “there entered, along with Julian the Prefect of the East, Felix the Steward of the Imperial Treasures…And they say that Julian grievously insulted the sacred table, and when Euzoius” (the Arian bishop) “endeavored to prevent him, he gave him a blow on the temple…Julian, however, presently fell into a grievous disease, and had his bowels wasted with a kind of mortification…and so came to an end of his life. Felix also for his part being afflicted with a scourge from God, had to vomit blood night and day from his mouth…until he also wasted away.” Theodoret. E H. iii. 8, 9, ed. Schulze. See also Sozom. E. H. v. 8. St. Chrys. Orat. in Babylam. t. v. p. 246, sub fin. where he says that Felix “burst asunder.”
+- Acts xii. 23, i. 18.
+- He mentions this miracle too with the former ones, Hom. in Ps. cx. t. 1, 738; and in his first Hom. on St. Paul, t. 8, 44. “The fountains among us, whose current is stronger than the rivers, shrank suddenly and started back (a thing which never had occurred to them before), upon the Emperor’s attempting to defile the place with sacrifices and libations.”
+- θεωραν: the allegorical or mystical sense. See Suicer on the word; and St. Just. Mart. Cohort. ad Græc. p. 29. A. Ed. Morell. See also in the Catena Aurea, from St. Jerome, the interpretation of the names in our Lord’s genealogy.
+- Matt. i. 18.
+- [καιντερον.]
+- σντεμνει.
+- See the different opinions of the Fathers on these dates, in St. Jerome on Daniel ix.
+- Gen. xix. 8, 14.
+- Gal. iv. 4.
+- i.e., the Valentinians and some other Gnostics. Theodoret, Ep. 145. “Valentinus, and Basilides, and Bardesanes, and Harmonius, and those of their company, allow indeed the Virgin’s conception and the birth, but affirm that God the Word took nothing of the Virgin, but in a manner made Himself a passage through her as through a conduit, and that in manifesting Himself to men He was employing a mere phantom, and only seeming to be a man; as He appeared to Abraham and certain other of the ancients.” S. Epiph. Hær. xxxi. 7. “They affirm that He brought down His body from Heaven, and that as water through a conduit, so He passed through the Virgin Mary taking nothing of His mother’s womb, but having His body from Heaven, as I said before.” Comp. Massuet’s 1st Dissert. prefixed to the Benedictine Irenæus, sec. 73. [Comp. the recovered work of Hippolytus (unknown when the Oxford translation was made), Refutation of all Heresies, Book VI., VII., Ante-Nicene Fathers, Vol. V. pp. 81 et sqq.—R.]
+- Phil. ii. 7.
+- John i. 14.
+- Rom. ix. 5.
+- φυρματο.
+- Matt. i. 19.
+- [The punctuation of the translation has here been conformed to that of the Greek text.—R.]
+- See Arist. Eth. Nicom. v. 1, 2.
+- Job i. 1.
+- Luke i. 6.
+- Prov. vi. 34.
+- Cant. viii. 6.
+- [τ πλεον.]
+- [πντων ν μηχαν καθεσττων.]
+- Luke i. 34.
+- [That is, did not give way to her feeling, with loud cry, whether of joy or grief.—R.]
+- Luke i. 29.
+- Matt. i. 20.
+- [ἀγροικικτερον, “more boorish.”—R.]
+- τν τκονοικονομουμενα.
+- ἐκ περιουσα, “superabundantly.”—R.]
+- Matt. i. 21.
+- μετωρον.
+- [More literally, “Removal and destruction of sins.”—R.]
+- [οχ πλ, here in the sense, “not generally, not at random.”—R.]
+- ἔξωθεν. 1 Cor. v. 13.
+- ἐφδιον.
+- σεσηρυαν.
+- [πιστν. The translator sometimes, as in this instance, rendered the word “Christian.” For the sake of uniformity, “believer” has been substituted several times in this paragraph.—R.]
+- The Hebrew name προαιρσεω, deliberate choice.—R.]
+- τν τοιοτον λογισμν.
+- παησα. [“Boldness” or “confidence” would better express the meaning.—R.]
+- Joel i. 6.
+- Rom. viii. 38.
+- μαργάρου.
+- Dan. iii. 18.
+- [εσβειαν.]
+- Dan. iii. 17.
+- παραιπτεσθαι, i.e., be a worshipper outside the courts. Our marginal translation is, “I would choose rather to sit at the threshold.” [The R.V. margin is, “I had rather stand at the threshold.”—R.]
+- Ps. lxxxiv. 10, LXX.
+- Dan. ii. 17, 18.
+- Phil. ii. 4; 1 Cor. x. 33.
+- δυσωπσαι.
+- Song of the Three Children, v. 16.
+- Song of the Three Children, v. 26. [The Greek phrase, δρσο διασυρζουσα, literally means, “a dew continually whistling.” Chrysostom refers several times in what follows to the “dew,” having this citation in mind.—R.]
+- Gehenna. [But in Luke xvi. 23, “Hades” occurs. The context in the Gospel, however, justifies the interpretation of the passage given here.—R.]
+- [See note 11, (p. 29).—R.]
+- συγκαταβμεν, “condescend.”
+- Matt. xxv. 35.
+- [τν φιλοσοφοντων.]
+- Heb. xi. 38.
+
+## Notes from chapter_005: Matthew 1. 22, 23.
+
+- [τ συνξεω, the technical term for a religious service among Christians. It does not of itself imply a Eucharistic service, as the above rendering seems to suggest. Indeed, the exordium of this Homily points directly to a service in which the sermon was prominent, making no allusion to the Lord’s Supper. For a wider use, see the close of Homily LXXXVIII.—R.]
+- Comp. Herbert’s Country Parson, c. 10. “He himself, or his wife, takes account of sermons, and how every one profits, comparing this year with the last.”
+- [“Let us therefore remember again what was lately said, and thus go on to what is set before us to-day.”—R.]
+- Ephes. ii. 14.
+- [The view here indicated, that this citation was part of the angelic message, is not generally held (but see J. A. Alexander in loco). It seems to me inconsistent with the last clause of verse 23: “which is, being interpreted,” etc.—R.]
+- [“Unless,” is not found in the mss., but inserted by the editors as necessary to the sense.—R.]
+- [“Prophet” is the correct rendering; the plural in the Oxford version is probably due to a typographical error.—R.]
+- Isa. viii. 3. [Chrysostom does not use the Hebrew name here, but simply repeats a part of the Greek phrase used to translate “Maher-shalal-hash-baz” in the LXX., which he had already given in the previous sentence: Ταχω σκλευσον, ξω προνμευσον. The R.V. in loco does not accept the imperative rendering, but gives this marginal explanation: “That is, The spoil speedeth, the prey hasteth.”—R.]
+- Isa. i. 26, 27.
+- [Supplied by translator; literally, “it speaks.”—R.]
+- i.e., Aquila who flourished A.D. 128, Theodotion, A.D. 175, Symmachus, A.D. 201: who were all of them Jews or Judaizing heretics. Cave, Hist. Lit. i. 32, 48, 64.
+- [This reference to the “agreement” of the LXX. seems to indicate an acceptance of the current tradition in regard to the supernatural exactness of that version.—R.]
+- Ps. cxlviii. 12.
+- Deut. xxii. 27. In our translation, “the betrothed damsel cried.” This place is cited by St. Jerome on Matt. with reference to the same argument.
+- Isa. vii. 14.
+- [There is no indication here of any knowledge of the reading found in the oldest authorities of every class (uncials, cursives and versions): ἔτεκεν υν, instead of ἔτεκεν τν υν ατ τν πρωττοκον. The latter is the reading of all authorities in Luke ii. 7.—R.]
+- Gen. viii. 7.
+- Ps. xc. 2.
+- Ps. lxxii. 7.
+- John xix. 27.
+- John vii. 5. [In regard to the “brethren of our Lord,” there seems to be some confusion in the statements of Chrysostom: Comp. Hom. LXXXVIII., on chap. xxvii. 55, 56. The digression here to the character of James seems intended to divert from the historical discussion.—R.]
+- Acts xv. 4, xvi. 4, xxi. 18.
+- See Hegesippus in St. Jerome de Viris Illustr., c. 2.
+- Acts xxi. 20; see also verse 22.
+- [ἀνδρεαν, “manliness.”—R.]
+- ἐπιεικε.
+- Ps. xlix. 7. [This is the rendering of the LXX.—R.]
+- [kἂν , “even if it were.”—R.]
+- Jer. xi. 14.
+- Jer. xv. 1.
+- Ezek. xiv. 14, 16.
+- Gen. xviii. 33.
+- 1 Sam. xvi. 1.
+- Num. xii. 14.
+- Ex. xxxii.; Num. xii.
+- Alluding, perhaps, to 2 Maccab. xv. 13–16.
+- Dan. ii. 24.
+- Matt. xviii. 26–34.
+- Luke xv. 13–20.
+- Luke xvi. 9. It would seem from this that the saints whom we are to supplicate for their help are those on earth, whom we may assist by our alms. And the examples before tend to confirm this view.
+- 2 Cor. xix. 6.
+
+## Notes from chapter_006: Matthew II. 1, 2.
+
+- οκονομν.
+- Matt. xii. 41, 42.
+- Acts xvii. 23, 28; 1 Cor. xv. 33; Titus i. 12.
+- See St. Iren. iv. 28, 29; Tertull. adv. Marc. i. 18, 22; St. Chrys. adv. Jud. Hom. i. t. 6, 318.
+- 1 Sam. vi. 9.
+- 1 Sam. xxviii.
+- Prov. ix. 9.
+- Micah v. 2.
+- Gen. xlix. 10.
+- ὑποβολιμαοι τινε.
+- So in Op. Imperf. in Matt. Hom. 2. “After their return, they continued serving God more than before, and instructed many by their preaching. And at last, when Thomas had gone into that province, they joined themselves to him and were baptized, and became doers of his word.” This work has been attributed to St. Chrysostom, and seems certainly of the same date with him.
+- [Literally, “were they.”—R.]
+- [ἄνωθεν, “from above.” The word occurs in the previous paragraph, and is probably used here in the same sense.—R.]
+- Is. ix. 5, 6, LXX. i.e. “They (the enemies of Christ) would rather have been burned, than for this to happen.” The LXX., reading differently from the present Hebrew, seem to construe the passage thus. [The R.V. renders Is. ix. 5 thus: “For all the armor of the armed man in the tumult, and the garments rolled in blood, shall even be for burning, for fuel of fire.” This opposes entirely the interpretation given above (and possibly implied in the LXX.). The rendering of the A.V. is quite obscure, in spite of its verbal splendor.—R.]
+- ἤθελον for τ θλωσυγκεκληρωμνην .
+- [In Homily LXXX. the woman who was “a sinner” is identified with the woman who anointed our Lord at Bethany. The confusion of the persons is wide-spread, and the name of Mary Magdalene has been unwarrantably connected with one or both occasions.—R.]
+- [The mss. read κα, for which some editors substitute εν. The better supported reading must be rendered “with both lines and colorings.”—R.]
+- 1 Sam. i. 13. [The LXX., followed in the text, reads και “and her voice,” etc.—R.]
+- Acts xx. 31; comp. v. 37.
+- Gen. xviii. 12–15.
+- Gen. ix. 25.
+- ἐκκπτων.
+- Matt. x. 33.
+- 1 Cor. iv. 4.
+- Rom. x. 2.
+- 2 Cor. xii. 3. (It is interesting to note that this citation has three readings, followed in the received text, but rejected by recent critics on the authority of the most ancient mss. In one reading the order is that of the ancient mss. against the received text. Still the text of these Homilies may have been edited to conform to the later Syrian N.T. text.—R.]
+- 1 Cor. x. 7; Exod. xxxii. 6.
+- Ezek. xvi. 49.
+- Eph. vi. 12.
+- Eph. v. 4.
+- [῾Η᾽ παρακο, “the disobedience,” recorded in Genesis.—R.]
+- Phil. iii. 19.
+- [It is a long step from the troubled mind of Jerusalem to the denunciation of libidinous play-acting. But the protest has not lost its force, since the modern theatre, and too often the modern novel, is open to the same severe criticism. See Homily VII. 7, 8, for another instance of the same method of application.—R.]
+- 2 Cor. ii. 2.
+
+## Notes from chapter_007: Matthew II. 4, 5.
+
+- οκονομεται .
+- i.e, Their assuming that the Christ should be born at that time.
+- ἐξ οκονομα.
+- ἀνεπτρωθη.
+- Micah v. 2.
+- St. Jerome, de Nom. Hebr. t. 3, 77, ed. Venet. 1767. “Zorobabel, ‘princeps vel magister Babylonis’, sive ‘aliena translatio,’ vel ‘ortus in Babylone.’”
+- i.e. He made Bethlehem so far greater than Jerusalem: because “not the least” seems here equivalent to “the greatest.”
+- Matt. i. 21.
+- [The R.V. renders more accurately: “Which shall be shepherd of my people Israel.”—R.]
+- Matt. xxi. 16; Ps. viii. 2.
+- Ps. cx. 1; Acts ii. 34.
+- Isa. xi. 10; Rom. xv. 12. [The latter passage also follows the LXX. The word “trust” should be changed to “hope,” as in R.V., Rom. xv. 12.—R.]
+- Rom. ix. 6.
+- [R.V. “learned of them carefully” (ἠκρβωσεν παρ ατν). “Diligently” is from the Vulgate.—R.]
+- Matt. ii. 7.
+- ἀνοα. [Rendered “folly,” “extreme folly,” etc., below.—R.]
+- [ἐπυνθνετο παρ ατν, a paraphrase of the New Testament passage, a trace of which appears in the A.V.—R.]
+- ἐκ πολλ τ περιουσα τιθε τ θραμα. Comp. Viger. de Idiotism. Græc. ix. 3, 3. [“Marking his prey out of great superfluity,” is the more literal rendering. The sense seems to be, “including more than was necessary that he might certainly include his prey.”—R.]
+- [“Search out carefully,” R.V. The Greek text of the New Testament is accurately cited.—R.]
+- Matt. ii. 8.
+- Matt. ii. 9.
+- Some mss. read “the Jews.”
+- [δμο. The translation is somewhat obscure, throughout the entire sentence.—R.]
+- Because Marcion denied Christ’s human nature, Paul His Divinity. See Epiph. Hær. 22 and 65.
+- [That is “preceded;” comp. 1 Thess. iv. 15 (R.V.) where the same Greek word occurs, which is rendered “prevent” in the A.V.—R.]
+- Acts xiii. 46.
+- Bethlehem signifies, in Hebrew, “the house of bread.”
+- 1 Cor. xi. 27.
+- Or, “Spiritual Table.” Savile.
+- See Hom. vi. 10.
+- [εαγαγεν πηγγελλτο, “were promising to introduce.”—R.]
+- This expression, Τ για το γοι, “Holy Things for Holy Persons,” is used in the liturgies of St. Clement, St. James, St. Mark, St. Chrysostom, the Ethiopian liturgy, and that of Severus.
+- ἡδον εριπον.
+- 1 Cor. xiv. 34, 35.
+- Prov. vi. 6.
+- Matt. v. 28.
+- Acts xi. 26. [More literally. “the name of the Christians,” indicating more directly the reference to the passage in Acts.—R.]
+- 1 Tim. iv. 2.
+- 1 Cor. vii. 31, 29.
+- 1 Cor. vii. 4.
+- 1 Cor. vii. 3. In our copies of the Greek Testament, and in the mss. of St. Chrysostom, here it is, ενοιαν, not τιμν. But Mr. Field writes τιμν, 1. from internal evidence; 2, from comparison of St. Chrysostom’s own Commentary on this place of St. Paul; and accounts for it by supposing that he quoted from memory, as often, and confused the verse with 1 Peter iii. 7. [The text in 1 Cor. vii. 3, according to most of the best Greek and Latin mss., is τν φειλν (R.V., “her duo”). The text and argument of Chrysostom indicate careless citation. The translator’s note was written before New Testament textual criticism had received any attention from more modern English divines.—R.]
+
+## Notes from chapter_008: Matthew II. 2.
+
+- [The entire verse is given in Field’s Greek text; the Homily covers verses 11–15.—R.]
+- ὠδνα λυσεν. Comp. Acts. ii. 24.
+- φιλοσοφαν .
+- Matt. ii. 12.
+- Matt. ii. 13.
+- [τ σαρκς.]
+- 1 Sam. vi. 6, LXX.
+- [το δυναμνοι.]
+- i.e., of Jacob.
+- The received mystical interpretation of our Lord’s final entry into Jerusalem represented the ass as the type of the Jewish converts, and the colt, of the Gentile Church. See hereafter, Hom. LXVI., and comp. Origen on St. Matt. t. 16, 15; St. Amb. in Luc. lib. 9, 4–14; St. Just. Mart. Dial. cum. Tryph. c. 53. The interpretation to which St. Chrysostom points of the flight into Egypt, is probably the same with that of St. Hilary on this place. “Joseph is admonished by the angel to take the young child into Egypt: Egypt full of idols, and given to the worship of all kinds of portents for gods. Accordingly, after the persecution by the Jews, and the assent of that profane multitude to His murder, Christ passes over to the nations, sold as they were to the vainest superstitions. He leaves Jewry, and is carried into the world which knows Him not: while Bethlehem, i.e., Judæa, overflows with the blood of martyrs. As to Herod’s rage and his murdering the infants, it is the type of the Jewish people raging against the Christians, under the notion that by the slaughter of the blessed martyrs they may blot out Christ’s name from the faith and profession of all men.” p.613, ed. Ben. Paris, 1693.
+- Gen. xlix. 7.
+- Gen. ix. 25; Josh. ix. 27; 2 Chron. viii. 7–9.
+- Gen. xxvii. 19.
+- Gen. xxxiii. 3.
+- [The reference is to Numb. xxv. 3. But as usual, the LXX. form of the name is cited: βεελφεγρ .—R.]
+- Amos ix. 7. “The Philistines from Caphtor, and the Syrians from Kir,” Heb. [The LXX. has το λλοφλυ (here rendered “the strangers”) the usual term for designating “the Philistines.” Comp. 1 and 2 Samuel, passim (in LXX.).—R.]
+- [σοφν κα μγων. The translator has rendered μγοι sometimes by “wise men,” and sometimes by τ μν κενων, i.e., those things taught by the heathen philosophers of Egypt.—R.]
+- Acts xx. 34; 1 Thess. ii. 9.
+- Ex. xvi. 3.
+- In the works of St. Athanasius.
+- Josh. xxiv. 2.
+
+## Notes from chapter_009: Matthew II. 16.
+
+- το προτροι παγωνιζμενον. Comp. Jude 3.
+- Acts xii. 19.
+- ἐπ σχματο.
+- [τ πρς, “what is that to,” as in following paragraph.—R.]
+- [τ πρς.]
+- 1 Cor. v. 5.
+- [Μλιστα μν οδν τ μσον.]
+- 2 Sam. xvi. 11, 12. [The citation varies from the LXX., and the latter from the Hebrew: comp. R.V. in loco, where the LXX. is represented in the marginal note.—R.]
+- Ps. xxv. 18, 17.
+- See Josephus, A.J. xvii. 6, 5.
+- Jer. xxxi. 15.
+- Matt. ii. 17, 18.
+- [προανακηρττοντο, “proclaiming beforehand,” a technical term of ecclesiastical Greek.—R.]
+- Matt. x. 29.
+- Gen. xxxv. 19, LXX. and xlviii. 7.
+- [“He calls the young children who were massacred hers,” i.e., Rachel’s.—R.]
+- Matt. ii. 19, 20.
+- σφαγιασθντα. [“Massacred,” a bold figure of speech.—R.]
+- Luke ii. 39.
+- [Of this there is no hint in the narrative; it is a harmonistic conjecture, with little to recommend it.—R.]
+- Matt. ii. 23.
+- See 2 Chron. ix. 29, where it is said that certain of the acts of Solomon were written in the book of Nathan the prophet, and in the prophecy of Ahijah the Shilonite; and in the visions of Iddo the Seer against Jeroboam the son of Nebat. See also ibid. xii. 15, and xiii. 22. [The explanation given above is as bold as it is ingenious.—R.]
+- [The Oxford edition reads “brought up;” evidently a misprint for “burnt up” (κατκαιον ).—R.]
+- Jer. xxxvi. 23.
+- 2 Kings xxii. 8, etc.
+- See Acts iii. 22, iii. 6, iv. 10, vi. 14, etc.
+- John i. 46.
+- John vii. 52. [R.V. text: “Search, and see that out of Galilee ariseth no prophet.”—R.]
+- Matt. viii. 20.
+- Rom. xi. 28. [The Oxford edition reads: “for the Fathers sake;” a misprint, conveying an incorrect sense.—R.]
+- Heb. xi. 14, 15.
+- Heb. xi. 13. [R.V., more correctly: “having seen them and greeted them from afar.”—R.]
+- Matt. iii. 9.
+- Rom. ix. 6–8.
+- [ἀκρβειαν, “strictness.”—R.]
+- [προστασαν, “advancement.”—R.]
+- σκαο.
+- [τ παλαι, without a substantive, the technical term in ecclesiastical Greek for the Old Testament.—R.]
+- John i. 12.
+- Gal. v. 2.
+- Luke xvi. 24.
+- The words in italics are omitted in several mss. [In four mss and two versions the clause is wanting; see note at close of this Homily.—R.]
+- Ecclus. xii. 13.
+- [ἄνθρωπε.]
+- Om. in one or two mss. [The clause in brackets is wanting in four mss. and in two versions; the identical authorities which omit the clause in sec. 8. The Oxford editor estimates the facts differently in the two instances, without any adequate reason.—R.]
+
+## Notes from chapter_010: Matthew III. 1, 2.
+
+- Matt. xxiv. 3.
+- Matt. xxiv. 23.
+- Matt. iii. 15.
+- Luke iii. 2.
+- John i. 33.
+- John i. 31.
+- Luke iii. 3.
+- Col. ii. 12; Rom. vi. 4.
+- 1 Cor. vi. 11.
+- Acts xix. 4.
+- [ζητοντε, “seeking,” R.V.]
+- Rom. x. 3.
+- κατλαβε [R.V., “attained.”]
+- ἔφθασε [R.V., “did not arrive.”]
+- Rom. ix. 30–32. [See R.V. The text of Chrysostom follows one of the readings accepted by the Revisers, omitting νμου at the close of the citation; but it inserts δικαιοσνη (with Rec.) a second time in verse 31.—R.]
+- Matt. iii. 8.
+- ἡ το πργματο πθεσι.
+- θατρον.
+- ὀνειροπολεν .
+- Is. xl. 3.
+- Luke iii. 5, 6.
+- Matt. xxi. 31.
+- Isa. xi. 6.
+- τ νμαλον το θου.
+- Isa. xi. 10; see also Rom. xv. 12. [“Hope” instead of “trust;” see foot-note on Hom. vii. 2, p. 45.—R.]
+- Matt. iii. 4.
+- As in refusing to be supported (in several cases) by those to whom he preached the gospel. See his account of his views in so doing, 1 Cor. ix., especially towards the end of the chapter.
+- John xxi. 7.
+- Acts xxi. 11.
+- 2 Kings i. 8.
+- Matt. xi. 8.
+- ἐξομολογσεω .
+- [τ διαβλ. The Oxford edition has “the devils,” but this is misleading, since it suggests a reference to “demons.” Probably the plural is a misprint.—R.]
+- Matt. iii. 5, 6.
+- Acts v. 36, 37.
+- ἐξομολογεσθαι .
+- Rom. xiii. 12.
+- Heb. x. 37.
+- Matt. xxiv. 14. [“All the nations,” so R.V., and comp. what follows here.—R.]
+- [παρ πντων νθρπων…παρ πασ, is the explanation of Chrysostom, paraphrasing the New Testament passage.—R.]
+- [ἐν βαθυττ νυκτ.]
+- Matt. iii. 8. [R.V., more literally, “worthy of repentance,” with margin, “Or, your repentance,” the Greek being τ μετανοα; so in the text of Chrysostom.—R.]
+- Ps. xxxiv. 14.
+- Ps. xxxiv. 13 [LXX.].
+- [“If we desire (θλωμεν), by putting away, etc.…to pursue this temperate and frugal life.”—R.]
+- ὑπερτθεται, used as in the word ὑπρθεσιχριν εδτε πρ πντων τ εδτι.]
+
+## Notes from chapter_011: Matthew III. 7.
+
+- Luke xx. 5.
+- John v. 46.
+- Matt. xxi. 25, 26.
+- [“When some of them were sending.”—R.]
+- John i. 24.
+- John i. 25.
+- Matt. iii. 6.
+- Is. i. 10.
+- Amos ix. 7.
+- 1 Tim. i. 9.
+- [R.V., “worth of repentance,” marg., “your repentance.”]
+- [συνθη ]
+- The correct reading seems to be ὅτε, “when,” not ὅτι, “that.”—R]
+- John viii. 33.
+- Matt. iii. 9.
+- Is. li. 1, 2.
+- Matt. iii. 10. [R.V., “And even now is the axe laid,” etc.—R.]
+- χερσωθντε.
+- Zech. v. 1, LXX.
+- Is. v. 5.
+- See Amos v. 18; Jer. xvii. 15; Ezek. xii. 22, 27.
+- Is. v. 19.
+- λγον.
+- Rom. ix. 28.
+- ατοτελς, self-executed.
+- Matt. iii. 10.
+- ἀναγκα.
+- Matt. iii. 11. Comp. Luke iii. 16. [In neither passage is the preposition repeated in the Greek text. Chrysostom (see sec. 6) interprets “fire” as part of the blessing promised. So many modern commentators.—R.]
+- [γνμη.]
+- [δναμιν.]
+- Ezek. i. 27.
+- John i. 29; Engl. Vers. in marg. [So R.V. marg. The Greek phrase is ὁ αρων, “he that taketh up.”—R.]
+- [ατν ναλαβεν is the better supported reading, but various conjectural emendations occur. “Himself to assume it,” is the most literal rendering.—R.]
+- John i. 34.
+- John i. 33, 34. [ R.V. more correctly, “I have seen, and have borne witness,” etc. The Greek perfects are to be taken in their grammatical sense, as the comment of Chrysostom implies.—R.]
+- Matt. iii. 12.
+- John xv. 1.
+- [γενν.]
+- Mark x. 30; Luke xviii. 30.
+- [φαλοι, “worthless.”—R.]
+- φιλοσοφα.
+- πριστηροειδ, see Is. xl. 15.
+- [The better supported text seems to be ατς, without ὁ χριστς; the latter is an explanatory gloss.—R.]
+- “The Mystery:” i.e., Christ’s Baptism by Fire, His dwelling in our hearts by His Spirit. Comp. Col. i. 26, 27; Eph. i. 9, 10; iii. 9.
+- Heb. vi. 1, 2.
+- [“The loosing of death, the abolition of sins,” etc., “the entrance into Paradise,” etc. The construction is the same throughout the list.—R.]
+- 1 Cor. ii. 9.
+- [See note 3 on sec. 6, p. 71.—R.]
+- Is. xxix. 13; comp. Mark vii. 6.
+- [The first clause stands independently in the Greek text, forming the conclusion of the preceding paragraph. The new exhortation begins, “But I beseech again,” etc.—R.]
+- στχον.
+
+## Notes from chapter_012: Matthew III. 13.
+
+- Matt. iii. 14.
+- John xiii. 7, 8.
+- Matt. iii. 15. [R.V., “Suffer it (or me) now, for thus it becometh,” etc.—R.]
+- Matt. iii. 15, 16. [R.V., “from the water,” and “coming” for “lighting.”—R.]
+- Is. v. 4. [Chrysostom varies from the LXX., introducing με δει, to strengthen his argument.—R.]
+- Matt. iii. 16.
+- Acts ii. 2.
+- 1 Cor. xiv. 22.
+- Gal. vi. 1. [The immediate reference in Gal. vi. 1 is not to the Holy Spirit, yet there is a suggestion of the influence of the Holy Spirit.—R.]
+- Gen. viii.
+- 2 Cor. ix. 15.
+- i.e., the Macedonians, who were censured at Constantinople, A.D. 381.
+- “The contraries:” for whereas the Spirit came to exalt, and make us partakers of the Divine Nature, the heretics would degrade Him to something like our own.
+- [παραδιδναι; “hand down” would express the sense more clearly.—R.]
+- [The sentence in the Greek is not negative but affirmative: “Then assuredly” both these events occurred.—R.]
+- Gen. iii. 19.
+- Gen. iv. 12. [The LXX. has γ in both passages. The verbal suggestion of the original may be retained by rendering: “Earth thou art, and unto earth thou shalt return,” and thou “tillest the earth.”—R.]
+- [Literally, “that we shall hear.”—R.]
+- Matt. xxv. 30.
+- [δναμι ]
+- [῞Ελληνε.] “Greeks.” But the ecclesiastical use is correctly given in the translation. In the New Testament, the term was equivalent to “Gentiles,” as opposed to Jews; but was afterwards applied to heathen as opposed to Christians. See Sophocles Greek Lexicon of the Roman and Byzantine periods, sub voce.—R.]
+- [ἐπισφγγωμεν, The verb means “to bind tight,” and is variously applied.—R.]
+
+## Notes from chapter_013: Matthew IV. 1.
+
+- Matt. xxvi. 41.
+- κατ τν λγον τ οκονομα.
+- Mark i. 13.
+- [λουντρ, “laver;” here by metonymy for the rite of baptism.—R.]
+- Ezek. xvi. 49.
+- Isa. v. 11, 12.
+- οκονομα, that is, the assumption of humanity. [Justin Martyr and Ignatius so use the term; see reffs. in Sophocles, Greek Lexicon, etc., sub voce.—R.]
+- Matt. iv. 2.
+- Matt. iv. 3.
+- Matt. iv. 4.
+- [Here “demons” is the more correct rendering.—R.]
+- Acts xvi. 18.
+- [ἐλγξ, “might convince,” “argue over.”—R.]
+- Matt. iv. 6.
+- Gen. iii. 5.
+- Matt. iv. 7.
+- Matt. iv. 8–10.
+- [Luke iv. 13. The form of the passage is changed by Chrysostom, but the words are identical. The R.V. renders: “And when the devil had completed every temptation.” Chrysostom puts the emphasis on the word “every,” as his argument shows.—R.]
+- Luke iv. 13. [In Luke iv. 13, the reading is ἄχρι καιρο, but Chrysostom has ἕω καιρο, apparently accepting the sense given in the R.V. margin: “until a season,” which has much to recommend it.—R.]
+- Matt. iv. 11.
+- Luke xvi. 22.
+- διακωδνισα .
+- “Curse God and die,” Job ii. 9.
+- [τι τν ο προηκντων.—R.]
+- Heb. xii. 6.
+- Jerem. v. 8.
+- St. Cyril (about A.D. 350) Catech. x. 19, says, “The demons who even to this day are being driven out by the faithful bear witness to Christ.” St. Augustin (A.D. 426), in many places speaks of the like miracle as no unusual thing in his time, particularly at the tombs of the martyrs. De Civ. Dei. x. 22.; xxii. 8; contra. Lit. Petil. ii. 55.
+- φιλοτιμαν .
+- Luke xix. 40.
+
+## Notes from chapter_014: Matthew IV. 12.
+
+- [το πειρασμο: here including “trials” of every kind.—R.]
+- Matt. iv. 14, and Is. ix. 1, 2.
+- [R.V., “Toward the sea, Greek, the way of the sea.” The text is cited accurately in the Homily.—R.]
+- Matt. iv. 15, 16; see Is. ix. 1, 2.
+- John i. 9.
+- Luke i. 76.
+- Matt. xi. 18, 19. [The citation is from Matthew, not Luke, but the last clause in the R.V. reads: “And wisdom is justified by her works.” Comp. however, the margin and Luke vii. 35.—R.]
+- John viii. 13.
+- τοσοτων οκονομηθντων .
+- Matt. iv. 18, 19.
+- John i. 42.
+- [“it was natural.”—R.]
+- μγιστο τρπο λεα.
+- 1 Kings xix. 20, 21.
+- Matt. viii. 21, 22.
+- ἀνεστοιχεου .
+- τ πριττον.
+- νιφδα σημεων.
+- Matt. ix. 28.
+- Ps. xcv. 2, LXX.
+
+## Notes from chapter_015: Matthew V. 1, 2.
+
+- τν ν μσ θορβων.
+- [ἀθρον, “all at once.”—R.]
+- δημδε.
+- χμαι συρομνων, al. ἐρχομνων.
+- Luke vi. 20. “And He lifted up His eyes on His disciples, and said.” And ver. 27, “I say unto you which hear.”
+- Matt. xxviii. 20.
+- Matt. v. 3.
+- ταπεινν, LXX.
+- Isa. lxvi. 2, LXX.
+- Ps. li. 17, LXX.
+- Dan. iii. 39, LXX.; or Song of the Three Holy Children, ver. 16.
+- 1 Tim. iii. 6.
+- ἐξετραχηλσθη.
+- Gen. iii. 22.
+- πολιτευμενο.
+- Luke xviii. 14.
+- [ἰδιτη.]
+- Matt. v. 4.
+- 2 Cor. vii. 10. [R.V., “a repentance which bringeth no regret,” in the margin, “unto a salvation which bringeth no regret.”—R.]
+- Or, “the land.”
+- So St. Aug. de Serm. Dom. in Monte, lib. i. c. 4; St. Jerome in loc.; Op. Imperf. in loc.; St. Hilar. in loc.; Orig. in Levit., Hom. XV. 2, et alibi.
+- νοητν.
+- Eph. vi. 2.
+- Luke xxiii. 43.
+- Matt. v. 25.
+- Matt. v. 22.
+- 1 Cor. vii. 26, 28, 32.
+- Ps. xxxvii. 11.
+- Matt. vi. 33.
+- Matt. xix. 29. See also Mark x. 29, 30; and Luke xviii. 29, 30.
+- Matt. v. 6.
+- See Aristot. Eth. Nic. v. 2.
+- Not that St. Chrysostom limited this or any of the Gospel promises to a temporal sense. See below, sec. 7.
+- Matt. v. 7.
+- Matt. v. 8.
+- Heb. xii. 14.
+- [φιλοτιμα. The term in later Greek means “munificence,” and is so rendered below, in sec. 13.—R.]
+- 2 Cor. viii. 5.
+- Matt. v. 9.
+- Matt. v. 10.
+- προστασα.
+- Matt. v. 11, 12.
+- 1 Thess. ii. 14, 15.
+- See Luke vi. 23, 26.
+- Luke vi. 22, 23.
+- ἀλεφεσθκι.
+- [Literally, “then was disturbed, then was troubled, that noble and great man.”—R.]
+- 2 Sam. xvi. 11, 12.
+- Heb. x. 32, 33. [R.V., “in which, after ye were enlightened, ye endured a great conflict of sufferings; partly, being made a gazing-stock both by reproaches and afflictions.” The text of the Homily omits “both.”—R.]
+- Matt. v. 13.
+- μωραι?eῖσαν.
+- νεαρτητι.
+- [ἐπιστφοντε, used of astringents.—R.]
+- συνυποκρινομνου, cf. Gal. ii. 13.
+- χανου.
+- Matt. v. 14.
+- [πλεων.]
+- κατεστυμμνων .
+- Matt. v. 14, 15. [R.V., “lamp.”—R.]
+- [“as a lamp in a house, giving light (φαυων) on the lampstand.”—R.]
+- Lumine conserit arva, Lucr.
+- [Or, “is spoken of manifesting His power.”—R.]
+- Matt. v. 15, 16. [R.V., “Neither do men light a lamp, and put it under the bushel, but on the stand; and it shineth unto all that are in the house. Even so let your light shine,” etc.—R.]
+- 1 Cor. x. 32.
+- 1 Cor. ii. 16.
+- ἀποδημαν.
+- [γν ποτεμνμενο. There is no reference to the Old Testament phrase in the original, which simply means “cutting off land for one’s self,” i.e., to appropriate it wrongfully.—R.]
+- [Comp. Luke vi. 34.]
+- πρωττυπο, archetypal: the word seems to imply the symbolical use to be made of all visible things and their relations: as here, the relation of debtor and creditor is a sort of token of God’s mercy, in binding Himself to do us good.
+- Prov. xix. 17.
+- ατ περθε.
+- ταμιεεται .
+- Job xxx. 25.
+- Eph. iv. 25.
+- οκοτρβων.
+- Exod. xxiii. 5; Deut. xxii. 4. [The citation is made very freely from the LXX. The former passage was probably in the mind of the preacher.—R.]
+- [ὥστε.]
+- ἀγνωμονεν.
+
+## Notes from chapter_016: Matthew V. 17.
+
+- [τν ερημνων.]
+- [The text has also “Ye have heard that,” as in Matt. v. 22: the latter half is not a direct quotation.—R.]
+- [πολιτεα.]
+- ἐξλυον.
+- John v. 17.
+- Matt. xii. 11.
+- John vii. 23.
+- John xi. 42. [“These things” does not occur in the New Testament passage, but is inserted here to complete the sense. Comp. R.V., “but because of the multitude which standeth around I said it, that they may believe that thou didst send me.”—R.]
+- John viii. 58.
+- John i. 1.
+- John i. 3, 10.
+- Matt. xix. 4.
+- λγων οκονομ.
+- The Gnostic and Manichæan sects.
+- Matt. i. 22, 23.
+- Matt. xxi. 5–16.
+- Matt. iii. 15.
+- John viii. 46.
+- John xiv. 30.
+- Isa. liii. 9.
+- Rom. x. 4.
+- Rom. viii. 3, 4.
+- Rom. iii. 31.
+- [τν μ ποισυτων.]
+- Matt. v. 18. [R.V., “Till Heaven and earth pass away, one jot or one tittle shall in no wise pass away from the law, till all things be accomplished.”—R.]
+- ἀπαρτσα.
+- βιο παρασκευν ψηλοτραν.
+- Matt. v. 19.
+- [Matt. v. 20. The citation is accurate; the phrase “the righteousness” is supplied in English; see R.V.—R.]
+- ὑπεσταλμνω .
+- Rom. ii. 21.
+- Luke iv. 23.
+- Matt. v. 20.
+- Job i. 1, LXX. “That man was true, blameless, righteous, devout, refraining from every evil deed.”
+- 1 Tim. i. 9.
+- There is ms. authority for reading “of an evil one.”
+- Matt. viii. 11.
+- 1 Cor. xiii. 10.
+- λιπαρν.
+- [This addition to Rom. viii. 1 (“who walk,” etc.), now rejected by all critical editors, is not found in any patristic authority older than Chrysostom. The argument above shows how it was added from an assumed application to sanctification.—R.]
+- Rom. viii. 1, 2.
+- Matt. v. 21.
+- Matt. v. 22. [Chrysostom reads εκ in this verse, and interprets accordingly; see also Homily XVII. 2. The term is wanting in the two oldest mss. of the Greek Testament, and in the Vulgate. Comp. R.V. in loco.—R.]
+- John xvii. 10.
+- Epiph. Hær. 41, sec. 1. “Cerdon [circ. A.D. 150] with others preached two first principles, and so in fact two Gods: the one good, and unknown to all: whom he also called the Father of Jesus: the other, the Demiurgus, or artificer, evil, and open to knowledge, who spake in the law, and appeared in the prophets, and hath often become visible.” In this he agreed with the Oriental heretics generally. Marcion, his disciple, within a few years improved on him (Hær. 42, sec. 3), “saying, that there are three principles: one, that on high, unnamed, and unseen, which it pleases him to call the good God (this however, was not the Creator of any of the things that are in the world): another, a visible God, Creator and Artificer: and, in the third place, the devil.…Now the Creator, and Artificer, and visible One, they say, is the God of the Jews, and is also the Judge.” Cf. ibid. sec. 6; St. Aug. de Hæres. 22; Tertull. contr. Marc. i. 10 [Ante-Nicene Fathers, vol. III. p. 278]; St. Iren. i. 28, 29 [Ante-Nicene Fathers, vol. I. pp. 352, 353].
+- St. Iren. v. 2. “Vain also are those who say that the Lord came to what was another’s, as though coveting it, in order to present that man who had been made by another, to that God, who had neither made nor ordered him, yea, rather, who had deserted him from men’s first original formation. His coming, therefore, is not just, coming as He did by their account to what was none of His.” [Ibid. pp. 527, 528.] In Lib. iii. 11, he specifies Marcion as teaching this doctrine.
+- John i. 11, 10.
+- Tertull. adv. Marcion. ii. 18; Exod. xxi. 24. “Which of the good rules of the law should I rather defend, than those which heresy hath craved for her own purposes? As the rule of retaliation, requiring eye for eye, tooth for tooth, and bruise for bruise. There is no tinge here of any permission for repaying an injury in kind, but the whole drift of it is to restrain violence. That is, because that most stubborn and faithless people would count it hard or even inconceivable to await God’s redress, which the prophet was afterwards to proclaim, in the words, ‘Vengeance is mine, I will repay, saith the Lord;’ the commission of wrong during the interval was to be in a manner smothered by the fear of immediate retribution.” [Ante-Nicene Fathers, vol. III. p. 311.] St. Augustin (contr. Adim. c. 8), says the same in reply to the Manichæans.
+- [“And to thieves” should be inserted here. The omission was probably accidental.—R.]
+- Jer. xxxi. 31, 32.
+- Because they denied the authority of the Old Testament, but received the New, including St. Paul’s Epistles.
+- Gal. iv. 22.
+- Matt. v. 39.
+- See Bp. Butler’s Sermon on Resentment.
+- Rom. xii. 19.
+- 1 Cor. vi. 7.
+- Ps. iv. 5, LXX., comp. Eph. iv. 26. “Stand in awe, and sin not,” in our version. Another part of the same Hebrew verb is, however, rendered “rage” in our translation: 2 Kings xix. 27, 28; Is. xxxvii. 28, 29. [The R.V. has the marginal rendering, “Be ye angry,” in Ps. iv. 5. In Eph. iv. 26, the LXX. is accurately cited.—R.]
+- [The original repeats the emphatic and contemptuous σ.—R.]
+- [ε τν γενναν το πυρο. Comp. R.V. in loco.—R.]
+- [One ms. adds here κα ναιρεν (“and murdering”). The words are bracketed in Field’s Greek text; while the Latin version has ipsa homicidia.—R.]
+- ἀποπηδσ.
+- ὁ μλιστα δναται δκνειν.
+- 1 Cor. vi. 9, 10.
+- Matt. xxiv. 12. [“Shall be multiplied” is a more exact rendering of the verb in the first clause. Comp. R.V.—R.]
+- ἄπελθε, St. Chrys. ὕπαγεἄπελθε and ἀπελθν.—R.]
+- Matt. v. 23, 24.
+- συνελντα τ προκεμενα. Mr. Field translates this, “quickly doing the work in hand:” alleging that the word συναιρεν cannot well stand for “removing.” But its strict meaning seems to be “to pack up,” or “put into a small compass.” So Odyss. xx. 95. χλαναν μν συνελν κα κεα, ποσιν νευδεν. And this meaning suits well enough with the word προκεμενα, taken in its liturgical sense. [The technical sense of the verb is “to contract,” and the context favors Field’s view. The command was neither “after hastening through the service (Latin, nec propere confecto sacrificio) nor before beginning it.”—R.]
+- [τν γπην, properly rendered “love” in the next sentence.—R.]
+- ἀτλεστον.
+- Ps. l. 23.
+- Ps. l. 14.
+- Ps. cxli. 2.
+- 2 Cor. v. 19.
+- Eph. iv. 26.
+- Matt. v. 25.
+- Rom. xiii. 4.
+- Rom. v. 5.
+- [This clause is not found in the Greek text of Field, nor noticed in the critical notes. The Latin version has jacula viorare, and was probably inadvertently followed by the translator.—R.]
+- Rom. vi. 21.
+- 2 Cor. iv. 17, xii. 10; Rom. v. 3; Gal. vi. 17; Col. i. 24.
+- Phil. iii. 13, 14.
+
+## Notes from chapter_017: Matthew V. 27, 28.
+
+- [The phrase “to them of old time” (το ρχαοι) is not found in the oldest mss. of the New Testament, in Matt. v. 27. It would be readily inserted from similar passages.—R.]
+- Deut. vi. 4. [Comp. Mark xii. 29, and the renderings of the R.V. text and margin in both passages.—R.]
+- [ἑαυτν συνειαγαγεν .]
+- John viii. 48.
+- Matt. vii. 28, 29.
+- Ecclus. ix. 8.
+- τ συνοκου παρθνου, they were often called συνεισακτο. The practice of unmarried men, especially of the clergy, having single young women in their houses, is a frequent object of warning and censure both in the Homilies of the Fathers and in Church Canons. The earliest mention of such a thing, and of the sad abuse consequent on it, appears to be in St. Irenæus, i. 6, 3: who lays it to the charge of the Valentinian heretics. Tertullian (de Jejun. ad fin.) imputes it to the Catholics. St. Cyprian’s fourth Epistle (ed. Fell.) was written to repress and punish an instance of it in the Church of Carthage. It was one of the charges against Paul of Samosata, and was forbidden by the third canon of Nicæa. See Dr. Routh’s Reliquiæ Sacræ, 2,506, to which the editor is indebted for this note. The custom seems to have prevailed particularly at Antioch, ib. 482. See also an oration of Chrysostom on this subject, vi. 214.
+- Job xxxi. 1.
+- [οκτι σχοντε, “no longer having strength.”—R.]
+- Isa. iii. 16.
+- 1 Tim. ii. 9; Titus ii. 3, 4, 5.
+- [The words in italics are a translation of the Latin version; nothing corresponding to these terms occurs in the Greek text of the Homily.—R.]
+- Or, wantonness. See 1 Tim. v. 6.
+- [The text has simply τν σκανδαλζοντα. The precept is thus made more general.—R.]
+- Matt. v. 29. [R.V., “If thy right eye causeth thee to stumble,” and so, everywhere in rendering σκανδαλζειν .—R.]
+- [Matt. v. 29, 30.]
+- Rom. ix. 3.
+- κινσα.
+- ββλιον ποστασου, St. Chrys. Comp. Mark x. 4: ἀποστσιον, rec. Text. [There is no variation in the text of Matthew here, but in verse 32 the best authorities read π πολωνὃς ν πολσ, as in text. rec.—R.]
+- Matt. vi. 31, 32.
+- Deut. xxiv. 1–4.
+- Ps. lxxix. 3.
+- προηγομενο.
+- Matt. xix. 8. [R.V. “for your hardness of heart.”—R.]
+- μικροψυχα .
+- [ἀσθενστερον γρ γυν. The translator paraphrases this as above, giving an unnecessary tone of depreciation to the language.—R.]
+- Matt. v. 33, 34.
+- See Num. xxx. 2; Deut. xxiii. 23.
+- Isa. lxxvi. 1; Ps. xlviii. 2.
+- Matt. xxiii. 16, et seq.
+- Matt. v. 36.
+- Matt. v. 37. St. Chrysostom deviates from the received text here: as if he were thinking also of James v. 12. [The variation is in the first half of the verse, but the resemblance to James v. 12 is not marked. In the latter half the citation is exact, and Chrysostom explains ἐκ το πονηρο as the R.V. does: “of the evil one.”—R.]
+- Jer. iv. 2. LXX. κα μσ, Ζ Κριο, μετ ληθεα ν, κρσει, κα ν δικαιοσν.
+- Num. xxv. 8.
+- John viii. 44.
+- Ps. cvi. 31.
+- Acts v.
+- Matt. v. 20.
+- He clearly alludes to the history of Demosthenes.
+- Jer. ii. 10, 11. [The citation is much abbreviated from the LXX., which does not vary materially from the Hebrew.—R.]
+- Prov. vi. 6–8, LXX. “Or go to the bee, and learn how industrious she is, and how honorable she maketh her work; whose labors kings and private men make use of for health: and she is desirable to all and glorious, although she be weak in strength; for holding wisdom precious she is preferred.” [This is the addition to Prov. vi. 8, found in the LXX., but not in the Vulgate.—R.]
+- See St. Chrys. on 1 Cor. Hom. IV. and the note there.
+- Heb. v. 12. [The text of Heb. v. 12 is modified, διδσκεσθαι being substituted for διδσκειν. The Vulgate also has the passive. The R.V. takes τινα as the indefinite pronoun: “that someone teach you;” but compare the margin. Notice, too, the acceptance of the Pauline authorship of the Epistle.—R.]
+- ἐπισρεσθαι .
+- 1 Sam. iii. 13.
+
+## Notes from chapter_018: Matthew V. 38, 39, 40.
+
+- [R.V. text, “him that is evil.” Chrysostom interprets τ πονηρ, “the evil one.” In verse 40 the R.V. renders “would go to law with thee.”—R.]
+- ὁ το δικαου λγο.
+- ἀντιφιλοτιμεσθαι .
+- Matt. v. 40.
+- ὑπερβολν.
+- Gen. ii. 25.
+- Isa. xx. 2, 3.
+- Gen. xxxix. 12.
+- συγκροτε.
+- Matt. v. 41.
+- [παθητ. There is a paranomasia in the original, indicated here by the word “passible.”—R.]
+- ἀγγαρεσαι. [R.V. marg., “impress,” a legal act of oppression. The Greek work is of Persian origin, and was transferred into Latin also; see Vulgate, Matt. v. 41.—R.]
+- Matt. v. 42.
+- Luke vi. 35. “Do good and lend, hoping for nothing again.” [But the R.V. renders “never despairing,” with the margin, “Some ancient authorities read despairing of no man.”—R.]
+- ὄμοιοι, Chrys. υο, rec. text. [For the former reading in the New Testament there is no ms. authority.—R.]
+- Matt. v. 43–45. [The briefer form of verse 44 is now accepted by critical editors (so Vulgate). The longer reading is from Luke vi. 27, 28. Comp. R.V.—R.]
+- νεανικ.
+- Matt. v. 45.
+- Luke xxiii. 34.
+- Rom. viii. 34.
+- σε τν νδρα εσονταιἁψδα.
+- 1 Thess. iv. 13.
+- 1 Thess. iv. 5.
+- τελωνα, rec. text. [But ο θνικο, the reading accepted by Chrysostom, is supported by the best authorities of every class. Comp. R.V.—R.]
+- Matt. v. 47.
+- Matt. v. 48. [The text of the Homily has γνεσθε, which is probably imperative, but in Matt. v. 48, ἔσεσθε is the undisputed reading: comp. R.V., “Ye therefore shall be perfect,” etc.—R.]
+- ἀπονοα.
+- ἀγγαρευσθαι. [See note on sec. 3.—R.]
+
+## Notes from chapter_019: Matthew VI. 1.
+
+- [All authorities of an early period, including many fathers prior to Chrysostom, read δικαιοσνην (comp. R.V.). It seems likely that the apparent homiletical advantage of the other reading made it the common one.—R.]
+- Luke xviii. 12.
+- Or, “by the publican:” τ τελν νεδεκνυτο. [The dative is correctly rendered in the text, but the verb is used in a figurative sense.—R.]
+- Luke xviii. 11.
+- Phil. iii. 2. [“The dogs,” so R.V.—R.]
+- [Κα γρ.]
+- Matt. v. 45.
+- Matt. vi. 1.
+- Matt. vi. 2.
+- ἐκπομπεων.
+- [δι τοτο.]
+- [As in the previous clause, “ought we to act.”—R.]
+- Matt. vi. 3.
+- σκαιο, literally, “on the left hand.”
+- Matt. vi. 4. [The phrase ἐν τ φανερ is poorly supported in verses 4, 6, 18. It seems, however, to be accepted by Chrysostom. The R.V. properly renders “recompense thee” to distinguish from the word “reward” (μισθν), which occurs in verse 2and similar passages.—R.]
+- Matt. vi. 5. [R.V., “to stand and pray,” and, “They have received their reward.”—R.]
+- Matt. vi. 6. [R.V., “Enter into thine inner chamber and having shut thy door, pray,” etc.—R.]
+- συρφετωδ.
+- ἐπιεικεα.
+- Exod. xiv. 15.
+- 1 Sam. i. 13.
+- Gen. iv. 10.
+- Joel ii. 13.
+- Ps. cxxxi. 1.
+- Matt. vi. 6. [See note on sec. 2, verse 4.—R.]
+- Matt. vi. 7. (R.V., “And in praying use not vain repetitions, as the Gentiles do.”—R.]
+- Matt. vi. 8.
+- Rom. xii. 12.
+- Luke xviii. 1.
+- Luke xi. 5.
+- Matt. vi. 9. [In Latin editions of the Homilies a division has been made at this point, so as to separate the comments on the Lord’s Prayer into a distinct Homily. But the Greek mss. have no such division. The latter half is numbered Homily XX., and the enumeration of all the subsequent Homilies modified. In Migne’s edition, two sets of numbers are given to the Homilies which follow.—R.]
+- Matt. v. 16.
+- Is. vi. 3; Rev. iv. 8.
+- Matt. vi. 10.
+- Rom. viii. 23. [The citation is slightly abridged, but the latter part agrees exactly with the Greek text followed in the R.V., which renders: “waiting for our adoption, to wit, the redemption of our body.”—R.]
+- ἔρωτα.
+- ἀνωμαλα.
+- Ps. ciii. 20.
+- Matt. vi. 11.
+- [This is one of the most important passages in these Homilies, from a lexical point of view. The Greek text is, Τ στι, Τον ρτον τν πιυσιον; Το φμερον. The word ἐπιοσιο is found only in Matt. vi. 11, Luke xi. 3, and in the Christian literature based on these passages. As all Biblical scholars are aware, the etymology and meaning are still open to discussion. See Thayer’s Greek Lexicon, New Testament, sub voce. The Fathers generally gave it a spiritual or mystical sense, and Chrysostom’s position is, therefore, the more important. The modern views may be inferred from the R.V., which in the text of both renders the word “daily,” with the margin “Greek, our bread for the coming day,” but the American Company add as a second marginal rendering, “our needful bread.” These two marginal renderings represent two distinct etymologies, while “daily” is an explanatory or inferential rendering, for which the authority of Chrysostom has furnished strong support.—R.]
+- Matt. vi. 34.
+- τ διστημα.
+- Matt. vi. 12. [R.V., “have forgiven our debtors,” following a different and better supported reading than that accepted by Chrysostom.—R.]
+- [μετ τ λουτρν, rendered above, “after the laver.”—R.]
+- φιλοσοφεν.
+- Matt. vi. 14.
+- Many mss. read hast given judgment on him.
+- Matt. vi. 13. [Two points of great interest are to be noticed here: (1) that the interpretation “of the evil one” is unqualifedly accepted; (2) that the doxology is given without any suggestion of doubt respecting the genuineness of it. Here, as so often, the exegetical accuracy of Chrysostom appears to exceed his critical estimate of the Greek text of the New Testament.—R.]
+- πονηρα.
+- Luke viii. 32.
+- Job i. 12.
+- Matt. vi. 14, 15. [The latter verse is abridged, but there are variations in the mss. of the New Testament; comp. Tischendorf, in loco.—R.]
+- βιωτικν [here in the sense of “secular.”—R.]
+- 1 Tim. ii. 8. [R.V., “disputing,” with margin, “doubting.”—R.]
+- [το βασιλω, the Greek title of the emperor. The term is so rendered above.—R.]
+- Ps. ciii. 22.
+- Ps. lxviii. 18.
+- Ps. xxiv. 8.
+- Isa. liii. 12.
+- Isa. lxi. l; Luke iv. 19.
+- Hosea xiii. 14. [The LXX. has been modified in this citation to accord, in the first clause, with 1 Cor. xv. 55.—R.]
+- Isa. ii. 4 ; Micah iv. 3.
+- Zech. ix. 9.
+- Mal. iii. 1, 2.
+- Mal. iv. 2. The present reading of the LXX. is σκιρτσετε, “ye shall leap.” [So the Hebrew; comp. R.V.—R.]
+- Baruc. iii. 35.
+- τ συνξεω: “of the Holy Communion.” [But see note 1 in Homily V., p. 31, and comp. Homily LXXXVIII. at the close.—R.]
+
+## Notes from chapter_020: Matthew VI. 16.
+
+- [Or Homily XXI. in the Latin versions; see note on Homily XIX., sec. 6, p. 134.—R.]
+- 2 Sam. xii. 20.
+- Dan. x. 3.
+- Literally, “actors.”
+- Heb. iv. 13. [R.V., “laid open,” τετραχηλισμνα .—R.]
+- Matt. vi. 19. [“upon the earth,” so R.V.—R.]
+- ἀκτημοσυν.
+- Matt. iv. 9, 10.
+- [σ. The Oxford Version has inadvertently rendered it “rust.”—R.]
+- Matt. vi. 21. [The correct text of Matt. vi. 21 is rendered, “For where thy treasure is, there will thy heart be also” (R.V.), but Chrysostom varies from this both here and below. The plural form has little authority.—R.]
+- Matt. vi. 22. [R.V., “The lamp of the body,” etc.—R.]
+- Matt. vi. 22, 23. [In verse 23, “If therefore” is the correct reading, and some mss. of the Homilies have this reading here.—R.]
+- [In the Greek text, the parenthesis extends to this place.—R.]
+- [These clauses are not parenthetical, but in the Greek define what precedes.—R.]
+- Matt. xiii. 22.
+- [οχ τυχε.]
+- χυμ.
+- ἐπηρεα.
+- [In the Greek text, bracketted by Field, and in the Latin, occurs this clause: “when” [or “for when”] “thou plantest trees in the field, the fruit of which will yield after many (μυρα) years.”—R.]
+- ἀλειν.
+- Luke xvi. 24.
+- Ezek. xiv. 14.
+
+## Notes from chapter_021: Matthew VI. 24.
+
+- [“More in number and more terrible.”—R.]
+- [ἀκριβ.]
+- Acts iv. 32.
+- Job xxxi. 25.
+- [Μ τοινυν περιττ φιλοσφει.]
+- Phil. iii. 19.
+- [R.V., more correctly, “Be not anxious,” and so throughout the chapter.—R.]
+- τ ψυχ, “your soul.” [So Chrysostom interprets (see below); but the New Testament passage must refer to physical life. In the latter part of the verse the higher “life” is suggested. But to understand the argument of Chrysostom, ψυχ must be rendered “soul” throughout this passage.—R.]
+- Matt. vi. 25. [R.V., “Is not the life more than the food,” i.e., the food that sustains it.—R.]
+- Matt. vi. 27.
+- 1 Cor. iii. 7.
+- Matt. vi. 26.
+- δημδη.
+- Matt. iv. 4.
+- ἀλεφοντα.
+- Prov. vi. 6–8, LXX. See before, Hom. XVII., 6, note.
+- Jer. viii. 7.
+- καπηλεουσινἐμπορεονται: two words which in the New Testament are always used in a bad sense.
+- Ps. cxlv. 16.
+- Ps. cxlvii. 9.
+- Gen. xxviii. 20.
+- Acts iv. 4, and ii. 41.
+- 1 Kings xix. 18; Rom. xi. 4.
+- Acts ii. 41, iv. 5.
+- See Sulpicius Severus, Dial. i. c. 14. “It is told of a certain holy man that he constantly and entirely abstained from all drink: and that by way of food, he lived upon seven figs only.”
+- Luke iii. 14.
+- [ύμ γυμνζομεν, “we are exercising you.”—R.]
+- So Aristippus: vid. Hor. Serm. 2, 3, 100.
+
+## Notes from chapter_022: Matthew VI. 28, 29.
+
+- ἑκατρωθεν δεξαι τν περβολν.
+- [ετελεα, “cheapness” first, then “meanness.”—R.]
+- Matt. vi. 30.
+- Ps. xix. 1.
+- Ps. cxlviii. 9.
+- John i. 3.
+- Matt. v. 35.
+- Matt. v. 34.
+- Matt. v. 45.
+- [Or, “they,” as in the next sentence.—R.]
+- Matt. vi. 31, 32. [The text of Chrysostom is in doubt here: one ms. omits “of the world.” The longer reading is probably due to a recollection of Luke xii. 30, where this form occurs.—R.]
+- Matt. vi. 33. [The reading of this verse given by Chrysostom is peculiar. The best authorities support the form accepted in the R.V., “his kingdom and his righteousness.” But the reading of the received text is ancient. Some other Fathers agree with Chrysostom. The phrase “kingdom of heaven” is peculiar to Matthew.—R.]
+- προηγομενα .
+- Matt. vi. 4.
+- σχματο.
+- συντριβπλεονεξα; but one mss. reads δυναστεα, referring to oppressive oligarchies, Latin, principatus.—R.]
+- Isa. xlv. 7.
+- [κακαν, the word rendered “evil” throughout this passage.—R.]
+- 1 Sam. vi. 9.
+- 1 Cor. vii. 32. [R.V., “to be free from care;” ἀμερμνου, a compound of the same origin as the word rendered “take no thought” in the A.V.—R.]
+- Matt. x. 9, 10.
+- Matt. viii. 20.
+- 2 Chron. xxxiii. 1–20; 2 Kings xxi. 1–18.
+- [κα χριν χει σοι τοτου πολλν.]
+- Luke xi. 5–8.
+- Luke xviii. 1–8.
+- Matt. xv. 21–28; Mark vii. 24–30.
+- δοναι. See Hom. LII.
+- [The Greek word is that rendered “insult” in this and the preceding sentence.—R.]
+- Isa. xlix. 15.
+- Matt. xv. 27.
+- Hosea vi. 3, LXX. “His going forth is prepared as the morning,” agreeing with the present Hebrew copies. The sentiment of both readings (as we so often find, apparently by a special Providence) is the same. [R.V., “His going forth is sure as the morning.” This, too, conveys the same general sentiment, but is a more accurate rendering of the Hebrew.—R.]
+- Hosea vi. 4. A.V., “Your goodness is as the morning cloud;” and so also LXX. τ λεο μν. And with this the Hebrew copies agree, as did St. Jerome’s (in loc. t. vi. 63, Venet. 1768). But St. Cyril (in loc. t. iii. 96), reads τ λεο μο And St. Jerome’s Commentary shows that according to his interpretation the two readings came to the same meaning. “Your mercy, that wherewith I have always had mercy upon you, hath passed by…for now is the captivity near.” [R.V., “For your goodness (or, kindness) is as a morning cloud.” In the Homily δ occurs, but is not translated.—R.]
+- Rom. x. 12. κα π πντα is omitted in our present copies. Mr. Field refers to Rom. iii. 22; “unto all and upon all them that believe.” [There is no authority for κα π παντα in Rom. x. 12, and in iii. 22the weight of authority is against the phrase (see R.V. in loco); but Chrysostom undoubtedly accepted the longer reading in the latter passage, and seems to have combined the two in the present instance.—R.]
+- 2 Cor. viii. 9. [The citation is not accurate, probably the variation is intentional.—R.]
+
+## Notes from chapter_023: Matthew VII. 1.
+
+- Rom. xiv. 10.
+- Rom. xiv. 4.
+- 1 Cor. iv. 5.
+- 2 Tim. iv. 2.
+- 1 Tim. v. 20. [R.V., “reprove.” The Greek verb is the same in Matt. xviii. 15 also.—R.]
+- Matt. xviii. 15, 16, 17.
+- Matt. xviii. 17.
+- [πλεσι.]
+- Matt. vii. 3.
+- τ μεγαλ. The article implies the distinction.
+- Matt. xxiii. 4.
+- Matt. xxiii. 23.
+- Matt. xxiii. 24. [R.V., more correctly, “strain out;” the word “at” is probably a typographical blunder of the A.V.—R.]
+- ἐπστησε.
+- Matt. vii. 2.
+- ἔρανον.
+- Matt. x. 10.
+- Matt. vii. 5.
+- ὕβρεω.
+- Matt. xviii. 32.
+- Matt. xxiii. 1.
+- Luke xxiii. 40, 41. [R.V., “Dost thou not even fear God, seeing thou art in the same condemnation.” In several places Chrysostom gives the plural form, as here, but there is little authority for it in the New Testament text.—R.]
+- Matt. vii. 6. [R.V., “the swine,” the article is in the Greek text of the Homily.]
+- Matt. x. 27.
+- 1 Cor. ii. 14. In the verse before that to which reference is here made, our Saviour says, “Fear them not therefore.” And again in the verse after, “Fear not them which kill the body:” whence the natural conclusion is, that His chief purpose here was to caution His disciples against the fear of man.
+- The words in italics are omitted in the manuscripts. [The construction of the Greek is very difficult, if the mss. text is accepted. One ms., however, has an imperative in the last clause: “let them reverence them,” thus relieving the difficulty.—R.]
+- ἐμπαροινεται .
+- [R.V., properly omits “again.”—R.]
+- ἐπιεκειαν.
+- 2 Tim. iv. 15.
+- 2 Tim. iii. 5. [The citation is modified.—R.]
+- Titus iii. 10. [R.V., “A man that is heretical (or factious) after a first and second admonition, refuse (or avoid).”—R.]
+- Col. iv. 6.
+- Matt. vii. 6.
+- Matt. xix. 25, and 10.
+- Matt. vii. 9. [The citation is not exact. Here, as below, Chrysostom gives the form: “For which is there of you,” omitting “man.” The Oxford translator follows the A.V. here but not below. “Of whom” (in R.V.) is better English (see below); the Greek is the same in both passages.—R.]
+- ἐπετεχισε.
+- [οκ ατεν χρ μνου, λλ κα χρ ιτεν, “not only is it fitting to ask,” but to ask what “is fitting.”—R.]
+- 1 Kings iii. 10–14; 2 Chron. i. 11, 12.
+- 1 Tim. ii. 8, perhaps “disputing” rather than “doubting.” [R.V. text “disputing,” in the margin “doubting.” Comp. Homily XIX. 11, p. 138.—R.]
+- Matt. vii. 11. [“Heavenly” is substituted for “which is in Heaven.”—R.]
+- πονηραν.
+- Or “life:” see Matt. vi. 25.
+- Rom. viii. 32.
+- Matt. vii. 12. [οτω is omitted; so the Vulgate.—R.]
+- [πολιτεα.]
+- Confined, τεθλιμμνη .
+- Matt. vi. 13, 14. [R.V., “by the narrow gate;” “enter in thereby;” “For narrow is the gate, and straitened the way,” &c. Chrysostom introduces verse 14 with κα; and in some mss. of the Homilies τ is added. Comp. R.V. margin: “How narrow,” etc.—R.]
+- Matt. xi. 30.
+- 2 Cor. iv. 17, 18.
+- Eph. vi. 12. [R.V., “our wrestling is not,” etc.—R.]
+- Matt. xi. 12. [R.V., “men of violence,” etc.—R.]
+- ‘They pass in stooping low, For strait and narrow was the way, which he did shew. _________ Each goodly thing is hardest to begin: But entered in, a spacious court they see, Both plaine, and pleasant to be walked in. Spenser’s Faery Queen, b. i. c. x. 5, 6.
+- συγκροτοντα .
+- Matt. vii. 15. [“For they will come” is substituted by Chrysostom for “which come,” but without any mss. authority known to us.—R.]
+- ἐπιθετν.
+- Matt. vii. 16.
+- βιν. Comp. Hom. XLVI. p. 486, Ben. [In the passage referred to, the word is rendered “practice.” For the ethical sense of βι in classical usage, see Trench, Synonymes New Testament, sub voce.—R.]
+- Rom. xvi. 18. [R.V., “by their smooth and fair speech they beguile the hearts of the innocent.” But Chrysostom omits κα ελογα, agreeing with the reading of the four principal Græco-Latin mss. of the Pauline Epistles.—R.]
+- Matt. vii. 16–18.
+- Rom. viii. 6, 7. [R.V., “For the mind of the flesh,” etc. The translator has not rendered γρ, which occurs in the Greek of the Homily, as in Rom. viii. 6.—R.]
+- ἐπετεχισεν ατο.
+- Matt. vii. 19.
+- Matt. vii. 20. [There is here a slight variation from the New Testament text.—R.]
+- Phil. i. 23.
+- Matt. xxv. 12.
+- Matt. xxv. 42.
+- [πλεονεξα.]
+
+## Notes from chapter_024: Matthew VII. 21.
+
+- [ἀγαπητν; probably the sense is rather: “it must suffice them,” etc.—R.]
+- Rom. ii. 17, 18. [R.V., “But if thou bearest the name of a Jew,” etc., following the reading ε δ, which is abundantly attested. Chrysostom has ἴδεἀγπη.—R.]
+- Mark ix. 38; Luke ix. 49. [“Demons,” so in the New Testament passages.—R.]
+- οκονομαν.
+- Dan. iii.
+- Dan. v.
+- Matt. vii. 24. [R.V., “Every one, therefore which beareth these words of mine, and doeth them, shall be likened.” The Greek text in the Homily is identical with that accepted in the R.V.—R.]
+- [ερπ, a strait, where the ebb and flow is great and frequent. See Liddell and Scott, Greek Lexicon.—R.]
+- Matt. vii. 25.
+- τν κοινν δικν πραγματεεσθα σε παρασκευζωνπραγματεεσθαι. [The verb means “to engage in business,” and it is an easy transition to the successful result of trading. The Latin rendering of Montfaucon is: ac tibi providens, ut a communi illa reddenda ratione te expedias —R.]
+- γυμνζων.
+- Matt. vii. 26. [R.V., “these words.”—R.]
+- Gal. vi. 8.
+- Acts iv. 16.
+- Acts v. 28.
+- Acts iv. 20.
+- [ἑαυτν δ φνισε, “but obliterates himself.”—R.]
+- Matt. xiv. 2; Luke ix. 9. [The verb ἀνελον, which occurs here, is not found in the New Testament accounts of Herod’s language.—R.]
+- Luke iii. 10, 14.
+- Matt. iii. 7.
+- 1 Kings xviii. 21, LXX.
+- 1 Kings xxi. 19, LXX.
+- Mark vi. 18.
+- Prov. xxviii. 1.
+
+## Notes from chapter_025: Matthew VII. 28.
+
+- [R.V., “When Jesus ended these words, the multitudes were astonished at his teaching.”—R.]
+- Matt. viii. 1.
+- Matt. vii. 2. [The first clause is from verse 1; and the passages are joined to point the lesson from the assumed delay. But there can be little doubt that the healing of the leper took place earlier. Comp. Mark i. 40–42; Luke v. 12–16.—R.]
+- Mark i. 40. Comp. Luke v. 12.
+- Acts iii. 12. [The New Testament passage has been modified in the citation.—R.]
+- Titus i. 15.
+- Matt. viii. 4.
+- Luke xvii. 18. [This is the passage probably referred to. The Oxford edition refers to Luke vii. 18, and the Latin version to John ix. 24, where the exact phrase occurs, but in the mouths of Christ’s opposers.—R.]
+- Lev. xiv. 1–32.
+- φιλοσοφ.
+- [This interpretation is scarcely admissible, nor does Chrysostom notice the disobedience of the healed man (Mark i. 45). The “testimony” is that commanded by Moses.—R.]
+- Matt. xxiv. 14.
+- Ps. xix. 4; Rom. x. 18.
+- τ φλτρ.
+- Col. iii. 15.
+- εχαριστα. [The translator has paraphrased the passage. Literally, “which are at every assembly (σναξιν), are called Eucharist.” There is no suggestion of “sacrifice” in the Greek at this point.—R.]
+- [Here the word meaning “sacrifice” is used.—R.]
+- Luke ii. 14. [The form is that of the received text; but “among men” is the correct rendering even of this reading.—R.]
+- οκονομα.
+- τρπεζαν, a table.
+- 2 Cor. xii. 9.
+- Wisdom xvi. 29.
+- φιλοσοφα.
+- Gen. xviii. 27.
+- Ps. ii. 7.
+- Isa. xiv. 13, τν στρων το ορανοἐλαχιστοτρον, here ἐσχτον.
+
+## Notes from chapter_026: Matthew VIII. 5.
+
+- [R.V., “in the house.”]
+- Luke vii. 2. [R.V., “and” at the point of death; κα in the citation means “and,” not “even.”—R.]
+- Luke v. 19.
+- δι τν ναντων τ νντια. The argument seems to require τ ατ, “the same things by opposite means:” but no ms. authority appears for such a change.
+- Gen. xviii. 17 [LXX.].
+- Gen. xix. 2.
+- Matt. viii. 8.
+- [R.V., “only say the word,” “Gr. with a word.” Chrysostom varies from the order, placing “only” last.—R.]
+- Matt. viii. 4.
+- Matt. vii. 29.
+- Matt. viii. 2.
+- Matt. viii. 10. [The reading of the received text is found here. Comp. R.V. margin for the reading of the Vatican ms., accepted by Augustin.—R.]
+- John xi. 22.
+- John xi. 40.
+- John xi. 25.
+- ἐνεργεαν.
+- Matt. viii. 10. Comp. στραφες, is taken from the latter passage.—R.]
+- Matt. viii. 11, 12. [For “with” Chrysostom substitutes “in the bosom of” (ε το κλπου), commenting upon the term below (sec. 5). There is no authority for this reading, so far as now known.—R.]
+- Matt. viii. 13.
+- τ προαιρσειποιε.
+- Luke vii. 2.
+- John iv. 49.
+- φιλοσοφε.
+- βαρ πργμα.
+- Luke vii. 4.
+- Ps. cxv. 3.
+- Matt. viii. 9.
+- 1 Sam. xxvi.
+- Matt. vi. 33. [Comp. Hom. XXII. 4, p.148, on the reading “kingdom of heaven.”—R.]
+- προσστναι, “disagree with, be nauseous to.”
+- Matt. viii. 11.
+- [Both terms were current in Jewish theological language; but it is implied in the argument that “Abraham’s bosom” was not so well known, or so definitely apprehended.—R.]
+- Matt. iii. 9.
+- Matt. xix. 28.
+- Matt. xix. 30.
+- 1 Cor. x. 12.
+- Jer. viii. 4.
+- ἀναθεναι.
+- ἑτασθσονται. Wisdom vi. 6.
+- Luke xii. 47.
+- Both these sects ascribed the Old Testament to an evil principle, and argued against it from such cases as this of David. Of Marcion, see St. Iren. i. 29, iv. 45. Of Manes, St. Aug. contra Faustum. xxii. 5, 66. [Nicene and Post-Nicene Fathers, first series, vol. iv. p. 297.]
+- Exod. ii. 24.
+- Isa. xxxvii. 35.
+- Acts ii. 29.
+- Matt. xxii. 43; Ps. cx. 1.
+- Numb. xii. 13, 14.
+
+## Notes from chapter_027: Matthew VIII. 14, 15.
+
+- [R.V., “lying sick of a fever.”]
+- A.V., “unto them.” [The Oxford edition has “rec. vers.” here. But the word “received” is now applied, in matters of text, only to the editions of Stephens and Elzevir and the readings they contain. The reference is, of course, to the authorized version, and that version in Matt. viii. 15 follows the received text.—R.]
+- Mark i. 31. See Luke iv. 39. [Mark’s favorite term, εθς, is rendered “straightway” in the R.V., passim.—R.]
+- Matt. viii. 15.
+- Matt. viii. 8.
+- Matt. viii. 16, 17. [R.V. “our diseases.”]
+- Isa. liii. 4. The Evangelist seems to quote the Hebrew, not the LXX. [The explanation given in the Homily agrees with the LXX., “he bare our sins and suffered pain (ὀδυνται) on our behalf.” Hebrew has “sorrows” instead of “sicknesses” or “diseases.”—R.]
+- John i. 29.
+- κατ στοραν τν μαρτυραν ναγινσκων, “reading the text in that sense, to which the actual knowledge of the facts concerning Christ, apart from what faith teaches, might guide a man.” See Suicer in v. ἱστορα.
+- Matt. viii. 18.
+- Mark i. 34; Luke iv. 41.
+- i.e., “moderate, as receivers, in what we expect from Him: and averse to all display, when we give in His Name.”
+- ὡραο.
+- Ps. xlv. 2, LXX.
+- Isa. liii. 2, LXX. [So the Hebrew.]
+- μετ παησα.
+- Matt. viii. 19.
+- Matt. xxii. 36; Luke x. 25. [The passage in Luke tells of an entirely different incident. The citation from Matthew is not exact, though “first” occurs in the answer of our Lord.—R.]
+- Matt. viii. 20.
+- Matt. xix. 16, 17; Luke xviii. 18, 19. [The citation agrees more exactly with Mark x. 18. In Matthew, according to the best mss. authorities, and also the Latin versions and fathers, another form of the answer occurs. Even in Homily LXIII., where the incident is commented upon, Chrysostom does not directly attribute this language, as given above, to Matthew’s Gospel.—R.]
+- Matt. xii. 47, 48.
+- John vii. 4, 6.
+- John i. 47.
+- Matt. xi. 4.
+- Matt. xi. 7.
+- i. e., of those heretics who “commanded to abstain from meats,” as though possessed with some evil principle: the Manichæan and Marcionite schools. Comp. St. Chrys. on 1 Tim. i. 5.
+- Matt. viii. 21.
+- ὅσιον.
+- φιλοσοφαν .
+- Luke ix. 62, ἐν τ βασιλε. [The citation is peculiar: (1) ἐν is not found in any of our mss. of the New Testament, the received text is ε τν βασιλεαν, while the dative alone is better supported. (2) τν ορανν is substituted for το θεο; the former occurring in Matthew only in connection with βασιλεα.—R.]
+- Rom. vi. 7.
+- [More exactly, “ten days.”—R.]
+- πμα, the lid of a coffer of any kind: here of a sarcophagus.
+- εδωλον. The classical use of this word is well known: see e.g. Odyss. xi. 602. “A shadow or phantom: not a true substantial soul.”
+- Alluding to John xii. 2.
+
+## Notes from chapter_028: Matthew VIII. 23, 24.
+
+- Luke viii. 22.
+- See Mark iv. 35. [But Mark is very specific as to time. This event is placed very much out of chronological position in Matthew’s account. But Chrysostom does not discuss such questions with any fullness. Indeed, the order of Matthew seems to have been accepted up to his time. The earliest harmonies were based upon Matthew. Comp. even Augustin, Harmony, Nicene and Post-Nicene Fathers, vol. vi., first series, pp. 67–69, and elsewhere.—R.]
+- i.e., the miracle at the Red Sea, afterwards mentioned.
+- See Mark iv. 38.
+- φιλοσοφαν.
+- Matt. viii. 25.
+- πραγμτων, “of things.”
+- 2 Cor. i. 8, 10.
+- Exod. iv. 3, 4.
+- Matt. xv. 16. [“For” is part of the citation, in the Greek text of the Homily, but does not occur in the Gospel narratives. The order, “the sea and the winds,” is also peculiar to the text of the Homily. The Oxford translator gives the order of the A.V., which is well attested, but not followed here.—R.]
+- Matt. viii. 27.
+- Matt. viii. 26.
+- Ps. cvii. 25, LXX.
+- [R.V., “demons,” and so the translator in many places in this Homily.—R.]
+- Matt. viii. 29.
+- Mark v. 10; Luke viii. 31.
+- ο περ τν Λουκν.
+- τιμωρουμνου .
+- So St. Augustin de Civitate Dei, ix. 11. “Plotinus says that the souls of men are demons, and of men become Lares, if they are of good desert; if of bad, Lemures or Larvæ.” Mr. Field refers to St. Chrys. 2 Hom. on Lazarus, vi. 235, 6 (Savile). “Many of the simpler sort imagine that the souls of such as die violent deaths are turned into demons, whereas the souls which really become such are theirs who are yet living in their sins, not by change of substance, but by imitating their evil mind.…Why did the devil introduce this wicked doctrine? He tried to undermine the glory of the martyrs. I mean, because they die violent deaths, he wishing to diffuse an evil impression of them, did this. This, however, he could not do, but another very grievous result he did accomplish. He induced, by these doctrines, the sorcerers that minister to him to butcher the bodies of many tender youths, in the hope that they would become demons, and in return minister to them.” He proceeds to argue against the superstition much as in the text here.
+- Wisd. iii. 1.
+- Luke xii. 20.
+- Acts vii. 59.
+- Phil. i. 23.
+- Gen. xv. 15, in LXX.
+- Luke xvi. 27, 28.
+- Matt. x. 30.
+- Matt. viii. 34. [R.V., “from their borders.”]
+- κατ ναγωγν. [Comp. the “analogical” sense of Scripture in the later Hermeneuties. But Origen and others had already made the term ἀναγωγ familiar and technical in the usage of ecclesiastical Greek.—R.]
+- [“demons.”]
+- σωματ.
+- Matt. vi. 24.
+- [ου σωψρονζει.]
+- Perhaps the χπυςσεα χαλει`ων, of which Erasmus says, “Conveniet uti, quoties officium aut munus longe impari munere pensatur Admissus est in *principis, sed excitit ex amicitia Christi.” Adag. 1, Cent. ii. Prov. 1.
+
+## Notes from chapter_029: Matthew IX. 1, 2.
+
+- [R.V., accepting the same Greek text with Chrysostom, “thy sins are forgiven.”—R.]
+- John v. 1.
+- John v. 6.
+- τ τ οκονομα λγ. [“Incarnation” expresses better the technical sense of the Greek term, as here used. Comp. Homily XIII. 2, p. 81, note.—R.]
+- Mark ii. 4; Luke v. 19.
+- Matt. viii. 3.
+- Matt. viii. 8.
+- [ἐθορυβοντο; a stronger word than the Gospel narratives suggest. The translator tones it down, as above.—R.]
+- Matt. viii. 3. Comp. Mark ii. 7 [from which the latter part of the citation is taken.—R.]
+- Matt. viii. 10.
+- Matt. viii. 6. [“Upon the earth” is placed in this peculiar position by Chrysostom here. In the next reference to the passage the correct order is followed.—R.]
+- John x. 33.
+- John x. 37, 38.
+- Matt. ix. 3, 4.
+- μοντατο.
+- 2 Chron. vi. 30.
+- Ps. vii. 9.
+- Jer. xvii. 9, LXX.
+- 1 Sam. xvi. 7.
+- τ νεπαχθς.
+- Matt. ix. 4.
+- [R.V., margin, “authority;” compare the next paragraph. On the order, see note 7, p. 196.—R.]
+- Matt. viii. 4.
+- Matt. ix. 5, 6.
+- δικισμνον, literally, “distributed into different habitations;” as when the population of Mantinea was broken up by the Lacedæmonians, δικσθη Μαντινεα: see Xen. Hellenic, v. 2, 7; comp. Dem. de Pace, i. 59, ed. Reiske; de Fals. Leg. i. 366.
+- λσαι.
+- [το τυφον.]
+- [The reference here seems to be to God, but a reflexive sense is not improbable; “indicates that He Himself is,” etc.—R.]
+- Matt. ix. 8. [R.V., “they were afraid,” for “they marvelled” (A.V.). But Chrysostom’s text agrees with that of the received, followed by the A.V.]
+- προσστατο ατο.
+- John ix. 16.
+- Micah vi. 3.
+- Acts ix. 4.
+- 2 Tim. ii. 25.
+- Luke ix. 55. [This clause is not found in the oldest Greek mss. of the New Testament. Comp. R.V. text and margin.—R.]
+- Tit. ii. 8.
+- 1 Sam. ii. 30. [“Shall be despised,” according to the form given in the text. But in the LXX. the last verb is not the same as the preceding one.—R.]
+
+## Notes from chapter_030: Matthew IX. 9.
+
+- [R.V., “at the place of toll.”]
+- φιλοσοφαν .
+- Mark ii. 14; Luke v. 27.
+- Gal. i. 13.
+- Luke vii. 38.
+- It appears by this that St. Chrysostom did not consider Nathanael to be the same with St. Bartholomew.
+- Matt. iii. 6.
+- παησαν.
+- ἐγκαλλωπιζμενο .
+- Matt. xi. 19.
+- Luke xix. 5, 8, 9.
+- 1 Cor. v. 11.
+- ἀπηρτισμνων.
+- Matt. ix. 11.
+- Matt. xii. 2.
+- Matt. ix. 12. [R.V., “They that are whole have no need of a physician.”]
+- Matt. ix. 13.
+- 1 Cor. ix. 7.
+- 1 Cor. ix. 9. [R.V., “when he treadeth.”] See Deut. xxv. 4.
+- 1 Cor. ix. 14; comp. Matt. x. 10.
+- Matt. xvi. 9.
+- See Hosea vi. 6; Ps. l. 8–15; Prov. xxi. 3; Isa. i. 11–15; Micah vi. 6, 7, 8.
+- John v. 17.
+- Matt. ix. 13. [The best Greek mss., with the Vulgate (so Augustin) do not sustain the reading: “unto repentance.” Comp. Luke v. 32.—R.]
+- Gen. iii. 22, LXX.
+- Ps. l. 12.
+- Rom. iii. 23.
+- Comp. Matt. ix. 14; Luke v. 33, &c., and Mark ii. 18, &c.
+- See Matt. xiv. 12.
+- Matt. ix. 14.
+- Matt. vi. 17.
+- Matt. ix. 15. Comp. Mark ii. 19; Luke v. 33.
+- Luke xviii. 12.
+- John iii. 29.
+- [πολλ εφροσνη.]
+- Lit., “humiliation.” Isa. lviii. 3; Numb. xxix. 7.
+- Matt. ix. 15.
+- Matt. xvi. 22, xvii. 23.
+- κεχρσθαι το πομνοι, “to treat their followers.” The last editor thinks there is a designed play upon the words, by way of rhetorical turn, here.
+- Matt. ix. 15. [The three accounts of the sayings in verses 15–17 vary greatly in form, and the authorities for the Greek text present a great number of various readings. It will be sufficient to refer to the R.V., and to note a few verbal changes.—R.]
+- Matt. ix. 17: [R.V., “wine-skins.” Comp. the next paragraph.]
+- Jer. xiii. 10–12.
+- See Luke v. 36, 37. τ καινν σχζειἐπαντλν, “using fomentation.” See Mr. Field’s note on the place.
+- ἐξεκυλσθην .
+- [῾Ελλνων; see note on Homily XII. 5, p. 79.—R.]
+- Ps. xlv. 11.
+
+## Notes from chapter_031: Matthew IX. 18.
+
+- [εελθν, “came in,” so Tischendorf, but the R.V. accepts the reading ε λθν, “there came one ruler.”—R.]
+- Luke viii. 49.
+- 2 Kings v. 11, LXX.
+- Mark v. 37.
+- Luke viii. 51.
+- Matt. ix. 21, 22. [R.V., “border” for “hem;” “do” for “may;” “made whole” for “whole”.]
+- Levit. xv. 25.
+- Eusebius, E. H., viii. 18, mentions a tradition that she belonged to Cæsarea Philippi, otherwise called Paneas, and that certain brazen statues of a man holding out his hand and a woman kneeling, which were there in his time, were set up at her expense, that being her native place. He adds, that a certain plant which grew by the Saviour’s statue, when it came to touch the hem of His garment, stopped growing and that it was endowed with virtue to cure all manner of diseases.
+- Luke viii. 50.
+- Mark v. 35; Luke viii. 49.
+- John xi. 6, 39.
+- Matt. ix. 22; see verse 2.
+- Luke viii. 45.
+- Luke viii. 46. [R.V., “power.”]
+- Luke viii. 47. [The English rendering has been modified to indicate more exactly the words cited.—R.]
+- Luke viii. 48.
+- Matt. ix. 23, 24. [R.V., “the flute-players, and the crowds making a tumult.”]
+- John xi. 11.
+- Ex. iv. 2.
+- John xi. 34, 39.
+- Matt. ix. 18.
+- John xi. 44.
+- John xii. 2.
+- [Probably “Gentiles” or “heathen” would be a better reading. The contrast is with “believer.”—R.]
+- 2 Cor. vi. 15. [R.V., “unbeliever.”]
+- Ps. cxvi. 7.
+- Gen. iii. 16, 19.
+- John xvi. 33.
+- Is. xxxv. 10.
+- Matt. viii. 11.
+- Because the feasts and prayers for the dead being supposed to benefit those only who have fallen asleep in the Lord, and whose final happiness was therefore sure, it was an inconsistency in those who celebrated them to sorrow as if they had no hope. See Bingham, b. xxiii. c. iii. secs. 13, 15.
+- [Or, “Gentiles.”]
+- Not that St. Chrysostom imagined that anything could be done to change the relative condition of those who have died in the favor or displeasure of God: see e.g., Hom. XXXVI. p. 506, ed. Field. Indeed, the same is implied in the words which immediately follow. “Dost thou long to see him? Then live the same life with him,” &c.
+- Matt. xxvi. 39.
+- μετ πολλ τ τραγδα.
+- μεθαρμζεται .
+- 1 Tim. v. 5. [R.V., “hath her hope set on God.” Chrysostom reads κριον, and Augustin followed the same reading.—R.]
+- ἀποκηρττουσι .
+
+## Notes from chapter_032: Matthew IX. 27-30.
+
+- [R.V. (and Chrysostom), “Have mercy on us, thou Son of David.”]
+- [R.V., “be it done.”]
+- παρλκει.
+- Perhaps Isa. xxxvii. 35.
+- ἑπιπδν.
+- Matt. ix. 2. [“Thy sins are forgiven.” Comp. Homily XXIX. 1.—R.]
+- Matt. ix. 30, 31.
+- Mark v. 19; Luke viii. 39.
+- Matt. ix. 32. [“Demon” is more correct, here and throughout the passage.—R.]
+- Matt. ix. 33.
+- Matt. ix. 34. [R.V., “By (or, in) the prince of the devils (Greek, demons) he casteth out devils.”]
+- Matt. ix. 35. [R.V., “all manner of disease and all manner of sickness.” In the Homily, as in the best New Testament mss. ἐυ τ λα is not found.—R.]
+- ἐσκυλμνοι, vexati, the reading of the Vulgate, and of most mss. and Fathers: adopted by Griesbach into the text. [The R.V. renders this “distressed.”]
+- Matt. ix. 36–38. [“will” is unnecessary.—R.]
+- John iv. 38.
+- Matt. xii. 23, 24. [See on verse 34, in sec. 2.]
+- [Omit “would.”]
+- Matt. iii. 12.
+- [R.V., “authority over.”]
+- Matt. x. 1. [“Sickness” and “disease” should be transposed. Comp. on chap. ix. 35, and R.V.—R.]
+- John vii. 39. [Chrysostom accepts the reading sustained by our best authorities; but the literal rendering given above does not represent his view. In Homily LI., in John, he distinctly says: “For the Holy Ghost was not yet, that is, ‘was not yet given.’”—R.]
+- Matt. x. 2.
+- Matt. x. 3.
+- [R.V., “Thaddæus.” The longer reading arose quite early. Tischendorf accepts “Lebbæus,” though it is not strongly supported, mainly because Mark has “Thaddæus.”—R.]
+- Luke vi. 16.
+- Matt. x. 4.
+- κορυφαο.
+- Acts iv. 13.
+- Matt. x. 5.
+- [R.V., “any way.”]
+- Matt. x. 5, 6.
+- Acts xi. 3.
+- Matt. x. 7.
+- See Exod. iv. 10–14; Jerem. i. 6.
+- [ἀξιοπστου, worthy of the confidence of those to whom they preached.—R.]
+- Matt. x. 8. “Raise the dead,” is added in our copies. [There is some authority for omitting this clause in the New Testament, but recent critical editors retain it.—R.]
+- κατρθωμα; nearly answering, perhaps, both here and in other places, to meritum.
+- 1 Tim vi. 10.
+- Matt. x. 9, 10. [R.V., “Get you no gold nor silver, nor brass in your purses (Greek, girdles); no wallet for your journey, neither two coats, nor shoes, nor staff.”]
+- Luke xxii. 35. [The passage is paraphrased by Chrysostom.—R.]
+- Matt. x. 19. [R.V., “Be not anxious,” etc.]
+- Matt. vi. 26.
+- ἐπιδεξασθαι.
+- Matt. x. 10. [R.V., “For the laborer is worthy of his food.”]
+- See Luke x. 7.
+- Matt. x. 11. [R.V., “Search out who,” etc.]
+- εκολα.
+- Luke x. 7.
+- Matt. x. 12, 13.
+- Matt. x. 14, 15.
+- φιλοσοφαν .
+- 2 Cor. xi. 12.
+- Isa. lii. 7; Rom. x. 15.
+- John xiv. 27.
+- See Bingham 13, 10, 8, quoting St. Chrys. Hom. in eos qui primum Pascha jejunant, P. vi. 383. Sav. “There is nothing like peace and harmony. Therefore our Father (the Bishop) mounts not up to this throne, until he have invoked peace upon you all: nor when he stands up, doth he begin his instruction to you, until he have given peace to all; and the priests, when about to consecrate, first make this prayer for you, and so begin the blessing: and the deacon also, when he bids you pray, joins this with the rest as matter of your prayer, that you should ask for the angel of peace, and that all the things set before you should be for your peace: also in dismissing you from this assembly, this is what he implores for you, saying, ‘Depart in peace.’ And in a word, we may not say or do any thing without this peace.” See also Bingham, 14, 4, 6; 4, 14; 15, 3, 1, 2; and the authors quoted by him, especially St. Chrysostom in various places: from which it is evident that “the table” here means the holy table, and that his argument is, “We should receive our brethren’s salutations as home and elsewhere with a brotherly mind, that we may be fit to impart to him the kiss of peace in the holy mysteries: the one is a type of, and a preparation for, the other: as was the salutation here enjoined to the apostles. Especially ought we to be ready and attentive at the many salutations which the ministers offer to us in the earlier part of the service, that we may lose none of the benefit of that mysterious salutation which we know will come in the end and most awful part of it.”
+- [τ γνμ.]
+- τ Τραπζη.
+- i.e., to refuse the kiss of peace, which was always a part of the altar service.
+- μετωρο.
+- i.e., than the common tables in your own houses.
+- See James v. 14, 15. Tertull. ad Scapul. c. 4. “Severus sought out one Proculus, a Christian, who had cured him at a certain time with oil, and kept him in his court until he died.” St. Jerome, vit. St. Hilarion, c. 32. “Very many, wounded by serpents, having had recourse to Hilarion, indeed all the husbandmen and shepherds, upon touching their wounds with consecrated oil, recovered lasting health.” Other cases occur in church history, and illustrate the importance which the early writers attribute to the sacred oil in the church ritual, and the account of the miracle of St. Narcissus in Euseb. E. H. vi. 9. This statement of St. Chrysostom should be borne in mind, as qualifying what he so often seems to affirm or imply, that miraculous gifts had been withdrawn.
+- Acts ii. 41.
+- Acts iv. 4.
+- Acts iv. 32.
+- See St. Chrys. on Coloss. Hom. III. (as quoted by Mr. Field). “When the bishop enters the church, immediately he says, ‘Peace be to all;’ when he exhorts, ‘Peace to all;’ when he consecrates, ‘Peace to all,’ when he enjoins the salutation, ‘Peace to all;’ when the sacrifice is ended, ‘Peace to all;’ and at intervals again, ‘Grace to you and Peace.’”
+- 2 Cor. vii. 2.
+- 2 Cor. xii. 15. [R.V., “Am I loved the less?” The reading accepted by Chrysostom agrees better with this interpretation.]
+- 1 Cor. xii. 31.
+- Luke x. 20.
+- Matt. vii. 22, 23.
+- John xiii. 35.
+- John xvii. 23, 22.
+
+## Notes from chapter_033: Matthew X. 16.
+
+- John xvi. 6, 5.
+- 2 Cor. xii. 9.
+- περιφανεα .
+- Acts v. 28.
+- Acts iv. 19.
+- Acts iv. 20.
+- Matt. x. 17, 18.
+- Matt. x. 21.
+- [R.V., “be not anxious.”]
+- Matt. x. 19, 20.
+- Luke xxi. 15.
+- Matt. x. 22….
+- ὄρμαθο.
+- For the story of Plato’s slavery, see Diogen. Laertius, lib. 3; St. Chrys. in 1 Cor. Hom. IV. sec. 9; and Plutarch (as there quoted) in his Life of Dion; as to its authenticity, see Mitford’s Greece, iv. c. 31, sec. 8.
+- 2 Tim. iv. 17.
+- 1 Peter iii. 15.
+- Acts xvii. 6, 7.
+- 1 Cor. xv. 31, 30.
+- Job xxxi. 25, 24, LXX.
+- Job i. 5.
+- Job xxxi. 1.
+- Job iii. 25.
+- Job xxx. 25.
+- Job vii. 16, LXX.
+- Job xi. 6.
+- δρμα.
+- Matt. x. 25.
+- Dan. iii. 18.
+- Job xl. 3, LXX.
+- Job xl. 4, LXX.
+- Job xlii. 5, 6, LXX.
+
+## Notes from chapter_034: Matthew X. 23.
+
+- Matt. x. 26.
+- Matt. x. 10.
+- Matt. x. 19, 22.
+- Matt. x. 24–26.
+- [In the Greek this seems to be a repetition of verse 24, and not a question.—R.]
+- γνησιτητα πιδεικνμενο.
+- John xv. 15, 14.
+- Matt. x. 16.
+- [R.V., “proclaim.”]
+- Matt. x. 27.
+- γυμν τ κεφαλ.
+- John xiv. 12.
+- υπορττοντο.
+- Matt. x. 28.
+- [Chrysostom plainly refers this to God, not Satan. Hence the capital letter of the Oxford translator.—R.]
+- See received text above, Hom. IX. 4. [The reading here followed is accepted by several others of the Fathers but has no mss. authority. See Tischendorf, in loco. In Homily IX. 4, there is no variation from the Greek text, as now attested.—R.]
+- Matt. x. 29, 30.
+- Matt. x. 31.
+- [R.V., “Every one, therefore, shall confess me (Greek, in me) before men, him (Greek, in him),” etc. See the use made in the Homily of the Greek preposition “in.”—R.]
+- Matt. x. 32, 33.
+- τ χρν πλεονεκτε, “he is beforehand with his rewarder:” his sufferings, and the sinner’s enjoyment, come respectively first.
+- Rom. viii. 24. [“Saved in hope” or “for hope” expresses better, and agrees with the argument in the Homily.—R.]
+- διπλασι, “the moulding of it by the informing soul.”
+- Ps. xlv. 12, LXX.
+
+## Notes from chapter_035: Matthew X. 34.
+
+- [R.V, “came.”]
+- [R.V. “came not.”]
+- Luke ii. 14.
+- Gen. xi. 7, 8.
+- Acts xxiii. 6, 7.
+- 1 Kings xxi.
+- Matt. x. 35. [R.V., “I came,” etc.]
+- Rom. xi. 8.
+- Exod. xxxii. 29; Numb. xxv. 7–11.
+- Matt. x. 36.
+- Micah vii. 5, 6.
+- Luke xii. 49.
+- ἤλειφε, “would anoint them for action.”
+- Matt. x. 37, 38.
+- Deut. xxxiii. 9.
+- Eph. vi. 1. See there St. Chrysostom’s explanation of the expression, “in the Lord.”
+- Luke xiv. 26.
+- Matt. x. 38. Comp. Luke xiv. 27. [The word “beareth” (from Luke) is here substituted for “taketh.”—R.]
+- Matt. x. 39.
+- Or “soul;” the same word standing in the Greek for both “soul” and “life;” which makes it impossible to give the full force of the passage in English.
+- Matt. x. 40.
+- Matt. x. 41.
+- ἄνεσιν, opposed to κλασιν, “punishment,” in the same way, Hom. XIII. 8, in the Benedictine edition, p. 176, c.; and elsewhere.
+- 2 Cor. viii. 14.
+- Matt. x. 43.
+- Matt. xxv. 45.
+- This was part of the festivities of the Saturnalia; “it began on the 13th of January, when the flute players used to run about the city with much license and wantonness in female apparel; as at this time, about the Epiphany season, pipers and singers are wont to come into the houses of the rich, to sing for largesses, with some in masks at their head. Vid. Liv. lib. ix. c. 30.” Francisc. Modius de Ludis et Spect. Veterum, ii. 28, ap. Gronov. Thes. xi. 1055.
+- Here Mr. Field quotes from Bois as follows: “It is a description of certain jugglers, who used to carry about swallows trained to come and go when let loose, and settle on their heads, and take meat out of their mouths. So I conjecture,” Mr. Field adds, “I have nothing to add to this. For those whom Athanæus” (from Theognis) “mentions, as gathering a dole for the swallow (p.360, B.) seem not to answer to what is here meant. They, by way of begging, used to chant a sort of song about the coming of the swallow. It was the custom of the Rhodians particularly.”
+- Scaliger, Poet i. 10, says, “Some actors in low comedy were not masked, but smeared with soot;…and used to dance to music in honor of Bacchus, and bounding forward, to jeer at every one.” ap. Hoffman, voc. Mimus.
+- 2 Thess. iii. 10, 13.
+- 2 Thess. iii. 14, 15.
+- [ὑπρ τ μτρον διαρρηγνει .]
+- Ecclus. iv. 8.
+- 2 Thess. iii. 10.
+- 2 Thess. iii. 13.
+- Exod. xxxii. 32 [LXX.].
+- Exod. xxxii. 10.
+- Numb. xi. 12 [LXX.].
+- Rom. xi. 17.
+- Luke vi. 30.
+- Luke vi. 36.
+- [The construction is difficult: ἵνα σχολαιτερον βαδσ. We must accept here a causal sense of ἵνα.—R.]
+- Gen. xviii. 7.
+- Gen. xiv. 14. Comp. ep. of Barn. c. 9.
+- Ecclus. xviii. 16.
+
+## Notes from chapter_036: Matthew XI. 1.
+
+- [R.V., “Of the Christ,” as in nearly all authorities, but Chrysostom reads το Ιησο.—R.]
+- [R.V., “by his disciples,” but some ancient authorities (Vulgate also) support “two.” Taken from Luke vii. 19.—R.]
+- [R.V., “He that cometh.”]
+- Matt. xi. 2, 3.
+- Luke vii. 18.
+- John i. 27.
+- John i. 33.
+- Matt. iii. 14.
+- John iii. 30.
+- Matt. iii. 11.
+- John i. 29. [R.V., “Or, beareth the sin,” etc.]
+- [οκ ν αυτ δξαν περιθηκε.]
+- John iii. 26.
+- John iii. 25. [R.V., “with a Jew.” So one ms. here. In Homily XXIX. on John, Chrysostom distinctly accepts the singular, as do nearly all Greek mss.—R.]
+- Matt. ix. 14.
+- Matt. xi. 3.
+- Luke vii. 21.
+- Matt. iv. 5.
+- Matt. xi. 6. [R.V., “shall find none occasion of stumbling in me.”]
+- John viii. 13. [R.V., “witness.”]
+- See Origen, 2 Hom. in Reg. t. ii. p. 495, 6; St. Ambr. in Luc. vii. 19; St. Jerome in loc. [The Greek term used is “Hades,” not “Gehenna.”—R.]
+- John i. 29.
+- Col. ii. 14. [Comp. R.V., in loco.]
+- Matt. xi. 9.
+- Isa. liii. 7.
+- Isa. xi. 10.
+- Isa. liii. 12.
+- Isa. liii. 8, from LXX.
+- Ps. ii. 1, 2.
+- Ps. xxii. 16.
+- Ps. xxii. 18.
+- Ps. lxix. 21.
+- [ε τν δν.]
+- 1 Cor. xiv. 20.
+- Ps. vi. 5 [ἅδ].
+- Ps. cvii. 16.
+- [γεννη.]
+- Matt. x. 15.
+- Deut. vi. 4.
+- John xv. 22. [R.V., “excuse.”]
+- Phil. ii. 10, 11.
+- 1 Cor. xv. 26.
+- Rom. ii. 12.
+- Rom. i. 18.
+- Rom. ii. 8, 9.
+- φιλοσοφα.
+- [γεννη, and so throughout the paragraph.—R.]
+- σκμματα.
+- The words in italics, both here and below, are omitted in several mss.
+- [γεννα, and similarly throughout the paragraph.—R.]
+
+## Notes from chapter_037: Matthew X. 7, 8, 9.
+
+- [R.V. text, “But wherefore went ye out? to see a prophet?” In the margin the received reading is given. Chrysostom gives the latter here, but has the other in his comments. See sec. 2.—R.]
+- Matt. ix. 4.
+- ὑφορμοσαν
+- Matt. xi. 8.
+- Matt. xi. 9. [See note 1, p. 243.]
+- See Mal. iii. 1.
+- Matt. xi. 10.
+- Matt. xi. 11.
+- [τ γνμη; “zeal” would be a better rendering, though there is no precise English equivalent.—R.]
+- [R.V., “but little;” Gr. “lesser.”]
+- Matt. xi. 19.
+- Matt. xiii. 55.
+- Matt. iii. 11.
+- Heb. iii. 3.
+- Matt. xii. 42.
+- Or, “by way of economy;” οκονομικ.
+- Ps. lxxxvi. 8.
+- Ps. lxxvii. 13.
+- “Many will understand this of the Saviour; that he who is less in time is greater in dignity. But let us simply understand, that every Saint who is already with God is greater than he whose post is yet in the battle. For it is one thing to possess the crown of victory, another still to fight in the battle. Some will take it that the lowest angel serving God in Heaven is greater than any, even the first of men who as yet dwells on earth.” St. Jerome, in loco. “Finally, it is so utterly impossible that there should be any comparison between John and the Son of God, that the former is of less esteem even than the angels. Thus, on the one hand, inasmuch as He had called him an angel” (Mal. iii. 1), “He is of course set above men; on the other, because he had declared him chief among those born of women, He therefore added, For he who is lesser in the kingdom of heaven is greater than he: that you might know he could not compare with the angels.” St. Ambr. on St. Luke, vii. 27; St. Aug. Contr. Advers. Legis et Proph. ii. xx, states both interpretations, without any preference for either. But in his 13 Tract. on St. John, c. ii. he gives the same as St. Chrysostom.
+- Matt. xi. 12. [R.V., “men of violence.”]
+- Matt. xi. 13.
+- Mal. iv. 5, 6 [LXX., but with “children” substituted for “son.”—R.]
+- Mal. iii. 1. [“My face,” in Mal. iii. 1, but “thy face” in the New Testament citations. Comp. verse 10, Mark i. 2, Luke vii. 27.—R.]
+- Matt. xi. 15.
+- Matt. xi. 16, 17. [The former verse is abridged. R.V. (ver. 17), “We piped unto you, and ye did not dance; we wailed, and ye did not mourn (Greek, beat the breast).”—R.]
+- Isa. v. 4 [LXX.]
+- [“demon.”]
+- Matt. xi. 16–19 [see note 1].
+- John x. 41.
+- Matt. xi. 19. [The text of the Homily agrees with the received text. Comp. Luke vii. 35, where this reading is undoubtedly the correct one.—R.]
+- Ps. li. 4.
+- See Ezek. iv. 5, 12, 13, 24, &c.
+- Matt. xi. 18.
+- John vii. 20; viii. 48, 52; x. 20.
+- Luke vii. 29, 30. [δεξμενοι for βαπτισθντε in Luke.]
+- Matt. xi. 20, 21.
+- John i. 44.
+- [R.V., “Hades.”]
+- Matt. xi. 22–24. [The Greek here agrees with the received text. In verse 23 the R.V. follows a different and better established reading.—R.]
+- Ezek. xvi. 51. [The LXX. is not cited with verbal accuracy.—R.]
+- Isa. xxxvi. 12.
+- Philip. iv. 4.
+- ἀφοσιομενο, “just saying, ‘God forgive me;’ just doing enough to come without scruple.” Vid. Suicer in verb. who quotes St. Chrys. on Ps. 41. “Let us not come in hither anyhow nor make our responses ἀφοσιομενοι, just well enough to keep off a curse” (i. 617, Sav.) Also Hom. XXIX. on Acts, t. iv. p. 777. “How may one form a judgment of a church? If we go away daily with some profit, great or small, not simply satisfying a rule and ἀφοσιομενοι, quitting ourselves of a scruple.” Again, ibid. “What we do, is turned into a mere regulation and ἀφοσωσι, a formal deprecation of a curse.” Cf. Isæus de Appollodori Hered. p. 185. Ed. Reiske, “not ἀφοσιομενο, but preparing himself as well as possible.”
+- The women in plays were personated by men: those mentioned below were singers; the slave’s part is described in the next sentence.
+- i.e., to tyrants, such as Pisistratus and others.
+- Gen. xxxix. 12.
+
+## Notes from chapter_038: Matthew XI. 25, 26.
+
+- [A.V., “I thank thee,” so R.V., with margin, “Or, praise.” The Oxford translator gives the exact sense of the Greek verb, but below reverts to the rendering “thank,” in accordance with the explanation of Chrysostom.—R.]
+- [R.V., “Yea, Father, for (or, that) so it was well-pleasing in thy sight.” Comp. the explanation in the Homily.—R.]
+- Matt. xi. 7–11.
+- Matt. xi. 12.
+- Matt. vi. 13.
+- Matt. vi. 14–19.
+- Matt. xi. 20–24.
+- Rom. vi. 17. [R.V., “that form of teaching whereunto ye were delivered.” The A.V. renders the passage incorrectly: there being no doubt as to the Greek text. The R.V. also brings out the thought which the Homily indicates.—R.]
+- 1 Cor. iii. 18.
+- Matt. vii. 6.
+- προηγομενον. In the same sense in which Hooker says, “He willeth positively that which Himself worketh; He willeth by permission that which His creatures do.” E. P. v. App. No. 1, p. 714, cf. in Walton’s Life, p. 29. “That in God there were two wills, an antecedent and a consequent will; His first will, that all mankind should be saved; His second, that those only should be saved, who lived answerable to that degree of grace which He had offered.”
+- Rom. x. 3.
+- [“would;” but the whole clause has been freely paraphrased.—R.]
+- Luke x. 21.
+- Rom. i. 28.
+- 2 Cor. iv. 4. [“This passage is irrelevant, since it speaks of “the god of this world.”—R.]
+- [See above, and note 1, p. 250.—R.]
+- Matt. xi. 27.
+- Luke x. 22.
+- βοληται. [R.V., “willeth.”]
+- John xiv. 6.
+- ἐπσταται.
+- That is, that none but the Father has full knowledge of Him.
+- Tertull. adv. Marc. i. 8. “The Marcionites bring forward a new God, as if we were ashamed of the ancient One.…I hear them talk of a new God, in the old world and in the old age, and under that ancient God, unknown and unheard of.” [Ante-Nicene Fathers, vol. iii. p. 276.] It seems to have been common to all the Oriental sects, to speak of the Supreme God as utterly unknown until the Christian dispensation began.
+- 1 Cor. xiii. 9.
+- Matt. xi. 28.
+- Matt. xi. 29, 30.
+- Matt. vii. 13.
+- Matt. v. 3.
+- 2 Cor. iv. 17.
+- Luke xiv. 26, 27, 33; Matt. x. 37, 38.
+- Matt. xvi. 25.
+- Rom. viii. 35.
+- Rom. viii. 18.
+- Acts v. 41.
+- Ps. xxxviii. 4.
+- Zech. v. 7, 8.
+- Phil. ii. 17, 18. [R.V., “and in the same manner also,” etc.]
+
+## Notes from chapter_039: Matthew XII. 1.
+
+- [With our best mss. authorities, the article is omitted in the Homily. Comp. R.V., in loco.—R.]
+- δευτεροπρτ, Luke vi. 1. [On the textual difficulty, see Tischendorf (viii.) and Westcott and Hort. The former retains it, giving the patristic comments upon it. The latter put it in the margin, regarding it as spurious.—R.]
+- John ix. 6, 14.
+- John v. 17. [R.V., “even until now,” etc.]
+- Matt. xii. 2.
+- Matt. xii. 10, 14.
+- [ἐν τ ερ, is inserted here (not in Homily XL.) by Chrysostom, but does not occur in any of our mss. of the New Testament.
+- Matt. xii. 3, 4.
+- John v. 17.
+- Acts ii. 29.
+- Mark ii. 26. [The Homily reads το ρχιερωτο, rendering “when Abiathar was high priest;” but gives the other reading in the margin.—R.]
+- Abimelech, 1 Sam. xxi. 6.
+- Josh. vi. 15.
+- Matt. xii. 5.
+- As being done, 1, in the holy place; 2, on the holy day.
+- Matt. xii. 6. [R.V., “that one greater (Greek, a greater thing) than the temple is here.”]
+- [R.V. “desire.”]
+- Matt. xii. 7.
+- Hosea vi. 6.
+- Matt. xii. 8.
+- Mark ii. 27.
+- Numb. xv. 32–36.
+- Ezek. xx. 12.
+- The meaning seems to be, it would have been too hard a trial of their religious discretion.
+- Exod. xii. 16, LXX.
+- Numb. xxviii. 9, 10.
+- Luke vi. 36.
+- 1 Cor. v. 8.
+- 1 Cor. x. 1, &c.
+- Rom. v. 10.
+- [’Ανωτρω; but “before” agrees better with English usage in public address.—R.]
+
+## Notes from chapter_040: Matthew XII. 9, 10.
+
+- See Mark iii. 3, 4, and Luke vi. 8, 9.
+- Matt. xii. 10.
+- [R.V., “How much, then, is a man of more value than a sheep!”]
+- [R.V. “to do good.”]
+- Matt. xii. 3.
+- John ix. 6.
+- [τν Δεσπτην, not two titles, as the English rendering would suggest.—R.]
+- John v. 9, 10.
+- John vii. 23.
+- John v. 17.
+- Matt. xii. 3, 4.
+- [So Mark and Luke, but not Matthew.—R.]
+- Mark iii. 5; Luke vi. 10.
+- Matt. xii. 13.
+- Matt. xii. 14. [R.V., “took counsel,” etc.]
+- Mark iii. 6.
+- [“Their devices” is borrowed from verse 25, where the Greek phrase occurs (“their thoughts,” A.V.)—R.]
+- Matt. xii. 15.
+- [So Chrysostom, with the received text. Comp. R.V.—R.]
+- Matt. xii. 15, 16. [“To no man,” peculiar to Chrysostom.—R.]
+- Cf. 1 Cor. ii. 11.
+- [R.V., “cry aloud.”]
+- Matt. xii. 17–21; see Isa. xlii. 1–4. [ R.V., “hope” for “trust.”]
+- 2 Cor. x. 6. [R.V., “being in readiness to avenge all disobedience, when your obedience shall be fulfilled.”]
+- ὁ γαπητ—το φιλουμνουγενναν. See Isa. v. i. [“well-beloved” answers to the former term, rendered “beloved” above—R.]
+- Matt. xii. 22. [“Then was brought” (A. V. and R. V.), but the other form occurs in the Homily. R. V. omits “both.”—R.]
+- [R. V., “Is this the Son of David?”]
+- [R. V., “this man.”]
+- Matt. xii. 23, 24.
+- Matt. viii. 12.
+- Numb. xvi.
+- Gen. xxvii. 41.
+- Prov. xxiv. 17, 18.
+- Matt. v. 46.
+- [γέενναν.]
+- ἐκτραχηλιζειν .
+- Eccles. vii. 2.
+- Matt. v. 4.
+- Luke vi. 25.
+
+## Notes from chapter_041: Matthew XII. 25, 26.
+
+- Matt. ix. 34. [“Demons,” and so throughout.—R.]
+- [Comp. ver se 25.]
+- See Matt. xii. 3, 5, 7, and Mark ii. 27.
+- Matt. xii. 27.
+- εγνειαν, “hereditary good feeling.” [Comp. Acts xvii. 11.]
+- Matt. xii. 28. [R.V., “upon you.”]
+- Luke xi. 20.
+- [“upon you,” see note 4.]
+- Matt. xii. 29. [The R.V and A.V. follow a different reading in the last clause.—R.]
+- Matt. xii. 30.
+- Mark ix. 40; Luke ix. 50. [In Mark “us” is better supported.—R.]
+- Mark ix. 38 ; Luke ix. 49.
+- Matt. xii. 31. [R.V. “every sin,” etc.]
+- Matt. xii. 31, 32. [The Greek text is almost identical with that followed in the R.V.—R.]
+- See 1 Cor. v. and vi.
+- ἀποτηγανιζμενο, “was broiling.”
+- 1 Cor. xi. 31. [The Greek text of 1 Cor. xi. 31 is slightly modified here.—R.]
+- Isa. xliii. 26 [LXX.].
+- [This clause is wanting in three mss.—R.]
+- Luke xvi. 9. [R.V., “by means of,” with margin, “Greek, out of.”]
+
+## Notes from chapter_042: Matthew XII. 33.
+
+- Matt. vii. 16–18.
+- Matt. xii. 34.
+- [ο πολ λγο ατ, “it takes not much account.”—R.]
+- Matt. xii. 35. [R.V, “The good man…the evil man,” etc.]
+- Matt. xii. 36.
+- Matt. xii. 37.
+- πατν. Bened. from mss. ἀνπτων, “he that kindles:” which seems to agree with the tenor of the sentence better. [There are other various readings: ἅπτωνἄπτων. All can be more readily accounted for, if πατν is accepted as the original form.—R.]
+- [Oxford Version: “things;” probably a misprint, the Greek being the same as before.—R.]
+- Gen. xxxi. 29.
+- See 2 Samuel iii. 23–30, and xx. 9, 10; 1 Kings ii. 5, 6.
+- Gen. iii. 13.
+- Ps. iv. 4, LXX.
+- 1 Cor. xi. 31.
+- Job. i. 5.
+
+## Notes from chapter_043: Matthew XII. 38, 39.
+
+- [“Unto them” is omitted in the Greek text here, against all our New Testament codices.—R.]
+- See Ezek. xvi. 23, etc.
+- διορθσαι.
+- γυμνζει.
+- Matt. xxii. 40.
+- Matt. xxvii. 63. [The citation is not exact: at the close a different verb, in a different tense, is given.—R.]
+- δκησιν: so Δοκητα was the name of those heretics who denied the reality of our Lord’s incarnation and death.
+- Gal. vi. 14. [R.V., “Far be it from me to glory,” etc.]
+- John ii. 19.
+- Matt. ix. 15.
+- [πεσεταιστηθοδεσμδο.
+- Is. i. 3.
+- Matt. xxiv. 21.
+- Heb. vi. 4.
+- John v. 14.
+- Ezek. xvi. 6, 9, 14, 26.
+- Exod. v. 2.
+- Ephes. vi. 9.
+- Dan. iii. 22.
+- Is. xiii. 9.
+- ἀποτηγανιζμενοι.
+- 2 Thess. iii. 1.
+- Matt. v. 15; Luke xi. 33.
+
+## Notes from chapter_044: Matthew XII. 46-49.
+
+- [In the text here τνε εσν is omitted, but is inserted in the comment. There is no mss. authority for the omission in Matthew. The other variations are slight.—R.]
+- ἀπνοιαν.
+- “It seems to me that the person bringing the message was not simply doing so on occasion given, but was laying a snare for our Saviour, to see whether he would prefer flesh and blood to His spiritual task. Our Lord therefore did not think scorn to come out, as disavowing mother and brethren, but He speaks as answering one who was laying a snare for Him.…Not, as Marcion and Manichæus say, did He deny His mother, that we should esteem Him born of a phantom, but He preferred the apostles to His kindred.” St. Jer. in loc. “Some pestilent heretics would maintain from this passage, that our Lord had no mother, and do not perceive that it follows, on comparison of an other text” (St. Matt. xxiii. 9), “that neither have His disciples fathers. Because, as He said Himself, “Who is my mother?” so He taught them, saying, “Call no man your father on earth.” St. Aug. in Ps. ix. sec. 31. [He speaks] “not as defrauding His mother of her due honor, but indicates for what kind of maternity the Virgin is pronounced to be blessed. For if he who hears the Word of God and keeps it is His brother, and sister, and mother, and Christ’s mother had both these, evidently this was the maternity in respect of which His mother was to be blessed. For to hear the Word of God and keep it belongs to a pure soul, looking altogether towards God. And since it was no ordinary woman whom God selected to become the mother of Christ, but her who in virtues held a place higher than all women, therefore Christ also willed His mother to be called blessed from this virtue, whereby she was deemed worthy to become a virgin mother.” Quæst. et Resp. ad Orthod. ap. St. Just. Mart. p. 485. Ed. Morell. 1736.
+- John vii. 5.
+- John vii. 4. φανερ εναι, rec. text, ἐν παησ εναι. [The latter reading is that of all our authorities.—R]
+- Matt. xiii. 55, 56. [Comp. Mark vi. 3. But the citation is freely made.—R.]
+- Luke xi. 27, 28. [According to many Harmonists this occurred about the same time, probably as His mother was seen approaching.—R.]
+- Matt. iii. 7, 9.
+- John viii. 39.
+- Matt. xiii. 50. [Slightly altered.]
+- John ii. 1–11.
+- Chap. xiii. 1. [R.V., “On that day,” etc.]
+- Matt. xiii. 2. [R.V., “all the multitude stood on the beach.”]
+- Matt. xiii. 3.
+- Mark iv. 13. [Freely cited.]
+- [R.V., “the sower.”]
+- Matt. xiii. 4. [R.V., “And as he sowed,” etc.]
+- Matt. xiii. 5–9. [The Greek text here differs slightly from that of the New Testament passage, as well as from the accounts of Mark and Luke.—R.]
+- Is. v. 4.
+- Is. v. 1.
+- Ps. lxxx. 8.
+- βναυσοι.
+- Matt. xiii. 20, 21, 19. [There are some variations in the Greek text, not found in any New Testament mss. In verse 19 ἀληθεα is substituted for βασιλεα.—R.]
+- Rom. x. 14.
+- πλαδαρν.
+
+## Notes from chapter_045: Matthew XIII. 10, 11.
+
+- [R.V., “Unto you it is given,” omitting “Because.”]
+- Mark iv. 10.
+- Luke ix. 12.
+- Matt. xv. 12.
+- Matt. xiii. 11. [R.V., “Unto you it is given,” etc.]
+- ἀποκλρωσι.
+- Matt. xiii. 12. See Luke viii. 18. [δοκε is inserted from the latter passage, and repeated in the comments.—R.]
+- Matt. xiii. 13.
+- Matt. xii. 14.
+- John ix. 16.
+- Matt. xiii. 14. See Is. vi. 9, 10.
+- Matt. xiii. 15. [The passage is abridged. R.V., “should turn again ” (so in Isaiah). Chrysostom takes it in this sense, as the context shows.—R.]
+- [“turn again.”]
+- [τ πιστραφναι.]
+- Ezek. xviii. 23. [Freely cited in the first part.—R.]
+- Matt. xiii. 16.
+- Matt. xiii. 17.
+- Matt. xiii. 18.
+- Isa. lviii. 7, LXX.
+- θμι.
+
+## Notes from chapter_046: Matthew XIII. 24-30.
+
+- [The citation agrees exactly with the Received text; ον is however inserted in verse 30, against nearly all our New Testament authorities. In several minor variations the text differs from that of Tischendorf and other recent editors.—R.]
+- Matt. x. 22.
+- 1 Cor. xvi. 13.
+- Matt. xiii. 30.
+- Matt. iii. 12.
+- [μου is omitted from the text of the Homily.—R.]
+- [Matt. xiii. 31. [R.V., “set he before them,” etc.]
+- κρυγμα.
+- Matt. xiii. 31, 32. [R.V., “is less than all,” “is greater than.”]
+- ἐξηπλθη.
+- Matt. xiii. 33. [ἔκρυψεν (see Luke xiii. 21) is the reading here, and in the comment. Our best New Testament mss. read ἐνκρυψεν.—R.]
+- ἰσχν.
+- This sentence is printed in italics, as not appearing in many of the mss. It is evidently a marginal note by some copyist. [It is not found in any of the mss. collated by Field, and was bracketed as doubtful by earlier editors.—R.]
+- ἀνηρτσατο.
+- John x. 41. [R.V., “sign,” and so elsewhere in this edition of the Homilies. The same term (σημεον) occurs frequently in the present context, and is uniformly rendered “miracle.”—R.]
+- Acts xiii. 22.
+- Matt. viii. 20.
+- Matt. v. 16.
+- John xxi. 16.
+- Matt. vii. 16.
+- Matt. xi. 29.
+- Luke x. 7, 8; compare 1 Cor. x. 27. [The two passages are combined.—R.]
+- Matt. x. 9.
+- ἀναβαλλσθω ε σημεα.
+- Acts viii. 10.
+- 1 Cor. xii. 31.
+- Matt. xix. 27.
+- Matt. v. 29; compare Mark x. 30, Luke viii. 30.
+
+## Notes from chapter_047: Matthew XIII. 34, 35.
+
+- [R.V., “nothing,” following a reading accepted by Chrysostom, both here and in the comments. The received text has “not.”—R. ]
+- [R.V., “things hidden.”]
+- Comp. Ps. lxxviii. 2.
+- Matt. iv. 33.
+- Ezek. xii. 9, xxiv. 19, xxxvii. 18.
+- [R.V., “he left the multitudes.” Compare the previous sentence. But Chrysostom, with the rec. text inserts “Jesus.”—R.]
+- Matt. xiii. 36, the house (rec. text).
+- ἐπιλαβσθαι .
+- [Matt. xiii. 36, freely cited.]
+- Mark ix. 32.
+- This passage is translated according to a conjectural emendation of Mr. Field. [The Greek text seems to be corrupt here. The mss. readings yield no intelligible sense that can be considered correct.—R.]
+- Or, “produce lawlessness,” το ποιοντα τν νομαν, in which sense it seems more directly applicable to heretics, who may not be vicious in their own lives, but produce a contempt of God’s law by their false doctrines. Transl.
+- Matt. xiii. 37–43. [The long citation presents few textual variations of any kind, none that affect the sense.—R.]
+- John iv. 35.
+- Matt. ix. 37; Luke x. 2.
+- John iv. 37.
+- ὑπακουσντων .
+- 1 Thess. iv. 17.
+- Matt. xiii. 51. [R.V., omits “Lord,” so the oldest mss. and the Vulgate.—R.]
+- Matt. xiii. 44–46. [Here also the Greek text presents few peculiarities; τ is omitted before ἀγρ in verse 44, as in a few mss. of the New Testament.—R.]
+- Matt. xiii. 47, 48. [R.V., “which, when it was filled, they drew upon the beach,” etc.]
+- Matt. xxv. 32.
+- παχτερον.
+- Matt. xiii. 50.
+- ἀπερχμενοι, rec. text, εσερχμενοι .
+- Matt. vii. 13.
+- Matt. xiii. 51. [See note 7, p. 293.—R.]
+- [R.V., “hath been made a disciple to the Kingdom of Heaven.” Chrysostom reads ἐν, the received text has ε with the accusative.—R.]
+- Matt. xiii. 52.
+- Matt. xxiii. 34.
+- i.e., in particular the Manichæans, and other sects which deny the divinity of the Old Testament.
+- Matt v. 3; Luke vi. 20.
+- Is. lxvi. 2.
+- Ps. ci. 6, comp. Ps. lxxvi. 9.
+- Ps. xxxiv. 18.
+- βμο, θυσιαστριον. These two words are commonly used, the former in a bad, the other in a good sense, of Heathen, and Christian, or Jewish, altars respectively. This seems to be an invariable rule, as to the word βμο, in the Greek Bible except that it is used of the Jewish altar in the following places of the Apocrypha: Ecclus. l. 12, 14; 2 Macc. ii. 19, xiii. 8, which may suffice to show that it was occasionally employed, as by St. Chrysostom here, with no unholy association.
+- Ps. li. 17.
+- Ecclus. xxxii. 10.
+- Matt. v. 8.
+- [ἀγπ ]
+- [ἀγπην.]
+- Luke xxii. 30.
+- Acts v. 41.
+- σψι, q.d. “the wear and tear.”
+- λογισμος.
+- [The translator has omitted a clause: “and dares not face him,” κα ντιβλψαι ο τολμ.]
+
+## Notes from chapter_048: Matthew XIII. 53.
+
+- Matt. xiii. 54.
+- Matt. xiii. 58.
+- Matt. xi. 23.
+- Amos. vii. 14, 15.
+- Matt. xiii. 54. [R.V., margin, “Greek, powers.”]
+- Matt. xiii. 55.
+- [R.V., “Joseph,” following a reading better supported than that of the recorded text, which agrees with that in the Homily.—R.]
+- Matt. xiii. 55, 56.
+- Matt. xiii. 57, 58. [Chrysostom omits “there.”]
+- Mark vi. 5. [σημεα, “signs;” but even in Mark this expression does not occur in this connection.—R.]
+- Luke iv. 23.
+- Luke iv. 25–27.
+- Matt. xiv. 1. [R.V., “the report concerning Jesus.”]
+- “Perspicuum est prædictionem Christi reges mundi audire novissimos.” St. Jerome, in Jonam. c. iii.
+- Matt. xiii. 2.
+- Luke ix. 8. Comp. Matt. xvi. 14.
+- Mark vi. 16; Luke ix. 9.
+- προηγουμνω .
+- Mark vi. 20.
+- Matt. xiii. 3–5.
+- [R.V., “come;” rec. text as in Homily.]
+- [R.V., “in the midst;” so Homily, see below.—R.]
+- Matt. xiii. 6.
+- [“Swore” is substituted for “promised;” peculiar to Chrysostom, but probably borrowed from Mark vi. 23.—R.]
+- [R.V., “being put forward by.”]
+- Matt. xiii. 6–8.
+- Matt. xiii. 9. [R.V., “was grieved.”]
+- Deut. xxv. 5.
+- Mark vi. 23.
+- [δι ρχησιν ατ παραχωρσαιἀλλογενο, which seems to be opposed to αθιγενο, “of genuine origin.”
+- 1 Cor. vi. 15.
+- Amos vi. 6, LXX. [τν διυλισμνον ονον.]
+- That is, to respect the obligation incurred by having been a person’s guest.
+- Luke vii. 54.
+- Comp. Homily XXXVII. 8. Of such parasites Juvenal says, (Sat. v. 170.) Omnia ferre Si potes, et debes. Pulsandum vertice raso Præbebis quandoque caput, nec dura timebis Flagra pati, his epulis et tali dignus amico. See Mr. Field’s note.
+- συσστου.
+- 1 Cor. x. 31.
+
+## Notes from chapter_049: Matthew XIV. 13.
+
+- [R.V., “from the cities;” the word “all” is not found in the text of Matthew, but in Mark vi. 33.—R.]
+- [“withdrawing;” so the R.V. properly renders ἀναχωρενοκονομα, that is, of His incarnation and manhood.
+- Matt. xiv. 14.
+- [τ μ πρτερο πιπηδν το θαμασιν, λλ καλομενο.]
+- Matt. xiv. 15.
+- Matt. xvi. 6.
+- Matt. xiv. 16.
+- Matt. xiv. 17.
+- Matt. vi. 52. [Slightly altered.]
+- John vi. 9.
+- See 2 Kings iv. 42; v. 19–21.
+- [In verse 19 τονυν is inserted; the order of the clauses changed, and το ρτου omitted.—R.]
+- Verses 20, 21 are verbally exact. The R.V. renders more accurately the last clause of ver. 20, “that which remained over of the broken pieces, twelve baskets full.”—R.]
+- Gen. l. 11, 20. [LXX., ἐρπετ ψυχν ζωσν.]
+- Ps. lxxviii. 20.
+- In these and other places of this Homily there may be perhaps a tacit reference to the Holy Eucharist, and to the aptitude of the miracle of the loaves as a preparation of the apostles for it.
+- Matt. xvi. 9.
+- 1 Kings xvii. 16.
+- John vi. 15.
+- ἐπγαζον.
+- Matt. xiv. 22. [R.V., “till he should send,” etc.]
+- [R.V., “ye saw signs.”]
+- John vi. 26.
+- That is, “things for use.”
+- Luke vi. 36.
+- φιλοτιμα.
+- ζωδων. See Herod. i. 70, and Schweighæuser’s note, as quoted here by Mr. Field.
+- τ βναυσον.
+- 1 Tim. ii. 9.
+- [ῥήτορε.]
+
+## Notes from chapter_050: Matthew XIV. 23, 24.
+
+- [R.V., “distressed by the waves.”]
+- Matt. xiv. 25.
+- Matt. xiv. 26. [R.V., “It is an apparition,” but Chrysostom has the indirect form, “saying that it is an apparition.” The Greek term is φντασμα, not πνεμα.—R.]
+- Matt. xiv. 27.
+- Matt. xiv. 28.
+- John xxi. 7.
+- [So R.V. margin. The rec. text has ἐλθεν.—R.]
+- [R.V. text, with a few of the oldest authorities, omits “boisterous,” ἰσΧυρν, which Chrysostom accepts.—R.]
+- Matt. xiv. 29–31.
+- John vi. 21. [R.V., “They were willing to receive him into the boat: and straightway the boat was at the land whither they were going.”]
+- Compare Acts iv. 13.
+- Matt. xiv. 32.
+- Matt. viii. 27.
+- Matt. xiv. 33.
+- Matt. xiv. 34–36. [In verse 34, R.V., following a different reading, as: “to the land, unto Gennesaret.” In verse 36, Chrysostom omits “only,” and reads ἐσθησαν for διεσθησαν .—R.]
+- Matt. xxiii. 9.
+- Rom. viii. 32.
+- Comp. Eph. v. 18.
+- Matt. xxv. 42, 45.
+- St. Jerome (ad Eustoch. Ep. 108 sec. 30) says, “Let others boast of their money, and coin cast into the treasury of God, Funalibusque aureis dona pendentia, ‘and of their gifts hanging upon golden sconces,’ or perhaps brackets for lamps, on which the Anathemata, or votive offerings, were suspended.” See Bingh. 8, 8, 1.
+- Matt. xxvi. 11; John xii. 8.
+- Matt. xxvi. 10.
+- Matt. xxviii. 20.
+- Luke xi. 41.
+- Hosea vi. 6; Matt. ix. 18.
+- Acts x. 4.
+
+## Notes from chapter_051: Matthew XV. 1.
+
+- [In the Oxford edition verses 3–6 are printed here in full from the A.V. But in the Greek text of the Homily only the first part of ver. 1 appears. As the larger part of the other verses is given below, and as several questions of text and interpretation arise, the passage has been printed here to correspond with the Greek.—R.]
+- [R.V., “from Jerusalem Pharisees and Scribes.” But Chrysostom’s text is as above, agreeing with the received. The omission of the article affects the sense, as indicated in the R.V.—R.]
+- Deut. iv. 2.
+- [R.V., “because of.”]
+- [Chrysostom read κα, with the rec. text, thus making the sentence break off. The A.V. supplies “he shall be free.” R.V., omitting “and,” with the best authorities, makes this clause the conclusion: “he shall not honor,” etc.—R.]
+- [R.V. text omits “and his mother.”]
+- [So rec. text, but R.V. reads “word” in the text, with “law” in the margin.—R.]
+- Matt. xv. 3–6. [R.V., “because of your tradition.”]
+- Exod. xx. 12. See also Ephes. vi. 1, 2.
+- Exod. xxi. 17.
+- Mark vii. 11.
+- Matt. xv. 8, 9. See Is. xxix. 13. [R.V., “teaching as their doctrines the precepts of men.”]
+- Acts xvi. 3.
+- Matt. xv. 11.
+- Acts x. 14.
+- Matt. xv. 20.
+- Matt. xv. 12.
+- Matt. xv. 13.
+- Matt. xvii. 27.
+- Matt. xv. 14. [So rec. text. The R.V. follows a briefer reading, but properly substitutes “a pit” for “the ditch.”—R.]
+- Matt. xv. 15.
+- Matt. xv. 16.
+- Matt. xv. 17–20.
+- Lev. xi. 24, 25.
+- [τκτεται; the Oxford edition has “bad,” which is probably a misprint for “bred.”—R.]
+- Mark vii. 19. Origen in his commentary on this passage of St. Matthew, refers also to St. Mark, where he reads as St. Chrysostom here, καθαρζων instead of καθαρζον. The word “cleansing” or “purging” is therefore referred to our Lord, and our Saviour’s words will stand as a parenthesis. See Field in loc. [The translator doubtless means that this view makes our Lord’s own words a parenthetical explanation of the evangelist. So the R.V. gives the clause. That καθαρζων is the correct reading is quite certain, but German commentators refer it to ἀφδρνα, accepting a change of construction. The evangelist Mark rarely inserts explanations. The citation from Origen will be found in Tischendorf, VIII., note on Mark vii. 19. Despite the authority of Origen and Chrysostom, the rendering of the R.V. is of doubtful propriety.—R.]
+- Is. i. 15.
+- Prov. xviii. 21.
+- Matt. xii. 37.
+- Heb. xiii. 4.
+- 1 Tim. ii. 8.
+- Ecclus. xviii. 16.
+- Ecclus. iv. 8.
+- Ecclus. ix. 15.
+- [ππτωμεν π γνατα, “fall on our knees” seems to be the more probable sense, as the context indicates. Compare the last sentence in the paragraph.—R.]
+- 1 Tim. vi. 16.
+- ἀφρονστερον opposed to σωφροσνη.
+
+## Notes from chapter_052: Matthew XV. 21, 22.
+
+- [R.V., “And Jesus went out thence and withdrew into the parts of Tyre and Sidon. And behold, a Canaanitish woman came out from those borders, and cried.” But Chrysostom agrees with the rec. text, in adding “unto Him.” There is some doubt as to the correct form of the Greek verb rendered “cried,” both in the New Testament and in Chrysostom’s text.—R.]
+- Mark vii. 24.
+- Acts x. 15, 20.
+- Matt. x. 5. [R.T. “any way.”]
+- Ps. xlv. 10.
+- See John iv. 49, and comp. Matt. ix. 18.
+- Matt. xv. 23.
+- Matt. xv. 24.
+- Matt. xv. 25.
+- Matt. xv. 26.
+- John ix. 32.
+- Matt. viii. 7.
+- Matt. viii. 8.
+- Luke viii. 46.
+- John iv. 18.
+- [R.V., “for even the dogs,” etc.]
+- Matt. xv. 27.
+- John viii. 33.
+- John viii. 41.
+- Matt. xv. 28.
+- Gen. i. 3.
+- [“cast them down.”]
+- Matt. xv. 29–31. [Comp. the more exact rendering of the R.V., “the dumb speaking,” etc.]
+- δαψιλε.
+- θλω.]
+- Mark viii. 17, 18.
+- Matt. xvi. 8–10.
+- Matt. xv. 33. [R.V., “in a desert place.”]
+- Matt. xiv. 16.
+- Matt. xv. 34.
+- John vi. 9.
+- Matt. xv. 35, 36. [The imperfect ἐδδου, “kept giving,” is found here, against the rec. text.—R.]
+- [R.V., “that which remained over of the broken pieces.”]
+- Matt. xv. 37, 38.
+- σπυρδε. That the σπυρς was of large size would appear from Acts ix. 25, where this word is again used. Κφινο is the word commonly used by the LXX. for basket; that it was in common use among the Jews seems proved by the well-known line in Juvenal, Sat. iii. 14. “Judæis, quorum cophinus fænumque suppellex.” See also Sat. vi. 541, 542. Tr.
+- κφινοι.
+- John vi. 17.
+- John vi. 15.
+- Matt. xv. 39. [R.V., “Magadan,” following a better supported reading; so Jerome, Augustin, and others.—R.]
+- [“tempting him” is omitted.]
+- [“hypocrites” is omitted; so R.V., “ye know how to discern the face of the heavens; but ye cannot discern the signs of the times.” The last clause is not a question.—R.]
+- Chap. xvi. 1–4.
+- Mark viii. 12.
+- [See above, note 10. Were the sentence a question, it would imply an affirmative answer, but it is plainly implied that they could not discern the signs of the times.—R.]
+- Matt. xxiv. 29.
+- Matt. xxiv. 27.
+- Is. xlii. 2.
+- Ps. lxxii. 6. [LXX.]
+- Matt. xvi. 5, 6.
+- Matt. xvi. 7. [R.V., “We took no bread;” ὅτι being recitantis.]
+- Matt. xiv. 8. [R.V., “because ye have no bread ?” Chrysostom agrees with the rec. text.—R.]
+- Matt. xvi. 9, 10.
+- [Both the citations are from Matthew, but probably the former occasion referred to is that narrated in Matt. xv. 16, 17.—R.]
+- Matt. xvi. 11. [See R.V., for a different reading.]
+- Matt. xiv. 12.
+- [Some mss. insert φιλοτιμα κα, “from ambition and want of faith.” It is με. So R.V. margin, “that I the Son of Man am,” as in the parallel passages.—R.]
+- [The A.V. is ungrammatical; “whom” is simply a transfer of the Greek accusative (with the infinitive in the passage) into the English finite clause.—R.]
+- i.e. His Incarnation.
+- John iii. 13.
+- John vi. 62.
+- Matt. xvi. 14.
+- Matt. xvi. 15.
+- Matt. xiv. 2.
+- ὁ κορυφαο.
+- Matt. xvi. 16.
+- Matt. xvi. 17.
+- Matt. xiv. 33.
+- John i. 49.
+- John i. 50.
+- ἐνηχσαντα.
+- Matt. xi. 27; Luke x. 22.
+- Matt. xvi. 17, 18; see John i. 42.
+- Matt. xvi. 18.
+- [R.V., “Hades.”]
+- [Chrysostom reads κα γ δ, probably from verse 18, as none of our authorities have this fuller form.—R.]
+- Matt. xvi. 19. [The text is peculiar in omitting τ βασιλεα. The translator has here rendered τν ορανν, “the heavens;” but not in all similar instances. The English versions generally disregard the plural form.—R.]
+- [το ορανο ]
+- Matt. xx. 23.
+- Jer. i. 18.
+- Matt. xxiv. 35.
+- John i. 3. [The Greek text omits ὃ γγονεν “which was made.”]
+- [The singular is retained here by the translator, though the Greek form is the same, τν ορανν.—R.]
+- Matt. xvi. 20.
+- John xvi. 12.
+- Matt. xvi. 21.
+- i.e., the woman of Canaan.
+- Luke xviii. 34.
+- Luke ix. 45.
+- Matt. xvi. 22. [R.V., “this shall never be unto thee.”]
+- Matt. xvi. 23.
+- [R.V., “mindest.”]
+- καθικνομενο.
+- Matt. iii. 15.
+- John xiii. 8.
+- Isaiah liii. 7.
+- 1 Cor. vii. 23. [R.V., “become not bondservants of men.”]
+- See S. Cyril, Catech. xiii. 41. Oxf. Trans. and the note there: see also especially hereafter on S. Matth. xxiv. 30, Hom. LXXVI.
+- S. Greg. Nyss. Life of S. Greg. Thaum. Works, t. iii. p. 573. Paris, 1638.
+- Sim. Metaphr. Life of St. John, p. 47, etc. Oxon. 1597.
+- 1 Cor. ii. 14.
+- Gal. vi. 14.
+- Ps. xxiii. 4.
+- Jerem. xxiii. 23.
+- Is. lviii. 9, lxv. 24. [The citation is from the former passage; but “I will say” from the latter is substituted for “he will say.” So in the last part of the longer citation below.—R.]
+- Is. lviii. 6–9. [LXX., see note above.]
+- [το οκεοι, “thy kinsmen,” taken from Isa. lviii. 7., LXX., last clause (see above.)—R.]
+- [πρωμον, explained below. Our versions render “as the morning.”—R.]
+- Isaiah xxxv. 10.
+- 1 Cor. ii. 9.
+
+## Notes from chapter_053: Matthew XVI. 24.
+
+- [R.V., “If any man would come after me, let him deny himself,” etc. The Oxford translator substitutes “renounce” to bring out the distinction between ἀπαρνεσθαι and ἀρνεσθαι, which is pointed out in the Homily, sec. 2.—R.]
+- Matt. xvi. 22, 23.
+- John xii. 24.
+- ἀρνησσθω.
+- ἀπαρνησσθω. [Comp. note, p. 338.]
+- Matt. x. 5, 16, 18.
+- [R.V., “shall a man be profited;” so the Homily here, against rec. text.—R.]
+- Matt. xvi. 25. 26. [Chrysostom inserts ὑπρ, and takes ψυχ in ver. 26as “soul,” but in his comment in ver. 25recognizes the obvious contrast between lower and higher life.—R.]
+- Prov. xxiii. 13, 14.
+- Ecclus. xxx. 7.
+- [The word “God” is supplied by the translator, but this is not necessarily the sense; the subject may be the man himself.—R.]
+- [Here the citation agrees with the rec. text.—R.]
+- [Here ὑπρ does not occur, the text agreeing with the received.—R.]
+- Matt. xvi. 37. [Some mss. of the Homily omit ἁγων, and read τν πρξιν for τ ργα (see note 1, p. 342). So R.V.—R.]
+- 1 Cor. xv. 41.
+- [τν πρξιν, the reading accepted in R.V.—R.]
+- Deut. xxxii. 15 [LXX.]
+- Deut. vi. 11, 12.
+- Colos. iii. 17.
+- Luke xii. 7. [Very freely cited.]
+- Deut. viii. 3; Matt. iv. 4.
+- Gal. v. 22.
+- 2 Cor. ix. 8.
+- Gal. i. 4, 5.
+- Rom. i. 25.
+- ἀπαγχονιζντων, a strong figurative expression, as it seems, for the unhallowed self-tormenting of the Manichæans. In Hom. XLII., the word is applied to Saul, “choking with envy” towards David.
+- [In some mss. the two paragraphs which follow are omitted, “and not be ashamed” being joined with this clause.—R.]
+- Matt. vi. 33. [Here, also, the peculiar reading “Kingdom of Heaven” occurs. Comp. Homily XXII. 4.—R.]
+- [See above, note 1.—R.]
+- The grace here commented on is in its commencement the same with one still used before meat in collegiate bodies: e.g. in Oriel College, Oxford. “Benedicte Deus qui pascis nos in juventute nostra, et præbes cibum omni carni: reple gaudio et lætitia corda nostra, ut nos affatim quod satis est habentes, abundemus ad omne opus bonum: Per Jesum Christum Dominum nostrum: Amen.” The conclusion of St. Chrysostom’s grace seems to be referred to by St. Just Mart. Apol. 1. p. 83 C. and p. 50 E. as quoted by Mr. Field here.
+
+## Notes from chapter_054: Matthew XVI. 28.
+
+- [γεννη.]
+- Matt. xvi. 25.
+- Matt. xvi. 27. [τν πρξιν ατο.]
+- Matt. xvii. 1.
+- Luke ix. 28.
+- [R.V. “his garments became,” etc.]
+- Matt. xvii. 2, 3.
+- Matt. xx. 20, 22.
+- John ix. 16.
+- John x. 33.
+- δξαν: in our copies of St. Luke ἔξοδον, but St. Chrysostom’s reading is that of a good many mss. [None of the recent critical editions of the New Testament refer to any Greek mss., uncial or cursive, with this reading. Chrysostom alludes to it again in Homily LVIII. 1.—R.]
+- Luke ix. 31.
+- Exod. iv. 10.
+- Exod. xxxii. 32.
+- Luke ix. 54, 55. [The latter clause is omitted in the R.V. text.—R.]
+- Matt. v. 20.
+- Matt. xvi. 4.
+- Matt. xvi. 22.
+- John xiii. 37.
+- Matt. xxvi. 35.
+- παρεβολευετο. Comp. Philip. ii. 30.
+- [R.V., “I will make” (ποισω) with the earliest mss. Mark and Luke: “Let us make.”—R.]
+- Mark ix. 6.
+- Luke ix. 33.
+- Luke ix. 32. [R.V., margin, “having remained awake.”]
+- Ps. xcvii. 2.
+- Is. xix. 1.
+- Ps. civ. 3.
+- Acts i. 9.
+- Dan. vii. 13.
+- Matt. xvii. 5.
+- Exod. xx. 21, xix. 18.
+- Ps. xviii. 11.
+- Matt. xvii. 6–8.
+- John xii. 28, 29.
+- Matt. xvii. 9. [In the last clause “the Son of Man” is omitted, and ἀναστ is substituted for ἐγερθμεσολαβοντο .
+- Matt. xxv. 34, 35.
+- Matt. xxv. 23.
+- Matt. xxv. 41.
+- Matt. xxv. 26.
+- Matt. xxii. 13.
+- Matt. xiii. 43.
+- Heb. iv. 13.
+- Is. lviii. 6.
+- Is. lviii. 7.
+- Τκο κατοστιαο, centesima usura, 1 per cent, per month.
+- Gen. xii. 11, etc.
+- Exod. xxii. 25; Lev. xxv. 35, 36; Deut. xxiii. 19.
+- See Bingham, Antiq. vi. ii. 6, who refers to a Law of Honorius, A.D. 397. Cod. Theod. lib. 2, tit. 33, de usuris, leg. 3; and Gibbon, c. 44; who quotes several of the Fathers to prove that all lending with interest was forbidden; but most or all of them seem to be speaking of exorbitant interest, or of lending to the poor.
+- So St. Basil, as quoted below. “The husbandman having reaped the ear, seeks not again the seed under the root. But thou having the fruits, still givest not up that of which they grew. Thou plantest without land, thou reapest without seed.”
+- St. Basil, Hom. in Ps. 14 (15), c. 3. “Interest upon interest, a bad offspring of bad parents. These may be well called a generation of vipers, I mean what our usuries bring forth. Vipers, they say, are yeaned, eating through their mother’s womb: and these usurious gains devour the debtors’ houses, and so have their birth.”
+- There is here and afterwards a play upon the word τκο, gain, as a derivative of τκτειν, to bring forth, which can hardly be expressed in English.
+- Luke vi. 35. [Cited very freely.]
+- 1 Tim. vi. 6.
+
+## Notes from chapter_055: Matthew XVII. 10.
+
+- John iv. 25.
+- John i. 21.
+- Titus ii. 11, 12. [The Homily omits “to all men.”]
+- Tit. ii. 13.
+- Matt. xvii. 11. [R.V., “Elijah indeed cometh,” etc.]
+- Mal. iv. 5, 6, LXX.
+- [The Hebrew does not have this; the argument rests on the inaccurate rendering of the LXX.]
+- John xii. 47.
+- See LXX.
+- As to Elijah’s future coming, see St. Just. Mart. Dial. adv. Tryph. p. 268, ed. Paris, 1636: Tert. de Anim. 35; de Resur. Carnis, 22; Origen (more doubtfully) in St. Matt. tom. 13, iii. 572; in St. Joan. tom. 3, iv. 92. St. Jer. in St. Matt. xi, 15, (t. 7, 70. Vallars. 1771), but doubtingly; in loco, p. 132, more positively; St. Aug. in St. Joan. Tr. iv. 5, 6. de Civ. Dei, 20, 29: who speaks positively of his coming to convert the Jews, as being “a most common topic in the mouths and hearts of the faithful.”
+- Matt. xvii. 12, 13.
+- Matt. xi. 14.
+- This refers apparently to such texts as Jer. xxx. 9; Ezek. xxxiv. 23, 24, xxxvii. 24; Hos. iii. 5.
+- Isa. i. 10.
+- Amos ix. 7.
+- Matt. xvii. 12.
+- Matt. xvi. 21.
+- [“Sinful” (ἁμαρτωλν) is omitted in some mss. of the Homily. It does not occur in Matt. xvii. 22, but is taken from Luke xxiv. 7. Comp. Homily LVIII. at the beginning.—R.]
+- Matt. xvii. 23.
+- Matt. xvi. 14.
+- Comp. Luke xxiii. 24.
+- Matt. xvii. 22, 23.
+- Mark ix. 32.
+- Luke ix. 45.
+- [R.V., “for he is epileptic, and suffereth grievously.”]
+- Matt. xvii. 14–16.
+- Mark ix. 23.
+- Mark ix. 24.
+- Mark ix. 25.
+- Mark ix. 22.
+- 2 Kings xiii. 21.
+- Gal. ii. 9.
+- Matt. xvii. 17.
+- Mark ix. 21.
+- Matt. viii. 2.
+- Mark ix. 23. [The word πιστεσαι is read here; The R.V. has a briefer reading. The entire passage in Mark shows many variations of text.—R.]
+- Matt. iv. 24. [σεληνιαζομνου; the same term occurs here, and is the basis of the comment.—R.]
+- το στοιχεουπαραφερομνη.
+- 1 Tim. v. 23.
+- Ps. civ. 15.
+- Lightfoot, Harmony, A.D., 43. t. i. p. 333, seems to show from Talmudic writers, that anointing was regularly used among the Jews, either as a remedy or as a charm, in complaints of the head especially; and he uses the fact to explain St. James v. 15.
+- ἀνιμθαι.
+- [The Oxford edition reads “apes,” obviously a typographical error. The Greek word is ὄνωντν γνσιν.
+- Literally, a stater, = 4 drachmas. [R.V., “shekel, Greek, stater.”]
+- Matt. xvii. 27. [Slightly abridged.]
+- διορθνμενο .
+- Matt. xv. 11.
+- Matt. viii. 26.
+- Matt. xiv. 29.
+- Matt. xviii. 1. [R.V., “Who then is greatest (Greek, greater).” Compare the comment.—R.]
+- Matt. xvi. 19.
+- Mark ix. 34.
+- [μεζων “greater.”]
+- [R.V., “Except ye turn, and become as little children,” but Chrysostom substitutes “this little child.”—R.]
+- Matt. xviii. 2, 3.
+- ἀπραγμοσνην .
+- Matt. xviii. 5. [“one such little child,” rec. text; so R.V.]
+- Matt. xviii. 6. [R.V., “but whoso shall cause one of these little ones which believe in me to stumble, it is profitable for him that a great millstone (Greek, a millstone turned by an ass) should be hanged about his neck, and that he should be sunk in the depth of the sea.” The Greek text of Chrysostom agrees very closely with the received, but omits “which believe in me.”—R.]
+- [σκνδαλον, “stumbling block.”]
+- [συμφερε ατ, “it is profitable for him.”]
+- ἀπονοα.
+- Mark vi. 18.
+- 1 Kings xviii. 18.
+- 1 Cor. xii. 26.
+- 1 Thes. ii. 19.
+- 1 Thes. iii. 8.
+- 2 Cor. ii. 4.
+- 2 Cor. xi. 29.
+- κολοφνα.
+- [The Greek text has διασκεψμεθα, which the translator has ignored: “Let us consider well, lest,” etc.—R.]
+- [Some mss. insert here: κα το συνδολου τπτοντε φειδ, “and beating the fellow servants unsparingly.” But it is put in brackets by Field.—R.]
+
+## Notes from chapter_056: Matthew XVIII. 7.
+
+- [R.V., “occasions of stumbling,” σκανδλων; see the comment below.]
+- [R.V., “through.”]
+- 2 Cor. vii. 5.
+- 2 Cor. xi. 26.
+- Acts xx. 30.
+- Matt. x. 36.
+- Luke xvii. 1.
+- σκνδαλα.
+- παραμυθαν, Field.
+- Matt. xviii. 7.
+- δ ο.
+- [δι ο and ὑφ ο, i.e.,“through whom” for “by whom,” the latter phrase referring to the personal agent.—R.]
+- Gen. iv. 1, LXX. [δι το θεο.]
+- Gen. xl. 8.
+- 1 Cor. i. 9.
+- Matt. xviii. 8, 9. [The variations from the received text appear in the English rendering as given above.—R.]
+- γνμη.
+- Matt. xviii. 10. [R.V., “See,” etc.]
+- 1 Cor. x. 10.
+- A.V., “Children of Israel,” al. “Sons of God,” and hence “Angels.”
+- Deut. xxxii. 8.
+- Matt. xviii. 11. [This verse, which is passed over without comment is omitted in Matthew by some of the best mss. and fathers. Probably taken from Luke xix. 10.—R.]
+- [“Verily I say unto you,” omitted.]
+- [R.V., margin, Greek: “a thing willed before your Father.”]
+- Matt. xviii. 12–14.
+- Luke xv. 7.
+- Rom. viii. 32.
+- i.e.Heathens.
+- Matt. vi. 24.
+- Luke vi. 37.
+- See Luke xiii. 23.
+- Isaiah xiii. 21, 22. [The word δρκοντε, here rendered “serpents,” is not found in the LXX.; nor does the prophecy refer to Judæa, but to Babylon.—R.]
+- Matt. xvi. 26.
+- παιδαγωγν, a man-servant who took care of boys.
+- [ἀνδριαντοποιο, “maker of statuary.”]
+
+## Notes from chapter_057: Matthew XVIII. 15.
+
+- [The form of the Greek verb here is peculiar to the text of the Homily. R.V., “sin,” for “trespass.”—R.]
+- Lit. “reprove” or “convict him.”
+- Matt. v. 24. [But the citation is fuller: “If thou art standing by the altar and rememberest that thy brother hath aught against thee, go away, be reconciled,” etc.—R.]
+- Matt. vi. 12.
+- [Supplied by translator.]
+- Or, “Convict him.”
+- Matt. xviii. 16. [The words “or three” are omitted in the Homily here, but not below. In both cases the form of the verb is changed.—R.]
+- Matt. xviii. 17.
+- Matt. v. 39.
+- 1 Cor. v. 12.
+- [Oxford edition, “these,” misprint, since the Greek word is τρε.—R.]
+- ἐκστατικτερον.
+- Matt. v. 46.
+- Matt. xxi. 31.
+- Matt. xviii. 18. [R.V., “What things soever,” etc. But the singular pronoun is substituted in the text of the Homily.—R.]
+- [A clause is omitted here, “and doth not straightway cut him off.”—R.]
+- Matt. xviii. 19, 20.
+- μικροψυχα .
+- 2 Cor. xii. 9. [R.V., “for my power is made perfect in weakness.”]
+- πολιτεαν.
+- Matt. v. 44.
+- Jer. xi. 14.
+- ἐπικηρων.
+- 1 Cor. xiii. 8. [R.V., “Love never faileth.” The Greek word is rendered “love” throughout this part of the Homily.—R.]
+- John xv. 13.
+- Luke xxiii. 34.
+
+## Notes from chapter_058: Matthew XVIII. 21.
+
+- [R.V. margin, “seventy times and seven.” There is no difference of reading, but one of interpretation. Comp. Augustin, vol. vi., p. 107, Nicene and Post Nicene Fathers. Chrysostom does not indicate which view he accepts.—R.]
+- 1 Sam. ii. 5.
+- [R.V., “make a reckoning.”]
+- [R.V., “wherewith to pay.”]
+- Matt. xviii. 23–25. [The textual variations are slight.—R.]
+- Matt. xviii. 28.
+- Matt. xix. 25. [Comp. Mark x. 26.]
+- Rom. xi. 33.
+- Matt. v. 22.
+- Matt. v. 28.
+- Matt. xviii. 3. [Slightly altered.]
+- [ἐπιτρπων, “stewards,” answering here to “overseers,” in the worst sense.—R.]
+- Jer. ii. 12.
+- ἐξεβακχεθη.
+- [οδ γρο occurs here in the Greek, but is ignored by the translator; probably because the thought was implied in “husbandry” (γεωργαν).—R.]
+- [“The lord of that servant,” according to our authorities; the Homily varies.—R.]
+- Matt. xviii. 26, 27.
+- ἕναυλον.
+- Matt. xviii. 29. [R.V. omits “all” in this verse, with the best authorities. Probably taken from verse 26.—R.]
+- [R.V., “besoughtest.”]
+- Matt. xviii. 32. [R.V., “have had mercy on thy fellow servant, even as I had mercy on thee.” The verb is the same in both clauses. “On thy fellow servant,” omitted here, is inserted in the comment.—R.]
+- Rom. xi. 29. [Freely cited.]
+- Matt. xviii. 35. [The best New Testament authorities omit “their trespasses,” which was readily introduced from similar passages.—R.]
+- Δεσπτη.
+- Matt. x. 25.
+- Matt. v. 45.
+
+## Notes from chapter_059: Matthew XIX. 1.
+
+- Matt. xix. 2.
+- Matt. xix. 3.
+- [R.V., “from.”]
+- [R.V., “become.”]
+- Matt. xix. 4–6.
+- έναγ.
+- Matt. xix. 7. [“How” is substituted for “why.”]
+- [The citation agrees with the briefer reading, accepted by Tischendorf; comp. R.V. margin.—R.]
+- Matt. xv. 11.
+- Matt. xii. 12.
+- Matt. xv. 15.
+- Matt. xix. 10. [Compare the more exact citation which follows.—R.]
+- Mark x. 10.
+- Matt. xix. 11.
+- Matt. xix. 12.
+- ἀποκψονται, which may mean this. [R.V. margin, “mutilate themselves.”]
+- Gal. v. 12. [Whatever be the meaning of the verb in Galatians, there can be no question that the use here made of the passage is forced.—R.]
+- Matt. xix. 13–15.
+- Matt. xviii. 3, 4.
+- σοβεν.
+- μεσασμος.
+- 1 Cor. xiv. 20.
+- Prov. ix. 12, LXX.
+- 1 Sam. xxviii. 15.
+- 1 Sam. xxvi. 16.
+- Mss., “not to make money,” and presently, “not to love glory;” but Savile’s reading is rightly adopted by Mr. Field, with the Latin Translator.
+
+## Notes from chapter_060: Matthew XIX. 16.
+
+- Mark x. 17–21.
+- 1 Tim. vi. 10. [R.V., “a root of all kinds of evil.”]
+- Matt. xix. 17. [This clause is found in the rec. text, but not in the better supported form of the verse, which reads, “Why askest thou me concerning that which is good? One there is who is good.” It is probable, but not certain, that Chrysostom accepted the other form of the text. Comp. note on Homily XXVII. 5., p. 186.—R.]
+- John iv. 22.
+- John v. 31.
+- Matt. vii. 11.
+- [φησν, “one may say,” occurs in the Greek here.—R.]
+- Matt. xix. 20. [R.V. omits “from my youth up.”]
+- [An important sentence is omitted here: “But that also was not a little thing which he supposed he lacked, nor did he think that what he had said sufficed for attaining what he desired.”—R.]
+- Matt. xix. 21. [R.V., “If thou wouldest,” etc.]
+- Matt. xvi. 24.
+- Matt. xix. 22.
+- [R.V., “he was one that had,” etc.]
+- Matt. xix. 23. [The citation is a combination of this verse and Mark x. 23. The influence of Mark’s more striking account is seen throughout the Homily.—R.]
+- βελνην.
+- [R.V., with the same Greek text, renders, “to go through a needle’s eye.” The variation in the English above seems unnecessary.—R.]
+- Matt. xix. 24.
+- Matt. xix. 26.
+- Matt. xix. 27–29. [The position of the word “lands” is peculiar; “or wife” is not found here, but occurs in Homily LXIV. 1.—R.]
+- [The following clause is omitted in the translation: “though (or, if) as a whole it seems difficult to them.”—R.]
+- [The Greek adds here, κα περιβλλεσθαι πλεω, and to possess himself of more.—R.]
+- τ λγ ποησον.
+- Mr. Field cites Stobæus, p. 130, 52, of Bion, and Diog. Laert. vi. 50, of Diogenes the cynic, noting that both say μητρπολι, not ἀκρπολι. See Adnot. p. 133.
+- 1 Tim. vi. 10. [R.V., “a root of all kinds of evil.”
+
+## Notes from chapter_061: Matthew XIX. 27.
+
+- Matt. xix. 21.
+- Matt. xix. 28.
+- Jer. xviii. 7–10.
+- Gen. ix. 2.
+- Matt. xix. 29. [The citation differs from that in the last Homily. The order here is that of Tischendorf (not of R.V. or rec. text): “or wife” occurs here; “house” is substituted for “houses.”—R.]
+- Matt. xii. 27.
+- Matt. xii. 41.
+- 2 Tim. ii. 12.
+- Gal. iv. 51.
+- Matt. x. 39.
+- 1 Cor. vii. 15.
+- Matt. xix. 30. [“were” is an emendation of the translator. The Greek is that of the rec. text.—R.]
+- Matt. viii. 11, 12.
+- Matt. xx. 1. [This long passage agrees closely with the rec. text. In verses 5, 6, the New Testament narrative is abridged, but there are scarcely any other peculiarities.—R.]
+- κατ λξιν.
+- Gal. i. 15.
+- 1 Cor. x. 3, 4, 5.
+- Matt. v. 22.
+- ἁγιασμν, comp. 1 Thess. iv. 3. [R.V., “sanctification.”]
+- Heb. xii. 14.
+- Matt. viii. 20.
+- ᾽Ιωβηλα.
+- 2 Cor. viii. 1, 2, 3.
+- Matt. xi. 29.
+- Matt. xx. 27, 28.
+- John xiii. 15.
+- Ps. xxxix. 12.
+- 1 Cor. xi. 31, 32.
+- The part in italics is omitted in two manuscripts.
+
+## Notes from chapter_062: Matthew XX. 17-19.
+
+- Matt. xix. 21.
+- Matt. xix. 12.
+- Matt. xviii. 3.
+- Matt. xix. 29.
+- John ii. 19.
+- Matt. xii. 39.
+- John vii. 33, 34.
+- Luke xviii. 31.
+- Mark x. 32; comp. Mark ix. 32, and Luke xviii. 34.
+- Matt. xvi. 22.
+- Lit., “economy.”
+- Matt. xx. 21. Comp. Mark x. 37.
+- Luke xix. 11.
+- Matt. xx. 22.
+- Mark x. 35.
+- Mark x. 36.
+- [The longer reading is here accepted. The R.V. follows a briefer reading here and in verse 23.—R.]
+- Matt. xx. 23. [The latter clause is omitted in the R.V.]
+- Heb. i. 13.
+- Heb. i. 7, 8.
+- Matt. xvi. 19. [This peculiar reading and rendering is commented on in the note on Homily LIV. 3.—R.]
+- 2 Tim. iv. 8.
+- οκονομικ.
+- John vi. 68, 69.
+- John xx. 6.
+- John xviii. 15.
+- ἄκροι.
+- Matt. xx. 25. [“Ye know that” omitted.]
+- [R.V., “lord it.”]
+- [The form of this clause in Greek differs from that of all our New Testament mss.—R.]
+- Matt. xx. 25–27. [The variations in text, especially in verse 27, are peculiar; compare with the A.V. and R.V.—R.]
+- Matt. xx. 28.
+- Luke x. 19. [Freely cited.]
+- James iv. 6.
+- Ps. li. 17. [LXX.]
+- Prov. xvi. 5. [LXX.]
+- Is. lxvi. 2.
+- 1 Tim. iii. 6.
+- Exod. v. 2.
+- Gen. xviii. 27.
+
+## Notes from chapter_063: Matthew XX. 29, 30.
+
+- John iv. 1, and x. 40–42.
+- παησαν βου. Claim of access on account of good life.
+- Matt. xx. 32, 33.
+- The words, “and to show them to be much greater than they are,” are rejected by Montfaucon on the authority of two mss., but defended by Mr. Field. [They are found in all the mss. collated by the latter editor, with one exception.—R.] It seems to be true that our Lord sometimes encouraged faith, and brought out good example, by putting on an action a higher meaning and intention than was at all fully formed in the mind of the doer.
+- Matt. xxi. 1–5. [The textual variations are reproduced in the above rendering. The most interesting variation is ἀποστλλει (“he sendeth”), the reading attested in Mark xi. 3. It implies in the latter passage the promise to send back the colt to the owners.—R.]
+- Zech. ix. 9.
+- Or, “emulating us,” παραζηλοντε .
+- [R.V., a hardening.]
+- Rom. xi. 25, 26.
+- 2 Cor. xii. 15.
+- Matt. xxi. 10, 11. [The Greek text agrees with that of the received.—R.]
+- σεσυρμνη.
+- 2 Cor. ix. 6.
+- [“who are more numerous.”…“and who are they that are neither,” etc.—R.]
+- συλλογισμν .
+- ἀγχομνοι.
+- [The translation has been altered here to conform to the use of “here” and “there” in the original.—R.]
+- Prov. xix. 17.
+
+## Notes from chapter_064: Matthew XXI. 12, 13.
+
+- [The words “of God” are omitted in the text here. So three of our best Greek mss. and R.V. margin.—R.]
+- [R.V., “robbers.”]
+- John ii. 18.
+- Is. lvi. 7.
+- Matt. xxi. 14.
+- Matt. xxi. 16. [R.V., “are saying.”]
+- Matt. xxi. 18.
+- Matt. xxi. 19.
+- Mark xi. 13. [The passage is freely cited; “of figs” is applied here and below by the translator.—R.]
+- John iv. 35.
+- John iv. 38.
+- Matt. xxi. 21, 22. [Paraphrased.]
+- Matt. xxi. 23.
+- John ii. 18, 19. [The emphatic ἐγ is inserted here.—R.]
+- Matt. xxi. 25. [“Is” substituted for “was.”—R.]
+- John i. 27, 29, 34.
+- John iv. 31.
+- Matt. iii. 12.
+- Matt. xxi. 27.
+- Matt. xxi. 26.
+- τν νδρα, the (great) man.
+- ἀνθρπου.
+- Matt. xxi. 28–31. [There are a few slight variations from the received text.]
+- Exod. xix. 8.
+- Rom. ii. 13. [The article is given before νμου in both instances; against the best mss. authorities in Rom. ii. 13.—R.]
+- [“and harlots” omitted here.]
+- Matt. xxi. 31, 32.
+- Jer. iii. 7.
+- 1 Cor. x. 12.
+- Jer. viii. 4.
+- Heb. xii. 12
+- Eph. v. 14.
+- John v. 14.
+- John v. 6–8; comp. Matt. ix. 6.
+- John v. 7.
+- [The rendering above has been corrected to conform to the punctuation of the Greek text.—R.]
+
+## Notes from chapter_065: Matthew XXI. 33-34.
+
+- [R.V., “another country.”]
+- [The Greek text agrees, as a rule, with the received: but a few peculiarities appear: ατοἴσω is inserted from Luke in verse 37, and the beginning of verse 39 is abridged. The Oxford edition adds verses 43, 44, which are not given in the Greek text of the Homily in Migne, but added in Field’s edition.—R.]
+- [The verb ἀπεδμησε means “went into another country.” But Chrysostom here speaks of the ἀποδημαν as τν πολλν, thus agreeing with the interpretation of the A.V.—R.]
+- Ezek. ii. 5.
+- Matt. xxiii. 32.
+- Is. i. 15.
+- Hosea iv. 2.
+- Micah iii. 10.
+- Luke xx. 17, 18.
+- Ezek. xiii. 10.
+- John ix. 16.
+- John vii. 12.
+- John viii. 48.
+- [R.V., “scatter him as dust.” Chrysostom seems to accept verse 44 as part of Matthew’s account; but as he has just cited the parallel passage in Luke (where this occurs), it is not certain that he refers to Matthew’s here.—R.]
+- Is. v. 4.
+- Jer. ii. 5.
+- Micah vi. 3.
+- Matt. xxi. 45, 46. [“because of” (δι) is peculiar to this citation.—R.]
+- [John vii. 25, 26.]
+- Gr. οκονομα, i.e., the verity of the Incarnation.
+- Matt. vi. 33. [“first” is omitted; inserted by the Oxford translator against the Greek text.—R.]
+- “For all Thy goodness and loving kindness to us, and to all men.” Thanksgiving Prayer. See the Morning Thanksgiving; Const. Apost. viii. 38, and The Eucharistic Prayer, ib. c. 12.
+- [Luke ii. 14, as in the received text. But “among men” is the only possible rendering, whichever reading he accepted.—R.]
+- Rom. vi. 19. [R.V., “sanctification.”]
+- [“by the tongues of those;” there being a contrast in the Greek, which is obscured in the English rendering.—R.]
+- ἐρευγομνου .
+- Ps. cxl. 3 and v. 9.
+- 1 Kings xix. 20.
+- Matt. viii. 21–22.
+- Ecclus. v. 7.
+- Matt. vi. 33.
+
+## Notes from chapter_066: Matthew XXII. 1-14.
+
+- [The order here is slightly varied, and “unto them” is omitted. With these exceptions the entire passage is in verbal agreement with the received text.—R.]
+- [R.V., “marriage feast.”]
+- [Verses 7–14 do not appear in the Greek text of Migne’s edition, but are added in the Oxford translation, and in Field’s Greek text.—R.]
+- 2 Cor. xi. 2.
+- Eph. v. 32.
+- ἀπαρλλακτον .
+- John iii. 30.
+- Matt. xi. 28. [“Refresh” is the rendering of the Greek term answering to “give rest” in the English versions.—R.]
+- John vii. 37.
+- Gal. ii. 8. [R.V., “wrought for” twice; the Greek verb is the same in both clauses.—R.]
+- πση πανδαισα.
+- 1 Thess. ii. 15. [R.V., “and drove out us.”]
+- Matt. xxviii. 19.
+- Matt. x. 6.
+- Acts i. 8.
+- Gal. ii. 8. [Comp. note 7, p. 421.]
+- Acts xiii. 46. [Slightly abridged.]
+- Or, “repeatedly.”
+- Rom. xv. 9.
+- Matt. xxii. 13.
+- [The clause in italics is not found in the mss. collated by Field, but occurs in the Benedictine edition.—R.]
+- φρη κροκωτ.
+- ἰσονομ.
+- Matt. xi. 12.
+
+## Notes from chapter_067: Matthew XXII. 15.
+
+- Matt. xxii. 16, 17.
+- Acts v. 36, 37.
+- Matt. xvii. 24, 25–27.
+- John vii. 12; viii. 48; ix. 16.
+- Matt. xxi. 23.
+- Mark xii. 15.
+- Matt. xxii. 20, 21. [Abridged.]
+- Rom. xiii. 7.
+- Matt. xxii. 22, 23. [The article may not form part of the citation. It does not occur in the New Testament passage.—R.]
+- Acts xxiii. 8.
+- Acts xxiii. 6, and xxvi. 5.
+- [R.V., “seed.”]
+- Matt. xxii. 24–28. [With the trifling variations the Greek of these verses agrees with the received text.—R.]
+- Matt. xxii. 29.
+- Matt. xxii. 30. [The second verb is peculiar, but conveys the same sense as the received text.—R.]
+- Luke xx. 36.
+- 1 Cor. vii. 31.
+- Matt. xxii. 31, 32. [In the last clause the text differs from the received, ὁ θε being omitted (so Tischendorf). The R.V. follows a slightly different reading: “God is not the God,” etc.—R.]
+- Rom. xiv. 9.
+- Matt. viii. 22.
+- Matt. xxii. 33.
+- Gal. v. 24.
+- Ps. cx. 7.
+- Ps. xxiii. 5. [LXX.]
+
+## Notes from chapter_068: Matthew XXII. 34-36.
+
+- ἐπαγωνζονται το προτροι.
+- [R.V., following a different reading, “great and first.”]
+- [The text varies from the received slightly, as well as from the reading accepted in the R.V.—R.]
+- Matt. xxii. 37–39.
+- John iii. 20.
+- Ps. liii. 1.
+- 1 Tim. vi. 10.
+- John xiv. 15. [The paraphrase given above confirms the rendering of the R.V., “If ye love me, ye will keep my commandments.”—R.]
+- John xxi. 16, 17.
+- Matt. xxii. 40.
+- 1 Cor. xiii. 4.
+- Mark xii. 34.
+- Matt. xxii. 42. [R.V., “the Christ.”]
+- It may be in this view that it is said of St. Paul, immediately on his conversion, that “he preached Christ in the synagogues, that He is the Son of God.” Acts ix. 20.
+- Matt. xxii. 43. [The form is that of the received text. R.V., following strongly preponderant authority, “underneath thy feet.”—R.]
+- Acts ii. 29.
+- Matt. xxii. 44.
+- Matt. xxii. 45.
+- For being unwilling to admit what belonged to His Humanity; Matt. xvi. 22, 23.
+- Matt. xxii. 46.
+- See the parallel place, Mark xii. 37, where it is added, “The common people heard Him gladly.” [R.V., margin, “or, the great multitude,” etc.]
+- πλεκτνα.
+- Matt. vi. 3.
+- Matt. vi. 1.
+
+## Notes from chapter_069: Matthew XXIII. 1-3.
+
+- [The Greek text in this clause differs somewhat both from the received and from that followed in the R.V.—R.]
+- [κυρου κα κυρου, referring to the two uses of the word in the Old Testament passage cited in Matt. xxii. 44, but not in precise terms.—R.]
+- Deut. vi. 4.
+- Matt. xxiii. 4. [“For,” as in rec. text.]
+- Matt. xxiii. 5.
+- Deut. vi. 8; so LXX. A.V. “as frontlets between.”
+- Numb. xv. 38, 39. [The passage is freely given from the LXX.]
+- [R.V., “the chief place.”]
+- [With the oldest New Testament mss. the word “Rabbi” is not repeated.—R.]
+- This passage has afforded grounds for a conjecture as to the date of the Homily, but the language is too general to prove anything; see Montfaucon’s Preface.
+- Matt. xxiii. 8.
+- 1 Cor. iii. 5.
+- Matt. xxiii. 9.
+- Matt. xxiii. 10. [The word καθηγητς is rendered “Master” in our English versions, but “guide” is more literal; “the Christ” (R.V.), is preferable, especially in view of the context here.—R.]
+- Matt. xxii. 42. [R.V., “the Christ.”]
+- Matt. xxiii. 11, 12. [R.V., “humbled,” and “humble.” The A.V. here uses both “abase” and “humble.”—R.]
+- Gen. xviii. 27.
+- Or, “courts.” [στρατοπδοι; in earlier Greek “camps,” but in Byzantine Greek applied to the suite of the Emperor.—R.]
+- Ps. xxii. 6.
+- 1 Cor. xv. 9.
+
+## Notes from chapter_070: Matthew XXIII. 14.
+
+- [This verse is omitted in the best authorities, and its position varies in the later mss. and versions which give it. In this Homily it is placed before our verse 23. It is well attested in Mark xii. 40, and Luke xx. 47.—R.]
+- Matt. xxiii. 13. [See note 1. “Of heaven” is omitted here, but in none of our New Testament authorities.—R.]
+- λοιμο.
+- Matt. xxiii. 15. [R.V., “a son of hell,” with the margin, “Greek, Gehenna.”]
+- [R.V., “have left undone.”]
+- Matt. xxiii. 23. [R.V., “to have left the others undone.” “And cummin” is omitted.—R.]
+- Matt. xxiii. 25, 26. [The minor textual variations appear in the above English rendering.]
+- [Matt. xxiii. 24. R.V., correctly, “strain out the gnat,” etc.]
+- [The Oxford edition has “candor,” probably a misprint, since the Greek term is συγγνμην.—R.]
+- [The clause, “for this we showed before,” is omitted by the translator.—R.]
+- Matt. xxiii. 27.
+- Ps. v. 9.
+- [πολμιον ντα αυτ κα χθρν.]
+- Ps. cxli. 2.
+- Jer. xxii. 17, LXX .
+- σνισι.
+- Gal. iii. 28. [The passage is inexactly cited, the form being altered to correspond with the previous part of the verse. Comp. R.V.—R.]
+- Acts xvi. 15. [Two mss. have a reading more exactly agreeing with the New Testament text.—R.]
+- Ecclus. xviii. 30.
+- Prov. v. 2–4, LXX.
+
+## Notes from chapter_071: Matthew XXIII. 29, 30.
+
+- [There are two variations in the text of verse 29: the omission of “Scribes and Pharisees, hypocrites!” and the substitution of “their” for “of the righteous.”—R.]
+- Luke xi. 47, 48.
+- Matt. xxiii. 33.
+- Matt. xxiii. 32.
+- καταφορικτρ .
+- Matt. xxiii. 33. [R.V., “judgment of hell . Greek, Gehenna.”]
+- Matt. xxiii. 34. [The reading “will send” is peculiar; in the next citation of the passage “send” occurs, as in our New Testament authorities.—R.]
+- [“escape,” as before, the verb being the same, though the tense is changed; see note 6, p. 445.—R.]
+- [The close of verse 34 is abridged.—R.]
+- [R.V., “sanctuary.”]
+- Matt. xxiii. 34–36.
+- Gen. iv. 24.
+- Exod. xx. 5. [The LXX. reads ἕω, which is here altered to ἐπ. The rendering above is not literal: “upon children, upon a third and fourth generation to them that hate me.”—R.]
+- Matt. xxi. 41.
+- Or, “calls Jehoiada.” 2 Chron. xxiv. 21. The name being indeclinable, may be read in the nominative or genitive.
+- [That is, “His disciples.”]
+- Hosea iv. 2, LXX.
+- Gen. ix. 5.
+- Matt. xxiii. 37.
+- Jer. iii. 7.
+- [The form of the Greek participle varies in the mss. of the Homily, as in those of the New Testament.—R.]
+- [This citation is accurate; compare the previous abridgement of the sentence.—R.]
+- Matt. xxiii. 38.
+- Matt. xxiii. 39.
+- Lit., “executioner.”
+- 1 Tim. vi. 9.
+- Heb. x. 37.
+- Phil. iv. 5, 6.
+- 1 Cor. vii. 31.
+- μετοχετεει .
+- 1 Tim. vi. 10.
+- 1 Tim. v. 6.
+- 1 Cor. vii. 30, 31.
+- i.e., by Matthew.
+- Matt. vi. 24.
+- Matt. vi. 19.
+- Matt. xix. 16.
+- Luke xvi. 24–26.
+- Matt. vi. 26.
+- Luke xviii. 27.
+- Matt. xix. 29.
+
+## Notes from chapter_072: Matthew XXIV. 1, 2.
+
+- [R.V., “and was going on his way,” to bring out the force of the imperfect tense.—R.]
+- Matt. xxiv. 3.
+- Luke xxi. 6, 7.
+- See Mark xiii. 3.
+- [R.V., “lead you astray,” and “shall lead many astray.”]
+- Matt. xxiv. 4–6.
+- [The Oxford translator renders “Take heed,” but ὀρτε is rendered “See” above; so A.V. and R.V.—R.]
+- [R.V., “lead you astray.”]
+- Matt. xxiv. 7.
+- Matt. xxiv. 8. [R.V., “travail,” birth pangs.—R.]
+- Matt. xxiv. 9. [R.V., “unto tribulation.”]
+- Matt. xxiv. 9–13. [In verse 9, “all men” is substituted for “all the nations” (τν θνν omitted); in verse 11“many false Christs and” occurs (taken from verse 24). The R.V. represents, in other details, the Greek text of the Homily. In verse 12, “the many” is the necessary rendering.—R.]
+- 2 Cor. vii. 5.
+- 2 Cor. xi. 26.
+- 2 Cor. xi. 13.
+- Matt. xxiv. 14. [“Of the kingdom” omitted.]
+- Rom. x. 18.
+- Col. i. 23.
+- Col. i. 6. [Combined with Col. i. 23.]
+- Matt. xxiv. 15. [Instead of ον the particle δ (as in Mark and Luke) is found here.]
+- Acts xviii. 2.
+- Ps. cvi. 2.
+- [Only one ms. inserts τν πολλν here. Field rejects it. If accepted, it should be rendered “of the many,” as in the R.V. But internal reasons are against it. It would naturally be supplied from the New Testament passage. Moreover, the briefer reading yields a better sense: “Love shall wax cold, the cause of all these ills.”—R.]
+- 2 Sam. xii. 7–9.
+- Rom. ii. 12.
+- Rom. ii. 12. [The article does not occur, either here or in the text of the New Testament. R.V., “under law” and “by law.”—R.]
+- Heb. x. 28, 29. [The last phrase is altered, as indicated in the above rendering.—R.]
+- Luke xii. 47.
+- Matt. xxi. 32.
+- Luke xiii. 34.
+- Matt. xxiii. 35.
+- Prov. vi. 30. [Most editors supply the remainder of the verse.—R.]
+- Ezek. xvi. 20, 21. LXX.
+- 1 Sam. ii. 25. [LXX. The Hebrew differs: for the clause “they shall pray for him,” the R.V. has, “God shall judge him.”—R.]
+- Ezek. v. 7.
+- Ezek. xvi. 51. [First half freely cited.]
+- Matt. xi. 21, 22.
+- Rom. ii. 5.
+
+## Notes from chapter_073: Matthew XXIV. 16-18.
+
+- [In minor details the Greek text agrees with the received against that of our oldest mss. authorities.—R.]
+- Matt. xxiv. 19.
+- Matt. xxiv. 20, 21.
+- [There is a curious variation in the Greek text here. Our best New Testament mss. reads σαββτ; above the Homily has ἐν σαββτ, but here σαββτου, without any preposition.—R.]
+- Matt. xxiv. 22. [R.V., “And except those days had been shortened, no flesh would have been saved: but,” etc.]
+- [R.V., “to lead astray, if possible, even the elect. Behold, I have told you beforehand.”]
+- Matt. xxiv. 23–28. [The citation is in verbal agreement with the received text.—R.]
+- Matt. xxiv. 29.
+- Matt. iii. 1. See the comment on that place.
+- Matt. xxiv. 11.
+- Matt. xxiv. 24.
+- 2 Thess. ii. 9, 10.
+- Matt. xxiv. 27, 28.
+- Job xxxviii. 7, LXX. [The LXX. is accurately cited. At this point there is a great variation in the readings of the mss. of the Homilies, which may be due to the variation from the Hebrew.—R.]
+- Matt. xxiv. 30.
+- μετ λαμπρο το σχματο.
+- [So Tischendorf, and R.V. margin.—R.]
+- Matt. xxiv. 31.
+- Matt. xxii. 39.
+- 1 Thess. iv. 16.
+- διατργειν .
+- παγκρτια.
+- οκεω χε.
+- 1 Cor. ix. 26.
+- Gal. ii. 2.
+- Eccl. i. 2.
+- See On Stat. Hom. III. p. 59, a badge of military rank.
+
+## Notes from chapter_074: Matthew XXIV. 32, 33.
+
+- [R.V., “Now from the fig-tree learn her parable: when her branch is now become tender, and putteth forth its leaves, ye know that the summer is nigh; even so ye also, when ye see all these things, know ye that he (or, it) is nigh, even at the doors.”]
+- [The comment seems to imply a preference for the interpretation: “it is nigh,” i.e., the day of the Lord’s coming.—R.]
+- John xii. 24.
+- [A clause is omitted here: “reasoning with the Corinthians about the resurrection.”—R.]
+- 1 Cor. xv. 36.
+- Matt. xxiv. 34. [R.V., “pass away” and “accomplished.”]
+- Ps. xxiv. 6.
+- Matt. xxiv. 6.
+- Matt. xxiv. 14.
+- Matt. xxiv. 35.
+- [R.V., “no man, not even the angels of heaven.”]
+- Matt. xxiv. 36. Comp. Mark xiii. 32. [The received text (and A.V.) omit “neither the Son” in Matthew, but not in Mark. The R.V., with our best mss., inserts the phrase in Matthew. The Fathers vary, but Chrysostom accepts it and comments upon it. Still the last clause, as given above, agrees exactly with Mark xiii. 32, and differs from Matt. xxiv. 36.—R.]
+- Acts i. 7. [R.V., “set within his own authority.”]
+- 1 Cor. ii. 10.
+- John i. 3. [Literally rendered.]
+- ανα.
+- Arians [The word οσαν, here used, was the current term in the Arian controversy.—R.]
+- Col. ii. 3.
+- Matt. xxiv. 38, 39. [The passage is abridged.]
+- 1 Thess. v. 3.
+- καθολικν.
+- Matt. xxiv. 40–42. [The citation agrees with the received text, except in the omission of the articles in verse 40. R.V., “is taken,” “ is left,” in verses 40, 41.—R.]
+- Exod. xi. 5. [LXX., both altered and abridged.]
+- Luke xvii. 34.
+- Matt. xxiv. 42.
+- Matt. xxiv. 43, 44. [R.V., “if the master of the house had known in what watch the thief was coming,…to be broken through.…in an hour ye think not,” etc.]
+- [The future tense is peculiar to this citation, also the addition of “their.”—R.]
+- See last note.
+- Matt. xxiv. 45–47. [R.V., “that he will set him over all that he hath.” The translator has made a similar change in verse 45.—R.]
+- John xxi. 16.
+- John xi. 34.
+- Gen. iii. 9.
+- Gen. xviii. 20, 21.
+- Ezek. ii. 5.
+- Luke xx. 13. [In Homily LXVIII. this form of the saying is cited as occurring in Matthew (xxi. 37).—R.]
+- [R.V., “when he expecteth not, and in an hour when he knoweth not.”]
+- [R.V. margin, “severely scourge him.”]
+- Matt. xxiv. 48–51. [The textual variations are slight, and are indicated in the emendations of the A.V. appearing in the above rendering.—R.]
+- Phil. iv. 5, 6.
+- Heb. x. 37.
+- Matt. xxiv. 50.
+- 1 Cor. x. 24.
+- Rom. xv. 2, 3.
+- 1 Cor. xiii. 3.
+- Philip. i. 23, 24.
+- John xxi. 15–17.
+- Luke xii. 32.
+- Acts x. 4.
+- 2 Cor. xi. 29.
+
+## Notes from chapter_075: Matthew XXV. 1-30.
+
+- [The passage, as here given, corresponds with that prefixed to the Homily in Field’s text. There are some omissions, and some variations from the received text. It seemed unnecessary to annotate it to any extent, since the variations appear in the rendering. In Migne’s edition, the citation ends with the words, “while the bridegroom tarried.”—R.]
+- Matt. xix. 12.
+- 1 Cor. vii. 25.
+- α δ.
+- α νικηθεσαι.
+- 1 Thess. iv. 16 (comp. 1 Cor. xv. 52).
+- Luke xvi. 26.
+- Matt. xxv. 12.
+- See Matt. vii. 23.
+- Matt. xxv. 13.
+- 1 Cor. vii. 34, 35.
+- Matt. xxv. 23.
+- Matt. xxv. 24, 25.
+- Matt. xxv. 27. [R.V., “bankers.”]
+- [R.V., “the ten talents.”]
+- Matt. xxv. 28, 29.
+- Matt. xxv. 30. [R.V., “cast ye out,” etc.]
+- προστασαν .
+- Acts iv. 13.
+- Matt. ix. 5.
+- Acts ix. 40.
+- John viii. 49. [Greek, “demon.”]
+- John xviii. 23.
+- Jer. xv. 19.
+- κατ τν τ οκονομα λγονἐρφια, hædos, not capras; St. Jerome.
+- ἔριφο.
+- Hosea vi. 6.
+- Matt. xxv. 45; comp. verse 40. [“My brethren” is added here from verse 40. The order of words varies from that found in that verse.—R.]
+- Matt. xxv. 34–40.
+- Matt. xii. 41, 42.
+- Matt. xii. 27.
+- 1 Cor. vi. 3.
+- [R.V., “words;” the word “all” is omitted.—R.]
+- Matt. xxvi. 1, 2.
+- [A clause is omitted here: “and then He brings in ‘is delivered up to be crucified.’” But some editors read: “‘And the Son of Man is delivered up,’ and then He brings in ‘to be crucified.’” For the latter reading there is no good authority.—R.]
+- Matt. xxvi. 3–5. [This passage contains some peculiar variations: in verse 3, “in the palace” (court) is substituted for “unto;” in verse 4, the more probable reading should be rendered, “were consulting” (or taking counsel together). Verse 5 shows no variations but should be rendered as in the R.V., “Not during the feast, lest a tumult arise among the people.” The comments show that Chrysostom understood the verse as referring to the entire festival.—R.]
+- [“Not during the feast.”]
+- [The words in italics are not sustained by the mss. collated by Field.—R.]
+- 2 Cor. v. 20. [R.V., “on behalf of Christ.”]
+- Luke xxiii. 34. [Freely cited.]
+- Amos vi. 6.
+- Micah i. 11, LXX.
+- Prov. xii. 28, LXX.
+- Ecclus. xxviii. 3.
+- 2 Cor. iv. 16. [R.V., “our outward man is decaying.”]
+- Rom. v. 4. [R.V., “probation;” δοκιμν cannot be accurately rendered by any single English term.—R.]
+- 1 Cor. xiv. 20. [R.V., “be not children in mind; howbeit in malice be ye babes.”]
+- [“babes.”]
+
+## Notes from chapter_076: Matthew XXVI. 6, 7.
+
+- St. Augustin, on St. John, Hom. XLIX. sec. 3, speaks of the identity as doubtful. See also Greswell, vol. ii., Diss. XVII., and vol. iii. Diss. III. It seems that the occasion recorded in Luke vii. 37 must have been different, whether the person were the same or not. St. Chrysostom supposes two unctions at Bethany. See note at the end of “Sermons preached at St. Saviour’s Church, Leeds.” [Augustin discusses the question more fully in his Harmony of the Gospels, see Nicene Fathers, vol. vi. pp. 173, 174. He holds that there were two occasions, one named by Luke, and the other by Matthew, Mark and John, but that Mary was the person anointing on both occasions. This leads to the identification of Mary, the sister of Lazarus, with Mary Magdalene. But there is no proof that Luke refers to the latter. The opinion of Chrysostom seems to be that Matthew, Mark and Luke refer to the same person, and John to another on a different occasion. But to this there are insuperable objections.—R.]
+- Lit, an economy.
+- Matt. xxvi. 8–13. [The Greek text agrees with the received with the exception of a change of order in the first clause of verse 11. In verse 12, the R.V. renders, “to prepare me for burial,” and in verse 12, “bespoken of” for “be told.”—R.]
+- See ix. 13, and xii. 7.
+- [A clause is omitted here: “and conquered in wars.”—R.]
+- [This accords with the assumed identity with the woman spoken of in Luke vii. But there seems to be no proof that Chrysostom identified the woman with Mary Magdalene. Compare p. 41, Homily VI. 8.—R.]
+- Matt. xxvi. 14, 15. [R.V., “Then one of the twelve, who was called Judas Iscariot, went unto the chief priests, and said, What are ye willing to give me,” etc.]
+- Luke xxii. 4. [The explanation is untenable. The “captains” (στρατηγο) were not “chiliarchs,” but the officers of the temple guard; comp. Luke xxii. 52, where the same word occurs.
+- Matt. xxvi. 15, 16. [R.V., “And they weighed unto him thirty,” etc. to deliver Him unto them. The same word as in verse 15.—R.]
+- [The words “their kinsmen” should be inserted here.—R.]
+- Ecclus. x. 9.
+
+## Notes from chapter_077: Matthew XXVI. 17, 18.
+
+- John xiii. 1.
+- [But John does not call it the day before.—R.]
+- Luke xxii. 7.
+- [The language is somewhat obscure. But it would seem from this passage that Chrysostom believed our Lord ate the passover at the regular time. In Homily LXXXIV., he speaks of the chief priests as neglecting to eat it in their hate against our Lord, explaining in this way the difficulty arising from the statement in John xviii. 28. But in Homily LXXXIII. 3, on the Gospel of John, he presents both views, either that the whole feast is meant, or that our Lord had anticipated the observance of the Paschal supper.—R.]
+- Matt. xxi. 3.
+- 1 Sam. x. 3.
+- Matt. xxvi. 20. [R.V., “was sitting at meat with the twelve disciples.” The rec. text omits “disciples,” as does one mss. of the Homilies here. Comp. R.V. margin. Below it is omitted by Chrysostom also.—R.]
+- Lit., salt.
+- [See note 7, p. 485.]
+- Matt. xxvi. 21. [R.V., “were eating.”]
+- John xiii. 22. [Freely cited.]
+- Matt. xxvi. 22.
+- John xiii. 26. [This verse is abridged in the Homily. “To whom, having dipped the sop, I will give it,” is an exact rendering. “He it is” is supplied above.—R.]
+- [The words “his hand” are omitted.]
+- [R.V., “through;” “that” is omitted.]
+- Matt. xxvi. 23, 24. [R.V., “good were it,” etc.]
+- [Here “that” is given as in the received text.—R.]
+- Matt. xxvi. 25. [R.V., “Rabbi;” but this change of title is first noticed below.—R.]
+- Rom. ix. 20. [R.V., “Why didst thou make me thus?”]
+- Matt. xxvi. 25.
+- [A sentence is omitted here: “On this account, therefore, he also calls Him ‘Rabbi.’”—R.]
+- John xiii. 27.
+- John xiii. 2. [The Greek text of the citations begins with the words, δεπνου γενομνου, “supper being ended” (A.V.). But the better attested text reads γινομνου, “during supper,” (R.V.). The clause is omitted by the translator, for what reason does not appear.—R ]
+- Exod. xii. 11.
+- Luke xxii. 15.
+- Matt. xxvi. 15.
+- Ps. lvii. 4.
+- Matt. xxiii. 25, and comp. verse 27.
+- Matt. xxv. 42.
+- Luke xvi. 26. [Freely cited.]
+- Matt. xxv. 41.
+
+## Notes from chapter_078: Matthew XXVI. 26-28.
+
+- [εχαριστσα (from verse 27) is substituted for ελογσα; and ἔδωκεν (from the same verse) for ἐδδου (rec. text) or δος, of the more ancient authorities.—R.]
+- [The text agrees exactly with the received; except in the substitution of ὑπρ for περ. The R.V. following the older authorities, omits “new,” also rendering διαθκη “covenant” in the text.—R.]
+- [φρικωδεσττη, “most awful;” literally, “most terrifying,” but applied to religious awe.—R.]
+- Luke xxii. 3; see also John xiii. 27.
+- Exod. xii. 14.
+- See 1 Cor. xi. 26, and St. Chrys. on the place, Hom. XXVII. on 1 Cor., where he attributes the words “until He come,” expressly to St. Paul. Various early writers attribute them to our Lord.
+- Luke xxii. 15.
+- John vi. 60, 61, 66.
+- Matt. xxvi. 29. [The word “henceforth” is omitted; “this” is joined with “vine,” and “new” is in a different position in the Greek. All these are variations from the received text, which is also followed in the R.V.—R.]
+- ε μσονασθητν.
+- Matt. xxvi. 31.
+- See Zech. xiii. 7. [The words “of the flock” are omitted, as in Mark xiv. 27. They do not occur in the passage in Zechariah.—R.]
+- οκονομα.
+- Matt. xxvi. 32. [R.V., “am raised up.”]
+- Matt. xxvi. 33. [The word ἀλλ is inserted, as in Mark xiv. 29.—R.]
+- Matt. xvi. 22.
+- Gal. vi. 4. [R.V., “glorying.”]
+- Luke xxii. 32. [R.V., “made supplication.”]
+- Luke xxii. 31. [R.V., “Satan asked;” margin, “Or, obtained you by asking.”]
+- [The preposition ἐν is omitted from the Greek text.—R.]
+- Matt. xxvi. 34, 35. [R.V., “If I must die with thee, yet will I not deny thee.”]
+- Matt. xxvi. 33. [Slightly changed.]
+- Luke xxii. 24.
+- John xxi. 21.
+- i.e., the Ascension.
+- Acts i. 7.
+- Acts x. 15.
+- Acts iii. 12. [Slightly altered.]
+- Luke vii. 47.
+- Ps. cvi. 2.
+- Matt. xxvi. 18.
+- Ezek. xxxiii. 8.
+- i.e., vexed with devils.
+- Heb. x. 29. [Slightly altered, as in Homily LXXV. 5, p. 455.—R.]
+
+## Notes from chapter_079: Matthew XXVI. 36-38.
+
+- [The only variation of text is the substitution of κα for ττε, at the beginning of verse 38. The R.V. renders, “sorrowful and sore troubled,” and “abide” instead of “tarry.”—R.]
+- Matt. xxvi. 39–41. [The first part of verse 39 is abridged, and in 40“them” is substituted for “the disciples.” The remainder of the passage is in verbal agreement with the received text.—R.]
+- Matt. xxvi. 36.
+- Comp. Mark xiv. 37.
+- Matt. xxvi. 42. [The word “cup” is omitted as in R.V., but “from me” is retained as in the received text.—R.]
+- Matt. xxvi. 43. [R.V., “sleeping;” “again” is omitted.—R.]
+- Gen. xli. 32.
+- οκονομα.
+- Matt. xxvi. 45.
+- Matt. xxvi. 46.
+- Matt. xxvi. 47.
+- Matt. xxvi. 48. [R.V., “take him.”]
+- John xviii. 4.
+- Matt. xxvi. 50. [The Greek text in the Homily is ἐφ πρει; but there is some authority for ἐφ πρει; which is abundantly attested in the New Testament passage. The latter reading is accepted in the R.V., “Friend, do that for which thou art come.”—R.]
+- Luke xxii. 48.
+- Ecclus. xx. 4, xxx. 20.
+- Eccles. ii. 13.
+- Luke xix. 8. [Altered, as in previous citations.—R.]
+
+## Notes from chapter_080: Matthew XXVI. 51-54.
+
+- [R.V., “Or thinkest.”]
+- [R.V., “even now.”]
+- [The citation is very accurate; the only variation is the omission of μου after πατρα.—R.]
+- John xviii. 10.
+- Luke xxii. 35–38. [On the renderings of verse 36, see R.V. The text of the Homily admits of either interpretation, but the comment favors the rendering given in the text of the R.V.—R.]
+- John xviii. 11.
+- Luke xxii. 49.
+- Matt. xxvi. 53, 54.
+- Matt. xxvi. 38, 39.
+- 2 Kings xix. 35.
+- Matt. xxvi. 55. [R.V., “robber”…“ to seize me”…“ye took me not.”]
+- Matt. xxvi. 56.
+- Matt. xxvi. 57, 58. [Abridged and altered.]
+- John xviii. 15.
+- John xviii. 28. [Compare Homily LXXVI. 1, and the note there.—R.]
+- συνδριον λοιμν; cf. Ps. i. 1.
+- Mark xiv. 56, 59. [The passages are combined.—R.]
+- Matt. xxvi. 60, 61. [The citation is very free, not agreeing with any one of the evangelists, according to our authorities; but it seems to combine terms from several passages.—R.]
+- See John ii. 19–21.
+- Matt. xxvi. 62, 63. [Freely cited; the beginning is from the language of Pilate; chap. xxvii. 13.—R.]
+- Matt. xxvi. 63–65. [In verse 63, “the living God” occurs twice, peculiar to this Homily: in verse 64“of heaven” is omitted. In other details the citation agrees with the received text.—R.]
+- Acts vii. 59.
+- Matt. xxii. 43–46.
+- Matt. xxvi. 66.
+- John xviii. 30. [R.V., “an evil-doer.”]
+- John xi. 48. [Freely paraphrased.]
+- John xviii. 31.
+- John xix. 21. [The citation is accurate; “it” is supplied by the translator to complete the sense.—R.]
+- [The following clause is omitted in the translation: “Much better and stronger art thou than thine antagonist.”—R.]
+- Gen. xxxix. 17.
+
+## Notes from chapter_081: Matthew XXVI. 67, 68.
+
+- [R.V. margin, “Or, with rods.”]
+- [R.V., “struck thee.” The variety of Greek terms used to express the maltreatment is remarkable, and is indicated in the R.V.—R.]
+- Isa. lii. 14 [LXX.].
+- Luke xxii. 64.
+- Mark xiv. 65. [In this passage δολοι does not occur, but ὑπηρται, which has a wider sense.—R.]
+- Heb. xiii. 13.
+- Heb. xii. 2.
+- [The order here is peculiar to this Homily.—R.]
+- [ατν is inserted here.—R.]
+- [The reading is peculiar (λγει Εκε κα οτο), as indicated in the rendering.—R.]
+- Matt. xxvi. 69–75. [In verse 74, καταθεματζειν is read; in verse 75, ατ is omitted. These variations and those noted above are the only peculiarities.—R.]
+- Luke xxii. 61.
+- Mark xiv. 68, 72. [In both passages in Mark there are textual variations in the mss. The clause in verse 68, telling of the first cock-crowing, is omitted in three of the best mss. But the absence of any parallel statement would account for the omission.—R.]
+- 1 Pet. v. 13.
+- Matt. xxvi. 34.
+- Mark xiv. 72.
+- Chap. xxvii. 1, 2. [This is not a citation, but a combination of terms occurring in all four accounts.—R.]
+- Matt. xxvi. 3. [R.V. omits “had,” and reads “repented himself,” “brought back.”— R.]
+- [The words “and elders” are omitted, though Tischendorf cites Chrysostom otherwise.—R.]
+- [R.V., “into the sanctuary,” accepting the reading given in the Homily.—R.]
+- Matt. xxvii. 3–5. [R.V., “and he went away,” etc.]
+- John xix. 21.
+- Matt. xxvii. 64. [Abridged.]
+- ὁ κορυφαο.
+- Matt. xxvii. 5. [See notes on the previous citation of this verse.—R.]
+- Matt. xxvii. 6–10. [The only textual peculiarities are, the substitution of κα for δ, at the beginning of verse 7; and the omission of a clause in verse 9, as indicated above.—R.]
+- Mal. ii. 13.
+- Exod. xxii. 1.
+- Luke xiii. 4, 5. [Freely cited.]
+- Matt. xxv. 42.
+- i.e., the sum of all the congregations in Antioch.
+- Matt. xix. 21. [Abridged.]
+
+## Notes from chapter_082: Matthew XXVII. 11, 12.
+
+- [The article is omitted before “elders,” as in the best New Testament mss. In all other details the agreement with the received text is exact.—R.]
+- Acts xvii. 7.
+- John xviii. 36.
+- Matt. xxii. 17.
+- John vi. 15.
+- Isa. liii. 8, LXX., see margin of our version.
+- Matt. xxvii. 10. [The word “these” is peculiar to this citation.—R.]
+- Matt. xxvii. 19. [The readings ἔπεμψε for ἀπστειλεν, and τοτ for ἐκεινω, are peculiar. R.V., “And while he was sitting on the,” etc.—R.]
+- John xix. 11. [“delivereth” is preferable, since the reference is not necessarily to Judas. Similarly in R.V.—R.]
+- Matt. xxvii. 20. [R.V., “ask for;” but the form of the verb in the Homily is peculiar.—R.]
+- Matt. xxvii. 22. [Abridged, but given in full in some editions of the Homily.—R.]
+- Matt. xxvii. 22–24. [Abridged. R.V., “prevailed nothing.”—R.]
+- Acts xxi.
+- i.e., the Jewish rulers; Mr. Field has observed in his note on this passage, that ο Ιουδαοι is thus used, especially in St. John’s Gospel.
+- Matt. xxvii. 25.
+- Acts xxi. 20. [The R.V. accepts a different reading; but “which have believed” is the more accurate rendering of the received text.—R.]
+- Matt. xxvii. 26. [R.V., “he scourged and delivered to be crucified.”—R.]
+- John xviii. 31.
+- πρ τ οκεον θαμα.
+- Cf. 1 Sam. xiii. 12; and xxviii. 15.
+- 1 Cor. vii. 10.
+- 1 Cor. vii. 5.
+- 2 Cor. ii. 7.
+- 2 Cor. ii. 10, 11.
+- Matt. v. 22.
+- Matt. v. 28.
+- Matt. xii. 36.
+- Job i. 5.
+- Jer. viii. 4.
+- Ezek. xviii. 23. [Abridged from the LXX.]
+- Ps. xcv. 7.
+
+## Notes from chapter_083: Matthew XXVII. 27-29.
+
+- Greek, “Prætorium;” comp. Mark xv. 16, A.V.—R.]
+- [The Greek text, as given by Field, agrees throughout with the received.—R.]
+- ἐχρευεν.
+- Matt. xxvii. 25.
+- Matt. xxvii. 31. [ἤγαγον for ἀπγαγον.]
+- John xix. 30.
+- Ps. lxix. 21.
+- Matt. xxvii. 40.
+- John xix. 22.
+- Matt. xxvii. 42.
+- Matt. xxvii. 43. [In the citations from verses 40–43, the exact order is not preserved, but the only textual variation is in the clause, “let Him save Him,” which does not occur in the Gospels. “If” is read, with the received text, in verse 42.—R.]
+- Luke xxiii. 40.
+- Ecclus. i. 22.
+
+## Notes from chapter_084: Matthew XXVII. 45-48.
+
+- [In verse 46, ἔκραξευ is substituted for ἀνεβησεν, and κα επεν for λγων; as indicated above, λιμ is the form given. In other respects the agreement with the received text is exact.—R.]
+- Matt. xii. 39.
+- John viii. 28.
+- Or, “His.”
+- Matt. xxvii. 46.
+- Ps. xxii. 1.
+- Matt. xxvii. 48.
+- John xix. 34. [This occurred later, as the next sentence seems to suggest. But in some New Testament mss., the incident is interpolated at this point in Matthew. Chrysostom may have referred to it as belonging to this Gospel. See Tischendorf in loco, Westcott and Hort, vol. ii., Notes on Select Readings.—R.]
+- Matt. xxvii. 50. [The word “again” is omitted. R.V., “yielded up His Spirit.”—R.]
+- John x. 18.
+- Mark xv. 44.
+- Mark xv. 39.
+- John ii. 16.
+- 2 Kings xiii. 21
+- [The words in italics have no equivalent in the Greek.—R.]
+- Matt. xxvii. 42.
+- Matt. xxvii. 40.
+- Matt. xxvii. 52, 53. [Slightly abridged, and with a few minor variations, not appearing in one New Testament mss.—R.]
+- Luke xxiii. 47, 48.
+- Matt. xxvii. 55, 56. [There are three omissions: ἀπ before μακρθεν, τ Ιησο π τ Γαλιλαα, and ἐν α ν.—R.]
+- In Homily V. 4, he maintains her perpetual virginity; “how then, you will say, are James and others called His brethren? In the same way as Joseph himself too was considered the Husband of Mary.” This is at least consistent with the explanation given in the spurious Homilies “on the Annunciation,” Ben. t. ii. p. 797. And “on the women bearing spices” t. ii. p. 159, Appendix, that she was the step-mother of James. Theodoret, on Gal. i. 19, rejects this view and makes them sons of Cleopas by her sister.
+- Luke xxii. 48.
+- Matt. xxvii. 57, 58. [R.V., “asked for.” The reading ᾔτει is peculiar here.—R.]
+- Matt. xxvii. 61. [R.V., “And Mary Magdalene was there,” etc.]
+- Acts ix. 4.
+- Matt. xxv. 45. [Abridged.]
+- τ παρ αυτν.
+- σναξιν. [The word is usually applied to Christian assemblies, and in the edition of the Homilies it is sometimes rendered “communion.” But this passage confirms the wider application defended in the notes to Homily V., p. 31.—R.]
+
+## Notes from chapter_085: Matthew XXVII. 62-64.
+
+- [ὅτι is inserted at this point (but not in the subsequent citation). There are no other variations. R.V., “Now on the morrow which is the day after the Preparation, the chief priests and the Pharisees were gathered together,” etc.—R.]
+- [R.V. omits “will.”]
+- [R.V., “will be.”]
+- Not to the Jews, for it was often plainly declared to the disciples, as St. Chrysostom himself observes a little further on.
+- Matt. xxvii. 65, 66. [The only peculiarity is indicated in the above rendering; for “made the sepulchre sure, sealing the stone.” R.V., “guard” for “watch,” and “the guard being with them.”—R.]
+- Exod. xvi. 29.
+- ῥοπ.
+- [R.V., “Now late on the Sabbath day.”]
+- [The only textual variation is the addition of το μνημεου. The R.V. omits “from the door of the tomb,” and renders “rolled away,” to distinguish from Mark xvi. 4.—R.]
+- Chap. xxviii. 1–3.
+- [εδον, “saw,” i.e., when He was buried.—R.]
+- Matt. xxviii. 5. [The emphatic ὑμε occurs in the Greek of the New Testament passage.—R.]
+- [τν σταυρωμνον .]
+- Matt. xxviii. 6.
+- [This agrees with the reading of the two oldest New Testament mss. So R.V. margin.—R.]
+- Matt. xxviii. 7. [Abridged.]
+- Matt. xxviii. 8. [The word “great” is omitted.—R.]
+- Matt. xxviii. 9. [R.V. “took hold of his feet.”]
+- Matt. xxviii. 10. [R.V. “that they depart.”]
+- Matt. xxv. 34.
+- Isa. iii. 16, 24 [LXX.]
+- 1 Tim. ii. 9.
+- εσαγωγα.
+- [The Oxford translator inserts here “hence the jealousies,” but there is no corresponding phrase in the Greek text.—R.]
+- πτερο.
+
+## Notes from chapter_086: Matthew XXVIII. 11-14.
+
+- [R.V., “come to pass.”]
+- [R.V., “and rid you of care.” The entire passage is in verbal agreement with the received text.—R.]
+- Matt. xxvii. 64.
+- Matt. xxviii. 15. [R.V., “was spread abroad.” The phrase “among the Jews” is omitted, and ἡμρα is added, as in the Vatican ms., and Vulgate.—R.]
+- Matt. xxviii. 16, 17. [The citation is abridged and altered.—R.]
+- Matt. xxviii. 18. [The citation is accurate. R.V., “All authority hath been given,” etc.]
+- Matt. xxviii. 18, 19. [ον is omitted, as in many mss. R.V., “make disciples of all the nations, baptizing them into,” etc.…“whatsoever I commanded you.”—R.]
+- Matt. xxviii. 20.
+- Jer. i. 6, 8.
+- Exod. iv. 10, 12.
+- Ezek. ii. and iii.
+- 1 Cor. iv. 11; 2 Cor. xi. 27; Phil. iv. 12.
+- Matt. viii. 20.
+- Acts iii. 6.
+- Matt. xix. 21.
+- Matt. xix. 27.
+- Matt. xix. 29. [Abridged.]
+
+## QA G018 omitted heading-only source pages
+
+Recorded: 2026-05-24T18:44:26Z
+
+The following source pages were removed from the primary chapter lane because they contained only frontmatter and headings after cleanup. Source URLs remain here and in the manifest/source cache; no source wording was discarded.
+
+- `chapters/chapter_001.md` — The Homilies of St. John Chrysostom. — https://ccel.org/ccel/schaff/npnf110.iii.html

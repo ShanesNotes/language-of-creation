@@ -1,0 +1,20 @@
+---
+title: To Eulancius.
+author: Basil the Great
+work: Letters Supplement
+source: 'NPNF2-08 Basil: Letters and Select Works (CCEL)'
+source_url: https://ccel.org/ccel/schaff/npnf208.ix.ccix.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-24T17:55:20Z'
+no_ingestion_performed: true
+sequence: 185
+---
+
+# To Eulancius.
+
+Letter CCVIII.
+
+To Eulancius.
+
+You have been long silent, though you have very great power of speech, and are well trained in the art of conversation and of exhibiting yourself by your eloquence. Possibly it is Neocæsarea which is the cause of your not writing to me. I suppose I must take it as a kindness if those who are there do not remember me, for, as I am informed by those who report what they hear, the mention made of me is not kind. You, however, used to be one of those who were disliked for my sake, not one of those who dislike me for the sake of others. I hope this description will continue to fit you, that wherever you are you will write to me, and will have kindly thoughts of me, if you care at all for what is fair and right. It is certainly fair that those who have been first to show affection should be paid in their own coin.

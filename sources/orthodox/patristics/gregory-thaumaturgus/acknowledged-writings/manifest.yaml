@@ -1,0 +1,117 @@
+saint: Gregory Thaumaturgus
+saint_slug: gregory-thaumaturgus
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/all-lives/2024/11/17
+  accessed_at: '2026-05-25'
+  evidence: OCA commemorates Saint Gregory the Wonderworker of Neocaesarea on November 17.
+authorship_tier: tier_a_direct
+work_title: Acknowledged Writings of Gregory Thaumaturgus
+work_slug: acknowledged-writings
+genre: collected_patristic_writings
+language_original: grc
+language_text: en
+translator: S. D. F. Salmond and ANF editors
+edition: Ante-Nicene Fathers, Vol. VI, Tertullian.org public-domain mirror
+translation_context: western_public_domain_translation
+source_urls:
+- https://www.tertullian.org/fathers2/ANF-06/
+download_urls:
+- https://www.tertullian.org/fathers2/ANF-06/
+source_page_count: 4
+source_page_sha256: 1dcbbd44906cd36a10507c934dd355aa27eb3004f45792520114b7fb85236a40
+source_pages:
+- title: A Declaration of Faith
+  url: https://www.tertullian.org/fathers2/ANF-06/anf06-06.htm
+- title: A Metaphrase of the Book of Ecclesiastes
+  url: https://www.tertullian.org/fathers2/ANF-06/anf06-08.htm
+- title: Canonical Epistle
+  url: https://www.tertullian.org/fathers2/ANF-06/anf06-09.htm
+- title: The Oration and Panegyric Addressed to Origen
+  url: https://www.tertullian.org/fathers2/ANF-06/anf06-11.htm
+accessed_at: '2026-05-25'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/G022-GREGORY-THAUMATURGUS-TERTULLIAN/patristics/gregory-thaumaturgus/acknowledged-writings/raw_manifest.json
+  sha256: a21c39519720f789450e1c7452ae413aaefff19bfeef486a82d3ab357f837ad8
+  bytes: 1086
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: dbcba42d29191216b6509d12399cafac1269fbe400a16d7a5cf179c38bfa303f
+- path: chapters/chapter_002.md
+  sha256: 82d02a97100cd2fd85c5c0248aeaa6a8398318162c83f8de05a633de8991a249
+- path: chapters/chapter_003.md
+  sha256: c75a689add12aa31083c8b0af086ff6303564cdf8191d3b61d9ed454250d7a96
+- path: chapters/chapter_004.md
+  sha256: 3580993ebea5126ffb21b218bca8a06db727dd7f6924caa5de71ae710aac99b9
+- path: notes.md
+  sha256: 1327a4cbcb282ae2688cb89a912b807b38ab8551fc82b1d9e901e249ed857384
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g015_source_depth_page_set_anchor_recorded
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: The ANF section labels these as acknowledged writings of Gregory Thaumaturgus; editorial
+  introductions/elucidations are excluded from the source page list.
+generated_at: '2026-05-25T01:09:43Z'
+source_depth:
+  source_edition_anchors:
+  - anchor_id: G015-SD-GREGORY-THAUMATURGUS-ANF06-TERTULLIAN-PAGESET
+    candidate_id: CAND-0078
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    source_spec: patristics/source_specs/g022-gregory-thaumaturgus-tertullian.yaml
+    manifest_path: patristics/gregory-thaumaturgus/acknowledged-writings/manifest.yaml
+    work_title: Acknowledged Writings of Gregory Thaumaturgus
+    type: source_page_set_anchor
+    source_family: tertullian_anf06_pageset
+    source_title: Acknowledged Writings of Gregory Thaumaturgus in ANF VI (Tertullian.org page set)
+    language: en
+    original_language: grc
+    source_url: https://www.tertullian.org/fathers2/ANF-06/anf06-06.htm
+    source_page_count: 4
+    source_pages_count_in_manifest: 4
+    source_pages_count_in_raw_manifest: 4
+    source_page_sha256: 1dcbbd44906cd36a10507c934dd355aa27eb3004f45792520114b7fb85236a40
+    raw_manifest_source_sha256: 1dcbbd44906cd36a10507c934dd355aa27eb3004f45792520114b7fb85236a40
+    local_raw_path: .local/patristics_raw/G022-GREGORY-THAUMATURGUS-TERTULLIAN/patristics/gregory-thaumaturgus/acknowledged-writings/raw_manifest.json
+    sha256: a21c39519720f789450e1c7452ae413aaefff19bfeef486a82d3ab357f837ad8
+    bytes: 1086
+    raw_exists: true
+    raw_manifest_sha256_matches: true
+    raw_manifest_bytes_match: true
+    raw_manifest_no_ingestion_performed: true
+    source_pages_match: true
+    source_sha256_matches: true
+    raw_files_count: 4
+    local_raw_files:
+    - path: .local/patristics_raw/G022-GREGORY-THAUMATURGUS-TERTULLIAN/patristics/gregory-thaumaturgus/acknowledged-writings/raw_manifest.json
+      exists: true
+      sha256: a21c39519720f789450e1c7452ae413aaefff19bfeef486a82d3ab357f837ad8
+      bytes: 1086
+      manifest_sha256: a21c39519720f789450e1c7452ae413aaefff19bfeef486a82d3ab357f837ad8
+      manifest_bytes: 1086
+    notes: 'G015 page-set source-depth anchor: existing local raw_manifest verified; cleaned bodies preserved;
+      no source-body ingestion, embeddings, graph integration, DuckDB import, R1 extraction, production
+      retrieval registration, semantic/retrieval chunking, downstream consumption, canon promotion, split-repo
+      creation, or access-control bypass.'
+    added_at: '2026-05-26T06:14:32Z'
+    no_ingestion_performed: true
+    hard_prohibitions_preserved: true
+  g015_source_depth_anchors_wave_ii:
+  - anchor_id: G015-SD-GREGORY-THAUMATURGUS-ANF06-TERTULLIAN-PAGESET
+    candidate_id: CAND-0078
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    recorded_at: '2026-05-26T06:14:32Z'
+    quality_status: pass
+    status: source_page_set_anchor_recorded_existing_text_preserved
+    no_text_body_changed: true
+    no_ingestion_performed: true

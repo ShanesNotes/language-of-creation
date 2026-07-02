@@ -1,0 +1,52 @@
+author: Gregory Palamas
+author_slug: gregory-palamas
+work_title: The Triads (In Defense of the Holy Hesychasts)
+work_slug: gregory-palamas-triads
+tradition: greek
+era: medieval
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://www.agape-biblia.org/orthodoxy/Gregory_Palamas_The_Triads_Classics_of_Western_Spirituality.pdf
+cleaned_files:
+- path: text.md
+  sha256: 2d3e1d921181a1977276d419d7c69c5258468468683f27bd4e66ad34c9e09ccc
+  bytes: 194382
+- path: notes.md
+  sha256: 7f4a9c65a433d2b4c8779e09e5a7ec7c61498a1b52c6f12647a053905fbffe7c
+  bytes: 579
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: Nicholas Gendle
+  translator_slug: nicholas-gendle
+  edition: 'Gregory Palamas: The Triads (Classics of Western Spirituality), ed. John
+    Meyendorff, Paulist Press, 1983'
+  file_layout: single
+  source_urls:
+  - https://www.agape-biblia.org/orthodoxy/Gregory_Palamas_The_Triads_Classics_of_Western_Spirituality.pdf
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: Full English text of Palamas's Triads (Gendle translation, Meyendorff
+    ed.) located online as a freely-downloadable PDF and saved locally for personal-use
+    archival.
+  cleaned_files:
+  - path: text.md
+    sha256: 2d3e1d921181a1977276d419d7c69c5258468468683f27bd4e66ad34c9e09ccc
+    bytes: 194382
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-gregory-palamas/Gregory_Palamas_The_Triads_Classics_of_Western_Spirituality.pdf
+  sha256: 8e6fc5a2338f932640f29344d10710889e8a786d37cc306a52fa9d69862331ea
+  bytes: 194318
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

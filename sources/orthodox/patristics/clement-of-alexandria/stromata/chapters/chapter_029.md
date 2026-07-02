@@ -1,0 +1,52 @@
+---
+title: Chapter IV.—The Heathens Made Gods Like Themselves, Whence Springs All Superstition.
+author: Clement of Alexandria
+work: The Stromata
+source: ANF02 (CCEL public-domain source layer)
+source_url: https://ccel.org/ccel/schaff/anf02.vi.iv.vii.iv.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-26T03:55:31Z'
+no_ingestion_performed: true
+sequence: 29
+---
+
+# Chapter IV.—The Heathens Made Gods Like Themselves, Whence Springs All Superstition.
+
+Now, as the Greeks represent the gods as possessing human forms, so also do they as possessing human passions. And as each of them depict their forms similar to themselves, as Xenophanes says, “Ethiopians as black and apes, the Thracians ruddy and tawny;” so also they assimilate their souls to those who form them: the Barbarians, for instance, who make them savage and wild; and the Greeks, who make them more civilized, yet subject to passion.
+
+Wherefore it stands to reason, that the ideas entertained of God by wicked men must be bad, and those by good men most excellent. And therefore he who is in soul truly kingly and gnostic, being likewise pious and free from superstition, is persuaded that He who alone is God is honourable, venerable, august, beneficent, the doer of good, the author of all good things, but not the cause of evil. And respecting the Hellenic superstition we have, as I think, shown enough in the book entitled by us The Exhortation, availing ourselves abundantly of the history bearing on the point. There is no need, then, again to make a long story of what has already been clearly stated. But in as far as necessity requires to be pointed out on coming to the topic, suffice it to adduce a few out of many considerations in proof of the impiety of those who make the Divinity resemble the worst men. For either those Gods of theirs are injured by men, and are shown to be inferior to men on being injured by us; or, if not so, how is it that they are incensed at those by whom they are not injured, like a testy old wife roused to wrath?
+
+As they say that Artemis was enraged at the Ætolians on account of Œneus. For how, being a goddess, did she not consider that he had neglected to sacrifice, not through contempt, but out of inadvertence, or under the idea that he had sacrificed?
+
+And Latona, arguing her case with Athene, on account of the latter being incensed at her for having brought forth in the temple, says:—
+
+It is natural, then, that having a superstitious dread of those irascible [gods], they imagine that all events are signs and causes of evils. If a mouse bore through an altar built of clay, and for want of something else gnaw through an oil flask; if a cock that is being fattened crow in the evening, they determine this to be a sign of something.
+
+Of such a one Menander gives a comic description in The Superstitious Man:—
+
+It was a clever remark of Antiphon, who (when one regarded it as an ill omen that the sow had eaten her pigs), on seeing her emaciated through the niggardliness of the person that kept her, said, Congratulate yourself on the omen that, being so hungry, she did not eat your own children.
+
+“And what wonder is it,” says Bion, “if the mouse, finding nothing to eat, gnaws the bag?” For it were wonderful if (as Arcesilaus argued in fun) “the bag had eaten the mouse.”
+
+Diogenes accordingly remarked well to one who wondered at finding a serpent coiled round a pestle: “Don’t wonder; for it would have been more surprising if you had seen the pestle coiled round the serpent, and the serpent straight.”
+
+For the irrational creatures must run, and scamper, and fight, and breed, and die; and these things being natural to them, can never be unnatural to us.
+
+And the comic poet Philemon treats such points in comedy:—
+
+Then by the practice of temperance men seek health: and by cramming themselves, and wallowing in potations at feasts, they attract diseases.
+
+There are many, too, that dread inscriptions set up. Very cleverly Diogenes, on finding in the house of a bad man the inscription, “Hercules, for victory famed, dwells here; let nothing bad enter,” remarked, “And how shall the master of the house go in?”
+
+The same people, who worship every stick and greasy stone, as the saying is, dreads tufts of tawny wool, and lumps of salt, and torches, and squills, and sulphur, bewitched by sorcerers, in certain impure rites of expiation. But God, the true God, recognises as holy only the character of the righteous man,—as unholy, wrong and wickedness.
+
+You may see the eggs, taken from those who have been purified, hatched if subjected to the necessary warmth. But this could not take place if they had had transferred to them the sins of the man that had undergone purification. Accordingly the comic poet Diphilus facetiously writes, in comedy, of sorcerers, in the following words:—
+
+For well Menander remarks:—
+
+For instance, the tragedy says:—
+
+For in reality there is no other purity but abstinence from sins. Excellently then Epicharmus says:—
+
+Now also we say that it is requisite to purify the soul from corrupt and bad doctrines by right reason; and so thereafter to the recollection of the principal heads of doctrine. Since also before the communication of the mysteries they think it right to apply certain purifications to those who are to be initiated; so it is requisite for men to abandon impious opinion, and thus turn to the true tradition.

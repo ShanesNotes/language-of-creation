@@ -1,0 +1,45 @@
+campaign_id: G021-DIDACHE-GREEK-WIKISOURCE
+title: Didache Greek source-depth backfill from Wikisource
+description: >-
+  Repeatable source-spec declaration for original-language depth beside the
+  already prepared English Didache. It is safe to list/dry-run through the common
+  campaign runner; a future layout choice can either run it as a standalone
+  received_texts work or use the same source metadata to colocate Greek under the
+  existing Didache manifest.
+defaults:
+  lane: received_texts
+  adapter: wikisource_html
+  saint: Received Church text
+  saint_slug: received-church-text
+  recognized_by_evidence:
+    - source: Orthodox Phronema received_texts lane
+      url: received_texts/README.md
+      accessed_at: '2026-05-24'
+      evidence: The Didache is maintained in received_texts/apostolic-fathers as an early received ecclesial text.
+  authorship_tier: tier_c_received_collection
+  genre: apostolic_fathers
+  language_original: grc
+  language_text: grc
+  translator: not_applicable_original_language
+  edition: Greek Wikisource public text
+  translation_context: original_language_public_text
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+  source_urls:
+    - https://el.wikisource.org/wiki/%CE%94%CE%B9%CE%B4%CE%B1%CF%87%CE%AE
+  download_urls: []
+works:
+  - candidate_id: CAND-0077
+    work_title: Didache (Greek)
+    work_slug: didache-greek
+    target_dir: received_texts/apostolic-fathers/didache-greek-wikisource
+    attribution_note: Original-language Greek text for local source-depth comparison with the prepared English Didache.
+    reason: >-
+      The promoted English Didache benefits from a colocated or parallel Greek
+      witness so later scholarship can verify terminology without entering the
+      archive-prep phase into retrieval, graph, or embedding lanes.
+    source:
+      pages:
+        - title: Διδαχή
+          url: https://el.wikisource.org/wiki/%CE%94%CE%B9%CE%B4%CE%B1%CF%87%CE%AE

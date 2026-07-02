@@ -1,0 +1,51 @@
+author: Various (Desert Fathers)
+author_slug: desert-fathers
+work_title: The Sayings of the Desert Fathers (Apophthegmata Patrum)
+work_slug: sayings-of-the-desert-fathers
+tradition: greek
+era: ancient
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://archive.org/details/ParadiseOfTheHolyFathersV2
+cleaned_files:
+- path: text.md
+  sha256: f38eea624a2ec0b3767e2698297766486de4bdedfc6261ce85c3d906ab5cce65
+  bytes: 898776
+- path: notes.md
+  sha256: c44f588201e13e808cebc283d35c66803f74e6d543ac7357d28b316efd8d0d58
+  bytes: 19060
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: Ernest A. Wallis Budge
+  translator_slug: ernest-a-wallis-budge
+  edition: The Paradise of the Holy Fathers, Volume II (Chatto & Windus, London, 1907),
+    translated from the Syriac
+  file_layout: single
+  source_urls:
+  - https://archive.org/details/ParadiseOfTheHolyFathersV2
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: Public-domain 1907 English translation by E. A. Wallis Budge (The
+    Paradise of the Holy Fathers, Vol. II), full text on Internet Archive.
+  cleaned_files:
+  - path: text.md
+    sha256: f38eea624a2ec0b3767e2698297766486de4bdedfc6261ce85c3d906ab5cce65
+    bytes: 898776
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-desert-fathers/ParadiseOfTheHolyFathersV2_djvu.txt
+  sha256: 3e8f6f51f675816bdb0d36b6af5a4e363204e1571e3c4531485982c2112d309e
+  bytes: 967437
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+depth_gate_status: passed
+citation_scheme: repo_path#heading_or_chapter

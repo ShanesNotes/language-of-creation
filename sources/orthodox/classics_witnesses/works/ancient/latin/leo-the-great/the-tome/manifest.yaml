@@ -1,0 +1,50 @@
+author: Leo the Great
+author_slug: leo-the-great
+work_title: The Tome (Letter XXVIII to Flavian)
+work_slug: the-tome
+tradition: latin
+era: ancient
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://ccel.org/ccel/schaff/npnf212/npnf212.ii.iv.xxviii.html
+cleaned_files:
+- path: text.md
+  sha256: e89f39682bd2e61105ed38c1ad4ce7cac2481a03ec337a873aca138c9c134854
+  bytes: 21603
+- path: notes.md
+  sha256: 557a6b20847a03db2f28b4b79150ea39e91b7cff43df977c19aca26870e10f9e
+  bytes: 479
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: Charles Lett Feltoe
+  translator_slug: charles-lett-feltoe
+  edition: Nicene and Post-Nicene Fathers, Series II, Vol. 12 (1895)
+  file_layout: single
+  source_urls:
+  - https://ccel.org/ccel/schaff/npnf212/npnf212.ii.iv.xxviii.html
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: CCEL NPNF Series II Vol 12, Feltoe's 1895 translation of Leo's
+    Letter XXVIII (the Tome); public domain.
+  cleaned_files:
+  - path: text.md
+    sha256: e89f39682bd2e61105ed38c1ad4ce7cac2481a03ec337a873aca138c9c134854
+    bytes: 21603
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-leo-great/npnf212.ii.iv.xxviii.html
+  sha256: 49a1a4d2e9d77cfdef422684a0737ac04f34faeb6794c323672e5c1bd272d1fb
+  bytes: 21381
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

@@ -1,0 +1,144 @@
+saint: Received Church text
+saint_slug: received-church-text
+recognized_by_evidence:
+- source: Orthodox Phronema received_texts lane
+  url: received_texts/README.md
+  accessed_at: '2026-05-26'
+  evidence: The received_texts lane is for conciliar, apostolic, liturgical, and other ecclesial texts
+    received by the Orthodox Church.
+authorship_tier: tier_c_received_collection
+work_title: Fragments of Papias
+work_slug: fragments-of-papias
+genre: apostolic_fathers_fragments
+language_original: grc
+language_text: en
+translator: ANF editors
+edition: Ante-Nicene Fathers, Vol. I (CCEL)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/anf01.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/anf01/cache/anf01.pdf
+source_page_count: 11
+source_page_sha256: 2756adebee4b63574e1270247a49c20b9c5242299f5901df7729f9f1a2d3541e
+source_pages:
+- title: Fragments
+  url: https://ccel.org/ccel/schaff/anf01.vii.ii.html
+- title: I. From the exposition of the oracles of the Lord.
+  url: https://ccel.org/ccel/schaff/anf01.vii.ii.i.html
+- title: II.
+  url: https://ccel.org/ccel/schaff/anf01.vii.ii.ii.html
+- title: III.
+  url: https://ccel.org/ccel/schaff/anf01.vii.ii.iii.html
+- title: IV.
+  url: https://ccel.org/ccel/schaff/anf01.vii.ii.iv.html
+- title: V.
+  url: https://ccel.org/ccel/schaff/anf01.vii.ii.v.html
+- title: VI.
+  url: https://ccel.org/ccel/schaff/anf01.vii.ii.vi.html
+- title: VII.
+  url: https://ccel.org/ccel/schaff/anf01.vii.ii.vii.html
+- title: VIII.
+  url: https://ccel.org/ccel/schaff/anf01.vii.ii.viii.html
+- title: IX.
+  url: https://ccel.org/ccel/schaff/anf01.vii.ii.ix.html
+- title: X.
+  url: https://ccel.org/ccel/schaff/anf01.vii.ii.x.html
+accessed_at: '2026-05-26'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/G014-RECEIVED-APOSTOLIC-FATHERS-ANF01-CCEL/received_texts/received-church-text/fragments-of-papias/raw_manifest.json
+  sha256: 922d3626a2ee982e00f0d3d343739f280490a53461d38241bcc60c4f55847d60
+  bytes: 1749
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: 0dd305c5f3e4840d0c001d0e9fac1835e8e181ef89a1c13ce8205abd669a94d9
+- path: chapters/chapter_002.md
+  sha256: edb4ece28c13e5b1dd6d4244dd4665cc2a3124c46d16a4e69cd6db9c2af187f0
+- path: chapters/chapter_003.md
+  sha256: 853424db07439642b67376979ac55fe472c92a3bf9a99bfa0c64c004934ca4d7
+- path: chapters/chapter_004.md
+  sha256: b8d4f11bccc0781c2010cb66bf694464e5cd44daf29115113cbf0d6d47120700
+- path: chapters/chapter_005.md
+  sha256: 2614dfeba89afd00c47fb7c9a4344264ed0015a0578caf30f4039258c4f51e9a
+- path: chapters/chapter_006.md
+  sha256: 437ce8e27ffb6c1943ced3d3e8d4f00b114ec11c5d8f2c499e659a54dc11e8b9
+- path: chapters/chapter_007.md
+  sha256: ad965a32070c1e4e3f400d3cc5438d3429ed5f34ae588cff8b4867530b2de26a
+- path: chapters/chapter_008.md
+  sha256: d512824caaad1d2e54f98aed8759809e086b88c0ecf8025fb40e9eb063621ded
+- path: chapters/chapter_009.md
+  sha256: 624b583db837c54b1fd935271c93d598770338ef52e8894b2d4ffaf0fb253172
+- path: chapters/chapter_010.md
+  sha256: a17b8619b5148afc2d3c3099f28de945a4131dd7b2d530adde28837b616c6aa4
+- path: notes.md
+  sha256: 14109c67d7e5bae867223b9d48e7b68f1aaf435338b8eba478bced1ba75c2f9b
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g015_source_depth_page_set_anchor_recorded
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Received Apostolic Fathers fragments as transmitted in the public-domain ANF I CCEL
+  source layer.
+generated_at: '2026-05-26T05:51:01Z'
+source_depth:
+  source_edition_anchors:
+  - anchor_id: G015-SD-PAPIAS-FRAGMENTS-ANF01-PAGESET
+    candidate_id: CAND-0157
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    source_spec: patristics/source_specs/g014-received-apostolic-fathers-anf01-ccel.yaml
+    manifest_path: received_texts/apostolic-fathers/fragments-of-papias/manifest.yaml
+    work_title: Fragments of Papias
+    type: source_page_set_anchor
+    source_family: ccel_anf01_pageset
+    source_title: Fragments of Papias in Ante-Nicene Fathers, Vol. I (CCEL page set)
+    language: en
+    original_language: grc
+    source_url: https://ccel.org/ccel/schaff/anf01.vii.ii.html
+    source_page_count: 11
+    source_pages_count_in_manifest: 11
+    source_pages_count_in_raw_manifest: 11
+    source_page_sha256: 2756adebee4b63574e1270247a49c20b9c5242299f5901df7729f9f1a2d3541e
+    raw_manifest_source_sha256: 2756adebee4b63574e1270247a49c20b9c5242299f5901df7729f9f1a2d3541e
+    local_raw_path: .local/patristics_raw/G014-RECEIVED-APOSTOLIC-FATHERS-ANF01-CCEL/received_texts/received-church-text/fragments-of-papias/raw_manifest.json
+    sha256: 922d3626a2ee982e00f0d3d343739f280490a53461d38241bcc60c4f55847d60
+    bytes: 1749
+    raw_exists: true
+    raw_manifest_sha256_matches: true
+    raw_manifest_bytes_match: true
+    raw_manifest_no_ingestion_performed: true
+    source_pages_match: true
+    source_sha256_matches: true
+    raw_files_count: 11
+    local_raw_files:
+    - path: .local/patristics_raw/G014-RECEIVED-APOSTOLIC-FATHERS-ANF01-CCEL/received_texts/received-church-text/fragments-of-papias/raw_manifest.json
+      exists: true
+      sha256: 922d3626a2ee982e00f0d3d343739f280490a53461d38241bcc60c4f55847d60
+      bytes: 1749
+      manifest_sha256: 922d3626a2ee982e00f0d3d343739f280490a53461d38241bcc60c4f55847d60
+      manifest_bytes: 1749
+    notes: 'G015 page-set source-depth anchor: existing local raw_manifest verified; cleaned bodies preserved;
+      no source-body ingestion, embeddings, graph integration, DuckDB import, R1 extraction, production
+      retrieval registration, semantic/retrieval chunking, downstream consumption, canon promotion, split-repo
+      creation, or access-control bypass.'
+    added_at: '2026-05-26T06:14:32Z'
+    no_ingestion_performed: true
+    hard_prohibitions_preserved: true
+  g015_source_depth_anchors_wave_ii:
+  - anchor_id: G015-SD-PAPIAS-FRAGMENTS-ANF01-PAGESET
+    candidate_id: CAND-0157
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    recorded_at: '2026-05-26T06:14:32Z'
+    quality_status: pass
+    status: source_page_set_anchor_recorded_existing_text_preserved
+    no_text_body_changed: true
+    no_ingestion_performed: true

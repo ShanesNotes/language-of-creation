@@ -1,0 +1,18 @@
+---
+title: Letter CXLII.
+author: Gregory Nazianzen
+work: Select Letters
+source: NPNF2-07 (CCEL)
+source_url: https://ccel.org/ccel/schaff/npnf207.iv.iv.ix.ix.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-24T13:22:16Z'
+no_ingestion_performed: true
+sequence: 106
+---
+
+# Letter CXLII.
+
+Ep. CXLII.
+
+Though my desire to meet you is warm, and the need of your petitioners is great, yet my illness is invincible. Therefore I am bold to commit my intercession to writing. Have respect to our gray hair, which you have already often reverenced by good actions. Have respect also to my infirmity, to which my labours for God have in part contributed, if I may swagger a little. For this cause spare the citizens who look to me because I use some freedom of speech with you. And spare also the others who are under my care. For public affairs will suffer no damage through mercy, since you can do more by fear than others by punishment. May you, as your reward for this, obtain such a Judge as you shew yourself to your petitioners and to me their intercessor.

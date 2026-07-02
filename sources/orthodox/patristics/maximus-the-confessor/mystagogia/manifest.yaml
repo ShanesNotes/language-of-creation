@@ -1,0 +1,146 @@
+saint: Maximus the Confessor
+saint_slug: maximus-the-confessor
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2026/01/21/100249-venerable-maximus-the-confessor
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Venerable Maximus the Confessor.
+- source: CatholicLibrary PG91 table of contents
+  url: https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+  accessed_at: '2026-05-24'
+  evidence: PG91 table of contents maps this text as Mystagogia.
+authorship_tier: tier_a_direct
+work_title: Mystagogia
+work_slug: mystagogia
+genre: liturgical_theology
+language_original: grc
+language_text: grc
+translator: ''
+edition: Migne Patrologia Graeca 91 / CatholicLibrary public HTML recovered text / DCO image PDF provenance
+translation_context: original_language_text_no_translation_generated
+source_urls:
+- https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+download_urls:
+- https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 5
+file_layout: single
+raw_files:
+- path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Mystagogia_(MPG_091_0657_0718),_GM.pdf
+  sha256: ad8208763e110e55938b88b043e8e77fc43dec9e1aa7b900385d1718f05c1fec
+  bytes: 8481696
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Mystagogia_(MPG_091_0657_0718),_GM.txt
+  sha256: 66a9d886f49cc731e4f617d9e936d84d40092d31675b7cc527e1d247a33f99e6
+  bytes: 31
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g011/maximus-the-confessor/mystagogia-catholiclibrary-pg91-fragments.jsonl
+  sha256: 3b1def234114172e404d1ab4ebdc96ea2921fd02e94496dcca780865abd11104
+  bytes: 301233
+  role: g010_local_first_source_depth_sidecar
+cleaned_files:
+- path: text.md
+  sha256: 9bfdbb66ccf0821c74b00302019a5f00efb1e2609b16a5d958fd04320ca30b56
+- path: notes.md
+  sha256: a7ff3f8bc9deeca47e5fdc9c0ab85e4b5bd69392ab906456637d2aafa7bd9c85
+cleanup_status: cleaned
+cleanup_operations:
+- dco_pg91_image_pdf_retained_as_local_provenance
+- catholiclibrary_pg91_html_fragments_downloaded
+- original_greek_blocks_filtered_from_parallel_greek_latin_layout
+- latin_translation_and_editorial_apparatus_separated_to_notes_policy
+- markdown_normalized
+- g010_local_first_source_depth_mapping_recorded
+- g013_maximus_evagrius_source_edition_anchor_recorded
+notes_policy: Latin parallel translation and Migne editorial apparatus documented in notes.md; original
+  Greek body only promoted
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+candidate_id: CAND-0032
+dco_source_label: Mystagogia (MPG 091 0657-0718)
+generated_at: '2026-05-24T15:13:55Z'
+source_depth:
+  g010_local_first_cleanup_wave:
+  - candidate_id: CAND-0130
+    campaign_id: G010-PRIORITY-LOCAL-FIRST
+    source_spec: patristics/source_specs/g009-wave-b-maximus-local-source-depth.yaml
+    source_campaign_id: G009-WAVE-B-MAXIMUS-LOCAL-SOURCE-DEPTH
+    work_title: Mystagogia source-depth alignment
+    type: local_first_source_depth_mapping
+    review_status: existing_clean_text_preserved_source_depth_attested
+    source_urls:
+    - https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+    selected_pages:
+    - title: Mystagogia source-depth alignment source-depth landing page
+      url: https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+    local_raw_files:
+    - path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Mystagogia_(MPG_091_0657_0718),_GM.pdf
+      exists: true
+      sha256: ad8208763e110e55938b88b043e8e77fc43dec9e1aa7b900385d1718f05c1fec
+      bytes: 8481696
+    - path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Mystagogia_(MPG_091_0657_0718),_GM.txt
+      exists: true
+      sha256: 66a9d886f49cc731e4f617d9e936d84d40092d31675b7cc527e1d247a33f99e6
+      bytes: 31
+    - path: .local/patristics_raw/g011/maximus-the-confessor/mystagogia-catholiclibrary-pg91-fragments.jsonl
+      exists: true
+      sha256: 3b1def234114172e404d1ab4ebdc96ea2921fd02e94496dcca780865abd11104
+      bytes: 301233
+    notes_policy: source-depth declaration only; existing notes/manifests must remain authoritative until
+      a later reviewed campaign
+    recorded_at: '2026-05-26T05:03:26Z'
+    no_ingestion_performed: true
+  source_edition_anchors:
+  - anchor_id: G013-SD-MAXIMUS-MYSTAGOGIA-PG91-GM
+    candidate_id: CAND-0130
+    campaign_id: G013-MAXIMUS-EVAGRIUS-DEEPENING
+    source_spec: patristics/source_specs/g009-wave-b-maximus-local-source-depth.yaml
+    manifest_path: patristics/maximus-the-confessor/mystagogia/manifest.yaml
+    work_title: Mystagogia source-depth alignment
+    type: original_language_source_edition_anchor
+    source_family: catholiclibrary_pg91_dco_migne
+    source_title: Maximus Confessor, Mystagogia (MPG 91 0657-0718)
+    language: grc/lat
+    source_url: https://catholiclibrary.org/library/view?docId=/Fathers-OR/PG091.html
+    local_raw_path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Mystagogia_(MPG_091_0657_0718),_GM.pdf
+    sha256: ad8208763e110e55938b88b043e8e77fc43dec9e1aa7b900385d1718f05c1fec
+    bytes: 8481696
+    raw_exists: true
+    local_raw_files:
+    - path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Mystagogia_(MPG_091_0657_0718),_GM.pdf
+      exists: true
+      sha256: ad8208763e110e55938b88b043e8e77fc43dec9e1aa7b900385d1718f05c1fec
+      bytes: 8481696
+    - path: .local/patristics_raw/g010/maximus-the-confessor/0580-0662,_Maximus_Confessor,_Mystagogia_(MPG_091_0657_0718),_GM.txt
+      exists: true
+      sha256: 66a9d886f49cc731e4f617d9e936d84d40092d31675b7cc527e1d247a33f99e6
+      bytes: 31
+    - path: .local/patristics_raw/g011/maximus-the-confessor/mystagogia-catholiclibrary-pg91-fragments.jsonl
+      exists: true
+      sha256: 3b1def234114172e404d1ab4ebdc96ea2921fd02e94496dcca780865abd11104
+      bytes: 301233
+    segmentation_review: single_file_original_language_text_boundary_review_ready
+    notes: 'G013 story-specific local source-depth campaign: source-edition sidecars verified; no source
+      body ingestion, no text rewrite, no chunking/downstream wiring.'
+    added_at: '2026-05-26T05:36:39Z'
+    no_ingestion_performed: true
+g010_local_first_cleanup:
+  campaign_id: G010-PRIORITY-LOCAL-FIRST
+  candidate_id: CAND-0130
+  source_spec: patristics/source_specs/g009-wave-b-maximus-local-source-depth.yaml
+  status: source_depth_attested_existing_clean_text_preserved
+  recorded_at: '2026-05-26T05:03:26Z'
+  no_text_body_changed: true
+  no_ingestion_performed: true
+g013_maximus_evagrius_deepening:
+  campaign_id: G013-MAXIMUS-EVAGRIUS-DEEPENING
+  candidate_id: CAND-0130
+  anchor_id: G013-SD-MAXIMUS-MYSTAGOGIA-PG91-GM
+  status: source_edition_anchor_recorded_existing_text_preserved
+  quality_status: pass
+  segmentation_review: single_file_original_language_text_boundary_review_ready
+  recorded_at: '2026-05-26T05:36:39Z'
+  no_text_body_changed: true
+  no_ingestion_performed: true

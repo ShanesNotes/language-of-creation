@@ -1,0 +1,98 @@
+saint: Athanasius of Alexandria
+saint_slug: athanasius-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/201540/05/02/101269-saint-athanasius-the-great-patriarch-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Athanasius of Alexandria; this batch records a normally downloadable public
+    CCEL/NPNF source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: Defence of the Nicene Definition
+work_slug: defence-of-the-nicene-definition
+genre: dogmatic_treatise
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-04 Athanasius: Select Works and Letters (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf204.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.pdf
+source_page_count: 7
+source_page_sha256: 59121600cff6ba2de64edfc352697c6c268975d0f199f33c1035ed4e4fd9f24e
+source_pages:
+- title: De Decretis. (Defence of the Nicene Definition.)
+  url: https://ccel.org/ccel/schaff/npnf204.xiv.ii.html
+- title: 'Conduct of the Arians towards the Nicene Council. Ignorant as well as irreligious to attempt
+    to reverse an Ecumenical Council: proceedings at Nicæa: Eusebians then signed what they now complain
+    of: on the unanimity of true teachers and the process of tradition: changes of the Arians.'
+  url: https://ccel.org/ccel/schaff/npnf204.xiv.ii.ii.html
+- title: Two senses of the word Son, 1. adoptive; 2. essential; attempts of Arians to find a third meaning
+    between these; e.g. that our Lord only was created immediately by God (Asterius's view), or that our
+    Lord alone partakes the Father. The second and true sense; God begets as He makes, really; though
+    His creation and generation are not like man's; His generation independent of time; generation implies
+    an internal, and therefore an eternal, act in God; explanation of Prov. viii. 22.
+  url: https://ccel.org/ccel/schaff/npnf204.xiv.ii.iii.html
+- title: Proof of the Catholic Sense of the Word Son. Power, Word or Reason, and Wisdom, the names of
+    the Son, imply eternity; as well as the Father's title of Fountain. The Arians reply, that these do
+    not formally belong to the essence of the Son, but are names given Him; that God has many words, powers,
+    &c. Why there is but one Son and Word, &c. All the titles of the Son coincide in Him.
+  url: https://ccel.org/ccel/schaff/npnf204.xiv.ii.iv.html
+- title: Defence of the Council's Phrases, “from the essence,” And “one in essence.” Objection that the
+    phrases are not scriptural; we ought to look at the sense more than the wording; evasion of the Arians
+    as to the phrase “of God” which is in Scripture; their evasion of all explanations but those which
+    the Council selected, which were intended to negative the Arian formulæ; protest against their conveying
+    any material sense.
+  url: https://ccel.org/ccel/schaff/npnf204.xiv.ii.v.html
+- title: Authorities in Support of the Council. Theognostus; Dionysius of Alexandria; Dionysius of Rome;
+    Origen.
+  url: https://ccel.org/ccel/schaff/npnf204.xiv.ii.vi.html
+- title: On the Arian Symbol “Unoriginate.” This term afterwards adopted by them; and why; three senses
+    of it. A fourth sense. Unoriginate denotes God in contrast to His creatures, not to His Son; Father
+    the scriptural title instead; Conclusion.
+  url: https://ccel.org/ccel/schaff/npnf204.xiv.ii.vii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf204.pdf
+  sha256: de5e95573b7910292b4b07c02b5cfd834fe63dd5daf4056e9a947c96cb81bc75
+  bytes: 11963985
+- path: .local/patristics_raw/g017/athanasius-of-alexandria/defence-of-the-nicene-definition/raw_manifest.json
+  sha256: ebacc10007c46b489ba02ef3193b7402393c9105ad4bffccec064ac2974cbe60
+  bytes: 3653
+cleaned_files:
+- path: chapters/chapter_002.md
+  sha256: eab09dfb88160f8ab21ced297aea6fbaaaf74021804917c4ff24164b73ef290f
+- path: chapters/chapter_003.md
+  sha256: 3b75614071b034489af41928babec12985026aab5967923206d7967bc102480b
+- path: chapters/chapter_004.md
+  sha256: 2b1f90fdf96b5c02c01774c74dee272fd2dd60eb753a155c61f878d9d1efa43e
+- path: chapters/chapter_005.md
+  sha256: 8fc52f6ed67da155d102abc017aa8f483c3ca293464b2d04f674d93b460a1ce4
+- path: chapters/chapter_006.md
+  sha256: e5e049fdb8f7e1ba3ea4f4373b58e0ca23e89b34d0398e4dc781dfe6d169dc70
+- path: chapters/chapter_007.md
+  sha256: c1f1596d9e6ac34c46ce04d594683a09d975c46abadcb9a86a43130f3ba7ce66
+- path: notes.md
+  sha256: d1f48b85c452a173cc966233f9db992adbde325fbeded5bf1e6340403948d5a9
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g018_heading_only_primary_pages_pruned_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Athanasius of Alexandria in a public-domain CCEL/NPNF translation.
+generated_at: '2026-05-24T17:55:20Z'
+content_qa:
+  heading_only_chapters_pruned: 1
+  checked_at: '2026-05-24T18:44:26Z'
+  run_id: G018

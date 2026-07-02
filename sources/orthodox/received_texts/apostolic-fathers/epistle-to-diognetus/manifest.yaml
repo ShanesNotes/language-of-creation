@@ -1,0 +1,152 @@
+saint: Received Church text
+saint_slug: received-church-text
+recognized_by_evidence:
+- source: Orthodox Phronema received_texts lane
+  url: received_texts/README.md
+  accessed_at: '2026-05-26'
+  evidence: The received_texts lane is for conciliar, apostolic, liturgical, and other ecclesial texts
+    received by the Orthodox Church.
+authorship_tier: tier_c_received_collection
+work_title: Epistle to Diognetus
+work_slug: epistle-to-diognetus
+genre: apostolic_fathers
+language_original: grc
+language_text: en
+translator: ANF editors
+edition: Ante-Nicene Fathers, Vol. I (CCEL)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/anf01.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/anf01/cache/anf01.pdf
+source_page_count: 13
+source_page_sha256: 83a75baa2c40396c36ac5afe0ee360fdeace21e17cad52cb7468c7a0c84378c9
+source_pages:
+- title: Epistle to Diognetus
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.html
+- title: Chapter I.—Occasion of the epistle.
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.i.html
+- title: Chapter II.—The vanity of idols.
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.ii.html
+- title: Chapter III.—Superstitions of the Jews.
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.iii.html
+- title: Chapter IV.—The other observances of the Jews.
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.iv.html
+- title: Chapter V.—The manners of the Christians.
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.v.html
+- title: Chapter VI.—The relation of Christians to the world.
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.vi.html
+- title: Chapter VII.—The manifestation of Christ.
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.vii.html
+- title: Chapter VIII.—The miserable state of men before the coming of the Word.
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.viii.html
+- title: Chapter IX.—Why the Son was sent so late.
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.ix.html
+- title: Chapter X.—The blessings that will flow from faith.
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.x.html
+- title: Chapter XI.—These things are worthy to be known and believed.
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.xi.html
+- title: Chapter XII.—The importance of knowledge to true spiritual life.
+  url: https://ccel.org/ccel/schaff/anf01.iii.ii.xii.html
+accessed_at: '2026-05-26'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/G014-RECEIVED-APOSTOLIC-FATHERS-ANF01-CCEL/received_texts/received-church-text/epistle-to-diognetus/raw_manifest.json
+  sha256: 5ebaaa9d4050a0089b6fed5d9c7ba2c00b9b7bfdecf3c5c4ebc42a1401ddbb13
+  bytes: 3002
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: c04b6a5d494dfea5edcc2af8738a4f2a9653997523b3220b874e6c0f5e4f7287
+- path: chapters/chapter_002.md
+  sha256: d6ffe815684b309815dc27d725ccafa4014cf5f5037891038ce237eef5a77bd3
+- path: chapters/chapter_003.md
+  sha256: add6179c49334b69024c9181fd9b7ac536cdf31a452cba8129842fd167037598
+- path: chapters/chapter_004.md
+  sha256: e96c2972f94a4723ffb5231209eba0130ce6a9845883a9b98fa7d017fc6b13c1
+- path: chapters/chapter_005.md
+  sha256: 8fe411350f16946b4e463c3d43ef1a31458dbb54246c8e40e149a6a1600d612a
+- path: chapters/chapter_006.md
+  sha256: c484d70b054416b4f41201f5a40b12d01e5eb18cf9c28df38e4b610daddb56ad
+- path: chapters/chapter_007.md
+  sha256: b3ae5be0f8b17a4ca269d37b4b1e2bad544c55f077f0afbb3eb5910fe62bef3a
+- path: chapters/chapter_008.md
+  sha256: f9669c63953a9d33a2ec4be0a2cf128e5212f74aaaff5ba381dec8f395bdca84
+- path: chapters/chapter_009.md
+  sha256: 1a278d5d214f48f0ac8f304766fd2f8cc8b0a0b1f56102bb95e5f6a0c64210bd
+- path: chapters/chapter_010.md
+  sha256: 7a7b230ab3fdec6d30bce2fc195ef4d43083be94343f16581160f88893957ca3
+- path: chapters/chapter_011.md
+  sha256: bc643f6b1cce10a0468f56f15f0d2dd729f0dd8915dd9029771da9bcd10c45a9
+- path: chapters/chapter_012.md
+  sha256: eb8fb9b49a6b94e83885270b4f5964bddf9f0855d58cd0d059615f453291b486
+- path: notes.md
+  sha256: df72953460a7102d5dff180f1ea5e16643d8c423a242f1643a8eceaafd746a16
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g015_source_depth_page_set_anchor_recorded
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Received Apostolic Fathers apologetic epistle as transmitted in the public-domain ANF
+  I CCEL source layer.
+generated_at: '2026-05-26T05:51:01Z'
+source_depth:
+  source_edition_anchors:
+  - anchor_id: G015-SD-DIOGNETUS-ANF01-PAGESET
+    candidate_id: CAND-0156
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    source_spec: patristics/source_specs/g014-received-apostolic-fathers-anf01-ccel.yaml
+    manifest_path: received_texts/apostolic-fathers/epistle-to-diognetus/manifest.yaml
+    work_title: Epistle to Diognetus
+    type: source_page_set_anchor
+    source_family: ccel_anf01_pageset
+    source_title: Epistle to Diognetus in Ante-Nicene Fathers, Vol. I (CCEL page set)
+    language: en
+    original_language: grc
+    source_url: https://ccel.org/ccel/schaff/anf01.iii.ii.html
+    source_page_count: 13
+    source_pages_count_in_manifest: 13
+    source_pages_count_in_raw_manifest: 13
+    source_page_sha256: 83a75baa2c40396c36ac5afe0ee360fdeace21e17cad52cb7468c7a0c84378c9
+    raw_manifest_source_sha256: 83a75baa2c40396c36ac5afe0ee360fdeace21e17cad52cb7468c7a0c84378c9
+    local_raw_path: .local/patristics_raw/G014-RECEIVED-APOSTOLIC-FATHERS-ANF01-CCEL/received_texts/received-church-text/epistle-to-diognetus/raw_manifest.json
+    sha256: 5ebaaa9d4050a0089b6fed5d9c7ba2c00b9b7bfdecf3c5c4ebc42a1401ddbb13
+    bytes: 3002
+    raw_exists: true
+    raw_manifest_sha256_matches: true
+    raw_manifest_bytes_match: true
+    raw_manifest_no_ingestion_performed: true
+    source_pages_match: true
+    source_sha256_matches: true
+    raw_files_count: 13
+    local_raw_files:
+    - path: .local/patristics_raw/G014-RECEIVED-APOSTOLIC-FATHERS-ANF01-CCEL/received_texts/received-church-text/epistle-to-diognetus/raw_manifest.json
+      exists: true
+      sha256: 5ebaaa9d4050a0089b6fed5d9c7ba2c00b9b7bfdecf3c5c4ebc42a1401ddbb13
+      bytes: 3002
+      manifest_sha256: 5ebaaa9d4050a0089b6fed5d9c7ba2c00b9b7bfdecf3c5c4ebc42a1401ddbb13
+      manifest_bytes: 3002
+    notes: 'G015 page-set source-depth anchor: existing local raw_manifest verified; cleaned bodies preserved;
+      no source-body ingestion, embeddings, graph integration, DuckDB import, R1 extraction, production
+      retrieval registration, semantic/retrieval chunking, downstream consumption, canon promotion, split-repo
+      creation, or access-control bypass.'
+    added_at: '2026-05-26T06:14:32Z'
+    no_ingestion_performed: true
+    hard_prohibitions_preserved: true
+  g015_source_depth_anchors_wave_ii:
+  - anchor_id: G015-SD-DIOGNETUS-ANF01-PAGESET
+    candidate_id: CAND-0156
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    recorded_at: '2026-05-26T06:14:32Z'
+    quality_status: pass
+    status: source_page_set_anchor_recorded_existing_text_preserved
+    no_text_body_changed: true
+    no_ingestion_performed: true

@@ -1,0 +1,50 @@
+author: Gregory of Nyssa
+author_slug: gregory-of-nyssa
+work_title: The Life of Moses
+work_slug: the-life-of-moses
+tradition: greek
+era: ancient
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- http://www.newhumanityinstitute.org/pdf-articles/Gregory-of-Nyssa-The-Life-of-Moses.pdf
+cleaned_files:
+- path: text.md
+  sha256: aa55656aefca23d02f10aaeb2ed500e26d6b5b3a522c1236e6d9b5dd7af60b27
+  bytes: 206654
+- path: notes.md
+  sha256: d93e751fa076475aba4d279df6a288e3282e9a600d5ea2292fb18ae69bc33ac5
+  bytes: 485
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: Abraham J. Malherbe and Everett Ferguson
+  translator_slug: abraham-j-malherbe-and-everett-ferguson
+  edition: Paulist Press, Classics of Western Spirituality, 1978
+  file_layout: single
+  source_urls:
+  - http://www.newhumanityinstitute.org/pdf-articles/Gregory-of-Nyssa-The-Life-of-Moses.pdf
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: Full English translation by Malherbe and Ferguson, freely downloadable
+    PDF hosted by New Humanity Institute.
+  cleaned_files:
+  - path: text.md
+    sha256: aa55656aefca23d02f10aaeb2ed500e26d6b5b3a522c1236e6d9b5dd7af60b27
+    bytes: 206654
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-gregory-nyssa-moses/Gregory-of-Nyssa-The-Life-of-Moses.pdf
+  sha256: 889b9307c4b38c1f1942ae121798c96c05eceac535e64d4e93bfdff414e18663
+  bytes: 206462
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

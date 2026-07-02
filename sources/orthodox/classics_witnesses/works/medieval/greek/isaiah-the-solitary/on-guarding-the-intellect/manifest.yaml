@@ -1,0 +1,51 @@
+author: St Isaiah the Solitary
+author_slug: isaiah-the-solitary
+work_title: 'On Guarding the Intellect: Twenty-Seven Texts'
+work_slug: on-guarding-the-intellect
+tradition: greek
+era: medieval
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://archive.org/details/Philokalia-TheCompleteText
+cleaned_files:
+- path: text.md
+  sha256: 53dd2f0033cd80d8d035585d6d8ea6c936e3f642696c063e6d3c4c074901a063
+  bytes: 15464
+- path: notes.md
+  sha256: 80f9bf0f4d09488cebae2c0ec9a4bb1a51577641380a113b3c3e79f787c57680
+  bytes: 38542
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: G. E. H. Palmer, Philip Sherrard, and Kallistos Ware
+  translator_slug: g-e-h-palmer-philip-sherrard-and-kallistos-ware
+  edition: 'The Philokalia: The Complete Text, Vol. 1 (Faber & Faber)'
+  file_layout: single
+  source_urls:
+  - https://archive.org/details/Philokalia-TheCompleteText
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: Internet Archive full-text scan of the Palmer/Sherrard/Ware complete
+    English Philokalia; ingesting only the anthology's opening work by St Isaiah the
+    Solitary.
+  cleaned_files:
+  - path: text.md
+    sha256: 53dd2f0033cd80d8d035585d6d8ea6c936e3f642696c063e6d3c4c074901a063
+    bytes: 15464
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-philokalia/Philokalia-Complete-Text_djvu.txt
+  sha256: 14c2d68f33279916ed3b3aad847b19c1ad478234c0b0e8b6dd205cf4e72e2eef
+  bytes: 3816178
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

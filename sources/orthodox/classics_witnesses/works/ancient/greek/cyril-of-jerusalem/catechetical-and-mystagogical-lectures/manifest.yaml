@@ -1,0 +1,50 @@
+author: Cyril of Jerusalem
+author_slug: cyril-of-jerusalem
+work_title: Catechetical and Mystagogical Lectures
+work_slug: catechetical-and-mystagogical-lectures
+tradition: greek
+era: ancient
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://ccel.org/ccel/schaff/npnf207.toc.html
+cleaned_files:
+- path: text.md
+  sha256: 4783592f60f0ae7483ae43be76717a8e909cf44055e0f75d92c2ef1efe78a286
+  bytes: 855814
+- path: notes.md
+  sha256: 9be3152fac5da9d075b88cd3562936e37bf0834b1e8fd4bc68ce05d2133dba84
+  bytes: 473
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: Edwin Hamilton Gifford
+  translator_slug: edwin-hamilton-gifford
+  edition: Nicene and Post-Nicene Fathers, Second Series, Vol. 7 (1894)
+  file_layout: single
+  source_urls:
+  - https://ccel.org/ccel/schaff/npnf207.toc.html
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: CCEL NPNF2 Vol.7, Gifford translation of Cyril of Jerusalem, public
+    domain (1894).
+  cleaned_files:
+  - path: text.md
+    sha256: 4783592f60f0ae7483ae43be76717a8e909cf44055e0f75d92c2ef1efe78a286
+    bytes: 855814
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-cyril-jerusalem/npnf207.txt
+  sha256: f1c2f4bdeb9760ba46963408ded2259b30aefe9913e3eb4b9554d523f93abe07
+  bytes: 932771
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

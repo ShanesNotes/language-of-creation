@@ -1,0 +1,73 @@
+saint: Cyril of Alexandria
+saint_slug: cyril-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/0202/01/18/100220-saint-cyril-archbishop-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Saint Cyril, Archbishop of Alexandria, with Saints Athanasius and Cyril on
+    January 18.
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/0200/06/09/101595-saint-cyril-archbishop-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Saint Cyril, Archbishop of Alexandria, on June 9 and identifies him as a
+    champion of Orthodoxy and great teacher of the Church.
+authorship_tier: tier_a_direct
+work_title: That Christ Is One
+work_slug: that-christ-is-one
+genre: dogmatic_dialogue
+language_original: grc
+language_text: en
+translator: P. E. Pusey
+edition: A Library of Fathers of the Holy Catholic Church, vol. 47 (Oxford, 1881), pp.237-319, transcribed
+  at Tertullian.org
+translation_context: western_public_domain_translation
+source_urls:
+- https://www.tertullian.org/fathers/cyril_christ_is_one_01_text.htm
+download_urls:
+- https://www.tertullian.org/fathers/cyril_christ_is_one_01_text.htm
+source_page_count: 1
+promoted_section_count: 1
+source_page_sha256: ab5067e1a6adc03656b7cdc3b897f16506b35ebcc4b0fc283caa1b30bbac5ba6
+source_pages:
+- title: Cyril of Alexandria, That Christ is One. LFC 47 (1881) pp.237-319.
+  url: https://www.tertullian.org/fathers/cyril_christ_is_one_01_text.htm
+  local_path: .local/patristics_raw/g016/cyril-of-alexandria/that-christ-is-one/that-christ-is-one.html
+  promoted_to_body: true
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/g016/cyril-of-alexandria/that-christ-is-one/that-christ-is-one.html
+  sha256: ab5067e1a6adc03656b7cdc3b897f16506b35ebcc4b0fc283caa1b30bbac5ba6
+  bytes: 217927
+  role: source_cache
+- path: .local/patristics_raw/g016/cyril-of-alexandria/that-christ-is-one/raw_manifest.json
+  sha256: f7ee6fd59b6ef0e53691435d3d22ceef8e9547ef41b111d0550d2e156cb0af2b
+  bytes: 494
+  role: raw_page_manifest
+cleaned_files:
+- path: chapters/chapter_001-that-christ-is-one.md
+  sha256: 95c5df10aad4d58bcc503fb1b4d5f9daad032fc99a931efa03ac252734876640
+  role: patristic_body
+- path: notes.md
+  sha256: 39774e601f45764a8438fc7cb5f602ba7305b92b3d82867b316d525cd41a0d1a
+  role: source_boundary_notes
+cleanup_status: cleaned
+cleanup_operations:
+- tertullian_public_html_downloaded
+- navigation_chrome_removed
+- source_headers_separated
+- editorial_notes_and_footnotes_separated
+- page_markers_removed
+- markdown_normalized
+- manifest_added
+notes_policy: source headers, editor/translator notes, footnotes, and page headings separated from patristic
+  body
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+candidate_id: CAND-0048
+future_ingestion_policy: Use only cleaned chapter files as prepared body; keep notes.md as source-boundary
+  notes.
+generated_at: '2026-05-24T17:37:46Z'

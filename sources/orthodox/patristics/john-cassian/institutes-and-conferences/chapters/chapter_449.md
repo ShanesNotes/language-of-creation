@@ -1,0 +1,19 @@
+---
+title: Chapter XXIV. Of the way in which the devils prepare for themselves an entrance
+  into the bodies of those whom they are going to possess.
+author: John Cassian
+work: Institutes and Conferences
+source: NPNF2-11 (CCEL)
+source_url: https://ccel.org/ccel/schaff/npnf211.iv.iv.viii.xxiv.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-24T13:22:16Z'
+no_ingestion_performed: true
+sequence: 449
+---
+
+#### Chapter XXIV.
+
+Of the way in which the devils prepare for themselves an entrance into the bodies of those whom they are going to possess.
+
+It is clear then that unclean spirits cannot make their way into those whose bodies they are going to seize upon, in any other way than by first taking possession of their minds and thoughts. And when they have robbed them of fear and the recollection of God and spiritual meditation, they boldly advance upon them, as if they were dispossessed of all protection and Divine safeguard, and could easily be bound, and then take up their dwelling in them as if in a possession given over to them.

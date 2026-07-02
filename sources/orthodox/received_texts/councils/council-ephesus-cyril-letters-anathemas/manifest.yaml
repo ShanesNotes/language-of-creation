@@ -1,0 +1,129 @@
+saint: Received Church text
+saint_slug: received-church-text
+recognized_by_evidence:
+- source: Received Church text lane
+  url: received_texts/README.md
+  accessed_at: '2026-05-24'
+  evidence: Council of Ephesus material is kept in the received_texts lane as corporate received Church
+    text.
+authorship_tier: tier_d_conciliar_received
+work_title: 'Council of Ephesus: Cyril letters and anathemas'
+work_slug: council-ephesus-cyril-letters-anathemas
+genre: conciliar_text
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: NPNF2-14 (CCEL)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf214.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf214/cache/npnf214.pdf
+source_page_count: 17
+source_page_sha256: 68a99b1e71e5e25b0045e53edd1db6953d086b379426d6a15d621bd831c5e68c
+source_pages:
+- title: The Epistle of Cyril to Nestorius.
+  url: https://ccel.org/ccel/schaff/npnf214.x.v.html
+- title: The Epistle of Cyril to Nestorius with the XII. Anathematisms.
+  url: https://ccel.org/ccel/schaff/npnf214.x.viii.html
+- title: The XII. Anathematisms of St. Cyril Against Nestorius.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.html
+- title: Anathematism I.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.i.html
+- title: Excursus on the Word Θεοτόκος.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.ii.html
+- title: Anathematism II.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.iii.html
+- title: Anathematism III.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.iv.html
+- title: Anathematism IV.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.v.html
+- title: Anathematism V.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.vi.html
+- title: Anathematism VI.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.vii.html
+- title: Anathematism VII.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.viii.html
+- title: Anathematism VIII.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.ix.html
+- title: Anathematism IX.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.x.html
+- title: Excursus on How Our Lord Worked Miracles.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.xi.html
+- title: Anathematism X.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.xii.html
+- title: Anathematism XI.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.xiii.html
+- title: Anathematism XII.
+  url: https://ccel.org/ccel/schaff/npnf214.x.ix.xiv.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf214.pdf
+  sha256: ca9ae14a887441c7b014c83bf2e9b9c3ec29549d849bdf6879e286cdf8da4635
+  bytes: 7025055
+- path: .local/patristics_raw/html_g009/received-church-text/council-ephesus-cyril-letters-anathemas/raw_manifest.json
+  sha256: bc9d533906bf7efa61639b2a12694fc41c1fd1543a672b868ef39912a507b984
+  bytes: 3105
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: f0957a0281a5afe2e6b1f5e7c8ac321b2a62eb36855ae75d8df59bc95f8f63f6
+- path: chapters/chapter_002.md
+  sha256: 4325cfac2f01e882c67c7dd96bba44825db9a386422acb7815f2d9bf4539d66a
+- path: chapters/chapter_004.md
+  sha256: 7c07870c5773af018b4af9644b5c8a5024c5a1443a6705f933c61bf1ed77938d
+- path: chapters/chapter_005.md
+  sha256: 29fc7ccb149f848510c5197ece77d450dc6b7a2b8159fbac77569da6ad4e30f4
+- path: chapters/chapter_006.md
+  sha256: 74a3276268d2935e501729448eeaf6438a518f1e52597e5d1d121139e013e132
+- path: chapters/chapter_007.md
+  sha256: 029f5e0a69857e31c0e47b036d781001ba6481501e789ccf53a50ca07ac959aa
+- path: chapters/chapter_008.md
+  sha256: b386e1415a396dc33f19d983bfb90439d3d3fa14a7ed9323459ce5149df592ec
+- path: chapters/chapter_009.md
+  sha256: 1b590483b639b34026e1d33f9f0c07ce023d85bfa372a2037f5f9a39662ed673
+- path: chapters/chapter_010.md
+  sha256: fa4cca7273acacd7731525fd15ee8b70ece1975e8cefa0f4013ef8069687be70
+- path: chapters/chapter_011.md
+  sha256: 828e9295362fdafc1797a2b81b857bd58559ed0e3d7056483051905e4045d3ee
+- path: chapters/chapter_012.md
+  sha256: 9244baeb031a96586e1ed454894dfd961148a8e7c8f077fa7c346e15fed55e01
+- path: chapters/chapter_013.md
+  sha256: 2645427f091e59e5fac8d565d8fdb65517c9c59a2979f61d6fbf50480f3f0532
+- path: chapters/chapter_014.md
+  sha256: ea2d992ae673a6883170b858ce1227928b67b879ffb7f14a5de10bb2c26432b4
+- path: chapters/chapter_015.md
+  sha256: db852639c9fd9d3a85d5986702567743d0400c5b2745647b37cb28e892644a6b
+- path: chapters/chapter_016.md
+  sha256: b3d2eeac9f257077eac45835dc258c3b1f6419a01ebb85ff4537658c70639ccd
+- path: chapters/chapter_017.md
+  sha256: f43480b6fbc40c27bf7f25535383b81212c84c58f2cf12fb906088558e1a1543
+- path: notes.md
+  sha256: f4be1d77ca568887707e782eb4591211656ce6d7628b12b714fba84ddeaec637
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g018_heading_only_primary_pages_pruned_to_notes
+- g004_dco_patrologia_source_apparatus_moved_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Received conciliar text from public-domain NPNF2-14; focused on Cyril/Nestorius letters
+  and anathemas.
+generated_at: '2026-05-24T13:22:16Z'
+content_qa:
+  heading_only_chapters_pruned: 1
+  checked_at: '2026-05-24T18:44:26Z'
+  run_id: G018
+  g004_dco_patrologia_repair:
+    checked_at: '2026-05-25T00:34:48Z'
+    files_repaired: 5
+    blocks_moved: 6
+    source_review: patristics/DCO_PATROLOGIA_WARNING_REVIEW.md

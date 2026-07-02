@@ -1,0 +1,60 @@
+saint: Gregory of Nyssa
+saint_slug: gregory-of-nyssa
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2026/01/10/100140-saint-gregory-bishop-of-nyssa
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Gregory of Nyssa; this batch records a normally downloadable public CCEL/NPNF
+    source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: Minor Ascetical and Moral Treatises
+work_slug: minor-ascetical-and-moral-treatises
+genre: ascetical_text_collection
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-05 Gregory of Nyssa: Dogmatic Treatises, etc. (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf205.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf205/cache/npnf205.pdf
+source_page_count: 2
+source_page_sha256: 76d9180189c9722c675ad01fce2b400b36ebe0ccf2f97ac0e7b67bc58de20d68
+source_pages:
+- title: On Infants' Early Deaths.
+  url: https://ccel.org/ccel/schaff/npnf205.ix.iii.html
+- title: On Pilgrimages.
+  url: https://ccel.org/ccel/schaff/npnf205.ix.iv.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf205.pdf
+  sha256: bfe197bae23f41dd1e568db0071441f977208fe03321976bc385b804bb42cdfd
+  bytes: 8933704
+- path: .local/patristics_raw/g017/gregory-of-nyssa/minor-ascetical-and-moral-treatises/raw_manifest.json
+  sha256: c51d80b862612b9c77239cdab57c548c518a2d10775384777351a2b633d9ccf0
+  bytes: 650
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: 6302e877ca7dac62181c2020fc329046c79f540ecd523a8e1809dec7dc3c22a5
+- path: chapters/chapter_002.md
+  sha256: e29c7b1debc1183d57596809d4bbe82077ef21a1e7e80ea154eb2d0bd6955813
+- path: notes.md
+  sha256: 07ac70775239208865e475ee51144bbd42f9b4b984e7bd5c8ddc1902b981e731
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct works of Saint Gregory of Nyssa in public-domain NPNF translation; On Virginity
+  is excluded because it was already promoted.
+generated_at: '2026-05-24T17:55:20Z'

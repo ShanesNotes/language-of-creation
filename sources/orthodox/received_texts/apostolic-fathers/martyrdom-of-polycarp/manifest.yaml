@@ -1,0 +1,194 @@
+saint: Received Church text
+saint_slug: received-church-text
+recognized_by_evidence:
+- source: Orthodox Phronema received_texts lane
+  url: received_texts/README.md
+  accessed_at: '2026-05-26'
+  evidence: The received_texts lane is for conciliar, apostolic, liturgical, and other ecclesial texts
+    received by the Orthodox Church.
+authorship_tier: tier_c_received_collection
+work_title: Martyrdom of Polycarp
+work_slug: martyrdom-of-polycarp
+genre: martyr_act
+language_original: grc
+language_text: en
+translator: ANF editors
+edition: Ante-Nicene Fathers, Vol. I (CCEL)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/anf01.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/anf01/cache/anf01.pdf
+source_page_count: 23
+source_page_sha256: f83401393d6f7929ef2a6a4fa9703a67425c08eeba49968b815ee02fc3ba0467
+source_pages:
+- title: The Martyrdom of Polycarp
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.html
+- title: Chapter I.—Subject of which we write.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.i.html
+- title: Chapter II.—The wonderful constancy of the martyrs.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.ii.html
+- title: Chapter III.—The constancy of Germanicus. The death of Polycarp is demanded.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.iii.html
+- title: Chapter IV.—Quintus the apostate.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.iv.html
+- title: Chapter V.—The departure and vision of Polycarp.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.v.html
+- title: Chapter VI.—Polycarp is betrayed by a servant.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.vi.html
+- title: Chapter VII.—Polycarp is found by his pursuers.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.vii.html
+- title: Chapter VIII.—Polycarp is brought into the city.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.viii.html
+- title: Chapter IX.—Polycarp refuses to revile Christ.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.ix.html
+- title: Chapter X.—Polycarp confesses himself a Christian.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.x.html
+- title: Chapter XI.—No threats have any effect on Polycarp.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.xi.html
+- title: Chapter XII.—Polycarp is sentenced to be burned.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.xii.html
+- title: Chapter XIII.—The funeral pile is erected.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.xiii.html
+- title: Chapter XIV.—The prayer of Polycarp.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.xiv.html
+- title: Chapter XV.—Polycarp is not injured by the fire.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.xv.html
+- title: Chapter XVI.—Polycarp is pierced by a dagger.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.xvi.html
+- title: Chapter XVII.—The Christians are refused Polycarp’s body.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.xvii.html
+- title: Chapter XVIII.—The body of Polycarp is burned.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.xviii.html
+- title: Chapter XIX.—Praise of the martyr Polycarp.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.xix.html
+- title: Chapter XX.—This epistle is to be transmitted to the brethren.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.xx.html
+- title: Chapter XXI.—The date of the martyrdom.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.xxi.html
+- title: Chapter XXII.—Salutation.
+  url: https://ccel.org/ccel/schaff/anf01.iv.iv.xxii.html
+accessed_at: '2026-05-26'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/G014-RECEIVED-APOSTOLIC-FATHERS-ANF01-CCEL/received_texts/received-church-text/martyrdom-of-polycarp/raw_manifest.json
+  sha256: 38dcdebf7343273cd0c2e317b431b53578b80ecb393c3f78422a500179d56121
+  bytes: 5044
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: 5a5240838deb93fc7de913fa116854467bb2b8d566487492d2bd5b8c1ff3a673
+- path: chapters/chapter_002.md
+  sha256: 4abe30823a568f4668dfdfa8e85e6415ac389991dd738df2e2bb3bd61f690175
+- path: chapters/chapter_003.md
+  sha256: 6984e5515de68b18b9ddf62561216f00eef9b65ad01a238b9b4804427b2e7168
+- path: chapters/chapter_004.md
+  sha256: 9d4b179263a46e0f0687e0821fcaae04781ff8ddc54567175efa6965cc1da56a
+- path: chapters/chapter_005.md
+  sha256: a9e915f45c66822a2027a193fb6db153e00c26b6631ebf1e4be42b222546e8d3
+- path: chapters/chapter_006.md
+  sha256: 5f59e913e80faba21a21a3e64a74484fa5b0fa2ddf304f2ff5f6e2733bfe3c67
+- path: chapters/chapter_007.md
+  sha256: 9e060600f93eff6fa5c3b63010ff06b6c3f8249de392d6dfd952709022399383
+- path: chapters/chapter_008.md
+  sha256: bda0e0068a0ddc62b5225b3007b850bad47291ac533c8d43e5cce9b253dc20ca
+- path: chapters/chapter_009.md
+  sha256: e43d797dec13ed00fd58765d8ab7fd3c34ea38d1e5befda504c446a72a805aff
+- path: chapters/chapter_010.md
+  sha256: d5fba2950562e9df123d08d958c9e725548e79bd537b419ab737cbb5e82fa923
+- path: chapters/chapter_011.md
+  sha256: 157636ccef5feaad1a396223db6e47f8aab89115ea4abaf64f2091315c58a5b8
+- path: chapters/chapter_012.md
+  sha256: e2e386e923a3f83e08c6bcef177446be0ea135ed5467f95fdd04b667be0e591f
+- path: chapters/chapter_013.md
+  sha256: aa8ab9d627d4bf803e00cdf8370a824753bc078147a587e334bd1ddf6255a30f
+- path: chapters/chapter_014.md
+  sha256: 27a4a2f58926343f94f1d03c1c0db3ba959fc052108304695f508353d6c8b8e1
+- path: chapters/chapter_015.md
+  sha256: 8df05e687932f09486acaf34835df96c5e48bf388c04f0ba501c9672130abef2
+- path: chapters/chapter_016.md
+  sha256: b223fbffe24651f6a9126e921406ed61d3074f1468bfc86fdc5a885c86e8d0cd
+- path: chapters/chapter_017.md
+  sha256: a9777462a66c00d9187d9cfcc4bc9cb0a3614cf1c1f5c08584d6ceed7b2d4b53
+- path: chapters/chapter_018.md
+  sha256: 6b46d86b611ca2d21030a1cdf0a85c899087732a2223084b158ddf5e7cc54d37
+- path: chapters/chapter_019.md
+  sha256: 6da28e0da0bfa99434e3ecec4d6b02015102952f8479684caa35d7b61628dd64
+- path: chapters/chapter_020.md
+  sha256: e86b24a0ec2727fb35f068a9a0ab3e6a9a0fdf36f3d1d220f1fd191609919ab1
+- path: chapters/chapter_021.md
+  sha256: 2cf6cb777f302f6a9d720df6f452352c19f20631ea1c11a2e5a8a0e910a3754f
+- path: chapters/chapter_022.md
+  sha256: 6980b66cb192ddc972200ac79b0b9f62e44efd1b770b6d686edd14d4cd9783af
+- path: chapters/chapter_023.md
+  sha256: 174d5ff8947253058ba9306c59e32c0bdac2523cedacccf7ee385fdd698a627b
+- path: notes.md
+  sha256: 99eb34412560bc67e9466a0d575f91533b5527f2715c28c343102db15509824d
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g015_source_depth_page_set_anchor_recorded
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Received Apostolic Fathers martyr text as transmitted in the public-domain ANF I CCEL
+  source layer.
+generated_at: '2026-05-26T05:51:01Z'
+source_depth:
+  source_edition_anchors:
+  - anchor_id: G015-SD-MARTYRDOM-POLYCARP-ANF01-PAGESET
+    candidate_id: CAND-0155
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    source_spec: patristics/source_specs/g014-received-apostolic-fathers-anf01-ccel.yaml
+    manifest_path: received_texts/apostolic-fathers/martyrdom-of-polycarp/manifest.yaml
+    work_title: Martyrdom of Polycarp
+    type: source_page_set_anchor
+    source_family: ccel_anf01_pageset
+    source_title: Martyrdom of Polycarp in Ante-Nicene Fathers, Vol. I (CCEL page set)
+    language: en
+    original_language: grc
+    source_url: https://ccel.org/ccel/schaff/anf01.iv.iv.html
+    source_page_count: 23
+    source_pages_count_in_manifest: 23
+    source_pages_count_in_raw_manifest: 23
+    source_page_sha256: f83401393d6f7929ef2a6a4fa9703a67425c08eeba49968b815ee02fc3ba0467
+    raw_manifest_source_sha256: f83401393d6f7929ef2a6a4fa9703a67425c08eeba49968b815ee02fc3ba0467
+    local_raw_path: .local/patristics_raw/G014-RECEIVED-APOSTOLIC-FATHERS-ANF01-CCEL/received_texts/received-church-text/martyrdom-of-polycarp/raw_manifest.json
+    sha256: 38dcdebf7343273cd0c2e317b431b53578b80ecb393c3f78422a500179d56121
+    bytes: 5044
+    raw_exists: true
+    raw_manifest_sha256_matches: true
+    raw_manifest_bytes_match: true
+    raw_manifest_no_ingestion_performed: true
+    source_pages_match: true
+    source_sha256_matches: true
+    raw_files_count: 23
+    local_raw_files:
+    - path: .local/patristics_raw/G014-RECEIVED-APOSTOLIC-FATHERS-ANF01-CCEL/received_texts/received-church-text/martyrdom-of-polycarp/raw_manifest.json
+      exists: true
+      sha256: 38dcdebf7343273cd0c2e317b431b53578b80ecb393c3f78422a500179d56121
+      bytes: 5044
+      manifest_sha256: 38dcdebf7343273cd0c2e317b431b53578b80ecb393c3f78422a500179d56121
+      manifest_bytes: 5044
+    notes: 'G015 page-set source-depth anchor: existing local raw_manifest verified; cleaned bodies preserved;
+      no source-body ingestion, embeddings, graph integration, DuckDB import, R1 extraction, production
+      retrieval registration, semantic/retrieval chunking, downstream consumption, canon promotion, split-repo
+      creation, or access-control bypass.'
+    added_at: '2026-05-26T06:14:32Z'
+    no_ingestion_performed: true
+    hard_prohibitions_preserved: true
+  g015_source_depth_anchors_wave_ii:
+  - anchor_id: G015-SD-MARTYRDOM-POLYCARP-ANF01-PAGESET
+    candidate_id: CAND-0155
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    recorded_at: '2026-05-26T06:14:32Z'
+    quality_status: pass
+    status: source_page_set_anchor_recorded_existing_text_preserved
+    no_text_body_changed: true
+    no_ingestion_performed: true

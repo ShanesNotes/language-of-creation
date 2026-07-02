@@ -1,0 +1,128 @@
+campaign_id: G006-WAVE-A-ANF05-HIPPOLYTUS-CYPRIAN-CCEL
+title: G006 Wave A ANF V Hippolytus and Cyprian CCEL declarations
+description: Declaration-only source-spec wave for four G004 ready_source_spec rows
+  in CCEL ANF V. It proves page selection only; execution is deferred to G007 or later.
+defaults:
+  lane: patristics
+  adapter: ccel_toc
+  recognized_by_evidence:
+  - source: OCA Lives of the Saints / G004 backlog audit
+    url: https://www.oca.org/saints/lives
+    accessed_at: '2026-05-26'
+    evidence: Candidate was retained in the Orthodox patristic backlog and classified
+      ready_source_spec before this declaration wave; exact saint-page refinement
+      is deferred to source-depth review.
+  language_text: en
+  translation_context: western_public_domain_translation
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+works:
+- candidate_id: CAND-0091
+  saint: Hippolytus of Rome
+  saint_slug: hippolytus-of-rome
+  authorship_tier: tier_a_direct
+  work_title: Refutation of All Heresies
+  work_slug: refutation-of-all-heresies
+  genre: anti_heresy_treatise
+  language_original: grc
+  translator: ANF editors
+  edition: ANF05 (CCEL public-domain source layer)
+  confidence: medium
+  source_urls:
+  - https://ccel.org/ccel/schaff/anf05.toc.html
+  download_urls:
+  - https://ccel.org/ccel/s/schaff/anf05/cache/anf05.pdf
+  target_dir: patristics/hippolytus-of-rome/refutation-of-all-heresies
+  attribution_note: Ready source-spec candidate from https://ccel.org/ccel/schaff/anf05.toc.html;
+    declaration only in G006, with no campaign execution or source-body ingestion.
+  reason: G006 source-spec wave A declaration from G004 ready_source_spec backlog;
+    list output must be reviewed before any future campaign execution.
+  source:
+    toc_url: https://ccel.org/ccel/schaff/anf05.toc.html
+    include_prefixes:
+    - anf05.iii.iii
+    include_exact: true
+    min_extra_segments: 1
+    skip_aux: true
+- candidate_id: CAND-0092
+  saint: Hippolytus of Rome
+  saint_slug: hippolytus-of-rome
+  authorship_tier: tier_a_direct
+  work_title: On Christ and Antichrist
+  work_slug: on-christ-and-antichrist
+  genre: eschatological_treatise
+  language_original: grc
+  translator: ANF editors
+  edition: ANF05 (CCEL public-domain source layer)
+  confidence: medium
+  source_urls:
+  - https://ccel.org/ccel/schaff/anf05.toc.html
+  download_urls:
+  - https://ccel.org/ccel/s/schaff/anf05/cache/anf05.pdf
+  target_dir: patristics/hippolytus-of-rome/on-christ-and-antichrist
+  attribution_note: Ready source-spec candidate from https://ccel.org/ccel/schaff/anf05.toc.html;
+    declaration only in G006, with no campaign execution or source-body ingestion.
+  reason: G006 source-spec wave A declaration from G004 ready_source_spec backlog;
+    list output must be reviewed before any future campaign execution.
+  source:
+    toc_url: https://ccel.org/ccel/schaff/anf05.toc.html
+    include_prefixes:
+    - anf05.iii.iv.ii.i
+    include_exact: true
+    min_extra_segments: 0
+    skip_aux: true
+- candidate_id: CAND-0093
+  saint: Cyprian of Carthage
+  saint_slug: cyprian-of-carthage
+  authorship_tier: tier_a_direct
+  work_title: Epistles
+  work_slug: epistles
+  genre: letter_collection
+  language_original: lat
+  translator: ANF editors
+  edition: ANF05 (CCEL public-domain source layer)
+  confidence: medium
+  source_urls:
+  - https://ccel.org/ccel/schaff/anf05.toc.html
+  download_urls:
+  - https://ccel.org/ccel/s/schaff/anf05/cache/anf05.pdf
+  target_dir: patristics/cyprian-of-carthage/epistles
+  attribution_note: Ready source-spec candidate from https://ccel.org/ccel/schaff/anf05.toc.html;
+    declaration only in G006, with no campaign execution or source-body ingestion.
+  reason: G006 source-spec wave A declaration from G004 ready_source_spec backlog;
+    list output must be reviewed before any future campaign execution.
+  source:
+    toc_url: https://ccel.org/ccel/schaff/anf05.toc.html
+    include_prefixes:
+    - anf05.iv.iv
+    include_exact: true
+    min_extra_segments: 1
+    skip_aux: true
+- candidate_id: CAND-0094
+  saint: Cyprian of Carthage
+  saint_slug: cyprian-of-carthage
+  authorship_tier: tier_a_direct
+  work_title: Treatises
+  work_slug: treatises
+  genre: treatise_collection
+  language_original: lat
+  translator: ANF editors
+  edition: ANF05 (CCEL public-domain source layer)
+  confidence: medium
+  source_urls:
+  - https://ccel.org/ccel/schaff/anf05.toc.html
+  download_urls:
+  - https://ccel.org/ccel/s/schaff/anf05/cache/anf05.pdf
+  target_dir: patristics/cyprian-of-carthage/treatises
+  attribution_note: Ready source-spec candidate from https://ccel.org/ccel/schaff/anf05.toc.html;
+    declaration only in G006, with no campaign execution or source-body ingestion.
+  reason: G006 source-spec wave A declaration from G004 ready_source_spec backlog;
+    list output must be reviewed before any future campaign execution.
+  source:
+    toc_url: https://ccel.org/ccel/schaff/anf05.toc.html
+    include_prefixes:
+    - anf05.iv.v
+    include_exact: true
+    min_extra_segments: 1
+    skip_aux: true

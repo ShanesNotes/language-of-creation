@@ -1,0 +1,73 @@
+saint: Cyril of Alexandria
+saint_slug: cyril-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/0202/01/18/100220-saint-cyril-archbishop-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Saint Cyril, Archbishop of Alexandria, with Saints Athanasius and Cyril on
+    January 18.
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/0200/06/09/101595-saint-cyril-archbishop-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Saint Cyril, Archbishop of Alexandria, on June 9 and identifies him as a
+    champion of Orthodoxy and great teacher of the Church.
+authorship_tier: tier_a_direct
+work_title: Against the Synousiasts (Fragments)
+work_slug: against-the-synousiasts-fragments
+genre: dogmatic_fragments
+language_original: grc
+language_text: en
+translator: P. E. Pusey
+edition: A Library of Fathers of the Holy Catholic Church, vol. 47 (Oxford, 1881), pp.363-377, transcribed
+  at Tertullian.org
+translation_context: western_public_domain_translation
+source_urls:
+- https://www.tertullian.org/fathers/cyril_against_synousiasts_01_text.htm
+download_urls:
+- https://www.tertullian.org/fathers/cyril_against_synousiasts_01_text.htm
+source_page_count: 1
+promoted_section_count: 1
+source_page_sha256: defffa726f1cfa73332af745704614823979b415428c916fc1c60c32fe0bb522
+source_pages:
+- title: Cyril of Alexandria, Against the Synousiasts (fragments), LFC 47 (1881) pp.363-377.
+  url: https://www.tertullian.org/fathers/cyril_against_synousiasts_01_text.htm
+  local_path: .local/patristics_raw/g016/cyril-of-alexandria/against-the-synousiasts-fragments/against-the-synousiasts-fragments.html
+  promoted_to_body: true
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/g016/cyril-of-alexandria/against-the-synousiasts-fragments/against-the-synousiasts-fragments.html
+  sha256: defffa726f1cfa73332af745704614823979b415428c916fc1c60c32fe0bb522
+  bytes: 40356
+  role: source_cache
+- path: .local/patristics_raw/g016/cyril-of-alexandria/against-the-synousiasts-fragments/raw_manifest.json
+  sha256: 16791e93bae296b60c666563f55580fefc8b98289ec29f2b05f96a2da62325a4
+  bytes: 548
+  role: raw_page_manifest
+cleaned_files:
+- path: chapters/chapter_001-opening-fragment.md
+  sha256: a5808ee1c08bb7d43e43b754490f3bb7c4c4b176bc14ea91167c5513c8ffdb81
+  role: patristic_body
+- path: notes.md
+  sha256: 05c0c109318f472252f15a427467aaf2ccd55b93b8327ed64174886f2b2d610d
+  role: source_boundary_notes
+cleanup_status: cleaned
+cleanup_operations:
+- tertullian_public_html_downloaded
+- navigation_chrome_removed
+- source_headers_separated
+- editorial_notes_and_footnotes_separated
+- page_markers_removed
+- markdown_normalized
+- manifest_added
+notes_policy: source headers, editor/translator notes, footnotes, and page headings separated from patristic
+  body
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+candidate_id: CAND-0049
+future_ingestion_policy: Use only cleaned chapter files as prepared body; keep notes.md as source-boundary
+  notes.
+generated_at: '2026-05-24T17:37:46Z'

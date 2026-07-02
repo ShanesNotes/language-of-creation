@@ -1,0 +1,69 @@
+saint: Methodius of Olympus
+saint_slug: methodius-of-olympus
+recognized_by_evidence:
+- source: OCA Lives of the Saints / G004 backlog audit
+  url: https://www.oca.org/saints/lives
+  accessed_at: '2026-05-26'
+  evidence: Candidate was retained in the Orthodox patristic backlog and classified ready_source_spec
+    before this declaration wave; exact saint-page refinement is deferred to source-depth review.
+authorship_tier: tier_a_direct
+work_title: From the Discourse on the Resurrection
+work_slug: discourse-on-the-resurrection-fragments
+genre: fragment_collection
+language_original: grc
+language_text: en
+translator: ANF editors
+edition: ANF06 (CCEL public-domain source layer)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/anf06.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/anf06/cache/anf06.pdf
+source_page_count: 6
+source_page_sha256: 4c178bce772217b1c30eb0fb40a0904222ef01e1e14f7c50da75549edfe1b59e
+source_pages:
+- title: Part I.
+  url: https://ccel.org/ccel/schaff/anf06.xi.v.i.html
+- title: From the Discourse on the Resurrection.
+  url: https://ccel.org/ccel/schaff/anf06.xi.v.iii.i.html
+- title: The Second Discourse on the Resurrection.
+  url: https://ccel.org/ccel/schaff/anf06.xi.v.ii.html
+- title: A Synopsis of Some Apostolic Words from the Same Discourse.
+  url: https://ccel.org/ccel/schaff/anf06.xi.v.iii.ii.html
+- title: Part III.
+  url: https://ccel.org/ccel/schaff/anf06.xi.v.iii.html
+- title: From the Discourse on the Resurrection.
+  url: https://ccel.org/ccel/schaff/anf06.xi.v.html
+accessed_at: '2026-05-26'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/G006-WAVE-A-ANF06-METHODIUS-ALEXANDRIANS-CCEL/patristics/methodius-of-olympus/discourse-on-the-resurrection-fragments/raw_manifest.json
+  sha256: 470e16b9e00ee5b76de8b546d179334dbbfc78ab47d8bc35880102426f6c23da
+  bytes: 1409
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: 36fc39c7ab0a3701dea73eb5e4a89157f5951302802943247aa6f2597b6208b8
+- path: chapters/chapter_002.md
+  sha256: e450301e45ec44a3a5b04cd69ff73ac4facbae2ccdcd3e52cf15c744a5bed729
+- path: chapters/chapter_003.md
+  sha256: b9f6d1dd00436a8cdc983205b0f1e36b078b1884ee4ef8d6ead1fd3054657e89
+- path: chapters/chapter_004.md
+  sha256: 3ae09100371e41f36e276c0a3261fa105aa9c6f224f68b723ce3df01a341565c
+- path: notes.md
+  sha256: 13a7bf8e49e3b060e09d545889c6abf0e850a5fa69a49fbc02dc113083a1d4ef
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Ready source-spec candidate from https://ccel.org/ccel/schaff/anf06.toc.html; declaration
+  only in G006, with no campaign execution or source-body ingestion.
+generated_at: '2026-05-26T04:16:16Z'

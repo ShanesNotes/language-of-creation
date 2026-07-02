@@ -1,0 +1,20 @@
+---
+title: Source of the Heresy of Noetus; Cleomenes His Disciple; Its Appearance at Rome
+  During the Episcopates of Zephyrinus and Callistus; Noetianism Opposed at Rome by
+  Hippolytus.
+author: Hippolytus of Rome
+work: Refutation of All Heresies
+source: ANF05 (CCEL public-domain source layer)
+source_url: https://ccel.org/ccel/schaff/anf05.iii.iii.vii.iii.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-26T04:02:58Z'
+no_ingestion_performed: true
+sequence: 16
+---
+
+# Source of the Heresy of Noetus; Cleomenes His Disciple; Its Appearance at Rome During the Episcopates of Zephyrinus and Callistus; Noetianism Opposed at Rome by Hippolytus.
+
+Chapter II.—Source of the Heresy of Noetus; Cleomenes His Disciple; Its Appearance at Rome During the Episcopates of Zephyrinus and Callistus; Noetianism Opposed at Rome by Hippolytus.
+
+There has appeared one, Noetus by name, and by birth a native of Smyrna. This person introduced a heresy from the tenets of Heraclitus. Now a certain man called Epigonus becomes his minister and pupil, and this person during his sojourn at Rome disseminated his godless opinion. But Cleomenes, who had become his disciple, an alien both in way of life and habits from the Church, was wont to corroborate the (Noetian) doctrine. At that time, Zephyrinus imagines that he administers the affairs of the Church—an uninformed and shamefully corrupt man. And he, being persuaded by proffered gain, was accustomed to connive at those who were present for the purpose of becoming disciples of Cleomenes. But (Zephyrinus) himself, being in process of time enticed away, hurried headlong into the same opinions; and he had Callistus as his adviser, and a fellow-champion of these wicked tenets. But the life of this (Callistus), and the heresy invented by him, I shall after a little explain. The school of these heretics during the succession of such bishops, continued to acquire strength and augmentation, from the fact that Zephyrinus and Callistus helped them to prevail. Never at any time, however, have we been guilty of collusion with them; but we have frequently offered them opposition, and have refuted them, and have forced them reluctantly to acknowledge the truth. And they, abashed and constrained by the truth, have confessed their errors for a short period, but after a little, wallow once again in the same mire.

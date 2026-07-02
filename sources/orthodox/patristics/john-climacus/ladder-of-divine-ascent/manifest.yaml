@@ -1,0 +1,157 @@
+saint: John Climacus
+saint_slug: john-climacus
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/all-lives/2022/03/30
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Venerable John Climacus of Sinai, author of The Ladder.
+authorship_tier: tier_a_direct
+work_title: The Ladder of Divine Ascent
+work_slug: ladder-of-divine-ascent
+genre: ascetical_text
+language_original: grc
+language_text: en
+translator: Archimandrite Lazarus Moore
+edition: Lazarus Moore translation PDF (Orthodox Europe mirror)
+translation_context: user_rights_approved_public_direct_pdf
+source_urls: &id001
+- https://orthodox-europe.org/wp-content/uploads/2020/03/Ladder-of-Divine-Ascent-English.pdf
+download_urls: *id001
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 1
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/g010/john-climacus/ladder-of-divine-ascent-english.pdf
+  sha256: d9640e77050ac612bd3502ebea1310fd4541d2794a3af29c4c4aee79bd4200ac
+  bytes: 1055628
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g010/john-climacus/ladder-of-divine-ascent-english.txt
+  sha256: db8c62948d32745e241235de309bc9ba0be2e992ecd4081686679085af456c02
+  bytes: 485179
+  role: g010_local_first_source_depth_sidecar
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: d453fee1df24f549dc15127610c0ee7a9b91f400f4e41d78f5804c5bd940362a
+- path: chapters/chapter_002.md
+  sha256: 67cba559afea53646128652bf087beaac33565d62486be4f5e484f8d6339f79b
+- path: chapters/chapter_003.md
+  sha256: 92399355841a0de8a5c9485f4910ee6980fb4dfda6ff2f93cca7be86f5695b7d
+- path: chapters/chapter_004.md
+  sha256: 4b45ce5206ed95c9593a0620f4c15f1ad967bc1db6bbdff0dafabae4852c8132
+- path: chapters/chapter_005.md
+  sha256: c2347edcf8e83c7c0d9c02558eab89215578ccc6c70e6f31b400976603a77552
+- path: chapters/chapter_006.md
+  sha256: 22aa058935e7c9fded08d83f188af4b57e916d247cc0e6ff96c558ea23582cba
+- path: chapters/chapter_007.md
+  sha256: 41012f346a37c6e6bdc7801ebb11f36845ae5b54fbcc2851bf2a8bc3c36db7d7
+- path: chapters/chapter_008.md
+  sha256: cb4e90a9e3092d44d472545c099d8add54dc57618d0a1a4783b027b3218a54f6
+- path: chapters/chapter_009.md
+  sha256: 3c51b061f150d2aea08dab484fb9ceb84975525ff01aaaf1af8388a1b4dad93c
+- path: chapters/chapter_010.md
+  sha256: 0cc25578d31af61c8b9f54ac8550e3f8f0f2e914841f874bddd0cd6d3fee0442
+- path: chapters/chapter_011.md
+  sha256: 35858b6d2ea1ac63a59f6197041b4c11f0682541e0ae298388e1b8c01414eef3
+- path: chapters/chapter_012.md
+  sha256: 58c60f918edd19f331081d40a66222b509fb9887314b83c19bc281ffdf125f16
+- path: chapters/chapter_013.md
+  sha256: 4a0b8a18fe838a2d7d3bc2c167e6281176f4e0ab9cb71c1458fa549507f1b4ad
+- path: chapters/chapter_014.md
+  sha256: 73f9594f7cfc038771bff44afa1a38e4a95423b11e6a504c772a42c8b2ce4f7e
+- path: chapters/chapter_015.md
+  sha256: fe82e0f2a0e569ce1b73a2895a9bd3ce1dcc972fe56e521cf57987e3c2804be7
+- path: chapters/chapter_016.md
+  sha256: 55c71d59e028adfbbd4b9bac2947b36d6d07f3df204e2a53e4210215f3d8f3c2
+- path: chapters/chapter_017.md
+  sha256: 856018d235f264384bb8472d44309a087731fca903615087a43d368b9eb8e1ab
+- path: chapters/chapter_018.md
+  sha256: 70d0a5b4b841a3a0c05d87414fdd2eb96cc3173fccf9756a2e89fd846fa5777e
+- path: chapters/chapter_019.md
+  sha256: fd700304800c9e8681ea5fea0c65f09ba05f1ef6cac89505013069b2d796c123
+- path: chapters/chapter_020.md
+  sha256: faf884a57b56984b5257d40749a9cade30b9477373b243dc1af2f37d566dc7fa
+- path: chapters/chapter_021.md
+  sha256: 58226dccb1216e191925e4a538d104fc7e23031758b473cecd351a4603207d62
+- path: chapters/chapter_022.md
+  sha256: ee6c2485433e358e8a1a27e1243179487f49188acacffaa87cdebdaaa54282f2
+- path: chapters/chapter_023.md
+  sha256: 4ca5a428ca464d939d98ab33df2af5ad84bdba0ad754486d3226faf66cc5b79b
+- path: chapters/chapter_024.md
+  sha256: ec956290bbbdd7d8c9ce2e1edfa4a5e0b4c627d126aeffca0c897732ad1c5a22
+- path: chapters/chapter_025.md
+  sha256: ba8676f9b2a4d5c157c904c980c8f0aab53298ac995e5e8e7bb29f3f98821c18
+- path: chapters/chapter_026.md
+  sha256: 6e9036d77c3fdfe8ed16f13e7ba6d0c9a77417514ba58490d2bf992efe5b5540
+- path: chapters/chapter_027.md
+  sha256: b9a08157a13c637c5993e115f674a06243dd078c5e87a9e9bbda967fe266806d
+- path: chapters/chapter_028.md
+  sha256: e85f561f5c740e3576de00998c89e2083bbfde2fc965772d630bcb25fd0119d5
+- path: chapters/chapter_029.md
+  sha256: bf157f618a60415a2e2be77a65eebcf494ec9350bc4e6caaabd377342fc8b0c0
+- path: chapters/chapter_030.md
+  sha256: 0db464576f70a1d6ca70fcc0c374da1d13fdad9ee50fda5efc7b15d743a537b7
+- path: notes.md
+  sha256: 163c225b46856d408afaf38bd620891764aff27ad7c75e0cdee65234f8982586
+cleanup_status: cleaned
+cleanup_operations:
+- direct_pdf_downloaded
+- pdftotext_layout
+- thirty_steps_split
+- page_numbers_removed
+- markdown_normalized
+- g010_local_first_source_depth_mapping_recorded
+notes_policy: source notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+generated_at: '2026-05-24T14:41:08Z'
+source_depth:
+  g010_local_first_cleanup_wave:
+  - candidate_id: CAND-0137
+    campaign_id: G010-PRIORITY-LOCAL-FIRST
+    source_spec: patristics/source_specs/g009-wave-b-ascetical-collection-local-source-depth.yaml
+    source_campaign_id: G009-WAVE-B-ASCETICAL-COLLECTION-LOCAL-SOURCE-DEPTH
+    work_title: Ladder of Divine Ascent source-depth and step-boundary review
+    type: local_first_source_depth_mapping
+    review_status: existing_clean_text_preserved_source_depth_attested
+    source_urls:
+    - https://orthodox-europe.org/wp-content/uploads/2020/03/Ladder-of-Divine-Ascent-English.pdf
+    selected_pages:
+    - title: Ladder source PDF landing
+      url: https://orthodox-europe.org/wp-content/uploads/2020/03/Ladder-of-Divine-Ascent-English.pdf
+    local_raw_files:
+    - path: .local/patristics_raw/g010/john-climacus/ladder-of-divine-ascent-english.pdf
+      exists: true
+      sha256: d9640e77050ac612bd3502ebea1310fd4541d2794a3af29c4c4aee79bd4200ac
+      bytes: 1055628
+    - path: .local/patristics_raw/g010/john-climacus/ladder-of-divine-ascent-english.txt
+      exists: true
+      sha256: db8c62948d32745e241235de309bc9ba0be2e992ecd4081686679085af456c02
+      bytes: 485179
+    notes_policy: source-depth declaration only; later execution must preserve existing notes/editorial
+      boundaries
+    recorded_at: '2026-05-26T05:03:26Z'
+    no_ingestion_performed: true
+g010_local_first_cleanup:
+  campaign_id: G010-PRIORITY-LOCAL-FIRST
+  candidate_id: CAND-0137
+  source_spec: patristics/source_specs/g009-wave-b-ascetical-collection-local-source-depth.yaml
+  status: source_depth_attested_existing_clean_text_preserved
+  recorded_at: '2026-05-26T05:03:26Z'
+  no_text_body_changed: true
+  no_ingestion_performed: true
+g012_ascetical_source_inventory:
+  campaign_id: G012-ASCETICAL-SOURCE-INVENTORY
+  status: manifested_source_depth_attested_step_boundary_review_ready
+  recorded_at: '2026-05-26T05:24:00Z'
+  chapter_count: 30
+  source_depth_entries: 1
+  notes_boundary_status: needs_later_footnote_separation_review
+  footnote_like_line_count: 117
+  attribution_caveat: Tier A direct saint-authored ascetical text; source-depth sidecars attest the local
+    PDF/text layer, but inline source footnotes still need a later notes-boundary pass before any downstream
+    use.
+  next_action: spotproof step boundaries and move source footnotes to notes.md in a later reviewed cleanup
+    story.
+  no_ingestion_performed: true

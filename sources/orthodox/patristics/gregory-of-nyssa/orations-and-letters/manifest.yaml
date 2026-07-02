@@ -1,0 +1,138 @@
+saint: Gregory of Nyssa
+saint_slug: gregory-of-nyssa
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2026/01/10/100140-saint-gregory-bishop-of-nyssa
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Gregory of Nyssa; this batch records a normally downloadable public CCEL/NPNF
+    source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: Orations and Letters
+work_slug: orations-and-letters
+genre: oration_letter_collection
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-05 Gregory of Nyssa: Dogmatic Treatises, etc. (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf205.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf205/cache/npnf205.pdf
+source_page_count: 21
+source_page_sha256: 28420e5950ea3c8800b6dd694e22f92de3c573bc4e5890e4e98c500cbe43fb98
+source_pages:
+- title: Funeral Oration on Meletius.
+  url: https://ccel.org/ccel/schaff/npnf205.xii.ii.html
+- title: On the Baptism of Christ.
+  url: https://ccel.org/ccel/schaff/npnf205.xii.iii.html
+- title: Letters.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.html
+- title: To Eusebius.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.ii.html
+- title: To the City of Sebasteia.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.iii.html
+- title: To Ablabius.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.iv.html
+- title: To Cynegius.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.v.html
+- title: A Testimonial.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.vi.html
+- title: To Stagirius.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.vii.html
+- title: To a Friend.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.viii.html
+- title: To a Student of the Classics.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.ix.html
+- title: An Invitation.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.x.html
+- title: To Libanius.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.xi.html
+- title: To Libanius.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.xii.html
+- title: On his work against Eunomius.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.xiii.html
+- title: To the Church at Nicomedia.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.xiv.html
+- title: To the Bishop of Melitene.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.xv.html
+- title: To Adelphius the Lawyer.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.xvi.html
+- title: To Amphilochius.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.xvii.html
+- title: To Eustathia, Ambrosia, and Basilissa.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.xviii.html
+- title: To Flavian.
+  url: https://ccel.org/ccel/schaff/npnf205.xiii.xix.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf205.pdf
+  sha256: bfe197bae23f41dd1e568db0071441f977208fe03321976bc385b804bb42cdfd
+  bytes: 8933704
+- path: .local/patristics_raw/g017/gregory-of-nyssa/orations-and-letters/raw_manifest.json
+  sha256: 36129e4cc9a8b2dbca27bae3bbde07e23e1023a9013738e695464c9ced7d4e0b
+  bytes: 3511
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: cbdee8edd1ad5ef73d6903cd0d9e20f247793538d48e79b1b85036fee2970d26
+- path: chapters/chapter_002.md
+  sha256: d90d2eb3a18ea79b0f5ea4373ad30393935e384461f9889dea5159b74de05445
+- path: chapters/chapter_004.md
+  sha256: 66e9110fb7a649c2f3e0a650263854c87a33b8e4d19026d8b2b253af603fc643
+- path: chapters/chapter_005.md
+  sha256: 21eb76b53d442e3820a805474f38e0dd5c8494678681eea580bddda75b34856d
+- path: chapters/chapter_006.md
+  sha256: a1545c0177f29d8352fff430b81963e2a5b2ffbcbb02d478c4b3ee69cb65dd40
+- path: chapters/chapter_007.md
+  sha256: c9ba81e875e477bc23084ec2dc2c4c1769fb9758b72cf2aa83b197e926bbec88
+- path: chapters/chapter_008.md
+  sha256: 540f2b9c6e89a1be997dafc272e1f6253284fbbd1264e927a92d499b3d270fbe
+- path: chapters/chapter_009.md
+  sha256: e85f3de648359ea0a7c2f3c894efb1d9926141751edc46d10ed35afe6858d653
+- path: chapters/chapter_010.md
+  sha256: cdea91fc1695c82075ade5f8124fbd5d3023e0bd3cecf27d25d317b2cd134616
+- path: chapters/chapter_011.md
+  sha256: de94c38eec8438b649741729f8793e43a94a276c9cac70abd76b9c8a0782cc94
+- path: chapters/chapter_012.md
+  sha256: c263b3dec61b0ea15471bdc0292083a7ddd14b28b3fe202e460aee0c89e9fd12
+- path: chapters/chapter_013.md
+  sha256: 79a1df03c896be82404ab53bedfd581092cac369694c81ee158ab54084ed9f26
+- path: chapters/chapter_014.md
+  sha256: c27615725d6848acc34cc3a20c70b6ec2252cdeb808eed609f7df81d32945228
+- path: chapters/chapter_015.md
+  sha256: eda3c5c0bda17efdc7a23ef527ce27e90238e3acf25d813f7067aebc961dbd1d
+- path: chapters/chapter_016.md
+  sha256: acda9ab1ab13290e0906d6d53be097bc512c454bcb8a56c0b8fb74506700e458
+- path: chapters/chapter_017.md
+  sha256: bfd99961dd3d5b489b4d572206bb5eaf0ad889aad1dcd1704afa998b733964dd
+- path: chapters/chapter_018.md
+  sha256: bddd44111d1b0a2940d44515f4fc59fc7736f67e8281f6dbcd48d13bfc14e114
+- path: chapters/chapter_019.md
+  sha256: 123e32f289e69df90ae53b56ff212bec58911328f1d829f145d66bfa2829e359
+- path: chapters/chapter_020.md
+  sha256: 8e7ac8aa81d4c7d16a562de916828afa414297dcded7cfa63ec5288d4566a16e
+- path: chapters/chapter_021.md
+  sha256: ebc6d49e3c1835bc7ab7d66fa1f823603be93418c5facec37115cb07ad6951ca
+- path: notes.md
+  sha256: 9486ab0b925fe21934b9b6cf80ed67ecc6c7ac40ecf28889f8b7280805734f7b
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g018_heading_only_primary_pages_pruned_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Gregory of Nyssa in a public-domain CCEL/NPNF translation.
+generated_at: '2026-05-24T17:55:20Z'
+content_qa:
+  heading_only_chapters_pruned: 1
+  checked_at: '2026-05-24T18:44:26Z'
+  run_id: G018

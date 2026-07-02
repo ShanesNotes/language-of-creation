@@ -1,0 +1,66 @@
+saint: Athanasius of Alexandria
+saint_slug: athanasius-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/201540/05/02/101269-saint-athanasius-the-great-patriarch-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Athanasius of Alexandria; this batch records a normally downloadable public
+    CCEL/NPNF source for local archive preparation.
+authorship_tier: tier_a_direct
+work_title: Circular to Bishops of Egypt and Libya
+work_slug: circular-to-bishops-of-egypt-and-libya
+genre: letter
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: 'NPNF2-04 Athanasius: Select Works and Letters (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf204.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf204/cache/npnf204.pdf
+source_page_count: 3
+source_page_sha256: c16cd2f59e61757a8b2b99b2d703cec33a2d7b94de8819fca05910d7380978cf
+source_pages:
+- title: To the Bishops of Egypt.
+  url: https://ccel.org/ccel/schaff/npnf204.xvii.ii.html
+- title: Chapter I
+  url: https://ccel.org/ccel/schaff/npnf204.xvii.ii.i.html
+- title: Chapter II
+  url: https://ccel.org/ccel/schaff/npnf204.xvii.ii.ii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/ccel/npnf204.pdf
+  sha256: de5e95573b7910292b4b07c02b5cfd834fe63dd5daf4056e9a947c96cb81bc75
+  bytes: 11963985
+- path: .local/patristics_raw/g017/athanasius-of-alexandria/circular-to-bishops-of-egypt-and-libya/raw_manifest.json
+  sha256: b933cf0a8817a11a875faea1758b83e54ea13c7f52d9ea73b2045e93c5b7d7f7
+  bytes: 783
+cleaned_files:
+- path: chapters/chapter_002.md
+  sha256: 144764e631c11573453bc64e9563ae35ae9362d87c2fae411d6daaa170e66681
+- path: chapters/chapter_003.md
+  sha256: ce5d04d9d784536bb8150b9f0fa67b236835897ade9ff9d45d309f585e6b51db
+- path: notes.md
+  sha256: 768121666b67149192883d18ad8ab6314ce2dc6f5a5ec00e4add18b164369802
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g018_heading_only_primary_pages_pruned_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Athanasius of Alexandria in a public-domain CCEL/NPNF translation.
+generated_at: '2026-05-24T17:55:20Z'
+content_qa:
+  heading_only_chapters_pruned: 1
+  checked_at: '2026-05-24T18:44:26Z'
+  run_id: G018

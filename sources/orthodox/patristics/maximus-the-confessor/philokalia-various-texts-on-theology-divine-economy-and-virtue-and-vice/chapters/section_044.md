@@ -1,0 +1,29 @@
+---
+title: 'Various Texts on Theology, the Divine Economy, and Virtue and Vice — anchors
+  00431-00440: 40. The Lord is wise, just and mighty by nature. Because He is wise,
+  He could no'
+author: Maximos the Confessor
+work: Various Texts on Theology, the Divine Economy, and Virtue and Vice
+source: 'The Philokalia: The Complete Text, English translation; Archive.org PDF/text
+  derivatives'
+source_url: https://jbt.name/library/orthodoxy/philokalia.pdf.html
+status: cleaned
+cleanup_status: archive_cleaned
+segmented_from: patristics/maximus-the-confessor/philokalia-various-texts-on-theology-divine-economy-and-virtue-and-vice/text.md
+anchor_start: '00431'
+anchor_end: '00440'
+sequence: 44
+no_ingestion_performed: true
+---
+
+# Various Texts on Theology, the Divine Economy, and Virtue and Vice — anchors 00431-00440: 40. The Lord is wise, just and mighty by nature. Because He is wise, He could no
+[00431] 40. The Lord is wise, just and mighty by nature. Because He is wise, He could not be ignorant of the way in which to heal human nature. Because He is just, He could not save man, whose will was in the grip of sin, in a tyrannical fashion. Because He is almighty, He could not prove unequal to the task of completing His healing mission.
+[00432] 41. The wisdom of God is revealed in His becoming by nature a true man. His justice is shown by His assumption, at His nativity, of a passible nature identical to our own. His might is shown by His creation, through His suffering and death, of a life that is by nature eternal and of a state of dispassion that is immutable.
+[00433] 42. The Lord revealed His wisdom by the way in which He healed man, becoming man without the slightest change or mutation. He demonstrated the equity of justice when in His self-abasement He submitted deliberately to the sentence to which what is passible in human nature is subject, and made that sentence a weapon for the destruction of sin and of the death which comes through sin - that is, for the destruction of pleasure and of the pain which pleasure engenders. It was in this pleasure-pain syndrome that the dominion of sin and death lay: the tyranny of sin committed in pursuit of pleasure, and the lordship of the painful death consequent upon sin. For the dominion of pleasure and pain clearly applies to what is passible in human nature. And we seek how to alleviate through pleasure the penalty of pain, thus in the nature of things increasing the penalty. For in our desire to escape pain we seek refuge in pleasure, and so try to bring relief to our nature, hard pressed as it is by the torment of pain. But through trying in this way to blunt pain with pleasure, we but increase our sum of debts, for we cannot enjoy pleasure that does not lead to pain and suffering.
+[00434] 43. The Lord gave clear evidence of His supreme power in what He endured from hostile forces when He endowed human nature with an incorruptible form of generation. For through His passion He conferred dispassion, through suffering repose, and through death eternal life. By His privations in the flesh He re-established and renewed the human state, and by His own incarnation He bestowed on human nature the supranatural grace of deification.
+[00435] 44. God became true man and bestowed on human nature a new or second form of generation leading us through suffering to the pleasure of the life held in store for us. For when our forefather
+[00436] Fourth Century
+[00437] Adam broke the divine commandment, in the place of the original form of generation he conceived and introduced into human nature, at the prompting of the serpent, another form, originating in pleasure and terminating through suffering in death. This pleasure was not the consequence of antecedent suffering but, rather, resulted in suffering. And because he introduced this ill-gotten pleasure-provoked form of generation, he deservedly brought on himself, and on all men born in the flesh from him, the doom of death through suffering. Thus, when the Lord became man and created in human nature a new form of generation, accomplished by the Holy Spirit, He accepted that death through suffering, justly deserved in the case of Adam, but in His case not deserved at all because His own generation was not provoked by the ill-gotten pleasure introduced by our forefather through his disobedience; and by doing so He destroyed whatever in the origin and doom of human generation according to Adam was not initially from God, and made all those who were reborn spiritually from Him free from its guilt.
+[00438] 45. The Lord removed the pleasure which arises from the law of sin, in order to nullify the effects of generation according to the flesh in those reborn in Him by grace through the Spirit. For when the pleasure of generation inherited from Adam is no longer active within them, but only the pain that arose because of Adam, He allows them to experience death, which was originally a sentence imposed on human nature as a penalty for sin; but in their case it is not a debt payable for sin, but an event that God in His providence permits, because of their natural condition, for the purpose of destroying sin. For when death is not born of that pleasure whose chastisement is its natural function, it begets eternal life. For just as Adam’s life of pleasure gave birth to death and corruption, so the Lord’s death on account of Adam, being unconditioned by the pleasure that originated in Adam, was the genitor of eternal life.
+[00439] 46. After the fall human life was generated by means of pleasure-provoked conception through sperm and of birth into the world of transience; and it ended in painful death through corruption. But the Lord was not generated in the flesh in the same manner, nor was He conquered by death.
+[00440] 47. Sin first enticed Adam and tricked him into breaking the commandment; and by giving substance to sensual pleasure and by

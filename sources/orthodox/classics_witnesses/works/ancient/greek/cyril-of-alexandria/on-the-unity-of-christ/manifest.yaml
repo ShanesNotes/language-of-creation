@@ -1,0 +1,51 @@
+author: Cyril of Alexandria
+author_slug: cyril-of-alexandria
+work_title: On the Unity of Christ
+work_slug: on-the-unity-of-christ
+tradition: greek
+era: ancient
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://www.tertullian.org/fathers/cyril_christ_is_one_01_text.htm
+cleaned_files:
+- path: text.md
+  sha256: aed4b381fed24014291fa848fbdf33c02e7d6451e14ccf385de007f2da1ad240
+  bytes: 149441
+- path: notes.md
+  sha256: 85d6c24a370669bda2a3aa375ca7d198cc61c02827ece4a0b1b235479c044f2d
+  bytes: 467
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: Philip Edward Pusey
+  translator_slug: philip-edward-pusey
+  edition: Library of Fathers 47 (1881), That Christ is One
+  file_layout: single
+  source_urls:
+  - https://www.tertullian.org/fathers/cyril_christ_is_one_01_text.htm
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: tertullian.org full English text of Cyril's 'That Christ is One'
+    (=On the Unity of Christ), trans. P.E. Pusey, LFC 47 (1881), public domain (transcribed
+    by Roger Pearse, marked public domain).
+  cleaned_files:
+  - path: text.md
+    sha256: aed4b381fed24014291fa848fbdf33c02e7d6451e14ccf385de007f2da1ad240
+    bytes: 149441
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-cyril-alexandria/cyril_christ_is_one_01_text.htm
+  sha256: c5b2f74e27ba09cfb4cd3ca643fdaf6ac011c2c92a2c2ef1301598bdbb0e988b
+  bytes: 217054
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

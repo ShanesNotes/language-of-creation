@@ -1,0 +1,47 @@
+campaign_id: G023-IRENAEUS-WIKISOURCE
+title: Irenaeus Wikisource public text wave
+description: >-
+  Non-CCEL campaign wave B: a Wikisource public text for Saint Irenaeus of
+  Lyons, selected after rejecting a duplicate John Chrysostom Babylas page.
+  This campaign adds a new saint-author not otherwise manifested in the archive
+  and keeps source-family provenance explicit.
+defaults:
+  lane: patristics
+  adapter: wikisource_html
+  saint: Irenaeus of Lyons
+  saint_slug: irenaeus-of-lyons
+  recognized_by_evidence:
+    - source: Orthodox Church in America Lives of the Saints
+      url: https://www.oca.org/saints/lives/1981/08/23/102379-hieromartyr-irenaeus-bishop-of-lyons
+      accessed_at: '2026-05-25'
+      evidence: OCA commemorates Hieromartyr Irenaeus, Bishop of Lyons, on August 23.
+  authorship_tier: tier_a_direct
+  genre: patristic_fragments
+  language_original: grc/lat
+  language_text: en
+  translator: Alexander Roberts and James Donaldson / ANF editors
+  edition: Wikisource transcription of Ante-Nicene Fathers, Volume I
+  translation_context: public_domain_anf_translation
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+  source_urls:
+    - https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I/IRENAEUS/Fragments_from_the_Lost_Writings_of_Irenaeus
+  download_urls:
+    - https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I/IRENAEUS/Fragments_from_the_Lost_Writings_of_Irenaeus
+works:
+  - candidate_id: CAND-0079
+    work_title: Fragments from the Lost Writings of Irenaeus
+    work_slug: fragments-from-lost-writings
+    target_dir: patristics/irenaeus-of-lyons/fragments-from-lost-writings
+    attribution_note: >-
+      Fragment collection attributed to Saint Irenaeus in the public-domain
+      Ante-Nicene Fathers translation as transcribed on Wikisource.
+    reason: >-
+      Adds a non-CCEL Wikisource primary-source result for a new Orthodox
+      saint-author while avoiding the duplicate Babylas/Homilies-on-Statues
+      content discovered during the first G009 attempt.
+    source:
+      pages:
+        - title: Fragments from the Lost Writings of Irenaeus
+          url: https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I/IRENAEUS/Fragments_from_the_Lost_Writings_of_Irenaeus

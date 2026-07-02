@@ -1,0 +1,50 @@
+saint: Evagrius Ponticus
+saint_slug: evagrius-ponticus
+recognized_by_evidence:
+- source: Documenta Catholica Omnia Evagrius index
+  url: https://www.documentacatholicaomnia.eu/20_20_0345-0399-_Evagrius_Ponticus.html
+  accessed_at: '2026-05-24'
+  evidence: Source index maps Evagrius Ponticus writings; Orthodox reception is caveated in manifest attribution
+    tier.
+authorship_tier: tier_b_traditional
+work_title: Tractatus ad Eulogium
+work_slug: tractatus-ad-eulogium
+genre: ascetical_text
+language_original: grc
+language_text: grc
+translator: ''
+edition: Documenta Catholica Omnia / Migne Patrologia Graeca excerpts
+translation_context: original_language_text_no_translation_generated
+source_urls:
+- https://www.documentacatholicaomnia.eu/04z/z_0345-0399__Evagrius_Ponticus__Tractatus_ad_Eulogium__MGR.pdf.html
+download_urls:
+- https://www.documentacatholicaomnia.eu/02g/0345-0399,_Evagrius_Ponticus,_Tractatus_ad_Eulogium,_MGR.pdf
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 3
+file_layout: single
+raw_files:
+- path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_Tractatus_ad_Eulogium,_MGR.pdf
+  sha256: 1b5fb4fd7141692281fe5111d7dc25a439a6e2379944d2be337c9e966b8f1eb7
+  bytes: 1927497
+- path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_Tractatus_ad_Eulogium,_MGR.txt
+  sha256: a7421ce21d5b4c1ca604c5bbaf9dd5e2d11c5f24bd6feb1616910f44a7aa89e1
+  bytes: 261690
+cleaned_files:
+- path: text.md
+  sha256: e7e0d26922887e9ddf6789213174ef59170093c3ad3e4222b21930d94de87d4f
+- path: notes.md
+  sha256: 983979e6dcb76c0b811a5fdb30700258204c7a87b07a2396f4ed2e969afae8b8
+cleanup_status: cleaned
+cleanup_operations:
+- documenta_catholica_omnia_pdf_downloaded
+- pdftotext_layout
+- dco_page_chrome_removed
+- markdown_normalized
+notes_policy: source notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Evagrius is promoted with Orthodox-reception caveat as tier_b_traditional/user-requested
+  ascetical source material.
+generated_at: '2026-05-24T14:41:08Z'

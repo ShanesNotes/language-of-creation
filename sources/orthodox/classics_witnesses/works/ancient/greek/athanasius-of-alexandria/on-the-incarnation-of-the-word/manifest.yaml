@@ -1,0 +1,50 @@
+author: Athanasius of Alexandria
+author_slug: athanasius-of-alexandria
+work_title: On the Incarnation of the Word
+work_slug: on-the-incarnation-of-the-word
+tradition: greek
+era: ancient
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://ccel.org/ccel/athanasius/incarnation
+cleaned_files:
+- path: text.md
+  sha256: cb0a42278135005781245bd61d354536582e516fcefcdbde93d83c857f0b4a08
+  bytes: 135435
+- path: notes.md
+  sha256: d58de746614c97084cbf9679ae91972e6d91c66427af5eb4ab88f2952e99f275
+  bytes: 470
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: Penelope Lawson
+  translator_slug: penelope-lawson
+  edition: St. Vladimir's / Mowbray (NPNF-era PD text), CCEL plain text
+  file_layout: single
+  source_urls:
+  - https://ccel.org/ccel/athanasius/incarnation
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: CCEL plain-text of Athanasius, On the Incarnation, tr. Penelope
+    Lawson, marked Public Domain.
+  cleaned_files:
+  - path: text.md
+    sha256: cb0a42278135005781245bd61d354536582e516fcefcdbde93d83c857f0b4a08
+    bytes: 135435
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-athanasius-incarnation/incarnation.txt
+  sha256: 599ec418b0ffb79296c7c502611666c35d97f5be23299d6018f376fd53e10126
+  bytes: 147333
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: manifest_only
+depth_gate_status: passed
+citation_scheme: repo_path#heading_or_chapter

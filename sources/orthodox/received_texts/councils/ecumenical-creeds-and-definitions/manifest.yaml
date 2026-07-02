@@ -1,0 +1,122 @@
+saint: Received Church text
+saint_slug: received-church-text
+recognized_by_evidence:
+- source: Orthodox Phronema received_texts lane
+  url: received_texts/README.md
+  accessed_at: '2026-05-24'
+  evidence: The received_texts lane is for conciliar, apostolic, liturgical, and other ecclesial texts
+    received by the Orthodox Church.
+authorship_tier: tier_d_conciliar_received
+work_title: Ecumenical Creeds and Dogmatic Definitions
+work_slug: ecumenical-creeds-and-definitions
+genre: conciliar_text
+language_original: grc
+language_text: en
+translator: NPNF editors
+edition: NPNF2-14 The Seven Ecumenical Councils (CCEL)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf214.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf214/cache/npnf214.pdf
+source_page_count: 5
+source_page_sha256: ca99a3e12fe56ff7bbf4ce995f29f8d5f92188238f0d8f0fa8fcbedfbf0e8028
+source_pages:
+- title: The Nicene Creed
+  url: https://ccel.org/ccel/schaff/npnf214/npnf214.vii.iii.html
+- title: The Holy Creed of the 150 Fathers
+  url: https://ccel.org/ccel/schaff/npnf214/npnf214.ix.iii.html
+- title: The Definition of Faith of the Council of Chalcedon
+  url: https://ccel.org/ccel/schaff/npnf214/npnf214.xi.xiii.html
+- title: The Definition of Faith of the Sixth Ecumenical Council
+  url: https://ccel.org/ccel/schaff/npnf214/npnf214.xiii.x.html
+- title: The Decree of the Holy Great Ecumenical Synod, the Second of Nice
+  url: https://ccel.org/ccel/schaff/npnf214/npnf214.xvi.xii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/G020-RECEIVED-CREEDS-DEFINITIONS-CCEL/received_texts/received-church-text/ecumenical-creeds-and-definitions/raw_manifest.json
+  sha256: f863ea47ab4cf1557f407b9601fe8c87a0320e8c4f8d29ab351dac777a2e4824
+  bytes: 1402
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: cabdca644c53ef9dd8c4fb6284a50645dd4169c0b7041972fc989baa89f8e324
+- path: chapters/chapter_002.md
+  sha256: c0a211769e657dfc0557a7d0111eeae432d1e45b8cf6f5f26590e8fdefbb548f
+- path: chapters/chapter_003.md
+  sha256: ba08b513a83239ceefc4df9d09e905ce1bb0738115a0174df4f13453abe16708
+- path: chapters/chapter_004.md
+  sha256: 425d7c629f31a8636db5a8286beb32bddf70071dacc1d8f7804d01c84f57c8a3
+- path: chapters/chapter_005.md
+  sha256: b4fd2828f4e96fd69c35f922935d13ce15cf8525851a7b1de81006052a3eccce
+- path: notes.md
+  sha256: 31bfe9f0f8f5c4e70dde534c23bfe7baeee328fc0a4576338ece098bd8367a3a
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g010_explicit_notes_sections_moved_to_notes
+- g015_source_depth_page_set_anchor_recorded
+notes_policy: translator/editor/source notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Curated received-text subset of public-domain NPNF2-14 conciliar creeds and definitions.
+generated_at: '2026-05-24T20:56:16Z'
+source_depth:
+  source_edition_anchors:
+  - anchor_id: G015-SD-CREEDS-DEFINITIONS-NPNF214-PAGESET
+    candidate_id: CAND-0076
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    source_spec: patristics/source_specs/g020-received-creeds-definitions-ccel.yaml
+    manifest_path: received_texts/councils/ecumenical-creeds-and-definitions/manifest.yaml
+    work_title: Ecumenical Creeds and Dogmatic Definitions
+    type: source_page_set_anchor
+    source_family: ccel_npnf214_pageset
+    source_title: Ecumenical creeds and definitions in NPNF2-14 (CCEL page set)
+    language: en
+    original_language: grc
+    source_url: https://ccel.org/ccel/schaff/npnf214/npnf214.vii.iii.html
+    source_page_count: 5
+    source_pages_count_in_manifest: 5
+    source_pages_count_in_raw_manifest: 5
+    source_page_sha256: ca99a3e12fe56ff7bbf4ce995f29f8d5f92188238f0d8f0fa8fcbedfbf0e8028
+    raw_manifest_source_sha256: ca99a3e12fe56ff7bbf4ce995f29f8d5f92188238f0d8f0fa8fcbedfbf0e8028
+    local_raw_path: .local/patristics_raw/G020-RECEIVED-CREEDS-DEFINITIONS-CCEL/received_texts/received-church-text/ecumenical-creeds-and-definitions/raw_manifest.json
+    sha256: f863ea47ab4cf1557f407b9601fe8c87a0320e8c4f8d29ab351dac777a2e4824
+    bytes: 1402
+    raw_exists: true
+    raw_manifest_sha256_matches: true
+    raw_manifest_bytes_match: true
+    raw_manifest_no_ingestion_performed: true
+    source_pages_match: true
+    source_sha256_matches: true
+    raw_files_count: 5
+    local_raw_files:
+    - path: .local/patristics_raw/G020-RECEIVED-CREEDS-DEFINITIONS-CCEL/received_texts/received-church-text/ecumenical-creeds-and-definitions/raw_manifest.json
+      exists: true
+      sha256: f863ea47ab4cf1557f407b9601fe8c87a0320e8c4f8d29ab351dac777a2e4824
+      bytes: 1402
+      manifest_sha256: f863ea47ab4cf1557f407b9601fe8c87a0320e8c4f8d29ab351dac777a2e4824
+      manifest_bytes: 1402
+    notes: 'G015 page-set source-depth anchor: existing local raw_manifest verified; cleaned bodies preserved;
+      no source-body ingestion, embeddings, graph integration, DuckDB import, R1 extraction, production
+      retrieval registration, semantic/retrieval chunking, downstream consumption, canon promotion, split-repo
+      creation, or access-control bypass.'
+    added_at: '2026-05-26T06:14:32Z'
+    no_ingestion_performed: true
+    hard_prohibitions_preserved: true
+  g015_source_depth_anchors_wave_ii:
+  - anchor_id: G015-SD-CREEDS-DEFINITIONS-NPNF214-PAGESET
+    candidate_id: CAND-0076
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    recorded_at: '2026-05-26T06:14:32Z'
+    quality_status: pass
+    status: source_page_set_anchor_recorded_existing_text_preserved
+    no_text_body_changed: true
+    no_ingestion_performed: true

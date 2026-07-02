@@ -1,0 +1,52 @@
+campaign_id: G014-RECEIVED-SHEPHERD-HERMAS-ANF02-CCEL
+title: G014 received Shepherd of Hermas from CCEL ANF II
+description: >-
+  Received-texts parity wave II: Shepherd of Hermas from the public-domain
+  Ante-Nicene Fathers volume II CCEL text layer, with the ANF elucidations
+  excluded from the primary received-text body and source/editor notes kept in
+  notes.md.
+defaults:
+  lane: received_texts
+  adapter: ccel_toc
+  saint: Received Church text
+  saint_slug: received-church-text
+  recognized_by_evidence:
+    - source: Orthodox Phronema received_texts lane
+      url: received_texts/README.md
+      accessed_at: '2026-05-26'
+      evidence: The received_texts lane is for conciliar, apostolic, liturgical, and other ecclesial texts received by the Orthodox Church.
+  authorship_tier: tier_c_received_collection
+  genre: apostolic_fathers
+  language_original: grc
+  language_text: en
+  translator: ANF editors
+  edition: Ante-Nicene Fathers, Vol. II (CCEL)
+  translation_context: western_public_domain_translation
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+  source_urls:
+    - https://ccel.org/ccel/schaff/anf02.toc.html
+  download_urls:
+    - https://ccel.org/ccel/s/schaff/anf02/cache/anf02.pdf
+works:
+  - candidate_id: CAND-0154
+    work_title: Shepherd of Hermas
+    work_slug: shepherd-of-hermas
+    target_dir: received_texts/apostolic-fathers/shepherd-of-hermas
+    attribution_note: Received Apostolic Fathers text as transmitted in the public-domain ANF II CCEL source layer; ANF elucidations are excluded from the primary body.
+    reason: >-
+      G014 received_texts parity wave converts a queued Apostolic Fathers source
+      candidate into a repeatable source-spec campaign with reviewed CCEL TOC
+      boundaries.
+    source:
+      toc_url: https://ccel.org/ccel/schaff/anf02.toc.html
+      include_prefixes:
+        - anf02.ii
+      include_exact: true
+      min_extra_segments: 1
+      skip_aux: true
+      sort_roman: false
+      exclude_prefixes:
+        - anf02.ii.i
+        - anf02.ii.v

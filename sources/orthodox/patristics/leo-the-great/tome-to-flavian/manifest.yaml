@@ -1,0 +1,104 @@
+saint: Leo the Great
+saint_slug: leo-the-great
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/0202/02/18
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Saint Leo the Great, Pope of Rome, on February 18.
+authorship_tier: tier_a_direct
+work_title: Tome to Flavian
+work_slug: tome-to-flavian
+genre: dogmatic_letter
+language_original: lat
+language_text: en
+translator: NPNF editors
+edition: NPNF2-12 Leo the Great, Gregory the Great (CCEL)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf212/npnf212.ii.iv.xxviii.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf212/cache/npnf212.pdf
+source_page_count: 1
+source_page_sha256: fef5653ff8d39e80d6d699488b617d8aab8f0d42b6b016c7052285ca3c8304bb
+source_pages:
+- title: To Flavian commonly called “the Tome”
+  url: https://ccel.org/ccel/schaff/npnf212/npnf212.ii.iv.xxviii.html
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/G019-SPEC-LEO-GREGORY-CCEL/patristics/leo-the-great/tome-to-flavian/raw_manifest.json
+  sha256: 6ad675200d8ddeaf7fc244abc8aa5a45d8492a99bebd593eef498ef740c059ae
+  bytes: 531
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: 35576dc17cb113c5fa9ae951dd3b71f7ac0af5edd7408863e127af83044f3f13
+- path: notes.md
+  sha256: 8f6ef92e337b7d778df525dd8078bca1ad99bb58b2b249a950b0fd253262635f
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g015_source_depth_page_set_anchor_recorded
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct dogmatic letter of Saint Leo the Great in public-domain NPNF translation.
+generated_at: '2026-05-24T20:40:50Z'
+source_depth:
+  source_edition_anchors:
+  - anchor_id: G015-SD-LEO-TOME-NPNF212-PAGESET
+    candidate_id: CAND-0073
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    source_spec: patristics/source_specs/g019-leo-gregory-ccel.yaml
+    manifest_path: patristics/leo-the-great/tome-to-flavian/manifest.yaml
+    work_title: Tome to Flavian
+    type: source_page_set_anchor
+    source_family: ccel_npnf212_pageset
+    source_title: Tome to Flavian in NPNF2-12 (CCEL page set)
+    language: en
+    original_language: lat
+    source_url: https://ccel.org/ccel/schaff/npnf212/npnf212.ii.iv.xxviii.html
+    source_page_count: 1
+    source_pages_count_in_manifest: 1
+    source_pages_count_in_raw_manifest: 1
+    source_page_sha256: fef5653ff8d39e80d6d699488b617d8aab8f0d42b6b016c7052285ca3c8304bb
+    raw_manifest_source_sha256: fef5653ff8d39e80d6d699488b617d8aab8f0d42b6b016c7052285ca3c8304bb
+    local_raw_path: .local/patristics_raw/G019-SPEC-LEO-GREGORY-CCEL/patristics/leo-the-great/tome-to-flavian/raw_manifest.json
+    sha256: 6ad675200d8ddeaf7fc244abc8aa5a45d8492a99bebd593eef498ef740c059ae
+    bytes: 531
+    raw_exists: true
+    raw_manifest_sha256_matches: true
+    raw_manifest_bytes_match: true
+    raw_manifest_no_ingestion_performed: true
+    source_pages_match: true
+    source_sha256_matches: true
+    raw_files_count: 1
+    local_raw_files:
+    - path: .local/patristics_raw/G019-SPEC-LEO-GREGORY-CCEL/patristics/leo-the-great/tome-to-flavian/raw_manifest.json
+      exists: true
+      sha256: 6ad675200d8ddeaf7fc244abc8aa5a45d8492a99bebd593eef498ef740c059ae
+      bytes: 531
+      manifest_sha256: 6ad675200d8ddeaf7fc244abc8aa5a45d8492a99bebd593eef498ef740c059ae
+      manifest_bytes: 531
+    notes: 'G015 page-set source-depth anchor: existing local raw_manifest verified; cleaned bodies preserved;
+      no source-body ingestion, embeddings, graph integration, DuckDB import, R1 extraction, production
+      retrieval registration, semantic/retrieval chunking, downstream consumption, canon promotion, split-repo
+      creation, or access-control bypass.'
+    added_at: '2026-05-26T06:14:32Z'
+    no_ingestion_performed: true
+    hard_prohibitions_preserved: true
+  g015_source_depth_anchors_wave_ii:
+  - anchor_id: G015-SD-LEO-TOME-NPNF212-PAGESET
+    candidate_id: CAND-0073
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    recorded_at: '2026-05-26T06:14:32Z'
+    quality_status: pass
+    status: source_page_set_anchor_recorded_existing_text_preserved
+    no_text_body_changed: true
+    no_ingestion_performed: true

@@ -1,0 +1,20 @@
+---
+title: To Eusebius, bishop of Samosata.
+author: Basil the Great
+work: Letters Supplement
+source: 'NPNF2-08 Basil: Letters and Select Works (CCEL)'
+source_url: https://ccel.org/ccel/schaff/npnf208.ix.xxxii.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-24T17:55:20Z'
+no_ingestion_performed: true
+sequence: 27
+---
+
+# To Eusebius, bishop of Samosata.
+
+Letter XXXI.
+
+To Eusebius, bishop of Samosata.
+
+The death is still with us, and I am therefore compelled to remain where I am, partly by the duty of distribution, and partly out of sympathy for the distressed. Even now, therefore, I have not been able to accompany our reverend brother Hypatius, whom I am able to style brother, not in mere conventional language, but on account of relationship, for we are of one blood. You know how ill he is. It distresses me to think that all hope of comfort is cut off for him, as those who have the gifts of healing have not been allowed to apply their usual remedies in his case. Wherefore again he implores the aid of your prayers. Receive my entreaty that you will give him the usual protection alike for your own sake, for you are always kind to the sick, and for mine who am petitioning on his behalf. If possible, summon to your side the very holy brethren that he may be treated under your own eyes. If this be impossible, be so good as to send him on with a letter, and recommend him to friends further on.

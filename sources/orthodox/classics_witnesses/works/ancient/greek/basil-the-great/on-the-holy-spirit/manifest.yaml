@@ -1,0 +1,50 @@
+author: Basil the Great
+author_slug: basil-the-great
+work_title: On the Holy Spirit
+work_slug: on-the-holy-spirit
+tradition: greek
+era: ancient
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://www.newadvent.org/fathers/3203.htm
+cleaned_files:
+- path: text.md
+  sha256: a950bef6ebee8750a97007c8d7469020d1e129c73f59a4ce257949e14e58669a
+  bytes: 192638
+- path: notes.md
+  sha256: 223883f639f986426e67e564e1061a3de0c013264db4b12c1b385ddb9c6fe179
+  bytes: 447
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: Blomfield Jackson
+  translator_slug: blomfield-jackson
+  edition: Nicene and Post-Nicene Fathers, Second Series, Vol. 8 (1895)
+  file_layout: single
+  source_urls:
+  - https://www.newadvent.org/fathers/3203.htm
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: New Advent reproduces the public-domain Blomfield Jackson translation
+    (NPNF2 Vol. 8, 1895); public domain by age.
+  cleaned_files:
+  - path: text.md
+    sha256: a950bef6ebee8750a97007c8d7469020d1e129c73f59a4ce257949e14e58669a
+    bytes: 192638
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-basil-holy-spirit/3203.htm
+  sha256: 63323e5ca2f64254721872fc13454559a6e8360223fa7590c80689683c477725
+  bytes: 293197
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+depth_gate_status: passed
+citation_scheme: repo_path#heading_or_chapter

@@ -1,0 +1,119 @@
+saint: Anatolius of Alexandria
+saint_slug: anatolius-of-alexandria
+recognized_by_evidence:
+- source: OCA Lives of the Saints / G004 backlog audit
+  url: https://www.oca.org/saints/lives
+  accessed_at: '2026-05-26'
+  evidence: Candidate was retained in the Orthodox patristic backlog and classified ready_source_spec
+    before this declaration wave; exact saint-page refinement is deferred to source-depth review.
+authorship_tier: tier_a_direct
+work_title: Paschal Canon
+work_slug: paschal-canon
+genre: canonical_paschal_treatise
+language_original: grc
+language_text: en
+translator: ANF editors
+edition: ANF06 (CCEL public-domain source layer)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/anf06.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/anf06/cache/anf06.pdf
+source_page_count: 18
+source_page_sha256: 6a7b97a28aeb03381e1583fa5f719f8fde9c0eea465452be8673aea9d62a3ac3
+source_pages:
+- title: Chapter I.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.i.html
+- title: The Paschal Canon of Anatolius of Alexandria.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.html
+- title: Chapter II.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.ii.html
+- title: Chapter III.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.iii.html
+- title: Chapter IV.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.iv.html
+- title: Chapter V.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.v.html
+- title: Chapter VI.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.vi.html
+- title: Chapter VII.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.vii.html
+- title: Chapter VIII.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.viii.html
+- title: Chapter IX.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.ix.html
+- title: Chapter X.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.x.html
+- title: Chapter XI.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.xi.html
+- title: Chapter XII.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.xii.html
+- title: The moon's age set forth in the Julian Calendar.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.xiii.html
+- title: The Paschal or Easter Table of Anatolius.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.xiv.html
+- title: Chapter XV.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.xv.html
+- title: Chapter XVI.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.xvi.html
+- title: Chapter XVII.
+  url: https://ccel.org/ccel/schaff/anf06.vi.iii.ii.xvii.html
+accessed_at: '2026-05-26'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/G006-WAVE-A-ANF06-METHODIUS-ALEXANDRIANS-CCEL/patristics/anatolius-of-alexandria/paschal-canon/raw_manifest.json
+  sha256: a59dbc3447ff39762230cb2c8b34fa560642aca023df9c43867a526d97ca76b2
+  bytes: 3027
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: 48b49514f1d9cfca9289cd61a549ac31c55413b1de984101687ae2dcc8e370c0
+- path: chapters/chapter_002.md
+  sha256: 84430045cfa457b03d9f4ba5d6b028b114ebdf08326cd5388f6e9cf33c3eb10e
+- path: chapters/chapter_003.md
+  sha256: ac0cdcffec593529947f0afa710d9b45515edcd9d549c99d19809c41d44bc9f7
+- path: chapters/chapter_004.md
+  sha256: f894cfde4e379c8dd5ab3925c4e3138fd691c2e5263545adbd784aea7e5e908e
+- path: chapters/chapter_005.md
+  sha256: 4c407a67383a2a494c393b15dbd520b2a410ce39ed8e82f18dea585025b3e048
+- path: chapters/chapter_006.md
+  sha256: 58443f5a91cf3b3748ee1034cd6754dec7841ba57bb05d5974a29eb806a6839b
+- path: chapters/chapter_007.md
+  sha256: 4e33c75174febb3715ba43d11023e144c869e73eabf8a89bed6ba7bf84e357fb
+- path: chapters/chapter_008.md
+  sha256: 4532d56176953d2290a6e99b4c0b020fc2bac8c7c529f42c33acdfc6a713c858
+- path: chapters/chapter_009.md
+  sha256: 4d5bd0a5e203371409b5a2bdd4bbaff8c267f846937003b354a987b2adb899c9
+- path: chapters/chapter_010.md
+  sha256: 22d1da0f7a1edbe2da75a32abc84355cbc5ca0eda020669eae747343d20db30f
+- path: chapters/chapter_011.md
+  sha256: ea9bf58e0224116b42b85568f9c708f237ccc8bb8c413022f6ab677aeb0d07da
+- path: chapters/chapter_012.md
+  sha256: 723d5337115d8be675e04c154cb25da2abe01686769689e5807d0e3b419b9bd3
+- path: chapters/chapter_013.md
+  sha256: 5bd214de78ea0d872cf62f99c59a471722b8f90f99956cdc8028b1a18d6b2a08
+- path: chapters/chapter_014.md
+  sha256: 111a0d02742e31457665d64c8e5241e4cfae65aea1f6f8193e75325b2774b735
+- path: chapters/chapter_015.md
+  sha256: daf6747d59a3a64d19b8454bcd23d4c92ee7756dea18b250cf62d68d3cbd39a5
+- path: chapters/chapter_016.md
+  sha256: 848d0785748202ae4ea57f82bfe4cde492c16217a7caaab6cc38466f6e2cab39
+- path: chapters/chapter_017.md
+  sha256: c43909a361cef0ff44d1a127fd672f22201aaf85301d2f1e487689a56683d822
+- path: notes.md
+  sha256: fa4b427a4b5fdaca798c3b9946fa897054413a339a0e26abf15de9170d47d783
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Ready source-spec candidate from https://ccel.org/ccel/schaff/anf06.toc.html; declaration
+  only in G006, with no campaign execution or source-body ingestion.
+generated_at: '2026-05-26T04:16:16Z'

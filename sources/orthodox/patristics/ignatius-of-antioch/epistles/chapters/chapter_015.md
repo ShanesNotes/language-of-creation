@@ -1,0 +1,18 @@
+---
+title: Chapter XIV.—Exhortations to faith and love.
+author: Ignatius of Antioch
+work: Epistles of Ignatius
+source: ANF01 (CCEL)
+source_url: https://ccel.org/ccel/schaff/anf01.v.ii.xiv.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-24T13:22:16Z'
+no_ingestion_performed: true
+sequence: 15
+---
+
+### Chapter XIV.—Exhortations to faith and love.
+
+None of these things is hid from you, if ye perfectly possess that faith and love towards Christ Jesus which are the beginning and the end of life. For the beginning is faith, and the end is love. Now these two, being inseparably connected together, are of God, while all other things which are requisite for a holy life follow after them. No man [truly] making a profession of faith sinneth; nor does he that possesses love hate any one. The tree is made manifest by its fruit; so those that profess themselves to be Christians shall be recognised by their conduct. For there is not now a demand for mere profession, but that a man be found continuing in the power of faith to the end.
+
+Wherefore none of the devices of the devil shall be hidden from you, if, like Paul, ye perfectly possess that faith and love towards Christ which are the beginning and the end of life. The beginning of life is faith, and the end is love. And these two being inseparably connected together, do perfect the man of God; while all other things which are requisite to a holy life follow after them. No man making a profession of faith ought to sin, nor one possessed of love to hate his brother. For He that said, “Thou shalt love the Lord thy God,” said also, “and thy neighbour as thyself.” Those that profess themselves to be Christ’s are known not only by what they say, but by what they practise. “For the tree is known by its fruit.”

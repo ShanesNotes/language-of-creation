@@ -1,0 +1,49 @@
+campaign_id: example-campaign-id
+title: Example source-spec campaign
+description: Example only; do not run as a real campaign.
+defaults:
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+works:
+  - candidate_id: CAND-EXAMPLE
+    lane: patristics
+    # Common adapters: direct_pages, public_html, ccel_toc,
+    # indexed_public_html, wikisource_html, gutenberg_html,
+    # tertullian_html, source_edition_html, dco_html, patrologia_html.
+    adapter: ccel_toc
+    saint: Example Saint
+    saint_slug: example-saint
+    recognized_by_evidence:
+      - source: Orthodox recognition evidence source
+        url: https://example.invalid/saint
+        accessed_at: '2026-05-24'
+        evidence: Example recognition evidence.
+    authorship_tier: tier_a_direct
+    work_title: Example Work
+    work_slug: example-work
+    genre: dogmatic_treatise
+    language_original: grc
+    language_text: en
+    translator: Public-domain translator
+    edition: Public-domain edition
+    translation_context: public_domain_translation
+    source_urls:
+      - https://example.invalid/toc.html
+    download_urls: []
+    target_dir: patristics/example-saint/example-work
+    attribution_note: Example direct attribution note.
+    source:
+      toc_url: https://example.invalid/toc.html
+      include_prefixes:
+        - example.prefix
+      exclude_prefixes: []
+      skip_aux: true
+      # Validation rejects broad TOCs without a positive selector. Use one of:
+      # include_prefixes, href_regex, title_regex, or (for indexed public HTML
+      # only) select_all_links: true after manual inspection.
+      # Non-CCEL indexed adapters may instead use:
+      # index_url: https://example.invalid/index.html
+      # href_regex: 'chapter_(\d+)\.html$'
+      # sort_numeric_regex: 'chapter_(\d+)'
+      # max_pages: 50

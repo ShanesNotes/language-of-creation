@@ -1,0 +1,97 @@
+saint: Athanasius of Alexandria
+saint_slug: athanasius-of-alexandria
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/201540/05/02/101269-saint-athanasius-the-great-patriarch-of-alexandria
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Saint Athanasius the Great and describes him as a Father of the Church and
+    defender of Orthodoxy.
+authorship_tier: tier_a_direct
+work_title: On the Incarnation
+work_slug: on-the-incarnation
+genre: dogmatic_treatise
+language_original: grc
+language_text: en
+translator: ''
+edition: CCEL public-domain text
+translation_context: western_public_domain_translation
+source_urls:
+- https://www.ccel.org/ccel/athanasius/incarnation.v.html
+- https://ccel.org/ccel/athanasius/incarnation/formats/On_the_Incarnation.pdf
+download_urls:
+- https://ccel.org/ccel/athanasius/incarnation/formats/On_the_Incarnation.pdf
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: src.texts/Athanasius-On-The-Incarnation.txt
+  sha256: 599ec418b0ffb79296c7c502611666c35d97f5be23299d6018f376fd53e10126
+  bytes: 147333
+- path: .local/patristics_raw/g010/source-depth/g010-sd-athanasius-incarnation-dco-mgr.html
+  sha256: f3f0df3f69cc94ec082d28b2b57f67dd6fd79d1ed00f3ce9ed016974d29579c8
+  bytes: 7429
+cleaned_files:
+- path: chapters/chapter_01.md
+  sha256: 4ee3856c61e15b1d173be10f6800c6ef0c46c1cacad8c530efa53d34d067b8c9
+- path: chapters/chapter_02.md
+  sha256: 7d66f76ec9f26b1e808e77b370ac2fd3b7461309a521dcff2d922f4d1cfd5806
+- path: chapters/chapter_03.md
+  sha256: 585b80a6572bda3282b172aa599e1d6d8fa2fe2a6df44b64a58286f55746cf15
+- path: chapters/chapter_04.md
+  sha256: 38ad0fb3efbaa940a6bd87a4296d97e4cfaa3ef7b472965b6871408c7f191946
+- path: chapters/chapter_05.md
+  sha256: 1072c77d8bdb46e4bba71268a0ca985dd4a4ce839239804d10cbb3562586d3ff
+- path: chapters/chapter_06.md
+  sha256: 1dc4df3379fca74820eb573a8086c884de00ed10802002f2fbc6a0a34007c340
+- path: chapters/chapter_07.md
+  sha256: 444bc1983d537163b38d247382a5377c8b2f766e97f85fe1cf66c096aeeaafd8
+- path: chapters/chapter_08.md
+  sha256: f5597c53e775414f49d6fff2c73a6ce89d59d6b81219370a5a44786ddc913d3f
+- path: chapters/chapter_09.md
+  sha256: b2a6f3adca417c47bd210147db36bacbd90ffde36798088aa2f0f339d1e83fca
+- path: notes.md
+  sha256: 31fd09c46e9edc48dcbf7a215e65c49a869d9485a0c3b39defd2a5370a3fe969
+cleanup_status: cleaned
+cleanup_operations:
+- non_destructive_copy_from_Fathers
+- manifest_added
+- legacy_footnotes_converted_to_scripture_refs_jsonl
+- mojibake_repair_cp1252_utf8
+- trailing_whitespace_trim
+- chapter_frontmatter_status_marked_cleaned
+- cleaned_file_checksums_refreshed
+- bare_a_grave_mojibake_repair
+- g006_source_footnote_index_footer_moved_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+warm_start: true
+legacy_source_dir: Fathers/Athanasius/on_the_incarnation
+legacy_status_file: Fathers/Athanasius/on_the_incarnation/STATUS.md
+legacy_footnotes_file: Fathers/Athanasius/on_the_incarnation/footnotes.json
+scripture_refs_file: scripture_refs.jsonl
+scripture_ref_rows: 65
+generated_at: '2026-05-24T01:16:42Z'
+cleaned_at: '2026-05-24T01:28:38Z'
+content_qa:
+  g006_note_boundary_repair:
+    checked_at: '2026-05-24T20:33:31Z'
+    chapters_repaired: 9
+source_depth:
+  source_edition_anchors:
+  - anchor_id: G010-SD-ATHANASIUS-INCARNATION-DCO-MGR
+    type: original_language_source_edition_anchor
+    source_family: documenta_catholica_omnia
+    source_title: Athanasius, De incarnatione verbi (Migne Greek source edition)
+    language: grc
+    source_url: https://www.documentacatholicaomnia.eu/04z/z_0295-0373__Athanasius__De_incarnatione_verbi__MGR.pdf.html
+    local_raw_path: .local/patristics_raw/g010/source-depth/g010-sd-athanasius-incarnation-dco-mgr.html
+    sha256: f3f0df3f69cc94ec082d28b2b57f67dd6fd79d1ed00f3ce9ed016974d29579c8
+    bytes: 7429
+    accessed_at: '2026-05-25'
+    added_at: '2026-05-25T01:43:47Z'
+    notes: Public DCO landing/metadata page for the source-edition PDF; raw source text or scan remains
+      local-only/not committed.
+    no_ingestion_performed: true

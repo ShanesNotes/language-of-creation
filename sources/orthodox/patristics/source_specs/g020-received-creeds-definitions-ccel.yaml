@@ -1,0 +1,53 @@
+campaign_id: G020-RECEIVED-CREEDS-DEFINITIONS-CCEL
+title: Received ecumenical creeds and dogmatic definitions from CCEL NPNF2-14
+description: >-
+  Repeatable source-spec campaign for received conciliar creed/definition texts.
+  This is intentionally declared outside hardcoded Python tables so a future
+  received_texts parity pass can rerun or refine it through the common campaign
+  runner and QA gate.
+defaults:
+  lane: received_texts
+  adapter: direct_pages
+  saint: Received Church text
+  saint_slug: received-church-text
+  recognized_by_evidence:
+    - source: Orthodox Phronema received_texts lane
+      url: received_texts/README.md
+      accessed_at: '2026-05-24'
+      evidence: The received_texts lane is for conciliar, apostolic, liturgical, and other ecclesial texts received by the Orthodox Church.
+  authorship_tier: tier_d_conciliar_received
+  genre: conciliar_text
+  language_original: grc
+  language_text: en
+  translator: NPNF editors
+  edition: NPNF2-14 The Seven Ecumenical Councils (CCEL)
+  translation_context: western_public_domain_translation
+  rights_status: cleared_public_domain
+  source_trust_tier: 2
+  no_ingestion_performed: true
+  source_urls:
+    - https://ccel.org/ccel/schaff/npnf214.toc.html
+  download_urls:
+    - https://ccel.org/ccel/s/schaff/npnf214/cache/npnf214.pdf
+works:
+  - candidate_id: CAND-0076
+    work_title: Ecumenical Creeds and Dogmatic Definitions
+    work_slug: ecumenical-creeds-and-definitions
+    target_dir: received_texts/councils/ecumenical-creeds-and-definitions
+    attribution_note: Curated received-text subset of public-domain NPNF2-14 conciliar creeds and definitions.
+    reason: >-
+      High-value received texts deserve a focused manifest separate from the
+      larger canons corpus so downstream readers can find creeds and definitions
+      without scanning the whole canonical collection.
+    source:
+      pages:
+        - title: The Nicene Creed
+          url: https://ccel.org/ccel/schaff/npnf214/npnf214.vii.iii.html
+        - title: The Holy Creed of the 150 Fathers
+          url: https://ccel.org/ccel/schaff/npnf214/npnf214.ix.iii.html
+        - title: The Definition of Faith of the Council of Chalcedon
+          url: https://ccel.org/ccel/schaff/npnf214/npnf214.xi.xiii.html
+        - title: The Definition of Faith of the Sixth Ecumenical Council
+          url: https://ccel.org/ccel/schaff/npnf214/npnf214.xiii.x.html
+        - title: The Decree of the Holy Great Ecumenical Synod, the Second of Nice
+          url: https://ccel.org/ccel/schaff/npnf214/npnf214.xvi.xii.html

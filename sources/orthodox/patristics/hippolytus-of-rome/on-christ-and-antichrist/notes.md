@@ -1,0 +1,185 @@
+---
+title: "Notes for On Christ and Antichrist"
+work: "On Christ and Antichrist"
+note_type: "source_and_translator_notes"
+generated_at: "2026-05-26T04:02:58Z"
+---
+
+# Notes for On Christ and Antichrist
+
+- Source extraction generated from public HTML pages on 2026-05-26.
+- Attribution note: Ready source-spec candidate from https://ccel.org/ccel/schaff/anf05.toc.html; declaration only in G006, with no campaign execution or source-body ingestion.
+- Translator/editor/source notes are kept here when detected; the chapter files preserve source wording as text.
+
+## Notes from chapter_001: Treatise on Christ and Antichrist.
+
+- Gallandi, Bibl. vet. Patr., ii. p. 417, Venice, 1765.
+- Perhaps the same Theophilus whom Methodius, a contemporary of Hippolytus, addresses as Epiphanius. [See vol. vi., this series.] From this introduction, too, it is clear that they are in error who take this book to be a homily. (Fabricius.)
+- In the text the reading is τῶν ὄντων, for which τῶν ὤτων = of the ears, is proposed by some, and ἀνθρώπων = of men, by others. In the manuscripts the abbreviation ανων is often found for ἀνθρώπων.
+- In the text we find ὡς πίων καθαρὰ γῆ, for which grammar requires ὡς πίονι καθαρᾷ γῇ. Combefisius proposes ὡσπερ οὖν καθαρᾷ γῆ = as in clean ground. Others would read ὡς πυρόν, etc., = like a grain in clean ground.
+- 1 Tim. vi. 20, 21.
+- This reading, παρακλήσεων for μαρτύρων (= witnesses), which is peculiar to Hippolytus alone, is all the more remarkable as so thoroughly suiting Paul’s meaning in the passage.
+- 2 Tim. ii. 1, 2.
+- 2 Thess. iii. 2.
+- The text reads ἅτινα = which. Gudius proposes τινά = some.
+- The plectrum was the instrument with which the lyre was struck. The text is in confusion here. Combefisius corrects it, as we render it, ὀργάνων δίκην ἡνωμένον ἔχοντες ἐν ἑαυτοῖς.
+- 2 Pet. i. 21.
+- The text reads μὴ πλανῶ (= that I may not deceive). Some propose ὡς πλάνοι = as deceivers.
+- This is according to the emendation of Combefisius. [And note this primitive theory of inspiration as illustrating the words, “who spake by the prophets,” in the Nicene Symbol.]
+- 1 Sam. ix. 9.
+- In the text it is προκείμενα (= things before us or proposed to us), for which Combefisius proposes, as in our rendering, προειρημένα.
+- The original is ἀκινδυνον.
+- Isa. xlii. 1; Matt. xii. 18. The text is αὐτὸς πάλιν ὁ τοῦ θεοῦ παῖς. See Macarius, Divinitas D. N. S. C., book iv. ch. xiii. p. 460, and Grabe on Bull’s Defens. Fid. Nic., p. 101.
+- Reading αὐτούς for αὐτόν.
+- [Isa. lvi. 3, 4.]
+- Eph. iv. 13.
+- The text has ὤν = being, for which read ἦν = was.
+- μίξας. Thomassin, De Incarnatione Verbi, iii. 5, cites the most distinguished of the Greek and Latin Fathers, who taught that a mingling (commistio), without confusion indeed, but yet most thorough, of the two natures, is the bond and nexus of the personal unity.
+- [This analogy of weaving is powerfully employed by Gray (“Weave the warp, and weave the woof,” etc.). See his Pindaric ode, The Bard.]
+- Rev. v. 5; [also Gen. xlix. 8. See below, 7, 8].
+- John xviii. 37.
+- John i. 29.
+- John xi. 52.
+- John ii. 19.
+- Gen. xlix. 8–12.
+- The text has τούτου—προερχομένου, for which we read, with Combefisius, προερχόμενον.
+- Isa. xi. 1.
+- Isa. i. 21.
+- Ps. iii. 5.
+- Gal. i. 1.
+- John xv. 1.
+- The text gives simply, τὴν τοῦ ἁγίου, etc., = the paternal voice of the Holy Ghost, etc. As this would seem to represent the Holy Ghost as the Father of Christ, Combefisius proposes, as in our rendering, κατὰ τὴν διὰ τοῦ ἁγίου, etc. The wine, therefore, is taken as a figure of His deity, and the garment as a figure of His humanity; and the sense would be, that He has the latter imbued with the former in a way peculiar to Himself—even as the voice at the Jordan declared Him to be the Father’s Son, not His Son by adoption, but His own Son, anointed as man with divinity itself.
+- The nations are compared to a robe about Christ, as something foreign to Himself, and deriving all their gifts from Him.
+- Deut. xxxiii. 22.
+- [See Irenæus, vol. i. p. 559. Dan’s name is excepted in Rev. vii., and this was always assigned as the reason. The learned Calmet (sub voce Dan) makes a prudent reflection on this idea. The history given in Judg. xviii. is more to the purpose.]
+- Gen. xlix. 17.
+- Gen. iii. 1.
+- Gen. xlix. 16.
+- Jer. viii. 16.
+- Perhaps from an apocryphal book, as also below in ch. liv.
+- Isa. x. 12–17.
+- ἐπισπουδαστής.
+- κατακάλυμμα; other reading, κατάλειμμα = remains.
+- Lit., that risest early.
+- The text gives ἐπαγωγῇ. Combefisius prefers ἀπαγωγῇ = trial.
+- Isa. xiv. 4–21.
+- i.e., according to the reading, ἐμπορίᾳ. The text is ἐμπειρίᾳ = experience.
+- There is another reading, λιμοὺς (= famines) τῶν ἐθνῶν.
+- Ezek. xxviii. 2–10.
+- Dan. ii. 31–35.
+- Combefisius adds, “between the teeth of it; and they said thus to it, Arise, devour much flesh.”
+- Combefisius inserted these words, because he thought that they must have been in the vision, as they occur subsequently in the explanation of the vision (v. 19).
+- Dan. vii. 2–8.
+- Dan. vii. 9–12.
+- Dan. vii. 13, 14.
+- See Curtius, x. 10. That Alexander himself divided his kingdom is asserted by Josephus Gorionides (iii.) and Cyril of Jerusalem (Catech., 4, De Sacra Scriptura) and others.
+- For ὅμως = nevertheless, Gudius suggests ὠμός = savage.
+- Dan. vii. 21, 11.
+- Dan. ii. 34, 45.
+- Matt. xxviii. 18.
+- Phil. ii. 10.
+- 1 Pet. iii. 19.
+- [Deserving of especial note. Who could have foreseen the universal spirit of democracy in this century save by the light of this prophecy? Comp. 2 Tim. iii. 1–3.]
+- ὀφθαλμοφανῶς.
+- Rev. xvii. 9.
+- For ὑπὸ πολλῶν Combefisius has ὑπὸ λαῶν = by peoples.
+- Isa. i. 7, 8.
+- 2 Tim. iv. 8.
+- Dan. vii. 4.
+- For πλάσας Gudius proposes ἁγιάσας (sanctified) or καλέσας (called).
+- Jer. i. 5.
+- Dan. viii. 2–8.
+- Dan. vii. 6.
+- For ἀναξύρισον others read ἀνακάλυψαι = uncover.
+- Isa. xlvii. 1–15.
+- [Note this token, that, with all his prudence, he identifies “Babylon” with Rome.]
+- “Stones,” rather.
+- τὰ ἀκάθαρτα, for the received ἀκαθαρτότητος.
+- καὶ παρέσται, for the received καίπερ ἐστί.
+- καί, for the received ἐπί.
+- ἰσχυρᾷ for ἐν ἰσχύϊ.
+- ἐκολλήθησαν, for the received ἠκολούθησαν.
+- ἀγοράσει, for the received ἀγοράζει.
+- ἄμωμον, omitted in the received text.
+- καὶ τράγους, omitted in the received text.
+- ἀπώλετο, for the received ἀπῆλθεν.
+- πλουτίσαντες, for the received πλουτήσαντες.
+- πιότητος, for the received τιμιότητος.
+- καὶ οἱ ἄγγελοι, which the received omits.
+- Rev. xvii.; xviii.
+- διαθήσει = will make; others, δυναμώσει = will confirm.
+- Dan. ix. 27.
+- Isa. liii. 2–5.
+- Isa. xxxiii. 17.
+- It was a common opinion among the Greeks, that the Baptist was Christ’s forerunner also among the dead. See Leo Allatius, De libris Eccles. Græcorum, p. 303.
+- Or it may be, “Malachi, even the messenger.” ᾽Αγγέλου is the reading restored by Combefisius instead of ᾽Αγγαίου. The words of the angel in Luke i. 17 (“and the disobedient to the wisdom of the just”) are thus inserted in the citation from Malachi; and to that Hippolytus may refer in the addition “and the angel.” Or perhaps, as Combefisius rather thinks, the addition simply refers to the meaning of the name Malachi, viz., messenger.
+- Mal. iv. 5, 6.
+- Rev. xi. 3.
+- Rev. xi. 4–6.
+- Dan. vii. 8, 9.
+- Rev. xiii. 11–18.
+- The text is simply καὶ τὸν μετ᾽ αὐτόν = the false prophet after him. Gudius and Combefisius propose as above, καὶ αὐτόν τε καὶ τὸν μετ᾽ αὐτόν, or μετ᾽ αὐτοῦ = him and the false prophet with him.
+- πυρεῖα = censers, incense-pans, or sacrificial tripods. This offering of incense was a test very commonly proposed by the pagans to those whose religion they suspected.
+- [Not referred to as Scripture, but as authentic history.]
+- ὅσον μόνον ὑπονοῆσαι.
+- ἰσόψηφα.
+- Τειτάν. Hippolytus here follows his master Irenæus, who in his Contra Hæres., v. 30, § 3, has the words,“ Titan…et antiquum et fide dignum et regale…nomen” = Titan…both an ancient and good and royal…name. [See this series, vol. i. p. 559.]
+- Εὐάνθας, mentioned also by Irenæus in the passage already referred to.
+- προέφθημεν, the reading proposed by Fabricius instead of προέφημεν.
+- ποιήσει, Combef. ἐποίησε.
+- [Let us imitate the wisdom of our author, whose modest commentary upon his master Irenæus cannot be too much applauded. The mystery, however, does seem to turn upon something in the Latin race and its destiny.]
+- Dan. xi. 41.
+- Gen. xix. 37, 38.
+- Isa. xi. 14.
+- Isa. xxiii. 4, 5.
+- Ezek. xxviii. 2.
+- Isa. xiv. 13–15.
+- Ezek. xxviii. 9.
+- Quoted already in chap. xv. as from one of the prophets.
+- Jer. xvii. 11.
+- Reading ἀπεφήνατο for ἀπεκρίνατο.
+- Luke xviii. 2–5.
+- Jer. iv. 11.
+- Isa. viii. 6, 7.
+- Mic. v. 5. The Septuagint reads αὐτῇ = And (he) shall be the peace to it. Hippolytus follows the Hebrew, but makes the pronoun feminine, αὕτη referring to the peace. Again Hippolytus reads ὄρη = mountains, where the Septuagint has χώραν = land, and where the Hebrew word = fortresses or palaces. [He must mean that “the Assyrian” = Antichrist. “The peace” is attributable only to the “Prince of peace.” So the Fathers generally.]
+- Deut. xxxii. 34, 35.
+- οὐαὶ γῆς πλοίων πτέρυγες.
+- μετέωρον.
+- Isa. xviii. 1, 2.
+- Wordsworth, reading ὡς ἱστὸν for ὡς τὸν, would add, like a mast. See his Commentary on Acts xxvii. 40.
+- κύτος, a conjecture of Combefisius for κύκλον.
+- λίνον, proposed by the same for πλοῖον, boat.
+- ψηφαροι, a term of doubtful meaning. May it refer to the καρχήσια?
+- The text reads here αἰνούμενοι, for which αἱρούμενοι is proposed, or better, ἠωρούμενοι.
+- Rev. xii. 1–6, etc.
+- τὸν Λόγον τὸν Πατρῷον.
+- γεννῶσα ἐκ καρδίας.
+- Ps. cx. 1.
+- [Concerning Antichrist, two advents, etc., see vol. iv. p. 219, this series.]
+- Mal. iv. 2.
+- Matt. xxiv. 15–22; Mark xiii. 14–20; Luke xxi. 20–23.
+- Dan. xi. 31; xii. 11, 12. The Hebrew has 1,335 as the number in the second verse.
+- Hippolytus reads here ἐπ᾽ αὐτῆς instead of ἐπ᾽ αὐτόν, and makes the pronoun therefore refer to the coming.
+- 2 Thess. ii. 1–11.
+- Isa. xxvi. 10.
+- Luke xxi. 28.
+- Luke xxi. 18.
+- Matt. xxiv. 27, 28.
+- The word πτῶμα, used in the Greek as = carcase, is thus interpreted by Hippolytus as = fall, which is its literal sense.
+- Matt. xxiv. 31.
+- Ps. xix. 6.
+- Isa. xxvi. 20.
+- Rom. i. 17.
+- Dan. xii. 2.
+- Isa. xxvi. 19.
+- John v. 25.
+- Eph. v. 14. Epiphanius and others suppose that the words thus cited by Paul are taken from the apocryphal writings of Jeremiah: others that they are a free version of Isa. lx. 1. [But their metrical form justifies the criticism that they are a quotation from a hymn of the Church, based, very likely, on the passage from Isaiah.]
+- Rev. xx. 6.
+- Matt. xiii. 43.
+- Matt. xxv. 34.
+- Rev. xxii. 15.
+- Isa. lxvi. 24.
+- 1 Thess. iv. 12.
+- [The immense value of these quotations, authenticating the Revelations and other Scriptures, must be apparent. Is not this treatise a voice to our own times of vast significance?]
+- Tit. ii. 13.
+

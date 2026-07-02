@@ -1,0 +1,81 @@
+saint: Basil the Great
+saint_slug: basil-the-great
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2024/01/01/100003-saint-basil-the-great-archbishop-of-caesarea-in-cappadocia
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Saint Basil the Great, Archbishop of Caesarea in Cappadocia.
+authorship_tier: tier_a_direct
+work_title: Hexaemeron
+work_slug: hexaemeron
+genre: homily
+language_original: grc
+language_text: en
+translator: Blomfield Jackson
+edition: 'NPNF2-08, Basil: Letters and Select Works (CCEL)'
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf208.toc.html
+- https://ccel.org/ccel/schaff/npnf208.all.html
+- https://ccel.org/ccel/s/schaff/npnf208/cache/npnf208.pdf
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf208/cache/npnf208.pdf
+accessed_at: '2026-05-24'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: src.texts/[complete]Basil-The-Great.txt
+  sha256: 23f26fc2e5a91eab1d37c8f408015398cdd1460f1af8fcc5daee507515c64add
+  bytes: 2649357
+cleaned_files:
+- path: chapters/homily_01.md
+  sha256: f5c1c01443507ddc5d831e02d510ad31d3ed54b30e9d3f04f9939cf6875ceefa
+- path: chapters/homily_02.md
+  sha256: 558152977abbcde30e2bec90ace146c1324026f9376cd09e85b4b2b934b934ee
+- path: chapters/homily_03.md
+  sha256: 8f18282bc2986c3669a9e98ad779871beed0836f6f1a78bf270982138ec2a3a3
+- path: chapters/homily_04.md
+  sha256: 161da8fdec34a64ab3f80ce37aca71717cbb976e0a725a64705e634acee65fa3
+- path: chapters/homily_05.md
+  sha256: 750d229d0c2c1d8b562aae815b1431236a214f9951e4fd8703acdf7a05e92120
+- path: chapters/homily_06.md
+  sha256: 5da4c1dc2f0078d3284014ca63a6c9025a46bec24f248cd01be5f530984288f6
+- path: chapters/homily_07.md
+  sha256: 0013a9015eecf7d9d87280bf9f0a4e594b2c27d51c386952e7bf0f4368eab624
+- path: chapters/homily_08.md
+  sha256: 8de4160b3df7bb7bb7513666c0abc38627cec1d05aa7504a99da2df8fb376284
+- path: chapters/homily_09.md
+  sha256: 703139f014311eb2fffd8b65a104471e198a0f35882542403095d5924359c991
+- path: notes.md
+  sha256: 4d11d16d6e74f114f874c1140068728bb72220e61bc566d40f78b21cce45fed3
+cleanup_status: cleaned
+cleanup_operations:
+- non_destructive_copy_from_Fathers
+- editor_introduction_separated_to_notes
+- manifest_added
+- legacy_footnotes_converted_to_scripture_refs_jsonl
+- mojibake_repair_cp1252_utf8
+- trailing_whitespace_trim
+- chapter_frontmatter_status_marked_cleaned
+- cleaned_file_checksums_refreshed
+- bare_a_grave_mojibake_repair
+- g004_dco_patrologia_source_apparatus_moved_to_notes
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+warm_start: true
+legacy_source_dir: Fathers/Basil the Great/hexaemeron
+legacy_status_file: Fathers/Basil the Great/hexaemeron/STATUS.md
+legacy_footnotes_file: Fathers/Basil the Great/hexaemeron/footnotes.json
+scripture_refs_file: scripture_refs.jsonl
+scripture_ref_rows: 139
+generated_at: '2026-05-24T01:16:42Z'
+cleaned_at: '2026-05-24T01:28:38Z'
+content_qa:
+  g004_dco_patrologia_repair:
+    checked_at: '2026-05-25T00:34:48Z'
+    files_repaired: 1
+    blocks_moved: 1
+    source_review: patristics/DCO_PATROLOGIA_WARNING_REVIEW.md

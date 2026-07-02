@@ -1,0 +1,106 @@
+saint: Received Liturgical text
+saint_slug: received-liturgical-text
+recognized_by_evidence:
+- source: Orthodox Phronema received_texts lane
+  url: received_texts/README.md
+  accessed_at: '2026-05-25'
+  evidence: The received_texts lane is for conciliar, apostolic, liturgical, and other ecclesial texts
+    received by the Orthodox Church.
+authorship_tier: tier_c_received_collection
+work_title: The Divine Liturgy of James the Holy Apostle and Brother of the Lord
+work_slug: divine-liturgy-of-st-james
+genre: liturgical_text
+language_original: grc
+language_text: en
+translator: ANF editors
+edition: Ante-Nicene Fathers, Vol. VII, Early Liturgies (CCEL)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/anf07.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/anf07/cache/anf07.pdf
+source_page_count: 1
+source_page_sha256: 279ed2b0a4d01cf416195ab731ea764e418540654caa952a13b6b8e2888e414c
+source_pages:
+- title: The Divine Liturgy of James the Holy Apostle and Brother of the Lord
+  url: https://ccel.org/ccel/schaff/anf07/anf07.xii.ii.html
+accessed_at: '2026-05-25'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/G024-RECEIVED-EARLY-LITURGIES-CCEL/received_texts/received-liturgical-text/divine-liturgy-of-st-james/raw_manifest.json
+  sha256: 0ac4d704a2dcc05a1d39e3ea2ccde74aa7c65a4e6e291eb151f3b17852901f61
+  bytes: 634
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: 46744ca634b4bd93acef05539cbebd73444cc67d8c16ee7bed20b93db90420f9
+- path: notes.md
+  sha256: 381afd284313ec9f9156d0f458338f51549f1628841b794d8f798cf80e568ad8
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+- g015_source_depth_page_set_anchor_recorded
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Ancient liturgical received text as transmitted in the public-domain ANF VII Early Liturgies
+  section.
+generated_at: '2026-05-25T01:54:12Z'
+source_depth:
+  source_edition_anchors:
+  - anchor_id: G015-SD-LITURGY-ST-JAMES-ANF07-PAGESET
+    candidate_id: CAND-0080
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    source_spec: patristics/source_specs/g024-early-liturgies-ccel.yaml
+    manifest_path: received_texts/liturgical/divine-liturgy-of-st-james/manifest.yaml
+    work_title: The Divine Liturgy of James the Holy Apostle and Brother of the Lord
+    type: source_page_set_anchor
+    source_family: ccel_anf07_pageset
+    source_title: Divine Liturgy of St James in Ante-Nicene Fathers, Vol. VII (CCEL page set)
+    language: en
+    original_language: grc
+    source_url: https://ccel.org/ccel/schaff/anf07/anf07.xii.ii.html
+    source_page_count: 1
+    source_pages_count_in_manifest: 1
+    source_pages_count_in_raw_manifest: 1
+    source_page_sha256: 279ed2b0a4d01cf416195ab731ea764e418540654caa952a13b6b8e2888e414c
+    raw_manifest_source_sha256: 279ed2b0a4d01cf416195ab731ea764e418540654caa952a13b6b8e2888e414c
+    local_raw_path: .local/patristics_raw/G024-RECEIVED-EARLY-LITURGIES-CCEL/received_texts/received-liturgical-text/divine-liturgy-of-st-james/raw_manifest.json
+    sha256: 0ac4d704a2dcc05a1d39e3ea2ccde74aa7c65a4e6e291eb151f3b17852901f61
+    bytes: 634
+    raw_exists: true
+    raw_manifest_sha256_matches: true
+    raw_manifest_bytes_match: true
+    raw_manifest_no_ingestion_performed: true
+    source_pages_match: true
+    source_sha256_matches: true
+    raw_files_count: 1
+    local_raw_files:
+    - path: .local/patristics_raw/G024-RECEIVED-EARLY-LITURGIES-CCEL/received_texts/received-liturgical-text/divine-liturgy-of-st-james/raw_manifest.json
+      exists: true
+      sha256: 0ac4d704a2dcc05a1d39e3ea2ccde74aa7c65a4e6e291eb151f3b17852901f61
+      bytes: 634
+      manifest_sha256: 0ac4d704a2dcc05a1d39e3ea2ccde74aa7c65a4e6e291eb151f3b17852901f61
+      manifest_bytes: 634
+    notes: 'G015 page-set source-depth anchor: existing local raw_manifest verified; cleaned bodies preserved;
+      no source-body ingestion, embeddings, graph integration, DuckDB import, R1 extraction, production
+      retrieval registration, semantic/retrieval chunking, downstream consumption, canon promotion, split-repo
+      creation, or access-control bypass.'
+    added_at: '2026-05-26T06:14:32Z'
+    no_ingestion_performed: true
+    hard_prohibitions_preserved: true
+  g015_source_depth_anchors_wave_ii:
+  - anchor_id: G015-SD-LITURGY-ST-JAMES-ANF07-PAGESET
+    candidate_id: CAND-0080
+    campaign_id: G015-SOURCE-DEPTH-ANCHORS-WAVE-II
+    recorded_at: '2026-05-26T06:14:32Z'
+    quality_status: pass
+    status: source_page_set_anchor_recorded_existing_text_preserved
+    no_text_body_changed: true
+    no_ingestion_performed: true

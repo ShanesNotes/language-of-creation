@@ -1,0 +1,263 @@
+saint: Isaac the Syrian
+saint_slug: isaac-the-syrian
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2019/01/28/100333-saint-isaac-the-syrian-bishop-of-nineveh
+  accessed_at: '2026-05-24'
+  evidence: OCA commemorates Saint Isaac the Syrian, Bishop of Nineveh.
+authorship_tier: tier_a_direct
+work_title: Mystic Treatises
+work_slug: mystic-treatises
+genre: ascetical_text
+language_original: syr
+language_text: en
+translator: A. J. Wensinck
+edition: A. J. Wensinck, Mystic Treatises by Isaac of Nineveh (Amsterdam, 1923), Archive.org
+translation_context: public_domain_1923_translation_user_rights_approved
+source_urls:
+- https://archive.org/details/IsaacOfNinevehMysticTreatises
+download_urls:
+- https://archive.org/download/IsaacOfNinevehMysticTreatises/isaac_of_nineveh_mystical_treatises_djvu.txt
+- https://archive.org/download/IsaacOfNinevehMysticTreatises/isaac_of_nineveh_mystical_treatises.pdf
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/g010/archive-metadata/isaac-metadata.json
+  sha256: 53eedf7f65c372f70d0a05a245a2cf57ae37a8b11a4eea469ff351757194ae6f
+  bytes: 6689
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g010/isaac-the-syrian/isaac-of-nineveh-mystic-treatises-djvu.txt
+  sha256: 4469c40e118d25dd0aa9e6a7a50697751e83ed466876df2c4a661682d3991889
+  bytes: 957191
+  role: g010_local_first_source_depth_sidecar
+- path: .local/patristics_raw/g010/isaac-the-syrian/isaac-of-nineveh-mystic-treatises.pdf
+  sha256: f44b21638b4cef905a87c2da10a59ab73ce52c798bacf2c7d83fa43630eeb957
+  bytes: 16554875
+  role: g010_local_first_source_depth_sidecar
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: fb6f1c2d31525959a3706c846076c23ce9ad285d7b55e33de2e3a9ea43db2ac2
+- path: chapters/chapter_002.md
+  sha256: 33a467b28d123648204e1025ce4e6360b53edfb357505e5b403bbb2fe766d7f2
+- path: chapters/chapter_003.md
+  sha256: 030fb39a39500f1b9d3aedcdb5b0581f7ce5263138023616f02f90bf76252e3f
+- path: chapters/chapter_004.md
+  sha256: 35dc5f3c3a02911aa9b3ad423220db936da6fbcd4b261fd0c9d3d88b680080e4
+- path: chapters/chapter_005.md
+  sha256: b9ade555bb572abf07862c81b88e288db621071e727fb41cfaecc992e29478ef
+- path: chapters/chapter_006.md
+  sha256: 32759ec699924e31663bdbe633ec3a6c9bc4a00dfeb003dd691fd6ea8c62e1ed
+- path: chapters/chapter_007.md
+  sha256: 775a314070b4498c6b3c7d8036460f8d5be5c3d6c13bbf030286d6cd3468715f
+- path: chapters/chapter_008.md
+  sha256: 0c0b2b1bbaf1555894d3be04e568a891b85667053e3e31433fdb8220ad9dea6e
+- path: chapters/chapter_009.md
+  sha256: b7995630ad1abd9a5bf1087bc05badcdd15d80c3e48ef96420280bd7972ccab8
+- path: chapters/chapter_010.md
+  sha256: ee8fbdf81cfebdea731e04ec98dd2184527f18edee6a5036382e33f8b5799406
+- path: chapters/chapter_011.md
+  sha256: 9cce043e7a50c41c6938a58679ce494a9ddfa4439246f6b92825ab1ef9948916
+- path: chapters/chapter_012.md
+  sha256: d48ca83ddc468292bcf30b5389e5d3747937b94b450806578691ab26c156d860
+- path: chapters/chapter_013.md
+  sha256: fb29ceeb481f880f871e58c0a790ac3635600b66d7635481158671dc7b5a9d4a
+- path: chapters/chapter_014.md
+  sha256: 2136fce92d8eb3e1c44b514f9a991e48cc265ec8f32868a63d472fcef7084775
+- path: chapters/chapter_015.md
+  sha256: 3c13b48f141d34ccd52a710460db7e6e9aad62fcceccc2edec07714e61f240b8
+- path: chapters/chapter_016.md
+  sha256: c562b7ccf2081249f38d9152c170ae61d8c815351836f72011ddd8e81f894838
+- path: chapters/chapter_017.md
+  sha256: 155238ab27ca51b9b0074dc939c07a824670f18387da46e17f3f126d30db10c6
+- path: chapters/chapter_018.md
+  sha256: c8762783d095428fb312858155e50ea958eac9b9ca20c3dda843ad809a94ac26
+- path: chapters/chapter_019.md
+  sha256: 8234025d811f7c16f2a755063362450aed8ee96a9614f2ce1a7234468de6d8a5
+- path: chapters/chapter_020.md
+  sha256: 9948e2d7a811c9fe589f121cce478b1d00f830cde35963297236b0c7024a66ee
+- path: chapters/chapter_021.md
+  sha256: 4429c9651acbaed12b7e4f49b0943a0b544b2fd9132731779f8a5574b2ba866e
+- path: chapters/chapter_022.md
+  sha256: d7eaa7ce46c72592bf042d9faa5708479e7d3fa38a33774535ee69a0cb811077
+- path: chapters/chapter_023.md
+  sha256: 8cc4e59b529a58c6357b9f16ea32510b49a9219c4bf09f725343b33dd5ffb5fd
+- path: chapters/chapter_024.md
+  sha256: 739850ebdfd73167a12051dafaa10a699634a3b069476bf10d97e15a0a92515b
+- path: chapters/chapter_025.md
+  sha256: 7fc37458020e3aa27fa26dbdd3532bce3cefb8ec16d051d9902fb90a4af36a24
+- path: chapters/chapter_026.md
+  sha256: 1db6efa1d454b4af6856a18dba3d0eeb26462a9fd67e15bca1da3c14f3749d97
+- path: chapters/chapter_027.md
+  sha256: a214168faea9740add8fc6507e9c42df4897a08dc40b1df1467a8092eefbdc00
+- path: chapters/chapter_028.md
+  sha256: 45e5d2f6b2ada7fc8e16995ab0cd1d72288bfb76e1c7679465867404226a4e03
+- path: chapters/chapter_029.md
+  sha256: b3cd6d79d6063292afaaee2710748da75319ee4723b1b214cecce26e70e7366a
+- path: chapters/chapter_030.md
+  sha256: 51fdbce3fc7b8419dc19f60ba9b05119fbc98e01bb13f95d381164eb272cbc5d
+- path: chapters/chapter_031.md
+  sha256: c9cc5b9be87399ced8c60407ba1748322ea76a60cd2d054fb18afe0c96388063
+- path: chapters/chapter_032.md
+  sha256: 972beb0805ec7236d40a10a1131a5097f655f461470635d39441b8759129f2f7
+- path: chapters/chapter_033.md
+  sha256: 459bddc7b42ebaa81443a746e06caca3830a12ec845f1d051d2894497069d767
+- path: chapters/chapter_034.md
+  sha256: 7d787eee5f86bf82f8dbeb40369b4b73bb0207661e44274b9142c293b70caff5
+- path: chapters/chapter_035.md
+  sha256: a60bf28ebc62e9e0ad2bb3eb9852faf4211ca6a5376bd3517859da7b9b49f4ea
+- path: chapters/chapter_036.md
+  sha256: 3833a0e0c87f7d0442b04ef4e30b1b77fb8b9468f7921a4defb65b8a1b7260b3
+- path: chapters/chapter_037.md
+  sha256: 723bcb4ce45d611fcd260753583b35317b2e5934cdb2bafcba76e9892ae4a675
+- path: chapters/chapter_038.md
+  sha256: f5347d6ca63bb0143ce78cf29dd29bf5b967066836ba403e29b0e4e5b4e61f66
+- path: chapters/chapter_039.md
+  sha256: 6683ae0b117e27b3b84c1e765fc73a5f60f3769e77e19789b2f87148a3973121
+- path: chapters/chapter_040.md
+  sha256: 448c199d47fb3937ffa1abc2598ffae9a42270173fa4d8f462f609a484e0edb9
+- path: chapters/chapter_041.md
+  sha256: 0b2afa8cacb3b4f9e88050a7640d3ebb2f6a836ba7c99c4e6e38b49f7a26787c
+- path: chapters/chapter_042.md
+  sha256: 22e787160992a726dd39cc3a7f387e1af3561cb8e1177fc2db56f0e3536e68f9
+- path: chapters/chapter_043.md
+  sha256: ebe37e94e8be0f1776be072ac3438ca696c76c8d96febf2947fa385acf6919ac
+- path: chapters/chapter_044.md
+  sha256: e8d84a2723cd227f06d6720e3fb1c541b135309c62e4eb3e33c7eca8ef71c2d1
+- path: chapters/chapter_045.md
+  sha256: 4e7fa0a6e5edda5a91ac1f7a82079085880ba7e82912714872b0813756a5d56e
+- path: chapters/chapter_046.md
+  sha256: d41e6c32b453b2bba47bc165f3d5673873a80ff96fadcdb7f9bfe58d61697d1e
+- path: chapters/chapter_047.md
+  sha256: 4729d683cf82aa83664779acd518c294518f80163a6ecdaaab8aa0d9cb89bcf9
+- path: chapters/chapter_048.md
+  sha256: b386bbb81bd8be7da235b6e57e8173d344f6c1177178fdf83bfd29894b14a959
+- path: chapters/chapter_049.md
+  sha256: d9bf3eb5dee95ef962e1aacc5ceab4dcba8a9eea613e707d29586c6a548616bd
+- path: chapters/chapter_050.md
+  sha256: a0f4d058a01654526c4e82799dfc62cdc6bcb7e3f788cf2876eae28059fedc49
+- path: chapters/chapter_051.md
+  sha256: 69929bb09ca1ebeb85963981cff142b391e752c2aa535a30519518875c85df6f
+- path: chapters/chapter_052.md
+  sha256: 500c2ad4c30cb190c407d8c82f8899f9fab382a47b53c0af4224e7ef5b86aa7c
+- path: chapters/chapter_053.md
+  sha256: 796a71ab7dd22203f71c6cb714884585b37f5e1a6110f29b2eb58dc8df996545
+- path: chapters/chapter_054.md
+  sha256: a3c2b06ae2b0eb6df0e944406cfbf3b2476a871114170bd111719cc10ff7689d
+- path: chapters/chapter_055.md
+  sha256: 16e35dc09100df67232d4f31e021c4f6c7c5b6e6336705c118d67e5d27a98d64
+- path: chapters/chapter_056.md
+  sha256: a8b03924875523b0b4068743cd97cc27e9326afbbe004819e7945e6a6b9df9b3
+- path: chapters/chapter_057.md
+  sha256: dc4b2ed6d98324d92c32406de887e8c365fa910ee706f29d19cf2c0f3ebe6a0a
+- path: chapters/chapter_058.md
+  sha256: 37903e58a0fd2702b8db8bd49843f7e06e7b109399e7911dd35465e678721bd2
+- path: chapters/chapter_059.md
+  sha256: 535942c5ab070ca255af191b71584fa6e652d0c63864018d9c120578e75d4176
+- path: chapters/chapter_060.md
+  sha256: d3cbd0ab009a2b3b190ced6cc5bca1bd57808df9e36926a27c46c0b6618209a7
+- path: chapters/chapter_061.md
+  sha256: 57a2e897278a2f3fc4c8a56a615a501671499477ec71c4f627056125c34b1b1c
+- path: chapters/chapter_062.md
+  sha256: 6474329dc42be069530b48f2cf5500c41025b601393d96808e148b1584eec9a1
+- path: chapters/chapter_063.md
+  sha256: fd9b08ab8f86383519794d2907726b2a0bdf4b719c038c8aa0c85e44e8d934e4
+- path: chapters/chapter_064.md
+  sha256: 211604343b5648dc116fd7196fa1430f1afc7aa6a3668e9b3dc39a68a31f54bd
+- path: chapters/chapter_065.md
+  sha256: 468cf4569468827ff7702aefd2d1d02a00bf6ce9bdfe227aac405e96ca61bc68
+- path: chapters/chapter_066.md
+  sha256: 9a69242cceb424e6579554925f071e87764b9866f0e29614cf3b31bdb5919d20
+- path: chapters/chapter_067.md
+  sha256: 4c77e992cd28dc72f71f86e3b8281e2bf6227e62d1d51bcab1e6bc92451822e8
+- path: chapters/chapter_068.md
+  sha256: ab04351394ccfcefb45715307221d3ab5d04eb7a553c74ef314db2b32ef2935c
+- path: chapters/chapter_069.md
+  sha256: ad908f4c1b324d428689027c066606236c50c0b348f01b4894394dc934017b80
+- path: chapters/chapter_070.md
+  sha256: 4d9216cac95e0ec501a600aae8b2a2193ce0457d177b5241af9c2f5d28861c49
+- path: chapters/chapter_071.md
+  sha256: a57da2980e4d707891ada03b49ffe27f372d7180d935817812aa3296a4541502
+- path: chapters/chapter_072.md
+  sha256: f1937934560ede3f08d08c13220dd5ced7b70ba0026b39922615a46d790d8869
+- path: chapters/chapter_073.md
+  sha256: e148492f6d9b5f930f6bf2defe9ad40c1cef71c64da2fb7c4cbf15e1fa48504c
+- path: chapters/chapter_074.md
+  sha256: a972c8328161941fbcd2c341965aa55c235d04c89b0bc38bfc1bfe47d085f381
+- path: chapters/chapter_075.md
+  sha256: cf39024aaec30a141fe2ef6cc11b2629cfa7478cbd12a469111c7ea32aa48633
+- path: chapters/chapter_076.md
+  sha256: 97247ac19ad8006ff330cfa429bce06472e534d42b136a11e90060591b251a15
+- path: chapters/chapter_077.md
+  sha256: f44573ecc9b9c329351f168b51eed6d772b0295b5b8b728a1361e9fe44a24045
+- path: chapters/chapter_078.md
+  sha256: 62ffe8668af4d74fa77e0d8f55369a6ddeb09a5a416d303d618222261183a342
+- path: chapters/chapter_079.md
+  sha256: c01cbb8e86d4d04fa96b44429284275b8b86d040783ab68a54d285a2be8f83da
+- path: notes.md
+  sha256: b2e93667c0673e690d20c93e73ea464752491e24ff3939a1119346d7d4808155
+cleanup_status: cleaned
+cleanup_operations:
+- archive_org_djvu_text_downloaded
+- registers_excluded
+- roman_treatises_split
+- ocr_linewrap_normalized
+- g010_local_first_source_depth_mapping_recorded
+notes_policy: source notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+generated_at: '2026-05-24T14:41:08Z'
+source_depth:
+  g010_local_first_cleanup_wave:
+  - candidate_id: CAND-0136
+    campaign_id: G010-PRIORITY-LOCAL-FIRST
+    source_spec: patristics/source_specs/g009-wave-b-ascetical-collection-local-source-depth.yaml
+    source_campaign_id: G009-WAVE-B-ASCETICAL-COLLECTION-LOCAL-SOURCE-DEPTH
+    work_title: Mystic Treatises source-depth and caveat review
+    type: local_first_source_depth_mapping
+    review_status: existing_clean_text_preserved_source_depth_attested
+    source_urls:
+    - https://archive.org/details/IsaacOfNinevehMysticTreatises
+    selected_pages:
+    - title: Isaac Archive.org source landing
+      url: https://archive.org/details/IsaacOfNinevehMysticTreatises
+    local_raw_files:
+    - path: .local/patristics_raw/g010/isaac-the-syrian/isaac-of-nineveh-mystic-treatises-djvu.txt
+      exists: true
+      sha256: 4469c40e118d25dd0aa9e6a7a50697751e83ed466876df2c4a661682d3991889
+      bytes: 957191
+    - path: .local/patristics_raw/g010/isaac-the-syrian/isaac-of-nineveh-mystic-treatises.pdf
+      exists: true
+      sha256: f44b21638b4cef905a87c2da10a59ab73ce52c798bacf2c7d83fa43630eeb957
+      bytes: 16554875
+    - path: .local/patristics_raw/g010/archive-metadata/isaac-metadata.json
+      exists: true
+      sha256: 53eedf7f65c372f70d0a05a245a2cf57ae37a8b11a4eea469ff351757194ae6f
+      bytes: 6689
+    notes_policy: source-depth declaration only; later execution must preserve existing notes/editorial
+      boundaries
+    recorded_at: '2026-05-26T05:03:26Z'
+    no_ingestion_performed: true
+g010_local_first_cleanup:
+  campaign_id: G010-PRIORITY-LOCAL-FIRST
+  candidate_id: CAND-0136
+  source_spec: patristics/source_specs/g009-wave-b-ascetical-collection-local-source-depth.yaml
+  status: source_depth_attested_existing_clean_text_preserved
+  recorded_at: '2026-05-26T05:03:26Z'
+  no_text_body_changed: true
+  no_ingestion_performed: true
+g012_ascetical_source_inventory:
+  campaign_id: G012-ASCETICAL-SOURCE-INVENTORY
+  status: manifested_source_depth_attested_ocr_proofread_ready
+  recorded_at: '2026-05-26T05:24:00Z'
+  chapter_count: 79
+  source_depth_entries: 1
+  notes_boundary_status: needs_later_footnote_separation_review
+  footnote_like_line_count: 209
+  attribution_caveat: Tier A direct Isaac/Nineveh ascetical text in Wensinck translation; Syriac/Bedjan
+    source context and OCR artifacts require later proofreading and footnote/register separation review.
+  next_action: proofread OCR defects and separate remaining source notes/register residue before any downstream
+    use.
+  no_ingestion_performed: true

@@ -1,0 +1,1993 @@
+---
+title: "Notes for Homilies on the Statues and other Antiochian homilies"
+work: "Homilies on the Statues and other Antiochian homilies"
+note_type: "source_and_translator_notes"
+generated_at: "2026-05-24T13:22:16Z"
+---
+
+# Notes for Homilies on the Statues and other Antiochian homilies
+
+- Source extraction generated from public HTML pages on 2026-05-24.
+- Attribution note: Public-domain NPNF1-09 Chrysostom volume content after prolegomena; indexes are excluded.
+- Translator/editor/source notes are kept here when detected; the chapter files preserve source wording as text.
+
+## Notes from chapter_002: Book I
+
+- Androgathius in philosophy, Libanius in rhetoric.
+- An expression frequently employed by St. Chrysostom in the sense of a life of religious contemplation and study.
+- For an account of the oppressive way in which the public taxes were collected, see Gibbon’s History (Milman’s edition), vol. iii. 78.
+- The iron furnace was a Hebrew proverbial expression signifying a “furnace hot enough to melt iron,” and so a condition of peculiar trial. See Deut. iv. 20, and Jer. xi. 4.
+- This must be regarded as a kind of rhetorical expression, as we learn from Chrysostom’s “Letter to a young widow” (see page 122) that his mother was not much past 40 at this time.
+- ἐπισκοπῆς is the reading of most mss but four have ίερωσύνης, “the priesthood,” which Bengel adopts, thinking that neither Basil nor Chrysostom could have been elected for the higher order at so early an age, but see below, p. 4, note 1.
+- Forcible ordinations were not uncommon in the Church at this time. St. Augustin was dragged weeping by the people before the Bishop, and his ordination demanded. St. Martin of Tours was torn from his cell, and conveyed to ordination under a guard. Possid. Vita Aug. 4; Sulp. Severus, Vit. St. Martin, i. 224. The affectation of reluctance to be consecrated became a fashion in the Coptic Church. The patriarch elect of Alexandria is still brought to Cairo loaded with chains, as if to prevent his escape. Stanley, Eastern Church, vii. p.226.
+- Chrysostom was about 28 at this time. The Council of Neo Cæsarea (about 320) fixed 30 as the age at which men were eligible for the priesthood, and the same age at least must have been required for a bishop, yet Remigius was consecrated to the See of Reims at the age of 22, A.D. 457; and there are many other instances of bishops, under the prescribed age.
+- A metaphorical expression to denote a perilous position, as those who walked on the edge of the walls would be exposed to the missiles of the enemy.
+- Proverbs xviii. 19. LXX. version.
+- 1 Sam. xix. 12–18.
+- 1 Sam. xx. 11.
+- Literally, “sons of physicians.” Compare the expression “sons of the prophets” in the Old Testament.
+- Clement of Alexandria (Stromata vii.) illustrates the same doctrine of allowable deceit for a useful purpose by a similar reference to the practice of physicians.
+- Acts xxi. 26.
+- Ib. xvi. 3.
+- Gal. v. 2.
+- Philipp. iii. 7.
+- Numb. xxv. 7.
+- 2 Kings i. 9–12.
+- 1 Kings xviii. 34.
+- Gen. xxii. 3.
+- Ib. xxvii. 19.
+- Exod. xi. 2.
+
+## Notes from chapter_003: Book II
+
+- John xxi. 15–17.
+- Rom. viii. 32; John iii. 16.
+- Matt. xxiv. 45. Some mss. of Chrysostom have the future καταστήσει, shall make ruler, but all mss. of the New Testament have the aorist κατ™στησε, made ruler.
+- Matt. xxiv. 47.
+- In some editions the words “tend my sheep” are added here.
+- 1 Sam. x. 23.
+- Ephes. vi. 12.
+- Gal. v. 19, 20, 21.
+- 2 Cor. xii. 20.
+- 1 Cor. ii. 11.
+- 2 Cor. i. 24.
+- Conf. Jer. v. 5.
+- Jer. iii. 3.
+- 2 Tim. ii. 25.
+- Matt. xxiv. 45.
+- 1 Tim. iii. 7.
+- John xiii. 35.
+- Rom. xiii. 10.
+- The passage is awkwardly expressed in the original. What Chrysostom says is that he will mention an event which has recently occurred as an evidence of Basil’s character, because if he referred to events which were no longer fresh in people’s recollection, the accuracy of his statements could not be tested, and he might be suspected of partiality.
+- Ps. cvii. 42.
+
+## Notes from chapter_004: Book III
+
+- Exod. xxviii. 4 sq.
+- 2 Cor. iii. 10.
+- The Holy Eucharist is frequently called by St. Chrysostom and other Greek Fathers the Sacrifice, sometimes the “unbloody Sacrifice,” partly as being an offering of praise and thanksgiving, partly as being a commemoration or representation of the sacrifice of Christ. We must bear in mind that no controversy had then arisen about this Sacrament, and that writers could freely use expressions which in later times would have been liable to objection or misconstruction. The passage before us must be read in the light of other passages in Chrysostom’s works; but one of these is sufficient to indicate the sense in which it is to be understood. In Homily xvii. c. 3. on the Epistle to the Hebrews, after contrasting the many and ineffectual sacrifices of the Jews with the one perfect and efficient sacrifice of Christ, he proceeds, “What then? do we not make an offering every day? We do, certainly, but by making a memorial of His death; and this memorial is one, not many. How one, not many? Because the sacrifice was offered once for all, as that great sacrifice was in the Holy of Holies. This is a figure of that great sacrifice, as that was of this: for we do not offer one victim to-day and another to-morrow, but always the same: wherefore the sacrifice is one. Well, then, as He is offered in many places, are there many Christs? No, by no means, but everywhere one Christ, complete both in this world and in the other, one body. As then, though offered in many places, He is but one body, so is there but one sacrifice. Our High Priest is He who offers the sacrifice which cleanses us. We offer that now which was offered then: which is indeed inconsumable. This takes place now, for a memorial of what took place then. ‘Do this,’ said He, ‘for my memorial.’ We do not then offer a different sacrifice, as the high priest formerly did, but always the same; or rather we celebrate a memorial of a sacrifice.”
+- This may be only a rhetorical expression, but perhaps there is an allusion to a custom which prevailed in some churches, that the worshippers after receiving the cup applied the finger to the moistened lip, and then touched their breast, eyes and ears.
+- The caution mentioned just now in note 3 must be repeated here. A comparison of passages in the writings of Chrysostom and his contemporaries proves clearly enough that they did not hold that the elements of bread and wine were transmuted into the body and blood of Christ in such a sense as to cease to be bread and wine. The authenticity of the letter of Chrysostom to Cæsarius is doubtful, but whoever the writer may have been, he is clearly representing the current orthodox belief of the Church in his day. He maintains, in opposition to the Apollinarian or perhaps the Eutychian heresy, that there are two complete natures in the one person of God the Son Incarnate, and illustrates it by the following reference to the holy elements in the Eucharist: “Just as the bread before consecration is called bread, but when the Divine Grace sanctifies it through the agency of the priest it is released from the appellation of bread, and is deemed worthy of the appellation of the ‘Lord’s Body,’ although the nature of bread remains in it, and we speak not of two bodies, but one body of the Son: so here the Divine nature being seated in the human body, the two together make up but one Son—one Person.”
+- Some mss. omit the word πίστεως “of faith,” having in its place τότε “at that time.”
+- In the Liturgy which bears the name of St. Chrysostom, the following invocation of the Holy Spirit occurs: “Grant that we may find grace in thy sight that our sacrifice may become acceptable to Thee, and that the Good Spirit of thy grace may rest upon us, and upon these gifts spread before Thee, and upon all Thy people,” and presently the deacon bids the people, “Let us pray on behalf of the precious gifts (i.e., the bread and wine) which have been provided, that the merciful God who has received them upon His holy spiritual altar beyond the heavens may in return send down upon us the divine grace and the fellowship of the Holy Ghost.”
+- Matt. xviii. 18.
+- John xx. 23.
+- John v. 22.
+- James v. 14, 15.
+- 2 Cor. xi. 3.
+- 1 Cor. ii. 3.
+- 2 Cor. xii. 4.
+- 2 Cor. xi. 9; 1 Thess. ii. 9.
+- 2 Cor. xi. 29.
+- Rom. ix. 3.
+- Chrysostom himself experienced the truth of this, for it was through the influence of Eudoxia, the wife of the Emperor Arcadius, that he was deposed from the See of Constantinople and banished.
+- 1 Cor. xiv. 34; 1 Tim. ii. 12.
+- Possibly the building, not the body of Christians is here signified: for in the contest between Damasus and Ursicinus for the See of Rome, A.D. 367, which Chrysostom probably had in his mind, 137 persons are said to have been slain in one of the Churches in a single day.
+- According to another reading the passage must be rendered, “shun the burden at the outset.”
+- 1 Tim. iii. 1.
+- Matt. v. 1.
+- Matt. v. 22.
+- Prov. xv. 1, the Septuagint Version.
+- Dan. iii.
+- 1 Cor. xii. 26.
+- 1 Cor. ii. 11.
+- It is not possible to say precisely who the electors to bishoprics were at this time, but probably a mixed body of the clergy and leading laymen of the diocese. Chrysostom calls the electors “fathers,” i. ch. 6, and “great men,” ch. 7, and here he speaks of a “council of elders,” which may mean the whole body of clergy of the second order, or a select body of laymen, or possibly the two combined. In one way or other, during the first five centuries, the people certainly had a considerable voice in the election of bishops. Socrates, the historian, vi. c. 2, says that Chrysostom himself was chosen for the See of Constantinople “by the common vote of all, clergy and people.” Pope Leo (A.D. 440–461) lays down the rule that “when the election of a bishop is handled he is to be preferred who is demanded by the unanimous consent of clergy and people.” Epist. 84. A law of the Emperor Justinian restricted the right of election to the clergy and the “optimates” or people of chief rank.
+- A narrow strait between the island of Eubœa and the mainland of Greece, in which the tide was very rapid. Hence the “condition of Euripus” became a proverbial expression indicative of agitation and fluctuation.
+- i.e., the business of elections. Chrysostom seems to have passed on from the elections of bishops to the consideration of elections to clerical offices over which the bishop had to preside.
+- That is, “put upon the Church-roll.” From apostolic times as we know from 1 Tim. v. 9, 10, the Church had recognized the care of widows as a duty; but one to be exercised with caution, lest unworthy persons should take advantage of it. In Chrysostom’s time there was an “order of widows,” which had departed very much from the primitive simplicity and devotion to religious works which distinguished the order of earlier days. The Church strongly encouraged abstinence from a second marriage: and many women seem to have taken a vow of widowhood, and secured a place in the Church-roll, only in the hope of throwing a decent veil over an irreligious, if not immoral life.
+- Ecclus. iv. 8.
+- Ecclus. xviii. 15–17.
+- i.e., a life of religious contemplation, not, however, as a member of a monastic community, for Chrysostom, throughout this section, appears to be speaking of the canonical or ecclesiastical virgins who were consecrated to a religious life, yet remained at home under the care of their parents (if living) or of the Church. The first notices of separate houses for women who had taken the vow of virginity occur in the middle of the 4th century. St. Ambrose mentions one at Bologna. De Virg. i. 10. St. Basil is said to have founded some (see St. Greg. Naz. Orat. 47).
+- Ecclus. xlii. 9.
+- Matt. iii. 10.
+- 2 Cor. ii. 7.
+- Hebrews xiii. 17.
+
+## Notes from chapter_005: Book IV
+
+- προλαβῶν γὰρ αὐτὸς ›αυτοῦ ταύτην ‡φείλετο τὴν ‡πολογίαν.
+- Matt. xxv. 30.
+- Mark ix. 44.
+- Matt. xxiv. 51; Luke xii. 46. Διχοτομηθῆαι. Some take this word to express the severance of the unrighteous from the godly priest, but others seek its meaning rather in the “dividing asunder” of sacrificial victims (Heb. iv. 12), or in the punishment of “sawing asunder” (Dan. iii. 29; Heb. xi. 37): so that its use by SS. Matthew and Luke would point to the distress caused by the severance between conscience and practice, which will be the reflective torment of lost souls.
+- 1 Sam. ix. 21.
+- παρανομίας. If παροινίας be read, then “excesses” must be understood:—the word meaning, 1st, excess in drink; and 2d, excess of any kind.
+- Aaron.
+- Ex. xxxii. 10, 11.
+- Ex. iv. 13.
+- Numb. xi. 15. ̓Ει δ'οὕτω σὺ ποιεις μοι ‡πόκτεινόνμε, LXX.
+- Numb. xx. 12.
+- Numb. xii. 3.
+- Ex. xxxiii. 11.
+- John xii. 6.
+- i.e., because he had been chosen an apostle.
+- John xv. 22–24.
+- 1 Tim. v. 22.
+- 'Εμπορίας, restricted here to commerce carried on by sea, as the context shows.
+- See Luke xiv. 28, 29.
+- Is. lxvi. 24.
+- Matt. xxiv. 51. The Revised Version in the margin renders, the lord of that servant shall severely scourge him. See above, p. 61, note.
+- Col. i. 18, 24.
+- Eph. v. 27.
+- Παιδοτριβῶν, literally, those who teach boys wrestling.
+- Eph. vi. 16, 17.
+- 1 Pet. iii. 15. “Haud seio an ita loqui possit primatus Romani defensor.” Bengel’s Edition of this Treatise, Leipzig, 1834, p. 145, note 17.
+- Acts vi. 4.
+- Col. iii. 16.
+- The followers of Manes, or Manichæus, who was born about 240 A.D. He taught that God was the cause of good, and matter the cause of evil. This theory about matter led him to hold that the body of Jesus was an incorporeal phantom. He eliminated the Old Testament from the Scriptures, and held himself at liberty also to reject such passages in the New Testament as were opposed to his own opinions. See Robertson: Hist. of the Christian Church, vol. i. 139–145.
+- “οἱ την ›ιμαρμν™ην ἐισ€γοντες,” sc. The Stoics. They were still a numerous body, and St. Chrysostom himself wrote six Homilies against them.
+- Marcion and Valentinus (A.D. 140) were each founders of a form of Gnosticism. Each held that the God of the Old Testament was morally contrary to the God of the New: while the system of Valentinus represented the imaginative and speculative side of Gnosticism, that of Marcion represented its practical side, and was rather religious than theological. The sect of the Valentinians lasted as late as the 5th century; and Marcionism was not extinct till the 6th.
+- Sc. Jews and Marcionites.
+- Sabellius was condemned in a Council held in Rome, A.D. 263, for holding that there is but one person in the Godhead, and that the Word and Holy Spirit are only virtues or emanations of the Deity. Arius held that our Lord Jesus Christ existed before His Incarnation, that by Him as by an instrument the Supreme God made the worlds, and that as being the most ancient and the highest of created beings, He is to be worshipped; but that He had a beginning of existence, and so is not God’s co-eternally begotten Son, nor of the very substance of the Supreme God. See Liddon, Bampton Lectures, i. p. 25. The heresy of Arius was condemned at the Council of Nicæa, A.D. 325.
+- Sc. The Arians.
+- Paul of Samosata was appointed Bishop of Antioch about 260 A.D. The Humanitarian movement culminated in his teaching, which maintained that the Word was only in the Father, as reason is in man; that Jesus was a mere man, and that he is called Son of God as having, in a certain sense, become such through the influence of the Divine Word which dwelt in him, but without any personal union.
+- i.e., while he maintained the Unity of the Godhead against the Arians there was danger of slipping into the Sabellian error of “confounding the Persons.”
+- i.e., while he divided the Persons against the Sabellians he had to guard against the Arian error of “dividing the substance” also.
+- Ps. xxxvi. 6.
+- 2 Cor. xi. 6. See also, 2 Cor. x. 10.
+- Acts xx. 10.
+- Acts xiv. 11.
+- 2 Cor. xii. 2–4.
+- Rom. ix. 3.
+- τερθρείαν, from τ™ρθρον, literally, a sail-rope. The man who condescends to catching the ear by mere rhetorical artifice being like the mountebank on the trapeze, fascinating the spectators in a circus by his performances.
+- 2 Cor. xi. 6.
+- Acts ix. 22.
+- See Acts ix. 29.
+- Acts xvii. 34.
+- Acts xx. 9.
+- Acts xvii. 18.
+- 2 Cor. x. 5.
+- 2 Cor. xi. 2.
+- 1 Tim. iv. 13.
+- 1 Tim. iv. 16.
+- 2 Tim. ii. 24.
+- 2 Tim. iii. 14, 15.
+- 2 Tim. iii. 16, 17, or “every Scripture inspired of God is also profitable,” etc., so rendered in the Revised Version.
+- Titus i. 7, 9. Revised Version.
+- Col. iv. 6.
+- 1 Peter iii. 15.
+- 1 Thess. v. 11.
+- 1 Tim. v. 17.
+- Matt. v. 19.
+- Acts xx. 31.
+
+## Notes from chapter_006: Book V
+
+- Chrysostom’s own sermons were often interrupted by applause, which he always severely reprimanded.
+- Col. iv. 6.
+- ἐπιστύψαι, literally, to purse up the mouth, as at the taste of what is tart or sour.
+- κακηγορία—if κατηγορία be read, “accusation” will be the meaning.
+- Sc. The unlearned.
+- εἰλικρινῆ—literally, so that the sunlight fails to discern a flaw in them.
+- Another reading is μανί‹, infatuation.
+- i.e., The skillful preacher.
+
+## Notes from chapter_007: Book VI
+
+- Heb. xiii. 17.
+- Matt. xviii. 6.
+- 1 Cor. viii. 12.
+- Ezek. xxxiii. 6.
+- Gal. ii. 20.
+- All the ancient Liturgies contained prayers for the departed. St. Cyril of Jerusalem (Catech. Mystag., v. n. vi.), speaking of the prayer after consecration, says: “and then we pray for our holy fathers and bishops, and for all that have fallen asleep before us, believing that it will be a very great benefit to their souls to have supplication offered for them whilst the holy and most awful sacrifice is lying upon the altar,” but the practice was not based upon anything like the later Roman doctrine of purgatory. It was the natural expression of a devout belief in the “communion of saints.” See Bingham’s Antiquities, Book xv.
+- “And we pray and beseech Thee, send down thy Holy Ghost upon us and upon these gifts here outspread, and make this bread to be the precious body of thy Christ, and that which is in the cup the precious blood of Christ, having so changed them by thy Holy Spirit that to us who partake of them they may be for the cleansing of our souls, the remission of sins, the communion of the Holy Spirit.” (Liturgy of St. Chrysostom.)
+- Matt. xxii. 13.
+- Matt. v. 13.
+- The following descriptions of monastic life were no doubt drawn from the habits of the monks in the neighbourhood of Antioch, who dwelt on the mountainous heights of Silpius and Casius, south of the city. They lived in separate huts or cabins, but were subject to an abbot and a common rule, probably very similar to that which Pachomius had recently established in Egypt, and which became very generally adopted in the East. There are frequent allusions to the habits of these monks in Chrysostom’s Homilies. See especially St. Matt. Hom. LXVIII. c. 3, and LXIX. c. 3; also Life of St. Chrysostom by the translator, pp. 59–68, 3d ed.
+- Another reading gives its “career towards God.”
+- According to a different reading, τὰς λσιπὰς βχ€βας, “The injuries which remain.”
+- 2 Cor. viii. 20.
+- 2 Cor. viii. 21; Rom. xii. 17.
+- Matt. xxv. 24.
+- Amos iii. 2.
+- Amos ii. 11.
+- Lev. iv. 3, 14.
+- Lev. xxi. 9.
+- Ez. xxxiv. 17.
+- Phil. ii. 1.
+
+## Notes from chapter_009: Letter I
+
+- Jer. ix. i.
+- See 1 Cor. iii. 16, 17; and vi. 19. Ignatius the martyr had the name Θεοφόρος, “the God-bearer,” which was probably given at the time of his conversion, or of baptism, to remind him continually of his Christian privileges and duties. See note, p. 73.
+- Ps. cxiii. 7–9.
+- Prov. xviii. 3. LXX.
+- Ps. cxxiii. 2, 3.
+- Rom. viii. 24.
+- μύλος ὀνικός, lit. the mill-stone turned by an ass, as being heavier than the common hand-mill. So in Matt. xviii. 6.
+- Is. xxii. 4.
+- Ps. vi. 5.
+- Dan. iv. 27.
+- Dan. ii.
+- Dan. iv.
+- Isa. lvii. 17, 18. LXX., which has after “sorrowfully” the words “in his ways.” I beheld his ways and healed him, etc.
+- 1 Kings xxi. 29. The words “because he hath wept before me,” are not in the LXX.
+- 2 Chron. xxxiii. 10–19.
+- Ps. xcv. 9.
+- Jer. viii. 4.
+- Luke xv. 4, 5.
+- Luke xv. 29, 30.
+- Jer. xxiii. 23, where the passage is interrogatory, “Am I a God at hand and not?” etc., being a warning addressed to those who hoped to elude the vigilance of God, so that it is not quite appropriate here.
+- Isa. lix. 2. Chrysostom by mistake attributes the quotation to Jeremiah.
+- 1 Cor. v. 5.
+- 2 Cor. ii. 6.
+- Gal. iii. 5.
+- Gal. iii. 4.
+- Gal. v. 2, 4.
+- Gal. iv. 19.
+- Matt. xxv. 34.
+- Luke xvi. 26.
+- 2 Cor. vi. 2.
+- Isa. xxxv. 10.
+- Rom. viii. 21.
+- Matt. xvii. 2.
+- Matt. xvii. 4.
+- 1 Cor. xiii. 12.
+- Heb. i. 3. The other expressions in this passage are most of them taken from Isaiah xl.
+- Ps. iv. 4.
+- There is a variation from the LXX. here.
+- The LXX. has θυμωθήσεται, “shall be made wroth.”
+- Isa. xiii. 9, 13.
+- Isa. xxiv. 19–22, a very loose quotation from the LXX.
+- Mal. iii. 2, 3.
+- Mal. iv. 1.
+- Dan. vii. 9. 10. Slightly varied from the LXX.: for the designation of Daniel as “greatly beloved,” see Dan. x. 11.
+- Dan. vii. 13–15, a closer rendering of the Hebrew than the LXX.
+- Isa. xxxiv. 4.
+- Matt. xxiv. 29.
+- I have not succeeded in finding the source of this quotation. Comp. Ps. i. 5.
+- Isa. lxiv. 4, quoted in 1 Cor. ii. 9.
+- Ps. xlv. 12.
+- Ezek. xvi. 33, an inexact quotation from LXX.
+- Jer. iii. 2.
+- Hagg. ii. 10.
+- Matt. xxiii. 37.
+- 2 Cor. v. 19, 20.
+- Rom. viii. 7.
+- Dan. x. 6.
+- Luke xx. 36.
+- 2 Cor. iv. 17.
+- 1 Cor. xv. 31; also 2 Cor. xi. 23–28.
+- 1 Kings xi. 11.
+- 2 Kings xix. 34.
+- Matt. x. 28.
+- Jonah iii. 4, LXX.
+- Jonah iii. 9, 10.
+- Isa. lv. 8, 9, varied a little from the LXX.
+- Jer. iii. 7.
+- Deut. v. 29.
+- Deut. x. 12.
+- Isa. xliii. 26.
+- Luke vii. 44–48.
+- i.e., the life of monastic seclusion.
+- The story is told by Clement of Alexandria in his treatise entitled “Who is the rich man that is saved?” and has been inserted by Eusebius in his History, iii. 23.
+- Philem. 10–18.
+- 2 Cor. xii. 21; xiii. 2.
+- Ps. xcv. 42, LXX.
+- Ecclus. xxi. 1.
+- Prov. xviii. 17; but a different meaning is given to the passage in our English Version [Revised].
+- Ecclus. xxxiv. 23, 25.
+- Ecclus. xxvi. 28.
+- Prov. xxvi. 11.
+- These words seem to be understood, although they are not expressed in the original.
+- Rom. ii. 6.
+- John xiv. 2.
+- 1 Cor. xv. 41.
+
+## Notes from chapter_010: Letter II
+
+- 1 Kings xi. 3, 4.
+- 1 Kings xi. 12, 13.
+- 2 Cor. v. 10.
+- Matt. xvi. 26.
+- Gen. iii. 12.
+- Heb. iv. 13.
+- Heb. iv. 12.
+- Matt. xi. 28.
+- Luke vi. 24.
+- Ps. xlix. 6.
+- Heb. xiii. 4.
+- Num. xxv. 7–11.
+- 1 Sam. xv.
+- 1 Cor. vii. 4.
+- Dan. vii. 10.
+- Job ix. 25.
+- Homer Il. ix. 401.
+- Jer. viii. 4.
+- i.e., schools of Pagan philosophy: probably those over which Libanius presided in Antioch.
+- Ecclus. v. 8.
+- 1 Tim. vi. 7.
+- Phil. iii. 20.
+- 1 Thess. iv. 1.
+- Rom. xiv. 10.
+- 1 Cor. vii. 28.
+- 1 Cor. vii. 35.
+- This seems to imply a previous letter.
+
+## Notes from chapter_012: Letter to a Young Widow.
+
+- 2 Cor. i. 3.
+- Hosea vi. 2.
+- Ps. cxlvi. 9.
+- Ps. lxviii. 5.
+- 2 Cor. xiii. 3.
+- 1 Tim. v. 9, 11.
+- Libanius.
+- 1 Tim. v. 10.
+- 1 Tim. v. 11.
+- 1 Tim. v. 6, 5.
+- 1 Cor. vii. 40.
+- Phil. i. 33.
+- According to Ammianus Marcellinus, B. xxxiv., this Theodore was a native of Gaul. He is probably called Theodore of Sicily by Chrysostom because he attempted to make himself a tyrant in that island. He was executed for treason in the year 371.
+- I have not been able to discover any further information concerning Artemisia or her husband.
+- Is. xl. 5.
+- Constans by Magnentius.
+- Constantine the younger.
+- Jovian: there were several other versions of his death. See Gibbon, iv. 221 (Milman’s edition). Chrysostom repeats this story in Homily XV., ad Philipp.
+- Gallus Cæsar (who never became Augustus) by Constantius.
+- Widow of Jovian, whose son Varronianus had been deprived of one eye (see Gibbon as above).
+- Doubtful, possibly first wife of Valentinian I., divorced from him and sent into exile.
+- Constantia, wife of Gratian.
+- Flacilla, wife of Theodosius. The two emperors who died natural deaths were Constantine the Great, and his son Constantius. Compare this mournful list with the celebrated passage in Shakespeare’s Richard II., act III. sc. 2. “For Heaven’s sake let’s sit upon the ground And tell sad stories of the death of kings,” etc.
+- See Introduction.
+- The best account of the destruction of the Emperor Valens and his army in the battle of Hadrianople A.D. 378, is to be found in Hodgkin’s “Italy and her Invaders,” vol. i. pp. 120–6 (Clarendon Press, Oxford).
+- Krates was a cynic philosopher, a disciple of Diogenes. He flourished about 330 B.C. He was heir to a large fortune, but bestowed the whole of it upon his native city Thebes. Diogenes Laertius relates many curious stories about him.
+- Ps. lv. 23.
+- Ecclus. ii. 10.
+- Ecclus. xviii. 26.
+- Ecclus. xi. 5.
+
+## Notes from chapter_014: Eulogy.
+
+- “Theophoros.” This was probably only a second name assumed by Ignatius, perhaps at the time of his conversion or baptism. Legendary interpretations of it afterwards arose, which varied according as it was understood in an active or passive sense, the “god-bearer” or the “god-borne.” See Bishop Lightfoot’s Apostolic Fathers, vol. i., part ii., p. 25–28.
+- Gal. iii. 28.
+- John x. 11.
+- 1 Cor. xv. 11.
+- Titus i. 7–9.
+- 1 Tim. v. 22.
+- Acts v. 41.
+- Col. i. 24.
+- 2 Cor. xi. 29.
+- 2 Cor. xii. 20.
+- 2 Cor. xii. 21.
+- John iv. 38.
+- Acts xvii. 20.
+- Sc., suffer a martyr’s death.
+- Quoted from Epistle of Ignatius to the Romans, c. v.
+- 2 Kings xiii. 21.
+
+## Notes from chapter_015: On the Holy Martyr, S. Babylas.
+
+- Luke xix. 23.
+- Matt. xxiv. 35.
+- Luke xvi. 17.
+- Ez. xxxvii.
+- Ex. xiii. 19.
+- Viz., to the church built on the other side of the Orontes, where the reliques of the saint finally remained.
+- Meletius, Bishop of Antioch, a man of very saintly life who died in 379 and was buried by the side of St. Babylas in the church which he had been active in erecting, mentioned in the preceding note.
+- Eph. iv. 12.
+
+## Notes from chapter_017: Concerning Lowliness of Mind.
+
+- Chrysostom is referring to his Homily “on the incomprehensible: against the Anomœans,” v. 6, 7. ῞Αρματα δύο πόιησον τῷ λόγῳ, κ.τ.λ.,” the Pharisee’s pair of horses being Righteousness and Pride; the publican’s, Sin and Humility.
+- 'Επὶ τῆς ψυχῆς The fibres spreading and entwining over it.
+- Παρῆλθεν. The word used at Athens of orators rising to speak. Παρελθών δ™ žλεξε τοι€δε Thucyd. ii. 59.
+- Fox said in parliament, “I cannot draw an indictment against humanity.”
+- This must be the sense; though there is some little difficulty in the original.
+- ἐπιτεύξονται, Lit. light upon: as on the treasure of the parable, “hid in a field.”
+- Its race being ended; the goal won.
+- That is on whatever foundation, other than that which may have been laid.
+- Οἰκοδομὴν τεθεῖσαν. “'@Οὶ περι Δωδώνην δυσχ™ιμερον: οἰκι žθεντο.” Iliad. B. 750.
+- Παραλαμβ€νωμεν. Take her to dwell with us. Comp. Chrysostom’s expression, συζῆν ‡ρετῇ.
+- Κατόρθωμα. The highest form of duty; Perfectum officium quod Græci, κατόρθωμα. Cic. De Off. i. 3.
+- ‡λήθεια here is that of Aristotle’s Ethics: sincerity.
+- Philip. i. 18.
+- ̔Απλῶς. without reference to circumstances.
+- τουτο ποιεῖν, i.e., to be in that state. Ποιεῖν is not seldom used where παθεῖν might be expected.
+- Gal. i. 8, 9.
+- 2 Cor. xi. 2, 3. 'Απὸ τῆς ƒπλότητος τῆς εἰς Χριστόν. That is, from the singleness of affection and fidelity which must be maintained towards Him in that relation. Matt. vi. 22–24.
+- ̔Απλῶς. Without reference to the truth of their doctrine.
+- As from a fountain, lying higher, ˆνωθεν; ab origine.
+- Προκοπήν, removal, clearing away, of obstacles to its advance.
+- Τοὺς πλείονας. In the Greek of that day = πλ™ιονας: like Lat., plures, modified and weakened comparative.
+- Philip. i. 12–14.
+- ̔Υφαιρόυμενος, lit. secretly taking for himself. Lat. surripio, So, steal, stealth.
+- Comp. Cic. in Verr. 11, 1, 3, non adulterum, sed expugnatorem pudicitiæ.
+- Πόθῳ, desiderio: absence being a test of love.
+- Philip. i. 7.
+- ̔Υπ™ρ. As Lat. super. Multa super Priamo ragitans, super Hectore multa. Virg. Æn. i. 750.
+- Rom. i. 13, 14.
+- Rom. xiv. 15.
+- 'Αντὶ. It may mean, as an equivalent, in the balance; comprehending and out-weighing all other considerations.
+- ̔Ηκατὰ Θεὸν ‡γ€πη, “Ó γὰρ κ‹τὰ Θεὸν λύπη μετ€νοιαν εἰς σωτηρίαν ἐργ€ζεται.” 2 Cor. vii. 10.
+- 'Εκ τῶν οὐρανῶν. Chrysostom seems to use ἐκ and not ἐν, in reference to ˆνωθεν preceding. This is the Greek idiom; ‡υτου ἐνὶ Τροίη, Il. B. 237, but ˆυτόθεν ἐξ œδρης, T. 77.
+- Philip. i. 12.
+- Prov. xviii. 19. In our version it stands, “A brother offended is (harder to be won than) a strong city.” Chrysostom quotes exactly from the LXX. On the other hand, Βοηθ™ω, as governing a dative, has no passive voice, at least in classical Greek. Βοηθόυμενος may, as here, be used by the Alexandrians.
+- 'Ακριβ™ιας. As a chain accurately and closely linked so as not to be severed asunder.
+- Συνίστημι. Lit. establish, vouch for her.
+- ῞Ητις, answering to Lat. quæ with subjunctive, expressing the cause.
+- Προστ€τις, patroness: a relation well-known in Greece.
+- Rom. xvi. 1, 2.
+- i.e., μόνον; a common ellipsis in Chrysostom.
+- Rom. xvi. 3, 4.
+- Philip. ii. 30.
+- From trouble, “ˆνεσιν.” Comp. 2 Cor. vii. 5.
+- Ephes. vi. 22.
+- 1 Thess. iii. 5.
+- Philip. i. 13.
+- Τοὺς πλεἰονας again, plures, complures, a good many.
+- Philip. i. 14.
+- 'Ακολουθίαν. Comp. Xen Exped. Cyri. ii. iv. 19. ὡς ὀυκ ‡κόλουθα žιη; the two things were incompatible.
+- Φησίν. This word, so constantly used by Chrysostom, is sometimes almost redundant; the nominative to it, if any, being uncertain. It may be redundant here or it may be equivalent to λ™γει; he means. He does not say it.
+- Luke iv. 23.
+- Διαλ€μπη. In Attic Greek the optative would be used to express past time. But it may be noticed that Chrysostom nearly always has the subjunctive, a usage probably of the Alexandrian period of Greek literature. 2 Cor. xii. 9.
+- ̔Υπεσκ™λισε. Lit. tripped up, causing a fall.
+- 'Απανθοῦσαν. This properly is, dropping its flowers as a plant, withering, defloresco. I strongly suspect that ἐπανθοῦσαν should be read; which not only is just what is wanted, but gives a satisfactory government to ‡υτ‚ις, which now it has not.
+- 'Εσφιγμ™νας. Comp. the chaining of Prometheus “'Αρ€σσε μ‚λλον σφίγγε.” Lat. stringo, constrictus.
+- Σωφροσύνῃς. Not in its ethical, but in its etymological sense, σῶοι τῄν φρ™να, sound in mind. The antithesis is doubtless intentional.
+- Τὀ Β€ραθρον. The Athenian place and mode of execution. It cannot be literally rendered. The Tarpeian rock may be meant. Dejicere a saxo cives, Hor. Serm. This sentence proves “‡λήθεια” to be, not truth, but sincerity. They preached “@ορθὴν καὶ ὑγιῆ πίστιν.”
+- That is, heartily.
+- Philip. i. 15.
+- Philip. v. 17.
+- Κεῖμαι. Perhaps lit. “I am lying”—here in prison.
+- Philip. i. 16–18.
+- μὴ ποιοῦντες δš. Referring to ἐποίησαν, just used. But the Greeks (as Aristophanes) sometimes use ποιῶ in these cases, whatever word precedes; as in English. They generally repeat the same word, e.g., “μανθ€νεις; Οὐ μανθ‡νω,” Aristoph. Here, then, taken in either way, it comes to the same. Μὴ, because hypothetical, “if they did not make.”
+- Πρόφασιν. But it was not their pretext, but their real motive: v. 17. Any one conversant with Greek authors cannot fail to notice that, with some mental process of their own, they at times use expressions naturally suggesting the very contrary to what they must mean.
+- Εὐλ€βειαν, Lit. carefulness in handling anything holy—reverence.
+- Αὐτὀ, i.e., the change: žγκλημα, involved in ἐγκαλει.
+- Philip. i. 17.
+- Philip. v. 18.
+- 'Εκεῖνοι, Lat isti, “the men.”
+- Κακουργία, “παρα τ€υτας γὰρ κακουργεὶ,” of the sophist Arist. Rhet. iii. 2, 7.
+- Κήρυγμα. In its proper sense, the thing preached, the Gospel. But it more commonly is = κηρυξις, which word is scarcely used at all.
+- 1 Cor. iii. 19. Δρασσόμενος, lit. clutches. Hence δραχμὴ, a handful of copper, σοφούς, falsely wise. “Σοφία; ‡ρετὴ τεχνῆς ” Arist. Eth. Nich. l. vi. Comp. Luke xvi. 8, of the dishonest steward.
+- Philip. i. 24, 25.
+- ̔Απλῶς.
+- ̓Εκτενῶς. Like a racer, with every muscle “stretched out.” Antilochus exclaims to his horses in the chariot race, ̓Ειμβητον, κὰι σφῶι τιταινετον. Il. xxiii. 403. Comp. Philip. iii. 13; τοῖς žμπροσθεν ἐπεκτεινόμενος διώκω: the same metaphor.
+- Παρˆμεινον. Wait, as it were, at the door; παρ‡, until answered. Matt. vii. 7, τῶ κρουοντι (to him who continues knocking) ‡νοιγήσεται.
+- Αποστρεφόμενος. The Pagans adopted the expression literally, Diva solo fixos oculos aversa tenebat, Virg. Æn. i. 482.
+- Here we have ποιουσι, as in English, after κατ™χειν. See previous note. It might be κατ™χουσι, repeated.
+- Περιδρομῆς, running about for votes and favour. Lat. ambitio. “Non ego…Grammaticas ambire tribus et pulpita dignor.” Hor. Epist. i. 19, 40.
+- To understand this description we have to bear in mind that, at Rome at least, legal advocates could claim no fees. They were forbidden, at least before the Imperial age, by the Cincian law. Turpe reos emptâ miseros defendere linguâ. Ov. Amor. i. 10, 39. Hence, the obtaining the services of an eminent lawyer required interest and entreaty. So the Sicilians begged Cicero to undertake the prosecution of Verres. Cic. in Verr. Div. c. 12.
+- ̓Εκπεμψαι, i.e. from the hall, as it were, of audience.
+- ̓Εκτεν™ιας, as above.
+- φησίν, the parable says. An instance, however, of its redundancy before noticed. 'Ελ™ησον depends not on it, but on βοῶσα.
+- Κυναρίοις. In Greek, as in Latin and German, the diminutive sometimes expresses contempt.
+- Matt. xv. 22, 26, 28.
+- Matt. v. 23.
+- Matt. v. 24.
+- Matt. v. 27. That is, the bread thrown to them, when it had been used to cleanse the fingers. Gr. ‡πομαγδαλία, ab ‡πομ€σσομαι. Comp. the very apposite passage, in which Agaracritus, a low person, says that this had been his own fare; ἤ μ€την γὰν ̓Απομαγδαλἱας σιτόυμενος τοσουτος ἐκτραφ™ιην. Cleon rejoins, 'Απομαγδαλίοις ὡσπερ κύων, ὦ παμπόνηρε; πῶς οῦν κυνος βορ‡ν σιτούμενος μ€χει σὺ, Aristoph. Equ. 412. Κυνˆρια. So “canicula,” of the dog star, invisum sidus.
+- Ταύτη = αὐτῆ.
+- Διακρούσηται, as with rude violence. Lit. knock to a distance from himself, as with a hard blow.
+- 'Εσιγα. Not literally, for Christ had answered, “It is not meet to take the children’s bread.” But that was silence, as far as returning any favorable answer went.
+- Τὴν ‡νδρ™ιαν τῆς γυναικὸς. Lit the woman’s manliness; a courage above her sex. The antithesis is doubtless intentional. “Ε'ν€ντια παρ€λληλα μ‚λλον γνώριμα, Arist. Rhet. 'Ανδρ™ia = Lat. virtus. Gibbon, using this is the general sense, has the expression, “manly virtue,” in reference to ‡ρετῆς 'Ανδρ™να, Hom. Odys. xvii. 322.
+- Φησὶν again: with no nominative. Certainly not Christ—the disciples said it. We might expect φ€σιν; but this, I believe, Chrysostom never uses in these cases. “It says,” i.e., the history, or “he,” the Evangelist. Sometimes τις is understood.
+- 'Αποκρουσόμεθα. Rebut the charges brought against us. “Κακὰ,” comp. the double sense of the Lat. crimen.
+- Παρρησίαν. Here, liberty to address the Court. So King Agrippa says, “Paul, thou art permitted to speak for thyself.” Acts xxvi. 1. Chrysostom throughout maintains the metaphor of the judicial process—‡προστ€τευτος, κ.τ.λ.
+- Θυγατριον. Here a diminutive of endearment, “filiola.” Ω῏ Σωκρατιδιον φιλτατον, Arist. Nub. 736. As the Greeks said, ὑποκοριστικῶς.
+- Καιρον, “μ™ρος χρονου,” Aristotle, A critical moment.
+- Εὐκολίας. Effect for cause; contentedness for that which creates it; ease. Comp. “O Melibæe, Deus nobis hæc otia fecit,” Virg. Ecl. i. 6.
+- 'Εκει. The Greek euphemism for the other world. Aristophanes speaks of the kindliness and contentedness of Sophocles in both states of being, ̔Ο δ' ἐύκολος μ™ν ἐνθ€δ žυκαλος δ' ἐκει Ranæ, 82. See last note.
+- Perhaps this common phrase, “ages (consisting) of ages,” is in contrast to ages of years. Comp. “magnus annus-menses. Magnus ab integro sæclorum nascitur ordo.” Vir. Eccl. IV. 5.
+
+## Notes from chapter_019: First Instruction.
+
+- I.e., to be baptized. A common name for Baptism was “illumination,” partly with reference to the instructions which preceded it, as Justin Martyr says; “The laver is called illumination because the minds of those who learn these things are enlightened:” partly also (perhaps rather) because baptism was regarded as a translation from the kingdom of darkness into the kingdom of light, the recipient becoming a child of God, and as such entitled to the grace of the illuminating Spirit. Catechumens were divided into four classes according to the stages of their preparation. It is to those who were in the final stage, the competentes or elect as they were called, that the following instructions are addressed.
+- Gen. xl. 14.
+- 1 Cor. ii. 9, 10.
+- 1 Cor. iv. 7.
+- Titus iii. 5.
+- Heb. x. 32.
+- Heb. vi. 4–6.
+- Gal. iii. 27.
+- Rom. vi. 4.
+- Gal. ii. 11.
+- Rom. vi. 6.
+- Rom. xiv. 14.
+- Rom. xiv. 20.
+- 1 Cor. vi. 9, 10.
+- Ps. ii. 9.
+- Ps. ii. 7, 8.
+- Jer. xix. 11.
+- Jer. xviii. 6.
+- Ecclus. xxviii. 22.
+- Ecclus. xx. 18.
+- Ecclus. xx. 25.
+- Ps. cxlii. 2, 3.
+- Ecclus. xxii. 27.
+- Prov. xviii. 21.
+- Mark xii. 27.
+- Matt. v. 35.
+
+## Notes from chapter_020: Second Instruction.
+
+- Catechism, or oral instruction, “Catechesis,” in Greek is called by that name. Chrysostom says, a word derived from ἠχἠ, a sound, in order that it may “resound” in your minds ἐνηχῆ. It is impossible to preserve the play upon words in the translation consistently with an exact rendering.
+- Ps. xcv. 8.
+- This is the Septuagint word for Uz, the situation of which is a matter of great uncertainty. A curious note at the end of the book of Job in the Septuagint states that it was on the borders of the Euphrates.
+- Job i. 1.
+- Eccles. xii. 13.
+- John i. 5. οὐ κατ™λαβεν, overcame it not.
+- Gal. iii. 27.
+- John vi. 57. The quotation is not exact.
+- John vi. 56.
+- John xv. 5.
+- John xv. 15.
+- 2 Cor. xi. 2.
+- Rom. viii. 29.
+- Is. viii. 18.
+- Luke iii. 8.
+- Acts ii. 38.
+- Alluding to the vow of renunciation made by converts at baptism. A specimen of this vow may be read in the so-called Apostolic Constitutions, vii. c. 42. “I renounce Satan and his works, and his pomps, and his service, and his angels, and his inventions, and all things that belong or are subject to him.” This vow of renunciation was uttered by the catechumens in the porch or ante-chamber of the baptistery with outstretched hands, and faces turned westwards. See below in Chapter V.
+- The illustration is that of a portrait-painter making a likeness of the emperor, and there seems to be an allusion also to the divine image in which man was originally made.
+- Prov. x. 19.
+- Acts xviii. 3.
+- Luke xxi. 2–4.
+- Alluding probably to the stones of the building in which he was speaking.
+- Eccles. viii. 1.
+- 1 Tim. ii. 9.
+- 1 Cor. vii. 25.
+- Matt. v. 28.
+- Mark i. 24.
+- I.e., baptism. So called because of the covenant then made with God. So Tertullian calls it the signaculum fidei, the signature of the Christian faith as circumcision was of the Jewish faith.
+
+## Notes from chapter_022: Homily I. Against Those Who Say that Demons Govern Human Affairs.
+
+- 1 Tim. i. 13, 15.
+- 1 Cor. xv. 8, 9.
+- Luke v. 8.
+- Matt. x. 3.
+- Ps. xxxvii. 5.
+- Isa. vi. 5.
+- Eph. ii. 6, 7.
+- Eph. ii. 7.
+- 2 Cor. ix. 15.
+- Phil. iv. 7.
+- Gen. iv. 1.
+- Gen. iv. 25.
+- Luke xxiii. 43.
+- Gen. xi. 6.
+- Amos iii. 6.
+- Ps. lxxviii. 34.
+- Isa. xlv. 7.
+- Matt. vi. 34.
+- Job i. 21.
+- Matt. viii. 28 sqq.
+- Luke xiii. 4.
+- Ps. cxxix. 3.
+- Matt. v. 22.
+- Matt. v. 37.
+- Matt. v. 28.
+- John v. 5, 14.
+- 1 Cor. xi. 30–32.
+- Rom. xi. 33.
+
+## Notes from chapter_023: Homily II. On the Power of Man to Resist the Devil.
+
+- Matt. viii. 31.
+- Ecclus. xvi. 3.
+- Job i. 9, 11.
+- Job i. 16.
+- Ps. civ. 24.
+- Wisd. xiii. 5.
+- Rom. i. 20.
+- Rom. i. 21, 25.
+- 1 Cor. i. 18.
+- 1 Cor. i. 23.
+- 2 Cor. ii. 16.
+- John ix. 39.
+- 1 Cor. v. 5.
+- 2 Cor. ii. 8, 7, 11.
+- Job ii. 5, 6.
+- 1 Thess. v. 2.
+- Ecclus. v. 8.
+- 1 Thess. v. 3.
+- Isa. xliii. 26.
+- Ps. xxxii. 5.
+- Matt. vi. 14.
+- Luke xviii. 3.
+- Dan. iv. 27.
+- Luke xviii. 13.
+- Mark xii. 42.
+
+## Notes from chapter_024: Homily III. On the Power of Man to Resist the Devil.
+
+- Prov. ix. 12.
+- 1 Cor. xi. 19.
+- Gen. vi. 9.
+- Wisd. ii. 15.
+- Matt. xiii. 33.
+- Gen. iv. 7.
+- Ecclus. xxi. 1.
+- Matt. xxv. 24.
+- Matt. xvi. 27.
+- Matt. xxv. 33.
+- Matt. xxv.
+- Matt. xii. 41.
+- Gen. iii. 1.
+- i.e., the Devil.
+- i.e., Job’s wife.
+- i.e., Job.
+- Matt. vii. 6.
+- Gen. iii. 4.
+- Job vi. 7.
+- Job xl. 8.
+- Job xl. 4, 5.
+- Job xlii. 5, 6.
+- Job xix. 5.
+- Job xix. 14, 16.
+- Job xix. 9, 10.
+- Job ix. 31.
+- Job vii. 14.
+
+## Notes from chapter_026: Against Marcionists and Manichæans.
+
+- This was such a very common topic with Chrysostom that it affords no clue to the date of the Homily.
+- John x. 15.
+- Gen. xlix. 9. Septuagint rendering.
+- Ibid.
+- John x. 18.
+- John ii. 19.
+- Matt. xxvii. 4.
+- Matt. xxvii. 19.
+- Ps. xxii. 17.
+- Ps. xxii. 18.
+- Ps. xxii. 19.
+- Ps. lxix. 22.
+- Zech. xii. 10.
+- Isa. liii. 7, 8.
+- Ps. ii. 1, 2.
+- Ps. xli. 9.
+- Ps. xxii. 1.
+- Ps. lxxxviii. 5.
+- Ps. xvi. 11.
+- Ps. xlvii. 5.
+- Ps. cx. 1.
+- Isa. liii. 8.
+- Isa. liii. 6, 7.
+- Isa. liii. 5.
+- Isa. liii. 12.
+- Matt. xvi. 22, 23.
+- John x. 11.
+- John x. 12.
+- Phil. ii. 6–8.
+- John x. 17.
+- Ephes. v. 2.
+- John xvii. 1.
+- John vii. 39.
+- Gal. vi. 14.
+- John iii. 16.
+- Rom. v. 10.
+- Matt. xii. 39.
+- 1 Cor. i. 22.
+- Luke xxii. 15.
+- John xviii. 6.
+- John viii. 56.
+- Matt. xxvi. 39.
+- John xvii. 11.
+- John xiv. 10.
+- John vii. 28.
+- John v. 30.
+- Ps. xcv. 4.
+- Ps. civ. 32.
+- Gen. xlix. 9.
+- Isa. vii. 14.
+- Isa. liii. 2.
+- Isa. ix. 6.
+- Isa. xi. 1.
+- Bar. iii. 35–37.
+- Ps. lxxii. 6.
+- Matt. xxvi. 38.
+- Matt. v. 19.
+- Matt. v. 3, 4.
+- John xiii. 4, 5.
+- John xviii. 23.
+- Luke xxiii. 34.
+- Matt. v. 44.
+- Matt. x. 9.
+- Matt. viii. 20.
+- Luke xi. 1.
+- Luke xi. 2–4.
+- Matt. xxvi. 39–41.
+- Matt. xxvi. 41.
+- 2 Cor. xii. 8.
+- 2 Cor. xii. 10.
+- 2 Cor. xii. 9.
+
+## Notes from chapter_028: Homily on the Paralytic Let Down Through the Roof.
+
+- The allusion is most probably to Homily XII. against the Anomœans, in which Chrysostom proves the equality of the Divine Son with God the Father by a reference to the cure of the paralytic by the pool of Bethesda. This Homily against the Anomœans was delivered at Constantinople, A.D. 398.
+- We must suppose that Chrysostom considered such words to be implied in the answer actually given. They are not in the text of John v. 7, but it seems scarcely possible that Chrysostom should have forgotten the passage, or that the quotation should not have been subsequently corrected if he thought it misleading.
+- Ecclus. i. 1, 2.
+- Luke xxii. 31, 32.
+- 1 Cor. x. 13.
+- 2 Cor. i. 5, 4. Chrysostom transposes the clauses, and does not quote the exact words of the passage.
+- John v. 14.
+- John v. 7.
+- Matt. xxv. 12.
+- Jonah i. 2.
+- John xix. 17.
+- Matt. xxvii. 32; Mark xxv. 31; Luke xiii. 26.
+- Matt. xxvii. 44; Mark xv. 32.
+- Luke xxiii. 40.
+- Matt. ix. 1, 2.
+- Luke vii. 7.
+- Luke vii. 9.
+- John v. 13.
+- Matt. xv. 22.
+- These words occur in the description of the lunatic lad in Matt. xvii. 15. Chrysostom, speaking from memory, confuses the two narratives.
+- Luke xi. 10.
+- Luke vii. 39.
+- Matt. ix. 12.
+- The allusion is to Gen. iv. 12, where the words rendered in the English translation “a fugitive and a vagabond shalt thou be” are in the LXX. rendered στ™νων καὶ τρ™μων žσῃ, “groaning and trembling shalt thou be:” but our English version is the more correct.
+- Isa. xl. 1, 2.
+- Isa. xxvi. 12.
+- John v. 16.
+- Mark ii. 7.
+- John v. 17.
+- Micah vii. 18.
+- 1 Kings viii. 39.
+- John ii. 25.
+- Rom. viii. 27.
+- 1 Cor. iv. 11.
+- 1 Tim. v. 23.
+- Matt. v. 11, 12.
+- Luke vi. 22, 23.
+- Matt. xii. 36.
+- 1 Thess. iv. 13.
+- Job i. 21, LXX. version.
+
+## Notes from chapter_030: To Those Who Had Not Attended the Assembly.
+
+- The date of this Homily cannot be determined, but the allusions which it contains to the Imperial palace and guard, and some other points of internal evidence prove that it was delivered at Constantinople.
+- Matt. xxv. 27.
+- τῶν σωζομ™νων, this signifies “members of the Church,” merely, who, as such, are heirs of salvation, or as the English catechism expresses it, are in a “state of salvation,” although they may forfeit their inheritance. Comp. Acts ii. 47.
+- Matt. v. 13.
+- Implied in Matt. xiii. 33.
+- Matt. v. 14.
+- Song of the Three Children in the Apocryphal addition to Daniel iii.
+- Dan. vi. 24.
+- Jerem. xxxviii. 5.
+- John iv. 14.
+- John vii. 38.
+- i.e., the care of their brethren. That this is the meaning appears from what follows.
+- Exod. xxiii. 15.
+- John xv. 22.
+- Rom. ii. 13.
+- Ps. iv. 16, 17.
+- Rom. ii. 19–21.
+- i.e., admitted to Holy Communion, which catechumens were not permitted to witness.
+- Rom. xii. 20.
+- Matt. v. 44.
+- Prov. xxv. 21, 22.
+- 1 Sam. xx. 23.
+- 1 Sam. xxvi. 11.
+- Abishai. 1 Sam. xxvi. 8.
+- Deut. xix. 21.
+- Psalm cxxxii. 1, the LXX. translation has not very accurately rendered the original. “Trouble,” or “anxiety,” as in our English version, is the meaning of the word here rendered “meekness.”
+- Matt. vi. 14.
+- Matt. v. 23, 24.
+- Ephes. iv. 16.
+
+## Notes from chapter_032: Against Publishing the Errors of the Brethren.
+
+- διανοίας. In Chrysostom equivalent to the νοῦς of St. Paul (Rom. xii. 2); the moral and spiritual mind. ̔Αμαρτήματα. Lit. missings of the mark: errors of the moral will. Διονοία is so used. 1 John v. 20.
+- ἐκολ€ζετο. The imperfect denotes the continuous character of the punishment. So ἐπηνειτο “had lasting praise.” “ἡ ‡ρετὴ œξις ἐπαινετή. Aristotle Eth.
+- 'Εθ™λοντας. In its theological sense. “Θ™λημα σαρκός.” Not a classical, but an ecclesiastical word (John i. 13). So our Lord, εἰ' τις θ™λει, has the will.
+- οἱ πολλόι, as opposed to οἱ χαρι™ντες, those of culture and refinement. Arist. Eth.
+- A common sense of μανθανω. “Μανθ€νεις; οὐ μανθ€νω. Aristophanes; who was a favorite author with Chrysostom.
+- The article here has this universal force. Matt. xviii. 15.
+- 1 Cor. iv. 6; 2 Cor. xii. 21.
+- ̓Εδειξα 'Ενδειξις. Lat. index (digitus) the fore-finger.
+- The idea seems to be that of making the accused entirely forget the defence, such as used to be written for him by some Attic orator.
+- žντευξις, an Aristotelic term. “τῆς πρὸς τούς πολλούς ἐντεύξεως, the way of addressing a large body.
+- Still continuing the simile of a wind.
+- κατ™λυσαν, de-struo, to take to pieces, pull down, a building.
+- ἐδεετο. Denotes continuance in prayer. Comp. Matt. vii. 7, 8.
+- ἐπιλαβ™σθαι, as in wrestling.
+- Heb. xi. 16.
+- 'Αλλ€. This adverb is not always adversative. It is sometimes, as here, connective; denoting a transition in treating the subject. Comp. Aristophanes Acharn. 377–383.
+- 'Αυτὴ. The use of ‡υτὸς in the nominative in this sense; ille, not ipse, seems to have been introduced in the Alexandrian period of Greek literature. “'Αυτόι γὰρ ὀυκ ἐισι θεοὶ,” LXX.
+- The constant signification of δύναμις in the Gospels.
+- Προοιμίων, lit. the prelude, overture. Οἴμας Μοῦσ ἐδίδαξε φίλησε δš φῦλον ‡οιδῶν, Hom. Od. 481.
+- 'Αυτῆς, lege δš αῦτήν.
+- Παραμ™νοντα, waiting; as it were, like a beggar at the door.
+- π‡ρῥησίαν, a phrase of courtly ceremonial; sometimes coupled with προσαγωγη, the antecedent ceremony of introduction to a king’s presence. Xenphon, Cyrop. vii. 5, 45. Both occur in Virg. Æn. i. 520. “Postquam introgressi, et coram data copia fandi.” The literal translation of παῤῥησἴα: coram = παρ€ “in the presence.” Comp. Chrysost. Hom. II. in 2 Cor. of the catechumens standing outside the holy rails, and not allowed to take part in the Lord’s Prayer. “ὀυδ™πω γὰρ παῤῥησίαν κ™κτηνται.”
+- Literally “from below.” Comp. Virgil Æn. i. 37; imoqœ trahens de pectore vocem.
+- Matt. v. 16.
+- To strike any one within “the precincts of the court” even has been made a capital offence.
+- Matt. xviii. 28.
+- Possibly “stomach.” Comp. Thuc. ii. 49, ὁπότε ἐς τὴν καρδίαν οτηρίξαι. Lat. stomachor. A medical sense, and the metaphor here is medical throughout. So “cardiacus.” Juvenal.
+- Because it is filled with better thoughts. No room for him.
+
+## Notes from chapter_034: Homily I. When He Had Taken Refuge in the Church.
+
+- Prov. xxvii. 6.
+- τῶν οὐδεν ὀντων οὐδαμινώτερα.
+- Holy vessels would be the literal rendering of the word (σκ™υεσι), but it is clear from what follows that the altar is intended.
+- Possibly an allusion to the curtain which in Eastern Churches, was drawn in front of the altar.
+- Luke xxiii. 34.
+- Is. xl. 6, 7.
+- Ps. xxxvii. 2.
+- Ps. cii. 4.
+- Matt. vi. 12.
+- Hosea vi. 6
+
+## Notes from chapter_035: Homily II. After Eutropius having been found outside the Church had been taken captive.
+
+- Matt. xvi. 18.
+- ὀυ τόπον μὀνον ‡λλὰ καὶ τρόπον.
+- Matt. ix. 13.
+- See Introduction.
+- Job i. 21.
+- Ps. xxiv. 1.
+- Matt. v. 12.
+- Is. xl. 8.
+- Ps. cxii. 9.
+- Luke xv. 4.
+- Luke xii. 20, a free quotation. Chrysostom transposes the clauses and substitutes λαμβ€νουσι “they are taking,” for ‡παιτουσιν ‡πὸ σου, “they are demanding from thee.”
+- Matt. xi. 12, slightly altered by Chrysostom from the original ἡ βασιλ™ια τῶν ὀυρανῶν βι€ζεται, the kingdom of Heaven suffereth violence.
+- John xiv. 6.
+- Ibid.
+- John i. 8, 9; viii. 12.
+- Perhaps Ps. xcviii. 1; Is. xxxiii. 2; li. 9, and other passages of the same kind.
+- 1 John ii. 2.
+- 1 Cor. iii. 11.
+- John x. 7.
+- 1 John iii. 5; 1 Peter ii. 22.
+- Perhaps Matt. vi. 21; viii. 44.
+- Phil. ii. 6.
+- Col. i. 15.
+- 2 Cor. xi. 2.
+- Ps. vi. 2.
+- Ps. xliv. 23.
+- Gen. vi. 7.
+- Is. i. 14.
+- Ps. lxxxii. 6; comp. John x. 34.
+- Ps. xlv. 10.
+- Is. li. 10.
+- Is. xl. 12. Septuagint.
+- Rom. xi. 33. Chrysostom has transposed the order of the adjectives.
+- Matt. xvii. 2: Mark ix. 2. Chrysostom mixes up the accounts of the two Evangelists, and does not quote the exact words of either.
+- John xii. 47.
+- 2 Cor. i. 21, 22.
+- John xv. 5. In the original, “I am the vine,” etc.
+- Matt. iii. 11.
+- Ps. ii. 9.
+- Job x. 9.
+- 2 Cor. iv. 7.
+- 2 Cor. xi. 24, etc.
+- Acts iii. 6.
+- Acts ix. 34.
+- Acts xvi. 18.
+- 1 Cor. ii. 9.
+- John xi.; Matt. xxvii. 52.
+- 1 Thess. iv. 17.
+- Acts xix. 11.
+- Acts v. 15.
+- 2 Cor. ii. 16.
+- 2 Cor. iii. 5, 6.
+- Strictly speaking, the name of the Egyptian desert in the neighborhood of Thebes; but here it must be used in a general sense, to denote any wild country. The whole passage is highly rhetorical.
+- He probably means Sergius Paulus. Acts xiii. 12.
+- Acts xxvi. 28. It is doubtful, however, whether this is the right interpretation of the words. See the revised translation.
+- Acts xvi. 30, etc.
+- Acts xxviii. 3, etc.
+- 1 Cor. iii. 12.
+- 1 Cor. xv. 41.
+- i.e., the Church.
+- The statement is grounded on a mistaken etymology. There is also an allusion to the proverbial blindness of love.
+- Rom. viii. 32.
+- 2 Tim. iv. 7.
+- Luke xxiii. 43.
+- Luke xix. 8.
+- Acts ix. 4, 5.
+- Matt. ix. 9.
+- Matt. iv. 19.
+
+## Notes from chapter_037: A Treatise to Prove that No One Can Harm the Man Who Does Not Injure Himself.
+
+- Job i. 21.
+- 1 Tim. vi. 7.
+- Luke vi. 26.
+- There is a confusion in the quotation here between Matt. v. 11, and Luke vi. 22.
+- 2 Cor. iv. 16.
+- Col. i. 24.
+- Rom. v. 3.
+- 1 Kings xvii. 12.
+- Luke xxi. 2.
+- The passage is obscure, but St. Chrysostom seems to divide the pleasures of this world into two classes: the more sensual he calls flowers, the rest he calls shadows: the grosser natures cling to the former more tenaciously than to any other kind. Comp. Homily LXXVI. on St. Matt., near the end.
+- Prov. xxvii. 7. Septuagint.
+- Ps. lxxxi. 16.
+- Referring to Prov. xxvii. 7.
+- Matt. xviii. 23–35.
+- Matt. vii. 24, etc.
+- Ps. cv. 37.
+- Jonah iii. 4.
+- Jonah iii. 10.
+- Jonah i. 2.
+- Song of the Three Children, v. 15.
+- Dan. i. 10.
+- Dan. iii. 16–18.
+
+## Notes from chapter_039: To My Lady.
+
+- 2 Cor. iv. 18.
+- Is. xl. 6.
+- Is. l. 7, 8.
+- Ephes. iii. 20.
+- John iii. 26.
+- John ii. 25. St. Chrysostom here follows the same reading which is found in the three oldest extant mss. of the New Testament, the Sinaitic, Vatican and Alexandrian. The textus receptus has μετ€ 'Ιουδαίων “with the Jews” instead of μετ€ 'Ιουδὰίου “with a Jew.”
+- John viii. 48.
+- John vii. 12.
+- Matt. ix. 34.
+- Luke vii. 34.
+- Luke vii. 39.
+- John vii. 5.
+- Matt. xxvi. 28.
+- Matt. xxvii. 40.
+- Matt. xxvii. 42.
+- John xix. 12. The latter part of the sentence, which is not correctly quoted, was probably suggested by the words immediately preceding, “if thou let this man go, thou art not Cæsar’s friend.”
+- Matt. xxvi. 65.
+- Matt. xxviii. 13.
+- These words in brackets are not in the original, but must be understood, to make sense of the passage.
+- John xx. 9.
+- 2 Cor. xii. 9.
+
+## Notes from chapter_040: To Olympias.
+
+- Phil. iii. 1.
+- Jer. xv.
+- Sc. Job.
+- Job ii. 4.
+- Matt. v. 20.
+- Phil. i. 23, 24.
+- Luke xvi.
+- Referring to the hospitality of Abraham as illustrated by his reception of the divine visitors, Gen. xviii.
+- 1 Cor. v. 5.
+- 1 Cor. xi. 27.
+- 1 Cor. xi. 30.
+- 1 Cor. xi. 31, 32.
+- 1 Tim. v. 23.
+- 2 Cor. xii. 7. The word rendered “thorn” more properly signifies a “stake;” and the expression, especially when compared with Gal. iv. 14, would rather seem to indicate some painful bodily infirmity, perhaps weakness of eyesight (see Gal. iv. 19) than the indignities to which he was subjected.
+- Translated in this volume, see pages 270–284.
+- If Pelagius the heresiarch were the person here alluded to, this would be the earliest historical notice of him. But as Pelagius was in Rome from 401 to 409, during which period he is mentioned with respect by his contemporaries, and this letter must have been written not later than 405 or 406, the identification is impossible.
+
+## Notes from chapter_041: To Olympias.
+
+- Here, as often elsewhere, St. Chrysostom uses the word φιλοσοφία in the sense of Christian training and moral discipline. The monastic form of life was commonly called ἡ φιλοσοφιὰ, the “philosophy.”
+- Sc. Constantinople.
+
+## Notes from chapter_042: To Olympias.
+
+- The single course in the Grecian games was the stadium, so called because it was a stade in length. In the double course the runner had to turn the post at the extremity of the stadium and run back again.
+- Pharetrius was Bishop of Cæsarea, and, as the sequel shows, a malicious enemy of Chrysostom.
+- Probably Leontius, Archbishop of Ancyra in Galatia, a bitter adversary of Chrysostom.
+- A predatory race of barbarians who inhabited the fastnesses of Mount Taurus.
+- There are many instances in the early history of the Eastern Church of similar fanatical fury on the part of monks.
+- A short passage is omitted here in the translation. It refers to the transaction of some business between Olympias and an unknown bishop, Heracleides. The exact meaning is obscure, in the absence of any clue from historical knowledge of the incident.
+- He means, “to detach him from the influence of the hostile party.” Maruthas was Bishop of Martyropolis in Persia. He had taken part in one of the synods at Constantinople which condemned Chrysostom; had returned to Persia, and after doing good work there had revisited Constantinople, and Chrysostom seems to have hopes of reclaiming him to his side.
+- i.e., the party at Constantinople hostile to Chrysostom, and the Archbishop Atticus whom they had placed in the See after the death of Arsacius the first intruder.
+
+## Notes from chapter_043: To Olympias.
+
+- Rom. v. 3, 4.
+
+## Notes from chapter_044: To Castus, Valerius, Diophantus, Cyriacus, Presbyters of Antioch.
+
+- Rom. xiii. 8.
+
+## Notes from chapter_046: Letter from St. John Chrysostom to Innocent, Bishop of Rome.
+
+- Pesinus was in Galatia, Apamea in Bithynia, Appiaria I have not identified.
+- Libellos, a technical word signifying a formal petition of complaint or accusation.
+- Curiosus, an official whose duty it was to investigate charges, and inform the Emperor of offenders.
+- i. e., Easter Eve.
+- οἶκοι ἐυκτήριοι. Churches were sometimes so called, more often, however, private chapels as distinguished from parish churches. The meaning here is not very obvious; perhaps some chambers attached to the Church, where catechumens prayed before baptism, are referred to.
+- Campiductores—their special business was to drill recruits.
+
+## Notes from chapter_049: Innocent, Bishop, to Presbyters and Deacons, and to All the Clergy and People of the Church of Constantinople, the Brethren Beloved Who Are Subject to the Bishop John, Greeting.
+
+- I have followed the Latin here. The Greek version of the passage seems to me hopelessly confused.
+- The Council of Sardica was convened A.D. 343, (or A.D. 344?) with a view of settling the Arian controversy. The Oriental bishops, however, of whom the majority belonged to the Arian faction, seceded from Sardica, and held a separate council at Philippopolis, where they drew up a creed which was condemned by the Western bishops as heretical.
+
+## Notes from chapter_051: Preface to the Benedictine Edition.
+
+- [That is events which occurred at Antioch during St. Chrysostom’s sojourn in that city—Ed.]
+- [And the Goths who were threatening the Danubian frontier.—Ed.]
+- [These low foreign adventurers were sometimes hired by actors to get up applause in the theatre, or by men of rank, not overpopular, to raise a cheer when they appeared in public.—Ed.]
+- See Hom. XXI., where St. Chrysostom speaks of him as especially pained at this.
+- i. e., so far as the inference is concerned. His testimony is explicit to the fact that the tax was levied for that purpose, and he was on the spot.
+- See the opening of the oration of Libanius, written as if to be delivered by him there, and Hom. XVII. 6, and Hom. XXI. (2).
+- [See also Life of St. John Chrysostom, chapter xi. by Stephens, where the sedition at Antioch is described, and a summary of the Homilies on the Statues is given.—Ed.]
+- Pascha is either Passover or Easter. St. Thos. Aquinas, in the Hymn Lauda Sion, appropriates it to the Christian Festival, calling the Jewish Phase vetus.
+- i. e., the actual days of them on the Jewish computation. This appears the true answer to the difficulty. The Jews kept the Passover this year earlier than the Christians: viz. on the 14th day of the moon, or April 18. See l’Art de Verifier les Dates on the year. Thus the supposed difficulty becomes a confirmation of the date otherwise determined. Montfaucon understood it, “we must…if we follow the Judaizers.” Tillemont is at a loss to explain the title of Homily III. against the Jews. Against those who would fast the first Passover. It may mean either the original, or that which then happened to be the earlier. The word fast is explained by taking it as their expression for keep. He thinks it necessary to tell them that the true Passover is not fasting, but the Holy Communion. Ben. t. i. p. 611, b. And this agrees with what he says is the common case, viz. that the Christian Easter is so much later, as is required to complete the week.
+- The second before Easter. It has lately become common to call the week immediately before Easter “Passion Week,” but this name belongs to the week before it. The proper title of the last is the “Great” or “Holy” Week.
+- “Feriam sextam Quadragesima.” This looks like a reprint, as he is more definite.
+- As now in the Greek church. The Latins do not count the week in which Ash-Wednesday is, as not being a whole one.
+- It has been shewn, in a former note, that there is no reason for this doubt.
+- “accepi,” it should be, as in Text, “exegi,” “I demanded.”
+- Lat. has only “the day before yesterday.”
+- This must be a slip of the pen. [The sentences have clearly got transposed, and we should read “not only good when He confers favours, but also when He chastises.”—Ed.]
+- Both arguments may stand, as the common use of πρῴην is undoubted.
+- By using the word πρῷην. But this may be in anticipation of his reference to Hom. VII. But if this Homily were delivered on Monday, the first day of strict fasting, the scruples of the congregation would be accounted for. No difficulty remains but the use of πρῷην, in Hom. X., against which is ἐπιοῦσαν. Placing the trials, and Hom. XI.–XVIII. a week later throughout, seems less consistent.
+- See note at the beginning of that Homily and the preceding; it is almost certain from the whole character of Hom. XVII. that it was not delivered immediately after the events referred to. Probably many had returned, who St. Chrysostom wished to inform of the events during their absence.
+- See Sir H. Nicolas, Chron. of History, p. 117. Gloss. of Dates, art. Hebdomadæ Græcæ, observes, that the Greeks named the weeks as beginning on Monday, and taking in Sunday at the end. Still they count Monday the second day, etc. Thus the first Sunday would be the same as with the Latins, but the first week earlier. It seems probable that this was a week earlier than here stated, see Hom. XVIII.
+- And dependent on the erroneous notions, that Hom. XVII. was delivered immediately on the arrival of the commissioners.
+- It may be that, or the first in Lent, considered as the last on which he had preached.
+- Πριντεδ, Χονσταντινοπλε.
+- He may exclude the τυροφ€γος, or cheese-week, as not one of the strictest fasting. This appears to have been the case from Homily XVIII., which cannot well be placed anywhere but on the fourth Sunday, and which says that half the fast is over.
+- This is chiefly a reprint of this preface. Here nothing better is suggested than the supposition of a mistake in transcribing. The difficulty arises from the mistaken notion, that it was before the trials, whereas it was probably delivered a little before the return of a messenger from Cæsarius. See Tabular View.
+- Ιν τηε Λιφε “ανδ Φοοτ.”
+- The Life adds, The rank of metropolis was transferred from Antioch to Laodicea, according to Theordoret, l. 5, c. 10.
+- In the Life, and in Pref. to vol. 4, it is proved from Hom. I. de Annâ (1), that this Homily was actually delivered on that day. This being so, Flavian would be the “Leader” of the Festival.
+- Dominica in albis.
+
+## Notes from chapter_052: Homily I
+
+- So called, because situated in the more ancient part of the city of Antioch, near the river Orontes. It was also called the Apostolic Church, as being that founded by the Apostles. This Homily was spoken a little before the breaking out of the sedition. It has, however, always been classed with the rest because alluded to in the next Homily.
+- 1 Tim. v. 22.
+- Gr., “unto your love,” a title by which St. Chrysostom addresses his hearers as we say, “Your Grace,” “Your Majesty.”
+- The operation of roasting the ore, in the Cornish mines, consists in placing it in a comminuted state in a furnace of a particular construction, where it is subjected to a strong heat, but not so strong as to smelt it; by which the arsenic, sulphur, and other impurities, are carried off in the form of vapor, leaving the heavier metallic substance behind.—Tr.
+- See on Rom. xvi. 5, Hom. XXXI.
+- Socr. H. E. iv. 23. Pambos was nineteen years in learning Ps. xxxix. 1. He excelled even St. Antony in exactness of speech. Pall. Hist. Laus. c. 10.
+- Or, the teacher, as he is called emphatically, Doctor Gentium, see 1 Tim. ii. 7.
+- Or, “claims,” παῤῥησίαν. See 1 Tim. iii. 13. Suicer misinterprets the word as used by St. Chrysostom in Gen. Hom. IX. sec. 4, of what man lost in the fall; it means there not power, but confidence before God.
+- An old translation has “slight,” as if it were μικρŽ.
+- He appears to have acted beyond his local charge, as in joining in the address of several Epistles (see 2 Cor. i. 1, Phil. i. 1, Col. i. 1), and in various missions, as Phil. ii. 19, 22.
+- 2 Tim. ii. 26.
+- i. e., by his precept to Timothy, ὃ (Paris reprint) seems a misprint for ὅτι. Hoogeveen questions whether ὅτι can be used as ὥστε. If that is not the sense here, the construction is imperfect.
+- 1 Cor. iv. 17.
+- Gr. philosophy, which is almost always used by St. Chrysostom in this practical sense. “Divine wisdom” has been sometimes put for it.
+- μόσχος.
+- 1 Cor. xvi. 10.
+- Phil. ii. 22.
+- A course of discipline was usual with those who intended to live a truly Christian life. St. Chrysostom spent four years in retirement. St. Augustin also practised self-discipline before his baptism (Conf. ix. 14, Tr. p. 165), and afterwards x. 47, p. 239; see the end of Hom. XXVI. on Rom. xvi. 2, 4. And of men’s falling off soon after baptism, on Rom. vi. 3; Hom. X. p. 160, which passage favours the reading “days,” adopted by Savile.
+- St. Paul does not say, “I fear;” but he does say that he used means like these.
+- 1 Cor. ix. 27.
+- Gal. vi. 14.
+- συνειληχότες. “Have shared,” makes no sense here. Valckenaer, Opusc. i. p. 208, corrects the same word in Or. i. de Laud. St. Paul, fin. Read συνειλοχότες. Att. from συλλ™γω.
+- See on Rom vii. 6; Hom. XII. p. 191.
+- Or “which guided himself.” A less easy construction, but better suited to the context. Compare Plato’s famous illustration (probably known to St. Chrysostom), Phædrus, 246, in which Reason is represented as a charioteer driving a chariot drawn by two horses, one of an aspiring, the other of a grovelling nature.
+- Ps. ciii. 15.
+- Ps. cxix. 71.
+- 2 Cor. xii. 2, 4, 7.
+- So he explains it also on the passage, on 2 Cor., Hom. XXVI. See also on Rom. viii. 6, Trans. p. 251, and Bp. Bull, Serm v.
+- 2 Cor. xii. 8, 9.
+- Acts xvi. 24.
+- 2 Cor. xii. 6.
+- Or, “he,” referring to οἱ περὶ St. John, however, may be included.
+- Acts iii. 12.
+- The heathen altars, βωμοὶ must not be confounded with the Christian θυσιαστήρια raised over the relics of saints to God. St. Aug. ser. 273, c. 7, in Nat. Mart. Fructuosi &c. de Sanctis, 1 (Ben. t. 5). “When didst thou ever hear me, or any of my brethren and colleagues, say at the memorial of St. Theogenes, ‘I offer to thee, St. Theogenes;’ or, ‘I offer to thee, Peter;’ or, ‘I offer to thee, Paul?’ and if it be said to you, ‘Do you worship (colis) Peter?’ Answer,…‘I do not worship Peter, but I worship God, whom Peter also worships.’ Then doth Peter love thee.” This passage of St. Chrysostom is, however, remarkable, as pointing out a tendency which has since been carried to excess.
+- ἐπὶ τῇ τῶν δεινῶν εὐψυλί‹. One would have expected ἐν τοῖς δεινοῖς; but perhaps the true reading is δείνων, making the sense “for the noble spirit of such and such persons.”
+- See St. Greg. Mor. in B., Job l. 1, c. 8, 9, 23, &c. He comments on three senses, the Historical, the Allegorical, and the Moral. In the allegorical, Job represents Christ, in the moral, His Church. In the words, whence comest thou, he understands that Satan is called to account for his own ways. In Hast thou considered, &c , he sees a type of the Incarnation.
+- Job i. 9, 10.
+- Satan. Job ii. 3, LXX.
+- ἐρώμενου. The Benedictine translator is mistaken in rendering this “to love one who loves him,” see on Rom. ix. 6, Hom. XVI. Tr. p. 284. “For even being loved by Christ was not the only thing he cared for, but loving Him exceedingly. And this last he cared most for.”
+- Job ii. 5, 6.
+- τῶν žξωθεν, as being Pagan.
+- See St. Chrysostom on 1 Tim. iv. 8, where “bodily exercise” means training for these games, or similar exercise for health. On the “garment,” see Hom. III. c. (3), and on 1 Tim. ii., Hom. VIII., Mor. Fabr. Agon. ii. 2, Græv. t. 8, he is mistaken in taking it to be a mere συβλιγαχυλυμ.
+- Job i. 21.
+- See the wrestling match at Patroclus’ funeral, Il. xxiii. 726, &c., where Ulysses, after an even trial, gives Ajax this advantage, and overthrows him by superior skill; and Ajax gives it in return, and gains an even fall by his greater weight and strength.
+- ›τ™ραν al. ›τ™ροις “brings the rest much.”
+- Matt. v. 11, 12. The last clause of this passage seems quoted from the parallel passage, Luke vi. 23.
+- 1 Thess. ii. 14.
+- The word δι€γοντας, in the Greek, comes last, and so separated from the “furnaces”
+- Heb. xi. 34, 35.
+- 1 Cor. xv. 32.
+- 1 Cor. xvi. 19.
+- τὴν ›τ™ραν.
+- James v. 17.
+- παθὴς.
+- Wisd. vii. 1.
+- 1 Cor. iv. 11.
+- Heb. xii. 6.
+- Ps. cxliv. 11–15.
+- St. Chrysostom, it must be observed, in this quotation as elsewhere, follows the Septuagint Version. In the present instance that version is only supported by the Vulgate, Syriac, and Arabic. See Walton’s Polyglott. But the Targum follows the Hebrew (our sons, v. 12), as do the English Translations. It is obvious that Job xxiv. or Ps. lxxiii. might have been alleged, but this doctrine is clearer and more frequent in the New Testament.
+- St. Chrysostom has not exactly kept to his order of enumeration in these reasons, but considers the last three under one head, probably for the sake of brevity.
+- Rom. v. 3–5.
+- Ecclus. ii. 3.
+- “‡π™λαβεν,” which word he seems justified in applying to Lazarus too by the “likewise,” the article bears out “his evil things.”
+- Luke xvi. 25.
+- Rom. viii. 18.
+- Or, devoted it ‡π™θετο.
+- So Ben. render λαμπρότερος γὰρ ‡πὸ τῶν προτ™ρων ὁ δίκαιος ἦν. No other sense seems possible, yet this is bad Greek: probably the right reading is γ€ρ ἢ ‡πὸ, and the sense, “he was more illustrious than from his former deeds.”
+- A proverbial expression, as it should seem, intended to deny that there is any evidence of a particular Providence. Comp. Iph. in Taur., 480. Π€ντα γὰρ τὰ τῶν θεῶν Εἰς ‡φανšς œρπει, κ'οὐδšν οἶδ' οὐδεὶς κακόν. ̔Η γὰρ τύχε παρήγαγ̓ εἰς τὸ δυσμαθ™ς. “The Gods’ decree Moves all to unseen ends, and none can tell What ill shall meet him; fortune blinds our way.” But the sentiment of Iphigenia will admit a pious interpretation.
+- St. Chrysostom is frequent in his praises of the patience of Lazarus, as in his Disc. Quod nemo læditur nisi a seipso, sec. 10, Ben. iii. p. 455, and in his Homilies de Lazaro, Ben. i. p. 720, &c.
+- Exod. ii.
+- al. deaths.
+- Dan. iii. 17, 18.
+- Eccles. ii. 1.
+- πυκτεύειν.
+- παγκρατι€ζειν. The Pancration “consists of the two exercises of wrestling and boxing; from the former it borrows the custom of throwing down; from the latter, that of beating adversaries.” Pott. Ant. c. 21.
+- Baptizing, μυσταγωγοῦντα. Tr.
+- 1 Thess. ii. 18.
+- Mark vi. 18.
+- σωφρονίζειν, which implies a kind intention.
+- i.e., the blasphemer. Tr.
+
+## Notes from chapter_053: Homily II
+
+- Job ii. 8, 12.
+- Job ii. 13.
+- E.V., as an oak whose leaf fadeth, Heb. הלָא” which may be either tree.
+- Isa. i. 30.
+- Ben. πυρ‚ς, “burning pile” (as of beams, &c.).
+- St. Chrysostom alludes more than once in these Homilies to the distinction referred to in Acts xi. 26, as one that all must still recognize.
+- Antioch suffered much from earthquakes before and after this period. It was almost demolished by this visitation, A.D. 340, and so again at several periods afterwards. More than 60,000 of its inhabitants perished from the same cause, A.D. 588.
+- ƒπλῶς καὶ ὠς žτυχεν, i.e., without regard to the ordinary forms of justice used in apprehending the guilty or suspected.
+- Or executed, ‡πήχθη, see Hom. III. (6).
+- Or “more than rivalled,” ‡π™κρυπτεν.
+- Amos viii. 9.
+- τοῦ ˆστρου.
+- E.V., that our eyes may.
+- Jer. ix. 17, 18.
+- ἦθος.
+- οὐδ™να ἐκ μ™σης ὑποστρ™ψαντα τῆς ὁδοῦ. He evidently alludes to the first Homily—a long one—and which it appears from what he has just said, was preached seven days before this, Tr. Montfaucon counts the seven days from the sedition. The order of reading the Epistles as lessons perhaps cannot be ascertained. The Codex Ebneri (Bodl. Auct. B. 123), has marks, but of later date than the text, for reading on the several days of thirty-four weeks: the passage presently mentioned and that in Hom. I. fall on Thursday and Friday in the 27th, but this does not seem to the purpose.
+- See Hom. III. (i.) fin.
+- Of public applause in the Church, see Bingham’s Christian Antiquities, vol. 4, p. 593 sqq., New Ed.
+- 1 Thess. v. 11.
+- On the ancient usages of the Church as to the reading of select portions of the Old and New Testament at stated seasons, see Bingham’s Christian Antiquities, b. 14, c. 3.
+- 1 Tim. vi. 17.
+- 1 Cor. ii. 9.
+- Ps. xlix. 6.
+- Ps. xxxix. 6.
+- Hom. I.
+- Matt. xix. 16.
+- Or “invited,” as some read, προσεκαλ™σατο. Ben. προεκαλ™σατο.
+- Matt. xix. 21.
+- He may allude to Luke xvi. 9, but in Hom. de Laz. 3, he cautions men against thinking that friends could save them if they did not themselves do good works.
+- δεσποτεία, literally, the lordship.
+- προστασίας. Comp. Hom. adv. Jud. vii. v. fin., where he speaks of the intercession of those whose souls we may have benefitted as even of more avail; also in the Homilies on 2 Cor. iv. 13, no. 3, v. fin., he refers to Luke xvi. 9, and soon after calls the poor προσ€ται, in this sense. See Cat. Aur. on that passage.
+- Plato de Legg. x. (not xi.) uses παραμυθίον not, as Stephanus takes it, for “an expiation,” but “a means of persuasion;” the word used here probably means relief.
+- παῤῥησἴαν, as is said of Timothy, Hom. I. 5. Comp. James v. 16.
+- Prov. xxvii. 7.
+- Ps. lxxx. 16, lxxxi. 16, LXX.
+- ‡νθοσμίαν, Plutus, 807.
+- Eccl. v. 12.
+- κοπτόμενοι. Used thus Dem. Ol. 2, as we say “knocked about,” not as Ben., vapulantes.
+- 1 Thess. ii. 9.
+- κτῆσις.
+- Sav. a more.
+- Comp. Ps. xviii. 42.
+- μηλωτὴ, 2 Kings i. 2, LXX., lit. sheepskin, the Hebrew is תרִרא which does not fix the material, they may have judged by 2 Kings i. 8.
+- Sav. ἐκ τότε.
+- Or μεμυσταγωγημ™νοι. The baptized: those who were admitted to the mystic privileges of the faithful; a term adopted from St. Paul’s μυστήριον, 1 Cor. iv. 1. It was also used in the ancient mysteries. See Bingham, b. i., c. iv., sec. 1, 2.
+- This passage was quoted in favor of Transubstantiation against Bp. Ridley in the disputation at Oxford, A.D. 1554. See Foxe, Acts and Mon., vol. vi. p. 468, New Ed. It is scarcely necessary to remark, that the words of St. Chrysostom here, and in many other passages, if examined in their whole bearing, do not of necessity imply any change of the material substance of the holy elements.
+
+## Notes from chapter_054: Homily III
+
+- This Flavianus was one of those who maintained the true faith against the Arians, but allowed himself to be ordained Bishop of Antioch as successor to Meletius, who was placed there by the Arians, but afterwards became orthodox. Paulinus had been consecrated Bishop for the orthodox by Lucifer, and should have had full possession of the see at the death of Meletius, to whom many of the orthodox had adhered. Hence Flavianus was not acknowledged by the Roman and Alexandrian patriarchs till after the death of Paulinus, and of another who succeeded him, and the elevation of his friend St. John Chrysostom to the see of Constantinople. Socr. iii. 6, v. 9, 15. St. Chrysostom may allude to these circumstances in Rom. iii. 11; Hom. VII. Tr.
+- John x. 11.
+- Ex. xxxii. 31, 32.
+- Matt. xviii. 32, 33.
+- Matt. vi. 12. The use of the Lord’s Prayer was at this period confined to those who were initiated or baptized. St. Chrysostom calls it the prayer of the faithful, and others of the Fathers speak in a similar manner. See Bingham, Ant. vol. I., p. 37, new ed.; St. Cyr. Cat. xxiii. 11; St. Cypr. de Or. Tract. vii. 6, p. 182; St. Chrys. Hom. on Rom. VII. 15.
+- Acts xi. 26, probably in derision; the people of Antioch being notorious for the invention of scurrilous nick-names.
+- Prov. xix. 12.
+- Isa. xi. 6, 7.
+- So LXX. E.V., cover with a covering, if this be taken for protection, the sense is the same, and apposite here, as it refers to seeking help from Egypt. The Hebrew הבסמ admits both by a double derivation, see רֽוס and רֽבס.
+- Isa. xxx. 1.
+- So LXX. E.V., They have set up kings, but not by Me; they have made princes, and I knew it not; which is more exact. Βασιλεύω, however, is used by the LXX. for “to make one king.”
+- Hos. viii. 4.
+- This clause is not in our text.
+- From the additions to the Book of Esther, in the Apocrypha, ch. xiv. 2, 3, 13.
+- Sav. and M. om. For.
+- The imperial armature is here compared not with the Ecclesiastical dress, but with the spiritual armour, which the Church has somewhat differently, according to her discretion, represented by outward forms. What is applied by St. Paul to the individual Christian is here used specially of one who represents our Lord in authority as well as in person. Compare on the breastplate, Ex. xxvii. 15, Isa. lix. 7; on the girdle, Ex. xxviii. 40, Isa. xi. 5, Rev. i. 13, Eph. vi. 14; on the sandals, Isa. lii. 7, Eph. vi. 15; on the sword, Heb. iv. 12, Eph. vi. 17; on the crown, Ex. xxix. 6, Eph. vi. 17; see also Fabr. Ag. ii. 34 (Græv. Thes. viii. p. 2095). Martene de Ant. Eccl. Rit. l. i. c. 4, art. 1, sec. 12; Durand. Rat. Div. Off. lib. 3.
+- See on Rom. viii. 25; Hom. XIV. Mor., where the shoes are especially noticed as a part of imperial magnificence.
+- μεἴζων ἡ παῤῥησία, lit. “greater the boldness of speech,” but the context seems to give this meaning.
+- i.e., than those belonging to an emperor. See Const. Ap. ii. 34, and note 11 of Cotelerius, p. 247.
+- Eph. vi. 12.
+- 2 Tim. ii. 6. St. Chrys. ad loc. Hom. IV. explains first, “before any other person.” Hammond’s interpretation “labouring first,” requires a different order in the Greek.
+- 1 Cor. iii. 6.
+- See Fabr. Agon. iii. 1, where St. Chrysostom’s interpretation on the passage (Hom. IV. in Ep. ad Tim.) is shown to be correct. Galen. Com. 1, ad Aph. xviii. fol. 45, is cited. “And they that contend by rule (or strive lawfully) eat only bread for breakfast and meat for dinner.” There were other rules for the contest itself. See Hammond on 1 Cor. ix. notes f and g.
+- 2 Tim. ii. 5.
+- Luke xviii. 12.
+- Jonah iii. 10.
+- Isa. lviii. 3, 7; 1 Cor. ix. 26.
+- Jonah iii. 7.
+- Joel i. 17.
+- Jer. xiv. 5.
+- Joel ii. 16. This passage of scripture is read for the epistle in the service of our Church on Ash Wednesday as it also stands in the Roman Missal, it is read in the Greek Church on the same day. Ash Wednesday was not, however, constituted the first day of Lent till a later period, see Bingham, vol. vi. p. 456, b. xxi., c. 1, sec. 5. This Homily seems to have been preached on Quinquagesima Sunday, called by the Greeks, κυριακὴ τῆς ‡ποκρ™ου [Lat. carnelevale, or in dimissione carnium, hence carnival] as the next is τῆς τυροφ€γου (›βδ), denoting degrees of abstinence. See note near the end of the next Homily.
+- διὰ τὴν νηστείαν, with the article it is “the Fast,” or here Lent, without it “fasting.”
+- μηδ™ποτε. This shows he did not mean only a temporary abstinence from sin, but a discipline to cure us of it for the future.
+- E.V., raise Heb. אשת. Exod. xxiii. 1, LXX.
+- It would seem from this passage that not even the use of fish was then allowed during the season of Lent. On the strictness of the ancient fasts, consult Bingham, vol. 7. p. 208, new ed. Tr. (The like is now practiced in the Greek Church. Smith’s Account of G.C., p. 35, and reports of recent travellers.)
+- Gal. v. 15.
+- 1st reason.
+- 2nd reason.
+- 3rd reason.
+- πρ€γματα πλ™ξας.
+- 2 Cor. xii. 21.
+- δυσαρ™στως žχοντας.
+- This passage is erroneously quoted by Montfaucon, Synops. Diatr. l. t. 13, p. 179, as if it spoke of confessing one’s own sins privately. St. Chrysostom certainly did not regard this as necessary. The original practice was a public confession of crimes. Private confession was at first subservient to this. See Bingham, b. xv. c. 8, sec. 6; xviii. c. 3, secs. 2, 7, 8; Socr. v. 19; Soz. vii. 16.
+- Ps. ci. 5.
+- Punct. Sav.
+- οὐ μὴ is used thus with the future indicative at least in the third person. See Kühner, Gr. Gram. 779, 2 Œd. Col. 176.
+- Ecclus. xix. 10.
+- Matt. vii. 1.
+- Matt. xv. 17, 18.
+- The Emperor.
+- The two capitals of Antioch and Constantinople were separated by the distance of 800 miles. See Gibbon, c. 27.
+- He clearly means the same persons. See Soz. vii. 23. This might be pleaded as an excuse where demoniacal possession was a commonly acknowledged fact.
+- He probably refers to a tax which had been imposed on the citizens to defray the expenses of celebrating the 10th year of Theodosius, whose treasury was exhausted by the late war with the Goths. (Sozomen and Theodoret mistake the date. See Pref. Ed.) See Gibbon, c. 27.
+- τὸ β€ραθρον. Xen. Hell. i. 7, 21, seems to imply that criminals at Athens were first put to death, and then thrown into the Barathrum. But they were sometimes thrown in alive, to be killed by the fall. The places so called may have differed both in nature and in use.
+- οὐσίας.
+- Ps. cvi. 2.
+- Some add ὅταν καταβ€λλῃς, lit. “when thou throwest him down;” it may have some special meaning. See on Rom. ii. 18, Hom. XI. Comp. Ja. iii. 9.
+- 1 Cor. xi. 7.
+- Gen. i. 26.
+- λιτανεῦσαι.
+- Sav. and M. “the change that of our whole life:” the Greek reads best so.
+- προθεσμίαν.
+- Gen. xlii. 21.
+
+## Notes from chapter_055: Homily IV
+
+- σκ€μματα, elsewhere translated “arena,” see Fabr. Ag. ii. 7. Græv. viii. 1963, he quotes St. Ephraim De Luctâ Spirituali. In luctaminibus hujus sæculi, &c. Ed. Rom. Gr. Lat. iii. 577, Voss. p. 371. “The most perfect combatants are ever to be found fearless and active within the lines (scamma), but the timid and feeble fly this way and that before they begin to strive, and for their great softness and laziness will not exert themselves in the scamma. Now the scamma, beloved brethren, is the central place in which the wrestlers strive;” this may explain œλκωνται, p. 18; see also Voss’s note, p. 123.
+- Ps. cxxv. 5.
+- Jer. iv. 3.
+- Joel ii. 13.
+- ƒμαρτίας. This seems from the contrast to mean “sinful habits,” which trouble affords facilities for amending. Had he meant removing guilt, he would probably have said ƒμαρτήματα, or κηλῖδας, as Hom. I. 22. See also Hom. III. 21, where he speaks of the removal of guilt as depending on the use made of chastisement. Also on Rom. v. 11; Hom. IX .; see also Hom. V. (5), Hom. VI. (5), and Hom. VII. (1).
+- Matt. vii. 24–27.
+- Job ii. 9.
+- Job i. 21.
+- Rom. v. 3, 4.
+- St. Chrysostom refers to the Benedicite, or “Song of the Three Children.” In his book Quod nemo læditur nisi a seipso, he calls it “That admirable and marvellous song, which from that day to this hath been sung every where throughout the world, and shall yet be sung in future generations.” Ben. t. iii. 464; E. quoted by Bingham, b. xiv. c. ii., sec. 6, New Ed., vol. iv., p. 461.
+- Acts xix. 12.
+- So. Sav. and M. Ben. σκιαὶ.
+- Acts v. 15.
+- Dan. iii. 25.
+- τὴς ‡σεβείας, used especially of Heathenism, as “ungodliness.” Hom. I. 15, so εὐσεβεία perhaps; Tit. i. 1, for right religion, but this use of the words belongs rather to the Fathers than to the New Testament.
+- Dan. iii. 2.
+- Dan. iii. 4, 6.
+- πτώματα, usually of fallen carcases.
+- Or princes, πυρ€ννων.
+- Dan. iii. 12.
+- Dan. iii. 18.
+- Matt. x. 16.
+- So St. Jerome, Cat. Aur., St. Aug., Doct. Christ. II. xvi. (24); Comp. Gen. iii. 15. Luc. xvi. 8, 9; Origen on Prov. i. 2.
+- Ps. lvii. 4.
+- The references in the Psalms are made to the English version, which is divided as the Hebrew, except that it sometimes varies a verse or two. LXX. and Vulg. annex Ps. x. to ix., and call Ps. xi. Ps. x., and so on till Ps. cxlvii., which they divide, beginning their Ps. cxlvii. at v. 12.
+- Ps. xlv. 1.
+- Ps. xiv. 6.
+- Ps. xlix. 3.
+- Ps. xxvi. 10. Or, more perspicuously, according to the usual sense of the Hebrew, bribes.
+- Ps. cxli. 2.
+- Ps. v. 9, LXX.; Ps. xlv. 1.
+- Ps. lviii. 4.
+- Ps. xlix. 4.
+- Sav. our.
+- i.e., at the close of the last Homily.
+- σεμνοτ™ραν. Tillemont supposes as well as Montfaucon, that the preceding Homily (the 3d) was delivered on Quinquagesima Sunday, and that this (the 4th) was preached on the Monday, which explains this allusion, Tr. The Lent fast began with that Monday. During Lent the Greek Church allows the use of fish on Sundays.
+- Or, beseech.
+- νιφ€δας, lit. snowflakes. Comp. Il. iii. 222.
+
+## Notes from chapter_056: Homily V
+
+- Comp. Hom. I. 23; Hom. XXXI. on Rom. xvi. 4.
+- τὴν δεξαμ™νην τὰ σκ€μματα, see Hom. IV., this word can only mean the prepared place, not the spectators.
+- βαπτιζόμενον, perhaps rather “drenched,” but the mention of the purple favors “dyed;” the present tense does not admit “baptized,” though the allusion is well sustained in Ben. tinctum.
+- Or buffetted with him, χεῖρας ‡ντῇρεν.
+- ἠθ™λησα, desired is ἐβουλόμην. See Plat. Gorg. where Socrates argues that a tyrant has no great power, since, though he can do all he chooses, … δοκεῖ αὐτῷ, he cannot attain what he wishes, … βούλεται.
+- εὐεξίαν. See Hom. I. 16.
+- i.e., as connected with the present events.
+- 1 Cor. ii. 9; Isa. lxiv. 4.
+- Rom. viii. 22, 23.
+- οὐ στ™γω. Cf. 1 Thess. iii. 1.
+- 1 Tim. i. 13.
+- 1 Cor. xi. 6.
+- ζωντες, but Ben. Mar. ὄντες, who are.
+- 1 Tim. v. 6.
+- John xi. 5.
+- Jas. ii. 18.
+- In this rendering of the Septuagint there is a coincidence with that of the Targum, and the Vulgate, Æthiopic, and Arabic versions. But the Syriac is conformable with the Hebrew. The discrepancy may be accounted for by a slight difference in the reading of the vowel points.
+- Ps. xxxiv. 21. This passage is quoted by Bishop Latimer at the close of a sermon upon the epistle for the twenty-third Sunday after Trinity, preached A.D. 1552. His words are, Mors peccatorum pessima. “Death to sinners is the worst thing that can happen unto them.” “What meaneth he by that? he signifieth unto us, that the wicked be not enough punished here, therefore it shall be worse with them after their death. So that it shall be a change: they that have their pleasure here, and live according to their desires, they shall come to afflictions in the other world.”
+- See Hom. III. on Rom. i. 18.
+- 1 Cor. xiv. 20.
+- στελεῖ εἰς, al. τελεῖ εἰς, is free of.
+- ƒμαρτημ€των, see Hom. IV. 4.
+- Thus in Plat. Gorg. 78. Socrates argues that it is best to be punished when one does wrong, comparing punishment to medicine.
+- M. what is the advantage that.
+- Isa. lvii. 17. The English version seems rather to give the sense of the Hebrew, and is less pointedly apposite, though it too implies that trouble is given for our good, and, as the context also implies, sorrow too.
+- 2 Cor. vii. 10.
+- Gen. ii. 17.
+- Martyrdom was held to be a kind of second baptism, or instead of baptism to those on whom it came before they could be baptized. St. Cyr. Cat. iii. (7); St. Cypr. Ex. to Mart.; Ep. 73, ad Jud., Ed. Ben. p. 136. Tertullian says, “This is a baptism which will either supply the place of water-baptism to one that has not received it, or will restore it to one that has lost (or defaced) it. De Bapt. c. xvi., quoted by Wall on Inf. Bapt. c. vi., t. ii., p. 190.
+- So St. Aug. Serm. de Script. cxlviii. (al. 10, de Div.) on Acts v. 4, Origen, xv. 15, on Matt. xix. 21, Ed. Ben. iii. 673. C. thinks Ananias to have had this benefit, but he supposes his death not to have been an immediate judgment, but the effect of his feeling at the moment. Œcumenius speaks of 1 Cor. xi. 31, as not merely threatening death, but future punishment. Photius, Cat. Cramer, p. 223, speaks as St. Chrysostom.
+- 1 Cor. xi. 31, 32.
+- Matt. x. 38.
+- Amos vii. 14.
+- τρεῖς ἡμ™ραι. Thus it has always been read in the Septuagint, even from the first ages of the Church (note in Ed. Par. 1834). But this reading, it should be remarked, is not supported by the Targum, or the Vulgate, or Syriac, which all read forty days, as in the Hebrew copies. (St. Jerome on the passage corrects the error, and Theodoret says that the Syriac, and Hebrew, and the translations of Aquila, Symmachus, and Theodotion, read forty. Origen, Hom. XVI. on Num. xxiii. 19, Ed. Ben. ii. p. 330, d. corrects the LXX. from the Hebrew.)
+- Jonah iii.
+- Nineveh was entirely ruined in the reign of the Emperor Hadrian, and though it was afterwards rebuilt by the Persians, and not finally destroyed till about the seventh century, it seems probable that St. Chrysostom alludes here rather to its moral than to its actual glory at that time.
+- βίον ˆριστον, “best life.” The article is not used, and the words added seem nearly to express what is intended to be understood.
+- Gr. The good hope, i.e., the hope of the better alternative.
+- Jer. xviii. 7, 8.
+- The clause, “and if they had not repented,” inserted from Savile. Both the general sense, and the parallel with Rom. x. 14, seem to require it.
+- τόπων.
+- τρόπων.
+- Ps. cxxxix. 7.
+- Jonah iii. 9.
+- κλυδώνιον.
+- ‡τερμ€τιστον, this word means “vast,” “immeasurable,” and does not suit the sense: ‡νερμ€τιστον is undoubtedly the right reading, unless indeed St. Chrysostom used one for the other, as Suidas. Hesychius gives it “without ballast,” and so Aristotle ›ρματίζειν, but Il. i. 486, œρματα are props used on shore.
+- ‡ν€στειλον, divert as a stream. The metaphor is explained by the sequel, the “wound” meaning an incision made for surgical purposes.
+- This passage will serve to shew, that during the season of Lent it was the practice to have sermons daily at Antioch. Bingham has given a variety of quotations to the same effect. B. xiv. c. iv., sec. 7, vol. iv. p. 536, New Ed.
+- The supper, it should be remembered, was the chief meal of the day among the Greeks and Romans. And with those who observed the fast strictly the only meal: see Hom. VI. [6], and Hom. IV. 12.
+- συν€ξεως φρικωδεστ€της. The word σύναξις is of frequent occurrence in St. Chrysostom, but is of somewhat ambiguous signification, and means commonly the service of the Church; but here and in some other passages, it seems to mean the Communion service. See a passage in Homily IX. on Penitence, where the same expression receives a most striking commentary.
+- St. Chrysostom perhaps here refers to the interruption of his private pastoral duties, which were occasioned by the existing calamity. Possibly also to the numbers of his congregation. See the end of the next Homily. In Hom. LXXXV. on St. Matt. near the end, he estimates his congregation at 100,000. Ed. Ben. p. 810.
+
+## Notes from chapter_057: Homily VI
+
+- S. Ign. ad Pol. c. 2.
+- i.e., from the Church.
+- ῥοπῆ.
+- 1 Tim. i. 9.
+- Rom. xiii. 1.
+- ἐν ταῖς οἰκίαις τῶν ξύλων αἱ ἱμαντώσεις, literally, “strappings of beams;” or “bondings of the timbers.”
+- λιταὶ.
+- 1 Cor. x. 13.
+- Heb. xiii. 5; Josh. i. 5.
+- τὸ στρατόπεδον. The common Lexicons quote only Can. 7, of Sardica for the use of this word, to signify the court of an Emperor. Due Cange, Gloss. Med. Gr., shews it to be common, quoting St. Basil, Ep. 127, al. 59, &c.; St. Athanasius, Apol. ad Constantium, c. 4, St. Macar. Hom. XV. p. 213 (1st ed.) sec. 30, and other passages. The term is accounted for by the acknowledged dependence of the Emperors on the army, and their constantly having a strong guard about them. Compare our expression, “head-quarters” to denote the seat of government. Theodosius was now at Constantinople.
+- ƒν™στησεν.
+- Tillemont, Theodos. art. vi., mentions a law of his against holding criminal processes in Lent, and one deferring all executions thirty days. The massacre of Thessalonica, for which St. Ambrose caused him to do penance, occurred after the date of these Homilies, and that event forms a striking comment on Hom. III. 6. St. Ambrose then required him to renew the last-mentioned law.
+- εὐλογίας. This word, rendered benedictionem by the Latin translator, meant according to Bingham the very same as the Eucharist in the more ancient writers, and is always so applied by Cyril of Alexandria, and Chrysostom. In after times, he further observes, that this term was applied to portions of bread blessed, but distinct from the Eucharist (being the residue of that brought for consecration), which was given to those who were not prepared to communicate, b. xv., c. iv., sec. 3, vol. v., p. 155, new Ed. The term was evidently derived from the Apostolic phraseology, τὸ ποτήριον τῆς εὐλογίας, 1 Cor. x. 16. It is used in the plural, for portions of the consecrated bread, both at communion, and when reserved to be sent to the sick, or to other churches.
+- M. (and Ben. and Bas. Tr. apparently) read οὐκ žλαττον τῶν προτ™ρων ‡ληθεστ™ραν; “not less the true one than those aforesaid.” This use of the comparative, however, seems unusual.
+- ὑπωπι€ζων, the same word as used by St. Paul, 1 Cor. ix. 27, which alludes to the bruising of the face, or the parts under the eye, in the Greek games of boxing. Some read ὑποπι™ζων, “pressing down,” as indeed do some copies of the text and commentators, and among them St. Chrysostom ad loc., but this has less authority in its favor.
+- Rom. xii. 14; Matt. vii. 14.
+- This word may perhaps belong to the whole series of penances. St. Chrysostom is not recommending such austerities at all, but urging them to imitate in some measure a life which they already honored and esteemed holy. See on Rom. xiv. 23, Hom. XXVI. fin., where he accuses them of leaving religion to monks and hermits. Also on Rom. viii. 11, Hom. XIII. Mor. Tr. p. 229.
+- Numb. xi. 5, xiv. 4, &c.
+- Eccles. i. 9.
+- 1 Cor. xv. 31.
+- 1 Pet. xi. 19, 20: “for it” in this text is not in the original, as is marked by the italics in our version.
+- ὁλόκληρον. He seems to mean a reward as full as if he had suffered for God. See on Rom. v. 11, Hom. IX.
+- Matt. x. 28.
+- Job i. 21; 1 Tim. vi. 7.
+- παραμυθίας. See Hom. II. 19; also Hom. IV. (2).
+- ‡π™λαβες. See Hom. I. 22.
+- Luke xvi. 25.
+- Ecclus. iv. 3.
+- φρονήματα.
+- Dan. viii. 10. The rivers (or as some read river) of fire. This expression is taken from Dan. viii. 10, as appears by the coincidence of œλκεται, Hom. V. on Rom. ii. 16, and εἵλκεν in LXX. In Hom. de Perf. Car. near the end, Ben. vi. 298, E., he speaks of the fabled rivers of the heathen as a shadow of truth. So Greg. Naz. in Jul, inv. ii., Or. v. 38, Ben. (iv. 46, p. 132, Col.).
+- See on 1 Cor. iii. 12, Hom. IX. (1).
+- Or it.
+- φιλοσοφεῖν, which is a favorite word of St. Chrysostom, and which he seems to use in a variety of passages to express the nobler emotions of the mind.
+- Dan. iii. 26.
+- Dan. iii. 15.
+- κατ™λυσαν.
+- Dan. iii. 28.
+- Ecclus. xliv. 17, on Rom. i. 8, Hom. II.
+- Isa. lix. 2
+- Isaiah xxvi. 12, LXX., the Eng. V. is, “Thou hast wrought all our works in us.” Compare, however, Isa. i. 5, xl. 2, liv. 8; Dan. ix. 12, 16; Lev. xxvi. 34; 2 Chron. xxxvi. 21.
+- It was the common opinion of the Greek Fathers, that the fire of the day of judgment would cause severe suffering to some of those who would be finally saved, and that this might be mitigated by a severe repentance, and in some degree by suffering here, and by the prayers of others. St. Chrys. on Phil. i. 24; Hom. III. Mor. Orig. on Ps. xxxvi. (al. xxxvii.) v. 8; Ben. ii. 661, D.; St. Cyr. Catech. xv. (9); Greg. Nyss. Or. de Mort. ed. 1638, t. iii. 634, d. speaks of a cleansing fire. But in Or. de fun. Pulcheriæ, p. 460, he says, “Such a soul, having nothing for which to be judged, fears not Hell, dreads not Judgment. It abides free from fear and astonishment, no evil conscience causing a fear of Judgment.” However, St. Chrys. on 1 Cor. iii. 15, Hom. IX. explains the being saved as by fire of remaining undestroyed in eternal torment. This last exposition is attributed to “the Greeks” by Bellarmine, de Purg. lib. i. c. 5, having been defended by them in the discussion on Purgatory preliminary to the Council of Florence. Labbe, t. xiii. p. 26–30. It is also held by Photius, Œcum. ad loc. Theodoret, on 1 Cor. iii., takes the passage in general to refer to teachers and their work as such, but explains the words cited of a fiery trial of the teacher’s own life. Euseb. (quoted as Emisen. really a Gall. Bp. of later date), Bibl. Pat. Col. iii. 549, speaks of rivers of fire (see p. 126); Hom. III. de Epiph., Œcumenius on 1 Cor. iii. (doubtfully). Also the Commentary on Isaiah, attributed to St. Basil, on c. ix. 19; Ben. t. i. p. 554 (cited as his by Photius), speak of a cleansing by the Judgment fire. Origen, on Ps. xxxvi. (37) 14, Hom. III. 1, says, “And, as I think, we must all come to that fire. Though one be Paul or Peter, yet he comes to that fire.” So St. Ambr. on verse 15, sec. 26, of Ezekiel and Daniel, and St. Hil. on Ps. cxviii. (119) 20, of the Blessed Virgin herself, so applying Luc. ii. 35. See Cat. Aur. on St. Matt. iii. 11, 12, Tr. p. 104, note e. St. Greg. Naz. Or. xxxix. c. 19, speaks of Novatians, as “perhaps to be baptized in the fire of the other world, in that last Baptism, which is longer and more painful.” There is no minutely defined and universal doctrine on the subject. See on Fleury, b. 19, c. 31.
+- ψυχρὰν, somewhat as we say, “cold comfort.” See Herod. v. i. 108, and note of Baehr., also Dem. de Fals. Leg. 207.
+- Comp. Hom. IX. on 1 Cor. iii. and see Matt. xii. 41.
+- Matt. xxv. 35.
+- Matt. xxv. 10.
+- Implied in the aorist, ποιήσῃς.
+- ταριχεύεσθαι, Dem. adv. Aristogit. i. 72, of the effect of long imprisonment, lit. “to be dried like a mummy.”
+- That this strictness was not quite universal appears from Hom. IX. 1. The feeling there referred to may have been partly occasioned by this passage.
+- i.e., of fasting.
+- Sav. περιστρ™φοντες. Ben. περιφ™ροντες. Thus St. Francis de Sales recommends “culling flowers” for the day from morning devotions.
+- Deut. vi. 7.
+- ἐψηφίσατο.
+- Sav. adds, “and those who have not.”
+- εὐχαῖς τῶν ƒγίων πατ™ρων. See on Rom. xvi. 24, Hom. XXXII., where the translation perhaps ought to be, “These imitators of Paul. Only let us yield ourselves worthy of such intercession.” This rendering is confirmed by its agreement with Hom. XLIV. on Gen. xix. 29; Ben. iv. 448, 449. But there is a difficulty in it owing to the reference to St. Paul’s departure. This may be explained as a turn of rhetoric. The passage on Gen. xix. does not define whether saints on earth or above are spoken of; but from others it is probable he means the latter. The close of the Homily on St. Meletius, Ben. ii. 522, A. speaks of such intercession, and that of Hom. in SS. Bernicen and Prosd. Ben. ii. 645, D. of invoking it. The Homily quoted above, on the intercession of Abraham, warns men against trusting to prayers of saints so as to neglect their own life. An expression like that in the text occurs in a Homily de Sp. Sancto, attributed to St. Chrys. by Photius, Ben. iii. 799, C.; Origen on Cant. ii. 5, asserts the intercession of the saints, proving it from 2 Mac. xv. 14, and on Numb. xxxii., Hom. XXVI. 6, he asks, who doubts it? Hom. I. 7, on Ezekiel, he invokes an angel, as holding that angels are present, though in a rhetorical way. Lib. 2, in Job (fin.) sometimes cited as his, is spurious, and the Com. on Lament. doubtful, and the manner of invocation looks as if of later date. St. Cyprian, Ep. 57, ad Cornel. fin. desires that whoever dies first may pray for the other; and de Hab. Virg. fin. makes a similar request: and so Theodosia in Euseb. de Mart. Pal. c. 7. In the fourth century, the invocation of departed saints, or prayer to God for their prayers, becomes common. So Eusebius, on Ps. lxxviii. (79) takes verse 11, Preserve Thou the sons of the slain (Heb. of death), i.e., of the martyrs. At the close of his Com. on Isaiah, he prays just as St. Chrys. in the text. St. Athanas. ad Marcellin. 31, t. i. p. 1001, says we should sing the Psalms exactly, “that the inspired writers may know their own words, and pray with us, or rather, that the Holy Spirit who spoke in them, hearing the words He dictated to them, may take our part” (συναντιλ€βηται, Comp. Rom. viii. 26). A direct address to the Blessed Virgin.....“Queen, and Mother of God, intercede for us!” is quoted as his (Serm. in Annunt. t. ii. p. 401), but is spurious, as is there stated. St. James, of Nisibis, Ser. 4, p. 72, seems to speak of an angel presenting our prayers, which his editor connects with Tertullian’s Angelus Orationis, de Or. xii. and Tob. xii. 12. St. Hilary, on Ps. cxxiv. (125) 2, takes the hills (as others constantly elsewhere), for the saints and angels. On Matt. xxv. p. 736, he says, “none shall be helped by another’s works and merits, because every one must buy oil for his own lamp.” This seems to imply the existence of the same tendency which St. Chrysostom reproves, as quoted above on Gen. xix. The Martyr Justina, early in this century, is said by St. Greg. Naz. Or. xviii. p. 279 (Ben. Or. xxiv. 11, p. 443 d.), to have implored the aid of the Virgin Mary. In the latter part of the century, instances are more frequent. St. Cyril of Jerusalem, Cat. Myst. v. (6), says, “Then we commemorate also those who have fallen asleep before us, first, patriachs, prophets, apostles, martyrs, that at their prayers and intervention God would receive our petition.” St. Basil, Hom. on the Forty Martyrs, c. 8, t. 2, p. 155, speaks strongly of the value of their intercession, and recommends asking it. “Here is found a pious woman praying for her children, the return of her husband, his recovery when sick: let your prayers be made with the martyrs!” To Julian the Apostate, Ep. 360, al. 205, Ben. iii. 462. “I also receive the holy apostles, prophets, and martyrs, and call on them to supplication unto God, that through them, that is, through their mediation, the merciful God may become propitious to me, and a ransom of my sins may be made and granted.” To St. Ambrose, Ep. 197, al. 55, Ben. iii. 288, he speaks of the relics of a martyr as protection to those who kept them. St. Ephraim, in Martyres, t. iii. Gr. Lat. p. 251, has, “Victorious Martyrs, willing sufferers for the love of your God and Saviour, ye that have boldness of speech toward the Lord Himself; intreat, holy as ye are, for us that are worthless, and sinners, and full of listlessness, that the grace of Christ may come upon us.” Some prayers to the Blessed Virgin, calling her the only hope of sinners, and giving her the titles of our Lord, are ascribed to him. Such would stand alone in this age, and long after. But one which has been long known in Latin (ed. Voss, p. 543), has been generally thought spurious. The last Roman Edition contains more, but even the mss. from which they are taken seem to ascribe them but doubtfully to him (“Prayers collected from Holy Scripture, but most of them from St. Ephraim,” &c.), especially as others precede these. He, however, used invocation freely, though some allowance must be made for his rich imagination, and his fondness for apostrophe. Thus he apostrophises Faith, adv. Scrut. Ser. vi. Gr. Lat. iii. 160, 161. “O Faith! I pray Thee adapt Thy vastness to our littleness! for while we may not see and measure thee, love can neither rest nor be silent!” “Come hither, O Faith, Gift of God to the Holy Church, and rest in this bosom!” Several spurious passages, as from the Christus Patiens attributed to St. Greg. Naz. l. 2582 (but rejected and objected to by the Ben. editor), are examined by Mr. Palmer, Letter v. to Dr. Wiseman. The real practice of St. Greg. Naz. appears in his funeral oration on St. Basil, Or. xx. fin. p. 373 (Ben. xliii. 82, p. 831). “But do thou, O divine and sacred head, look on us from above, and either remove by the intercessions the thorn in the flesh that chastises us, or persuade us to bear it with fortitude,” &c. Or. vi. ad Greg. Nyss. p. 140 (Ben. xi. 5, p. 245), he says, that martyrs are “Mediators for attaining a divine state” (θ™ωσις). St. Chrysostom is of the same date. St. Greg. Nyss. on St. Theodorus, speaks repeatedly of asking his intercession. “To touch his relics, if any chance give one the opportunity…Then, shedding on them the tear of piety and affection, as though to the martyr, appearing in full presence, they present their entreaty for intercession; beseeching him, as an attendant* upon God, and invoking him as one who obtains favors at will,” t. iii. p. 580, and so in other parts of the oration; and in p. 586, he begs him, if need be, to call his brother-martyrs to his aid. And in the close of his life of St. Ephraim, he both invokes him, “Remember us all, asking remission for our sins;” and speaks of a person having invoked his help, in circumstances of danger, with success. St. Ambrose, de Vid. c. 9, says, “The angels are to be entreated for us, who are given us for our guard; the martyrs are to be entreated, whose patronage we may in a manner claim by the pledge of their bodies. They can pray for our sins, who have washed in their own blood their own sins, if such they had.” These are most of the authors alleged down to the end of the fourth century, but in most of the later of them other passages of the same kind appear. Thus the practice of direct invocation seems to have come in by degrees, and that chiefly in the course of this century. Some passages relating merely to the intercession of the saints have been passed over, as they would rather confuse the view of the subject of seeking it. Bellarmine, De Sanctis, l. i. c. 19, and Coccius, Thesaur. l. v., art. 4, give collections of passages. See on Fleury, Book 19, c. 31, Tr. p. 202, note k. *δορυφόρῳ. A term which shows that an allusion to an earthly court is intended.
+
+## Notes from chapter_058: Homily VII
+
+- St. Greg. Nyss. de Beat. iii. t. i. 781.
+- Or. in funere Pulcheriæ, t. iii. 460.
+- διαφευξόμεθα
+- Hos. xiii. 14, which, however, is less clear in LXX.
+- Ps. cvii. 16; Isa. xlv. 2.
+- Or, “defied death,” κατετόλμησαν τῆς τελευτῆς.
+- See Isa. xl. 2, Heb. and LXX.
+- αὐτόθεν.
+- Or, unfurnished, E.V., without form, and void. This rendering came in with the Genevan Bible. All the previous translations had void, and empty. Perhaps by the term void, was meant just the same as the Septuagint ‡κατασκεύαστος. The word Bohu, which occurs Deut. xxxii. 10, and Ps. cvii. 40, is in both cases rendered a waste, or wilderness. See Dr. Buckland’s Bridgewater Treatise, c. 2, and notes.
+- Gen. i. 12, LXX.
+- ‡νῆκεν, “sent up,” i.e., “caused to grow.”
+- εὐφροσύνην. Comp. Acts xiv. 17. Filling our hearts with food and gladness.
+- Gen. i. 26.
+- This of course does not exclude, but rather implies, an intrinsic resemblance. See St. Cyr. Cat. xii. (3), and xiv. (5); St. Aug. De C. D. xi. 26, xii. 23; Conf. xiii. 12; St. Greg. Nyss. on the text, t. ii. p. 22 sqq.
+- So “nature” was usually understood. Arist. Eth. ii. 1. “Nothing that is by nature is made otherwise by habit; e.g., a stone tends downwards by nature, and cannot be habituated to tend upwards.”
+- Or, kind.
+- Gal. iii. 24.
+- 1 Tim. i. 9. St. Greg. Nyss. on the Beatitudes, Or. 3, t. i. p. 781, explains Blessed are they that mourn; first, of those whom the fear of hell causes to mourn for their sins; secondly, of those who mourn for their present exclusion from the good things they hope for hereafter. See on Rom. xiv. 13, Hom. XXV.
+- Heb. xii. 9.
+- μόνον πρὸς μόνον. There being no third party present.
+- Thus Thetis, Il. i. 361, and throughout Homer ἐκ τ̓ ὀνόμαζε expresses affection; the scholiast, however, explains the word of merely speaking at length, which seems almost absurd.
+- 1 Kings xx. 27.
+- From this peculiar illustration it would seem, that St. Chrysostom supposed the term Christ to have been one of the familiar names by which our Saviour was known. But the term Jesus of Nazareth seems to have been His more general and distinctive appellation; though it by no means follows that He was not as familiarly known by the title of Christ among His followers, and addressed as such, especially after Peter’s confession. (See John iv. 22; Matt. xxvii. 17, contrasted with verse 63.)
+- John vii. 11.
+- Gen. iii. 9, LXX.
+- What it was to be brought to the bar in those days may be seen in Hom. XIII.
+- A common crime then, probably from the richness of burials. See on Rom. vi. 18, Hom. XI.
+- ‡χείρωτον, i.e., to the adversary. See Hom. I, and εὐχšίρωτον, Hom. VIII. (2).
+- γενομ™νου. This seems the usual meaning, as Plut. Mor. p. 109 (cit. Steph.) ‡λλ̓ οἴει σὺ διαφορὰν εἶναι ἢ μὴ γ™νεσθας ἢ γ™νομενον ‡πογ™νεσθαι; but Luc. ix. 36, γ™νεσθαι seems to mean the completion of an event. He is speaking, however, of the whole Bible, or at least the Pentateuch, not merely of the history of the Fall, as appears from the sequel. Hom. VIII. 2, and the general argument of those which follow.
+- Gal. iv. 24.
+- Is. vi. 3.
+- Demosthenes. Libanius says that it was in speaking he did this, and that he cured himself by hanging a sword before his shoulder in his private practice. Life of Dem. in Orat. Att. t. iv. and so Plutarch. St. Chrys. mentions him also on St. Matt. Hom. XVII. Ben. p. 232a., βαδίζων may possibly be applied to the course of a speech.
+- κατὰ, “against,” and so on St. Matt. Hom. XVII., Ben. p. 228e., but Griesbach gives no reading except ἐν.
+- Matt. v. 36.
+
+## Notes from chapter_059: Homily VIII
+
+- Gen. i. 1.
+- τρ€πεζαν, i.e., of refreshment, as “for thee and for thy recreation,” Hom. VII. (3). What he says presently of the trees has not occurred in these Homilies.
+- Viz. the wild animals: l. xxviii. of Pliny’s Natural History is devoted to “medicines from animals.”
+- Gen. ix. 2.
+- Or, more sober, σωφρον™στερος.
+- The physicians.
+- Comp. Apoll. Rhod. Arg. iii. 746, “The traveller now, And the tired porter, claimed the boon of sleep, The mother’s self, of children late bereaved, Sunk in deep slumber lay.” and Virgil’s imitation, Æn. iv. 522.
+- τυραννίδι.
+- Tillemont places this Homily on Friday, but the reference to the last is “lately,” not “yesterday,” so that it was probably delivered on Saturday, as Montfaucon supposes. The Ben. reading gives, “For a subject of several days in succession requires a continued recollection,” &c.
+- Gen. iii. 8.
+- συστείλῃ. See Rom. xii. 1, Hom. XX., where it is used of reverence.
+- Prov. xxviii. 1.
+- Sav. and M., ‡πίῃ.
+- ἳνα τί διαστρ™φεις. There is not authority for why dost thou, instead of art thou he that. The word pervertest is the LXX. rendering of רבע, disturbest, and seems to mean “turnest from right worship,” for “from allegiance;” but the meaning of the Hebrew seems to be troublest (i.e., with famine), as in E.V.: comp. Jos. vii. 25, where they render it “destroy.”
+- 1 Kings xviii. 17, 18.
+- See Hom. II. 25.
+- Ps. lxxviii. 15.
+- See Hom. I. 5. The like is said of the relics of St. Epiphanius, in the second part of the Homily against the Peril of Idolatry, quoted from Cassiodori Hist. Eccl. Trip. ix. 48 (Soz. vii. 27).
+- φαντασία.
+- κατ™φαγεν.
+- He seems to mean “by experience,” i.e., if they would follow his advice. The new Coll. mss., and from it Harmar, however, read δἰ ›τ™ρων, “through other (examples),” which removes the difficulty.
+- Ps. i. 5.
+- Ps. cxxiv. 1.
+- i.e., instead of any stronger asseverations.
+- εὐλαβείας.
+- That is, assuming men to act as reasonably in their relations to God, as they do in their relations to man.
+- The tax which was demanded previously to the sedition, and before alluded to, Hom. III. 18.
+- συντ€ξασθαι, used as ‡ποτ€ξασθαι (that word having passed rather to the sense of renouncing, see St. Cyr. Hier. Cat. xix.). See Du Cange, who quotes Conc. Chalc. act i., and many other passages.
+
+## Notes from chapter_060: Homily IX
+
+- Comp. Phil. i. 24, Country Parson, c. 7.
+- Alluding to the passage, 2 Cor. vi. 11, 12. Ye are not straitened in us, but ye are straitened in your own bowels.
+- He seems to mean those who voluntarily submitted to it. He had recommended masters to punish themselves, as well as their dependents. See above.
+- Country Parson, c. 32.
+- Country Parson, c. 34.
+- This Homily is placed by Montfaucon on the Monday after the last; it is difficult to find any especial reason for the circumstance here referred to; there was the same impediment when the following Homily was delivered. Perhaps the most probable account is, that some persons began the fast with a strictness from which they afterwards fell off. The meal spoken of was an early dinner. Eumæus takes his ˆριστον at daybreak, Od. xvi. 2. But Athenæus, l. i. c. 9 and 10, says that in his day such a meal was called ‡κρ€τισμα, and the δεῖπνον of the ancients, at mid-day, ˆριστον(quoted by Perizonius on Ælian. V. H. ix. 19).
+- πολλ€κις. But Sav. and M. πολλῆς, making the sense, “thou wilt assuredly, even if unwilling, observing great sobriety.”
+- i.e., the oracles of Scripture explained at church. (See Hom. II. 12.) The Holy Communion was always received fasting.
+- ἠριστηκὼς.
+- A canon of Isaac Lingonensis (in the eighth century), Tit. viii. cap. 2, Labbe viii. 620, forbids any one to take an oath except fasting. The Athenian courts did not sit after sunset, and the great time for forensic business was the forenoon. Goeller on Thuc. viii. 92. Ælian, V. H. xii. 30, says that the luxurious Tarentines would be drunk even when the forum is fullest, περὶ πλήθουσαν ‡γορ€ν. v. Act. ii. 15; Perizonius on Ælian, cites Dio Chrys. Or. 67, de Glor. 2, who shews it was about that time.
+- i.e, the promise of explaining that subject which had been proposed in the two foregoing Homilies; namely, the reason why the gift of Holy Scripture was so long delayed.
+- See Butler’s Analogy, p. ii. c. 6, where the somewhat similar objection, “that Christianity is not universal,” is discussed.
+- An enlarged view of this principle is given in Butler’s Analogy, p. ii. c. 7, applying it further to the facts recorded in Holy Scripture. “The general design of Scripture, which contains in it this revelation, thus considered as historical, may be said to be, to give us an account of the world, in this one single view, as God’s world.”
+- Rom. i. 18.
+- Rom. i. 20.
+- Wisd. xiii. 5.
+- Ps. xix. 1.
+- Ps. xix. 3.
+- The diurnal motion of the earth, or, as they called it, of the heavens, was taken by Plato for the very type of stability. The exactness of its rate is far greater than the ancients had means to appreciate, as is proved by constant observations, as well as by the oldest eclipses.
+- ψαλμῳδὸς: St. Chrys. usually says “the prophet.”
+- σπ™ρματα. He seems to mean the young blade. These remarks are adapted to a climate in which the harvest is over before midsummer.
+- See Job xxxviii. 4.
+- Ps. xxiv. 2.
+- Ps. cxxxvi. 6. Among the variety of opinions that anciently prevailed respecting the earth’s form and situation, one of the principal was, that the heavens and earth above this ocean was the only visible universe; and that all beneath the ocean was Hades, or the invisible world. Hence when the sun set, he was said, tingere se oceano; and when any went to Hades, they must first pass the ocean. Of this opinion were not only the ancient poets, but some of the Christian Fathers, particularly Lactantius, and St. Augustin, and others, who thought their opinion was favoured by the Psalmist, in Ps. xxiv. 2, and cxxxvi. 6. Derham’s Physico-Theology, p. 41. St. Chrysostom must evidently have adopted the same opinion. St. Greg. Nyss. in Hexæm. t. l., p. 22e., speaks of the earth’s conical shadow. See Plin. ii. 11. St. Bas. in Hex. i. c. 9, explains the “founding on the waters,” of their being spread all round: ix. c. 1, he speaks of various opinions as to its shape, and some who thought it to be 180,000 stadia round. See St. Greg. Naz. Or. xxviii. al. xxxiv. c. 28, and Philoponus de Mund. Cr. iii. 6–13; Galland, xii. p. 525.
+- This line of argument, from arrangements above the course of nature, is a dangerous one; and it would be less difficult than invidious, to search out instances of fallacy in modern writers. It always brings men’s ignorance into play.
+- Job xxvi. 7.
+- Ps. xcv. 4.
+- συγκρατοῦσα, but Sav. συγκροτοῦσα. There is constant variation of reading wherever these words occur.
+- See in Bacon’s Novum Organum, his Vindemiatio prima de forma calidi, L. II. Aph. 20, Diff. 2, he says, “the motion of heat is at once expansive, and a tendency upwards.”
+- In accordance with the notions of his age, St. Chrysostom supposed that the firmament was something solid; and it seems to have been entirely a notion of modern times, that the visible heavens are formed of a subtle ether. Thus Homer terms them χ€λκεον οὐρανὸν, and χαλκοβατῆ δώματα; and sometimes σιδήρειον οὐρανόν. The notion of St. Chrysostom seems to have been similar. He supposes a solid spherical arch, which he terms the visible heaven, which divided the waters above from those below it. See Gen. i. 7. A similar idea seems to have prevailed among those who translated the Bible into English, from the use of the word firmament, which was however a mere copying of the Vulgate, and the Greek στερεωμα. It is remarkable that this idea is defended by Drusius in his Loca Difficiliora Pentateuchi, and in Sylvester’s translation of Du Bartas’s Weeks and Days.
+- Sav. and M., of it.
+- σχήματος.
+- Ps. cxlviii. 4.
+- Jer. v. 22.
+- Or the next day of preaching.
+- See his request.
+- See on Rom. xi. 6, Hom. XVIII.
+- Matt. v. 16.
+- Flying hook, or sickle. See Zech. v. 1–3. A flying roll, is the version given in the present translation of the Bible, which follows the Hebrew as well as the Vulgate, the Targum, and the Syriac. (See St. Jerome on the place, who adds Aquila, Theodotion, and Symmachus.) The Septuagint, which St. Chrysostom usually follows, instead of הלגִמ, probably read לנמ, which signifies a reap-hook, or sickle; in this, as in some other instances, the final letter having been dropped through the carelessness of transcribers. See Homily XV., conclusion.
+
+## Notes from chapter_061: Homily X
+
+- ἠριστηκότων. Suidas, however, places this meal about the third hour.
+- πρώην. Montfaucon assumes that this word is never applied to the preceding day: if so, τὴν ἐπιοῦσαν, Hom. IX. sec. 10, cannot be the morrow, unless some accident delayed the delivery of this Homily. It may be the next Synaxis.
+- See Hom. IV. 1.
+- There is a play on the words ‡θυμία and ῥ‹θυμία which it seems impossible to preserve.
+- οὐ διολισθαίνοντα.
+- 1 Cor. ii. 15.
+- 1 Cor. xv. 38.
+- λῆξιν. See on Rom. iii. 11, Hom. VII.
+- ἐπιβ€τας. Usually soldiers on ship-board; here clearly distinguished from the sailors.
+- Comp. Acts xxvii. 30, 31.
+- χρ™ιας: others read χροι€ς, “colours.”
+- τοὺς πορφυρίζοντας στρουθούς. Ælian, de Animalibus, iii. 42, mentions a bird called Porphyrio, more esteemed even than the peacock, so that none ever killed it for the table. See also Plin. x. 46, but this expression may apply to various kinds.
+- Ps. civ. 24.
+- See the argument of Balbus (the Stoic), Cic. de Nat. Deor. l. 2, c. 17, 34, &c. Seneca, Nat. Quæst. ii. 45, says, that God may likewise be called Mundus, or Fatum, or Providentia, or Natura.
+- Rom. i. 21, 22.
+- See Hom. I. 15.
+- 2 Cor. xii. 6.
+- 2 Cor. iv. 7.
+- 1 Tim. v. 23. The subject of the first of these Homilies.
+- 2 Tim. iv. 20.
+- Phil. ii. 25.
+- Acts xiv. 11.
+- Ps. xix. 1.
+- The Hebrew קּר means something small or thin, the Vulgate has nihilum. No ancient version has curtain. Perhaps the word is an emphatic allusion to the exquisitely minute consistence of the blue ether. The Hebrews say that by this word is signified the finest dust. In the revised version “gauze” is suggested in the margin.
+- Isa. xl. 22.
+- This seems a slip of memory for earth in the same verse; but see Ecclus. xliii. 12.
+- Ps. cii. 25, 26.
+- Ps. xix. 6.
+- παστ€δος.
+- Ecclus. xvii. 31.
+- See Plin. ii. 6.
+- Ps. lxxviii. 24.
+- St. Chrysostom here seems to have quoted from memory, and to have mentioned Isaiah in mistake for Jeremiah, where these passages occur, as above.
+- Jer. xxiii. 24.
+- Jer. xxiii. 23.
+- Ps. xvi. 2.
+- Acts xvii. 25. Here also St. Chrysostom quotes from memory, as the first clause shows.
+- Rom. viii. 21.
+- κτίσις, rendered here creature, would be in modern English, creation. “Creature” is used by Wiclif even for the act of creating, Rom. i. 20. “Creation” properly means the act, “creature” an instance or effect of it, general or particular, but of late the latter only.
+- Instead of Joshua, the son of Nun, the Greek Fathers, following the Septuagint, read of Nave; a mistake which originated evidently from the final n or ן of the Hebrew, so closely corresponding with the ו or v.
+- Prov. vi. 30, 32, LXX.
+
+## Notes from chapter_062: Homily XI
+
+- Amos v. 8; Job xxxvii. 15; 1 Sam. ii. 6; 2 Cor. vi. 19.
+- Literally “camp,” στρατοπ™δου.
+- Sav. ἐσκοτῶσθαι. Ben. κεκακῶσθαι, “were distressed.”
+- Or, “had” (λαβῶν, which may refer to Judas’ going out). John xiii. 31. For it is plain they did not go out until the end of the discourse. John xviii. 1.
+- Plato, in his Timæus, 40, d. 42e., makes the human body the work of (good) demons, or created gods, because it would have been of a more perfect nature if the Supreme God had made it. Of heretics who held such opinions as are here mentioned, see Rom. viii. 5–7, Hom. XIII. Valentinus, Marcion, Basilides, and other early heretics of the Gnostic school, held matter to be evil, and the world made by evil beings.
+- Gen. iii. 5.
+- σύνεσιν.
+- φιλοσοφία.
+- Isa. xiv. 13, 14.
+- Isa. xiv. 11.
+- Ezek. xxviii. 9.
+- This is an unfounded notion. What follows is true, since a fracture usually stops at a suture (or joining) of the skull, as a crack in glass does at a cross cut of the diamond. τὸ βρ™γμα, above, is strictly the parietal bone. See also Hom. V. fin. on Ep. to Heb.
+- θώρακος.
+- ὠμοπλ€ταις.
+- He must mean for a continuance, as the stadium was rather less than our furlong. The word harnessing, ὑποζεύξας, seems to imply a vehicle. It is very likely that the persons mentioned had not the advantage of relays of draught horses. Some read here “a thousand,” for “two thousand;” see note of Ducæus.
+- Col. iii. 1. So again Hom. XV. (3). Compare the lines in one of Wesley’s hymns, “And on the eagle wings of love, To joys celestial rise.”
+- 1 Cor. xii. 21.
+- See Hom. VIII. 1.
+- Or, take thee up.
+- Isa. lviii. 4, 5.
+- 1 Cor. vi. 14, 15.
+- See on Rom. xiii. 14, Hom. XXIV., where St. Chrysostom recommends sober conversation at such meetings.
+
+## Notes from chapter_063: Homily XII
+
+- Ecclus. xviii. 25.
+- See on Heb. vi. 4, Hom. IX. (4).
+- 1 Tim. i. 12, 13.
+- στρατοπ™δον.
+- That is, of being busy about the news from the court and the Emperor, upon which the fate of the city depended.
+- Ps. xix. 1.
+- Rom. i. 20.
+- αὐτὴν, i.e., τὴν κτίσιν, the Creation.
+- Isa. xl. 42.
+- Hom. IX. (3) (4), and notes. St. Chrys. on Hebr. viii. 1, Hom. XIV. (1), denies that the Heaven is either moveable or spherical. Plato, and most others, thought that the fixed stars moved with the whole solid firmament, but Philoponus argues that a sphere moving round its axis has motion of translation, and may be called fixed. See Mont. pref. to Cosmas Ægypt., in Coll. Nov. Patr. t. ii.
+- Matt. v. 45.
+- Prov. vi. 6.
+- 2 Thess. iii. 10.
+- See Wordsworth’s Vernal Ode, Poems, vol. 3. He however only speaks of her as “a statist prudent to confer—upon the public weal.”
+- λόγους διδασκαλίας, v. 1 Tim. v. 17, Rom. xii. 7.
+- Matt. x. 16.
+- Matt. vi. 26.
+- Isa. i. 3.
+- Jer. viii. 7.
+- Ps. cxl. 3.
+- π€ντα.
+- ἐξετραχήλισεν (a word used of a horse who throws the rider over his head), lit. brake the neck of, but the word is generally used of overthrowing by treachery. St. Chrysostom also uses it of elevating with pride, which may be intended here. As Hom. XIII. in Heb. v. fin.
+- Ecclus. iii. 21, 22, 23.
+- He seems to mean the Divine Lawgiver. See Hom. de Pœnit. VI. (4), where he speaks of the “One Law-giver of the two Covenants,” and so on Ps. xlvi. (al. xlvii.) (5), Ben. t. 5, p. 196; A. in Matt. Hom. XVI. Ben. t. 7, p. 213, B.
+- Exod. xx. 13.
+- Exod. xx. 10.
+- Deut. xxi. 18.
+- κατελύθη μετὰ ταῦτα. See on Matt. v. 17, Hom. XVI. (1), St. Augustin, contr. Faust. vi. 4, speaks of it as allegorical, and now become superfluous in the letter. And Ep. lv. (al. cxix.), (Ad inq. Jan. i. 2), c. 22, he writes, “of all the Ten Commandments only that of the Sabbath is enjoined to be observed figuratively, which figure we have received to be understood, not to be still celebrated by rest of the body.” St. Chrys. on Gen. ii. 3, Hom. X. (7), has, “Now already from the beginning God offered us instruction typically (αἰνιγματωδῶς), teaching us to dedicate and separate the one day in the circle of the week wholly to employment in things spiritual;” thus making the Sabbath a type of the Lord’s Day, and rest from secular, of rest in spiritual work.
+- Gen. iii. 10, 11, 12.
+- See Hom. VIII. 2. He does not mean that this of itself merits pardon; indeed the word is rather “allowance,” or indulgence (συγγνώμη); but that it is a condition of pardon, and a great means of recovery. See on Heb. vi. 5, and Hooker, b. vi. c. iv. 16, where “Hom. de Pœn. et conf.” is an extract from one found in the Greek. Ben. t. ii. 663, a Sav. viii. 97, 12.
+- Sav. rep. as yet.
+- See Davison’s “Inquiry into the Origin and Intent of Primitive Sacrifice,” reprinted in his Remains, where this view is maintained as at least probable, and freed from some objections. Archbishop Magee, in his work on the Atonement, vol. i. no. 41, vol. ii. no. 54, 58, &c., maintains the original, divine institution. It is difficult now to judge what may have been likely to seem reasonable and natural to our first parents, who had a stronger apprehension of natural things, as well as a more sensible communion with God, than we. It may be observed, that such a view does not interfere with the strictly typical character of the sacrifice, because man is made in the image of God, and many things which he does of mere nature, as well as moral actions not specially enjoined, are typical, and represented as typical in Holy Scripture. And again, sacrifice, if it originated in God’s gift of reason, was certainly sanctioned, and endowed with an atoning power, by His special laws. The prevailing neglect of our Eucharistic oblation as such, and separating in thought our partaking of the sacrifice of our Lord from the sacrament of the altar, tend to obscure men’s views on this subject. It is, however, difficult to conceive how the sacrifice of animals should have occurred to man, without some divine indication beyond the permission to use them for food. St. Chrys. on Gen. iv. Hom. XVIII. (5), speaks of nothing more than an offering “out of our possessions” as taught by natural conscience; and of Abel’s offering being of the first-born, and of the best, as a proof of his devotion. On this view the type would arise from the divine permission of animal food.
+- Gen. iv. 9. This clause is added in the Vulgate as well as the Septuagint. The Hebrew seems to present an hiatus after רמאיו (said rather than spake). The Targum of Jerusalem and that called of Jonathan supply it, Tr. (The Samaritan and Syriac and Aquila also contain this clause. Origen did not find it in the Hebrew, and Onkelos omits it. Michælis quotes John xviii. 16, to meet the difficulty. Some render the word told, and refer it to what went before.).
+- Gen. iv. 13, LXX.
+- πρώτων, Lat. majoribus natu, which suggests πρὸ αὐτῶν, or πρεσβυτ™ρων, but 6 mss. agree. See Hom. IX. in St. Matt. ed. Field.
+- Rom. ii. 14, 15.
+- Rom. ii. 16.
+- Rom. ii. 12.
+- Rom. ii. 10.
+- The term ῞Ελλην, “Gentile,” or literally “Greek,” usually at that time meant idolater. Thus we find many works of the Fathers “against the Greeks.” But on the passage referred to, Hom. V. on Rom., he expressly includes Melchizedek and Job under the name as there used. These expressions, therefore, indicate what a man might be, though a Gentile, not what Gentiles usually were. Observe also that his description applies only to those spoken of in verse 10. But the being out of the Jewish Covenant applies also to the Gentiles in verses 8 and 9.
+- Rom. ii. 9.
+- al. they.
+- Rom. i. 32.
+- Rom. ii. 3.
+- Rom. ii. 4.
+- Rom. ii. 5, 6.
+- Jer. xxix. 9.
+- i.e, “as I am doing, and as thou wouldest in the case just mentioned.”
+- Matt. xxv. 26, 27.
+- i.e., considering them as the exchangers, to whom he was bound to deliver the truth entrusted to him, that its good effect might multiply. See his Commentary on the passage, Hom. LXXVIII., and another application on Rom. xvi. 6, Hom. XXXI.
+- Matt. xxv. 21.
+- See Hom. XIV. (6).
+
+## Notes from chapter_064: Homily XIII
+
+- τετρ€δα. Feriam quartam, the fourth day of the week. The day referred to was probably one of the days of silence mentioned in the beginning of Hom. XI., where, first line of sec. 2, read “ourselves.”
+- φ€ραγγας, usually “ravines.” There were, however, caves near Antioch.
+- Eccl. i. 2.
+- Isa. xlii. 6, 7.
+- βαθυτ€της, which seems to imply darkness. See Luc. xxiv. 1.
+- Or. “delay.” ὑπ™ρθεσις. But ὑπερτίθεμαι is “to refer” in Herodotus, as i. 8, and elsewhere.
+- λιταὶ. The term was originally used of any kind of prayer, but about this time was beginning to be applied to a special kind of penitential prayer. St. Basil, A.D. 375, ep. 207 (al. 63), writes to the Neocæsareans in defence of λιτανεῖαι, to which they objected as newly introduced; and the prayers here mentioned seem to be something distinct from the common service. See Bingham, b. xiii. c. 1, sec. 10. The passage he quotes from St. Augustin, Hom. CLXXII. de Temp. is attributed by the Benedictine editor to Cæsarius, after some mss.
+- ‡γωνοθ™τας. Those who bore this office were men of distinction, and of wealth, as they usually furnished the spectacles at their own expense. Such were the Asiarchs, mentioned Acts xix. 31, and Mart. of St. Polycarp, c. 12. See note in ed. Jacobson.
+- Chrysostom here alludes to the history of Job as given in the Septuagint. Job’s wife is there made to address him in a long speech, of which the words, “wandering from house to house,” &c., are a part.
+- Job. ii. 9, LXX.
+- πρώην, which seems to refer to the last Homily, as also χθšς at the beginning. This reference may, however, include also Hom. XI.
+- Matt. vii. 12.
+- Tobit iv. 16.
+- So Sav.
+- “The light of reason does not, any more than that of Revelation, force men to submit to its authority.” Butler, Analogy, part ii. c. i. sec. 1, where the relation of Christianity to natural religion is investigated. See also his Sermons, II. and III. on Human Nature, for the sense in which the term nature is here used. See also Aristotle Eth. vi. 5, on φρόνησις.
+- καὶ seems to be out of place. Without it the sense is, “are afflicted in the calamities of others through mutual tenderness.” Or the true reading may be καὶ τὴν, “and we have a mutual tenderness,” but six mss. agree.
+- That is, on the part of those who witness the calamity. In allusion to the disposition of many to forsake their friends in adversity.
+- Eccles. xiii. 19.
+- διαπτύσωμεν.
+- Compare Herbert’s Poems, No. xvii. “Lord, with what care hast Thou begirt us round! Parents first season us: then schoolmasters Deliver us to laws;” &c.
+- i.e., “to stop this exhortation;” an allusion to the exercise of running.
+- Matt. xviii. 12, 13.
+- καθοσίωσις, so called as being against the sacred person of the Emperor. See Ducange.
+- Or, throttlings, ‡γχομ™νῳ.
+- Jer. xv. 1.
+
+## Notes from chapter_065: Homily XIV
+
+- Ps. xciv. 19.
+- 2 Cor. i. 8, 9.
+- 2 Cor. i. 9.
+- τοῦτο π€θῃ, al. ποιῇ, become guilty of.
+- τῷ μαθητῇ.
+- Some mss. read του ‡γρου, of the ground, as LXX.
+- 1 Sam. xiv. 26, LXX.
+- So LXX., 1 Kings xiv. 24 (i.e., 1 Samuel). The clause in the Hebrew, corresponding to the Greek words καὶ π‚σα ἡ γῆ ἠρίστα, is ואב ץראה-לבו רעיב, E.V. “And all they of the land came to a wood.” It seems most likely that the word ואב was thus taken, all the land went, i.e., “to dinner,” as the word רעי stands in LXX. for the name of the wood.
+- So LXX. Heb. שבר רלה הנהו, E.V. And behold the honey dropped. This difference has arisen in all probability from their mss. having read רבר instead of שבר. This seems a probable conjecture: often, however, the variations of the LXX. can be accounted for as being paraphrastic.
+- 1 Sam. xiv. 27.
+- Jud. xi. 31.
+- He means the absence of interference, for it was against the law of Moses. Deut. xii. 31.
+- Jud. xi. 39.
+- Some mss. read four, as the text. Judg. xi. 40.
+- Gen. xxii. 12.
+- 1 Sam. xiv. 28. Or, “recovered their sight;” see Acts xxii. 13, where the same word occurs in reference to the restoration of St. Paul’s sight.
+- LXX., ‡πήλλαχεν. Heb. רנע, E.V., troubled.
+- Used in this passage for the people.
+- ‡λλοφύλων, usually put in LXX. for the Philistines.
+- 1 Sam. xiv. 36.
+- ἐπὶ τῆς παρατ€ξεως. An expression so proper to battle, that it must be metaphorical, meaning “they adopted this method of warfare.”
+- This may perhaps be said with a tacit reference to Samson, as the Midianites did not gain any victory. See Numb. xxxi. 16; Jud. iii. 6.
+- Eccles. ix. 8, 3.
+- Prov. v. 3, 4.
+- A word often used metaphorically, here probably of wide nets, spread out like wings.
+- Prov. v. 15.
+- Prov. v. 19, LXX. There is an ellipsis in the Hebrew text here which may account for the difference between it and the Septuagint.
+- Or, “reproofs,” ἐντροπὰς; but Savile and Oxf. mss. read ἐκτροπὰς, “digressions.”
+- 1 Sam. xiv. 36, 37.
+- 1 Sam. xiv. 38.
+- So LXX., as though there had stood רבעל for רבעל, Be ye on one side, and I and Jonathan my son will be on the other side, verse 40.
+- εἰς μ™σον.
+- 1 Sam. xiv. 42, 43.
+- 1 Sam. xiv. 44.
+- The words this day are only found in the Septuagint.
+- 1 Sam. xiv. 45.
+- τυραννὶς, here used for “rebellion” or “usurpation,” as just above.
+- It seems that all actually remained under this guilt. The only remedy would have been in Jonathan’s confessing as soon as he knew his trespass, and an offering being made for him, according to Lev. v. 4–6, see also Lev. v. 1, iv. 22, and xxxvii. 2.
+- See Hom. XIX.
+- Ecclus. xxiii. 10.
+- So Sav. and Oxf. mss. ‡νεδήσατο, which is more spirited than Ben. ἐνεδύσατο, “put on.” Lat. induit rather favours the latter, but Ducæus prefers the former, and quotes four mss. for it.
+
+## Notes from chapter_066: Homily XV
+
+- Ecclus. ix. 13.
+- i.e., Saturday.
+- As being at the close of the week, when the fast was just going to be intermitted, or at least relaxed.
+- Or, “right opposite.” ‡ντικαθίστασαν. The word may be taken to imply that those spectacles were held in the immediate neighbourhood of the church. Stage plays, and players, and all who took part in the public games, were excluded from communion. The act, considered little short of idolatry, with which it was connected, was denounced in several Councils. See Bingham, b. xvi. c. 4, sec. 10.
+- παιδαγωγοὺς. See Hom. vi. 1, p. 114, where the “teachers” are different from these. The paidagogos had the moral supervision of the child; part of his duty was to conduct him daily to school. See Galatians iii. 24, revised version.
+- Eccles. vii. 3. This may be a proverbial misquotation; St. Chrysostom afterwards adopts the LXX., house of drinking; but his remarks are equally suitable to the E.V. feasting. Laughter is mentioned in verse 4.
+- This seems to be a proverbial saying, from the next sentence.
+- Eccles. i. 2.
+- Eccles. vii. 3.
+- βλ™πε, “see,” as anything obvious.
+- ™πίγνωθι, “perceive,” implies taking pains to discover.
+- See on Rom. iii. 31, Hom. VIII.
+- Gal. vi. 14.
+- Col. iii. 2.
+- λογισμοῖ.
+- i.e., Ecclus. ix. 20.
+- Job xxxi. 32.
+- Job i. 21. This last clause is added in LXX. and Vulg.
+- A quotation made up of two passages, in Ephes. iv. 29, and Ephes. v. 4.
+- 1 Tim. v. 6.
+- Matt. v. 28.
+- Prov. vi. 2.
+- Gal. vi. 17.
+- He may mean Acts xviii. 23, but this seems to have been earlier. Or perhaps that he spoke afterwards to those who held the like error. See on Acts, Hom. XXXIX.
+- καταλύσει in LXX. means this, though it is possible St. Chrys. may have taken it in the transitive sense, “shall destroy.”
+- Zech. v. 1, 4. St. Chrysostom, it should be observed, here only quotes a portion of these verses. See Hom. IX. fin.
+- From its hooked shape: ξίφος is rather the pointed weapon for stabbing; μ€χαιρα the edged weapon for cutting.
+- σταρτίον.
+- β€ραθρον. Into which his body would be thrown.
+- Matt. v. 34.
+- Upon oaths, see Bingham, b. xxi. c. vii. sec. 4, sqq., who however does not mention this use of the altar.
+- σφαζομ™νους. The present participle is accounted for by the fact that robbers took advantage of those troubles. See Libanius, Or. de Sedit. ad fin.
+- πληροφορία. This word occurs Heb. vi. 11, x. 22; and 1 Thess. i. 5; and Col. ii. 2. The elliptical sense of the word will be understood by a reference to these passages.
+- Of remission of sins in the Holy Eucharist, see Theodorus in Cat. on 1 Cor. xii. 31. “He that practiseth the greatest and strongly forbidden sins, ought to abstain from the mysteries; for to such an one it is not good to partake of them, until he first abstain from his sins, through fear of the laws laid down. But of other things, such as must befall men….if we fall into such, it is not well to deprive ourselves of the mysteries, but to come in the greater fear….inasmuch as remission also comes to us from thence, when we abstain from what is in our power, and are found not neglectful of the rest; beside spiritual aid for the easier amendment of life. For all things that are added to us by the death of Christ, the same it is just should be accomplished by the symbols of His death.” Ed. Cramer, p. 222. This is implied in our own service, in the prayer after communicating, and in the final answers of the catechism. So too in the Roman Canon of the Mass, “Deliver me, by this Thy Holy Body and Blood, from all my iniquities and all evils.” Lit. of St. Basil, after the Gospel.…“We pray and beseech Thy goodness, O Thou Lover of men, that this Mystery which Thou didst institute for our salvation, be not unto judgment to us, nor to Thy people, but to the wiping away of our sins, and the remission of our negligences.” Renaudot, t. i. pp. 9, 58. Lit of St. Cyril, in Orat. Pacis.…”that we may offer Thee this holy, reasonable, spiritual, unbloody Sacrifice for the remission of our sins, and the pardon of the ignorances of Thy people.” Ib. p. 39, and Goar, p. 164. So Lit. St. Greg. after the Invocation of the Holy Ghost, Ren. p. 106. Lit. St. Marc. pp. 143, 158; Canon Univ. Ethiop. p. 502; Lit. of St. Chrys., Prayer of Oblation, Goar, p. 74. See also the note on Tertullian referred to, p. 266, note z, and St. Irenæus, Fragm. ed. Pfaff, p. 27. “That they who partake of these pledges (‡ντιτύπων) may obtain remission of sins and eternal life.”
+
+## Notes from chapter_067: Homily XVI
+
+- ˆρχοντος, some read κόμητος, which seems to imply that this officer was the Prætorian Præfect of the East. See note of Ducæus. Tillemont, art. xxxiv. calls him “le Gouverneur.”
+- πραίδας, from the Latin Præda. Ducæus takes it with πρὸς τὸν ˆρχοντα, making it only a confiscation. Montfaucon does not agree with Tillemont in dating the Homily, but it must have been delivered after the return of Cæsarius to the Emperor, and before any news from him. The Prefect may be Hellebichus, who was left at Antioch: but see Pref.
+- Philem. i. 1.
+- i.e., from one outside the pale of the church.
+- ˆκαιπον. This word favours the supposition, that all real ground of fear was at an end.
+- It appears from this, and from what follows, that the Prefect was a Pagan.
+- 1 Cor. vi. 1.
+- See sec. 3.
+- He seems to mean, “wert almost dead with fear.” But this is harsh: the text may be in fault.
+- He means that Job had no such command.
+- Matt. vii. 26, 27.
+- στίχοι. Lines, or sentences. The ancients had two kind of verses, one of which they called στίχοι, and the other ¿Ðματα. The stichoi were lines that contained a certain number of letters, and were not limited by the sense as our modern verses. The Codex Bezæ and Alex. are so divided into parts, shorter than verses.
+- Philem. i.
+- i.e., in conviction, though not in act. St. Chrysostom used the word almost a few lines back. Agrippa is named presently, but some there read Festus.
+- ἐν ὀλιγῳ. St. Chrysostom clearly understood this as it is rendered in our English version of 1611. See above “almost persuaded him,” σχεδὸν žπεισε. Modern scholars have attached a different sense to the expression. See Revised Version.
+- Acts xxvi. 28.
+- Acts xxvi. 29.
+- Ephes. iv. 1.
+- 2 Tim. ii. 9.
+- Phil. i. 1.
+- Acts xxviii. 20.
+- Philip. i. 14.
+- 1 Cor. ix. 21.
+- Matt. ix. 16, 17; Mark ii. 21; Luke v. 36.
+- Coloss. i. 24.
+- Philip. i. 29.
+- Rom. v. 3.
+- 2 Cor. xii. 9, 10.
+- 2 Cor. xi. 30.
+- 2 Cor. xi. 23.
+- 2 Cor. xi. 23, 25.
+- 2 Cor. iv. 17, 18.
+- i.e., Paul, a prisoner of Jesus Christ.
+- John xvi. 22.
+- Ps. cxii. 9.
+- Matt. vi. 19; Luke xii. 33.
+- i.e, the soul of a man from the vile state of sin.
+- Jer. xv. 19.
+
+## Notes from chapter_068: Homily XVII
+
+- στρατηλ€της. See Dufresne. This title was given to one who had the general command of the troops in a province, or division of the empire.
+- Μ€γιστρος. See Dufresne. Also Tillemont, Hist. des Emp. Theod. art. 33. Montfaucon has already called in question the judgment of Tillemont’s note on these Homilies, placing this before XI. It does not appear that this was delivered immediately on the arrival of the Commissioners, but on occasion of some fresh news from the Emperor after the trials.
+- Ps. lxxii. 18.
+- 1 Thess. v. 18.
+- Rom. viii. 28.
+- Hom. II. 1.
+- Ps. lxxviii. 34.
+- Deut. vi. 11, 12.
+- The name of this monk was Macedonius (see Theodoret Hist. Relig. No. xiii. where it is added that he spoke through an interpreter).
+- See Lib. ad Helleb.
+- τῶν žξωθεν. “Of those without;” a common phrase with St. Chrysostom to denote those without the pale of the Church.
+- δυσωπήσειν: same word as is rendered above “induced by importunity.” Literally, “to put out of countenance;” to make another ashamed not to grant a request.
+- The bishop, spoken of in the opening of Hom. III. and in Hom. XXI.
+- The state of monasteries at that time may be gathered from Theodoret’s Historia Religiosa; the Collations of Cassian; the ascetic works, and parts of the correspondence of St. Basil; the Historia Lausiaca of Palladius, and many parts of St. Macarius.
+- Such was the case, too, with the tumults at Alexandria. See Libanius, Or. de Sed.
+- i.e., their applause.
+- It appears that the metropolitan dignity of Antioch was transferred to Laodicea.
+- For such topics of praise, see the Antiochicus of Libanius, who however also extols the virtue of the citizens.
+- Acts xi. 26.
+- These expressions imply that the name Christian was fastened on the disciples of Jesus by way of derision and reproach.
+- Acts xi. 28, 29.
+- Making turbid, i.e., by additions, ἐπιθολοῦντες.
+- See Acts xv. 1.
+- i.e., the Tables, Ex. xxxiv. 28.
+- That contained the manna. Ex. xvi. 33; Heb. ix. 4.
+- 1 Kings iv. 29; 2 Chron. iii. 3.
+- Jer. vii. 11.
+- Gen. xiii. 10.
+- Heb. xi. 10.
+- Isa. x. 22; Rom. ix. 27.
+- It is possible that a clause may have been omitted here. If not, the next sentence refers back beyond this.
+- Matt. xxiii. 37.
+- See Hom. I. contr. Jud. (6). The same is to be said of the Synagogue. For though there be no idol there, yet devils inhabit the place. Which I say not only of the Synagogue that is here, but also of that in Daphne, where is that more abominable pit which they call Matrona’s, &c. See also Macc. iv. 33, and Libanius Antioch. Reiske. t. i. pp. 302, 352. For some account of Daphne, see Introduction to the Homily on St. Babylas in this volume.
+- Ben. καὶ π€λιν π€ντων εὐτελ™στεραν. Sav. πόλιν, “and a city the vilest.” The former seems favoured by ἐκείνης following, and would be the more forcible, supposing the audience duly affected. The imperfect construction of the original is kept.
+- Ecclus. xi. 2, 3.
+- The whole Senate of Antioch were imprisoned till the Emperor’s pleasure should be known. See Libanius’ Or. to Hellebichus, whom he praises for providing them tolerable lodging.
+- Heb. xiii. 3.
+- Rom. xii. 15, 16.
+- i.e., if not thus amended.
+- Neh. ix. 33.
+- Jer. xiv. 7.
+
+## Notes from chapter_069: Homily XVIII
+
+- Phil. iv. 4.
+- See end of Hom. VI.
+- See Arist. Eth. 1, ch. 5, and Plat. Phileb., where the general aim of human action is discussed. Speaking popularly, St. Chrysostom does not enquire by what name it is most correct to call the real object of our desires. He is satisfied with shewing that the highest pleasure, satisfaction, joy, or whatever it may be called, is found in God. And this is a better beginning, for practical purposes, than a philosophical definition. But see Hooker, b. i. c. vii. and Butler, ser. xi. xii. xiii.
+- Proof of wealth.
+- Job i. 21.
+- Acts v. 41.
+- Sav. Blessed are ye, &c. as in text.
+- Matt. v. 11, 12.
+- Ecclus. ii. 4, 5.
+- Rom. ix. 2.
+- Isa. xxii. 4.
+- 2 Cor. vii. 10.
+- Ezek. ix. 4.
+- Amos vi. 6.
+- Mich. i. 4.
+- Ezek. xviii. 32.
+- Ps. i. 1, xciv. 12, cxix. 1, ii. 13, xxxiii. 12; Ecclus. xiv. 2; Ps. cxii. 1.
+- Matt. v. 3–10.
+- Coloss. i. 24.
+- Rom. v. 3.
+- See Libanius ad Helleb.
+- Luke xi. 24, 26.
+- That is, those present.
+
+## Notes from chapter_070: Homily XIX
+
+- Τῆς ̓Επισωζομ™νης. The Sunday before Ascension Day, which, according to Allatius, was called Episozomene by the Cappadocians; but little seems to be certainly known on the subject. The Homily is placed here on account of the argument continued in it. See Montf. Pref. The philosophers may not have returned, or he may refer to the superiority of the ancients.
+- Flavian, who had returned before Easter.
+- It seems that they spoke not the Greek, but the Syriac language.
+- τὸ ἱερον βῆμα. The whole of the raised part of the Church, entered by none but the clergy, was so called. On the cases in which secular occupations were allowed to the clergy, see Bingham, b. vi. c. iv. sec. 13.
+- Eccl. i. 2.
+- St. Chrysostom here satirically alludes to the flight of the philosophers from the city during the panic succeeding the sedition. See Homily XVII.
+- From the marg. reading, al. “philosophy.”
+- 1 Tim. vi. 8.
+- Comp. Georg. ii. 466.
+- Eph. iii. 17.
+- Bingham asserts, that this Homily and Homily XV. appear to have been preached on the same day, Antiquities, b. 14, c. 4, sec. 8, vol. 4. The opening of the Homily disproves this. Bingham’s mistake is easily accounted for, by the wording of this passage in the Greek.
+- Zech. v. 1, 2.
+- St. Chrysostom here carries on the argument against the use of oaths, which he had broken off in Homily XIV., after ending the history of Saul and Jonathan.
+- Hosea ix. 10.
+- Isa. lxv. 8, not exactly as LXX.
+- Ezek. xvii. 2, 3.
+- τὸ ἥγημα, literally the generalship, as that of an army.
+- Ezek. xvii. 5, 6.
+- Rather the king, who was of the seed (royal) of the land, but made king by Nebuchadnezzar, 2 Kings xxiv. 17.
+- In this expression of many claws, and in some others, the LXX. differs from the Hebrew.
+- Ezek. vii. 7, 8.
+- Ezek. xvii. 9.
+- Ezek. xvii. 12.
+- Ezek. xvii. 14.
+- Ezek. xvii. 16–20.
+- The fourth, Jer. xxxix. 2; lii. 6.
+- 2 Kings xxv. 1–4.
+- Jer. xxxviii. 17–23.
+- LXX., ‡ρχιμ€γειρος, chief of the cooks, the Hebrew is literally of the slaughterers.
+- 2 Kings xxv. 9; Jer. xxxix. 8.
+- Jer. xxxix. 9.
+- 2 Kings xxv. 13–20.
+- 2 Kings xxv. 4–7.
+- Lit. spake judgment with him, as E.V. mar.
+- The last Par. Ed. adopts ἴδῃ from Savile, and so M. and three mss. at Venice. Ben. ¹δε, N.R. and Lat. εἶδε.
+- Ezek. xii. 13.
+- Jer. xxxii. 5.
+- This is the reading in some mss. adopted by Savile, but the Benedictine readsἐκ τῆς τροαιρ›σεως “from moral choice,” or “purpose,” i.e., aiming at something supposed to be good.
+- Xenophon, in his Symposium, describes a dancing girl as performing tricks of this kind, “turning over backwards, bent into the form of a wheel,” and “reading and writing while whirled on a potter’s wheel,” &c. (on which Socrates takes occasion to say how much women might learn). Wilkinson observes, that this bears some resemblance to a feat indicated in Egyptian paintings, not less than 1300 years before the age of Socrates. See Manners and Customs of the Ancient Egyptians, vol. ii. p. 415. Of the degradation attached to such feats, see Herodotus, b. vi. c. 129.
+- So cometh of evil may be understood. St. Chrysostom scarcely allows an oath in any case, unless perhaps as quoted on Eph. i. 14. His words are sometimes marked as caute legenda. Other Fathers, and the usual practice, allowed them on just occasions. See Bingham, xvi. c. vii. sec. 4. Where, however, St. Athanasius uses a qualified form of putting an oath. See also his Comment on Ps. lxiii. 11, he speaks almost as strongly as St. Chrysostom, as does also St. Basil, still using himself an affirmation before God, and discussing questions of obligation by oath.
+- Texts or extracts from the Gospels. On 1 Cor. xvi. 9, Hom. XLIII., he notices a like practice. Bingham says, b. xvi. c. v. sec. 6, that he, and St. Basil, and St. Epiphanius, complain of it, but the passages he quotes do not do so. St. Chrys. tolerates this, seemingly, but expressly denies its efficacy as a mere charm. On the use of charms he is severe, though used by Christians, and containing nothing of decidedly heathenish import. He considers making the sign of the cross as opposed to these, and an act of faith. See on Ep. to Col. Hom. VIII. Suicer in Εὐαγγ™λιον, and St. Chrys. in Matt. Hom. LXXII.
+- Matt. v. 34.
+- Jas. v. 20.
+
+## Notes from chapter_071: Homily XX
+
+- Savile places this Homily after those on the Statues, putting here the first Catechesis, as do most mss. In the new Coll. ms. this is the 19th; its title has been cut out of the list of those on the Statues, and reinserted by another hand. A New College ms. consisting of select passages, quotes from it as one of them. It is not in any of the Bodleian mss., but in that at Sion College it is placed as in Savile. Montfaucon placed it here as considering the Catechesis evidently out of place.
+- Ben. adds “for the commands of God,” but it seems to be a gloss; 2 mss. at Venice omit it.
+- This alludes to the penitential discipline of the primitive Church, which confined penitents of the lowest order to the church porch. Consult Bingham in Antiq. viii. c. 3, and xviii. c. 1.
+- Sav. God’s.
+- Ps. cxxx. 3.
+- Herbert’s Poems, No. lxviii., “I would not use a friend as I use Thee.”
+- St. Chrys. seems to mean, that there is none so remarkably connected with promises of remission of sin, as Matt. v. 7, vi. 14; Luke vi. 37.
+- Jer. xv. 1.
+- Zech. viii. 17, vii. 10, LXX.
+- Prov. xxiv. 17.
+- From Hom. XIII. 3, we know that the torture was chiefly by scourging, but fire (if literally used, as it had often been in torturing Christians) might be applied in various ways. The allusion favours the insertion of the Homily in this place. A passage towards the end of the Homily places it unquestionably in this Lent.
+- i.e., the feet of their enemies.
+- κολακεύσωμεν. The aorist implies that the object intended is to get an audience. For a striking picture of such servility, see Tac. An.. iv. 77.
+- See on Rom. xii. 21, Hom. XXII.
+- Numb. xii. 14.
+- Benedictine “Paul saith,” but this is not in Savile nor in the Latin, and is omitted in a Venice ms. and some at Paris; it is accounted for by πολὺ, but Ducæus suggests 1 Peter iii. 17.
+- Matt. v. 23, 24.
+- Ephes. iv. 26.
+- 1 Pet. iv. 8.
+- Matt. vi. 12.
+- This and similar language of the Fathers, is startling to many, but is hardly more than a transcript of the passages of Holy Scripture they refer to. A general acknowledgment and explanation of them occurs in the “Homily of Alms-deeds.”
+- Or wouldest thou have proof.
+- 1 Ven. adds, the things remitted are not equal.
+- Sav. mar. those.
+- Often called emphatically, “The Prayer,” as constantly in the title of Comments on it. Tertullian de Oratione, and the like.
+- Matt. vi. 14.
+- Matt. xviii. 24, 28.
+- Denarii.
+- Matt. v. 24.
+- Literally anything common with him, οὐδš žχω τι κοινὸν πρὸς αὐτὸν: see end of Hom. I.
+- i.e., is called so in this passage.
+- If such rules are found fault with because they do not necessarily involve holy living, it should be remembered that where strictly kept, they are grounds for such an appeal as this; and why not, in better men, for holy recollections? They are not truly parallel to those censured by our Lord, which did not relate to the treatment of holy things, and here they are treated quite as subservient to duties of a higher order. The word here rendered “necessity” may be “compulsion.”
+- i.e., “and if thou bearest malice thy soul is unwashed; for,” &c.
+- i.e., more words than he can articulate. St. Chrysostom supposes here a man who in his wrath loses the power of distinct utterance. (Such may be the meaning, or, that he never speaks without several oaths, or oftener speaks with an oath than without one, πλείονα ὀμνύοντα μ‚λλον ἢ φθεγγόμενον.)
+- Jonah ii. 4.
+- Jonah i. 5.
+- Jonah iii. 10. St. Chrysostom here of course supposes Jonah to be the author of the book which bears his name.
+- He refers to his own instructions during Lent: see the close of this Homily.
+- ὁλόκληρον, wanting no constituent part.
+- Or vessels, τὰ ἰωθ™ντα τῶν σκευῶν. 'Ιὸς also means “venom,” and stains are taken out of rough earthenware in the same manner.
+- Prov. xxvii. 1.
+- οὐκ ‡ποστησόμεθα πρότερον. i.e., will not leave off the plan proposed above, of attending to nothing else till this was accomplished.
+- Luke xi. 32.
+- μαθητὰς.
+- πίστευσον.
+- As one who could not talk like others.
+- Forty days from Quinquagesima, leaving ten till Easter; see Pref.
+- St. Ambrose (Life by Paulinus, sec. 34), forbade Theodosius to enter the church at all, after the massacre of Thessalonica. St. Basil refused Communion to Valens, who had joined the Arians, but did not attempt to prevent his entering the church. See St. Greg. Naz. Or. 20 (Ben. 43). He even allowed him to present an offering; but this was an indulgence. Offenders would be liable of course to Ecclesiastical censure, if they took a nearer place than was allowed them.
+- τῶν προ™δρων, a title of bishops. See Bingham, b. 2, c. 2. sec. 5. Flavian was probably not yet returned, but would be always supposed to pray for the people. The plural is sometimes used of a single person, especially one of dignity. Some other persons are called πατ™ρες in Hom. XVI., and in Hom. VI. probably departed saints, where see of the intercession of saints in general.
+
+## Notes from chapter_072: Homily XXI
+
+- Benedictine πρὸς, Savile εἰς, which rather implies a full stop after “city,” and that the Homily contained an invective “against” the offenders. It does contain a very strong one obliquely.
+- Eph. iii. 20.
+- Sav. relax.
+- Ducæus quotes Il. xi. 453, Æn. ix. 486, Stat. Theb. l. 2. Alternâ clauserunt lumina dextrâ. Plin. 22, 37; Varro apud Nonium; Sigil. as illustrating the custom of doing these offices for the dead among heathens.
+- ‡θυμίαν here opposed to θυμὸν and meaning especially such sadness as represses violent emotion.
+- Exod. xxxii. 10.
+- τυρ€ννων.
+- St. Chrysostom here alludes to the pulling down the statues of his wife and mother, which, together with his own and those of his two sons, were dragged about the streets of Antioch during the riot.
+- He seems to mean some such expression as “so may I live to see Antioch.”
+- κ€τωθεν.
+- A kind of event then becoming familiar to the Roman world.
+- It is here evidently supposed that the Emperor appeared with the crown actually upon his head. The magnificence of the Emperor’s appearance is dwelt upon at length by Chrysostom in other Homilies, though with different feelings from what Gibbon would insinuate. See c. xxxii. where he quotes the Homily on Perfect Charity (6). Also on Eph. iv. 1, Hom. IX.
+- αὐτοὺς, “the Antiochenes.” Some read αὐτὰς, “the cities,” which does not make so good sense.
+- Matt. vi. 12.
+- No one who knows St. Chrysostom will suppose that he means by this to exclude the other conditions of a sincere repentance, as of course our Lord did not, in the saying just before quoted, which is equally unqualified.
+- Perhaps referring to promises the bishop had made to his flock, of what they might expect from his intercession.
+- τὴν ὑπόκρισιν, i.e., his counterfeited ignorance of his brethren.
+- Luke xxiii. 34.
+- The allusion is to the war with Maximus, who had been acknowledged Emperor of Spain, Gaul and Britain, but was now trying to wrest Italy from the rule of Valentinian II.
+- As being God’s creatures, and having departed from Him.
+- The bishop.
+- Comp. what is said of Cæsarius, Lib. Reiske. t. i. p. 691. This may relate to a different occasion, as it seems likely that there were two rescripts, the second of which conveyed the full pardon.
+- στιβ€δας. Cave, in his life of St. Chrysostom, has rendered it, “the doors and shop windows set off with flowers and green branches;” but this seems purely fanciful; the word stibadium among the Romans meant a couch of particular construction, which allowed seven or eight to recline upon it at supper. These were probably temporary couches, made of, or strewed with, green leaves, for a public feast. (Libanius mentions this feasting, and praises the sympathy and good nature of Hellebichus on the occasion. His mention of a fish may be connected with the fast. Or. ad Helleb. fin.)
+- i.e., both by sending the calamity and by delivering from it.
+- Joel i. 3.
+
+## QA G018 omitted heading-only source pages
+
+Recorded: 2026-05-24T18:44:26Z
+
+The following source pages were removed from the primary chapter lane because they contained only frontmatter and headings after cleanup. Source URLs remain here and in the manifest/source cache; no source wording was discarded.
+
+- `chapters/chapter_001.md` — Treatise Concerning the Christian Priesthood. — https://ccel.org/ccel/schaff/npnf109.iv.html
+- `chapters/chapter_008.md` — An Exhortation to Theodore After His Fall. — https://ccel.org/ccel/schaff/npnf109.v.html
+- `chapters/chapter_011.md` — Letter to a Young Widow. — https://ccel.org/ccel/schaff/npnf109.vi.html
+- `chapters/chapter_013.md` — Homilies on S. Ignatius and S. Babylas. — https://ccel.org/ccel/schaff/npnf109.vii.html
+- `chapters/chapter_016.md` — Homily Concerning Lowliness of Mind. — https://ccel.org/ccel/schaff/npnf109.viii.html
+- `chapters/chapter_018.md` — Instructions to Catechumens. — https://ccel.org/ccel/schaff/npnf109.ix.html
+- `chapters/chapter_021.md` — Three Homilies Concerning the Power of Demons. — https://ccel.org/ccel/schaff/npnf109.x.html
+- `chapters/chapter_025.md` — Homily on the Passage (Matt. xxvi. 19), 'Father If It Be Possible Let This Cup Pass from Me,' Etc., and Against Marcionists and Manichæans. — https://ccel.org/ccel/schaff/npnf109.xi.html
+- `chapters/chapter_027.md` — Homily on the Paralytic Let Down Through the Roof: and Concerning the Equality of the Divine Father and the Son. — https://ccel.org/ccel/schaff/npnf109.xii.html
+- `chapters/chapter_029.md` — Homily to Those Who Had Not Attended the Assembly: and on the Apostolic Saying, 'If Thine Enemy Hunger, Feed Him, Etc. (Rom. xii. 20), and Concerning Resentment of Injuries.' — https://ccel.org/ccel/schaff/npnf109.xiii.html
+- `chapters/chapter_031.md` — Homily Against Publishing the Errors of the Brethren, and Uttering Imprecations upon Enemies. — https://ccel.org/ccel/schaff/npnf109.xiv.html
+- `chapters/chapter_033.md` — Two Homilies on Eutropius. — https://ccel.org/ccel/schaff/npnf109.xv.html
+- `chapters/chapter_036.md` — A Treatise to Prove that No One Can Harm the Man Who Does Not Injure Himself. — https://ccel.org/ccel/schaff/npnf109.xvi.html
+- `chapters/chapter_038.md` — Letters of St. Chrysostom to Olympias. — https://ccel.org/ccel/schaff/npnf109.xvii.html
+- `chapters/chapter_045.md` — Correspondence of St. Chrysostom with the Bishop of Rome. — https://ccel.org/ccel/schaff/npnf109.xviii.html
+- `chapters/chapter_050.md` — The Homilies on the Statues to the People of Antioch. — https://ccel.org/ccel/schaff/npnf109.xix.html

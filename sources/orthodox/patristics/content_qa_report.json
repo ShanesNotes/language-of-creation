@@ -1,0 +1,1779 @@
+{
+  "breakdowns": {
+    "file_layout": {
+      "chapters": 98,
+      "single": 69
+    },
+    "language_text": {
+      "en": 150,
+      "grc": 17
+    },
+    "rights_status": {
+      "cleared_public_domain": 90,
+      "user_rights_approved": 77
+    }
+  },
+  "counts": {
+    "body_chars": 40747577,
+    "duplicate_body_groups": 0,
+    "errors": 0,
+    "findings_total": 2,
+    "manifest_hashes_checked": 5135,
+    "manifest_sha256_mismatches": 0,
+    "manifests": 167,
+    "near_duplicate_body_groups": 0,
+    "notes_files": 167,
+    "primary_markdown_files": 4966,
+    "warnings": 2
+  },
+  "duplicate_groups": [],
+  "findings": [
+    {
+      "check": "huge_file",
+      "message": "primary file is unusually large (330085 body chars)",
+      "path": "patristics/gregory-of-nyssa/answer-to-eunomius-second-book/chapters/chapter_002.md",
+      "severity": "warning",
+      "work": "Answer to Eunomius' Second Book"
+    },
+    {
+      "check": "tiny_body",
+      "message": "primary body is very small (71 chars)",
+      "path": "patristics/cyprian-of-carthage/treatises/chapters/chapter_186.md",
+      "severity": "warning",
+      "work": "Treatises"
+    }
+  ],
+  "generated_at": "2026-05-26T06:59:45Z",
+  "hard_prohibitions_preserved": true,
+  "largest_files": [
+    {
+      "alpha_chars": 262388,
+      "body_chars": 330085,
+      "greek_alpha_ratio": 0.0002,
+      "greek_chars": 48,
+      "latin_alpha_ratio": 0.9998,
+      "latin_chars": 262340,
+      "path": "patristics/gregory-of-nyssa/answer-to-eunomius-second-book/chapters/chapter_002.md",
+      "work": "Answer to Eunomius' Second Book"
+    },
+    {
+      "alpha_chars": 177846,
+      "body_chars": 226493,
+      "greek_alpha_ratio": 0.9883,
+      "greek_chars": 175760,
+      "latin_alpha_ratio": 0.0117,
+      "latin_chars": 2086,
+      "path": "patristics/maximus-the-confessor/opuscula-theologica-et-polemica/text.md",
+      "work": "Opuscula Theologica et Polemica"
+    },
+    {
+      "alpha_chars": 140700,
+      "body_chars": 179003,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 140700,
+      "path": "patristics/gregory-palamas/philokalia-topics-of-natural-and-theological-science-and-moral-ascetic-life-150-texts/text.md",
+      "work": "Topics of Natural and Theological Science and on the Moral and Ascetic Life: 150 Texts"
+    },
+    {
+      "alpha_chars": 139759,
+      "body_chars": 175631,
+      "greek_alpha_ratio": 0.0001,
+      "greek_chars": 8,
+      "latin_alpha_ratio": 0.9999,
+      "latin_chars": 139751,
+      "path": "patristics/gregory-of-nyssa/on-the-soul-and-resurrection/chapters/chapter_001.md",
+      "work": "On the Soul and the Resurrection"
+    },
+    {
+      "alpha_chars": 130373,
+      "body_chars": 167638,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 130373,
+      "path": "patristics/peter-of-damaskos/philokalia-book-ii-twenty-four-discourses/text.md",
+      "work": "Book II: Twenty-Four Discourses"
+    },
+    {
+      "alpha_chars": 69882,
+      "body_chars": 153965,
+      "greek_alpha_ratio": 0.9955,
+      "greek_chars": 69571,
+      "latin_alpha_ratio": 0.0045,
+      "latin_chars": 311,
+      "path": "patristics/evagrius-ponticus/tractatus-ad-eulogium/text.md",
+      "work": "Tractatus ad Eulogium"
+    },
+    {
+      "alpha_chars": 116479,
+      "body_chars": 148876,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 116479,
+      "path": "patristics/cyril-of-alexandria/that-christ-is-one/chapters/chapter_001-that-christ-is-one.md",
+      "work": "That Christ Is One"
+    },
+    {
+      "alpha_chars": 109894,
+      "body_chars": 144087,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 109894,
+      "path": "patristics/maximus-the-confessor/philokalia-four-hundred-texts-on-love/text.md",
+      "work": "Four Hundred Texts on Love"
+    },
+    {
+      "alpha_chars": 106274,
+      "body_chars": 134386,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 106274,
+      "path": "patristics/gregory-nazianzen/select-orations-beyond-the-theological-orations/chapters/chapter_019.md",
+      "work": "Select Orations Beyond the Theological Orations"
+    },
+    {
+      "alpha_chars": 99169,
+      "body_chars": 126937,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 99169,
+      "path": "patristics/neilos-the-ascetic/philokalia-ascetic-discourse/text.md",
+      "work": "Ascetic Discourse"
+    },
+    {
+      "alpha_chars": 55538,
+      "body_chars": 124548,
+      "greek_alpha_ratio": 0.9953,
+      "greek_chars": 55278,
+      "latin_alpha_ratio": 0.0047,
+      "latin_chars": 260,
+      "path": "patristics/evagrius-ponticus/de-malignis-cogitationibus/text.md",
+      "work": "De malignis cogitationibus"
+    },
+    {
+      "alpha_chars": 95029,
+      "body_chars": 123512,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 95029,
+      "path": "patristics/maximus-the-confessor/philokalia-two-hundred-texts-on-theology-and-the-incarnate-dispensation/text.md",
+      "work": "Two Hundred Texts on Theology and the Incarnate Dispensation of the Son of God"
+    },
+    {
+      "alpha_chars": 85993,
+      "body_chars": 110164,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 85993,
+      "path": "patristics/diadochos-of-photiki/philokalia-on-spiritual-knowledge-and-discrimination-100-texts/text.md",
+      "work": "On Spiritual Knowledge and Discrimination: 100 Texts"
+    },
+    {
+      "alpha_chars": 85704,
+      "body_chars": 108915,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 85704,
+      "path": "patristics/gregory-nazianzen/select-orations-beyond-the-theological-orations/chapters/chapter_003.md",
+      "work": "Select Orations Beyond the Theological Orations"
+    },
+    {
+      "alpha_chars": 83202,
+      "body_chars": 105066,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 83202,
+      "path": "patristics/john-chrysostom/homilies-on-statues/chapters/chapter_009.md",
+      "work": "Homilies on the Statues and other Antiochian homilies"
+    },
+    {
+      "alpha_chars": 81624,
+      "body_chars": 104155,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 81624,
+      "path": "patristics/gregory-of-sinai/philokalia-on-commandments-doctrines-warnings-promises-thoughts-passions-virtues-stillness-prayer-137-texts/text.md",
+      "work": "On Commandments and Doctrines, Warnings and Promises; on Thoughts, Passions and Virtues, and also on Stillness and Prayer: 137 Texts"
+    },
+    {
+      "alpha_chars": 82218,
+      "body_chars": 101829,
+      "greek_alpha_ratio": 0.0006,
+      "greek_chars": 46,
+      "latin_alpha_ratio": 0.9994,
+      "latin_chars": 82172,
+      "path": "patristics/clement-of-alexandria/stromata/chapters/chapter_018.md",
+      "work": "The Stromata"
+    },
+    {
+      "alpha_chars": 77327,
+      "body_chars": 98005,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 77327,
+      "path": "patristics/ephrem-the-syrian/select-works-hymns/chapters/chapter_094.md",
+      "work": "Select Works / Hymns"
+    },
+    {
+      "alpha_chars": 74689,
+      "body_chars": 96577,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 74689,
+      "path": "patristics/symeon-the-new-theologian/philokalia-153-practical-and-theological-texts/text.md",
+      "work": "One Hundred and Fifty-Three Practical and Theological Texts"
+    },
+    {
+      "alpha_chars": 73648,
+      "body_chars": 92786,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 73648,
+      "path": "patristics/gregory-thaumaturgus/acknowledged-writings/chapters/chapter_004.md",
+      "work": "Acknowledged Writings of Gregory Thaumaturgus"
+    }
+  ],
+  "near_duplicate_groups": [],
+  "ok": true,
+  "report_path": "patristics/content_qa_report.md",
+  "scope": [
+    "patristics",
+    "received_texts"
+  ],
+  "size_stats": {
+    "max": 330085,
+    "median": 2880,
+    "min": 71
+  },
+  "tiny_files": [
+    {
+      "alpha_chars": 50,
+      "body_chars": 71,
+      "greek_alpha_ratio": 0.0,
+      "greek_chars": 0,
+      "latin_alpha_ratio": 1.0,
+      "latin_chars": 50,
+      "path": "patristics/cyprian-of-carthage/treatises/chapters/chapter_186.md",
+      "work": "Treatises"
+    }
+  ],
+  "work_summaries": [
+    {
+      "body_chars": 27069,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/abba-philimon/philokalia-discourse",
+      "work_title": "Discourse"
+    },
+    {
+      "body_chars": 57670,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 6,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/alexander-of-alexandria/epistles-on-the-arian-heresy",
+      "work_title": "Epistles on the Arian Heresy"
+    },
+    {
+      "body_chars": 27410,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 17,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/anatolius-of-alexandria/paschal-canon",
+      "work_title": "Paschal Canon"
+    },
+    {
+      "body_chars": 67673,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/antony-the-great/philokalia-on-the-character-of-men-and-on-the-virtuous-life-170-texts",
+      "work_title": "On the Character of Men and on the Virtuous Life: 170 Texts"
+    },
+    {
+      "body_chars": 130751,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 47,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/against-the-heathen",
+      "work_title": "Against the Heathen"
+    },
+    {
+      "body_chars": 69837,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 35,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/apology-to-the-emperor-constantius",
+      "work_title": "Apology to the Emperor Constantius"
+    },
+    {
+      "body_chars": 148265,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 8,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/arian-history",
+      "work_title": "Arian History"
+    },
+    {
+      "body_chars": 59975,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 2,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/circular-to-bishops-of-egypt-and-libya",
+      "work_title": "Circular to Bishops of Egypt and Libya"
+    },
+    {
+      "body_chars": 169859,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 5,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/defence-against-the-arians",
+      "work_title": "Defence Against the Arians"
+    },
+    {
+      "body_chars": 54169,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/defence-of-dionysius",
+      "work_title": "Defence of Dionysius"
+    },
+    {
+      "body_chars": 47466,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 27,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/defence-of-his-flight",
+      "work_title": "Defence of His Flight"
+    },
+    {
+      "body_chars": 79405,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 6,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/defence-of-the-nicene-definition",
+      "work_title": "Defence of the Nicene Definition"
+    },
+    {
+      "body_chars": 621732,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 41,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/discourses-against-the-arians",
+      "work_title": "Four Discourses Against the Arians"
+    },
+    {
+      "body_chars": 22728,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 7,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/encyclical-letter",
+      "work_title": "Encyclical Letter"
+    },
+    {
+      "body_chars": 345561,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 50,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/festal-and-personal-letters",
+      "work_title": "Festal and Personal Letters"
+    },
+    {
+      "body_chars": 121474,
+      "language_text": "grc",
+      "layout": "chapters",
+      "primary_files": 4,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/letters-to-serapion-on-the-holy-spirit",
+      "work_title": "Letters to Serapion on the Holy Spirit"
+    },
+    {
+      "body_chars": 126386,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 44,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/life-of-antony",
+      "work_title": "Life of Antony"
+    },
+    {
+      "body_chars": 16443,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 6,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/on-luke-10-22",
+      "work_title": "On Luke 10:22"
+    },
+    {
+      "body_chars": 139415,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 3,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/on-the-councils-of-ariminum-and-seleucia",
+      "work_title": "On the Councils of Ariminum and Seleucia"
+    },
+    {
+      "body_chars": 102464,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 9,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/on-the-incarnation",
+      "work_title": "On the Incarnation"
+    },
+    {
+      "body_chars": 7542,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/statement-of-faith",
+      "work_title": "Statement of Faith"
+    },
+    {
+      "body_chars": 24741,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/synodal-letter-to-the-bishops-of-africa",
+      "work_title": "Synodal Letter to the Bishops of Africa"
+    },
+    {
+      "body_chars": 16117,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/athanasius-of-alexandria/synodal-letter-to-the-people-of-antioch",
+      "work_title": "Synodal Letter to the People of Antioch"
+    },
+    {
+      "body_chars": 51097,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 21,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/barnabas-the-apostle/epistle-of-barnabas",
+      "work_title": "Epistle of Barnabas"
+    },
+    {
+      "body_chars": 256459,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 30,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/basil-the-great/de-spiritu-sancto",
+      "work_title": "De Spiritu Sancto"
+    },
+    {
+      "body_chars": 295199,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 9,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/basil-the-great/hexaemeron",
+      "work_title": "Hexaemeron"
+    },
+    {
+      "body_chars": 463601,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 41,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/basil-the-great/letters-selected",
+      "work_title": "Letters (Selected)"
+    },
+    {
+      "body_chars": 748416,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 294,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/basil-the-great/letters-supplement",
+      "work_title": "Letters Supplement"
+    },
+    {
+      "body_chars": 169096,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 12,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/clement-of-alexandria/exhortation-to-the-heathen",
+      "work_title": "Exhortation to the Heathen"
+    },
+    {
+      "body_chars": 1144112,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 133,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/clement-of-alexandria/stromata",
+      "work_title": "The Stromata"
+    },
+    {
+      "body_chars": 417788,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 39,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/clement-of-alexandria/the-instructor",
+      "work_title": "The Instructor"
+    },
+    {
+      "body_chars": 67296,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 59,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/clement-of-rome/first-epistle-to-the-corinthians",
+      "work_title": "First Epistle to the Corinthians"
+    },
+    {
+      "body_chars": 702269,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 83,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/cyprian-of-carthage/epistles",
+      "work_title": "Epistles"
+    },
+    {
+      "body_chars": 664983,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 202,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/cyprian-of-carthage/treatises",
+      "work_title": "Treatises"
+    },
+    {
+      "body_chars": 24295,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/cyril-of-alexandria/against-the-synousiasts-fragments",
+      "work_title": "Against the Synousiasts (Fragments)"
+    },
+    {
+      "body_chars": 335901,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 5,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/cyril-of-alexandria/five-tomes-against-nestorius",
+      "work_title": "Five Tomes Against Nestorius"
+    },
+    {
+      "body_chars": 92927,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 37,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/cyril-of-alexandria/scholia-on-the-incarnation-of-the-only-begotten",
+      "work_title": "Scholia on the Incarnation of the Only-Begotten"
+    },
+    {
+      "body_chars": 148876,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/cyril-of-alexandria/that-christ-is-one",
+      "work_title": "That Christ Is One"
+    },
+    {
+      "body_chars": 583124,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 24,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/cyril-of-jerusalem/catechetical-lectures",
+      "work_title": "Catechetical Lectures"
+    },
+    {
+      "body_chars": 473679,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 25,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/desert-fathers/sayings-alphabetical-collection",
+      "work_title": "Sayings of the Desert Fathers, Alphabetical Collection"
+    },
+    {
+      "body_chars": 777,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/diadochos-of-photiki/philokalia-definitions",
+      "work_title": "Definitions"
+    },
+    {
+      "body_chars": 110164,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/diadochos-of-photiki/philokalia-on-spiritual-knowledge-and-discrimination-100-texts",
+      "work_title": "On Spiritual Knowledge and Discrimination: 100 Texts"
+    },
+    {
+      "body_chars": 125958,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 37,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/dionysius-of-alexandria/extant-fragments",
+      "work_title": "Extant Fragments"
+    },
+    {
+      "body_chars": 473044,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 52,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/dionysius-the-areopagite/works",
+      "work_title": "Works of Dionysius the Areopagite"
+    },
+    {
+      "body_chars": 568842,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 90,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/ephrem-the-syrian/select-works-hymns",
+      "work_title": "Select Works / Hymns"
+    },
+    {
+      "body_chars": 11110,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/evagrius-ponticus/capitula-xxxiii",
+      "work_title": "Capitula xxxiii"
+    },
+    {
+      "body_chars": 124548,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/evagrius-ponticus/de-malignis-cogitationibus",
+      "work_title": "De malignis cogitationibus"
+    },
+    {
+      "body_chars": 65329,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/evagrius-ponticus/de-octo-spiritibus-malitiae",
+      "work_title": "De octo spiritibus malitiae"
+    },
+    {
+      "body_chars": 92062,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/evagrius-ponticus/de-oratione",
+      "work_title": "De oratione"
+    },
+    {
+      "body_chars": 18836,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/evagrius-ponticus/de-vitiis-quae-opposita-sunt-virtutibus",
+      "work_title": "De vitiis quae opposita sunt virtutibus"
+    },
+    {
+      "body_chars": 15697,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/evagrius-ponticus/institutio-sive-paraenesis-ad-monachos",
+      "work_title": "Institutio sive Paraenesis ad monachos"
+    },
+    {
+      "body_chars": 1926,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/evagrius-ponticus/philokalia-extracts-from-the-texts-on-watchfulness",
+      "work_title": "Extracts from the Texts on Watchfulness"
+    },
+    {
+      "body_chars": 38019,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/evagrius-ponticus/philokalia-on-prayer-153-texts",
+      "work_title": "On Prayer: 153 Texts"
+    },
+    {
+      "body_chars": 16464,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/evagrius-ponticus/philokalia-outline-teaching-on-asceticism-and-stillness",
+      "work_title": "Outline Teaching on Asceticism and Stillness in the Solitary Life"
+    },
+    {
+      "body_chars": 36641,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/evagrius-ponticus/philokalia-texts-on-discrimination-in-respect-of-passions-and-thoughts",
+      "work_title": "Texts on Discrimination in respect of Passions and Thoughts"
+    },
+    {
+      "body_chars": 45590,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/evagrius-ponticus/rerum-monachalium-rationes",
+      "work_title": "Rerum monachalium rationes"
+    },
+    {
+      "body_chars": 153965,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/evagrius-ponticus/tractatus-ad-eulogium",
+      "work_title": "Tractatus ad Eulogium"
+    },
+    {
+      "body_chars": 358869,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 64,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-dialogus/book-of-pastoral-rule",
+      "work_title": "Book of Pastoral Rule"
+    },
+    {
+      "body_chars": 194097,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 98,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-nazianzen/select-letters",
+      "work_title": "Select Letters"
+    },
+    {
+      "body_chars": 853207,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 19,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-nazianzen/select-orations-beyond-the-theological-orations",
+      "work_title": "Select Orations Beyond the Theological Orations"
+    },
+    {
+      "body_chars": 201609,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 5,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-nazianzen/theological-orations",
+      "work_title": "Theological Orations"
+    },
+    {
+      "body_chars": 1049346,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 111,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-of-nyssa/against-eunomius",
+      "work_title": "Against Eunomius"
+    },
+    {
+      "body_chars": 330085,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-of-nyssa/answer-to-eunomius-second-book",
+      "work_title": "Answer to Eunomius' Second Book"
+    },
+    {
+      "body_chars": 173668,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 42,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-of-nyssa/great-catechism",
+      "work_title": "The Great Catechism"
+    },
+    {
+      "body_chars": 55952,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 2,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-of-nyssa/minor-ascetical-and-moral-treatises",
+      "work_title": "Minor Ascetical and Moral Treatises"
+    },
+    {
+      "body_chars": 201783,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 31,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-of-nyssa/on-the-making-of-man",
+      "work_title": "On the Making of Man"
+    },
+    {
+      "body_chars": 175631,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-of-nyssa/on-the-soul-and-resurrection",
+      "work_title": "On the Soul and the Resurrection"
+    },
+    {
+      "body_chars": 143096,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 26,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-of-nyssa/on-virginity",
+      "work_title": "On Virginity"
+    },
+    {
+      "body_chars": 148521,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 20,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-of-nyssa/orations-and-letters",
+      "work_title": "Orations and Letters"
+    },
+    {
+      "body_chars": 111968,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 4,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-of-nyssa/short-dogmatic-treatises",
+      "work_title": "Short Dogmatic Treatises"
+    },
+    {
+      "body_chars": 7310,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/gregory-of-sinai/philokalia-further-texts",
+      "work_title": "Further Texts"
+    },
+    {
+      "body_chars": 104155,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/gregory-of-sinai/philokalia-on-commandments-doctrines-warnings-promises-thoughts-passions-virtues-stillness-prayer-137-texts",
+      "work_title": "On Commandments and Doctrines, Warnings and Promises; on Thoughts, Passions and Virtues, and also on Stillness and Prayer: 137 Texts"
+    },
+    {
+      "body_chars": 27631,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/gregory-of-sinai/philokalia-on-prayer-7-texts",
+      "work_title": "On Prayer: Seven Texts"
+    },
+    {
+      "body_chars": 12645,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/gregory-of-sinai/philokalia-on-signs-of-grace-and-delusion-for-longinos-10-texts",
+      "work_title": "On the Signs of Grace and Delusion, Written for the Confessor Longinos: Ten Texts"
+    },
+    {
+      "body_chars": 28088,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/gregory-of-sinai/philokalia-on-stillness-15-texts",
+      "work_title": "On Stillness: Fifteen Texts"
+    },
+    {
+      "body_chars": 19450,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/gregory-palamas/philokalia-a-new-testament-decalogue",
+      "work_title": "A New Testament Decalogue"
+    },
+    {
+      "body_chars": 17423,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/gregory-palamas/philokalia-declaration-of-the-holy-mountain-in-defense-of-stillness",
+      "work_title": "The Declaration of the Holy Mountain in Defense of Those Who Devoutly Practice a Life of Stillness"
+    },
+    {
+      "body_chars": 27063,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/gregory-palamas/philokalia-in-defense-of-those-who-devoutly-practice-a-life-of-stillness",
+      "work_title": "In Defense of Those Who Devoutly Practice a Life of Stillness"
+    },
+    {
+      "body_chars": 5928,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/gregory-palamas/philokalia-three-texts-on-prayer-and-purity-of-heart",
+      "work_title": "Three Texts on Prayer and Purity of Heart"
+    },
+    {
+      "body_chars": 76435,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/gregory-palamas/philokalia-to-the-most-reverend-nun-xenia",
+      "work_title": "To the Most Reverend Nun Xenia"
+    },
+    {
+      "body_chars": 179003,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/gregory-palamas/philokalia-topics-of-natural-and-theological-science-and-moral-ascetic-life-150-texts",
+      "work_title": "Topics of Natural and Theological Science and on the Moral and Ascetic Life: 150 Texts"
+    },
+    {
+      "body_chars": 146066,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 4,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/gregory-thaumaturgus/acknowledged-writings",
+      "work_title": "Acknowledged Writings of Gregory Thaumaturgus"
+    },
+    {
+      "body_chars": 90596,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/hesychios-the-priest/philokalia-on-watchfulness-and-holiness",
+      "work_title": "On Watchfulness and Holiness"
+    },
+    {
+      "body_chars": 73042,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/hippolytus-of-rome/on-christ-and-antichrist",
+      "work_title": "On Christ and Antichrist"
+    },
+    {
+      "body_chars": 669528,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 243,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/hippolytus-of-rome/refutation-of-all-heresies",
+      "work_title": "Refutation of All Heresies"
+    },
+    {
+      "body_chars": 166103,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 99,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/ignatius-of-antioch/epistles",
+      "work_title": "Epistles of Ignatius"
+    },
+    {
+      "body_chars": 72364,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/ilias-the-presbyter/philokalia-a-gnomic-anthology",
+      "work_title": "A Gnomic Anthology"
+    },
+    {
+      "body_chars": 43565,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/irenaeus-of-lyons/fragments-from-lost-writings",
+      "work_title": "Fragments from the Lost Writings of Irenaeus"
+    },
+    {
+      "body_chars": 897989,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 79,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/isaac-the-syrian/mystic-treatises",
+      "work_title": "Mystic Treatises"
+    },
+    {
+      "body_chars": 15556,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/isaiah-the-solitary/philokalia-on-guarding-the-intellect-27-texts",
+      "work_title": "On Guarding the Intellect: 27 Texts"
+    },
+    {
+      "body_chars": 1460298,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 760,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/john-cassian/institutes-and-conferences",
+      "work_title": "Institutes and Conferences"
+    },
+    {
+      "body_chars": 50535,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/john-cassian/philokalia-on-the-eight-vices",
+      "work_title": "On the Eight Vices"
+    },
+    {
+      "body_chars": 35834,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/john-cassian/philokalia-on-the-holy-fathers-of-sketis-and-on-discrimination",
+      "work_title": "On the Holy Fathers of Sketis and on Discrimination"
+    },
+    {
+      "body_chars": 1346438,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 56,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/john-chrysostom/homilies-on-acts",
+      "work_title": "Homilies on Acts"
+    },
+    {
+      "body_chars": 747729,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 34,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/john-chrysostom/homilies-on-hebrews",
+      "work_title": "Homilies on Hebrews"
+    },
+    {
+      "body_chars": 1581187,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 87,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/john-chrysostom/homilies-on-john",
+      "work_title": "Homilies on the Gospel of John"
+    },
+    {
+      "body_chars": 2278938,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 85,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/john-chrysostom/homilies-on-matthew",
+      "work_title": "Homilies on the Gospel of Matthew"
+    },
+    {
+      "body_chars": 3121535,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 109,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/john-chrysostom/homilies-on-romans-and-corinthians",
+      "work_title": "Homilies on Romans and Corinthians"
+    },
+    {
+      "body_chars": 1811293,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 56,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/john-chrysostom/homilies-on-statues",
+      "work_title": "Homilies on the Statues and other Antiochian homilies"
+    },
+    {
+      "body_chars": 2549290,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 111,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/john-chrysostom/pauline-epistle-homilies",
+      "work_title": "Homilies on Galatians, Ephesians, Philippians, Colossians, Thessalonians, Timothy, Titus, and Philemon"
+    },
+    {
+      "body_chars": 467317,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 30,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/john-climacus/ladder-of-divine-ascent",
+      "work_title": "The Ladder of Divine Ascent"
+    },
+    {
+      "body_chars": 436859,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 100,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/john-of-damascus/exposition-of-the-orthodox-faith",
+      "work_title": "An Exact Exposition of the Orthodox Faith"
+    },
+    {
+      "body_chars": 145537,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 3,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/john-of-damascus/on-holy-images",
+      "work_title": "On Holy Images"
+    },
+    {
+      "body_chars": 17532,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/john-of-damascus/philokalia-on-the-virtues-and-the-vices",
+      "work_title": "On the Virtues and the Vices"
+    },
+    {
+      "body_chars": 11537,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/john-of-karpathos/philokalia-ascetic-discourse-sent-at-the-request-of-the-same-monks-in-india",
+      "work_title": "Ascetic Discourse Sent at the Request of the Same Monks in India"
+    },
+    {
+      "body_chars": 58307,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/john-of-karpathos/philokalia-for-the-encouragement-of-the-monks-in-india-100-texts",
+      "work_title": "For the Encouragement of the Monks in India Who Had Written to Him: 100 Texts"
+    },
+    {
+      "body_chars": 414748,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 48,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/leo-the-great/selected-sermons",
+      "work_title": "Selected Sermons"
+    },
+    {
+      "body_chars": 21170,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/leo-the-great/tome-to-flavian",
+      "work_title": "Tome to Flavian"
+    },
+    {
+      "body_chars": 525338,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 50,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/macarius-the-egyptian/fifty-spiritual-homilies",
+      "work_title": "Fifty Spiritual Homilies"
+    },
+    {
+      "body_chars": 33149,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/mark-the-ascetic/philokalia-letter-to-nicolas-the-solitary",
+      "work_title": "Letter to Nicolas the Solitary"
+    },
+    {
+      "body_chars": 33516,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/mark-the-ascetic/philokalia-on-the-spiritual-law-200-texts",
+      "work_title": "On the Spiritual Law: 200 Texts"
+    },
+    {
+      "body_chars": 49505,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/mark-the-ascetic/philokalia-on-those-who-think-they-are-made-righteous-by-works-226-texts",
+      "work_title": "On Those Who Think That They Are Made Righteous by Works: 226 Texts"
+    },
+    {
+      "body_chars": 490818,
+      "language_text": "grc",
+      "layout": "chapters",
+      "primary_files": 68,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/maximus-the-confessor/ambiguorum-liber-de-variis-difficilibus-locis",
+      "work_title": "Ambiguorum Liber (De variis difficilibus locis)"
+    },
+    {
+      "body_chars": 86631,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/maximus-the-confessor/disputatio-cum-pyrrho",
+      "work_title": "Disputatio cum Pyrrho"
+    },
+    {
+      "body_chars": 353073,
+      "language_text": "grc",
+      "layout": "chapters",
+      "primary_files": 47,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/maximus-the-confessor/epistolae",
+      "work_title": "Epistolae"
+    },
+    {
+      "body_chars": 6931,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/maximus-the-confessor/hymni-varii",
+      "work_title": "Hymni Varii"
+    },
+    {
+      "body_chars": 307701,
+      "language_text": "grc",
+      "layout": "chapters",
+      "primary_files": 222,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/maximus-the-confessor/loci-communes-seu-sermones-perelecta",
+      "work_title": "Loci Communes, seu Sermones Perelecta"
+    },
+    {
+      "body_chars": 73753,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/maximus-the-confessor/mystagogia",
+      "work_title": "Mystagogia"
+    },
+    {
+      "body_chars": 226493,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/maximus-the-confessor/opuscula-theologica-et-polemica",
+      "work_title": "Opuscula Theologica et Polemica"
+    },
+    {
+      "body_chars": 144087,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/maximus-the-confessor/philokalia-four-hundred-texts-on-love",
+      "work_title": "Four Hundred Texts on Love"
+    },
+    {
+      "body_chars": 50964,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/maximus-the-confessor/philokalia-on-the-lords-prayer",
+      "work_title": "On the Lord's Prayer"
+    },
+    {
+      "body_chars": 123512,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/maximus-the-confessor/philokalia-two-hundred-texts-on-theology-and-the-incarnate-dispensation",
+      "work_title": "Two Hundred Texts on Theology and the Incarnate Dispensation of the Son of God"
+    },
+    {
+      "body_chars": 298238,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 64,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/maximus-the-confessor/philokalia-various-texts-on-theology-divine-economy-and-virtue-and-vice",
+      "work_title": "Various Texts on Theology, the Divine Economy, and Virtue and Vice"
+    },
+    {
+      "body_chars": 81698,
+      "language_text": "grc",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/maximus-the-confessor/quaestiones-theodori-byzantini-monothelitae",
+      "work_title": "Quaestiones et Solutiones Theodori Byzantini Monothelitae"
+    },
+    {
+      "body_chars": 218292,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 85,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/methodius-of-olympus/banquet-of-the-ten-virgins",
+      "work_title": "The Banquet of the Ten Virgins"
+    },
+    {
+      "body_chars": 70163,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 4,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/methodius-of-olympus/discourse-on-the-resurrection-fragments",
+      "work_title": "From the Discourse on the Resurrection"
+    },
+    {
+      "body_chars": 36373,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/methodius-of-olympus/on-free-will",
+      "work_title": "On Free Will"
+    },
+    {
+      "body_chars": 126937,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/neilos-the-ascetic/philokalia-ascetic-discourse",
+      "work_title": "Ascetic Discourse"
+    },
+    {
+      "body_chars": 25042,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/nikiphoros-the-monk/philokalia-on-watchfulness-and-the-guarding-of-the-heart",
+      "work_title": "On Watchfulness and the Guarding of the Heart"
+    },
+    {
+      "body_chars": 89330,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/nikitas-stithatos/philokalia-on-spiritual-knowledge-love-and-the-perfection-of-living-100-texts",
+      "work_title": "On Spiritual Knowledge, Love and the Perfection of Living: One Hundred Texts"
+    },
+    {
+      "body_chars": 80748,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/nikitas-stithatos/philokalia-on-the-inner-nature-of-things-and-purification-of-the-intellect-100-texts",
+      "work_title": "On the Inner Nature of Things and on the Purification of the Intellect: One Hundred Texts"
+    },
+    {
+      "body_chars": 70093,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/nikitas-stithatos/philokalia-on-the-practice-of-the-virtues-100-texts",
+      "work_title": "On the Practice of the Virtues: One Hundred Texts"
+    },
+    {
+      "body_chars": 61715,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 15,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/peter-of-alexandria/canonical-epistle",
+      "work_title": "Canonical Epistle"
+    },
+    {
+      "body_chars": 325531,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 34,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/peter-of-damaskos/philokalia-book-i-a-treasury-of-divine-knowledge",
+      "work_title": "Book I: A Treasury of Divine Knowledge"
+    },
+    {
+      "body_chars": 167638,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/peter-of-damaskos/philokalia-book-ii-twenty-four-discourses",
+      "work_title": "Book II: Twenty-Four Discourses"
+    },
+    {
+      "body_chars": 36977,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/philotheos-of-sinai/philokalia-forty-texts-on-watchfulness",
+      "work_title": "Forty Texts on Watchfulness"
+    },
+    {
+      "body_chars": 12220,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 15,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/polycarp-of-smyrna/epistle-to-the-philippians",
+      "work_title": "Epistle to the Philippians"
+    },
+    {
+      "body_chars": 16599,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-i-spiritual-perfection",
+      "work_title": "Paraphrase of the Homilies of St Makarios: I. Spiritual Perfection"
+    },
+    {
+      "body_chars": 17138,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-ii-prayer",
+      "work_title": "Paraphrase of the Homilies of St Makarios: II. Prayer"
+    },
+    {
+      "body_chars": 34077,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-iii-patient-endurance-and-discrimination",
+      "work_title": "Paraphrase of the Homilies of St Makarios: III. Patient Endurance and Discrimination"
+    },
+    {
+      "body_chars": 25975,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-iv-the-raising-of-the-intellect",
+      "work_title": "Paraphrase of the Homilies of St Makarios: IV. The Raising of the Intellect"
+    },
+    {
+      "body_chars": 38611,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-v-love",
+      "work_title": "Paraphrase of the Homilies of St Makarios: V. Love"
+    },
+    {
+      "body_chars": 43644,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-vi-the-freedom-of-the-intellect",
+      "work_title": "Paraphrase of the Homilies of St Makarios: VI. The Freedom of the Intellect"
+    },
+    {
+      "body_chars": 96577,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/symeon-the-new-theologian/philokalia-153-practical-and-theological-texts",
+      "work_title": "One Hundred and Fifty-Three Practical and Theological Texts"
+    },
+    {
+      "body_chars": 21261,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/symeon-the-new-theologian/philokalia-on-faith",
+      "work_title": "On Faith"
+    },
+    {
+      "body_chars": 20562,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/symeon-the-new-theologian/philokalia-the-three-methods-of-prayer-attributed",
+      "work_title": "The Three Methods of Prayer"
+    },
+    {
+      "body_chars": 53858,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/thalassios-the-libyan/philokalia-on-love-self-control-and-life-in-accordance-with-the-intellect",
+      "work_title": "On Love, Self-Control, and Life in Accordance with the Intellect"
+    },
+    {
+      "body_chars": 56691,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/theodoros-the-great-ascetic/philokalia-a-century-of-spiritual-texts",
+      "work_title": "A Century of Spiritual Texts"
+    },
+    {
+      "body_chars": 23569,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/theodoros-the-great-ascetic/philokalia-theoretikon",
+      "work_title": "Theoretikon"
+    },
+    {
+      "body_chars": 46318,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/theognostos/philokalia-on-the-practice-of-the-virtues-contemplation-and-the-priesthood",
+      "work_title": "On the Practice of the Virtues, Contemplation and the Priesthood"
+    },
+    {
+      "body_chars": 25996,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/theoliptos-of-philadelphia/philokalia-on-inner-work-in-christ-and-the-monastic-profession",
+      "work_title": "On Inner Work in Christ and the Monastic Profession"
+    },
+    {
+      "body_chars": 7447,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/theoliptos-of-philadelphia/philokalia-texts",
+      "work_title": "Texts"
+    },
+    {
+      "body_chars": 2899,
+      "language_text": "en",
+      "layout": "single",
+      "primary_files": 1,
+      "rights_status": "user_rights_approved",
+      "work_dir": "patristics/theophanis-the-monk/philokalia-the-ladder-of-divine-graces",
+      "work_title": "The Ladder of Divine Graces"
+    },
+    {
+      "body_chars": 139593,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 82,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "patristics/theophilus-of-antioch/to-autolycus",
+      "work_title": "To Autolycus"
+    },
+    {
+      "body_chars": 16098,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 16,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/apostolic-fathers/didache",
+      "work_title": "Didache"
+    },
+    {
+      "body_chars": 22824,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 12,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/apostolic-fathers/epistle-to-diognetus",
+      "work_title": "Epistle to Diognetus"
+    },
+    {
+      "body_chars": 10229,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 10,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/apostolic-fathers/fragments-of-papias",
+      "work_title": "Fragments of Papias"
+    },
+    {
+      "body_chars": 19846,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 23,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/apostolic-fathers/martyrdom-of-polycarp",
+      "work_title": "Martyrdom of Polycarp"
+    },
+    {
+      "body_chars": 198842,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 27,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/apostolic-fathers/shepherd-of-hermas",
+      "work_title": "Shepherd of Hermas"
+    },
+    {
+      "body_chars": 35288,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 2,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/canons/apostolic-canons",
+      "work_title": "Apostolic Canons"
+    },
+    {
+      "body_chars": 496008,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 35,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/canons/apostolic-constitutions",
+      "work_title": "Apostolic Constitutions"
+    },
+    {
+      "body_chars": 598983,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 214,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/councils/canons-seven-ecumenical-councils",
+      "work_title": "Canons of the Seven Ecumenical Councils"
+    },
+    {
+      "body_chars": 69933,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 16,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/councils/council-ephesus-cyril-letters-anathemas",
+      "work_title": "Council of Ephesus: Cyril letters and anathemas"
+    },
+    {
+      "body_chars": 32506,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 5,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/councils/ecumenical-creeds-and-definitions",
+      "work_title": "Ecumenical Creeds and Dogmatic Definitions"
+    },
+    {
+      "body_chars": 51112,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/liturgical/divine-liturgy-of-st-james",
+      "work_title": "The Divine Liturgy of James the Holy Apostle and Brother of the Lord"
+    },
+    {
+      "body_chars": 34797,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/liturgical/divine-liturgy-of-st-mark",
+      "work_title": "The Divine Liturgy of the Holy Apostle and Evangelist Mark"
+    },
+    {
+      "body_chars": 27732,
+      "language_text": "en",
+      "layout": "chapters",
+      "primary_files": 1,
+      "rights_status": "cleared_public_domain",
+      "work_dir": "received_texts/liturgical/liturgy-of-the-blessed-apostles",
+      "work_title": "The Liturgy of the Blessed Apostles"
+    }
+  ]
+}

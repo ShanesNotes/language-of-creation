@@ -1,0 +1,50 @@
+saint: Evagrius Ponticus
+saint_slug: evagrius-ponticus
+recognized_by_evidence:
+- source: Documenta Catholica Omnia Evagrius index
+  url: https://www.documentacatholicaomnia.eu/20_20_0345-0399-_Evagrius_Ponticus.html
+  accessed_at: '2026-05-24'
+  evidence: Source index maps Evagrius Ponticus writings; Orthodox reception is caveated in manifest attribution
+    tier.
+authorship_tier: tier_b_traditional
+work_title: Institutio sive Paraenesis ad monachos
+work_slug: institutio-sive-paraenesis-ad-monachos
+genre: ascetical_text
+language_original: grc
+language_text: grc
+translator: ''
+edition: Documenta Catholica Omnia / Migne Patrologia Graeca excerpts
+translation_context: original_language_text_no_translation_generated
+source_urls:
+- https://www.documentacatholicaomnia.eu/04z/z_0345-0399__Evagrius_Ponticus__Institutio_sive_Paraenesis_ad_monachos__MGR.pdf.html
+download_urls:
+- https://www.documentacatholicaomnia.eu/02g/0345-0399,_Evagrius_Ponticus,_Institutio_sive_Paraenesis_ad_monachos,_MGR.pdf
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 3
+file_layout: single
+raw_files:
+- path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_Institutio_sive_Paraenesis_ad_monachos,_MGR.pdf
+  sha256: 7686979ebc77d93b99da72b4cdeb7f00c5d493992658f0a50f9d0067d675cf3a
+  bytes: 1012662
+- path: .local/patristics_raw/g010/evagrius-ponticus/0345-0399,_Evagrius_Ponticus,_Institutio_sive_Paraenesis_ad_monachos,_MGR.txt
+  sha256: db9a037ca6c893316973a205fd7397743deff5f0a28c06e97e464192bae8e411
+  bytes: 33159
+cleaned_files:
+- path: text.md
+  sha256: 3e032fb5d9258b94d14a5cd3513c27a5905ef499430e5d7983d7bcdd53a7bc14
+- path: notes.md
+  sha256: 1065d061f3dadaa3e921820939e13d0c1b47bf7f99d3ea997894b3c72b3b3d75
+cleanup_status: cleaned
+cleanup_operations:
+- documenta_catholica_omnia_pdf_downloaded
+- pdftotext_layout
+- dco_page_chrome_removed
+- markdown_normalized
+notes_policy: source notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Evagrius is promoted with Orthodox-reception caveat as tier_b_traditional/user-requested
+  ascetical source material.
+generated_at: '2026-05-24T14:41:08Z'

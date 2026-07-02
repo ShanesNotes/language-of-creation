@@ -1,0 +1,50 @@
+author: Irenaeus of Lyons
+author_slug: irenaeus-of-lyons
+work_title: Against Heresies
+work_slug: against-heresies
+tradition: greek
+era: ancient
+inclusion_tier: tier_b_supporting
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://archive.org/details/SaintIrenaeusAgainstHeresiesComplete
+cleaned_files:
+- path: text.md
+  sha256: 2016f3159a8d1467bf58f659b65bc8289d6499c5480daa1ff3091eb41b328545
+  bytes: 1255357
+- path: notes.md
+  sha256: cf022f87e9bc1ee703c3b03b62f43cd3a9884983b90b214161ecfc304240f95f
+  bytes: 3002
+  role: notes
+cleanup_status: cleaned
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: Alexander Roberts and William Rambaut
+  translator_slug: alexander-roberts-and-william-rambaut
+  edition: Ante-Nicene Fathers, Vol. 1 (New Advent text)
+  file_layout: single
+  source_urls:
+  - https://archive.org/details/SaintIrenaeusAgainstHeresiesComplete
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: Internet Archive full text of the Ante-Nicene Fathers (Roberts
+    & Rambaut) English translation of Against Heresies, public domain (1885).
+  cleaned_files:
+  - path: text.md
+    sha256: 2016f3159a8d1467bf58f659b65bc8289d6499c5480daa1ff3091eb41b328545
+    bytes: 1255357
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-irenaeus/Saint Irenaeus Against Heresies Complete_djvu.txt
+  sha256: 5a6ff2c6a206599eb9ecfd762117c8c3d5ecdc1e1ffae11e5b57efc95ce57a5b
+  bytes: 1297677
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: not_exposed
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed

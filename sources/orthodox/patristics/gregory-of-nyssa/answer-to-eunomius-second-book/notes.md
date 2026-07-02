@@ -1,0 +1,176 @@
+---
+title: "Notes for Answer to Eunomius' Second Book"
+work: "Answer to Eunomius' Second Book"
+note_type: "source_and_translator_notes"
+generated_at: "2026-05-24T17:55:20Z"
+---
+
+# Notes for Answer to Eunomius' Second Book
+
+- Source extraction generated from public HTML pages on 2026-05-24.
+- Attribution note: Direct work of Gregory of Nyssa in a public-domain CCEL/NPNF translation.
+- Translator/editor/source notes are kept here when detected; the chapter files preserve source wording as text.
+
+## Notes from chapter_002: Answer to Eunomius' Second Book.
+
+- This Book is entitled in the Munich and Venice mss. “an Antirrhetic against Eunomius’ second Essay (λόγον)”: in the Paris Editions as “Essay XII. (λόγος I B) of our Father among the Saints, Gregory of Nyssa against Eunomius (1615), against Eunomius’ second Essay (1638).” The discrepance of number seems to have arisen from the absence of any title to Book VI. in the Munich and Venice mss. But the Book preceding this, i.e. Book XII., is named as such by the Paris Editt. of 1638: and cited elsewhere as such. Photius, after saying that Gregory far excelled, in these books, Theodore (of Mopsuestia), and Sophronius, who also wrote against Eunomius, particularly praises this last book.
+- Deut. xxxii. 30; Joshua xxiii. 10.
+- 1 Cor. xi. 2.
+- 1 Cor. iii. 14.
+- Psalm cxliv. 1.
+- εὐσεβείας. That this is the predominant idea in the word will be seen from the following definitions: “Piety is a devout life joined with a right faith” (Œcumenius on 1 Tim. iv. p. 754). “Piety is the looking up to the one only God, Who is believed to be and is the true God, and the life in accordance with this” (Eusebius, P. E. i. p. 3). “Piety is the science of adoration” (Suidas).
+- Wisdom of Solomon xiii. 5. “For by the greatness and beauty of the creatures proportionately (ἀναλόγως) the maker of them is seen.” Compare Romans i. 20.
+- Essence, substance, οὐσία. Most of this controversy might have been avoided by agreeing to banish the word οὐσία entirely from this sort of connection with the Deity. Even Celsus the Neo-platonist had said, “God does not partake of substance” (οὐσίας). “Exactly,” Origen replies, “God is partaken of, viz., by those who have His spirit, rather than partakes of anything Himself. Indeed, the subject of substance involves questions complicated and difficult to decide; most especially on this point. Supposing, that is, an absolute Substance, motionless, incorporeal, is God beyond this Substance in rank and power, granting a share of it to those to whom according to His Word He chooses to communicate it? Or is He Himself this Substance, though described as invisible in that passage about the Saviour (Coloss. i. 15) ‘Who is the image of the invisible God,’ where invisible means incorporeal? Another point is this: is the Only-Begotten and First-Born of all Creatures to be pronounced the Substance of substances, the Original Idea of all ideas, while the Father God Himself is beyond all these?” (c. Cels. vi. 64). (Such a question as this last, however, could not have been asked a century later, when Athanasius had dispelled all traces of Neo-platonic subordination from the Christian Faith. Uncreated Spirit, not Invisible First Substance, is the mark of all in the Triune-God. But the effort of Neo-platonism to rise above every term that might seem to include the Deity had not been thrown away. Even “God is Spirit” is only a conception, not a definition, of the Deity; while “God is substance” ought to be regarded as an actual contradiction in terms.)
+- i.e.who hold the Father and the Son to be one and the same Person, i.e. Sabellians. “He here overthrows the heresy of Sabellius, by marking the persons of the Father and the Son: for the Church does not imagine a Son-Fatherhood (υἰοπατορίαν), such as the figment of that African” (Ammonius caten. ad Joh. I. i. p. 14).
+- S. John x. 37
+- Eunomius arrived at the same conclusions as Arius, but by a different path. “The true name of God is ᾽Αγέννητος, and this name is incommunicable to other essences.” He attacked both the Arians and the orthodox. The former he reproached for saying that we can know God only in part: the latter for saying that we know God only through the Universe, and the Son, the Author of the Universe. He maintained, on the contrary, that it was unworthy of a Christian to profess the impossibility of knowing the Divine Nature, and the manner in which the Son is generated. Rather, the mind of the believer rises above every sensible and intelligible essence, and does not stop even at the generation of the Son, but mounts above, aspiring to possess the First Cause. Is this bold assertion, Denys (De la Philosophie d’Origène, p. 446) asks, so contrary as it is to the teaching of the Fathers, a reminiscence of Origen, or a direct borrowing from Plato or the Neoplatonists? The language in which it is expressed certainly belongs to the latter (ὑποκύψας, ἐπέκεινα, πόθος, τὸ πρῶτον, γλιχόμενος): but Origen himself, less wise in this matter than Clement, was not far from believing that there was a Way above Him Whom S. John calls the Way, a Light above the Light that “lighteth every man that cometh into the world,” an “Eternal Gospel” above the present Gospel; and that these were not inaccessible at once to human creatures. Only they could not be reached in themselves, and without a Mediator, until Christ, having vanquished His enemies, had given back the kingdom to the Father, and God was “all in all.”—This doctrine of the ᾽Αγέννητος, then, made it necessary for Basil and Gregory to throw their whole weight against Eunomius, rather than against Macedonius, who, as inconsequent through not dealing alike with the Second and Third Person, could not be so dangerous an enemy.
+- As being another. Oehler reads ὡς ἕτερον: the Paris editt. have ἐστιν ἕτερον, due to the correction of John the Franciscan, whose ms., however, (the Pithœan) had ὥστε (ὥς τι?). These words of Eunomius are found in Basil lib. i c. Eunomium, tom. i. p. 711 (Paris 1638), even more fully quoted than here: and ὡς ἕτερον is found there.
+- Gregory here refers to the apparent “retrograde” motion of the planets, i.e. that, while passing through part of their orbits, they appear to us to move in a direction contrary to the order of the Zodiac. In what follows he represents the views of the ancient astronomy, imagining a series of concentric spheres, allotted to the several planets, the planetary motions being accomplished by the rotation of the spheres. Beyond the planetary spheres is the sphere allotted to the fixed stars, within which the others revolve. See Gale, Opusc. Mythol. (1688), p 550; and Introduction to Colet’s Lectures on Corinthians, pp. xl–xliii.
+- Heb. i. 2.
+- The thought is found in Psalm xxxix. 6.
+- 1 Tim. i. 7. S. Gregory quotes from memory, viz., περὶ ὧν διατείνονται for περὶ τίνων διαβεβαιοῦνται
+- Heb. xi. 8.
+- Psalm lxxxiv. 5, “in whose heart are thy ways;” but LXX. ἀναβάσεις ἐν τῇ καρδί& 139· αὐτοῦ διέθετο.
+- Gen. xviii. 27.
+- Gen. xv. 6; Rom. iv. 22.
+- Rom. viii. 24.
+- Heb. xi. 27.
+- Ps. lxxxix. 6.
+- Ecclesiastes v. 2.
+- Heb. i. 1.
+- Heb. xi. 6.
+- S. John xxi. 25
+- Ps. cxlvii. 5.
+- Ps. xxxix. 5. LXX. ὑπόστασίς μου (not αἰ& 240·ν, which would be the exact equivalent to the Heb.).
+- Oehler notices that the Paris editt. have not these words, ἄϋπνον, ἄνοσον: but that John the Franciscan is a witness that they were in his codex (the Pithœan): for he says, “after this follows ἄϋπνος ἄνθρωπος, which have crept in from the oversight of a not ἄϋπνος copyist, and therefore ought to be expurged:” not being aware that very ancient copies write ἄνθρωπος ανος, so that ἄνοσον is the true reading, having been changed, but not introduced, by the error of a copyist.
+- Ps. ciii. 8.
+- Wisdom xiii. 5.
+- Ps. xvi. 2. S. Gregory quotes the LXX. τῶν ἀγαθῶν μου οὐ χρείαν ἔχεις, which is closely followed by the Vulgate “bonorum meorum non eges,” and the Arab. “Thou needest not my good actions.” Heb. “I have no good beyond thee.”
+- Oehler’s reading and stopping are both faulty here, viz., οὐκ οἶδα περὶ τίνος λεγόμενον τί κοινὸν ἔχει κ.τ.λ. Manifestly the stop should be at λεγόμενον, and the reading of the editt. παρὰ τίνος is right.
+- It is not necessary to change the τὸ here to τῷ as Oehler suggests. The Munich Cod. omits it altogether. But he has done good service to the text, by supplying from his Codices all that follows, down to “the same sort of argument” (except that the first διαγωνίζεσθαι is probably a gloss).
+- The definition of ἐπίνοια, i.e. ἔφοδος εὑρετικὴ τῶν ἀγνοουμένων, διὰ τῶν προσεχῶν τε καὶ ἀκολούθων…τὸ ἐφέξῆς ἐξευρίσκουσα
+- Job xxxviii. 36. LXX. Τίς δὲ ἔδωκε γυναιξὶν ὑφάσματος σοφίαν, ἢ ποικιλτικὴν ἐπιστήμην
+- Cf. Origen c. Celsum, vi. 65. Celsus had said, “God cannot be named.” “This requires a distinction to be made. If Celsus means that there is nothing in the signification of words that can express the qualities of God, what he says is true, seeing that there are many other qualities that cannot be named. Who, for instance, can express in words the difference of quality between the sweetness of a date and that of a fig? Peculiar individual qualities cannot be expressed in a word. No wonder, then, that in this absolute sense God cannot be named. But if by ‘name’ we only mean the possible expression of some one thing about God, by way of leading on the listener, and producing in him such a notion about God as human faculties can reach to, then there is nothing strange in saying, that God can have a name.”
+- τῃ ἔξωθεν φιλοσοφί& 139·. Eunomius, in this accusation, must have been thinking, in the θέσει and φύσει controversy on the origin of language, of Democritus, who called words “statues in sound,” i.e. ascribed to them a certain amount of artificiality. But it is doubtful whether the opinion of the purely human origin of language can be ascribed to him, when we consider another expression of his, that “words were statues in sound, but statues not made by the hands of men, but by the gods themselves.” Language with him was conventional, but it was not arbitrary. Again, Plato defines a word, an imitation in sound of that which it imitates (Cratylus, 423 B), and Aristotle calls words imitations (Rhet. iii. 1). But both of them were very far indeed from tracing language back to mere onamatopœia, i.e. ascribing it to θέσις (agreement), as opposed to φύσις in the sense of the earlier Greek philosophy, the “essence” of the thing named, rather than the “nature” of the names. Long before them Pythagoras had said, “the wisest of all things is Number, and next to Number, that which gives names.” These oracular words do not countenance the idea that the origin of language was purely human. Perhaps Epicurus more definitely than any taught that in the first formation of language men acted unconsciously, moved by nature (in the modern sense), and that then as a second stage there was an agreement or understanding to use a certain sound for a certain conception. Against this Heraclitus (b.c. 503) had taught that words exist φύσει. “Words are like the shadows of things, like the pictures of trees and mountains reflected in the river, like our own images when we look into a mirror.” We know at all events here what he did not mean, viz., that man imposed what names he pleased on the objects round him. Heraclitus’ “nature” is a very different thing from the Darwinian Nature; it is the inherent fitness between the object and name. Eunomius, then, was hardly justified in calling the Greek philosophy, as a whole, atheistical in this matter, and “against Providence.” This φύσις, the impalpable force in the things named, could still be represented as the will of the Deity. Eunomius outdoes Origen even, or any Christian writer, in contending for the sacredness of names. He makes the Deity the name-giver, but with the sole object of deifying his “Ungenerate.” Perhaps Basil’s teaching of the human faculty of ᾽Επίνοια working under God as the name-giver is the truest statement of all, and harmonizes most with modern thought.
+- 2 Cor. iii. 6.
+- 1 Cor. ii. 10.
+- Ps. xix. 1–3 (LXX.).
+- Rom. i. 20.
+- ῎Η γαρ. Both Codd. & editt. read so; as Oehler testifies, though he has ῏Η γὰρ.
+- Reading ἀποφαίνων as referring to Moses, with Oehler, instead of the conjecture of John the Franciscan ἀποφαίνουσα, in the Paris edit. Even the Pithœan has ἀποφαίνων
+- Ps. xxx. 10 (LXX.). Gen. viii. 21.
+- Ps. xxxix. 5.
+- Or. Cat. c. 1. “For since our nature is liable to corruption, and weak, therefore is our life short, our strength unsubstantial, our word unstable (ἀπαγὴς);” and see note.
+- Lev. ii. 5, seqq.
+- Nebel is defined by Epiphanius de pond. et mens. c. 24, as follows, Νέβελ οἴνου, ὅπερ ἐστὶ μέτρον ξεστῶν ρ'ν' (150 pints). The word is merely a transcription of the Hebrew for a skin, i.e. wine-skin, “bottle.” Cf. Hosea iii. 2, νέβελ οἴνου (LXX.): Symmachus has ἀσκος.
+- Here is the answer to Eunomius’ contention above (p. 270), that “in the earliest of the sacred records before the creation of man, the naming of fruit and seed are mentioned in Holy Writ.” He calls Basil, for not observing this, a pagan and atheist. So below he calls him a follower of Valentinus, “a sower of tares,” for making the human faculty (ἐπίνοια) the maker of names, even of those of the Only-begotten; apparently, as Valentinus multiplied the names of Christ.
+- 1 Tim. ii. 4.
+- S. John xii. 30
+- Gen. xi. 7.
+- A hit at Eunomius.
+- μηδὲ ἀρχαίζειν: therefore, if they are not the Divine language, a fortiori this is not. The word cannot possibly mean here “to grow obsolete.”
+- hastily improvised. But Origen, c. Celsum iii. 6, says—“Celsus has not shewn himself a just critic of the differing accounts of the Egyptians and the Jews.…He does not see that it was not possible for so large a number of rebellious Egyptians, after starting off in this way, to have changed their language at the very moment of their insurrection, and so become a separate nation, so that those who one day spoke Egyptian suddenly spoke a complete Hebrew dialect. Allow for a moment that when they left Egypt they rejected also their mother tongue; how was it that, thereupon, they did not adopt the Syrian or Phœnician, but the Hebrew which was so different from both these?…For the Hebrew had been their national language before they went down into Egypt:” And, i. 16—“I wonder how Celsus can admit the Odrysians amongst the most ancient as well as the wisest peoples, but will admit the Jews into neither, notwithstanding that there are many books in Egypt and Phœnicia and Greece which testify to their antiquity. Any one who likes can read Flavius Josephus’ two books on the antiquity of the Jews, where he makes a large collection of writers who witness to this.” And yet, iii. 7, he goes on to say (what Gregory is here alluding to) that while any way the Hebrew language was never Egyptian, “yet if we look deeper, we might find it possible to say in the case of the Exodus that there was a miracle: viz. the whole mass of the Hebrew people receiving a language; that such language was the gift of God, as one of their own prophets has expressed it, ‘when he came out of Egypt, he heard a strange language.’”
+- καί τις. This reading (and not the interrogative τίς, as Oehler) is required by the context, where Gregory actually favours this theory of the lateness of the Hebrew tongue: and is confirmed by Gretser’s Latin, “Et nescio quis Prophetæ sermo.”
+- Ps. lxxxi. 5.
+- Heb. v. 12.
+- ἀποδράντες. So also the Paris editt. The Munich ms. has ἀποδράσαντες, which form of the aorist is not found at all in classic Greek, and is only used as Oehler notices by Epiphanius (e.g. Panar. liv. 1; lxviii. 4) and a few other writers of a debased style.
+- Exod. xiv. 15.
+- Rom. viii. 26.
+- Gen. i. 1, sqq.
+- τὰ παρατέθεντα παρ᾽ ἐκείνων ἀνθυποίσω. He does this below. “And we will return to his argument that even thence we may muster reinforcements for the Truth.” Gregory there goes on to show that Eunomius, who attacks the doctrine that the names of God are the result of Conception, and makes their Scriptural use a proof that they are God’s own direct teaching, himself seeks to overthrow this doctrine by means of the term Ungenerate, which is not in Scripture: hence, by his own showing, this theory about the Scripture names is not true. The above is the reading of the Munich ms.: Oehler has the vox nihili παρεθέντα
+- Job xxvi. 7.
+- Exod. ii. 10.
+- Gen. xxv. 26.
+- Gen. xxxviii. 29.
+- Gen. xxix. 32–35
+- Gen. i. 26.
+- Job xiv. 1. βροτὸς γὰρ γεννητὸς γυναικὸς, ὀλιγόβιος καὶ πλήρής ὀργῆς.
+- Gal. iii. 13.
+- Heb. ix. 13.
+- Gen. xlix. 9.
+- Hosea xiii. 3.
+- Hosea xiii. 7.
+- διαβέβληται. The Latin, “vulgo usurpata sunt,” misses the force of the Greek. Or “are disliked because of their obvious meaning.” Cf. above “even though these words…seem not above suspicion (διαβεβλῆοθαι δοκεῖ).” For this use of διαβάλλεσθαι (to be brought into suspicion or odium), cf. Origen c. Cels. iii. 58, διαβεβλημενῳ πρὸς ἀρετὴν καὶ καλοκἀγαθίαν, i.e. “who has quite broken with virtue and decency?” and vi. 42, where Celsus blasphemously says, that “the Son of God ought to have himself punished the Devil, rather than frighten with his threats that mankind which had been dragged into the quarrel by himself” (τοῖς ὑπ᾽ αὐτοῦ διαβεβλημένοις ἀνθρώποις): a passage quite missed in the Latin.
+- S. John vii. 37
+- ῏Η μικροψύχων κ.τ.λ. Oehler’s stopping here (and accent) is better than that of the Codices. i.e. ὑποκινήσειεν, ἢ κ.τ.λ.
+- In other words, analogy implies thought (λόγος).
+- i.e.no other name. See note on ᾽Αγέννητος, p. 100.
+- Is. v. 20.
+- Ps. lxxxvi. 15.
+- Ps. xcii. 15.
+- Oehler has restored γνωστικῶν from his Codices, and notices that Cotelerius, Eccl. Gr. Monum. tom. ii. p. 622, had made the same change. Gulonius translates Gnosticorum. But the Editt. have γνωριστικῶν
+- S. Matt. xxv. 34.
+- Ps. xxiii. 1; lxxx. 1. Cf. S. John xxi. 16, 17.
+- Ps. xxxvi. 9.
+- S. Matt. xxi. 42.
+- S. Matt. iii. 10.
+- S. John i. 9
+- Acts ix. 5.
+- S. John vi. 32, sqq.
+- Gen. xviii. 12; xxi. 6.
+- he,i.e. Basil. “God’s nature can be looked at in as many aspects as corn can (i.e. in its growth, fructification, distribution, &c.).”
+- He,i.e. Basil. The words ὁ Εὐνόμιος, here are the additions of a copyist who did not understand that εἶπεν referred to Basil, or else φησὶν must be read with them. Certainly ταῦτα εἰπὼν below must refer to the same subject as εἶπεν.
+- διαφόρους δέχεσθαι ἐπινοίας. Oehler has rightly omitted the words that follow (διά τε τὰς ἐννοίας), both because of their irrelevancy, and from the authority of his mss.
+- Indestructibility. Such terms (“not-composite,” “indivisible,” “imperishable”) were the inheritance which Christian controversy received from the former struggle with Stoicism. In the hands of Origen, they had been aimed at the Stoic doctrine of the Deity as that of corporeal Spirit, which does not perish, only because there is no cause sufficient. “If one does not see the consequences of such an assertion, one ought to blush” (in Johann. xiii. 21). The consequences of course are that God, the Word, and our souls, made in His image, are all perishable; for all body, in that it is matter, is by the Stoic assumption, liable to change.
+- Zech. ix. 17 (LXX.).
+- τὸ νόημα. There is a lacuna in the Paris Editt., beginning here, and extending to “ungenerate,” just below. Oehler’s Codices have supplied it.
+- S. John xiv. 9
+- Ps. cx. 1.
+- Gen. ii. 19, 20.
+- Compare with this view of Eunomius on the sacredness of names, this striking passage from Origen (c. Cels. v. 43). “We hold, then, that the origin of names is not to be found in any formal agreements on the part of those who gave them, as Aristotle thinks. Human language, in fact, did not have its beginning from man. Any one can see this who reflects upon the real nature of the incantations which in the different languages are associated with the patriarchal names of those languages. The names which have their native power in such and such a language cease to have this influence of their peculiar sound when they are changed into another language. This has been often observed in the names given even to living men: one who from his birth has been called so and so in Greek will never, if we change his name into Egyptian or Roman, be made to feel or act as he can when called by the first name given.…If this is true in the case of names given to men, what are we to think of the names connected in some way or other with the Deity? For instance, there must be some change in translating Abraham’s name into Greek: some new expression given to ‘Isaac,’ and ‘Jacob’: and, while he who repeats the incantation or the oath names the ‘God of Abraham, of Isaac, and of Jacob,’ he produces those particular effects by the mere force and working of those names: because the dæmons are mustered by him who utters them: but if on the other hand he says, ‘God of the chosen Father of the Crowd,’ ‘of the Laughter,’ ‘of the Supplanter,’ he can do nothing with the names so expressed, any more than with any other powerless instrument.…We can say the same of ‘Sabaoth,’ which is used in many exorcisms: if we change it to ‘Lord of Powers,’ or, ‘Lord of Hosts,’ or, ‘Almighty,’ we can do nothing …”—and (46), “This, too, is the reason why we ourselves prefer any degradation to that of owning Zeus to be Deity. We cannot conceive of Zeus as the same as Sabaoth: or as Divine in any of all possible meanings.…If the Egyptians offer us ‘Ammon,’ or death, we shall take the latter, rather than pronounce the divinity of ‘Ammon.’ The Scythians may tell us that their Papœus is the God of the Universe, we shall not listen: we firmly believe in the God of the Universe, but we must not call him Papœus, making that a name for absolute Deity, as the Being who occupies the desert, the nation, and the language of the Scythians would desire: although, indeed, it cannot be sin for any to use the appellation of the Deity in his own mother tongue, whether it be the Scythian way or the Egyptian.”
+- Reading κέραιρε, according to Oehler’s conjecture, from Iliad ix. 203. All the Codd. and Editt., read κέκαιρε, however. The Editt., in the Homeric words which follow, show a strange ignorance, which Gulonius has reproduced, viz. Phocheiri, Poudese, Ische! (for φῦ χειρὶ, Δούπησε, ῎Ιαχε)
+- Ps. cxlvii. 4.
+- Ps. cvi. 40.
+- 1 Sam. xv. 35.
+- Ps. lxxviii. 65.
+- Gen. iii. 8.
+- The words here attributed to Isaiah are found in Job ix. 9 (LXX.): and Orion in Isaiah xiii. 10 (LXX.), with “the stars of heaven;” and in Amos v. 8 with “the seven stars.”
+- For Aseroth perhaps Mazaroth should be read. Cf. Job xxxviii. 32, “Canst thou lead forth the Mazaroth in their season?” (R.V.) and 2 Kings xxiii. 5, “to the planets (τοῖς μαζουρῶθ),” i.e. the twelve signs of the Zodiac.
+- ᾽Αμαλθείας κέρας. So LXX. for the name of Job’s third daughter, Keren-happuch, for which Symmachus and Aquila have Καρναφούκ, i.e. Horn of purple (fucus). The LXX. translator of Job was rather fond of classical allusions, and so brought in the Greek horn (of plenty). Amalthea’s goat, that suckled Jupiter, broke its horn. “Sustulit hoc Nymphe, cinctumque recentibus herbis Et plenum pomis ad Jovis ora tulit.”—Ovid, Fasti, v. 123.
+- Isaiah xiii. 21. καὶ ἀναπαύσονται ἐκεῖ σειρῆνες, καὶ δαιμόνια ἐκεῖ ὀρχήσονται, “and ostriches shall dwell there, and satyrs shall dance there” (R.V.). The LXX. render the Hebrew (bath-jaana) by σειρῆνες also in Isaiah xxxiv. 13, xliii. 20: and in Micah i. 8: Jeremiah i. 39. Cyril of Alexandria has on the first passage, “Birds that have a sweet note: or, according to the Jewish interpretation, the owl.” And this is followed by the majority of commentators. Cf. Gray— “The moping owl doth to the moon complain.” But Bochart has many and strong arguments to prove that the ostrich, i.e. the στρουθο-κάμηλος, or “large sparrow with the long neck,” is meant by bath-jaana: it has a high sharp unpleasant note. Cf. Job xxx. 29, “I am a companion to ostriches” (R.V.), speaking of his bitter cry.—Jerome also translates “habitabunt ibi struthiones;” and the LXX. elsewhere than above by στρουθία. Gregory follows the traditional interpretation, of some pleasant note; and somehow identifies the Greek word with the Hebrew.
+- Ps. xvi. 4.
+- Is. xliii. 1.
+- Rom. xvi. 25.—On Eunomius’ knowledge of Scripture, see Socrates iv. 7. “He had a very slender knowledge of the letter of Scripture: he was wholly unable to enter into the spirit of it. Yet he abounded in words, and was accustomed to repeat the same thoughts in different terms without ever arriving at a clear explanation of what he had proposed to himself. Of this his seven books on the Apostle’s Epistle to the Romans, on which he expended a quantity of vain labour, is a remarkable proof.” But see c. Eunom. II. p. 107.
+- πρόσοψιν, the reading of Oehler’s mss.: also of Pithœus’ ms., which John the Franciscan changed into the vox nihili προσῆψιν (putredinem), which appears in the Paris Editt. of 1638.
+- These words are in S. Basil’s first Book against Eunomius.
+- Heb. vii. 3.
+- Cf. Ps. xliv. 4, and xlviii. 14, with lxxiv. 12.
+- Valentinus “placed in the pleroma (so the Gnostics called the habitation of the Deity) thirty æons (ages), of which one half were male, and the other female” (Mosheim), i.e. these æons were co-eternal with the Deity.
+- βάρβαροι here being not opposed to “Greeks” must imply mere inability to speak aright: amongst those who claimed to use Catholic language another “barbarism,” or “jargon,” had arisen (i.e. that of heresy, whether Platonist or Gnostic), different from that which separated the Greeks from the Jews, Africans, Romans alike. Hesychius; βάρβαροι οἱ ἀπαίδευτοι. So to S. Paul “the people” of Malta (Acts xxviii. 2–4), as to others the Apostles, were barbarian.
+- i.e. ἀγέννητος
+- ἀλλοκότως αὐτοῦ τὰς τοιαύτας στομφώδεις καὶ ἀδιανοήτους φωνὰς…πρὸς τὸ συμβὰν ἀποπτύοντος
+- ἐκβαλὼν τοῦ λόγου σχέσεις τινὰς καὶ παραθέσεις. Gulonius’ Latin is wrong; “protulit in medium.”
+- Reading εἴπερ τὸ ἁπλοῦν with the editt., which is manifestly required by the sense.
+- συνηθείας, lit. usage of language. Cf. Plato, Theæt. 168 B, ἐκ συνηθείας ῥημάτων τε καὶ ὀνομάτων. It is used absolutely, by the Grammarians, for the “Vulgar dialect.”
+- τῆς κατα φύσιν σχετικῆς σημασίας.
+- ἐπιβολὰς.
+- The Latin is wrong here, “secundum rerum intellectarum distinctricem significationem;” for νοουμένων without the article must be the gen. absol. Besides this the mss. read παράτασιν (not παράστασιν).
+- S. John xi. 25
+- This may mean “short-hand” i.e. something difficult to decipher. See Book I. vi. note 10.
+- εὐλαβείαν τινὰ προσποίητον καὶ ἐπίληπτον
+- See Book I. vii., ix., xi.
+- Ps. lv. 2.
+- Ps. cxix. 132.
+- Ps. xliv. 21.
+- Philip. ii. 9.
+- The theology of Gregory and his master Origen rises above the unconscious Stoicism of Tertullian, and even that of Clement, which has an air of materialistic pantheism about it, owing to his attempt, like that of Eunomius, to base our knowledge of God upon abstractions and analogies drawn from nature. The result, indeed, of the “abstraction process” of Clement is only a multiplication of negative terms, “immensity,” “simplicity,” “eternity,” &c. But they will lead to nothing, if there is not already behind them all some positive idea which we have received from a different source. Faith is this source; it is described by Origen as “an ineffable grace of the soul which comes from God in a kind of enthusiasm;” which formula expresses the primary fact of religious consciousness such as Leibnitz demonstrated it: and the positive idea supplied by this faculty is with Origen Goodness (rather than the Good). He would put Will as well as Mind into the Central Idea of Metaphysics, and would have the heart governed as well as the reason. All that he says about the “incomprehensibility” of God does not militate against this: for we must have some idea of that which is incomprehensible to us: and the Goodness of the Deity is the side on which we gain this idea.
+- But there are two meanings of ἀθάνατος,—and of these perhaps Eunomius was thinking,—i.e. 1. Not dead; 2. Immortal. In Plato’s Phædo there is an argument for the immortality of the soul, certainly not the strongest one, drawn from this. It is assumed there that the thing, whose nature is such that so long as it exists it neither is nor can be dead, can never cease to exist i.e. the soul by virtue of not actually dying, though capable of death, is immortal. Perhaps this accounts for Eunomius saying (lower down) that “the perishable is not opposed to the imperishable.”
+- 1 Tim. vi. 16.
+- The reasoning, which precedes and follows, amounts to this. Basil had said that the terms ungenerate, imperishable, immortal, are privative, i.e. express the absence of a quality. Eunomius objects that—No term expressive of the absence of a quality can be God’s Name: the Ungenerate (which includes the others) is God’s Name, therefore It does not express a privation. You mean to say, Gregory replies, that Ungenerate, &c. does not mean not-generated, &c. But what is not not-generated is generated (by your own law of dichotomy); therefore, Ungenerate means generated; and you prove God perishable and mortal. Here, the fallacy arises from Gregory’s assuming more than Eunomius’ conclusion: i.e. “the Ungenerate means not only the not-generated,” changes into “the Ungenerate does not mean,” &c.
+- This cannot have been written earlier than 384. The preceding twelve books, of which an instalment only was read to Gregory the Nazianzene and others during the Council of Constantinople, 381, must have occupied him a considerable time: and there may have been an interval after that before this essay was composed.
+- τὰς στομφώδεις…ξηροστομίας κακοσυνθέτως διαπεραίνοντα. The editt. have διαπεραίνοντες, which Gulonius’ Latin follows, “arrogantes has sicci oris voces malâ compositione trajicientes,” i.e. his hearers get through them with bad pronunciation.
+- εἰσφθειρόμενος
+- S. Luke iii. 23, sqq.
+- οὐκ ἦν οὐσία τὸ ἔκ τινος. This is Oehler’s reading from the mss.
+- O flock. This could not have been written earlier than 384, and there is abundant testimony that Eunomius still had his “flock.” Long before this, even soon after he had left his see of Cyzicus, and had taken up his abode with Eudoxius, he separated himself from that champion of the Homœan party, and held assemblies apart because he had repeatedly entreated that his preceptor Aetius might be received into communion (Socrates iv. 13). This must have been about 366, before his banishment by Valens for favouring the rebellion of Procopius. Sozomen says (vi. 29), “The heresy of Eunomius was spread from Cilicia and the Mountains of Taurus as far as the Hellespont and Constantinople.” In 380 at Bithynia near Constantinople “multitudes resorted to him, some also gathered from other quarters, a few with the design of testing his principles, and others merely from the desire of listening to his discourses. His reputation reached the ears of the Emperor, who would gladly have had a conference with him. But the Empress Flacilla studiously prevented an interview taking place between them; for she was the most faithful guard of the Nicene doctrines” (vii. 17). At the convention, however, of all the sects at Theodosius’ palace in 382, Eunomius was present (Socrates v. 10). His ἔκθεσις τῆς πίστεως (to which he added learned notes) was laid before Theodosius in 383. It was not till 391 that the Emperor condemned him to banishment—the sole exception to Theodosius’ toleration. “This heretic,” says Sozomen again, “had fixed his residence in the suburbs of Constantinople and held frequent assemblies in private houses, where he read his own writings. He induced many to embrace his sentiments, so that the sectarians who were named after him became very numerous. He died not long after his banishment, and was interred at Dacora, his birthplace, a village of Cappadocia.”
+- τοῦ ὄντος
+- τὸ μηδὲν τῷ πάντη μὴ ὄντι ταὐτὸν.
+- Πλὴν ἀλλ᾽ οὐκ ἀνελπιστέον σοι καὶ τῶν ὀνύχων ἐκείνου. Viger (De Idiotismis, p. 474), “Πλὴν ἀλλὰ interdum repellentis est, interdum concedentis,” as here ironically and in Book I. p. 83, πλὴν ἀλλὰ καὶ ἐστὶν ἐν θηρίοις κρίσις, “still there is some distinction between animals.”
+
+## QA G018 omitted heading-only source pages
+
+Recorded: 2026-05-24T18:44:26Z
+
+The following source pages were removed from the primary chapter lane because they contained only frontmatter and headings after cleanup. Source URLs remain here and in the manifest/source cache; no source wording was discarded.
+
+- `chapters/chapter_001.md` — Answer to Eunomius' Second Book. — https://ccel.org/ccel/schaff/npnf205.viii.ii.html

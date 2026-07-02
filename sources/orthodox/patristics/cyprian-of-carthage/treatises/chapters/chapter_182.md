@@ -1,0 +1,18 @@
+---
+title: That the grace of God ought to be without price.
+author: Cyprian of Carthage
+work: Treatises
+source: ANF05 (CCEL public-domain source layer)
+source_url: https://ccel.org/ccel/schaff/anf05.iv.v.xii.iv.cii.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-26T04:02:58Z'
+no_ingestion_performed: true
+sequence: 182
+---
+
+# That the grace of God ought to be without price.
+
+100. That the grace of God ought to be without price.
+
+In the Acts of the Apostles: “Thy money be in perdition with thyself, because thou hast thought that the grace of God is possessed by money.” Also in the Gospel: “Freely ye have received, freely give.” Also in the same place: “Ye have made my Father’s house a house of merchandise; and ye have made the house of prayer a den of thieves.” Also in Isaiah: “Ye who thirst, go to the water, and as many as have not money: go, and buy, and drink without money.” Also in the Apocalypse: “I am Alpha and Omega, the beginning and the end. I will give to him that thirsteth from the fountain of the water of life freely. He who shall overcome shall possess these things, and their inheritance; and I will be his God, and he shall be my son.”

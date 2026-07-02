@@ -1,0 +1,193 @@
+# Orthodox Witness By Lane
+
+## classics_witnesses
+
+- Athanasius of Alexandria - On the Incarnation of the Word (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/athanasius-of-alexandria/on-the-incarnation-of-the-word/text.md`
+- Basil the Great - On the Holy Spirit (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/basil-the-great/on-the-holy-spirit/text.md`
+- Clement of Alexandria - The Stromata (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/clement-of-alexandria/the-stromata/text.md`
+- Cyprian of Carthage - On the Unity of the Church (single, en) - `sources/orthodox/classics_witnesses/works/ancient/latin/cyprian-of-carthage/on-the-unity-of-the-church/text.md`
+- Cyril of Alexandria - On the Unity of Christ (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/cyril-of-alexandria/on-the-unity-of-christ/text.md`
+- Cyril of Jerusalem - Catechetical and Mystagogical Lectures (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/cyril-of-jerusalem/catechetical-and-mystagogical-lectures/text.md`
+- Evagrius Ponticus - The Praktikos (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/evagrius-ponticus/the-praktikos/text.md`
+- Gregory Palamas - The Triads (In Defense of the Holy Hesychasts) (single, en) - `sources/orthodox/classics_witnesses/works/medieval/greek/gregory-palamas/gregory-palamas-triads/text.md`
+- Gregory of Nyssa - The Life of Moses (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/gregory-of-nyssa/the-life-of-moses/text.md`
+- Irenaeus of Lyons - Against Heresies (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/irenaeus-of-lyons/against-heresies/text.md`
+- John Chrysostom - On the Priesthood (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/john-chrysostom/on-the-priesthood/text.md`
+- John Climacus - The Ladder of Divine Ascent (single, en) - `sources/orthodox/classics_witnesses/works/medieval/greek/john-climacus/the-ladder-of-divine-ascent/text.md`
+- John of Damascus - An Exact Exposition of the Orthodox Faith (single, en) - `sources/orthodox/classics_witnesses/works/medieval/greek/john-of-damascus/an-exact-exposition-of-the-orthodox-faith/text.md`
+- Leo the Great - The Tome (Letter XXVIII to Flavian) (single, en) - `sources/orthodox/classics_witnesses/works/ancient/latin/leo-the-great/the-tome/text.md`
+- St Isaiah the Solitary - On Guarding the Intellect: Twenty-Seven Texts (single, en) - `sources/orthodox/classics_witnesses/works/medieval/greek/isaiah-the-solitary/on-guarding-the-intellect/text.md`
+- Various (Desert Fathers) - The Sayings of the Desert Fathers (Apophthegmata Patrum) (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/desert-fathers/sayings-of-the-desert-fathers/text.md`
+
+## patristics
+
+- Abba Philimon - Discourse (single, en) - `sources/orthodox/patristics/abba-philimon/philokalia-discourse/text.md`
+- Alexander of Alexandria - Epistles on the Arian Heresy (chapters, en) - `sources/orthodox/patristics/alexander-of-alexandria/epistles-on-the-arian-heresy/chapters/chapter_001.md`
+- Anatolius of Alexandria - Paschal Canon (chapters, en) - `sources/orthodox/patristics/anatolius-of-alexandria/paschal-canon/chapters/chapter_001.md`
+- Antony the Great - On the Character of Men and on the Virtuous Life: 170 Texts (single, en) - `sources/orthodox/patristics/antony-the-great/philokalia-on-the-character-of-men-and-on-the-virtuous-life-170-texts/text.md`
+- Athanasius of Alexandria - Against the Heathen (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/against-the-heathen/chapters/chapter_003.md`
+- Athanasius of Alexandria - Apology to the Emperor Constantius (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/apology-to-the-emperor-constantius/chapters/chapter_002.md`
+- Athanasius of Alexandria - Arian History (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/arian-history/chapters/chapter_002.md`
+- Athanasius of Alexandria - Circular to Bishops of Egypt and Libya (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/circular-to-bishops-of-egypt-and-libya/chapters/chapter_002.md`
+- Athanasius of Alexandria - Defence Against the Arians (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/defence-against-the-arians/chapters/chapter_003.md`
+- Athanasius of Alexandria - Defence of Dionysius (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/defence-of-dionysius/chapters/chapter_001.md`
+- Athanasius of Alexandria - Defence of His Flight (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/defence-of-his-flight/chapters/chapter_002.md`
+- Athanasius of Alexandria - Defence of the Nicene Definition (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/defence-of-the-nicene-definition/chapters/chapter_002.md`
+- Athanasius of Alexandria - Encyclical Letter (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/encyclical-letter/chapters/chapter_002.md`
+- Athanasius of Alexandria - Festal and Personal Letters (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/festal-and-personal-letters/chapters/chapter_002.md`
+- Athanasius of Alexandria - Four Discourses Against the Arians (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/discourses-against-the-arians/chapters/chapter_003.md`
+- Athanasius of Alexandria - Letters to Serapion on the Holy Spirit (chapters, grc) - `sources/orthodox/patristics/athanasius-of-alexandria/letters-to-serapion-on-the-holy-spirit/chapters/chapter_001.md`
+- Athanasius of Alexandria - Life of Antony (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/life-of-antony/chapters/chapter_002.md`
+- Athanasius of Alexandria - On Luke 10:22 (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/on-luke-10-22/chapters/chapter_002.md`
+- Athanasius of Alexandria - On the Councils of Ariminum and Seleucia (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/on-the-councils-of-ariminum-and-seleucia/chapters/chapter_002.md`
+- Athanasius of Alexandria - On the Incarnation (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/on-the-incarnation/chapters/chapter_01.md`
+- Athanasius of Alexandria - Statement of Faith (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/statement-of-faith/chapters/chapter_001.md`
+- Athanasius of Alexandria - Synodal Letter to the Bishops of Africa (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/synodal-letter-to-the-bishops-of-africa/chapters/chapter_001.md`
+- Athanasius of Alexandria - Synodal Letter to the People of Antioch (chapters, en) - `sources/orthodox/patristics/athanasius-of-alexandria/synodal-letter-to-the-people-of-antioch/chapters/chapter_001.md`
+- Barnabas the Apostle - Epistle of Barnabas (chapters, en) - `sources/orthodox/patristics/barnabas-the-apostle/epistle-of-barnabas/chapters/chapter_002.md`
+- Basil the Great - De Spiritu Sancto (chapters, en) - `sources/orthodox/patristics/basil-the-great/de-spiritu-sancto/chapters/chapter_01.md`
+- Basil the Great - Hexaemeron (chapters, en) - `sources/orthodox/patristics/basil-the-great/hexaemeron/chapters/homily_01.md`
+- Basil the Great - Letters (Selected) (chapters, en) - `sources/orthodox/patristics/basil-the-great/letters-selected/chapters/letter_002.md`
+- Basil the Great - Letters Supplement (chapters, en) - `sources/orthodox/patristics/basil-the-great/letters-supplement/chapters/chapter_001.md`
+- Clement of Alexandria - Exhortation to the Heathen (chapters, en) - `sources/orthodox/patristics/clement-of-alexandria/exhortation-to-the-heathen/chapters/chapter_001.md`
+- Clement of Alexandria - The Instructor (chapters, en) - `sources/orthodox/patristics/clement-of-alexandria/the-instructor/chapters/chapter_001.md`
+- Clement of Alexandria - The Stromata (chapters, en) - `sources/orthodox/patristics/clement-of-alexandria/stromata/chapters/chapter_001.md`
+- Clement of Rome - First Epistle to the Corinthians (chapters, en) - `sources/orthodox/patristics/clement-of-rome/first-epistle-to-the-corinthians/chapters/chapter_002.md`
+- Cyprian of Carthage - Epistles (chapters, en) - `sources/orthodox/patristics/cyprian-of-carthage/epistles/chapters/chapter_001.md`
+- Cyprian of Carthage - Treatises (chapters, en) - `sources/orthodox/patristics/cyprian-of-carthage/treatises/chapters/chapter_001.md`
+- Cyril of Alexandria - Against the Synousiasts (Fragments) (chapters, en) - `sources/orthodox/patristics/cyril-of-alexandria/against-the-synousiasts-fragments/chapters/chapter_001-opening-fragment.md`
+- Cyril of Alexandria - Five Tomes Against Nestorius (chapters, en) - `sources/orthodox/patristics/cyril-of-alexandria/five-tomes-against-nestorius/chapters/chapter_001.md`
+- Cyril of Alexandria - Scholia on the Incarnation of the Only-Begotten (chapters, en) - `sources/orthodox/patristics/cyril-of-alexandria/scholia-on-the-incarnation-of-the-only-begotten/chapters/chapter_001-1-what-is-christ.md`
+- Cyril of Alexandria - That Christ Is One (chapters, en) - `sources/orthodox/patristics/cyril-of-alexandria/that-christ-is-one/chapters/chapter_001-that-christ-is-one.md`
+- Cyril of Jerusalem - Catechetical Lectures (chapters, en) - `sources/orthodox/patristics/cyril-of-jerusalem/catechetical-lectures/chapters/chapter_002.md`
+- Desert Fathers - Sayings of the Desert Fathers, Alphabetical Collection (chapters, en) - `sources/orthodox/patristics/desert-fathers/sayings-alphabetical-collection/chapters/chapter_001_prologue.md`
+- Diadochos of Photiki - Definitions (single, en) - `sources/orthodox/patristics/diadochos-of-photiki/philokalia-definitions/text.md`
+- Diadochos of Photiki - On Spiritual Knowledge and Discrimination: 100 Texts (single, en) - `sources/orthodox/patristics/diadochos-of-photiki/philokalia-on-spiritual-knowledge-and-discrimination-100-texts/text.md`
+- Dionysius of Alexandria - Extant Fragments (chapters, en) - `sources/orthodox/patristics/dionysius-of-alexandria/extant-fragments/chapters/chapter_001.md`
+- Dionysius the Areopagite - Works of Dionysius the Areopagite (chapters, en) - `sources/orthodox/patristics/dionysius-the-areopagite/works/chapters/chapter_001.md`
+- Ephrem the Syrian - Select Works / Hymns (chapters, en) - `sources/orthodox/patristics/ephrem-the-syrian/select-works-hymns/chapters/chapter_002.md`
+- Evagrios the Solitary - Extracts from the Texts on Watchfulness (single, en) - `sources/orthodox/patristics/evagrius-ponticus/philokalia-extracts-from-the-texts-on-watchfulness/text.md`
+- Evagrios the Solitary - On Prayer: 153 Texts (single, en) - `sources/orthodox/patristics/evagrius-ponticus/philokalia-on-prayer-153-texts/text.md`
+- Evagrios the Solitary - Outline Teaching on Asceticism and Stillness in the Solitary Life (single, en) - `sources/orthodox/patristics/evagrius-ponticus/philokalia-outline-teaching-on-asceticism-and-stillness/text.md`
+- Evagrios the Solitary - Texts on Discrimination in respect of Passions and Thoughts (single, en) - `sources/orthodox/patristics/evagrius-ponticus/philokalia-texts-on-discrimination-in-respect-of-passions-and-thoughts/text.md`
+- Evagrius Ponticus - Capitula xxxiii (single, grc) - `sources/orthodox/patristics/evagrius-ponticus/capitula-xxxiii/text.md`
+- Evagrius Ponticus - De malignis cogitationibus (single, grc) - `sources/orthodox/patristics/evagrius-ponticus/de-malignis-cogitationibus/text.md`
+- Evagrius Ponticus - De octo spiritibus malitiae (single, grc) - `sources/orthodox/patristics/evagrius-ponticus/de-octo-spiritibus-malitiae/text.md`
+- Evagrius Ponticus - De oratione (single, grc) - `sources/orthodox/patristics/evagrius-ponticus/de-oratione/text.md`
+- Evagrius Ponticus - De vitiis quae opposita sunt virtutibus (single, grc) - `sources/orthodox/patristics/evagrius-ponticus/de-vitiis-quae-opposita-sunt-virtutibus/text.md`
+- Evagrius Ponticus - Institutio sive Paraenesis ad monachos (single, grc) - `sources/orthodox/patristics/evagrius-ponticus/institutio-sive-paraenesis-ad-monachos/text.md`
+- Evagrius Ponticus - Rerum monachalium rationes (single, grc) - `sources/orthodox/patristics/evagrius-ponticus/rerum-monachalium-rationes/text.md`
+- Evagrius Ponticus - Tractatus ad Eulogium (single, grc) - `sources/orthodox/patristics/evagrius-ponticus/tractatus-ad-eulogium/text.md`
+- Gregory Dialogus - Book of Pastoral Rule (chapters, en) - `sources/orthodox/patristics/gregory-dialogus/book-of-pastoral-rule/chapters/chapter_001.md`
+- Gregory Nazianzen - Select Letters (chapters, en) - `sources/orthodox/patristics/gregory-nazianzen/select-letters/chapters/chapter_002.md`
+- Gregory Nazianzen - Select Orations Beyond the Theological Orations (chapters, en) - `sources/orthodox/patristics/gregory-nazianzen/select-orations-beyond-the-theological-orations/chapters/chapter_002.md`
+- Gregory Nazianzen - Theological Orations (chapters, en) - `sources/orthodox/patristics/gregory-nazianzen/theological-orations/chapters/chapter_001.md`
+- Gregory Palamas - A New Testament Decalogue (single, en) - `sources/orthodox/patristics/gregory-palamas/philokalia-a-new-testament-decalogue/text.md`
+- Gregory Palamas - In Defense of Those Who Devoutly Practice a Life of Stillness (single, en) - `sources/orthodox/patristics/gregory-palamas/philokalia-in-defense-of-those-who-devoutly-practice-a-life-of-stillness/text.md`
+- Gregory Palamas - The Declaration of the Holy Mountain in Defense of Those Who Devoutly Practice a Life of Stillness (single, en) - `sources/orthodox/patristics/gregory-palamas/philokalia-declaration-of-the-holy-mountain-in-defense-of-stillness/text.md`
+- Gregory Palamas - Three Texts on Prayer and Purity of Heart (single, en) - `sources/orthodox/patristics/gregory-palamas/philokalia-three-texts-on-prayer-and-purity-of-heart/text.md`
+- Gregory Palamas - To the Most Reverend Nun Xenia (single, en) - `sources/orthodox/patristics/gregory-palamas/philokalia-to-the-most-reverend-nun-xenia/text.md`
+- Gregory Palamas - Topics of Natural and Theological Science and on the Moral and Ascetic Life: 150 Texts (single, en) - `sources/orthodox/patristics/gregory-palamas/philokalia-topics-of-natural-and-theological-science-and-moral-ascetic-life-150-texts/text.md`
+- Gregory Thaumaturgus - Acknowledged Writings of Gregory Thaumaturgus (chapters, en) - `sources/orthodox/patristics/gregory-thaumaturgus/acknowledged-writings/chapters/chapter_001.md`
+- Gregory of Nyssa - Against Eunomius (chapters, en) - `sources/orthodox/patristics/gregory-of-nyssa/against-eunomius/chapters/chapter_002.md`
+- Gregory of Nyssa - Answer to Eunomius' Second Book (chapters, en) - `sources/orthodox/patristics/gregory-of-nyssa/answer-to-eunomius-second-book/chapters/chapter_002.md`
+- Gregory of Nyssa - Minor Ascetical and Moral Treatises (chapters, en) - `sources/orthodox/patristics/gregory-of-nyssa/minor-ascetical-and-moral-treatises/chapters/chapter_001.md`
+- Gregory of Nyssa - On Virginity (chapters, en) - `sources/orthodox/patristics/gregory-of-nyssa/on-virginity/chapters/chapter_002.md`
+- Gregory of Nyssa - On the Making of Man (chapters, en) - `sources/orthodox/patristics/gregory-of-nyssa/on-the-making-of-man/chapters/chapter_003.md`
+- Gregory of Nyssa - On the Soul and the Resurrection (chapters, en) - `sources/orthodox/patristics/gregory-of-nyssa/on-the-soul-and-resurrection/chapters/chapter_001.md`
+- Gregory of Nyssa - Orations and Letters (chapters, en) - `sources/orthodox/patristics/gregory-of-nyssa/orations-and-letters/chapters/chapter_001.md`
+- Gregory of Nyssa - Short Dogmatic Treatises (chapters, en) - `sources/orthodox/patristics/gregory-of-nyssa/short-dogmatic-treatises/chapters/chapter_001.md`
+- Gregory of Nyssa - The Great Catechism (chapters, en) - `sources/orthodox/patristics/gregory-of-nyssa/great-catechism/chapters/chapter_002.md`
+- Gregory of Sinai - 'On Commandments and Doctrines, Warnings and Promises; on Thoughts, Passions and Virtues, and also on (single, en) - `sources/orthodox/patristics/gregory-of-sinai/philokalia-on-commandments-doctrines-warnings-promises-thoughts-passions-virtues-stillness-prayer-137-texts/text.md`
+- Gregory of Sinai - Further Texts (single, en) - `sources/orthodox/patristics/gregory-of-sinai/philokalia-further-texts/text.md`
+- Gregory of Sinai - On Prayer: Seven Texts (single, en) - `sources/orthodox/patristics/gregory-of-sinai/philokalia-on-prayer-7-texts/text.md`
+- Gregory of Sinai - On Stillness: Fifteen Texts (single, en) - `sources/orthodox/patristics/gregory-of-sinai/philokalia-on-stillness-15-texts/text.md`
+- Gregory of Sinai - On the Signs of Grace and Delusion, Written for the Confessor Longinos: Ten Texts (single, en) - `sources/orthodox/patristics/gregory-of-sinai/philokalia-on-signs-of-grace-and-delusion-for-longinos-10-texts/text.md`
+- Hesychios the Priest - On Watchfulness and Holiness (single, en) - `sources/orthodox/patristics/hesychios-the-priest/philokalia-on-watchfulness-and-holiness/text.md`
+- Hippolytus of Rome - On Christ and Antichrist (chapters, en) - `sources/orthodox/patristics/hippolytus-of-rome/on-christ-and-antichrist/chapters/chapter_001.md`
+- Hippolytus of Rome - Refutation of All Heresies (chapters, en) - `sources/orthodox/patristics/hippolytus-of-rome/refutation-of-all-heresies/chapters/chapter_001.md`
+- Ignatius of Antioch - Epistles of Ignatius (chapters, en) - `sources/orthodox/patristics/ignatius-of-antioch/epistles/chapters/chapter_001.md`
+- Ilias the Presbyter - A Gnomic Anthology (single, en) - `sources/orthodox/patristics/ilias-the-presbyter/philokalia-a-gnomic-anthology/text.md`
+- Irenaeus of Lyons - Fragments from the Lost Writings of Irenaeus (chapters, en) - `sources/orthodox/patristics/irenaeus-of-lyons/fragments-from-lost-writings/chapters/chapter_001.md`
+- Isaac the Syrian - Mystic Treatises (chapters, en) - `sources/orthodox/patristics/isaac-the-syrian/mystic-treatises/chapters/chapter_001.md`
+- Isaiah the Solitary - On Guarding the Intellect: 27 Texts (single, en) - `sources/orthodox/patristics/isaiah-the-solitary/philokalia-on-guarding-the-intellect-27-texts/text.md`
+- John Cassian - Institutes and Conferences (chapters, en) - `sources/orthodox/patristics/john-cassian/institutes-and-conferences/chapters/chapter_003.md`
+- John Cassian - On the Eight Vices (single, en) - `sources/orthodox/patristics/john-cassian/philokalia-on-the-eight-vices/text.md`
+- John Cassian - On the Holy Fathers of Sketis and on Discrimination (single, en) - `sources/orthodox/patristics/john-cassian/philokalia-on-the-holy-fathers-of-sketis-and-on-discrimination/text.md`
+- John Chrysostom - Homilies on Acts (chapters, en) - `sources/orthodox/patristics/john-chrysostom/homilies-on-acts/chapters/chapter_001.md`
+- John Chrysostom - Homilies on Galatians, Ephesians, Philippians, Colossians, Thessalonians, Timothy, Titus, (chapters, en) - `sources/orthodox/patristics/john-chrysostom/pauline-epistle-homilies/chapters/chapter_002.md`
+- John Chrysostom - Homilies on Hebrews (chapters, en) - `sources/orthodox/patristics/john-chrysostom/homilies-on-hebrews/chapters/chapter_002.md`
+- John Chrysostom - Homilies on Romans and Corinthians (chapters, en) - `sources/orthodox/patristics/john-chrysostom/homilies-on-romans-and-corinthians/chapters/chapter_001.md`
+- John Chrysostom - Homilies on the Gospel of John (chapters, en) - `sources/orthodox/patristics/john-chrysostom/homilies-on-john/chapters/chapter_002.md`
+- John Chrysostom - Homilies on the Gospel of Matthew (chapters, en) - `sources/orthodox/patristics/john-chrysostom/homilies-on-matthew/chapters/chapter_002.md`
+- John Chrysostom - Homilies on the Statues and other Antiochian homilies (chapters, en) - `sources/orthodox/patristics/john-chrysostom/homilies-on-statues/chapters/chapter_002.md`
+- John Climacus - The Ladder of Divine Ascent (chapters, en) - `sources/orthodox/patristics/john-climacus/ladder-of-divine-ascent/chapters/chapter_001.md`
+- John of Damascus - An Exact Exposition of the Orthodox Faith (chapters, en) - `sources/orthodox/patristics/john-of-damascus/exposition-of-the-orthodox-faith/chapters/chapter_001.md`
+- John of Damascus - On Holy Images (chapters, en) - `sources/orthodox/patristics/john-of-damascus/on-holy-images/chapters/chapter_001.md`
+- John of Damaskos - On the Virtues and the Vices (single, en) - `sources/orthodox/patristics/john-of-damascus/philokalia-on-the-virtues-and-the-vices/text.md`
+- John of Karpathos - Ascetic Discourse Sent at the Request of the Same Monks in India (single, en) - `sources/orthodox/patristics/john-of-karpathos/philokalia-ascetic-discourse-sent-at-the-request-of-the-same-monks-in-india/text.md`
+- John of Karpathos - For the Encouragement of the Monks in India Who Had Written to Him: 100 Texts (single, en) - `sources/orthodox/patristics/john-of-karpathos/philokalia-for-the-encouragement-of-the-monks-in-india-100-texts/text.md`
+- Leo the Great - Selected Sermons (chapters, en) - `sources/orthodox/patristics/leo-the-great/selected-sermons/chapters/chapter_001.md`
+- Leo the Great - Tome to Flavian (chapters, en) - `sources/orthodox/patristics/leo-the-great/tome-to-flavian/chapters/chapter_001.md`
+- Macarius the Egyptian - Fifty Spiritual Homilies (chapters, en) - `sources/orthodox/patristics/macarius-the-egyptian/fifty-spiritual-homilies/chapters/chapter_001.md`
+- Mark the Ascetic - Letter to Nicolas the Solitary (single, en) - `sources/orthodox/patristics/mark-the-ascetic/philokalia-letter-to-nicolas-the-solitary/text.md`
+- Mark the Ascetic - On Those Who Think That They Are Made Righteous by Works: 226 Texts (single, en) - `sources/orthodox/patristics/mark-the-ascetic/philokalia-on-those-who-think-they-are-made-righteous-by-works-226-texts/text.md`
+- Mark the Ascetic - On the Spiritual Law: 200 Texts (single, en) - `sources/orthodox/patristics/mark-the-ascetic/philokalia-on-the-spiritual-law-200-texts/text.md`
+- Maximos the Confessor - Four Hundred Texts on Love (single, en) - `sources/orthodox/patristics/maximus-the-confessor/philokalia-four-hundred-texts-on-love/text.md`
+- Maximos the Confessor - On the Lord's Prayer (single, en) - `sources/orthodox/patristics/maximus-the-confessor/philokalia-on-the-lords-prayer/text.md`
+- Maximos the Confessor - Two Hundred Texts on Theology and the Incarnate Dispensation of the Son of God (single, en) - `sources/orthodox/patristics/maximus-the-confessor/philokalia-two-hundred-texts-on-theology-and-the-incarnate-dispensation/text.md`
+- Maximos the Confessor - Various Texts on Theology, the Divine Economy, and Virtue and Vice (chapters, en) - `sources/orthodox/patristics/maximus-the-confessor/philokalia-various-texts-on-theology-divine-economy-and-virtue-and-vice/chapters/section_001.md`
+- Maximus the Confessor - Ambiguorum Liber (De variis difficilibus locis) (chapters, grc) - `sources/orthodox/patristics/maximus-the-confessor/ambiguorum-liber-de-variis-difficilibus-locis/chapters/section_001.md`
+- Maximus the Confessor - Disputatio cum Pyrrho (single, grc) - `sources/orthodox/patristics/maximus-the-confessor/disputatio-cum-pyrrho/text.md`
+- Maximus the Confessor - Epistolae (chapters, grc) - `sources/orthodox/patristics/maximus-the-confessor/epistolae/chapters/section_001.md`
+- Maximus the Confessor - Hymni Varii (single, grc) - `sources/orthodox/patristics/maximus-the-confessor/hymni-varii/text.md`
+- Maximus the Confessor - Loci Communes, seu Sermones Perelecta (chapters, grc) - `sources/orthodox/patristics/maximus-the-confessor/loci-communes-seu-sermones-perelecta/chapters/section_001.md`
+- Maximus the Confessor - Mystagogia (single, grc) - `sources/orthodox/patristics/maximus-the-confessor/mystagogia/text.md`
+- Maximus the Confessor - Opuscula Theologica et Polemica (single, grc) - `sources/orthodox/patristics/maximus-the-confessor/opuscula-theologica-et-polemica/text.md`
+- Maximus the Confessor - Quaestiones et Solutiones Theodori Byzantini Monothelitae (single, grc) - `sources/orthodox/patristics/maximus-the-confessor/quaestiones-theodori-byzantini-monothelitae/text.md`
+- Methodius of Olympus - From the Discourse on the Resurrection (chapters, en) - `sources/orthodox/patristics/methodius-of-olympus/discourse-on-the-resurrection-fragments/chapters/chapter_001.md`
+- Methodius of Olympus - On Free Will (chapters, en) - `sources/orthodox/patristics/methodius-of-olympus/on-free-will/chapters/chapter_001.md`
+- Methodius of Olympus - The Banquet of the Ten Virgins (chapters, en) - `sources/orthodox/patristics/methodius-of-olympus/banquet-of-the-ten-virgins/chapters/chapter_001.md`
+- Neilos the Ascetic - Ascetic Discourse (single, en) - `sources/orthodox/patristics/neilos-the-ascetic/philokalia-ascetic-discourse/text.md`
+- Nikiphoros the Monk - On Watchfulness and the Guarding of the Heart (single, en) - `sources/orthodox/patristics/nikiphoros-the-monk/philokalia-on-watchfulness-and-the-guarding-of-the-heart/text.md`
+- Nikitas Stithatos - On Spiritual Knowledge, Love and the Perfection of Living: One Hundred Texts (single, en) - `sources/orthodox/patristics/nikitas-stithatos/philokalia-on-spiritual-knowledge-love-and-the-perfection-of-living-100-texts/text.md`
+- Nikitas Stithatos - On the Inner Nature of Things and on the Purification of the Intellect: One Hundred Texts (single, en) - `sources/orthodox/patristics/nikitas-stithatos/philokalia-on-the-inner-nature-of-things-and-purification-of-the-intellect-100-texts/text.md`
+- Nikitas Stithatos - On the Practice of the Virtues: One Hundred Texts (single, en) - `sources/orthodox/patristics/nikitas-stithatos/philokalia-on-the-practice-of-the-virtues-100-texts/text.md`
+- Peter of Alexandria - Canonical Epistle (chapters, en) - `sources/orthodox/patristics/peter-of-alexandria/canonical-epistle/chapters/chapter_001.md`
+- Peter of Damaskos - Book I: A Treasury of Divine Knowledge (chapters, en) - `sources/orthodox/patristics/peter-of-damaskos/philokalia-book-i-a-treasury-of-divine-knowledge/chapters/section_001.md`
+- Peter of Damaskos - Book II: Twenty-Four Discourses (single, en) - `sources/orthodox/patristics/peter-of-damaskos/philokalia-book-ii-twenty-four-discourses/text.md`
+- Philotheos of Sinai - Forty Texts on Watchfulness (single, en) - `sources/orthodox/patristics/philotheos-of-sinai/philokalia-forty-texts-on-watchfulness/text.md`
+- Polycarp of Smyrna - Epistle to the Philippians (chapters, en) - `sources/orthodox/patristics/polycarp-of-smyrna/epistle-to-the-philippians/chapters/chapter_001.md`
+- Symeon Metaphrastis - Paraphrase of the Homilies of St Makarios: I. Spiritual Perfection (single, en) - `sources/orthodox/patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-i-spiritual-perfection/text.md`
+- Symeon Metaphrastis - Paraphrase of the Homilies of St Makarios: II. Prayer (single, en) - `sources/orthodox/patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-ii-prayer/text.md`
+- Symeon Metaphrastis - Paraphrase of the Homilies of St Makarios: III. Patient Endurance and Discrimination (single, en) - `sources/orthodox/patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-iii-patient-endurance-and-discrimination/text.md`
+- Symeon Metaphrastis - Paraphrase of the Homilies of St Makarios: IV. The Raising of the Intellect (single, en) - `sources/orthodox/patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-iv-the-raising-of-the-intellect/text.md`
+- Symeon Metaphrastis - Paraphrase of the Homilies of St Makarios: V. Love (single, en) - `sources/orthodox/patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-v-love/text.md`
+- Symeon Metaphrastis - Paraphrase of the Homilies of St Makarios: VI. The Freedom of the Intellect (single, en) - `sources/orthodox/patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-vi-the-freedom-of-the-intellect/text.md`
+- Symeon the New Theologian - On Faith (single, en) - `sources/orthodox/patristics/symeon-the-new-theologian/philokalia-on-faith/text.md`
+- Symeon the New Theologian - One Hundred and Fifty-Three Practical and Theological Texts (single, en) - `sources/orthodox/patristics/symeon-the-new-theologian/philokalia-153-practical-and-theological-texts/text.md`
+- Symeon the New Theologian - The Three Methods of Prayer (single, en) - `sources/orthodox/patristics/symeon-the-new-theologian/philokalia-the-three-methods-of-prayer-attributed/text.md`
+- Thalassios the Libyan - On Love, Self-Control, and Life in Accordance with the Intellect (single, en) - `sources/orthodox/patristics/thalassios-the-libyan/philokalia-on-love-self-control-and-life-in-accordance-with-the-intellect/text.md`
+- Theodoros the Great Ascetic - A Century of Spiritual Texts (single, en) - `sources/orthodox/patristics/theodoros-the-great-ascetic/philokalia-a-century-of-spiritual-texts/text.md`
+- Theodoros the Great Ascetic - Theoretikon (single, en) - `sources/orthodox/patristics/theodoros-the-great-ascetic/philokalia-theoretikon/text.md`
+- Theognostos - On the Practice of the Virtues, Contemplation and the Priesthood (single, en) - `sources/orthodox/patristics/theognostos/philokalia-on-the-practice-of-the-virtues-contemplation-and-the-priesthood/text.md`
+- Theoliptos, Metropolitan of Philadelphia - On Inner Work in Christ and the Monastic Profession (single, en) - `sources/orthodox/patristics/theoliptos-of-philadelphia/philokalia-on-inner-work-in-christ-and-the-monastic-profession/text.md`
+- Theoliptos, Metropolitan of Philadelphia - Texts (single, en) - `sources/orthodox/patristics/theoliptos-of-philadelphia/philokalia-texts/text.md`
+- Theophanis the Monk - The Ladder of Divine Graces (single, en) - `sources/orthodox/patristics/theophanis-the-monk/philokalia-the-ladder-of-divine-graces/text.md`
+- Theophilus of Antioch - To Autolycus (chapters, en) - `sources/orthodox/patristics/theophilus-of-antioch/to-autolycus/chapters/chapter_001.md`
+
+## received_texts
+
+- Received Apostolic Fathers collection - Didache (chapters, en) - `sources/orthodox/received_texts/apostolic-fathers/didache/chapters/chapter_001.md`
+- Received Church text - Apostolic Canons (chapters, en) - `sources/orthodox/received_texts/canons/apostolic-canons/chapters/chapter_001.md`
+- Received Church text - Apostolic Constitutions (chapters, en) - `sources/orthodox/received_texts/canons/apostolic-constitutions/chapters/chapter_001.md`
+- Received Church text - Canons of the Seven Ecumenical Councils (chapters, en) - `sources/orthodox/received_texts/councils/canons-seven-ecumenical-councils/chapters/chapter_002.md`
+- Received Church text - Council of Ephesus: Cyril letters and anathemas (chapters, en) - `sources/orthodox/received_texts/councils/council-ephesus-cyril-letters-anathemas/chapters/chapter_001.md`
+- Received Church text - Ecumenical Creeds and Dogmatic Definitions (chapters, en) - `sources/orthodox/received_texts/councils/ecumenical-creeds-and-definitions/chapters/chapter_001.md`
+- Received Church text - Epistle to Diognetus (chapters, en) - `sources/orthodox/received_texts/apostolic-fathers/epistle-to-diognetus/chapters/chapter_001.md`
+- Received Church text - Fragments of Papias (chapters, en) - `sources/orthodox/received_texts/apostolic-fathers/fragments-of-papias/chapters/chapter_001.md`
+- Received Church text - Martyrdom of Polycarp (chapters, en) - `sources/orthodox/received_texts/apostolic-fathers/martyrdom-of-polycarp/chapters/chapter_001.md`
+- Received Church text - Shepherd of Hermas (chapters, en) - `sources/orthodox/received_texts/apostolic-fathers/shepherd-of-hermas/chapters/chapter_001.md`
+- Received Liturgical text - The Divine Liturgy of James the Holy Apostle and Brother of the Lord (chapters, en) - `sources/orthodox/received_texts/liturgical/divine-liturgy-of-st-james/chapters/chapter_001.md`
+- Received Liturgical text - The Divine Liturgy of the Holy Apostle and Evangelist Mark (chapters, en) - `sources/orthodox/received_texts/liturgical/divine-liturgy-of-st-mark/chapters/chapter_001.md`
+- Received Liturgical text - The Liturgy of the Blessed Apostles (chapters, en) - `sources/orthodox/received_texts/liturgical/liturgy-of-the-blessed-apostles/chapters/chapter_001.md`

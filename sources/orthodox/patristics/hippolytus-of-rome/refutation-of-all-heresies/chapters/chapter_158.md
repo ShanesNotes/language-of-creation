@@ -1,0 +1,18 @@
+---
+title: The System of Cerinthus Concerning Christ.
+author: Hippolytus of Rome
+work: Refutation of All Heresies
+source: ANF05 (CCEL public-domain source layer)
+source_url: https://ccel.org/ccel/schaff/anf05.iii.iii.v.xxii.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-26T04:02:58Z'
+no_ingestion_performed: true
+sequence: 158
+---
+
+# The System of Cerinthus Concerning Christ.
+
+Chapter XXI.—The System of Cerinthus Concerning Christ.
+
+But a certain Cerinthus, himself being disciplined in the teaching of the Egyptians, asserted that the world was not made by the primal Deity, but by some virtue which was an offshoot from that Power which is above all things, and which (yet) is ignorant of the God that is above all. And he supposed that Jesus was not generated from a virgin, but that he was born son of Joseph and Mary, just in a manner similar with the rest of men, and that (Jesus) was more just and more wise (than all the human race). And (Cerinthus alleges) that, after the baptism (of our Lord), Christ in form of a dove came down upon him, from that absolute sovereignty which is above all things. And then, (according to this heretic,) Jesus proceeded to preach the unknown Father, and in attestation (of his mission) to work miracles. It was, however, (the opinion of Cerinthus,) that ultimately Christ departed from Jesus, and that Jesus suffered and rose again; whereas that Christ, being spiritual, remained beyond the possibility of suffering.

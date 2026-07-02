@@ -1,0 +1,16 @@
+---
+title: Chapter XIX.—Accurate Account of the Deluge.
+author: Theophilus of Antioch
+work: To Autolycus
+source: ANF02 (CCEL public-domain source layer)
+source_url: https://ccel.org/ccel/schaff/anf02.iv.ii.iii.xix.html
+status: cleaned
+cleanup_status: archive_cleaned
+cleaned_at: '2026-05-26T03:55:31Z'
+no_ingestion_performed: true
+sequence: 52
+---
+
+# Chapter XIX.—Accurate Account of the Deluge.
+
+And neither does he make out that there was a second flood: on the contrary, he said that never again would there be a flood of water on the world; as neither indeed has there been, nor ever shall be. And he says that eight human beings were preserved in the ark, in that which had been prepared by God’s direction, not by Deucalion, but by Noah; which Hebrew word means in English “rest,” as we have elsewhere shown that Noah, when he announced to the men then alive that there was a flood coming, prophesied to them, saying, Come thither, God calls you to repentance. On this account he was fitly called Deucalion. And this Noah had three sons (as we mentioned in the second book), whose names were Shem, and Ham, and Japhet; and these had three wives, one wife each; each man and his wife. This man some have surnamed Eunuchus. All the eight persons, therefore, who were found in the ark were preserved. And Moses showed that the flood lasted forty days and forty nights, torrents pouring from heaven, and from the fountains of the deep breaking up, so that the water overtopped every high hill 15 cubits. And thus the race of all the men that then were was destroyed, and those only who were protected in the ark were saved; and these, we have already said, were eight. And of the ark, the remains are to this day to be seen in the Arabian mountains. This, then, is in sum the history of the deluge.

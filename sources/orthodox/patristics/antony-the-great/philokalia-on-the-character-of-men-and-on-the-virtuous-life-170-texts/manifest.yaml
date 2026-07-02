@@ -1,0 +1,78 @@
+saint: Antony the Great
+saint_slug: antony-the-great
+recognized_by_evidence:
+- source: The Philokalia received Orthodox anthology source page/table of contents
+  url: https://jbt.name/library/orthodoxy/philokalia.pdf.html
+  accessed_at: '2026-05-24'
+  evidence: The local source attributes this bounded work to Antony the Great; authorship tier records direct/traditional/received
+    status.
+authorship_tier: tier_b_traditional
+work_title: 'On the Character of Men and on the Virtuous Life: 170 Texts'
+work_slug: philokalia-on-the-character-of-men-and-on-the-virtuous-life-170-texts
+genre: ascetical_text
+language_original: grc
+language_text: en
+translator: G. E. H. Palmer, Philip Sherrard, Kallistos Ware
+edition: 'The Philokalia: The Complete Text, English translation; Archive.org PDF/text derivatives'
+translation_context: Philokalia English translation; user rights approved; translator/editorial material separated
+  from promoted body
+source_urls:
+- https://jbt.name/library/orthodoxy/philokalia.pdf.html
+- https://archive.org/details/Philokalia-TheCompleteText
+download_urls:
+- https://archive.org/download/Philokalia-TheCompleteText/Philokalia-Complete-Text.pdf
+- https://archive.org/download/Philokalia-TheCompleteText/Philokalia-Complete-Text_djvu.txt
+- https://archive.org/download/Philokalia-TheCompleteText/Philokalia-Complete-Text.epub
+- https://archive.org/metadata/Philokalia-TheCompleteText
+accessed_at: '2026-05-24'
+rights_status: user_rights_approved
+source_trust_tier: 2
+file_layout: single
+raw_files:
+- path: .local/patristics_raw/g010/philokalia/philokalia-complete-text.pdf
+  sha256: 05474282931ba7adee62ee6691a5002e4784f206c56281cc9d146367146ba74d
+  bytes: 5723522
+- path: .local/patristics_raw/g010/philokalia/philokalia-complete-text-djvu.txt
+  sha256: 14c2d68f33279916ed3b3aad847b19c1ad478234c0b0e8b6dd205cf4e72e2eef
+  bytes: 3816178
+- path: .local/patristics_raw/g010/philokalia/source-page.html
+  sha256: faebece94e40818f01456acd2e3ab98d6df234d40bacb954cfb3da134b40f08f
+  bytes: 6523
+- path: .local/patristics_raw/g010/archive-metadata/philokalia-metadata.json
+  sha256: 5b39ee19295c774baceba99bfde61dd8480c8a3a5a02795cb8c08cc4a001e874
+  bytes: 11830
+- path: .local/patristics_raw/g012/philokalia/Philokalia-Complete-Text.epub
+  sha256: 832a68c04e196aa66999aef057af24b3ac03a7ad7a801127664211683bac535f
+  bytes: 2286788
+- path: .local/patristics_raw/g012/philokalia/philokalia-pdftotext-layout.txt
+  sha256: 25562fbd26265e3b00098944b71fed10671a0dc02e29d74dfc92967bcd9489c3
+  bytes: 4033236
+- path: .local/patristics_raw/g012/philokalia/philokalia-pdftotext-layout-deduped.txt
+  sha256: 5af22926980bae0e54898721180b1e80bfcdcb15a74deab26d77208ed7fd9c14
+  bytes: 3836722
+cleaned_files:
+- path: text.md
+  sha256: a8df5532706d58fcbe72134c67a1c6102719418a1ccaa7ed0f2991e9f63c471e
+- path: notes.md
+  sha256: 6a31f8a1c15f835e55165dc39be013b366ac1dec7765f8b8bc4545c30d899bbd
+cleanup_status: cleaned
+cleanup_operations:
+- archive_org_pdf_and_derivatives_retained_as_local_provenance
+- pdftotext_layout_derived_source_created
+- known_duplicate_gregory_sinai_page_run_removed_before_segmentation
+- per_author_per_work_boundaries_split_from_source_contents
+- page_markers_and_repeated_headers_removed
+- editorial_intro_contents_and_source_notices_separated_to_notes_policy
+- conservative_ocr_artifact_repairs
+- markdown_normalized
+notes_policy: translator/editorial introductions, source notices, anthology contents, and page headers separated;
+  cleaned body text only in text.md
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+candidate_id: CAND-0033
+philokalia_volume: 1
+source_start_page: 329
+source_end_before: intro/contents marker [V2] 13
+attribution_note: Philokalia received collection attribution; promoted as a bounded anthology work.
+generated_at: '2026-05-24T15:55:37Z'

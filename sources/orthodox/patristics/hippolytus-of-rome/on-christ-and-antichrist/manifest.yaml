@@ -1,0 +1,53 @@
+saint: Hippolytus of Rome
+saint_slug: hippolytus-of-rome
+recognized_by_evidence:
+- source: OCA Lives of the Saints / G004 backlog audit
+  url: https://www.oca.org/saints/lives
+  accessed_at: '2026-05-26'
+  evidence: Candidate was retained in the Orthodox patristic backlog and classified ready_source_spec
+    before this declaration wave; exact saint-page refinement is deferred to source-depth review.
+authorship_tier: tier_a_direct
+work_title: On Christ and Antichrist
+work_slug: on-christ-and-antichrist
+genre: eschatological_treatise
+language_original: grc
+language_text: en
+translator: ANF editors
+edition: ANF05 (CCEL public-domain source layer)
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/anf05.toc.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/anf05/cache/anf05.pdf
+source_page_count: 1
+source_page_sha256: e4dd0723874b90cf39fb42648d64e0b351854e62979c471a65c4168745a31bac
+source_pages:
+- title: Treatise on Christ and Antichrist.
+  url: https://ccel.org/ccel/schaff/anf05.iii.iv.ii.i.html
+accessed_at: '2026-05-26'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/G006-WAVE-A-ANF05-HIPPOLYTUS-CYPRIAN-CCEL/patristics/hippolytus-of-rome/on-christ-and-antichrist/raw_manifest.json
+  sha256: a906954e54fff3c90e80109ec8d68a5753c35352f4d8b860c9a0aa4d10a19b1d
+  bytes: 520
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: cd58015cd0a877d45572473668f64000b59b362fa06abeab2f9d7297679c1afd
+- path: notes.md
+  sha256: 19e074c7968296a3b181145bc56a0c375cb21b27e0043bb1acf4bd984e39d1b9
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- notes_separated
+- markdown_normalized
+- manifest_added
+notes_policy: translator/editor notes separated
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Ready source-spec candidate from https://ccel.org/ccel/schaff/anf05.toc.html; declaration
+  only in G006, with no campaign execution or source-body ingestion.
+generated_at: '2026-05-26T04:02:58Z'
