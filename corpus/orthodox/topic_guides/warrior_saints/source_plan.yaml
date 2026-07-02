@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "anglo_saxon_candidate_review_committed_and_pushed"
+status: "ruler_warrior_recognition_committed_and_pushed"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -178,6 +178,25 @@ chunks:
       - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
       - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
     commit_message: "Add Anglo-Saxon warrior saint candidates"
+
+  - chunk_id: "warrior-saints-010"
+    title: "Right-believing ruler-warrior recognition review"
+    status: "committed_and_pushed"
+    deliverables:
+      - "Recognition-only route for Alexander Nevsky from OCA."
+      - "Recognition/calendar route for Dmitri Donskoy from Azbyka."
+      - "Category-boundary note separating ruler-defenders from military martyrs."
+      - "Updated source-target rows for Alexander Nevsky and Dmitri Donskoy."
+    blockers:
+      - "OCA body text remains all-rights-reserved."
+      - "Azbyka body text rights are unverified; use as recognition/source-discovery route only."
+      - "Official ROC 1988 canonization records for Dmitri remain a future primary-source target."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add ruler warrior saint recognition routes"
 
 remote_publish_note:
   requested_policy: "Commit and push after each chunk."
