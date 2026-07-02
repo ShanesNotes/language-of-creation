@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "david_patristic_extension_routes_committed_and_pushed"
+status: "christopher_cynocephalus_routes_committed_and_pushed"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -232,6 +232,24 @@ chunks:
       - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
       - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
     commit_message: "Add David patristic extension routes"
+
+  - chunk_id: "warrior-saints-013"
+    title: "St Christopher Cynocephalus source stratification"
+    status: "committed_and_pushed"
+    deliverables:
+      - "Machine-readable route rows separating OCA recognition, Greek martyrdom candidate, early Latin candidate, apocryphal Christomaios witnesses, Coptic/Ethiopic synaxarion routes, and Walter of Speyer parallel witness."
+      - "Explicit rights and scope cautions for dog-headed/Cynocephalus material."
+      - "corpus/orthodox/topic_guides/warrior_saints/christopher_cynocephalus_source_routes.jsonl"
+    blockers:
+      - "OCA Christopher body text remains all-rights-reserved recognition evidence only."
+      - "Direct Greek and Latin Christopher bodies have not yet been fetched or manifested."
+      - "Christomaios/apocryphal Acts material is background/parallel, not a direct Orthodox Christopher life."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add Christopher cynocephalus source routes"
 
 remote_publish_note:
   requested_policy: "Commit and push after each chunk."

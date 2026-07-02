@@ -26,6 +26,9 @@ Files:
 - `david_patristic_extension_routes.jsonl` - supplementary prepared local
   routes for Davidic repentance, psalmody, unity, mercy, and kingship/order
   boundaries.
+- `christopher_cynocephalus_source_routes.jsonl` - source-stratified routes for
+  St Christopher's dog-headed / Cynocephalus tradition and related public-domain
+  body candidates.
 - `body_witness_review.jsonl` - rights-aware review ledger for body-text
   candidates not yet safe to ingest, plus local excerpt witnesses.
 - `liturgical_source_campaign.jsonl` - Synaxis, Menaion, and service-text
