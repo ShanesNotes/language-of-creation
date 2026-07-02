@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "david_scripture_navigation_validated_pending_commit"
+status: "body_witness_review_validated_pending_commit"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -60,7 +60,7 @@ chunks:
 
   - chunk_id: "warrior-saints-003"
     title: "David and Psalter source acquisition"
-    status: "validated_pending_commit"
+    status: "committed_and_pushed"
     deliverables:
       - "David-only local Scripture navigation index."
       - "Public-domain review for Athanasius Letter to Marcellinus and patristic Psalm homilies."
@@ -116,6 +116,23 @@ chunks:
       - "Rights-clear service text imports where permitted."
     blockers:
       - "Modern service PDFs require explicit license or local-only handling."
+
+  - chunk_id: "warrior-saints-007"
+    title: "Body witness review and local excerpt routes"
+    status: "validated_pending_commit"
+    deliverables:
+      - "Rights-aware body witness review ledger for Forty Martyrs, Athanasius Letter to Marcellinus, and Basil Psalter homilies."
+      - "Local prepared excerpt routes for John of Damascus preserving Basil Forty Martyrs testimony."
+      - "Local prepared excerpt route for Peter of Damaskos citing Basil on the Forty Martyrs."
+      - "Explicit source-target rows for direct and parallel Forty Martyrs body candidates."
+    blockers:
+      - "Do not ingest direct Basil, Gregory, Ephrem, Sozomen, or Aelfric bodies until edition and rights are verified."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add warrior saints body witness review"
 
 remote_publish_note:
   requested_policy: "Commit and push after each chunk."

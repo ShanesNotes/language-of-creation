@@ -20,6 +20,8 @@ Files:
   martyrdom, and soldier language.
 - `prepared_witness_routes.jsonl` - curated reading routes into prepared local
   source bodies for David, martyr warfare, and military-authority material.
+- `body_witness_review.jsonl` - rights-aware review ledger for body-text
+  candidates not yet safe to ingest, plus local excerpt witnesses.
 - `official_recognition_roster.jsonl` - rights-aware official recognition
   roster for the first ancient military martyr set.
 - `golden_legend_routes.jsonl` - public-domain Western medieval parallel routes
