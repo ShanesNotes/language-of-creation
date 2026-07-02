@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "chunk_003_classics_parallel_validated_pending_commit"
+status: "chunk_005_official_roster_validated_pending_commit"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -70,7 +70,7 @@ chunks:
 
   - chunk_id: "warrior-saints-004"
     title: "St Christopher and St George source bodies"
-    status: "validated_pending_commit"
+    status: "committed_and_pushed"
     deliverables:
       - "Official recognition evidence rows for Christopher and George."
       - "Rights-reviewed body source candidates, preferably Orthodox synaxarion or menaion witnesses."
@@ -88,11 +88,18 @@ chunks:
 
   - chunk_id: "warrior-saints-005"
     title: "Ancient military martyr roster"
-    status: "planned"
+    status: "validated_pending_commit"
     deliverables:
       - "Demetrius, Theodore Stratelates, Theodore Tyro, Mercurius, Procopius, Menas, Eustathius, Forty Martyrs, Andrew Stratelates, and Nestor reviewed as separate target rows."
       - "Official recognition source links and rights review for each."
+      - "corpus/orthodox/topic_guides/warrior_saints/official_recognition_roster.jsonl"
       - "Manifest-backed imports only for rights-clear bodies."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add ancient military martyr recognition roster"
 
   - chunk_id: "warrior-saints-006"
     title: "Liturgical and hymnographic witnesses"

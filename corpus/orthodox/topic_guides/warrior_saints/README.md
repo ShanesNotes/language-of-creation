@@ -18,6 +18,8 @@ Files:
   martyrdom, and soldier language.
 - `prepared_witness_routes.jsonl` - curated reading routes into prepared local
   source bodies for David, martyr warfare, and military-authority material.
+- `official_recognition_roster.jsonl` - rights-aware official recognition
+  roster for the first ancient military martyr set.
 - `golden_legend_routes.jsonl` - public-domain Western medieval parallel routes
   for St George and St Christopher in the copied Classics witness.
 - `../../../../sources/orthodox/reference/source_targets/warrior_saints.jsonl`
