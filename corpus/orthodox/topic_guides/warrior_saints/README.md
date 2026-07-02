@@ -23,6 +23,9 @@ Files:
 - `patristic_excerpt_routes.jsonl` - fine-grained local routes into indirect
   patristic excerpt witnesses, especially Basil material preserved by John of
   Damascus and Peter of Damaskos.
+- `david_patristic_extension_routes.jsonl` - supplementary prepared local
+  routes for Davidic repentance, psalmody, unity, mercy, and kingship/order
+  boundaries.
 - `body_witness_review.jsonl` - rights-aware review ledger for body-text
   candidates not yet safe to ingest, plus local excerpt witnesses.
 - `liturgical_source_campaign.jsonl` - Synaxis, Menaion, and service-text

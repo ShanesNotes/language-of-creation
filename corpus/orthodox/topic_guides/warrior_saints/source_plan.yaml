@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "patristic_excerpt_routes_committed_and_pushed"
+status: "david_patristic_extension_routes_committed_and_pushed"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -215,6 +215,23 @@ chunks:
       - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
       - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
     commit_message: "Add patristic excerpt warrior saint routes"
+
+  - chunk_id: "warrior-saints-012"
+    title: "David patristic extension routes"
+    status: "committed_and_pushed"
+    deliverables:
+      - "Supplementary prepared local routes for David in Apostolic Constitutions, Divine Liturgy of St Mark, Clement, Cyprian, Chrysostom, Cassian, and Gregory of Nyssa."
+      - "Non-verbatim route values for Davidic repentance, psalmody, unity, mercy, pastoral grief, and royal-priestly boundary cases."
+      - "corpus/orthodox/topic_guides/warrior_saints/david_patristic_extension_routes.jsonl"
+    blockers:
+      - "Rows are navigation and summarization aids, not a new symbolic schema."
+      - "Use local source manifests and exact anchors before quoting any body text."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add David patristic extension routes"
 
 remote_publish_note:
   requested_policy: "Commit and push after each chunk."
