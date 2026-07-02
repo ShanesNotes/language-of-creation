@@ -24,6 +24,8 @@ Files:
   candidates not yet safe to ingest, plus local excerpt witnesses.
 - `liturgical_source_campaign.jsonl` - Synaxis, Menaion, and service-text
   source campaign rows with strict body-ingestion blockers.
+- `anglo_saxon_source_candidates.jsonl` - public-domain candidate routes for
+  Old English / Anglo-Saxon St George and Forty Soldiers material.
 - `official_recognition_roster.jsonl` - rights-aware official recognition
   roster for the first ancient military martyr set.
 - `golden_legend_routes.jsonl` - public-domain Western medieval parallel routes

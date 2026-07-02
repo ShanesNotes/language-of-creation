@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "golden_legend_warrior_expansion_committed_and_pushed"
+status: "anglo_saxon_candidate_review_committed_and_pushed"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -160,6 +160,24 @@ chunks:
       - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
       - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
     commit_message: "Add Golden Legend warrior saint routes"
+
+  - chunk_id: "warrior-saints-009"
+    title: "Anglo-Saxon public-domain candidate review"
+    status: "committed_and_pushed"
+    deliverables:
+      - "Candidate route for Aelfric/Skeat Forty Soldiers."
+      - "Candidate route for Hardwick's Anglo-Saxon Passion of St George."
+      - "ROEP context row for Aelfric warrior-saint source discovery."
+      - "Updated source-target and body-review rows with source access blockers."
+    blockers:
+      - "HathiTrust catalog routes were identified, but scans/text were not fetched in this pass."
+      - "Old English witnesses are parallel Western/English reception, not Orthodox governing witnesses."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add Anglo-Saxon warrior saint candidates"
 
 remote_publish_note:
   requested_policy: "Commit and push after each chunk."
