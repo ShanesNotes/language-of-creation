@@ -10,7 +10,7 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
 | --- | --- | --- |
 | patristics | 154 | Saint-authored, saint-attributed, and traditional patristic works |
 | received_texts | 13 | Conciliar, canonical, apostolic-fathers, and liturgical received texts |
-| classics_witnesses | 16 | Public Classics work records copied as Orthodox/patristic parallel witnesses |
+| classics_witnesses | 17 | Public Classics work records copied as Orthodox/patristic parallel witnesses |
 | legacy_fathers | 4 | Legacy OPA Fathers extraction directories preserved as source witnesses |
 | reference | 30 | Reference, liturgical, prayer, lectionary, and glossary files |
 | osb_study | 168 | OSB footnotes, articles, and lectionary notes |
@@ -25,11 +25,12 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
     "tier_b_supporting": 16,
     "tier_b_traditional": 48,
     "tier_c_received_collection": 14,
-    "tier_d_conciliar_received": 5
+    "tier_d_conciliar_received": 5,
+    "topic_parallel_hagiography_non_governing": 1
   },
   "by_file_layout": {
     "chapters": 98,
-    "single": 85
+    "single": 86
   },
   "by_genre": {
     "anthropological_treatise": 1,
@@ -64,6 +65,7 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
     "fragment_collection": 2,
     "greek": 14,
     "hagiographic_life": 1,
+    "hagiography": 1,
     "historical_treatise": 1,
     "homily": 3,
     "homily_collection": 1,
@@ -97,17 +99,17 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
     "treatise_collection": 1
   },
   "by_lane": {
-    "classics_witnesses": 16,
+    "classics_witnesses": 17,
     "patristics": 154,
     "received_texts": 13
   },
   "by_language_text": {
-    "en": 166,
+    "en": 167,
     "grc": 17
   },
   "by_rights_status": {
     "cleared_public_domain": 90,
-    "public_full_download_local_use": 16,
+    "public_full_download_local_use": 17,
     "user_rights_approved": 77
   },
   "export_inventory": {
@@ -121,10 +123,10 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
   "legacy_fathers_files": 101,
   "legacy_fathers_work_dirs": 4,
   "osb_study_files": 168,
-  "records": 183,
+  "records": 184,
   "reference_files": 30,
   "source_root": "sources/orthodox",
-  "unique_saints_or_received_sources": 59
+  "unique_saints_or_received_sources": 60
 }
 ```
 

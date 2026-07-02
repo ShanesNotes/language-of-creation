@@ -196,6 +196,10 @@
 
 - On Guarding the Intellect: 27 Texts (patristics, tier_b_traditional, user_rights_approved) - `sources/orthodox/patristics/isaiah-the-solitary/philokalia-on-guarding-the-intellect-27-texts/manifest.yaml`
 
+## Jacobus de Voragine
+
+- The Golden Legend (Legenda Aurea) (classics_witnesses, topic_parallel_hagiography_non_governing, public_full_download_local_use) - `sources/orthodox/classics_witnesses/works/medieval/latin/jacobus-de-voragine/the-golden-legend/manifest.yaml`
+
 ## John Cassian
 
 - Institutes and Conferences (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/john-cassian/institutes-and-conferences/manifest.yaml`

@@ -18,6 +18,8 @@ Files:
   martyrdom, and soldier language.
 - `prepared_witness_routes.jsonl` - curated reading routes into prepared local
   source bodies for David, martyr warfare, and military-authority material.
+- `golden_legend_routes.jsonl` - public-domain Western medieval parallel routes
+  for St George and St Christopher in the copied Classics witness.
 - `../../../../sources/orthodox/reference/source_targets/warrior_saints.jsonl`
   - source-target ledger for David, Christopher, George, and warrior-saint
   acquisition.
@@ -29,4 +31,6 @@ Boundaries:
   this guide.
 - Do not ingest all-rights-reserved saint-life body text. Use those rows as
   recognition evidence only.
+- Treat Golden Legend material as parallel Western hagiography, not Orthodox
+  governing witness.
 - Cite prepared local source paths and manifests when using body text.

@@ -12,6 +12,7 @@
 - Gregory Palamas - The Triads (In Defense of the Holy Hesychasts) (single, en) - `sources/orthodox/classics_witnesses/works/medieval/greek/gregory-palamas/gregory-palamas-triads/text.md`
 - Gregory of Nyssa - The Life of Moses (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/gregory-of-nyssa/the-life-of-moses/text.md`
 - Irenaeus of Lyons - Against Heresies (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/irenaeus-of-lyons/against-heresies/text.md`
+- Jacobus de Voragine - The Golden Legend (Legenda Aurea) (single, en) - `sources/orthodox/classics_witnesses/works/medieval/latin/jacobus-de-voragine/the-golden-legend/text.md`
 - John Chrysostom - On the Priesthood (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/john-chrysostom/on-the-priesthood/text.md`
 - John Climacus - The Ladder of Divine Ascent (single, en) - `sources/orthodox/classics_witnesses/works/medieval/greek/john-climacus/the-ladder-of-divine-ascent/text.md`
 - John of Damascus - An Exact Exposition of the Orthodox Faith (single, en) - `sources/orthodox/classics_witnesses/works/medieval/greek/john-of-damascus/an-exact-exposition-of-the-orthodox-faith/text.md`

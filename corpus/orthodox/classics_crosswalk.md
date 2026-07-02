@@ -42,6 +42,7 @@ No Classics text has been copied into `language-of-creation` by this crosswalk.
     "irenaeus-of-lyons": 2,
     "isaac-the-syrian": 1,
     "isaiah-the-solitary": 2,
+    "jacobus-de-voragine": 1,
     "john-cassian": 3,
     "john-chrysostom": 9,
     "john-climacus": 2,
@@ -73,19 +74,19 @@ No Classics text has been copied into `language-of-creation` by this crosswalk.
     "theophilus-of-antioch": 1
   },
   "by_depth_gate_status": {
-    "passed": 188
+    "passed": 189
   },
   "by_review_status": {
     "needs_orthodox_scope_and_rights_review": 3,
-    "possible_duplicate_or_parallel_witness": 183,
+    "possible_duplicate_or_parallel_witness": 184,
     "same_author_missing_or_parallel_work": 2
   },
   "by_rights_status": {
     "in_copyright_local_use_only": 4,
-    "public_full_download_local_use": 184
+    "public_full_download_local_use": 185
   },
   "classics_root": "/home/ark/classics/archive/works",
-  "records": 188
+  "records": 189
 }
 ```
 
@@ -200,6 +201,7 @@ No Classics text has been copied into `language-of-creation` by this crosswalk.
 - Isaac the Syrian - Mystic Treatises (public_full_download_local_use, passed) - `/home/ark/classics/archive/works/ancient/syriac/isaac-the-syrian/mystic-treatises/manifest.yaml`
 - Isaiah the Solitary - On Guarding the Intellect: 27 Texts (public_full_download_local_use, passed) - `/home/ark/classics/archive/works/ancient/greek/isaiah-the-solitary/philokalia-on-guarding-the-intellect-27-texts/manifest.yaml`
 - St Isaiah the Solitary - On Guarding the Intellect: Twenty-Seven Texts (public_full_download_local_use, passed) - `/home/ark/classics/archive/works/medieval/greek/isaiah-the-solitary/on-guarding-the-intellect/manifest.yaml`
+- Jacobus de Voragine - The Golden Legend (Legenda Aurea) (public_full_download_local_use, passed) - `/home/ark/classics/archive/works/medieval/latin/jacobus-de-voragine/the-golden-legend/manifest.yaml`
 - John Cassian - Institutes and Conferences (public_full_download_local_use, passed) - `/home/ark/classics/archive/works/ancient/latin/john-cassian/institutes-and-conferences/manifest.yaml`
 - John Cassian - On the Eight Vices (public_full_download_local_use, passed) - `/home/ark/classics/archive/works/ancient/greek/john-cassian/philokalia-on-the-eight-vices/manifest.yaml`
 - John Cassian - On the Holy Fathers of Sketis and on Discrimination (public_full_download_local_use, passed) - `/home/ark/classics/archive/works/ancient/greek/john-cassian/philokalia-on-the-holy-fathers-of-sketis-and-on-discrimination/manifest.yaml`

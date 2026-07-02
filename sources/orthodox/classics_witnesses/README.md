@@ -3,6 +3,11 @@
 Public Orthodox/patristic Work Records copied from `/home/ark/classics` after
 the initial OPA import.
 
+This lane can also hold explicitly marked topic-specific public-domain parallel
+witnesses when a later Orthodox source-prep task needs them. Those records must
+state that they are non-governing for Orthodox recognition, liturgical, and
+interpretive claims.
+
 Selection rule for this pass:
 
 - `corpus/orthodox/classics_crosswalk.jsonl` record had
@@ -19,4 +24,3 @@ Deferred:
 - Modern/devotional Orthodox records remain scope-review candidates.
 - Duplicate/parallel witness classification still needs human or scribe review
   before any records are merged or removed.
-

@@ -1,0 +1,59 @@
+author: Jacobus de Voragine
+author_slug: jacobus-de-voragine
+work_title: The Golden Legend (Legenda Aurea)
+work_slug: the-golden-legend
+tradition: latin
+era: medieval
+genre: hagiography
+language_original: lat
+language_text: en
+inclusion_tier: topic_parallel_hagiography_non_governing
+rights_status: public_full_download_local_use
+source_trust_tier: 2
+source_urls:
+- https://sourcebooks.fordham.edu/basis/goldenlegend/
+cleaned_files:
+- path: text.md
+  sha256: 9214c8d393f34b243896213dc4d4ffba1e8d49b12aa5b3f442e06f85a3d839e4
+  bytes: 3173827
+- path: notes.md
+  sha256: 1b0060e11484ae71d529af4f69bcfd9c92deb2a72f2d483430fd3d36e90802c8
+  bytes: 480
+  role: notes
+cleanup_status: cleaned
+translation_context: western_medieval_public_domain_parallel_witness_non_governing
+notes_policy: source/boilerplate/editorial apparatus in notes.md; text.md contains
+  only frontmatter, heading, and work text
+file_layout: single
+primary_translation:
+  translator: William Caxton
+  translator_slug: william-caxton
+  edition: Temple Classics, ed. F.S. Ellis, 1900 (Caxton's 1483 translation)
+  file_layout: single
+  source_urls:
+  - https://sourcebooks.fordham.edu/basis/goldenlegend/
+  rights_status: public_full_download_local_use
+  source_trust_tier: 2
+  source_evidence: Fordham Internet Medieval Sourcebook full text of Caxton's 1483
+    English translation (Temple Classics ed. F.S. Ellis, 1900), all seven volumes;
+    public domain.
+  cleaned_files:
+  - path: text.md
+    sha256: 9214c8d393f34b243896213dc4d4ffba1e8d49b12aa5b3f442e06f85a3d839e4
+    bytes: 3173827
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files:
+- path: .local/classics_raw/cand-canon-golden-legend/GoldenLegend-Volume1.asp
+  sha256: a955f033dbd526d4917b8bfd31fbf6cf5340c7079315988692a10187de48af07
+  bytes: 3540129
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: topic_guide_parallel_witness
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed
+topic_scope_note: Topic-specific promotion from /home/ark/classics for St George
+  and St Christopher hagiography routes. This is a Western medieval parallel
+  witness and must not govern Orthodox recognition, liturgical, or interpretive
+  claims.
