@@ -1,0 +1,58 @@
+author: Sozomen
+author_slug: sozomen
+record_type: topic_source_prep_body
+work_title: "Ecclesiastical History, Book IX, Chapter 2: Discovery of the Relics of Forty Holy Martyrs"
+work_slug: ecclesiastical-history-forty-martyrs-relics
+tradition: greek
+era: ancient
+genre: church_history_relic_translation
+language_original: grc
+language_text: en
+translator: Chester D. Hartranft
+edition: "Nicene and Post-Nicene Fathers, Second Series, Vol. 2, ed. Philip Schaff and Henry Wace, New York: Christian Literature Publishing Co., 1890"
+inclusion_tier: topic_historical_reception_witness_non_governing
+rights_status: public_domain_npnf_translation_recheck_required
+source_trust_tier: 3
+source_urls:
+  - https://archive.org/details/selectlibraryofn02scha
+  - https://sacred-texts.com/chr/ecf/202/index.htm
+  - https://www.newadvent.org/fathers/26029.htm
+cleaned_files:
+  - path: text.md
+    sha256: c51646dfe0400f31ab0c695415da5d66274b857e47f7ed69d9c6b730dc92b392
+    bytes: 7110
+  - path: notes.md
+    sha256: 594e327e176a094b804635c19659940fcf9109d6ce2cff75afb9f0e05a71c664
+    bytes: 1445
+    role: notes
+cleanup_status: cleaned
+translation_context: public_domain_npnf_church_history_excerpt_for_warrior_saints_source_prep
+notes_policy: source/provenance/editorial cautions in notes.md; text.md contains frontmatter, heading, and chapter text
+file_layout: single
+primary_translation:
+  translator: Chester D. Hartranft
+  translator_slug: chester-d-hartranft
+  edition: "Nicene and Post-Nicene Fathers, Second Series, Vol. 2, ed. Philip Schaff and Henry Wace, New York: Christian Literature Publishing Co., 1890"
+  file_layout: single
+  source_urls:
+    - https://archive.org/details/selectlibraryofn02scha
+    - https://sacred-texts.com/chr/ecf/202/index.htm
+    - https://www.newadvent.org/fathers/26029.htm
+  rights_status: public_domain_npnf_translation_recheck_required
+  source_trust_tier: 3
+  source_evidence: Internet Archive metadata marks the 1890 NPNF2 volume 2 scan not in copyright; Sacred Texts identifies its NPNF2 volume 2 files as CCEL-derived; New Advent identifies the same Hartranft/NPNF2 source while its own revised display page is not the rights basis.
+  cleaned_files:
+    - path: text.md
+      sha256: c51646dfe0400f31ab0c695415da5d66274b857e47f7ed69d9c6b730dc92b392
+      bytes: 7110
+translation_witnesses: []
+original_witness_policy: deferred
+original_witnesses: []
+raw_files: []
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: topic_guide_historical_reception_witness
+indexing_note: Kept under sources/orthodox/reference/topic_bodies rather than a counted manifest lane because this is a topic source-prep body with scan recheck still required.
+citation_scheme: repo_path#heading_or_chapter
+depth_gate_status: passed_with_scan_recheck_required
+topic_scope_note: Topic-specific source-prep import for the Forty Holy Martyrs of Sebaste. This is a church-history relic-translation witness, not an Orthodox recognition source, not a primary martyr act, and not a liturgical/service witness.

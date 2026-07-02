@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "christopher_cynocephalus_routes_committed_and_pushed"
+status: "sozomen_forty_martyrs_relic_witness_committed_and_pushed"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -11,7 +11,7 @@ clean_room_boundary:
     - "embeddings"
     - "R1 extraction"
     - "production retrieval chunks"
-  body_text_rule: "Only ingest full source bodies through manifest-backed lanes after rights and provenance are verified."
+  body_text_rule: "Only ingest full source bodies through manifest-backed lanes after rights and provenance are verified; topic source-prep bodies with recheck cautions must stay under reference/topic_bodies."
 
 llm_optimization:
   record_style:
@@ -250,6 +250,25 @@ chunks:
       - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
       - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
     commit_message: "Add Christopher cynocephalus source routes"
+
+  - chunk_id: "warrior-saints-014"
+    title: "Sozomen Forty Martyrs relic witness"
+    status: "committed_and_pushed"
+    deliverables:
+      - "Local topic source-prep body for Sozomen, Ecclesiastical History IX.2, on the discovery and translation of the Forty Martyrs' relics."
+      - "Route rows linking the witness into the warrior-saints LLM guide, source targets, local witness index, and body review ledger."
+      - "Recheck cautions separating public-domain NPNF provenance from high-precision scan/OCR verification."
+      - "sources/orthodox/reference/topic_bodies/warrior_saints/sozomen-forty-martyrs-relics/"
+      - "corpus/orthodox/topic_guides/warrior_saints/sozomen_forty_martyrs_relic_routes.jsonl"
+    blockers:
+      - "This is a church-history relic reception witness, not the primary martyr act, Basil homily, Gregory discourse, Ephrem hymn, or Menaion service."
+      - "Text should be rechecked against the Internet Archive scan or CCEL/Sacred Texts XML before public-edition or high-precision quotation use."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add Sozomen Forty Martyrs relic witness"
 
 remote_publish_note:
   requested_policy: "Commit and push after each chunk."

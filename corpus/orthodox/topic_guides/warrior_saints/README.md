@@ -23,6 +23,9 @@ Files:
 - `patristic_excerpt_routes.jsonl` - fine-grained local routes into indirect
   patristic excerpt witnesses, especially Basil material preserved by John of
   Damascus and Peter of Damaskos.
+- `sozomen_forty_martyrs_relic_routes.jsonl` - prepared local church-history
+  route for Sozomen's account of the discovery and translation of Forty
+  Martyrs relics.
 - `david_patristic_extension_routes.jsonl` - supplementary prepared local
   routes for Davidic repentance, psalmody, unity, mercy, and kingship/order
   boundaries.
@@ -59,4 +62,5 @@ Boundaries:
   local-only handling are explicit.
 - Treat Golden Legend material as parallel Western hagiography, not Orthodox
   governing witness.
-- Cite prepared local source paths and manifests when using body text.
+- Cite prepared local source paths, manifests, or `source_prep.yaml` records
+  when using body text.
