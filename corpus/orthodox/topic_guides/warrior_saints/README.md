@@ -22,6 +22,8 @@ Files:
   source bodies for David, martyr warfare, and military-authority material.
 - `body_witness_review.jsonl` - rights-aware review ledger for body-text
   candidates not yet safe to ingest, plus local excerpt witnesses.
+- `liturgical_source_campaign.jsonl` - Synaxis, Menaion, and service-text
+  source campaign rows with strict body-ingestion blockers.
 - `official_recognition_roster.jsonl` - rights-aware official recognition
   roster for the first ancient military martyr set.
 - `golden_legend_routes.jsonl` - public-domain Western medieval parallel routes
@@ -39,6 +41,8 @@ Boundaries:
   recognition evidence only.
 - Do not republish local OSB verse text from the David Scripture navigation
   rows; they are pointers into the private Scripture mirror.
+- Do not scrape or ingest modern liturgical service PDFs unless rights and
+  local-only handling are explicit.
 - Treat Golden Legend material as parallel Western hagiography, not Orthodox
   governing witness.
 - Cite prepared local source paths and manifests when using body text.
