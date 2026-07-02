@@ -16,6 +16,8 @@ Files:
 - `source_plan.yaml` - chunked acquisition plan and validation gates.
 - `local_witness_index.jsonl` - already-local witnesses relevant to David,
   martyrdom, and soldier language.
+- `prepared_witness_routes.jsonl` - curated reading routes into prepared local
+  source bodies for David, martyr warfare, and military-authority material.
 - `../../../../sources/orthodox/reference/source_targets/warrior_saints.jsonl`
   - source-target ledger for David, Christopher, George, and warrior-saint
   acquisition.
@@ -28,4 +30,3 @@ Boundaries:
 - Do not ingest all-rights-reserved saint-life body text. Use those rows as
   recognition evidence only.
 - Cite prepared local source paths and manifests when using body text.
-

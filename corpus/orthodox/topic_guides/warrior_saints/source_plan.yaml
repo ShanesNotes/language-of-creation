@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "validated_pending_commit"
+status: "chunk_002_validated_pending_commit"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -30,7 +30,7 @@ llm_optimization:
 chunks:
   - chunk_id: "warrior-saints-001"
     title: "Target guide and local witness index"
-    status: "validated_pending_commit"
+    status: "committed_and_pushed"
     deliverables:
       - "sources/orthodox/reference/source_targets/warrior_saints.jsonl"
       - "sources/orthodox/reference/source_targets/README.md"
@@ -44,6 +44,21 @@ chunks:
     commit_message: "Add warrior saints source target guide"
 
   - chunk_id: "warrior-saints-002"
+    title: "Prepared local witness route expansion"
+    status: "validated_pending_commit"
+    deliverables:
+      - "Curated route rows for David in Chrysostom, Maximus, Desert Fathers, Ephrem, Cyril, and received texts."
+      - "Curated route rows for martyr warfare language in Cyprian and Martyrdom of Polycarp."
+      - "Curated route rows for Basil's letters to or about military authority."
+      - "corpus/orthodox/topic_guides/warrior_saints/prepared_witness_routes.jsonl"
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add warrior saints prepared witness routes"
+
+  - chunk_id: "warrior-saints-003"
     title: "David and Psalter source acquisition"
     status: "planned"
     deliverables:
@@ -53,7 +68,7 @@ chunks:
     blockers:
       - "Do not ingest modern copyrighted Psalm commentary translations."
 
-  - chunk_id: "warrior-saints-003"
+  - chunk_id: "warrior-saints-004"
     title: "St Christopher and St George source bodies"
     status: "planned"
     deliverables:
@@ -63,7 +78,7 @@ chunks:
     blockers:
       - "OCA saint-life pages are recognition evidence only unless permission changes."
 
-  - chunk_id: "warrior-saints-004"
+  - chunk_id: "warrior-saints-005"
     title: "Ancient military martyr roster"
     status: "planned"
     deliverables:
@@ -71,7 +86,7 @@ chunks:
       - "Official recognition source links and rights review for each."
       - "Manifest-backed imports only for rights-clear bodies."
 
-  - chunk_id: "warrior-saints-005"
+  - chunk_id: "warrior-saints-006"
     title: "Liturgical and hymnographic witnesses"
     status: "planned"
     deliverables:
