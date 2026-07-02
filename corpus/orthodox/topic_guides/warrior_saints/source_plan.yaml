@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "chunk_005_official_roster_validated_pending_commit"
+status: "david_scripture_navigation_validated_pending_commit"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -60,13 +60,19 @@ chunks:
 
   - chunk_id: "warrior-saints-003"
     title: "David and Psalter source acquisition"
-    status: "planned"
+    status: "validated_pending_commit"
     deliverables:
       - "David-only local Scripture navigation index."
       - "Public-domain review for Athanasius Letter to Marcellinus and patristic Psalm homilies."
       - "Additional local patristic David witness rows with exact anchors."
     blockers:
       - "Do not ingest modern copyrighted Psalm commentary translations."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add David Scripture navigation index"
 
   - chunk_id: "warrior-saints-004"
     title: "St Christopher and St George source bodies"
@@ -88,7 +94,7 @@ chunks:
 
   - chunk_id: "warrior-saints-005"
     title: "Ancient military martyr roster"
-    status: "validated_pending_commit"
+    status: "committed_and_pushed"
     deliverables:
       - "Demetrius, Theodore Stratelates, Theodore Tyro, Mercurius, Procopius, Menas, Eustathius, Forty Martyrs, Andrew Stratelates, and Nestor reviewed as separate target rows."
       - "Official recognition source links and rights review for each."

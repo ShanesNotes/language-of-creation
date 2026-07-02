@@ -14,6 +14,8 @@ It is optimized for agents and LLM workflows by separating:
 Files:
 
 - `source_plan.yaml` - chunked acquisition plan and validation gates.
+- `david_scripture_navigation.jsonl` - local-use Scripture routes for David
+  narratives and Davidic Psalter superscriptions.
 - `local_witness_index.jsonl` - already-local witnesses relevant to David,
   martyrdom, and soldier language.
 - `prepared_witness_routes.jsonl` - curated reading routes into prepared local
@@ -33,6 +35,8 @@ Boundaries:
   this guide.
 - Do not ingest all-rights-reserved saint-life body text. Use those rows as
   recognition evidence only.
+- Do not republish local OSB verse text from the David Scripture navigation
+  rows; they are pointers into the private Scripture mirror.
 - Treat Golden Legend material as parallel Western hagiography, not Orthodox
   governing witness.
 - Cite prepared local source paths and manifests when using body text.
