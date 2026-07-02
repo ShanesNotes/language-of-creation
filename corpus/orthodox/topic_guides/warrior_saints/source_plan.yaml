@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "liturgical_source_campaign_committed_and_pushed"
+status: "golden_legend_warrior_expansion_committed_and_pushed"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -143,6 +143,23 @@ chunks:
       - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
       - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
     commit_message: "Add warrior saints body witness review"
+
+  - chunk_id: "warrior-saints-008"
+    title: "Golden Legend warrior-saint parallel route expansion"
+    status: "committed_and_pushed"
+    deliverables:
+      - "Parallel Golden Legend routes for Demetrius, Eustace/Placidus, and Theodore."
+      - "Matching source-target rows with Orthodox-governing cautions."
+      - "Updated Golden Legend manifest topic scope note."
+    blockers:
+      - "These are Western medieval parallel witnesses, not Orthodox source bodies."
+      - "The Golden Legend Theodore heading is generic and needs identity caution before mapping to Tyro."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add Golden Legend warrior saint routes"
 
 remote_publish_note:
   requested_policy: "Commit and push after each chunk."

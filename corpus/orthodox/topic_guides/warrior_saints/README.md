@@ -27,7 +27,8 @@ Files:
 - `official_recognition_roster.jsonl` - rights-aware official recognition
   roster for the first ancient military martyr set.
 - `golden_legend_routes.jsonl` - public-domain Western medieval parallel routes
-  for St George and St Christopher in the copied Classics witness.
+  for St George, St Christopher, and selected warrior saints in the copied
+  Classics witness.
 - `../../../../sources/orthodox/reference/source_targets/warrior_saints.jsonl`
   - source-target ledger for David, Christopher, George, and warrior-saint
   acquisition.
