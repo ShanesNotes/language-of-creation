@@ -1,0 +1,31 @@
+# Warrior Saints Source Guide
+
+Status: source-prep navigation. This guide supports future ingestion of
+Orthodox writings around King David, St Christopher, St George, and warrior
+saints.
+
+It is optimized for agents and LLM workflows by separating:
+
+- source targets from prepared source bodies;
+- official recognition evidence from text-ingestion rights;
+- local prepared witnesses from candidate sources still needing review;
+- Orthodox direct witnesses from parallel Western hagiography.
+
+Files:
+
+- `source_plan.yaml` - chunked acquisition plan and validation gates.
+- `local_witness_index.jsonl` - already-local witnesses relevant to David,
+  martyrdom, and soldier language.
+- `../../../../sources/orthodox/reference/source_targets/warrior_saints.jsonl`
+  - source-target ledger for David, Christopher, George, and warrior-saint
+  acquisition.
+
+Boundaries:
+
+- Do not treat this guide as a symbolic schema.
+- Do not create embeddings, graph records, R1 outputs, or retrieval chunks from
+  this guide.
+- Do not ingest all-rights-reserved saint-life body text. Use those rows as
+  recognition evidence only.
+- Cite prepared local source paths and manifests when using body text.
+

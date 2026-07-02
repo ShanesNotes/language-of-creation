@@ -1,0 +1,86 @@
+generated_at: "2026-07-02"
+status: "validated_pending_commit"
+objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
+
+clean_room_boundary:
+  allowed: "Orthodox witness source preparation under ADR-0005."
+  prohibited_outputs:
+    - "old symbolic maps or schemas"
+    - "Pageau interpretation output"
+    - "graph records"
+    - "embeddings"
+    - "R1 extraction"
+    - "production retrieval chunks"
+  body_text_rule: "Only ingest full source bodies through manifest-backed lanes after rights and provenance are verified."
+
+llm_optimization:
+  record_style:
+    - "JSONL rows with stable target_id or guide_id"
+    - "explicit rights_status"
+    - "separate recognition evidence from body_ingestion_status"
+    - "local_path-first routing for prepared material"
+    - "next_action fields for resumable long-running work"
+  preferred_agent_flow:
+    - "Read this plan."
+    - "Read source target rows."
+    - "Use local_witness_index for prepared local material."
+    - "Run validators after any import."
+    - "Commit one coherent chunk before starting the next."
+
+chunks:
+  - chunk_id: "warrior-saints-001"
+    title: "Target guide and local witness index"
+    status: "validated_pending_commit"
+    deliverables:
+      - "sources/orthodox/reference/source_targets/warrior_saints.jsonl"
+      - "sources/orthodox/reference/source_targets/README.md"
+      - "corpus/orthodox/topic_guides/warrior_saints/README.md"
+      - "corpus/orthodox/topic_guides/warrior_saints/local_witness_index.jsonl"
+      - "corpus/orthodox/topic_guides/warrior_saints/source_plan.yaml"
+    validation:
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add warrior saints source target guide"
+
+  - chunk_id: "warrior-saints-002"
+    title: "David and Psalter source acquisition"
+    status: "planned"
+    deliverables:
+      - "David-only local Scripture navigation index."
+      - "Public-domain review for Athanasius Letter to Marcellinus and patristic Psalm homilies."
+      - "Additional local patristic David witness rows with exact anchors."
+    blockers:
+      - "Do not ingest modern copyrighted Psalm commentary translations."
+
+  - chunk_id: "warrior-saints-003"
+    title: "St Christopher and St George source bodies"
+    status: "planned"
+    deliverables:
+      - "Official recognition evidence rows for Christopher and George."
+      - "Rights-reviewed body source candidates, preferably Orthodox synaxarion or menaion witnesses."
+      - "Optional parallel Golden Legend witness only if edition and license are verified."
+    blockers:
+      - "OCA saint-life pages are recognition evidence only unless permission changes."
+
+  - chunk_id: "warrior-saints-004"
+    title: "Ancient military martyr roster"
+    status: "planned"
+    deliverables:
+      - "Demetrius, Theodore Stratelates, Theodore Tyro, Mercurius, Procopius, Menas, Eustathius, Forty Martyrs, Andrew Stratelates, and Nestor reviewed as separate target rows."
+      - "Official recognition source links and rights review for each."
+      - "Manifest-backed imports only for rights-clear bodies."
+
+  - chunk_id: "warrior-saints-005"
+    title: "Liturgical and hymnographic witnesses"
+    status: "planned"
+    deliverables:
+      - "Menaion/service-text campaign plan for warrior saints."
+      - "Synaxis of All Military Saints roster source review."
+      - "Rights-clear service text imports where permitted."
+    blockers:
+      - "Modern service PDFs require explicit license or local-only handling."
+
+remote_publish_note:
+  requested_policy: "Commit and push after each chunk."
+  current_session_note: "Record actual commit and push results in the session summary; source metadata should stay about sources, not git state."

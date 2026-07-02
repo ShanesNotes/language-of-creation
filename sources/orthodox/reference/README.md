@@ -18,6 +18,7 @@ Key sublanes:
 
 - `liturgical/` - Divine Liturgy and iconostasis reference texts.
 - `prayers/` - Morning and evening prayer files.
+- `source_targets/` - acquisition and rights-review ledgers for future
+  manifest-backed source prep.
 - `lectionary.*` and `liturgical-crossrefs.json` - liturgical navigation data.
 - `glossary.*`, `source-abbreviations.*`, `textual-variants.*` - reference lookup data.
-
