@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "private_substrate_pending_commit"
+status: "golden_legend_warrior_section_index_committed_and_pushed"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -200,7 +200,7 @@ chunks:
 
   - chunk_id: "warrior-saints-011"
     title: "Fine-grained patristic excerpt routes"
-    status: "private_substrate_pending_commit"
+    status: "committed_and_pushed"
     deliverables:
       - "Exact local route rows for Basil Forty Martyrs testimony preserved by John of Damascus."
       - "Exact local route row for Basil on the beginning of the Psalms as reported by John of Damascus."
@@ -218,7 +218,7 @@ chunks:
 
   - chunk_id: "warrior-saints-012"
     title: "David patristic extension routes"
-    status: "private_substrate_pending_commit"
+    status: "committed_and_pushed"
     deliverables:
       - "Supplementary prepared local routes for David in Apostolic Constitutions, Divine Liturgy of St Mark, Clement, Cyprian, Chrysostom, Cassian, and Gregory of Nyssa."
       - "Non-verbatim route values for Davidic repentance, psalmody, unity, mercy, pastoral grief, and royal-priestly boundary cases."
@@ -235,7 +235,7 @@ chunks:
 
   - chunk_id: "warrior-saints-013"
     title: "St Christopher Cynocephalus source stratification"
-    status: "private_substrate_pending_commit"
+    status: "committed_and_pushed"
     deliverables:
       - "Machine-readable route rows separating OCA recognition, Greek martyrdom candidate, early Latin candidate, apocryphal Christomaios witnesses, Coptic/Ethiopic synaxarion routes, and Walter of Speyer parallel witness."
       - "Explicit rights and scope cautions for dog-headed/Cynocephalus material."
@@ -253,7 +253,7 @@ chunks:
 
   - chunk_id: "warrior-saints-014"
     title: "Sozomen Forty Martyrs relic witness"
-    status: "private_substrate_pending_commit"
+    status: "committed_and_pushed"
     deliverables:
       - "Local topic source-prep body for Sozomen, Ecclesiastical History IX.2, on the discovery and translation of the Forty Martyrs' relics."
       - "Route rows linking the witness into the warrior-saints LLM guide, source targets, local witness index, and body review ledger."
@@ -272,7 +272,7 @@ chunks:
 
   - chunk_id: "warrior-saints-015"
     title: "Golden Legend warrior-saint section index"
-    status: "private_substrate_pending_commit"
+    status: "committed_and_pushed"
     deliverables:
       - "Exact line-span index into the existing public-domain Golden Legend Classics witness for warrior-related sections."
       - "Rows for Sebastian, Longinus, George, Victor/Corona, Christopher, Maurice and the Theban Legion, Eustace/Placidus, Theodore, and Demetrius."
@@ -290,5 +290,4 @@ chunks:
 
 remote_publish_note:
   requested_policy: "Commit and push after each chunk."
-  current_session_note: "Record actual commit and push results in the session summary; source metadata should stay about sources, not git state."
-  custody_note: "Chunks marked private_substrate_pending_commit have approved local deliverables exposed for review in this worktree; do not claim committed_and_pushed or push source-private files until the private remote is confirmed and the files are explicitly staged."
+  current_session_note: "Chunks through warrior-saints-015 are prepared as private-remote source-prep substrate; record actual push results in the session summary."

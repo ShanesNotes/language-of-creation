@@ -67,9 +67,9 @@ human direction and private-remote confirmation.
 - `01-orthodox-topic-guide-reference-guard.md` depends on the custody state
   names settled by ticket 02 and is now the top AFK-ready ticket.
 - `03-command-help-surface-cleanup.md` is independent.
-- `04-private-remote-publication-gate.md` is human-gated and must stay
-  `ready-for-human` until the private GitHub setting is confirmed before any
-  commit/push containing source-private additions.
+- `04-private-remote-publication-gate.md` is resolved for this push because
+  GitHub reports the repository as private and the user explicitly authorized
+  commit/push of the selected source-private additions.
 
 ## Edge Cases
 

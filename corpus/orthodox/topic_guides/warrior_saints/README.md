@@ -20,18 +20,18 @@ Files:
   martyrdom, and soldier language.
 - `prepared_witness_routes.jsonl` - curated reading routes into prepared local
   source bodies for David, martyr warfare, and military-authority material.
-- `patristic_excerpt_routes.jsonl` - private-substrate pending commit route
-  file for indirect patristic excerpt witnesses, especially Basil material
-  preserved by John of Damascus and Peter of Damaskos.
+- `patristic_excerpt_routes.jsonl` - fine-grained local routes into indirect
+  patristic excerpt witnesses, especially Basil material preserved by John of
+  Damascus and Peter of Damaskos.
 - `sozomen_forty_martyrs_relic_routes.jsonl` - prepared local church-history
   route for Sozomen's account of the discovery and translation of Forty
-  Martyrs relics; private-substrate pending commit in this worktree.
-- `david_patristic_extension_routes.jsonl` - private-substrate pending commit
-  route file for Davidic repentance, psalmody, unity, mercy, and
-  kingship/order boundaries.
-- `christopher_cynocephalus_source_routes.jsonl` - private-substrate pending
-  commit route file for St Christopher's dog-headed / Cynocephalus
-  tradition and related public-domain body candidates.
+  Martyrs relics.
+- `david_patristic_extension_routes.jsonl` - supplementary prepared local
+  routes for Davidic repentance, psalmody, unity, mercy, and kingship/order
+  boundaries.
+- `christopher_cynocephalus_source_routes.jsonl` - source-stratified routes for
+  St Christopher's dog-headed / Cynocephalus tradition and related public-domain
+  body candidates.
 - `body_witness_review.jsonl` - rights-aware review ledger for body-text
   candidates not yet safe to ingest, plus local excerpt witnesses.
 - `liturgical_source_campaign.jsonl` - Synaxis, Menaion, and service-text
@@ -45,9 +45,9 @@ Files:
 - `golden_legend_routes.jsonl` - public-domain Western medieval parallel routes
   for St George, St Christopher, and selected warrior saints in the copied
   Classics witness.
-- `golden_legend_warrior_section_index.jsonl` - private-substrate pending
-  commit exact line-span index for warrior-related Golden Legend
-  sections already present in the local Classics witness.
+- `golden_legend_warrior_section_index.jsonl` - exact line-span index for
+  warrior-related Golden Legend sections already present in the local Classics
+  witness.
 - `../../../../sources/orthodox/reference/source_targets/warrior_saints.jsonl`
   - source-target ledger for David, Christopher, George, and warrior-saint
   acquisition.

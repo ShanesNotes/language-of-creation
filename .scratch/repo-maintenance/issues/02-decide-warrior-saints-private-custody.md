@@ -59,7 +59,7 @@ git diff --check
   not be staged or deleted autonomously.
 - Updated 2026-07-04 after user resolved custody policy for private use.
 - Resolved 2026-07-04 by adding narrow `.gitignore` exceptions, updating
-  warrior-saints custody metadata to `private_substrate_pending_commit`, and
-  verifying the approved deliverables are ordinary untracked files. The tracker
+  warrior-saints custody metadata for private-substrate handling, and verifying
+  the approved deliverables were visible for intentional tracking. The tracker
   has no `done` label; `wontfix` here means no further action remains for this
   ticket, not that the work was rejected.
