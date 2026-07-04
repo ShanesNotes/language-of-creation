@@ -1,4 +1,4 @@
-Status: ready-for-agent
+Status: wontfix
 Type: AFK
 Feature: clean-room-seed
 
@@ -19,3 +19,6 @@ Copy approved Scripture mirror and Pageau PDF into local-only source custody pat
 None unless noted by sequence in PRD.
 
 ## Comments
+
+- 2026-07-04 housekeeping: obsolete historical seed ticket. Phase 1 Scripture
+  and Pageau custody are present and validated by `python3 tools/validate_phase1.py`.

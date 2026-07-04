@@ -1,4 +1,4 @@
-Status: ready-for-agent
+Status: wontfix
 Type: AFK
 Feature: clean-room-seed
 
@@ -19,3 +19,6 @@ Write initial wiki pages for mission, decisions, and current status.
 None unless noted by sequence in PRD.
 
 ## Comments
+
+- 2026-07-04 housekeeping: obsolete historical seed ticket. `omx_wiki/` exists
+  and is no longer an active bootstrap task.

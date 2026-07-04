@@ -10,10 +10,11 @@ Clean-room, agent-native Orthodox symbolic intelligence laboratory. Phase 1 stud
 |---------|---------|
 | [AGENTS.md](AGENTS.md) | Agent contract, study workflow, hard boundaries |
 | [CONTEXT.md](CONTEXT.md) | Domain terms, accepted decisions, command map |
+| [docs/agents/cold-start.md](docs/agents/cold-start.md) | Cold-agent task map, checks, and mutating command warnings |
 | [docs/agent_contract.yaml](docs/agent_contract.yaml) | Machine-readable Phase 1 contract |
 | [omx_wiki/project-index.md](omx_wiki/project-index.md) | Project-development wiki navigation |
 
-## Current state (2026-06-27)
+## Current state (2026-07-02)
 
 - **Pageau study:** Chapters 1–84 council synthesis complete; final closure at `wiki/sources/council-synthesis-parts-i-vi.md`
 - **Active focus:** Orthodox witness source-prep archive, study protocol crystallization, loose captures, eval design
@@ -23,12 +24,26 @@ Clean-room, agent-native Orthodox symbolic intelligence laboratory. Phase 1 stud
 
 ## Verify the workspace
 
+Read-only baseline:
+
 ```bash
 python3 tools/validate_phase1.py
-python3 tools/build_orthodox_source_index.py
 PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py
 PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -v
+```
+
+Optional when pytest is available:
+
+```bash
 python3 -m pytest tests/ -q
+```
+
+Regenerate Orthodox browse indexes only when you intend to rewrite generated
+artifacts and inspect the diff afterward:
+
+```bash
+python3 tools/build_orthodox_source_index.py
 ```
 
 ## Study artifacts

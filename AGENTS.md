@@ -46,7 +46,9 @@ Prefer agent-native artifacts over human prose:
 
 - First preserve source material neutrally; interpret later.
 - Pageau diagrams/pages are evidence, not pre-interpreted during extraction.
-- Full verbatim source text and page images are source-private/local-only and ignored by git.
+- Full verbatim source text and page images are source-private/private-remote
+  only; tracked substrate is governed by ADR-0004 and must not be published
+  publicly.
 - Commit-worthy artifacts should be tools, schemas, checksums, manifests, decisions, and generated symbolic cases when they are non-verbatim or appropriately excerpted.
 
 ## Sequential reading rule
@@ -66,6 +68,12 @@ Use the default five-label local vocabulary: `needs-triage`, `needs-info`, `read
 ### Domain docs
 
 Single-context repo: read `CONTEXT.md` and relevant `docs/adr/` records before architecture, diagnosis, TDD, PRD, issue, or zoom-out work. See `docs/agents/domain.md`.
+
+### Cold-start map
+
+For a small verified change, use `docs/agents/cold-start.md` to find the
+owning files, behavior specs, read-only checks, and commands that mutate
+generated artifacts.
 
 ## Phase 1 study session reference
 

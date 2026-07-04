@@ -1,9 +1,14 @@
 # Handoff: Create LOC Project-Local Skills
 
-Status: partially-superseded
+Status: wontfix
 Date: 2026-05-23
 Source: Claude Code architecture review + council-approved refactor
 Target runtime: Codex (primary), Claude Code (via AGENTS.md)
+
+Archive note: this handoff is retained for provenance only. Do not execute it
+as active work. Current repo-local study skills, command references, and
+capture workflow are governed by `AGENTS.md`, `CONTEXT.md`, and
+`docs/agents/cold-start.md`.
 
 ## 2026-05-24 update
 
@@ -191,7 +196,8 @@ Body (under 200 lines):
    - Start at Chapter 1, not intro
    - No symbolic schema hardening
    - No prior polarity/scale/operation categories (FORBIDDEN_CAPTURE_KEYS)
-   - schema_crystallization only after Chapters 1-4 — do NOT create loc-schema-crystallization skill yet
+   - ARCHIVAL/OBSOLETE: this draft used a fixed Chapters 1-4 schema checkpoint.
+     Current policy is ADR-0003: no fixed chapter-count moratorium.
    - Seed status must remain `provisional_not_schema`
 6. What a capture file looks like: reference `schemas/loose_capture.seed.yaml` field list
 7. What NOT to do: do not populate symbolic claims; do not import old schemas; do not skip chapters
@@ -223,7 +229,9 @@ After all skills are created:
 - AGENTS.md is the single source of procedural truth. Codex skills reference it, not duplicate it.
 - No new dependencies. No pytest. No PyYAML.
 - Clean-room boundary applies to skill content too — do not reference old symbolic schemas even as examples of what not to do (the forbidden lists in loc_core/ handle that programmatically).
-- Do not create loc-schema-crystallization. That skill is explicitly deferred until after the Chapter 1-4 checkpoint.
+- ARCHIVAL/OBSOLETE: the draft `loc-schema-crystallization` deferral used a
+  fixed Chapter 1-4 checkpoint. Current policy is ADR-0003 and `CONTEXT.md`:
+  no fixed chapter-count moratorium.
 
 ## Skill quality checks
 

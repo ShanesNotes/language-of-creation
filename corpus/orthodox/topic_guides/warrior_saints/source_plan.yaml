@@ -1,5 +1,5 @@
 generated_at: "2026-07-02"
-status: "ruler_warrior_recognition_committed_and_pushed"
+status: "private_substrate_pending_commit"
 objective: "Prepare LLM-friendly acquisition and navigation surfaces for King David, St Christopher, St George, and Orthodox warrior saints."
 
 clean_room_boundary:
@@ -11,7 +11,7 @@ clean_room_boundary:
     - "embeddings"
     - "R1 extraction"
     - "production retrieval chunks"
-  body_text_rule: "Only ingest full source bodies through manifest-backed lanes after rights and provenance are verified."
+  body_text_rule: "Only ingest full source bodies through manifest-backed lanes after rights and provenance are verified; topic source-prep bodies with recheck cautions must stay under reference/topic_bodies."
 
 llm_optimization:
   record_style:
@@ -198,6 +198,97 @@ chunks:
       - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
     commit_message: "Add ruler warrior saint recognition routes"
 
+  - chunk_id: "warrior-saints-011"
+    title: "Fine-grained patristic excerpt routes"
+    status: "private_substrate_pending_commit"
+    deliverables:
+      - "Exact local route rows for Basil Forty Martyrs testimony preserved by John of Damascus."
+      - "Exact local route row for Basil on the beginning of the Psalms as reported by John of Damascus."
+      - "Exact local route row for Peter of Damaskos citing Basil on one of the Forty Martyrs."
+      - "corpus/orthodox/topic_guides/warrior_saints/patristic_excerpt_routes.jsonl"
+    blockers:
+      - "These rows are indirect excerpt/reception routes, not full direct Basil source bodies."
+      - "Do not use the Peter of Damaskos row outside its user-rights-approved local manifest boundary."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add patristic excerpt warrior saint routes"
+
+  - chunk_id: "warrior-saints-012"
+    title: "David patristic extension routes"
+    status: "private_substrate_pending_commit"
+    deliverables:
+      - "Supplementary prepared local routes for David in Apostolic Constitutions, Divine Liturgy of St Mark, Clement, Cyprian, Chrysostom, Cassian, and Gregory of Nyssa."
+      - "Non-verbatim route values for Davidic repentance, psalmody, unity, mercy, pastoral grief, and royal-priestly boundary cases."
+      - "corpus/orthodox/topic_guides/warrior_saints/david_patristic_extension_routes.jsonl"
+    blockers:
+      - "Rows are navigation and summarization aids, not a new symbolic schema."
+      - "Use local source manifests and exact anchors before quoting any body text."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add David patristic extension routes"
+
+  - chunk_id: "warrior-saints-013"
+    title: "St Christopher Cynocephalus source stratification"
+    status: "private_substrate_pending_commit"
+    deliverables:
+      - "Machine-readable route rows separating OCA recognition, Greek martyrdom candidate, early Latin candidate, apocryphal Christomaios witnesses, Coptic/Ethiopic synaxarion routes, and Walter of Speyer parallel witness."
+      - "Explicit rights and scope cautions for dog-headed/Cynocephalus material."
+      - "corpus/orthodox/topic_guides/warrior_saints/christopher_cynocephalus_source_routes.jsonl"
+    blockers:
+      - "OCA Christopher body text remains all-rights-reserved recognition evidence only."
+      - "Direct Greek and Latin Christopher bodies have not yet been fetched or manifested."
+      - "Christomaios/apocryphal Acts material is background/parallel, not a direct Orthodox Christopher life."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add Christopher cynocephalus source routes"
+
+  - chunk_id: "warrior-saints-014"
+    title: "Sozomen Forty Martyrs relic witness"
+    status: "private_substrate_pending_commit"
+    deliverables:
+      - "Local topic source-prep body for Sozomen, Ecclesiastical History IX.2, on the discovery and translation of the Forty Martyrs' relics."
+      - "Route rows linking the witness into the warrior-saints LLM guide, source targets, local witness index, and body review ledger."
+      - "Recheck cautions separating public-domain NPNF provenance from high-precision scan/OCR verification."
+      - "sources/orthodox/reference/topic_bodies/warrior_saints/sozomen-forty-martyrs-relics/"
+      - "corpus/orthodox/topic_guides/warrior_saints/sozomen_forty_martyrs_relic_routes.jsonl"
+    blockers:
+      - "This is a church-history relic reception witness, not the primary martyr act, Basil homily, Gregory discourse, Ephrem hymn, or Menaion service."
+      - "Text should be rechecked against the Internet Archive scan or CCEL/Sacred Texts XML before public-edition or high-precision quotation use."
+    validation:
+      - "JSONL parse and duplicate-id check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add Sozomen Forty Martyrs relic witness"
+
+  - chunk_id: "warrior-saints-015"
+    title: "Golden Legend warrior-saint section index"
+    status: "private_substrate_pending_commit"
+    deliverables:
+      - "Exact line-span index into the existing public-domain Golden Legend Classics witness for warrior-related sections."
+      - "Rows for Sebastian, Longinus, George, Victor/Corona, Christopher, Maurice and the Theban Legion, Eustace/Placidus, Theodore, and Demetrius."
+      - "Guide wiring through local_witness_index and source_targets while preserving Western-parallel, non-governing cautions."
+      - "corpus/orthodox/topic_guides/warrior_saints/golden_legend_warrior_section_index.jsonl"
+    blockers:
+      - "This indexes an already-local Western medieval parallel witness; it is not direct Orthodox recognition, synaxarion, Menaion, or patristic evidence."
+      - "Use exact local lines only after opening the source body; do not infer Orthodox claims from Golden Legend alone."
+    validation:
+      - "JSONL parse and path/line-span check."
+      - "python3 tools/build_orthodox_source_index.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py"
+      - "PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox"
+    commit_message: "Add Golden Legend warrior saint section index"
+
 remote_publish_note:
   requested_policy: "Commit and push after each chunk."
   current_session_note: "Record actual commit and push results in the session summary; source metadata should stay about sources, not git state."
+  custody_note: "Chunks marked private_substrate_pending_commit have approved local deliverables exposed for review in this worktree; do not claim committed_and_pushed or push source-private files until the private remote is confirmed and the files are explicitly staged."

@@ -1,4 +1,4 @@
-Status: ready-for-agent
+Status: wontfix
 Type: AFK
 Feature: clean-room-seed
 
@@ -19,3 +19,7 @@ Generate Scripture JSONL and Pageau chapter packages without symbolic interpreta
 None unless noted by sequence in PRD.
 
 ## Comments
+
+- 2026-07-04 housekeeping: obsolete historical seed ticket. Neutral Scripture
+  and Pageau corpus artifacts are present; validation reports 76 books, 35,996
+  verses, and 85 Pageau packages.

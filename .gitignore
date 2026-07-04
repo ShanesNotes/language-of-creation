@@ -15,8 +15,34 @@ corpus/pageau/chapters/**/images/
 
 # Local generated / temp / probe artifacts (not core tracked source)
 game-seed/
-corpus/orthodox/
-sources/orthodox/
+docs/handoffs/
+
+# Orthodox witness source-prep roots are versioned in the private remote when
+# intentionally tracked (ADR-0005). These patterns keep stray untracked source
+# additions and regenerated indexes local while exposing explicitly approved
+# private-substrate additions for intentional review.
+corpus/orthodox/*
+!corpus/orthodox/topic_guides/
+corpus/orthodox/topic_guides/*
+!corpus/orthodox/topic_guides/warrior_saints/
+corpus/orthodox/topic_guides/warrior_saints/*
+!corpus/orthodox/topic_guides/warrior_saints/christopher_cynocephalus_source_routes.jsonl
+!corpus/orthodox/topic_guides/warrior_saints/david_patristic_extension_routes.jsonl
+!corpus/orthodox/topic_guides/warrior_saints/golden_legend_warrior_section_index.jsonl
+!corpus/orthodox/topic_guides/warrior_saints/patristic_excerpt_routes.jsonl
+!corpus/orthodox/topic_guides/warrior_saints/sozomen_forty_martyrs_relic_routes.jsonl
+sources/orthodox/*
+!sources/orthodox/reference/
+sources/orthodox/reference/*
+!sources/orthodox/reference/topic_bodies/
+sources/orthodox/reference/topic_bodies/*
+!sources/orthodox/reference/topic_bodies/warrior_saints/
+sources/orthodox/reference/topic_bodies/warrior_saints/*
+!sources/orthodox/reference/topic_bodies/warrior_saints/sozomen-forty-martyrs-relics/
+sources/orthodox/reference/topic_bodies/warrior_saints/sozomen-forty-martyrs-relics/*
+!sources/orthodox/reference/topic_bodies/warrior_saints/sozomen-forty-martyrs-relics/notes.md
+!sources/orthodox/reference/topic_bodies/warrior_saints/sozomen-forty-martyrs-relics/source_prep.yaml
+!sources/orthodox/reference/topic_bodies/warrior_saints/sozomen-forty-martyrs-relics/text.md
 
 # Karpathy-style study wiki — versioned in private remote (ADR-0004).
 /wiki/*

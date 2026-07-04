@@ -174,8 +174,9 @@ orthodox_witness_source_prep:
   source_ref: e64fe2b666ab3c7572abcaf7b6703d111d1c69b9
   lanes: [patristics, received_texts, classics_witnesses, legacy_fathers, reference, osb_study, iconography]
   excludes: [old_pageau_symbolic_maps, old_chapter_analyses, embeddings, graph, duckdb, r1_outputs, raw_downloads]
-  validate:
+  regenerate:
     - python3 tools/build_orthodox_source_index.py
+  validate:
     - PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_orthodox_sources.py
     - PYTHONDONTWRITEBYTECODE=1 python3 sources/orthodox/patristics/scripts/validate_patristics.py sources/orthodox
 study_mode: dialogic_chapter_by_chapter_walkthrough_with_user

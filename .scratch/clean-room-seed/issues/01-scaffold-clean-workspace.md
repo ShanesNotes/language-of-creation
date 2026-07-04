@@ -1,4 +1,4 @@
-Status: ready-for-agent
+Status: wontfix
 Type: AFK
 Feature: clean-room-seed
 
@@ -19,3 +19,6 @@ Create agent-native repo structure, AGENTS contract, Pocock skill docs, and loca
 None unless noted by sequence in PRD.
 
 ## Comments
+
+- 2026-07-04 housekeeping: obsolete historical seed ticket. Repo structure,
+  `AGENTS.md`, `CONTEXT.md`, docs, and local tracker conventions already exist.

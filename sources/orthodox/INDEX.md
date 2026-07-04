@@ -12,7 +12,7 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
 | received_texts | 13 | Conciliar, canonical, apostolic-fathers, and liturgical received texts |
 | classics_witnesses | 17 | Public Classics work records copied as Orthodox/patristic parallel witnesses |
 | legacy_fathers | 4 | Legacy OPA Fathers extraction directories preserved as source witnesses |
-| reference | 30 | Reference, liturgical, prayer, lectionary, and glossary files |
+| reference | 33 | Reference, liturgical, prayer, lectionary, and glossary files |
 | osb_study | 168 | OSB footnotes, articles, and lectionary notes |
 | iconography | 10 | Local image witnesses; provenance manifests still backlogged |
 
@@ -124,7 +124,7 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
   "legacy_fathers_work_dirs": 4,
   "osb_study_files": 168,
   "records": 184,
-  "reference_files": 30,
+  "reference_files": 33,
   "source_root": "sources/orthodox",
   "unique_saints_or_received_sources": 60
 }

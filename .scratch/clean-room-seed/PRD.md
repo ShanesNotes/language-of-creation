@@ -1,4 +1,4 @@
-Status: needs-triage
+Status: wontfix
 Type: PRD
 Feature: clean-room-seed
 
@@ -38,3 +38,9 @@ Create `/home/ark/language-of-creation` as an agent-native clean-room laboratory
 - Old graph or embedding migration.
 - Orthodox witness import.
 - MCP server.
+
+## Comments
+
+- 2026-07-04 housekeeping: historical seed PRD retained for provenance only.
+  The clean-room workspace, Phase 1 source custody, neutral corpus, and project
+  conventions are already present; do not pick this PRD as active work.
