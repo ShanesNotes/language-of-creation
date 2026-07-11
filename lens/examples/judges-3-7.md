@@ -32,7 +32,7 @@ Note: LENS.md names Ehud’s left-hand delivery as the **canonical instance of i
 1. **Cycle opens (JDG 3:7–11):** Israel does evil, forgets the Lord, serves Baals and sacred groves (3:7); cry; Lord raises Othniel as savior (3:9); rest.
 2. **Ehud (3:12–30):** Israel again does evil; Lord strengthens Eglon of Moab (3:12). Ehud makes double-edged dagger on right thigh (3:16); presents tribute; private “word of God” for the king (3:20); left hand draws blade and thrusts into belly; fat closes over blade (3:21–22); escape; Moab subdued; land at peace eighty years (3:30).
 3. **Deborah / Barak / Jael (4–5):** After relapse, Jabin/Sisera oppress. Deborah judges; summons Barak with Lord’s command (4:4, 6). She will go but honor will go to a woman (4:9). Battle: Lord goes out before Barak (4:14). Sisera flees to Jael’s tent (peace with Jabin, 4:17); she drives peg through temple (4:21–22). Song blesses Jael (5:24); rest forty years (5:31).
-4. **Gideon call and purge (6):** Evil; Midian for seven years (6:1). Angel finds Gideon threshing in winepress to hide (6:11); “Lord is with you, mighty one” (6:12); send to save (6:14); Gideon’s smallness (6:15–16). Night destruction of father’s Baal altar and grove (6:25, 27); named Jerubbaal — “Let Baal plead” (6:32). Fleece tests (6:36–40).
+4. **Gideon call and purge (6):** Evil; Midian for seven years (6:1). Angel finds Gideon threshing in winepress to hide (6:11); “Lord is with you, mighty one” (6:12); send to save (6:14); Gideon’s smallness (6:15–16). Night destruction of father’s Baal altar and grove (6:25, 27); named Jerubbaal — “Let Baal plead” (6:32). Fleece tests: first sign dew on fleece only (6:36–38); second sign dry fleece / dew on ground (6:39–40).
 5. **Reduction and night rout (7):** People too many — lest Israel boast “my own hand saved me” (7:2); lappers set apart; 300 remain (7:5, 7). Trumpets, empty pitchers, torches (7:16, 20); Lord sets sword against neighbor in Midian camp (7:22); Oreb and Zeeb taken (7:25).
 
 **Explicit norms and causes:**
@@ -57,7 +57,7 @@ Note: LENS.md names Ehud’s left-hand delivery as the **canonical instance of i
 | Sisera flees to ally tent; Jael kills with peg while he sleeps | invert + test; form-bearer = oppressed Israel / Lord’s war; Jael provisional form-server of that war despite house peace with Jabin | telos: end Sisera; boundedness: tent/hospitality moment — ethically mixed (peace-treaty residue); trajectory: ray for Sisera into death; reference: song blesses Jael (5:24) as participation in Lord’s enemies’ fall, not self-grounding murder-cult | JDG.4:17, 21–22; 5:24 |
 | Gideon hides threshing in winepress; angel renames strength | invert (weak/hidden → mighty one); descend into fear then return as sent savior | telos: save Israel by Lord’s send; boundedness: angelic commission; trajectory: loop candidate (fear → action); reference: “Lord is with you” grounds strength outside Gideon | JDG.6:11–12, 14–16 |
 | Night destruction of Baal altar; Jerubbaal name | test + transgress (against household Baal-form); form-dissolver of Baal’s altar in service of Lord’s form | telos: clear Lord’s claim before war; boundedness: night, father’s bull, named altar swap; trajectory: local purge before national battle; reference: “Let Baal plead” tests whether Baal is real agent | JDG.6:25, 27, 32 |
-| Fleece twice: dew on fleece / dew on ground | test; law = God’s prior promise to save by Gideon’s hand | telos: confirm word (Gideon’s stated “if”); boundedness: two controlled trials; trajectory: reassurance loop, not unbounded doubt forever; reference: signs answerable to spoken promise — risk of closed self-loop if signs replace obedience | JDG.6:36, 39–40 |
+| Fleece twice: dew on fleece only, then dry fleece / dew on ground | test; law = God’s prior promise to save by Gideon’s hand | telos: confirm word (Gideon’s stated “if”); boundedness: two controlled trials; trajectory: reassurance loop, not unbounded doubt forever; reference: signs answerable to spoken promise — risk of closed self-loop if signs replace obedience | JDG.6:36–40 |
 | Army reduced to 300 so Israel cannot boast “my hand saved me” | bound / contain (numerical limit as law against self-credit) | telos: preserve Lord’s glory as savior; boundedness: explicit quantitative filter (lappers); trajectory: victory without self-grounding strength; reference: hand of Israel denied as source | JDG.7:2, 5, 7 |
 | Trumpets, broken pitchers, torches; Lord sets sword against neighbor | invert (weapons of noise/light vs conventional arms); form-server = 300 under Lord’s tactic | telos: rout Midian; boundedness: night watch companies; trajectory: Midian ray into flight/death; reference: Lord’s action in camp (7:22) keeps agency distinction | JDG.7:16, 20, 22, 25 |
 
@@ -101,10 +101,20 @@ Note: LENS.md names Ehud’s left-hand delivery as the **canonical instance of i
 | Deborah is prophetess-judge; Sisera dies by Jael’s peg | attested | JDG.4:4, 21–22; 5:24 | Direct |
 | Honor of Sisera’s fall reassigned to a woman | attested | JDG.4:9 | Deborah’s speech |
 | Gideon destroys Baal altar; named Jerubbaal with in-text gloss | attested | JDG.6:25, 27, 32 | Direct + etymology |
+| First fleece sign: dew on fleece only; ground dry | attested | JDG.6:36–38 | Gideon’s request and fulfillment |
+| Second fleece sign: dry fleece; dew on ground | attested | JDG.6:39–40 | Second trial granted |
 | Army cut so Israel cannot say “my own hand saved me” | attested | JDG.7:2, 7 | Divine speech |
 | Midian camp turns sword on itself under the Lord | attested | JDG.7:22 | Direct |
+| Idol service as transgress / form-dissolver of covenant Israel | derived | JDG.3:7; 3:12; 6:1 + LENS roles | Baals replace Lord; flood beyond covenant law |
+| Foreign oppression as disciplinary bound inside the cycle | derived | JDG.3:12; 6:1 | Lord strengthens/sells enemies until cry |
 | Ehud episode as licensed invert (confusion-addressing, contained, deliverance-aimed) | derived | JDG.3:15–22, 30 + LENS inversion license | Passes three license conditions; still leave moral residue in resistance log |
+| Deborah’s honor-reassignment as invert of expected military glory | derived | JDG.4:9, 14; 5:31 | Word reassigns credit; rest closes loop |
+| Jael’s peg-kill as invert+test serving Lord’s war (provisional form-server) | derived | JDG.4:17, 21–22; 5:24 | Song blesses; peace-with-Jabin residue remains |
+| Gideon’s winepress hiding + “mighty one” address as invert of weak/hidden status | derived | JDG.6:11–12, 14–16 | Strength grounded in “Lord is with you,” not self |
+| Baal-altar purge as test/transgress against household Baal-form for Lord’s form | derived | JDG.6:25, 27, 32 | Night action; Jerubbaal challenge |
 | Fleece as test operator under promise-boundary | derived | JDG.6:36–40 | Confirms word; risk of sign-dependence noted |
+| Army reduction as bound/contain against self-credit | derived | JDG.7:2, 5, 7 | Explicit anti-boast law + numerical filter |
+| Trumpets/pitchers/torches as invert of conventional arms under Lord’s agency | derived | JDG.7:16, 20, 22 | Lord sets sword against neighbor |
 | Jael as pure form-server without hospitality problem | speculative | JDG.4:17–22; 5:24 | Song blesses; treaty/peace line complicates |
 | Winepress threshing as formlessness-before-form cosmic water symbol | speculative | JDG.6:11 only | Attested as hiding tactic; cosmic port unsupported here |
 

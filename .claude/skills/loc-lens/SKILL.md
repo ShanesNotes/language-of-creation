@@ -29,6 +29,7 @@ Optional working extract under `lens/examples/_work/` (gitignored or deleted bef
 
 ```bash
 # Example extraction (adjust book_code / chapters)
+mkdir -p lens/examples/_work
 python3 - <<'PY'
 import json
 from pathlib import Path
