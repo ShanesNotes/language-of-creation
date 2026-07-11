@@ -1,6 +1,7 @@
 ---
 name: loc-lens
-description: Apply the Symbolic Lens (lens/LENS.md) to a named text or corpus path. Use when the user says "apply the lens", "symbolic read of <text>", "loc-lens", or asks for a two-track historical + symbolic reading of Scripture or other text under the LENS.md protocol.
+description: Apply the Symbolic Lens (lens/LENS.md) to a named text or corpus path. Use when the user says "apply the lens", "apply LENS", "read X symbolically", "symbolic read of <text>", "two-track reading", "loc-lens", or asks for a historical + symbolic reading of Scripture or another text under the LENS.md protocol.
+argument-hint: <text, chapter range, or external path>
 ---
 
 # LOC Lens — apply the Symbolic Lens
@@ -25,7 +26,13 @@ Run the reading protocol in `lens/LENS.md` on a user-named text. Produce the LEN
 | Chapter range | "Judges 3–7", "1 Sam 16–17" | Extract that range only |
 | External text | path to markdown/PDF excerpt | Read the given path; state genre/scope as found |
 
-Optional working extract under `lens/examples/_work/` (gitignored or deleted before commit). Schema per verse line: `{anchor, book_code, chapter, verse, text}`.
+For cross-repo use, point the agent to
+`/home/ark/language-of-creation/lens/LENS.md` explicitly, then provide the named text
+or an absolute source path. The output contract and cold-read guardrails remain the
+same outside this repository.
+
+Optional working extract under `lens/examples/` in a gitignored `_work` directory
+(deleted before commit). Schema per verse line: `{anchor, book_code, chapter, verse, text}`.
 
 ```bash
 # Example extraction (adjust book_code / chapters)
