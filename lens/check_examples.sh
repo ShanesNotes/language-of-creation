@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SCOPE: structural regression check only (sections/counts/tokens present).
+# It cannot and does not validate semantic content; an adversarially crafted
+# file can pass. Content quality is guarded by the cold-agent protocol,
+# orchestrator diff review, and the adversarial gate (see lens/reviews/).
 # Lint worked examples for the Symbolic Lens skill (loc-lens).
 set -euo pipefail
 
