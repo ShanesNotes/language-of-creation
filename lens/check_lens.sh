@@ -1,0 +1,63 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+SCRIPT_PATH=${BASH_SOURCE[0]}
+if [[ "$SCRIPT_PATH" == */* ]]; then
+  SCRIPT_DIR=${SCRIPT_PATH%/*}
+else
+  SCRIPT_DIR=.
+fi
+LENS_FILE="$SCRIPT_DIR/LENS.md"
+
+required_headings=(
+  "## Purpose"
+  "## Primitives"
+  "## Operators"
+  "## Discriminators"
+  "## Theorems"
+  "## Reading protocol"
+  "## Output format"
+  "## Guardrails"
+  "## Provenance"
+)
+
+[[ -f "$LENS_FILE" ]] || exit 1
+
+for heading in "${required_headings[@]}"; do
+  grep -Fxq -- "$heading" "$LENS_FILE" || exit 1
+done
+
+if grep -Fq -- "[[" "$LENS_FILE"; then
+  exit 1
+fi
+
+line_count=$(wc -l < "$LENS_FILE")
+last_line=
+while IFS= read -r last_line; do
+  :
+done < "$LENS_FILE"
+[[ -n "$last_line" ]] && (( line_count += 1 ))
+(( line_count >= 200 && line_count <= 600 )) || exit 1
+
+in_protocol=0
+found_resistance=0
+found_confidence=0
+
+while IFS= read -r line; do
+  if [[ "$line" == "## Reading protocol" ]]; then
+    in_protocol=1
+    continue
+  fi
+
+  if (( in_protocol )) && [[ "$line" == '## '* ]]; then
+    break
+  fi
+
+  if (( in_protocol )); then
+    grep -Eqi '(^|[^[:alnum:]_])resistance([^[:alnum:]_]|$)' <<< "$line" && found_resistance=1
+    grep -Eqi '(^|[^[:alnum:]_])confidence([^[:alnum:]_]|$)' <<< "$line" && found_confidence=1
+  fi
+done < "$LENS_FILE"
+
+(( found_resistance && found_confidence )) || exit 1
