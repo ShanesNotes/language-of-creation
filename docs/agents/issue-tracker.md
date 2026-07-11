@@ -17,3 +17,5 @@ Create a new file under `.scratch/<feature-slug>/`.
 ## When a skill says "fetch the relevant ticket"
 
 Read the referenced `.scratch/...` file.
+
+> Note (2026-07-11): `/orchestrate` runs keep session logs under `.scratch/orchestrate/<run>/` (gitignored) — an accepted separate lane from the PRD/issues format above.

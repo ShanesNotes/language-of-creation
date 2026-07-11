@@ -9,7 +9,7 @@ confidence: high
 
 # Cave of Treasures benchmark — scorecard (ticket 13)
 
-Out-of-sample test of the two-layer grammar against pseudo-Ephrem's *Cave of Treasures* (Budge, in-repo). Protocol: 10 predictions written **before** reading (`scratchpad/cot_predictions.md`, timestamped ~04:30); sections previously glimpsed via Jonathan's episode/game-lore excluded from clean scoring; text then read (patriarch cycle + Sethite fall, Fol. 10a-13a; Golgotha passages, Fol. 21a + 45a + introduction).
+Out-of-sample test of the two-layer grammar against pseudo-Ephrem's *Cave of Treasures* (Budge, in-repo). Protocol: 10 predictions written **before** reading (`sources/pageau/transcripts/cot_predictions.md`, gitignored local, timestamped ~04:30; council review notes it was not committed at BASE — see lens/reviews/grok-review.md verdict B); sections previously glimpsed via Jonathan's episode/game-lore excluded from clean scoring; text then read (patriarch cycle + Sethite fall, Fol. 10a-13a; Golgotha passages, Fol. 21a + 45a + introduction).
 
 ## Scores
 

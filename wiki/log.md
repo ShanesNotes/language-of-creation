@@ -898,3 +898,10 @@
 - PROMOTED (5): formlessness-serving-form, descent-and-return, discernment-as-form-diagnostics, boundary-by-word, philology-detector — each with lens location + demotion trigger.
 - STABLE upgrades (6): parody-reflection-operator, inversion-register, eschatology-of-the-waters, composite-derivations, cherubim-as-knowledge-throne, microcosm-re-presentation — each with a NAMED promotion blocker.
 - Differentiated ruling: verbal-symbolic-grammar — M1-M5+M8 promoted via LENS; M6/M7/M10/M11 stable; M9 (certainty click) REJECTED — fails the discrimination gate (excludes nothing; the mirror criterion). First outright rejection under the doctrine.
+
+## [2026-07-11] housekeeping | mechanical truth pass
+- Transcripts persisted: session scratchpad → sources/pageau/transcripts/ (24 files, gitignored; earlier log entries referencing "session scratchpad" are superseded by this location).
+- Ignore gaps closed (.scratch/orchestrate/, sources/pageau/transcripts/); all /tmp ephemeral path citations in committed files repointed.
+- Docs: README start-here + current-state updated for lens/; AGENTS.md loc-lens bullet; CONTEXT.md maturation ladder cross-linked to SCHEMA promotion doctrine; SCHEMA persistence-policy wording clarified; issue-tracker orchestrate-lane note.
+- Vault: Language-of-Creation master note status refreshed.
+- Verified: check_lens.sh, check_examples.sh, unittest suite all green post-edits.

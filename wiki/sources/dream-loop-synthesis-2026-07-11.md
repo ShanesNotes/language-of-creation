@@ -57,4 +57,4 @@ form-formlessness-vs-heaven-earth · opposites-support-knowledge · cosmic-tree-
 
 ## Links
 
-Map: `wiki/map.md` · All logs: `wiki/log.md` 2026-07-10/11 entries · Witness corpus: session scratchpad (`playlist/`)
+Map: `wiki/map.md` · All logs: `wiki/log.md` 2026-07-10/11 entries · Witness corpus: `sources/pageau/transcripts/` (gitignored local; re-ingest via yt-dlp by video id)

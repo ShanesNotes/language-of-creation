@@ -72,7 +72,7 @@ dual_study_record:
 usable_learning_artifacts:
   meaning: Study learnings should eventually become reusable agent-native artifacts, not remain only private impressions or one-off notes.
 artifact_maturation_ladder:
-  meaning: Learning should mature from first-pass journals, to study wiki source/concept pages, to reusable agent-native artifacts only after recurrence.
+  meaning: Learning should mature from first-pass journals, to study wiki source/concept pages, to reusable agent-native artifacts only after recurrence. For wiki concept pages specifically, the operative gate set is the promotion doctrine in wiki/SCHEMA.md (2026-07-11, six apophatic gates); this ladder remains the coarse-grained frame. First realized artifact: lens/LENS.md via the loc-lens promotion run.
 pageau_study_protocol:
   meaning: The first target reusable artifact: an agent procedure for dense Pageau reading, local Scripture exploration, capture, wiki synthesis, and uncertainty handling.
 pageau_chapter_reader:

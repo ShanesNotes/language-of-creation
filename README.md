@@ -13,10 +13,12 @@ Clean-room, agent-native Orthodox symbolic intelligence laboratory. Phase 1 stud
 | [docs/agents/cold-start.md](docs/agents/cold-start.md) | Cold-agent task map, checks, and mutating command warnings |
 | [docs/agent_contract.yaml](docs/agent_contract.yaml) | Machine-readable Phase 1 contract |
 | [omx_wiki/project-index.md](omx_wiki/project-index.md) | Project-development wiki navigation |
+| [lens/LENS.md](lens/LENS.md) | Symbolic Lens reading protocol (`/loc-lens` skill) — reusable two-track text filter |
 
-## Current state (2026-07-02)
+## Current state (2026-07-11)
 
 - **Pageau study:** Chapters 1–84 council synthesis complete; final closure at `wiki/sources/council-synthesis-parts-i-vi.md`
+- **Symbolic Lens (2026-07-11):** `lens/LENS.md` + `.claude/skills/loc-lens/` — promoted, adversarially reviewed reading protocol with cold worked examples (`lens/examples/`); provenance: dream-loop synthesis + Cave of Treasures benchmark (`wiki/sources/dream-loop-synthesis-2026-07-11.md`, `wiki/sources/cot-benchmark-2026-07-11.md`); promotion doctrine in `wiki/SCHEMA.md`
 - **Active focus:** Orthodox witness source-prep archive, study protocol crystallization, loose captures, eval design
 - **Orthodox witness archive:** `sources/orthodox/` + `corpus/orthodox/`, imported from `orthodoxphronema` as source-prep only; no graph, embeddings, old Pageau symbolic maps, or schema import
 - **Game seed:** `game-seed/` — factory-ready ANTIPHON roguelite seed (`GAME_SEED.md`, `LEXICON.md`); see `game-seed/README.md`

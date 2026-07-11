@@ -81,6 +81,6 @@ These are the moves, extracted from delivery rather than content — the raw mat
 
 ## Links
 
-- Transcript (session-local): `/tmp/claude-1000/-home-ark-language-of-creation/204b6820-d87f-4262-b522-f798bbe11438/scratchpad/pageau_transcript.md`
+- Transcript (session-local): `sources/pageau/transcripts/transcript_RDoma7f9N_4.md (gitignored local; cite video id + timestamp)`
 - Trackers: [[formlessness-serving-form]] · [[descent-and-return]] · [[verbal-symbolic-grammar]]
 - Prior wide syntheses: [[council-synthesis-parts-i-vi]]

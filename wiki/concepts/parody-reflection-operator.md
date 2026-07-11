@@ -12,7 +12,7 @@ confidence: high
 
 ## Working description
 
-Pageau's formalization of the counterfeit-making move, given at length in "AI and the Satanic Parody of the Human Soul" (YEVSu_dINBM, scratchpad transcript). Three steps ([00:10:22]-[00:12:01]):
+Pageau's formalization of the counterfeit-making move, given at length in "AI and the Satanic Parody of the Human Soul" (YEVSu_dINBM; transcript at sources/pageau/transcripts/, gitignored local). Three steps ([00:10:22]-[00:12:01]):
 
 1. **Reflect** — cast an image of a form in the fluid: "if you look in the water, you see a reflection of a form… formlessness can create a fake form, a parody, almost like a hologram."
 2. **Conflate** — "make us confuse the two, the real thing and the parody."

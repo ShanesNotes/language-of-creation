@@ -45,7 +45,7 @@ confidence: low | medium | high
 ## Persistence policy
 
 - Commit `wiki/sources/` council synthesis pages. They are chapter gates and non-rebuildable scribe/user/council history.
-- Keep concepts, entities, questions, index, log, and SCHEMA local until promoted.
+- Keep concepts, entities, questions, index, log, and SCHEMA repo-local (they are committed; "local" means not generalized outside the wiki) until promoted into a reusable artifact such as lens/LENS.md.
 
 ## Page thresholds
 

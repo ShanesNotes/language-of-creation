@@ -75,6 +75,10 @@ For a small verified change, use `docs/agents/cold-start.md` to find the
 owning files, behavior specs, read-only checks, and commands that mutate
 generated artifacts.
 
+### Symbolic Lens
+
+- `/loc-lens` applies `lens/LENS.md` (promoted reading protocol) to any named text: historical arc first, then symbolic readout, mandatory resistance log, per-claim confidence. Lens work is read-only toward `corpus/` and `sources/`. Maturity governance: `wiki/SCHEMA.md` promotion doctrine.
+
 ## Phase 1 study session reference
 
 Primary study workflow: use project-local skill `loc-chapter-study-session` for "initiate Phase 1", "start chapter study", "study Pageau chapter N", "encounter chapter N", or council study with Codex/Claude/Grok.
