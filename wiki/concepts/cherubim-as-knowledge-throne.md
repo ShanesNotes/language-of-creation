@@ -18,6 +18,14 @@ The tracker is intentionally narrow. It does not attempt a full biblical angelol
 
 Chapter 9 first made the Ezekiel cherubim structurally intelligible but left the lion/bull opposition unresolved. Chapters 26-27 supplied the temple body and altar/tent operation. Chapter 28 then joins ark cherubim, Eden guardians, and Ezekiel's living creatures under the support/guard/mount function and reads lion/bull as the altar/tent exchange compressed into a single symbolic body.
 
+## Dream-loop addendum (2026-07-11)
+
+Two new witnesses for the supports/throne pole, plus a Layer-2 restatement:
+
+- Interview 2026-07-07 ([00:27:12], [[pageau-interview-2026-formlessness]]): ark cherubim as "formlessness as a support" — hybrids atop the box that protects the law; renewal influence that does not contradict the law. Restates this tracker in [[formlessness-serving-form]] terms: the cherub is *harnessed* formlessness, load-bearing under the divine presence.
+- EZK 1:15-28 + 10:13 (local OSB): the tetramorph creatures stand *between* the galgal-wheels below and firmament/throne/man-likeness above — contained formlessness as the load-bearing tier of the throne-stack; wheels that "did not turn when they went" (1:16, the redeemed non-cycling cycle). The tetramorph is also the [[opposites-support-knowledge]] guardrail in the round: four most-different faces, one throne riding their held-apart-ness.
+- Inverted control case: unharnessed hybrids are formlessness-inhabitants (Antony's man-ass beast, Life of Antony §53; interview's Halloween monsters) — same composite nature, opposite telos. The hybrid is support or monster by harness, not by anatomy.
+
 ## Evidence by Chapter/Source
 
 - [[council-synthesis-ch009]]: Chapter 9 applies Pageau's symbolic template to Ezekiel's four faces, placing eagle above, human as knower, and lion/bull below, while deferring the lion/bull opposition.

@@ -771,3 +771,124 @@
 - Status: full provisional council final synthesis.
 - Maturity changes: none.
 
+
+## [2026-07-10] ingest | Pageau 2026 interview (video, second-book material) — dream-loop iteration 1
+- Created: `wiki/sources/pageau-interview-2026-formlessness.md` (video RDoma7f9N_4, Jack Roycroft-Sherry, 2026-07-07)
+- Created: `wiki/concepts/formlessness-serving-form.md`, `wiki/concepts/descent-and-return.md`, `wiki/concepts/verbal-symbolic-grammar.md`
+- Created: `wiki/questions/form-formlessness-vs-heaven-earth.md`
+- Source agents: claude solo (overnight dream loop, not council)
+- Status: first pass — 15 story threads sliced; explanatory move-set M1-M10 extracted; candidate primitives/operators skeleton drafted.
+- Next iterations: corpus grep for form/formlessness vocabulary; audit Eve/flood/ark council syntheses against interview claims; move × chapter attestation table.
+
+## [2026-07-10] conclude | dream-loop iteration 2 — first question answered; saints archive opened
+- Answered: `wiki/questions/form-formlessness-vs-heaven-earth.md` — form/formlessness = ch032 space/time (dry/flooded) duality generalized+moralized; corpus grep: "formless" 2x (ch032 only), "chaos" 0x in 84 chapters; gal/galgal fn grounds ring=time-cycle.
+- Created: `wiki/concepts/discernment-as-form-diagnostics.md` — Athanasius (Life of Antony §§35-43; On the Incarnation I) independently attests diagnostics, mirror mechanism, formlessness=death.
+- Updated: formlessness-serving-form, descent-and-return, verbal-symbolic-grammar (cross-text recurrence evidence added).
+- Created: `wiki/map.md` — wayfinder map: destination + 12 tickets for the night; loop ends 2026-07-11 12:00.
+- Source agents: claude solo (overnight dream loop; Shane directive: conclusions, saints archive, artifact judgment).
+
+## [2026-07-10] plan | dream-loop map amended (Shane directives, late evening)
+- Updated: `wiki/map.md` — added ticket 12 (philology detector pass: root-cluster hunting incl. arum/arummim Gen 2:25-3:1 pun candidate) and ticket 13 (Cave of Treasures benchmark: prediction-first scoring, coverage %, resistance log, game-lore baseline comparison) ahead of final artifact.
+- Benchmark source verified in-repo: sources/orthodox/classics_witnesses/works/ancient/syriac/pseudo-ephrem/cave-of-treasures/text.md (~330KB Budge).
+
+## [2026-07-10] plan | dream-loop scope widened (Shane directive)
+- Updated: `wiki/map.md` — interview reframed as witness-to-the-mind, not pattern allowlist; full book grammar + M1-M10 applied to any thread in Scripture/saints.
+- Added tickets: 2b (inversion register: Judges, prophetic sign-acts, holy fools) and 2c (reserved free-hunt iterations, new trackers welcome).
+
+## [2026-07-10] ingest | witness corpus expansion queued (Shane, night)
+- Background bulk ingestion of 20 additional Pageau interview transcripts (playlist PLfZflClCjZuBnVO_R243_lIr7-dCjaueJ, ~35h) into session scratchpad.
+- Updated: `wiki/map.md` ticket 2d — priority: Satan as God's Hacker, The Language of Renewal, AI and the Satanic Parody of the Human Soul, What is Symbolism?, JBP EP292.
+- Purpose: multi-venue attestation of the M1-M10 move-set + pattern inventory widening.
+
+## [2026-07-10] ingest | Jonathan Pageau witnesses added (Shane, night)
+- Ingested 3 Universal History transcripts (Eden Pt1, Nephilim Pt2, Noah's Ark) to scratchpad; map ticket 2e added.
+- Dual use: content (hybrids/ark/garden) + brother-contrast on the M1-M10 move-set (Moses→Aaron translation test).
+
+## [2026-07-10] conclude | dream-loop iteration 3 — Philokalia probe closed; first STABLE tracker
+- Updated: `wiki/concepts/discernment-as-form-diagnostics.md` — maturity emerging → stable on three independent patristic witnesses (Life of Antony; Abba Philimon Discourse; Antony 170 Texts).
+- Key finds: divine immutability (170 Texts §150) as metaphysical anchor of the waiting test; Philimon §12 inner/outer non-contradiction as inverse of snake-mask; stillness/arousal as waters held/stirred.
+- Disagreement preserved: hesychast texts never use cosmological water/land vocabulary; mapping to ch032 is wiki synthesis.
+- Map ticket 2 closed. Cadence increased to ~15min per Shane.
+
+## [2026-07-11] conclude | dream-loop iteration 4 — opposites-support-knowledge answered
+- Answered: `wiki/questions/opposites-support-knowledge.md` — full derivation (ch013 fn3 + ch032 + interview Layer-2) and two-condition structural-opposition guardrail; snake self-contradiction identified as the covert counterfeit (legs vs. serpent).
+- Map ticket 3 closed.
+
+## [2026-07-11] conclude | dream-loop iteration 4b — cosmic-tree-space substantially answered
+- Answered: `wiki/questions/cosmic-tree-space.md` — space = holding opposites apart from a center; axis symbol family resolved by function (tree generative, mountain resistant, pillar support, ladder traversal); anti-flattening controls kept.
+- New dream-state hypothesis: ring = wheel that swallowed its own axle (counterfeit axis); next tests Ezekiel 1, Daniel 2.
+- Map tickets 3 and 4 closed this iteration.
+
+## [2026-07-11] conclude | dream-loop iteration 5 — Ezekiel test passed; cherubim reconciled
+- Wheel-axle hypothesis upgraded to evidenced: EZK 1:16 wheels "did not turn when they went" (redeemed non-cycling cycle); full throne-stack = Layer-1 in one vision; EZK 10:13 ophan→galgal renaming recovered (philology detector hit, flattened in OSB English).
+- Updated: cherubim-as-knowledge-throne (dream-loop addendum: harnessed formlessness as support; tetramorph = opposites-guardrail in the round; Antony inverted control).
+- Map ticket 5 closed.
+
+## [2026-07-11] conclude | dream-loop iteration 6 — Daniel 2 answered; wheel-axle confirmed both sides
+- Answered: `wiki/questions/daniel-stone-mountain.md` — full Layer-2 reading preserving Daniel's own interpretation; statue = parody of human form (iron/clay = infiltration-without-communion); uncut stone (Ex 20:25 control) = anti-arbitrary form; winnowing = ruach returning pseudo-form to formlessness; mountain = axis, succession-wheel stopped.
+- Ezekiel (redeemed wheel) + Daniel (wheel stopped) close the wheel-axle hypothesis from both sides.
+- Map ticket 7 closed. Grammar passed the council's hardest control ("disruptive divine replacement").
+
+## [2026-07-11] conclude | dream-loop iteration 7 — humanity-image-mediation answered
+- Answered: `wiki/questions/humanity-image-mediation.md` — adherence scope rule (communion vs stacking, Daniel parody control); mediation = living-container function; Fall = seizure-inversion; Christ-as-image closed patristically (On the Incarnation ch3).
+- Map ticket 6 closed. Five open questions now answered tonight (form-formlessness, opposites, cosmic-tree, daniel, humanity-image).
+
+## [2026-07-11] conclude | dream-loop iteration 8 — Eve audit closed; first entity page
+- Created: `wiki/entities/eve.md` — book-Eve/interview-Eve compatible (reproduction = re-creation bridge); ch072 name-gloss "[snake/living]" proves the overlap thesis is in the book; strange woman (Prov 5) = book's Lilith-pole.
+- Philology (ticket 12 partial): arummim/arum adjacency (Gen 2:25/3:1); snake's "not die by death" = minimal-edit mimicry of 2:17; eyes-opened (3:5-7) = lucidity-by-transgression, Fall as prototype of the interview's lucid-dreaming polemic.
+- Map ticket 8 closed.
+
+## [2026-07-11] conclude | dream-loop iteration 9 — Layer 2 has Pageau's own name
+- Cross-venue census (22 transcripts): grammar evolves book-era (space/time) → renewal-era → formlessness-era; move-set invariant across venues.
+- DECISIVE: second book working title = "The Language of Renewal" ("to mirror my first book"), subject = Eve; Pageau: the language "already existed… it's called dreams" (uz4SRe-PH7A). Layer 2 renamed accordingly; map destination updated.
+- Created: `wiki/concepts/parody-reflection-operator.md` (M11: reflect/conflate/strike-through-copy; "setting boundaries on formlessness IS form"; AI-as-mirror; icon/parody discriminator pending).
+- Updated: verbal-symbolic-grammar (M11 + diachronic attestation).
+
+## [2026-07-11] conclude | dream-loop iteration 10 — generativity demonstrated
+- Created: `wiki/concepts/composite-derivations.md` — flood/temple/exile derived from the two-layer skeleton; bronze sea (1 Kgs 7:23) as forced-consequence forward hit; novel garment derivation (fig-leaf parody-boundary vs given skins, ch066 confirmed after derivation).
+- Map ticket 11 closed. Remaining: 2b inversion, 2c free hunts, 2e Jonathan, 9 Scripture hunt, 10 move table, 12 philology remainder, 13 benchmark, 14 artifact.
+
+## [2026-07-11] conclude | dream-loop iteration 11 — brother-contrast closed
+- Moses→Aaron result: load-bearing core surviving both mouths = M1 function + M3 containment + M5 porting; derivational spine (M2/M6/M7) is Matthieu-specific; Jonathan adds calendar/number + custody/memory framing.
+- Jonathan's ark chain (garden→ark→tabernacle→temple) independently confirms the flood/temple composite derivations.
+- Benchmark honesty adjustment: Jonathan's episode quotes Cave of Treasures; scoring protocol restricted to uncovered sections; Jonathan = second baseline.
+- Map ticket 2e closed.
+
+## [2026-07-11] conclude | dream-loop iteration 12 — inversion register tracker created
+- Created: `wiki/concepts/inversion-register.md` — inversion = form's register toward receivers in formlessness; Ehud (ben-yamin/left-hand irony), Hosea 1:2 (sign-act = redeemed parody, mirror as medicine), Ezekiel 4 (siege-brick), 1 Cor 1 (cross as capstone); license-conditions guardrail; 1 Kgs 22 hardening tension held open.
+- Archive gap flagged: no holy-fool vitae in corpus/orthodox.
+- Map ticket 2b closed.
+
+## [2026-07-11] conclude | dream-loop iteration 13 — descent-and-return STABLE
+- Scripture hunt: Jonah 2 (loop in one psalm; "ascend from corruption"; commanded sea-creature = harnessed vessel), Rom 6:3-5 (baptism; homoioma participation anchor), Ps 107:23-30 (generic loop).
+- `descent-and-return` upgraded emerging → stable (second stable tracker). Map ticket 9 closed.
+
+## [2026-07-11] conclude | dream-loop iteration 14 — move table complete
+- Move × chapter table written into verbal-symbolic-grammar: book attests M1-M5+M8 (structural core); M6/M7/M9-M11 oral-phase — consistent with diachronic + brother-contrast findings.
+- Bonus: ch046 fool/jester = book attestation of inversion-register (dual-valence folly, licensed containment); tracker updated.
+- Map ticket 10 closed. Remaining: 2c free hunts, 12 philology wrap, 13 benchmark, 14 artifact.
+
+## [2026-07-11] conclude | dream-loop iteration 15 — free hunt #1: the sand-grain theorem
+- Created: `wiki/concepts/boundary-by-word.md` — Basil Hexaemeron Hom. 4 (Jer 5:22): the sea bounded by sand, "the weakest thing possible," by fiat. Containment is legal, not mechanical; tree of knowledge = the garden's sand-grain; snake attacks by speech because the boundary is a word; counter-weapons are speech-acts (Antony, Jesus Prayer).
+- Benchmark prediction registered: Cave of Treasures boundary-breaches expected via oath/persuasion, not force.
+
+## [2026-07-11] conclude | dream-loop iteration 16 — free hunt #2: eschatology of the waters
+- Created: `wiki/concepts/eschatology-of-the-waters.md` — seven-stage arc (unbounded → bounded → traversed → stood-upon → crystallized → abolished-as-threat → re-issued from the throne); crystal = end of covertness; theorem: formlessness's final state is conversion into servant. Lake-of-fire counter-reservoir held as hypothesis.
+- Map ticket 2c closed (2/2 free hunts). Remaining: 12 philology wrap, 13 benchmark, 14 artifact.
+
+## [2026-07-11] conclude | dream-loop iteration 17 — philology detector consolidated
+- Created: `wiki/concepts/philology-detector.md` — 11-entry ledger, method rules (grammatical-work criterion; in-text etymologies as license; lexicon-check ceiling), gap-recording convention.
+- Map ticket 12 closed. Next: synthesis checkpoint, then Cave of Treasures benchmark.
+
+## [2026-07-11] synthesize | dream-loop synthesis checkpoint
+- Created: `wiki/sources/dream-loop-synthesis-2026-07-11.md` — master statement: two layers (Creation/Renewal), skeleton, seven theorems, operational arm, move-set history, generativity, stable trackers, answered questions, honest limits.
+- Next: Cave of Treasures benchmark (ticket 13), then artifact (ticket 14).
+
+## [2026-07-11] benchmark | Cave of Treasures — 7/7 clean
+- Created: `wiki/sources/cot-benchmark-2026-07-11.md` — prediction-first protocol (sheet timestamped before reading); 7/7 clean hits incl. P6 Golgotha (text self-etymologizes "Gaghilta because it was round"; "the power of God stood still" = the still-point as narrative fact); 4 surprises; resistance log (calendar/archive/polemic); ~85% coverage.
+- Map ticket 13 closed. Remaining: ticket 14 (closing artifact) then stop.
+
+## [2026-07-11] close | dream-loop complete — artifact published, all map tickets closed
+- Published: https://claude.ai/code/artifact/2e791e54-5abc-4321-bc68-bdddd6ab4f50 — "The Language of Renewal" (encounter page for Shane; bounded-vessel design embodying the containment grammar).
+- Night totals: 21 iterations; 6 council questions answered; 7 theorems; 2 trackers stable; 6 new trackers + 1 entity + philology instrument; Cave of Treasures benchmark 7/7 clean with resistance log.
+- All wiki changes local per persistence policy; nothing committed. Council review by Codex/Grok recommended as next step.

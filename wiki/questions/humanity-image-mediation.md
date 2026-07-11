@@ -7,7 +7,18 @@ tags: [loc, pageau, humanity, image, mediation, knowledge]
 confidence: medium
 ---
 
-# Humanity Image Mediation
+# Humanity Image Mediation — ANSWERED (scope rule + boundary control)
+
+## Answer (2026-07-11, dream-loop iteration 7)
+
+**The claim extends exactly as far as adherence, and the parody control marks the boundary.**
+
+1. **Layer-2 restatement.** Adam = the form-bearer whose mediation is *being the living container*: body from the dust (earth-fluid) + breath from heaven (Gen 2:7, ch015's mechanism) = the grail-structure at anthropological scale. Mediation is the [[opposites-support-knowledge]] third-term function embodied: humanity rides the heaven/earth gap and holds it open. This makes the council's contested "center" word precise — center as *function* (maintained held-apart-ness), not location. The human is the axis-variant ([[cosmic-tree-space]]) that is alive and free: tree/mountain/pillar/ladder + will. Naming animals = imposing pattern downward; hosting angels = containing heaven-content upward ([[naming-animals-hosting-angels]] restated dynamically).
+2. **Scope rule (the answer to "how far").** Image-mediation extends to any scale — body, temple, Israel, macro-Adam, church — **iff the parts adhere by shared breath/law (communion)**; it fails where unity is stacked or forced. The control is [[daniel-stone-mountain]]: the statue is image-shaped but non-adhering ("mingled with the seed of men; but they will not adhere," 2:43) = parody, not mediator. One test separates macro-Adam from empire — the very political-overreach danger the council flagged at ch020 now has a discriminator instead of a worry.
+3. **Fall control (kept as synthesis, not attestation).** The Fall = the mediator running the snake's operation on his own office: knowledge *seized* rather than received — the taken fruit vs. the given breath, the inverse of Daniel's stone "cut without hands." This preserves the council's distinction: knowledge-as-union is not collapsed into knowledge-of-good-and-evil; the Fall is union attempted by theft (infiltration into heaven-content), which is why its result is exposure/nakedness (ʿarummim — see philology ticket) rather than glory.
+4. **Christ-as-image closes patristically.** Athanasius, On the Incarnation ch3 (local source, `chapter_03.md`): the defaced portrait cannot repaint itself; God "could not but renew His Image in mankind… [by] the very Image Himself, our Savior Jesus Christ." The Christ-extension is not overreach — it is the *telos* of the image doctrine in the tradition the book breathes: mediator-form restored, resurrection = the same form perfected (interview [00:40:59]). Third patristic convergence of the night.
+
+Governing order (per council discipline): *mediator* (Pageau's word) governs; *center* = tested implication; extension by the adherence test; Fall = seizure-inversion (synthesis); Christ = restoration (Athanasius-attested).
 
 ## Question
 

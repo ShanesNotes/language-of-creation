@@ -1,9 +1,14 @@
 # LOC Study Wiki Index
 
-> Karpathy-style study wiki for Pageau + Scripture learning. Last updated: 2026-06-26.
+> Karpathy-style study wiki for Pageau + Scripture learning. Last updated: 2026-07-10.
 > Read `SCHEMA.md` first.
 
 ## Sources
+
+- [[cot-benchmark-2026-07-11]] — Out-of-sample benchmark: 7/7 clean hits on prediction-first protocol; still-point and oath-boundary confirmed in the text's own words.
+- [[dream-loop-synthesis-2026-07-11]] — Master synthesis of the overnight solo run: two-layer language (Creation + Renewal), seven theorems, stable trackers, honest limits.
+
+- [[pageau-interview-2026-formlessness]] — Pageau interview 2026-07-07 (second-book material): form/formlessness dynamics, Eve vs. snake discriminator, explanatory move-set M1-M10.
 
 - [[council-synthesis-parts-i-vi]] — Final council study closure across Pageau Parts I-VI after Chapter 84.
 
@@ -190,15 +195,22 @@
 ## Concepts
 
 - [[authority-power-exchange]] — Emerging tracker for authority descending into distributed communal power.
+- [[boundary-by-word]] — Emerging (confidence high): containment is legal not mechanical; sand-grain theorem (Basil Hom. 4 / Jer 5:22); why the snake's weapon is speech.
 - [[cherubim-as-knowledge-throne]] — Emerging tracker for cherubim as supports, guardians, throne/mounts, and tetramorphic image of divine knowledge.
+- [[composite-derivations]] — Generativity test: flood/temple/exile/garment derived from primitives+operators; bronze-sea forward hit.
 - [[creation-as-language]] — Emerging tracker for creation as divine language ordered into meaning.
 - [[dentrocentric-perspective]] — Emerging tracker for Pageau's tree/garden-centered recovery stance.
+- [[discernment-as-form-diagnostics]] — STABLE tracker (confidence high): patristic discernment-of-spirits as the operational arm of form/formlessness; first saints-archive attestation.
+- [[descent-and-return]] — STABLE tracker: loop/ray/closed-loop topology; multi-genre witnesses (ch032, Jonah 2, Rom 6, Ps 107, Antony, Incarnation).
 - [[diagram-as-visual-grammar]] — Emerging tracker for Pageau's diagrams as visual argument.
+- [[eschatology-of-the-waters]] — Emerging (confidence high): the waters' seven-stage arc ending in river-from-the-throne; formlessness converted into servant, not annihilated.
 - [[feeding-the-spiritual]] — Emerging tracker for material support making spiritual reality tangible.
+- [[formlessness-serving-form]] — Emerging tracker for Pageau's telos+containment discriminator (Eve-mode vs. snake-mode use of formlessness).
 - [[four-scales-of-humanity]] — Emerging tracker for Pageau's cosmic/individual/communal/intercommunal scale framework.
 - [[genealogy-as-embedded-microcosm]] — Emerging tracker for Adamic genealogy as nested microcosm.
 - [[heaven-earth-cosmological-categories]] — Emerging tracker for heaven/earth as upper/lower cosmic categories.
 - [[humanity-as-mediator]] — Emerging tracker for humanity/Adam as mediator between heaven and earth for knowledge of God in creation.
+- [[inversion-register]] — Emerging tracker: inversion as the register form takes toward a receiver in formlessness; sign-act = redeemed parody; license-conditions guardrail.
 - [[knowledge-as-heaven-earth-union]] — Emerging tracker for knowledge as the joining of heaven and earth.
 - [[ladder-pillar-axis-of-space]] — Emerging tracker for Jacob's ladder/pillar as the axis of space.
 - [[language-of-creation-reconstruction]] — Emerging tracker for Pageau's reconstructed biblical language method.
@@ -207,23 +219,29 @@
 - [[linguistic-rules-of-symbolism]] — Emerging tracker for generalization/specialization as Pageau's rules of symbol formation.
 - [[lowering-meaning-raising-matter]] — Emerging tracker for materialization of meaning from above and refinement of matter from below.
 - [[meta-cognitive-reading]] — Emerging tracker for Scripture as account of knowing/perception.
+- [[parody-reflection-operator]] — Emerging tracker (confidence high): reflect/conflate/strike-through-copy; AI-as-mirror claim; icon vs parody discriminator pending.
 - [[microcosm-re-presentation]] — Emerging tracker for embedded re-presentations of cosmic principles.
 - [[naming-animals-hosting-angels]] — Emerging tracker for Pageau's summary of humanity's cosmic mediator role.
+- [[philology-detector]] — Method instrument: 11-entry root-cluster ledger with guardrails; Babel/Noah in-text etymologies as license.
 - [[quality-quantity-trade-off]] — Emerging tracker for Pageau's vertical trade-off between quality and quantity.
 - [[sexuality-as-microcosm]] — Emerging tracker for Pageau's reproduction-only male/female microcosm claim.
 - [[spatial-syntax-horizontal-geography]] — Emerging tracker for north/south/center geography as horizontal heaven-earth syntax.
 - [[spiritual-material-dimensions]] — Emerging tracker for Pageau's vertical-space account of spiritual/material dimensions.
 - [[symbol-as-fact-embodying-higher-truth]] — Emerging tracker for symbol as fact and higher truth held together.
 - [[temple-as-body-hosting-breath]] — Emerging tracker for sanctuary/temple as body hosting divine breath and voice.
+- [[verbal-symbolic-grammar]] — Emerging meta-tracker for Pageau's explanatory move-set (M1-M10) and candidate primitives/operators formalization.
 - [[wisdom-understanding-knowledge]] — Emerging tracker for Pageau's wisdom/understanding/knowledge articulation of heaven-earth union.
 
 ## Entities
 
+- [[eve]] — Eve (Ḥawwah): book-Eve and interview-Eve reconciled; name-pun [snake/living] as the printed overlap thesis; Gen 3 philology ledger.
+
 ## Questions
 
-- [[cosmic-tree-space]] — Open question for Pageau's deferred cosmic tree / space claim.
-- [[daniel-stone-mountain]] — Open question for omitted Daniel 2 sequel material after the statue.
+- [[cosmic-tree-space]] — SUBSTANTIALLY ANSWERED: space = opposites held apart from a center; tree/mountain/pillar/ladder as function-variants of the axis; wheel-axle hypothesis pending Ezekiel 1 test.
+- [[daniel-stone-mountain]] — ANSWERED by grammar-extension: statue = non-adhering parody of Adam; uncut stone = form received not fabricated; succession = wheel stopped by axis-mountain.
 - [[evidence-threshold-for-reconstructed-language]] — Working guardrail for testing reconstructed terms in Part II.
-- [[humanity-image-mediation]] — Open question for how far Chapter 14's humanity/image mediator claim should extend.
+- [[form-formlessness-vs-heaven-earth]] — Open question: is the interview's form/formlessness axis the book's heaven/earth axis, a third stratum, or the dynamics over the book's static space?
+- [[humanity-image-mediation]] — ANSWERED: extends as far as adherence (communion vs stacking); center = function not location; Christ-extension closed via Athanasius.
 - [[lion-bull-opposition]] — Substantially answered-with-controls question for Pageau's deferred cherubim dichotomy.
-- [[opposites-support-knowledge]] — Open question for Pageau's claim that opposites best support knowledge.
+- [[opposites-support-knowledge]] — ANSWERED: derivation from knowledge-as-union + ch032 separation; guardrail distinguishes structural opposition from loose contrast.
