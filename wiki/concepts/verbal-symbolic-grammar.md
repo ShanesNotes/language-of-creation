@@ -4,7 +4,7 @@ created: 2026-07-10
 updated: 2026-07-10
 sources: [pageau-interview-2026-formlessness]
 tags: [loc, pageau, meta, grammar]
-maturity: emerging
+maturity: stable
 confidence: medium
 ---
 
@@ -96,3 +96,13 @@ This skeleton is deliberately smaller than the book's lexicon (heaven/earth, gar
 
 - Which book chapters attest each move? (Build a move × chapter attestation table over coming iterations.)
 - Can the composite hypothesis be demonstrated — e.g., derive "flood," "exile," "temple" purely from primitives+operators and check against the council syntheses?
+
+## Promotion status (2026-07-11 judgment pass — differentiated ruling)
+
+The move-set is not one claim; it gets three verdicts:
+
+- **M1-M5 + M8 (function-first, overlap-discriminate, containment, trajectory, scale-porting, philology): PROMOTED via LENS** — book-attested core (move table above), diachronically invariant across 22 transcripts, adversarially survived, CoT-exercised. Lives at lens/LENS.md Operators + Reading protocol.
+- **M6, M7, M10, M11 (diagnostics, inversion-prediction, three-axis concession, parody): STABLE.** Blockers: M6/M7 are oral-phase only (book-absent) — second-book publication is the natural test; M11 shares the parody tracker's icon-theology blocker.
+- **M9 (the certainty click): REJECTED — fails gate 1 absolutely.** "When you really get it there's no doubt" excludes nothing: every reader of every ideology reports the click. It is the mirror criterion par excellence — an internal state that reflects the reader's conviction back as evidence. The lens replaces it with the evidence ledger and per-claim confidence. Recorded as the doctrine's first outright rejection; its existence in Pageau's practice remains a datum about *him* (the wiki keeps it as testimony), but it may never ground a reading.
+
+This differentiated ruling is itself the doctrine working: a real grammar survives having a piece cut out; a mirror would have demanded all-or-nothing.

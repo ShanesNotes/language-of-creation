@@ -4,7 +4,7 @@ created: 2026-07-11
 updated: 2026-07-11
 sources: [pageau-interview-2026-formlessness]
 tags: [loc, pageau, basil, boundary, word]
-maturity: emerging
+maturity: promoted
 confidence: high
 ---
 
@@ -41,3 +41,8 @@ Consequences that snap into place across the night's material:
 
 - Does the book anywhere state the fiat-mode of boundaries directly? (Sample creation chapters ch031-35 beyond ch032.)
 - Chrysostom/other archive witnesses on Jer 5:22 or Job 38?
+
+## Promotion status (2026-07-11 judgment pass)
+
+**PROMOTED — all six gates pass, and uniquely: the only claim Grok CONFIRMED outright.** (1) Discrimination: forbids mechanical-strength readings of boundaries (the sand is weak BY DESIGN; a fortified boundary needing no word is a different object). (2) Genres: Basil Hom. 4, JER 5:22, GEN 2-3, Antony's speech-acts, JOB 38. (3) Adversarial: CONFIRMED (dual-citation protocol adopted). (4) Out-of-sample: CoT P1 — oath-boundaries predicted before reading, found verbatim seven times. (5) Stable across cosmology → garden → ascesis. (6) Residue: "legal not mechanical" is wiki compression, marked as such.
+**Lives at:** lens/LENS.md — Theorem 2. Demotion trigger: a primary text where a divinely-set boundary holds by force while its word is revoked.

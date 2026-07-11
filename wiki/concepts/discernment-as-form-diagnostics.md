@@ -4,7 +4,7 @@ created: 2026-07-10
 updated: 2026-07-10
 sources: [pageau-interview-2026-formlessness]
 tags: [loc, pageau, patristics]
-maturity: stable
+maturity: promoted
 confidence: high
 ---
 
@@ -49,3 +49,8 @@ Three independent witnesses (Athanasius's *Life*, Philimon, Antony's *Texts*) no
 
 - Does the Philokalia corpus in-archive use the same calm/tumult signature? (Diadochos's "the intellect's peace" would be the expected locus.)
 - Is the mirror mechanism (§42) a general patristic teaching or Athanasian idiom?
+
+## Promotion status (2026-07-11 judgment pass)
+
+**PROMOTED — all six gates pass.** (1) Discrimination: forbids attributing calm/settledness to demonic presence or din/tumult to divine visitation (Antony §§35-36 signature is directional). (2) Genres: three patristic texts + interview + CoT (surprise 3: the ascending din). (3) Adversarial: survived with citation-protocol corrections (continuous-§ rule; "cannot erupt" paraphrase banned — §150 quoted instead). (4) Out-of-sample: CoT's plain-to-mountain noise vector matched the signature unprompted. (5) Stable from 4th-c. Egypt to 2026 oral register. (6) Residue: NPNF translation layer; the cosmological mapping is wiki synthesis, not the saints' wording.
+**Lives at:** lens/LENS.md — protocol step 4 + guardrails. Demotion trigger: a patristic discernment text where the signature inverts.

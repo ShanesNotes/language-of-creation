@@ -4,8 +4,8 @@ created: 2026-07-11
 updated: 2026-07-11
 sources: [pageau-interview-2026-formlessness]
 tags: [loc, pageau, inversion, judges, prophets]
-maturity: emerging
-confidence: medium
+maturity: stable
+confidence: high
 ---
 
 # Inversion register
@@ -41,3 +41,7 @@ ch046 ("The Fool"): "foolishness is also the cause of **renewal and recreation**
 
 - Holy-fool vitae test (pending archive ingestion): do the vitae show the three license-conditions?
 - Does the book ever use irony knowingly as a category (beyond ch-level content)? Council syntheses to sample.
+
+## Promotion status (2026-07-11 judgment pass)
+
+**STABLE (upgraded from emerging). Promotion blocker (named):** the hardening texts (1 KGS 22 lying spirit; 2 THS 2:11) sit unresolved against the license-conditions guardrail — either hardening is a third telos or a counterexample; and the holy-fool vitae (the register's ascetic radicalization) are absent from the archive. Gates met: book attestation (ch046 jester), genres (Judges/prophets/epistle/oral), discrimination (license conditions exclude standing-policy inversion). The guardrail clause itself already lives in lens/LENS.md Guardrails — the tracker's full promotion waits on the blockers.

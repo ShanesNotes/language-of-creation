@@ -60,6 +60,19 @@ confidence: low | medium | high
 - `stable`: repeated across chapters and useful in Scripture exploration, with disagreements noted.
 - `promoted`: lifted into a committed reusable artifact, protocol, eval, or later schema candidate.
 
+### Promotion doctrine (2026-07-11, post loc-lens run)
+
+Promotion is apophatic: a tracker is promoted when its **boundary is drawn**, not when its confirmations accumulate. A concept that fits every text is a mirror, not a form (the parody operator applied to epistemology); a concept becomes a form when it forbids readings. Six gates, all required for `promoted`:
+
+1. **Discrimination** — documented exclusions: readings the tracker rules OUT.
+2. **Multi-genre recurrence** — ≥3 independent witness genres (the `stable` bar).
+3. **Adversarial survival** — ≥1 hostile pass (council review / gate) with challenges fixed or fenced.
+4. **Out-of-sample hit** — ≥1 forward prediction landed cold (Cave-of-Treasures class).
+5. **Compression stability** — the claim survives restatement across registers without extension drift.
+6. **Residue honesty** — a live resistance entry naming what the tracker cannot say.
+
+A promoted tracker records **where it lives now** (its lens/artifact location) and its **promotion blocker history**. Stable trackers each carry a named promotion blocker — the single missing gate — so future sessions know exactly what test to run. Demotion is legal: an exclusion violated in a primary text sends `promoted` back to `stable` with the counterexample logged.
+
 ## Required page sections
 
 ### Source pages

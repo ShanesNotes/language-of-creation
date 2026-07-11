@@ -4,8 +4,8 @@ created: 2026-05-27
 updated: 2026-05-27
 sources: [council-synthesis-ch009, council-synthesis-ch026, council-synthesis-ch027, council-synthesis-ch028]
 tags: [loc, pageau, cherubim, knowledge, temple, ezekiel]
-maturity: emerging
-confidence: medium
+maturity: stable
+confidence: high
 ---
 
 # Cherubim As Knowledge Throne
@@ -75,3 +75,7 @@ Two new witnesses for the supports/throne pole, plus a Layer-2 restatement:
 - Can the lion/bull solution preserve ox/bull wording and the wider Ezekiel vision?
 - Does the ark-as-throne reading integrate mercy seat, atonement, testimony, and speech rather than displacing them?
 - Does meta-knowledge become a controlled biblical category, or a broad explanatory gloss?
+
+## Promotion status (2026-07-11 judgment pass)
+
+**STABLE (upgraded from emerging, 2026-07-11 judgment pass).** Witnesses now: ch009/26-28 (council), interview ark datum, EZK 1 throne-stack with non-turning wheels, and the inverted control (Antony's hybrid monster — support vs. monster by harness, not anatomy). Discrimination present: forbids reading hybrids as intrinsically demonic OR intrinsically holy. Promotion blocker (named): lion/bull specifics remain under-determined and the tetramorph's image-theology (icon tradition) untested — shares the parody tracker's blocker.

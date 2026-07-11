@@ -892,3 +892,9 @@
 - Published: https://claude.ai/code/artifact/2e791e54-5abc-4321-bc68-bdddd6ab4f50 — "The Language of Renewal" (encounter page for Shane; bounded-vessel design embodying the containment grammar).
 - Night totals: 21 iterations; 6 council questions answered; 7 theorems; 2 trackers stable; 6 new trackers + 1 entity + philology instrument; Cave of Treasures benchmark 7/7 clean with resistance log.
 - All wiki changes local per persistence policy; nothing committed. Council review by Codex/Grok recommended as next step.
+
+## [2026-07-11] promote | high-effort promotion judgment pass (Shane directive)
+- Doctrine added to SCHEMA.md: six apophatic gates (discrimination/exclusions, multi-genre, adversarial survival, out-of-sample, compression stability, residue honesty); promotion = boundary drawn, not confirmations accumulated; demotion triggers named per promoted tracker.
+- PROMOTED (5): formlessness-serving-form, descent-and-return, discernment-as-form-diagnostics, boundary-by-word, philology-detector — each with lens location + demotion trigger.
+- STABLE upgrades (6): parody-reflection-operator, inversion-register, eschatology-of-the-waters, composite-derivations, cherubim-as-knowledge-throne, microcosm-re-presentation — each with a NAMED promotion blocker.
+- Differentiated ruling: verbal-symbolic-grammar — M1-M5+M8 promoted via LENS; M6/M7/M10/M11 stable; M9 (certainty click) REJECTED — fails the discrimination gate (excludes nothing; the mirror criterion). First outright rejection under the doctrine.

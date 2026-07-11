@@ -4,8 +4,8 @@ created: 2026-05-24
 updated: 2026-06-07
 sources: [council-synthesis-ch007, council-synthesis-ch008, council-synthesis-ch012, council-synthesis-ch013, council-synthesis-ch015, council-synthesis-ch016, council-synthesis-ch017, council-synthesis-ch018, council-synthesis-ch019, council-synthesis-ch020, council-synthesis-ch025, council-synthesis-ch026, council-synthesis-ch027, council-synthesis-ch028, council-synthesis-ch029, council-synthesis-ch030, council-synthesis-parts-i-iii, council-synthesis-ch083, council-synthesis-ch084]
 tags: [loc, pageau, microcosm, scale]
-maturity: emerging
-confidence: medium
+maturity: stable
+confidence: high
 ---
 
 # Microcosm Re Presentation
@@ -154,3 +154,6 @@ Chapter 83 gives microcosm a knowledge-model application: a symbol can function 
 - Which first post-book test should control embedded microcosm: one law, one ritual, one later narrative, or a return to Genesis 1-3?
 - What prevents a multi-scale reading from becoming arbitrary once Chapter 84 validates cross-scale symbolism?
 
+## Promotion status (2026-07-11 judgment pass)
+
+**STABLE (upgraded from emerging, 2026-07-11 judgment pass).** The scale-porting move (M5) is the book's signature verification and recurred in every register sampled this run (ch046 flood→foolishness verbatim; ch072 flood→menstruation; CoT ark→tabernacle via Jonathan). Discrimination now documented: failed ports exist and weaken generalizations without erasing local readings (LENS protocol step 6; David example's rejected ports). Promotion blocker (named): needs its exclusion ledger consolidated — which ports FAILED across the corpus — before the port-test can promote as a standalone instrument.

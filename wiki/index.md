@@ -195,22 +195,22 @@
 ## Concepts
 
 - [[authority-power-exchange]] — Emerging tracker for authority descending into distributed communal power.
-- [[boundary-by-word]] — Emerging (confidence high): containment is legal not mechanical; sand-grain theorem (Basil Hom. 4 / Jer 5:22); why the snake's weapon is speech.
-- [[cherubim-as-knowledge-throne]] — Emerging tracker for cherubim as supports, guardians, throne/mounts, and tetramorphic image of divine knowledge.
-- [[composite-derivations]] — Generativity test: flood/temple/exile/garment derived from primitives+operators; bronze-sea forward hit.
+- [[boundary-by-word]] — PROMOTED (lens Theorem 2): containment is legal not mechanical; sand-grain theorem (Basil Hom. 4 / Jer 5:22); why the snake's weapon is speech.
+- [[cherubim-as-knowledge-throne]] — STABLE tracker for cherubim as supports, guardians, throne/mounts, and tetramorphic image of divine knowledge.
+- [[composite-derivations]] — STABLE (blocker: second clean derivation benchmark): flood/temple/exile/garment derived from primitives+operators; bronze-sea forward hit.
 - [[creation-as-language]] — Emerging tracker for creation as divine language ordered into meaning.
 - [[dentrocentric-perspective]] — Emerging tracker for Pageau's tree/garden-centered recovery stance.
-- [[discernment-as-form-diagnostics]] — STABLE tracker (confidence high): patristic discernment-of-spirits as the operational arm of form/formlessness; first saints-archive attestation.
-- [[descent-and-return]] — STABLE tracker: loop/ray/closed-loop topology; multi-genre witnesses (ch032, Jonah 2, Rom 6, Ps 107, Antony, Incarnation).
+- [[discernment-as-form-diagnostics]] — PROMOTED (lens protocol step 4): patristic discernment-of-spirits as the operational arm of form/formlessness; first saints-archive attestation.
+- [[descent-and-return]] — PROMOTED (lens trajectory discriminator): loop/ray/closed-loop topology; multi-genre witnesses (ch032, Jonah 2, Rom 6, Ps 107, Antony, Incarnation).
 - [[diagram-as-visual-grammar]] — Emerging tracker for Pageau's diagrams as visual argument.
-- [[eschatology-of-the-waters]] — Emerging (confidence high): the waters' seven-stage arc ending in river-from-the-throne; formlessness converted into servant, not annihilated.
+- [[eschatology-of-the-waters]] — STABLE (blocker: council synthesis; axiom fenced): the waters' seven-stage arc ending in river-from-the-throne; formlessness converted into servant, not annihilated.
 - [[feeding-the-spiritual]] — Emerging tracker for material support making spiritual reality tangible.
-- [[formlessness-serving-form]] — Emerging tracker for Pageau's telos+containment discriminator (Eve-mode vs. snake-mode use of formlessness).
+- [[formlessness-serving-form]] — PROMOTED (lens Theorem 1); tracker for Pageau's telos+containment discriminator (Eve-mode vs. snake-mode use of formlessness).
 - [[four-scales-of-humanity]] — Emerging tracker for Pageau's cosmic/individual/communal/intercommunal scale framework.
 - [[genealogy-as-embedded-microcosm]] — Emerging tracker for Adamic genealogy as nested microcosm.
 - [[heaven-earth-cosmological-categories]] — Emerging tracker for heaven/earth as upper/lower cosmic categories.
 - [[humanity-as-mediator]] — Emerging tracker for humanity/Adam as mediator between heaven and earth for knowledge of God in creation.
-- [[inversion-register]] — Emerging tracker: inversion as the register form takes toward a receiver in formlessness; sign-act = redeemed parody; license-conditions guardrail.
+- [[inversion-register]] — STABLE (blockers: hardening texts; holy-fool vitae): inversion as the register form takes toward a receiver in formlessness; sign-act = redeemed parody; license-conditions guardrail.
 - [[knowledge-as-heaven-earth-union]] — Emerging tracker for knowledge as the joining of heaven and earth.
 - [[ladder-pillar-axis-of-space]] — Emerging tracker for Jacob's ladder/pillar as the axis of space.
 - [[language-of-creation-reconstruction]] — Emerging tracker for Pageau's reconstructed biblical language method.
@@ -219,17 +219,17 @@
 - [[linguistic-rules-of-symbolism]] — Emerging tracker for generalization/specialization as Pageau's rules of symbol formation.
 - [[lowering-meaning-raising-matter]] — Emerging tracker for materialization of meaning from above and refinement of matter from below.
 - [[meta-cognitive-reading]] — Emerging tracker for Scripture as account of knowing/perception.
-- [[parody-reflection-operator]] — Emerging tracker (confidence high): reflect/conflate/strike-through-copy; AI-as-mirror claim; icon vs parody discriminator pending.
-- [[microcosm-re-presentation]] — Emerging tracker for embedded re-presentations of cosmic principles.
+- [[parody-reflection-operator]] — STABLE (blocker: icon-theology test): reflect/conflate/strike-through-copy; AI-as-mirror claim; icon vs parody discriminator pending.
+- [[microcosm-re-presentation]] — STABLE tracker for embedded re-presentations of cosmic principles.
 - [[naming-animals-hosting-angels]] — Emerging tracker for Pageau's summary of humanity's cosmic mediator role.
-- [[philology-detector]] — Method instrument: 11-entry root-cluster ledger with guardrails; Babel/Noah in-text etymologies as license.
+- [[philology-detector]] — PROMOTED method (lens protocol step 5): 11-entry root-cluster ledger with guardrails; Babel/Noah in-text etymologies as license.
 - [[quality-quantity-trade-off]] — Emerging tracker for Pageau's vertical trade-off between quality and quantity.
 - [[sexuality-as-microcosm]] — Emerging tracker for Pageau's reproduction-only male/female microcosm claim.
 - [[spatial-syntax-horizontal-geography]] — Emerging tracker for north/south/center geography as horizontal heaven-earth syntax.
 - [[spiritual-material-dimensions]] — Emerging tracker for Pageau's vertical-space account of spiritual/material dimensions.
 - [[symbol-as-fact-embodying-higher-truth]] — Emerging tracker for symbol as fact and higher truth held together.
 - [[temple-as-body-hosting-breath]] — Emerging tracker for sanctuary/temple as body hosting divine breath and voice.
-- [[verbal-symbolic-grammar]] — Emerging meta-tracker for Pageau's explanatory move-set (M1-M10) and candidate primitives/operators formalization.
+- [[verbal-symbolic-grammar]] — STABLE meta-tracker (M1-M5+M8 promoted via lens; M9 REJECTED) for Pageau's explanatory move-set (M1-M10) and candidate primitives/operators formalization.
 - [[wisdom-understanding-knowledge]] — Emerging tracker for Pageau's wisdom/understanding/knowledge articulation of heaven-earth union.
 
 ## Entities

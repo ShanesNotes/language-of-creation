@@ -4,8 +4,8 @@ created: 2026-07-11
 updated: 2026-07-11
 sources: [pageau-interview-2026-formlessness]
 tags: [loc, pageau, grammar, derivation]
-maturity: emerging
-confidence: medium
+maturity: stable
+confidence: high
 ---
 
 # Composite derivations — the generativity test
@@ -47,3 +47,7 @@ Four composites derived from the skeleton; every forced consequence found in the
 ## Related concepts
 
 [[verbal-symbolic-grammar]] · [[formlessness-serving-form]] · [[descent-and-return]] · [[parody-reflection-operator]] · [[temple-as-body-hosting-breath]]
+
+## Promotion status (2026-07-11 judgment pass)
+
+**STABLE (upgraded from emerging). Promotion blocker (named):** the flood/temple/exile derivations were checked against a corpus the deriving agent had partially read — contamination flagged at creation. CoT served as the clean control for the grammar generally, but the derivation METHOD needs one more benchmark: derive composites for a text nobody has read (candidate: an unread saint's vita or an extra-biblical cosmogony), prediction-first. Gates met: generativity (bronze-sea forced consequence; garment novel derivation), out-of-sample partially via CoT.

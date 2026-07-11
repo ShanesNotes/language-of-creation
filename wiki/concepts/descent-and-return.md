@@ -4,7 +4,7 @@ created: 2026-07-10
 updated: 2026-07-10
 sources: [pageau-interview-2026-formlessness]
 tags: [loc, pageau]
-maturity: stable
+maturity: promoted
 confidence: high
 ---
 
@@ -45,3 +45,8 @@ Witness spread now covers cosmology (ch032), ritual law (baptism), psalm, prophe
 
 - Does the book ever encode the loop/ray/closed-loop trichotomy explicitly, or is this second-book-era development?
 - Where does *exile* sit — imposed descent with promised return (Eve-mode at national scale)?
+
+## Promotion status (2026-07-11 judgment pass)
+
+**PROMOTED — all six gates pass.** (1) Discrimination: forbids reading every descent as redemptive — one-way rays exist and are textually enforced (Sethite fall: "never again ascend"); forbids collapsing loop/ray/closed-loop. (2) Genres: cosmology, psalm (PSA 107), prophet (JON 2 with "ascend from corruption"), epistle (ROM 6), hagiography (Antony §19), dogma (De Inc.). (3) Adversarial: QUALIFIED, citations hardened. (4) Out-of-sample: CoT P2 cold hit. (5) Stable from ch032 Ararat to the Passion typology. (6) Residue: Enoch/Elijah non-return held open; 1 Cor 15 spiritual-body tension preserved.
+**Lives at:** lens/LENS.md — trajectory discriminator + reading protocol. Demotion trigger: a canonical descent narrated as one-way yet blessed without return-language.

@@ -4,8 +4,8 @@ created: 2026-07-10
 updated: 2026-07-10
 sources: [pageau-interview-2026-formlessness]
 tags: [loc, pageau]
-maturity: emerging
-confidence: medium
+maturity: promoted
+confidence: high
 ---
 
 # Formlessness serving form
@@ -50,3 +50,8 @@ The two modes **overlap in power**, which is why the snake can impersonate Eve; 
 
 - [[form-formlessness-vs-heaven-earth]]
 - Does the discriminator survive contact with the book's neutral treatment of the serpent/left-hand influences in later chapters (exile as *also* purgative)? Interview thread 12 (Judges) suggests Pageau already holds a "non-ideal but real register" carve-out.
+
+## Promotion status (2026-07-11 judgment pass)
+
+**PROMOTED — all six gates pass.** (1) Discrimination: forbids valence-from-imagery — the bronze serpent (NUM 21) and commanded sea-creature (JON 2) rule OUT "serpent/monster = evil" readings; valence comes only from telos+containment+trajectory. (2) Genres: book (ch032), oral (interview), patristic (Athanasius/Philimon), out-of-corpus (CoT). (3) Adversarial: Grok QUALIFIED, fences applied (two-layer tagging, evidence grades). (4) Out-of-sample: CoT P1-P3 cold hits. (5) Compression stable across dry/flooded → form/formlessness registers. (6) Residue: hesychast witnesses never use the cosmological vocabulary — mapping remains wiki synthesis.
+**Lives at:** lens/LENS.md — Theorem 1 + Discriminators section. Demotion trigger: a primary text where imagery alone reliably carries valence against the discriminators.

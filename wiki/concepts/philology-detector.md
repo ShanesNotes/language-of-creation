@@ -4,7 +4,7 @@ created: 2026-07-11
 updated: 2026-07-11
 sources: [pageau-interview-2026-formlessness]
 tags: [loc, pageau, philology, hebrew, method]
-maturity: emerging
+maturity: promoted
 confidence: high
 ---
 
@@ -45,3 +45,8 @@ Shane's directive made method (2026-07-10): treat root-clusters flattened by tra
 
 - Lexicon-verified pass over the Medium entries (ʿegel; skin/light).
 - Syriac layer for the Cave of Treasures benchmark (Budge transliterations in-text).
+
+## Promotion status (2026-07-11 judgment pass)
+
+**PROMOTED as method (instrument, not claim) — all six gates pass.** (1) Discrimination: the anti-numerology rule and grammatical-work criterion exclude sound-resemblance-alone; the David example's rejection of five-stones numerology is the exclusion operating in the wild. (2) Genres: book-printed (gal/galgal, Eve gloss), in-text (Babel, Noah), out-of-corpus (Gaghilta). (3) Adversarial: corrections 4/13 applied (lexicon ceiling; quote-OSB-not-memory). (4) Out-of-sample: CoT P6 — the text self-etymologized by roundness exactly as predicted. (5) Method stable across Hebrew and Syriac layers. (6) Residue: no lexicon tool in-session; Medium entries capped until verified.
+**Lives at:** lens/LENS.md — protocol step 5. Demotion trigger: lexicon verification falsifying a load-bearing cluster (would demote the entry, and the method if systemic).
