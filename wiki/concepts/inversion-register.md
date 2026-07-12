@@ -45,3 +45,31 @@ ch046 ("The Fool"): "foolishness is also the cause of **renewal and recreation**
 ## Promotion status (2026-07-11 judgment pass)
 
 **STABLE (upgraded from emerging). Promotion blocker (named):** the hardening texts (1 KGS 22 lying spirit; 2 THS 2:11) sit unresolved against the license-conditions guardrail — either hardening is a third telos or a counterexample; and the holy-fool vitae (the register's ascetic radicalization) are absent from the archive. Gates met: book attestation (ch046 jester), genres (Judges/prophets/epistle/oral), discrimination (license conditions exclude standing-policy inversion). The guardrail clause itself already lives in lens/LENS.md Guardrails — the tracker's full promotion waits on the blockers.
+
+## Holy-fool test evidence (L17, 2026-07-11)
+
+**Evidence only — no verdict.** Archive packages (patristics lane, `cleared_public_domain`): Palladius *Lausiac History* XXXIV (Clarke 1918; traditionally Isidora of Tabennisi); Evagrius Scholasticus *Ecclesiastical History* IV.34 (Walford 1846; Simeon/Symeon of Emesa). Paths: `sources/orthodox/patristics/palladius/lausiac-history-isidora-nun-who-feigned-madness/`, `sources/orthodox/patristics/evagrius-scholasticus/ecclesiastical-history-iv-34-symeon-of-emesa/`. Index rows: `corpus/orthodox/by_saint.md` under Palladius / Evagrius Scholasticus.
+
+**License conditions under test:** (a) toward receivers already in confusion; (b) contained in a person/moment, not a standing policy; (c) aimed at return. Hardening-texts tension held open (1 Kgs 22; 2 Thess 2:11). **Symeon note on (b):** public folly reads near-standing; extract the texts' own containment markers (secret sanctity, hidden prayer/abstinence, anger at recognition, selective unmasked friendship, secret charity, post-disclosure departure / unknown end).
+
+### Quotations with witnesses (8)
+
+1. **(a) / fool-as-scripture-register — Isidora receivers confuse sanctity with *sale*.** Palladius, *LH* XXXIV §1 (Clarke): she "feigned madness and possession by a demon. And they detested her so much that they would not even eat with her, she preferring this… fulfilling… 'If any one seem to be wise among you in this world, let him become foolish that he may be wise.'" — Witness: sisters' contempt as the medium; 1 Cor 1 folly cited inside the vita. Source: `…/palladius/…/text.md` [[Pallad.lausiac.34:1]].
+
+2. **(b) containment marker — secret sanctity under menial cover (Isidora).** *LH* XXXIV §2: "None of the 400 sisters ever saw her chewing during the years of her life… wiping up the crumbs… content with what she got… Never did she insult any one nor grumble nor talk… although she was cuffed and insulted and cursed." — Witness: lifelong hidden ascesis; folly is cover, not public teaching office. [[Pallad.lausiac.34:2]].
+
+3. **(a)+(c) — inversion addresses proud religious receiver (Piteroum).** *LH* XXXIV §§3–4: angel to Piteroum: "Why are you proud of yourself for being religious…? … she has never let her heart go away from God. But you sit here and wander in imagination through the different cities." — Witness: register aimed at a confused *religious* self-image; telos is correction of pride (return from imaginative wandering). [[Pallad.lausiac.34:3]]–[[Pallad.lausiac.34:4]].
+
+4. **(c) return event — disclosure → confession of outrages (Isidora).** *LH* XXXIV §§6–7: Piteroum: "*You* are *sale*. For she is mother both of me and you… I pray to be found worthy of her in the day of judgment." Sisters "all confessing… outrages of one kind or another." — Witness: inversion terminates in communal repentance, not permanent inverted policy. [[Pallad.lausiac.34:6]]–[[Pallad.lausiac.34:7]].
+
+5. **(b) containment after disclosure — flight from glory (Isidora).** *LH* XXXIV §7: "unable to bear her glory and the honour bestowed by the sisters, and burdened by their apologies, she left the monastery. And where she went, or where she disappeared to, or how she died, no one knows." — Witness: person-moment containment; refuses standing honor; end unknown (not institutionalized rule). [[Pallad.lausiac.34:7]].
+
+6. **(b) near-standing public folly + text's own counters (Symeon).** Evagrius, *EH* IV.34 §1 (Walford): "so completely unclothed himself of vain-glory as to appear insane to those who did not know him, although filled with all wisdom and divine grace… affording to none the means of knowing how and when he propitiated the Deity, nor his time of abstinence or eating… if any one saluted him… he would leave… through reluctance that his peculiar virtues should be detected." — Witness: public near-standing *salos* behavior; containment markers inside the same paragraph = secret prayer/abstinence + flight from recognition. [[EvagSchol.eh.4.34:1]].
+
+7. **(a)+(c) — false accusation borne; truth midwifed for confused household (Symeon).** *EH* IV.34 §2: he "assented" to the charge of secret cohabitation and "withdrew… as if from feelings of shame"; later refused delivery-prayer "before she had said who was the father"; when she named the real father, "the delivery was instantaneous, as though by the midwifery of truth." — Witness: accepts inverted disgrace toward a lying/confused social field; act aims at truth-disclosure (return), not permanent falsehood. [[EvagSchol.eh.4.34:2]].
+
+8. **(b) secret charity under inverted appearance; prophetic shock-sign (Symeon).** *EH* IV.34 §§3–4: visits a courtesan under suspicion; she swears he brought food and wine for three days' hunger; earthquake columns: "Stand still, if there shall be occasion to dance" — unmarked columns fall. — Witness: public inversion masks private mercy; signs remain singular acts, not a promulgated civic policy. "Many other things… require a separate treatise" (Evagrius points beyond this notice). [[EvagSchol.eh.4.34:3]]–[[EvagSchol.eh.4.34:4]].
+
+### Hardening-texts tension (open)
+
+These vitae supply return-aimed and confession-aimed material ((c) positive cases). They do **not** resolve 1 Kgs 22 / 2 Thess 2:11 (judgment-inversions that harden). Hold: holy-fool evidence bears on licensed pastoral/ascetic inversion; hardening texts remain a separate open question against the same guardrail.

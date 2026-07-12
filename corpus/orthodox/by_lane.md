@@ -79,6 +79,7 @@
 - Evagrius Ponticus - Institutio sive Paraenesis ad monachos (single, grc) - `sources/orthodox/patristics/evagrius-ponticus/institutio-sive-paraenesis-ad-monachos/text.md`
 - Evagrius Ponticus - Rerum monachalium rationes (single, grc) - `sources/orthodox/patristics/evagrius-ponticus/rerum-monachalium-rationes/text.md`
 - Evagrius Ponticus - Tractatus ad Eulogium (single, grc) - `sources/orthodox/patristics/evagrius-ponticus/tractatus-ad-eulogium/text.md`
+- Evagrius Scholasticus - Ecclesiastical History IV.34 — Simeon (Symeon) the Monk of Emesa (single, en) - `sources/orthodox/patristics/evagrius-scholasticus/ecclesiastical-history-iv-34-symeon-of-emesa/text.md`
 - Gregory Dialogus - Book of Pastoral Rule (chapters, en) - `sources/orthodox/patristics/gregory-dialogus/book-of-pastoral-rule/chapters/chapter_001.md`
 - Gregory Nazianzen - Select Letters (chapters, en) - `sources/orthodox/patristics/gregory-nazianzen/select-letters/chapters/chapter_002.md`
 - Gregory Nazianzen - Select Orations Beyond the Theological Orations (chapters, en) - `sources/orthodox/patristics/gregory-nazianzen/select-orations-beyond-the-theological-orations/chapters/chapter_002.md`
@@ -154,6 +155,7 @@
 - Nikitas Stithatos - On Spiritual Knowledge, Love and the Perfection of Living: One Hundred Texts (single, en) - `sources/orthodox/patristics/nikitas-stithatos/philokalia-on-spiritual-knowledge-love-and-the-perfection-of-living-100-texts/text.md`
 - Nikitas Stithatos - On the Inner Nature of Things and on the Purification of the Intellect: One Hundred Texts (single, en) - `sources/orthodox/patristics/nikitas-stithatos/philokalia-on-the-inner-nature-of-things-and-purification-of-the-intellect-100-texts/text.md`
 - Nikitas Stithatos - On the Practice of the Virtues: One Hundred Texts (single, en) - `sources/orthodox/patristics/nikitas-stithatos/philokalia-on-the-practice-of-the-virtues-100-texts/text.md`
+- Palladius of Helenopolis - Lausiac History XXXIV — The Nun Who Feigned Madness (Isidora of Tabennisi) (single, en) - `sources/orthodox/patristics/palladius/lausiac-history-isidora-nun-who-feigned-madness/text.md`
 - Peter of Alexandria - Canonical Epistle (chapters, en) - `sources/orthodox/patristics/peter-of-alexandria/canonical-epistle/chapters/chapter_001.md`
 - Peter of Damaskos - Book I: A Treasury of Divine Knowledge (chapters, en) - `sources/orthodox/patristics/peter-of-damaskos/philokalia-book-i-a-treasury-of-divine-knowledge/chapters/section_001.md`
 - Peter of Damaskos - Book II: Twenty-Four Discourses (single, en) - `sources/orthodox/patristics/peter-of-damaskos/philokalia-book-ii-twenty-four-discourses/text.md`

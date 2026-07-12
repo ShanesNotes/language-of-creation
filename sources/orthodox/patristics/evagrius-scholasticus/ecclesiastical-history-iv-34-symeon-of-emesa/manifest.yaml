@@ -1,0 +1,66 @@
+saint: Evagrius Scholasticus
+saint_slug: evagrius-scholasticus
+recognized_by_evidence:
+- source: E. Walford 1846 translation / tertullian.org Book IV
+  url: https://www.tertullian.org/fathers/evagrius_4_book4.htm
+  accessed_at: '2026-07-11'
+  evidence: Walford English Ecclesiastical History attributes Book IV ch. 34 'Simeon the Monk' to Evagrius
+    Scholasticus; subject is Symeon of Emesa.
+authorship_tier: tier_a_direct
+work_title: Ecclesiastical History IV.34 — Simeon (Symeon) the Monk of Emesa
+work_slug: ecclesiastical-history-iv-34-symeon-of-emesa
+genre: ecclesiastical_history
+language_original: grc
+language_text: en
+translator: E. Walford
+edition: A History of the Church in Six Books, from A.D. 431 to A.D. 594, by Evagrius (London, 1846);
+  Roger Pearse transcription on tertullian.org
+translation_context: western_public_domain_translation
+source_urls:
+- https://www.tertullian.org/fathers/evagrius_4_book4.htm
+- https://www.ccel.org/ccel/pearse/morefathers/files/evagrius_4_book4.htm
+- https://archive.org/details/evagrius-church-history-431-594
+download_urls:
+- https://www.tertullian.org/fathers/evagrius_4_book4.htm
+source_pages:
+- title: CHAPTER XXXIV. SIMEON THE MONK
+  url: https://www.tertullian.org/fathers/evagrius_4_book4.htm
+accessed_at: '2026-07-11'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: single
+raw_files:
+- path: .local/patristics_raw/l17-holy-fools/evagrius_4_book4.htm
+  sha256: eef6c420cbc87b6f3f8c98cbb024d6a607051f398183d1bca6c15002a039256f
+  bytes: 81286
+  role: promoted_source_html
+cleaned_files:
+- path: text.md
+  sha256: 31e4f6b6dd1bdd333275978928701dc4df072da2c2e354079abb3851df8499df
+  bytes: 4138
+  role: patristic_body
+- path: notes.md
+  sha256: 1662966e4059fbc64ce2f2fcc7ae547a747d2875eb167a9cd126a46a7773f5ba
+  bytes: 2277
+  role: source_boundary_notes
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- page_markers_removed
+- bounded_excerpt_book_iv_chapter_34_only
+- markdown_normalized
+- citation_anchors_added
+- manifest_added
+notes_policy: PD provenance and naming notes separated to notes.md; body is Walford 1846 continuous English
+  of IV.34 only
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Bounded public-domain excerpt for L17 holy-fool archive gap; Walford spelling Simeon
+  = Symeon of Emesa.
+generated_at: '2026-07-11T21:20:00Z'
+l17_campaign:
+  campaign_id: L17-HOLY-FOOLS
+  purpose: Ingest public-domain holy-fool primary material for inversion-register license-conditions test
+  recorded_at: '2026-07-11T21:20:00Z'

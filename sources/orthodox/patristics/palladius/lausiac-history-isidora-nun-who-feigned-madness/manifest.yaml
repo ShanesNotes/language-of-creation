@@ -1,0 +1,76 @@
+saint: Palladius of Helenopolis
+saint_slug: palladius
+recognized_by_evidence:
+- source: W. K. Lowther Clarke, The Lausiac History of Palladius (1918) title page / tertullian.org intro
+  url: https://www.tertullian.org/fathers/palladius_lausiac_01_intro.htm
+  accessed_at: '2026-07-11'
+  evidence: Clarke 1918 English translation attributes the Lausiac History to Palladius; ch. XXXIV is
+    the Tabennesi nun who feigned madness (traditionally Isidora).
+- source: OCA / Orthodox hagiographic tradition (subject saint)
+  url: https://www.oca.org/saints/lives
+  accessed_at: '2026-07-11'
+  evidence: Traditional identification of the unnamed Tabennesi nun as St Isidora; package subject_saint
+    records that identification for navigation.
+authorship_tier: tier_a_direct
+work_title: Lausiac History XXXIV — The Nun Who Feigned Madness (Isidora of Tabennisi)
+work_slug: lausiac-history-isidora-nun-who-feigned-madness
+genre: hagiographic_life
+language_original: grc
+language_text: en
+translator: W. K. Lowther Clarke
+edition: The Lausiac History of Palladius (SPCK / Macmillan, 1918); Roger Pearse transcription on tertullian.org
+translation_context: western_public_domain_translation
+source_urls:
+- https://www.tertullian.org/fathers/palladius_lausiac_02_text.htm#C34
+- https://www.tertullian.org/fathers/palladius_lausiac_01_intro.htm
+- https://archive.org/details/lausiachistoryof013039mbp
+download_urls:
+- https://www.tertullian.org/fathers/palladius_lausiac_02_text.htm
+- https://www.tertullian.org/fathers/palladius_lausiac_01_intro.htm
+source_pages:
+- title: CHAPTER XXXIV — THE NUN WHO FEIGNED MADNESS
+  url: https://www.tertullian.org/fathers/palladius_lausiac_02_text.htm#C34
+accessed_at: '2026-07-11'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: single
+raw_files:
+- path: .local/patristics_raw/l17-holy-fools/palladius_lausiac_02_text.htm
+  sha256: 0b32073a2e019b17ec4c90a1d728e8e28f012f012cbc290b16dd52001cdd59c6
+  bytes: 324851
+  role: promoted_source_html
+- path: .local/patristics_raw/l17-holy-fools/palladius_lausiac_01_intro.htm
+  sha256: 2862721a08945a5992f2a74f619e8cbbc9b5eb1efa0c31f334b33573bc8a986c
+  bytes: 49867
+  role: source_intro_rights_notice
+cleaned_files:
+- path: text.md
+  sha256: c0286a1f7831ca2df9d5ecc349ec7c97d7f509c901c4d0f9003bcc7eae8410d2
+  bytes: 4103
+  role: patristic_body
+- path: notes.md
+  sha256: b5c86f519dbc18cd148b0fa133846e419bfb9385db0eca49dcd9a2a4d0247226
+  bytes: 2180
+  role: source_boundary_notes
+cleanup_status: cleaned
+cleanup_operations:
+- public_html_fetch
+- html_boilerplate_removed
+- page_markers_removed
+- translator_footnotes_separated
+- bounded_excerpt_chapter_xxxiv_only
+- markdown_normalized
+- citation_anchors_added
+- manifest_added
+notes_policy: translator/editor notes and PD provenance separated to notes.md; body is Clarke 1918 continuous
+  English of ch. XXXIV only
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Bounded public-domain excerpt for L17 holy-fool archive gap; subject traditionally Isidora
+  of Tabennisi.
+generated_at: '2026-07-11T21:20:00Z'
+l17_campaign:
+  campaign_id: L17-HOLY-FOOLS
+  purpose: Ingest public-domain holy-fool primary material for inversion-register license-conditions test
+  recorded_at: '2026-07-11T21:20:00Z'

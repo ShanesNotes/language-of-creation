@@ -905,3 +905,9 @@
 - Docs: README start-here + current-state updated for lens/; AGENTS.md loc-lens bullet; CONTEXT.md maturation ladder cross-linked to SCHEMA promotion doctrine; SCHEMA persistence-policy wording clarified; issue-tracker orchestrate-lane note.
 - Vault: Language-of-Creation master note status refreshed.
 - Verified: check_lens.sh, check_examples.sh, unittest suite all green post-edits.
+
+## [2026-07-11] ingest | L17 holy-fool primary material + inversion-register test evidence
+- Ingested PD excerpts (patristics lane): Palladius *Lausiac History* XXXIV (Isidora / nun who feigned madness; Clarke 1918); Evagrius Scholasticus *EH* IV.34 (Symeon of Emesa; Walford 1846).
+- Packages: `sources/orthodox/patristics/palladius/lausiac-history-isidora-nun-who-feigned-madness/`, `sources/orthodox/patristics/evagrius-scholasticus/ecclesiastical-history-iv-34-symeon-of-emesa/`.
+- Regenerated: `corpus/orthodox/*` indexes (`by_saint.md` rows for Isidora/Symeon titles).
+- Appended evidence-only section to `wiki/concepts/inversion-register.md`: "## Holy-fool test evidence (L17, 2026-07-11)" — 8 quotations, containment markers, hardening tension held open; no maturity/verdict change.

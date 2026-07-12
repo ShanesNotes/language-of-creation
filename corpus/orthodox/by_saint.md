@@ -121,6 +121,10 @@
 - The Praktikos (classics_witnesses, tier_b_supporting, public_full_download_local_use) - `sources/orthodox/classics_witnesses/works/ancient/greek/evagrius-ponticus/the-praktikos/manifest.yaml`
 - Tractatus ad Eulogium (patristics, tier_b_traditional, user_rights_approved) - `sources/orthodox/patristics/evagrius-ponticus/tractatus-ad-eulogium/manifest.yaml`
 
+## Evagrius Scholasticus
+
+- Ecclesiastical History IV.34 — Simeon (Symeon) the Monk of Emesa (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/evagrius-scholasticus/ecclesiastical-history-iv-34-symeon-of-emesa/manifest.yaml`
+
 ## Gregory Dialogus
 
 - Book of Pastoral Rule (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/gregory-dialogus/book-of-pastoral-rule/manifest.yaml`
@@ -290,6 +294,10 @@
 - On Spiritual Knowledge, Love and the Perfection of Living: One Hundred Texts (patristics, tier_b_traditional, user_rights_approved) - `sources/orthodox/patristics/nikitas-stithatos/philokalia-on-spiritual-knowledge-love-and-the-perfection-of-living-100-texts/manifest.yaml`
 - On the Inner Nature of Things and on the Purification of the Intellect: One Hundred Texts (patristics, tier_b_traditional, user_rights_approved) - `sources/orthodox/patristics/nikitas-stithatos/philokalia-on-the-inner-nature-of-things-and-purification-of-the-intellect-100-texts/manifest.yaml`
 - On the Practice of the Virtues: One Hundred Texts (patristics, tier_b_traditional, user_rights_approved) - `sources/orthodox/patristics/nikitas-stithatos/philokalia-on-the-practice-of-the-virtues-100-texts/manifest.yaml`
+
+## Palladius of Helenopolis
+
+- Lausiac History XXXIV — The Nun Who Feigned Madness (Isidora of Tabennisi) (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/palladius/lausiac-history-isidora-nun-who-feigned-madness/manifest.yaml`
 
 ## Peter of Alexandria
 
