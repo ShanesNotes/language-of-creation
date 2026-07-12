@@ -234,6 +234,12 @@ The water sequence permits a provisional conversion reading rather than simple d
 
 **Witness chain:** [OSB] GEN.1:2,9-10 → [OSB] REV.4:6 and REV.15:2 → [OSB] REV.21:1 → [OSB] REV.22:1, "a river of water of life, clear as crystal" → [synthesis] `wiki/concepts/eschatology-of-the-waters.md`.
 
+### 8. Inversion-register theorem — provisional / contested
+
+Inversion is the register form takes to reach a receiver already in formlessness: the message is encoded in the receiver's own medium—trickery, shock-sign, or folly—because direct speech presupposes a shared form the confused cannot parse. The same reflection mechanism can serve return or dissolution; discrimination is telos, containment, and trajectory, not the power or image alone. Judicial hardening is the license-conditions at judgment scale—the ray permitted when refusal is ratified and restraint withdrawn—not a license to read God as form-dissolver of innocents.
+
+**Witness chain:** [book] ch046 → [OSB] JDG.3:15-22, HOS.1:2, 1CO.1:18-25 → [patristic] `sources/orthodox/patristics/palladius/lausiac-history-isidora-nun-who-feigned-madness/` and `sources/orthodox/patristics/evagrius-scholasticus/ecclesiastical-history-iv-34-symeon-of-emesa/` → [OSB] 1KI.22, 2TH.2:9-12, EXO hardening sequence, ISA.6:9-10, ROM.1:24-28 → [synthesis] `wiki/concepts/inversion-register.md`.
+
 ## Reading protocol
 
 Apply the protocol in order.
@@ -371,6 +377,15 @@ Absent these conditions, inversion may be ordinary irony, judgment, manipulation
 or the standing value-system of confusion.
 
 Do not use a claimed good end to excuse an unbounded deceptive policy.
+
+The judgment-clause: license-conditions (1)–(3) govern inversion-toward-return; judicial
+hardening is their terminal case—the ray permitted (refusal of return already chosen
+by the receiver is ratified; restraint withdrawn)—not a license to read God as
+form-dissolver of innocents. Residue held: EXO.4:21/7:3 forecast-hardening precedes
+the self-hardening arc; OSB/LXX ISA.6:10 ("they have closed") diverges from MT's
+imperative. Demotion trigger: a text where God initiates dissolution-deception toward
+a receiver not already in refusal—a true innocent deceived to destruction—breaks this
+reading.
 ### Opposition two-condition test
 
 Assert structural opposition only when:

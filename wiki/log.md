@@ -932,3 +932,9 @@
 
 ## [2026-07-11] adjudicate | L20 hardening study — inversion-register PROMOTED (7th)
 - Reading (b) adopted: hardening = license-conditions at judgment scale (ray permitted; refusal ratified). Residue: EXO forecast verses; MT/LXX Isa 6:10 divergence. Demotion trigger recorded. L22 queued: propagate judgment-clause into LENS via worker+review.
+
+## [2026-07-11] amend | L22 inversion-register theorem + judgment-clause into LENS
+- Theorems: added `### 8. Inversion-register theorem — provisional / contested` (≤3 sentences + witness chain: ch046, JDG/HOS/1CO, holy-fool patristic paths, hardening loci, wiki concept).
+- Guardrails: extended Inversion license conditions with judgment clause (ray permitted / not form-dissolver of innocents; residue EXO forecast + OSB/LXX vs MT ISA.6:10; demotion trigger).
+- `lens/check_lens.sh`: theorem and witness-chain floors `>=7` → `>=8`.
+- Source of truth: `wiki/concepts/inversion-register.md` (promotion adjudication). No concept edits.
