@@ -62,6 +62,7 @@
 - Cyril of Alexandria - That Christ Is One (chapters, en) - `sources/orthodox/patristics/cyril-of-alexandria/that-christ-is-one/chapters/chapter_001-that-christ-is-one.md`
 - Cyril of Jerusalem - Catechetical Lectures (chapters, en) - `sources/orthodox/patristics/cyril-of-jerusalem/catechetical-lectures/chapters/chapter_002.md`
 - Desert Fathers - Sayings of the Desert Fathers, Alphabetical Collection (chapters, en) - `sources/orthodox/patristics/desert-fathers/sayings-alphabetical-collection/chapters/chapter_001_prologue.md`
+- Desert Fathers (Budge collection) - The Paradise or Garden of the Holy Fathers, Volume I (chapters, en) - `sources/orthodox/patristics/e-a-wallis-budge/paradise-of-the-holy-fathers-volume-1/chapters/01-life-of-saint-anthony.md`
 - Diadochos of Photiki - Definitions (single, en) - `sources/orthodox/patristics/diadochos-of-photiki/philokalia-definitions/text.md`
 - Diadochos of Photiki - On Spiritual Knowledge and Discrimination: 100 Texts (single, en) - `sources/orthodox/patristics/diadochos-of-photiki/philokalia-on-spiritual-knowledge-and-discrimination-100-texts/text.md`
 - Dionysius of Alexandria - Extant Fragments (chapters, en) - `sources/orthodox/patristics/dionysius-of-alexandria/extant-fragments/chapters/chapter_001.md`
@@ -81,6 +82,7 @@
 - Evagrius Ponticus - Tractatus ad Eulogium (single, grc) - `sources/orthodox/patristics/evagrius-ponticus/tractatus-ad-eulogium/text.md`
 - Evagrius Scholasticus - Ecclesiastical History IV.34 — Simeon (Symeon) the Monk of Emesa (single, en) - `sources/orthodox/patristics/evagrius-scholasticus/ecclesiastical-history-iv-34-symeon-of-emesa/text.md`
 - Gregory Dialogus - Book of Pastoral Rule (chapters, en) - `sources/orthodox/patristics/gregory-dialogus/book-of-pastoral-rule/chapters/chapter_001.md`
+- Gregory Dialogus - Dialogues, Book II — The Life and Miracles of Saint Benedict (chapters, en) - `sources/orthodox/patristics/gregory-dialogus/dialogues-book-ii-life-of-benedict/chapters/chapter_000.md`
 - Gregory Nazianzen - Select Letters (chapters, en) - `sources/orthodox/patristics/gregory-nazianzen/select-letters/chapters/chapter_002.md`
 - Gregory Nazianzen - Select Orations Beyond the Theological Orations (chapters, en) - `sources/orthodox/patristics/gregory-nazianzen/select-orations-beyond-the-theological-orations/chapters/chapter_002.md`
 - Gregory Nazianzen - Theological Orations (chapters, en) - `sources/orthodox/patristics/gregory-nazianzen/theological-orations/chapters/chapter_001.md`
@@ -100,6 +102,7 @@
 - Gregory of Nyssa - Orations and Letters (chapters, en) - `sources/orthodox/patristics/gregory-of-nyssa/orations-and-letters/chapters/chapter_001.md`
 - Gregory of Nyssa - Short Dogmatic Treatises (chapters, en) - `sources/orthodox/patristics/gregory-of-nyssa/short-dogmatic-treatises/chapters/chapter_001.md`
 - Gregory of Nyssa - The Great Catechism (chapters, en) - `sources/orthodox/patristics/gregory-of-nyssa/great-catechism/chapters/chapter_002.md`
+- Gregory of Nyssa - The Life of Saint Macrina (single, en) - `sources/orthodox/patristics/gregory-of-nyssa/life-of-saint-macrina/text.md`
 - Gregory of Sinai - 'On Commandments and Doctrines, Warnings and Promises; on Thoughts, Passions and Virtues, and also on (single, en) - `sources/orthodox/patristics/gregory-of-sinai/philokalia-on-commandments-doctrines-warnings-promises-thoughts-passions-virtues-stillness-prayer-137-texts/text.md`
 - Gregory of Sinai - Further Texts (single, en) - `sources/orthodox/patristics/gregory-of-sinai/philokalia-further-texts/text.md`
 - Gregory of Sinai - On Prayer: Seven Texts (single, en) - `sources/orthodox/patristics/gregory-of-sinai/philokalia-on-prayer-7-texts/text.md`
@@ -113,6 +116,9 @@
 - Irenaeus of Lyons - Fragments from the Lost Writings of Irenaeus (chapters, en) - `sources/orthodox/patristics/irenaeus-of-lyons/fragments-from-lost-writings/chapters/chapter_001.md`
 - Isaac the Syrian - Mystic Treatises (chapters, en) - `sources/orthodox/patristics/isaac-the-syrian/mystic-treatises/chapters/chapter_001.md`
 - Isaiah the Solitary - On Guarding the Intellect: 27 Texts (single, en) - `sources/orthodox/patristics/isaiah-the-solitary/philokalia-on-guarding-the-intellect-27-texts/text.md`
+- Jerome of Stridon - The Life of Hilarion (chapters, en) - `sources/orthodox/patristics/jerome/life-of-hilarion/chapters/chapter_001.md`
+- Jerome of Stridon - The Life of Malchus, the Captive Monk (chapters, en) - `sources/orthodox/patristics/jerome/life-of-malchus-the-captive-monk/chapters/chapter_001.md`
+- Jerome of Stridon - The Life of Paul the First Hermit (chapters, en) - `sources/orthodox/patristics/jerome/life-of-paul-the-first-hermit/chapters/chapter_001.md`
 - John Cassian - Institutes and Conferences (chapters, en) - `sources/orthodox/patristics/john-cassian/institutes-and-conferences/chapters/chapter_003.md`
 - John Cassian - On the Eight Vices (single, en) - `sources/orthodox/patristics/john-cassian/philokalia-on-the-eight-vices/text.md`
 - John Cassian - On the Holy Fathers of Sketis and on Discrimination (single, en) - `sources/orthodox/patristics/john-cassian/philokalia-on-the-holy-fathers-of-sketis-and-on-discrimination/text.md`
@@ -161,6 +167,7 @@
 - Peter of Damaskos - Book II: Twenty-Four Discourses (single, en) - `sources/orthodox/patristics/peter-of-damaskos/philokalia-book-ii-twenty-four-discourses/text.md`
 - Philotheos of Sinai - Forty Texts on Watchfulness (single, en) - `sources/orthodox/patristics/philotheos-of-sinai/philokalia-forty-texts-on-watchfulness/text.md`
 - Polycarp of Smyrna - Epistle to the Philippians (chapters, en) - `sources/orthodox/patristics/polycarp-of-smyrna/epistle-to-the-philippians/chapters/chapter_001.md`
+- Sulpicius Severus - On the Life of Saint Martin of Tours (chapters, en) - `sources/orthodox/patristics/sulpicius-severus/life-of-martin-of-tours/chapters/chapter_000.md`
 - Symeon Metaphrastis - Paraphrase of the Homilies of St Makarios: I. Spiritual Perfection (single, en) - `sources/orthodox/patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-i-spiritual-perfection/text.md`
 - Symeon Metaphrastis - Paraphrase of the Homilies of St Makarios: II. Prayer (single, en) - `sources/orthodox/patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-ii-prayer/text.md`
 - Symeon Metaphrastis - Paraphrase of the Homilies of St Makarios: III. Patient Endurance and Discrimination (single, en) - `sources/orthodox/patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-iii-patient-endurance-and-discrimination/text.md`

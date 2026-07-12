@@ -43,6 +43,7 @@ No Classics text has been copied into `language-of-creation` by this crosswalk.
     "isaac-the-syrian": 1,
     "isaiah-the-solitary": 2,
     "jacobus-de-voragine": 1,
+    "jerome": 1,
     "john-cassian": 3,
     "john-chrysostom": 9,
     "john-climacus": 2,
@@ -74,19 +75,19 @@ No Classics text has been copied into `language-of-creation` by this crosswalk.
     "theophilus-of-antioch": 1
   },
   "by_depth_gate_status": {
-    "passed": 189
+    "passed": 190
   },
   "by_review_status": {
     "needs_orthodox_scope_and_rights_review": 3,
     "possible_duplicate_or_parallel_witness": 184,
-    "same_author_missing_or_parallel_work": 2
+    "same_author_missing_or_parallel_work": 3
   },
   "by_rights_status": {
     "in_copyright_local_use_only": 4,
-    "public_full_download_local_use": 185
+    "public_full_download_local_use": 186
   },
   "classics_root": "/home/ark/classics/archive/works",
-  "records": 189
+  "records": 190
 }
 ```
 
@@ -286,4 +287,5 @@ No Classics text has been copied into `language-of-creation` by this crosswalk.
 ## same_author_missing_or_parallel_work
 
 - Basil the Great - The Divine Liturgy of Saint Basil the Great (in_copyright_local_use_only, passed) - `/home/ark/classics/archive/works/ancient/greek/basil-the-great/divine-liturgy-of-saint-basil-the-great/manifest.yaml`
+- Jerome - Genesis (Douay-Rheims) (public_full_download_local_use, passed) - `/home/ark/classics/archive/works/ancient/latin/jerome/genesis-douay-rheims/manifest.yaml`
 - John Chrysostom - The Divine Liturgy of Saint John Chrysostom (in_copyright_local_use_only, passed) - `/home/ark/classics/archive/works/ancient/greek/john-chrysostom/divine-liturgy-of-saint-john-chrysostom/manifest.yaml`

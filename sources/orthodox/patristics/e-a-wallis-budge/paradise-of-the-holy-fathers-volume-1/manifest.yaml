@@ -1,0 +1,96 @@
+saint: Desert Fathers (Budge collection)
+saint_slug: e-a-wallis-budge
+recognized_by_evidence:
+- source: Orthodox Church in America, Venerable and God-bearing Father Anthony the Great
+  url: https://www.oca.org/saints/lives/2026/01/17/100216-venerable-and-god-bearing-father-anthony-the-great
+  accessed_at: '2026-07-12'
+  evidence: The official OCA life commemorates Saint Anthony, whose Athanasian life opens the translated collection.
+- source: Orthodox Church in America, Venerable Pachomius the Great
+  url: https://www.oca.org/saints/lives/2026/05/15/101384-venerable-pachomius-the-great-founder-of-coenobitic-monasticism
+  accessed_at: '2026-07-12'
+  evidence: The official OCA life commemorates Saint Pachomius, whose Tabenna rule and histories form a major division of this volume.
+- source: The 1907 edition title page and contents
+  url: https://archive.org/details/ParadiseOfTheHolyFathersV1
+  accessed_at: '2026-07-12'
+  evidence: The source identifies the collection as lives and histories of the Holy Fathers compiled from Athanasius, Palladius, Jerome, and others.
+authorship_tier: tier_c_received_collection
+work_title: The Paradise or Garden of the Holy Fathers, Volume I
+work_slug: paradise-of-the-holy-fathers-volume-1
+genre: hagiography
+language_original: syr
+language_text: en
+translator: E. A. Wallis Budge
+editor: E. A. Wallis Budge
+compiler: Anan-Isho (Syriac recension; traditional attribution recorded by the edition)
+edition: Chatto & Windus, London, 1907, Volume I
+translation_context: public_domain_english_translation_from_syriac_received_collection
+source_urls:
+- https://archive.org/details/ParadiseOfTheHolyFathersV1
+- https://archive.org/metadata/ParadiseOfTheHolyFathersV1
+download_urls:
+- https://archive.org/download/ParadiseOfTheHolyFathersV1/ParadiseOfTheHolyFathersV1.pdf
+- https://archive.org/download/ParadiseOfTheHolyFathersV1/ParadiseOfTheHolyFathersV1_djvu.txt
+source_pages:
+- title: Internet Archive public-domain item page
+  url: https://archive.org/details/ParadiseOfTheHolyFathersV1
+- title: Internet Archive metadata record
+  url: https://archive.org/metadata/ParadiseOfTheHolyFathersV1
+accessed_at: '2026-07-12'
+rights_status: cleared_public_domain
+rights_evidence: Internet Archive metadata carries the Creative Commons Public Domain Mark 1.0; English edition published in 1907.
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/l23-sources/eastern/paradise-holy-fathers-v1.pdf
+  sha256: 82ce2934607206e0227da04f6447bb4a55602d05b4b6289333aec7101297b4ea
+  bytes: 7786509
+  role: promoted_source_scan
+- path: .local/patristics_raw/l23-sources/eastern/paradise-holy-fathers-v1-djvu.txt
+  sha256: 6f11e77a68dca670c43e85da4bd6d6daa8aafbf5f5be93e5bd3e3bb386dfa80d
+  bytes: 1413793
+  role: promoted_source_ocr
+- path: .local/patristics_raw/l23-sources/eastern/ParadiseOfTheHolyFathersV1.metadata.json
+  sha256: 99e66b8d076326d0637402c24f128bf40fd3f22e9d3c41a38dcffa5a76b8475d
+  bytes: 89744
+  role: rights_and_provenance_metadata
+cleaned_files:
+- path: chapters/01-life-of-saint-anthony.md
+  sha256: 23b1c9b3c4058f267ed982b8464dc36822eb0c54b8f505d092ab72c99c3be6ed
+  bytes: 210894
+  role: hagiographic_body
+- path: chapters/02-paradise-of-palladius-book-1.md
+  sha256: 3227737b42fdb610df29a50fdbf9cd69ceb993f699c2aafb07829a4e2da7d53c
+  bytes: 335332
+  role: hagiographic_body
+- path: chapters/03-paradise-of-palladius-book-2.md
+  sha256: 94d2ccc2bd829ab90399e0f9dd014d6458577390fe838a63ad60400436098568
+  bytes: 240381
+  role: hagiographic_body
+- path: chapters/04-rule-of-pachomius-at-tabenna.md
+  sha256: d23180059d38e0ad2336de5d0914a2667a1fda520f93af8841c51bc3fd374f92
+  bytes: 97407
+  role: monastic_rule_and_hagiographic_body
+- path: chapters/05-histories-of-the-monks.md
+  sha256: 9e667a5ead8a36b56c212a6fbb6fd20cd1b41886eb81fa265582daf4a76d9cad
+  bytes: 188550
+  role: hagiographic_body
+- path: notes.md
+  sha256: 75b38b5ad5215b4d7dc61c3fb14ff632c609c401b3b5f65e30f9d9156ba008d0
+  bytes: 2740
+  role: source_and_editorial_notes
+cleanup_status: cleaned
+cleanup_operations:
+- public_domain_scan_and_ocr_downloaded
+- editorial_introduction_contents_and_publisher_matter_excluded
+- major_work_divisions_split_to_chapters
+- page_numbers_running_headers_and_digitizer_marks_removed
+- conservative_line_wrap_and_hyphenation_joining
+- source_chapter_headings_preserved
+- stable_citation_anchors_added
+- manifest_added
+notes_policy: Budge's introduction, contents, scan notices, and source-boundary cautions are separated to notes.md; translated collection body only in chapters/.
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Received Syriac compilation with multiple underlying authors; Budge is translator/editor and directory placement follows the acquisition contract.
+generated_at: '2026-07-12T00:00:00Z'

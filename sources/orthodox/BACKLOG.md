@@ -52,6 +52,9 @@ Priority candidates and gap families:
   Opuscula, liturgical-theology witnesses.
 - St. John of Damascus: Exact Exposition, On Holy Images, canons/hymnography,
   Octoechos attribution witnesses.
+- St. Sophronius of Jerusalem: *Life of St. Mary of Egypt* remains deferred;
+  the English witness located in L23 lacked translator, edition, and license
+  metadata, so no public-domain translation could be verified for ingestion.
 - St. Symeon the New Theologian, St. Gregory Palamas, St. Mark of Ephesus,
   St. Photios the Great, St. Nicholas Cabasilas, St. Nicodemus of the Holy
   Mountain, St. Theophan the Recluse, St. Ignatius Brianchaninov: include only

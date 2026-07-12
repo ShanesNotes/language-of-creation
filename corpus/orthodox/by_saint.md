@@ -85,6 +85,10 @@
 
 - Sayings of the Desert Fathers, Alphabetical Collection (patristics, tier_c_received_collection, user_rights_approved) - `sources/orthodox/patristics/desert-fathers/sayings-alphabetical-collection/manifest.yaml`
 
+## Desert Fathers (Budge collection)
+
+- The Paradise or Garden of the Holy Fathers, Volume I (patristics, tier_c_received_collection, cleared_public_domain) - `sources/orthodox/patristics/e-a-wallis-budge/paradise-of-the-holy-fathers-volume-1/manifest.yaml`
+
 ## Diadochos of Photiki
 
 - Definitions (patristics, tier_b_traditional, user_rights_approved) - `sources/orthodox/patristics/diadochos-of-photiki/philokalia-definitions/manifest.yaml`
@@ -128,6 +132,7 @@
 ## Gregory Dialogus
 
 - Book of Pastoral Rule (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/gregory-dialogus/book-of-pastoral-rule/manifest.yaml`
+- Dialogues, Book II — The Life and Miracles of Saint Benedict (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/gregory-dialogus/dialogues-book-ii-life-of-benedict/manifest.yaml`
 
 ## Gregory Nazianzen
 
@@ -161,6 +166,7 @@
 - Short Dogmatic Treatises (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/gregory-of-nyssa/short-dogmatic-treatises/manifest.yaml`
 - The Great Catechism (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/gregory-of-nyssa/great-catechism/manifest.yaml`
 - The Life of Moses (classics_witnesses, tier_b_supporting, public_full_download_local_use) - `sources/orthodox/classics_witnesses/works/ancient/greek/gregory-of-nyssa/the-life-of-moses/manifest.yaml`
+- The Life of Saint Macrina (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/gregory-of-nyssa/life-of-saint-macrina/manifest.yaml`
 
 ## Gregory of Sinai
 
@@ -203,6 +209,12 @@
 ## Jacobus de Voragine
 
 - The Golden Legend (Legenda Aurea) (classics_witnesses, topic_parallel_hagiography_non_governing, public_full_download_local_use) - `sources/orthodox/classics_witnesses/works/medieval/latin/jacobus-de-voragine/the-golden-legend/manifest.yaml`
+
+## Jerome of Stridon
+
+- The Life of Hilarion (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/jerome/life-of-hilarion/manifest.yaml`
+- The Life of Malchus, the Captive Monk (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/jerome/life-of-malchus-the-captive-monk/manifest.yaml`
+- The Life of Paul the First Hermit (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/jerome/life-of-paul-the-first-hermit/manifest.yaml`
 
 ## John Cassian
 
@@ -341,6 +353,10 @@
 ## St Isaiah the Solitary
 
 - On Guarding the Intellect: Twenty-Seven Texts (classics_witnesses, tier_b_supporting, public_full_download_local_use) - `sources/orthodox/classics_witnesses/works/medieval/greek/isaiah-the-solitary/on-guarding-the-intellect/manifest.yaml`
+
+## Sulpicius Severus
+
+- On the Life of Saint Martin of Tours (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/sulpicius-severus/life-of-martin-of-tours/manifest.yaml`
 
 ## Symeon Metaphrastis
 

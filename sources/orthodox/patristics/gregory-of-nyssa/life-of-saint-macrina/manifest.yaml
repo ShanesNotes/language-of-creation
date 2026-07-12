@@ -1,0 +1,80 @@
+saint: Gregory of Nyssa
+saint_slug: gregory-of-nyssa
+subject_saint: Macrina the Younger
+recognized_by_evidence:
+- source: Orthodox Church in America, Venerable Macrina, sister of Saint Basil the Great
+  url: https://www.oca.org/saints/lives/2026/07/19/102055-venerable-macrina-sister-of-saint-basil-the-great
+  accessed_at: '2026-07-12'
+  evidence: The official OCA life commemorates Saint Macrina and identifies Gregory of Nyssa as her brother and biographer.
+- source: W. K. Lowther Clarke 1916 title page
+  url: https://archive.org/details/ldpd_11899093_000
+  accessed_at: '2026-07-12'
+  evidence: The source attributes The Life of St. Macrina to St. Gregory of Nyssa and the English rendering to W. K. Lowther Clarke.
+authorship_tier: tier_a_direct
+work_title: The Life of Saint Macrina
+work_slug: life-of-saint-macrina
+genre: hagiographic_life
+language_original: grc
+language_text: en
+translator: W. K. Lowther Clarke
+edition: Society for Promoting Christian Knowledge, London, 1916, Early Church Classics
+translation_context: western_public_domain_translation
+source_urls:
+- https://archive.org/details/ldpd_11899093_000
+- https://www.tertullian.org/fathers/gregory_macrina_1_life.htm
+download_urls:
+- https://archive.org/download/ldpd_11899093_000/ldpd_11899093_000.pdf
+- https://archive.org/download/ldpd_11899093_000/ldpd_11899093_000_djvu.txt
+- https://www.tertullian.org/fathers/gregory_macrina_1_life.htm
+source_pages:
+- title: Columbia University Libraries scan
+  url: https://archive.org/details/ldpd_11899093_000
+- title: Roger Pearse transcription of Clarke 1916
+  url: https://www.tertullian.org/fathers/gregory_macrina_1_life.htm
+accessed_at: '2026-07-12'
+rights_status: cleared_public_domain
+rights_evidence: English edition published in 1916; Google public-domain scan notice and transcription-page public-domain statement retained in raw witnesses.
+source_trust_tier: 2
+file_layout: single
+raw_files:
+- path: .local/patristics_raw/l23-sources/eastern/life-macrina-clarke-1916.pdf
+  sha256: 79753821b7a66ca7eabfad99218b00c7673a94ffea551840b95b063367913e8c
+  bytes: 3036947
+  role: controlling_source_scan
+- path: .local/patristics_raw/l23-sources/eastern/life-macrina-clarke-1916-djvu.txt
+  sha256: c23b0c29f0b52c6126ee2418b1cdff7ac688be815bd25fc04e736df1c943814e
+  bytes: 89986
+  role: source_ocr_crosscheck
+- path: .local/patristics_raw/l23-sources/eastern/ldpd_11899093_000.metadata.json
+  sha256: b870358160c36f563efa7096b02f827d06b170cc07eaa153dc0a0c4738519315
+  bytes: 5972
+  role: provenance_metadata
+- path: .local/patristics_raw/l23-sources/eastern/macrina-tertullian.html
+  sha256: 6f7c639d1930b6c1315798338ba7f4e2c726d7c6fc69e6560995b4d3f5c9069e
+  bytes: 72589
+  role: promoted_source_transcription_and_rights_notice
+cleaned_files:
+- path: text.md
+  sha256: 94c19fc07013ccf8d98de6f95c7fce4246406f61dd129c387113dd749b7dbce2
+  bytes: 64788
+  role: hagiographic_body
+- path: notes.md
+  sha256: 75300f355b81c5ae08bfad2e7a3de4b1335fc9c56953c90d0d82c0c07a83d448
+  bytes: 2256
+  role: source_and_translator_notes
+cleanup_status: cleaned
+cleanup_operations:
+- public_domain_scan_ocr_and_transcription_downloaded
+- translator_introduction_footnotes_and_publisher_matter_separated
+- html_boilerplate_and_page_markers_removed
+- source_section_headings_preserved
+- greek_edition_location_markers_preserved
+- stable_citation_anchors_added
+- markdown_normalized
+- manifest_added
+notes_policy: Clarke's editorial introduction, translator footnotes, publisher matter, and source-boundary notes are separated to notes.md; Gregory's continuous narrative only in text.md.
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Direct work of Gregory of Nyssa about his sister Macrina; Clarke 1916 public-domain English witness.
+generated_at: '2026-07-12T00:00:00Z'
