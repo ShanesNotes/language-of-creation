@@ -1,0 +1,254 @@
+saint: Jerome of Stridon
+saint_slug: jerome
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2044/06/15/101732-saint-jerome-hieronymus-of-stridon
+  accessed_at: '2026-07-12'
+  evidence: OCA commemorates Saint Jerome of Stridon and records his ascetical and literary work.
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2033/10/21/103009-venerable-hilarion-the-great
+  accessed_at: '2026-07-12'
+  evidence: OCA commemorates Hilarion the Great; this package preserves Jerome’s public-domain Life of that saint.
+authorship_tier: tier_a_direct
+work_title: The Life of Hilarion
+work_slug: life-of-hilarion
+genre: hagiographic_life
+language_original: lat
+language_text: en
+translator: M. A. Fremantle
+edition: NPNF2-06, The Principal Works of St. Jerome (New York, 1893); CCEL HTML/PDF
+translation_context: western_public_domain_translation
+source_urls:
+- https://www.ccel.org/ccel/schaff/npnf206.vi.ii.html
+- https://ccel.org/ccel/schaff/npnf206/npnf206.toc.html
+download_urls:
+- https://www.ccel.org/ccel/schaff/npnf206.vi.ii.html
+- https://ccel.org/ccel/s/schaff/npnf206/cache/npnf206.pdf
+source_page_count: 47
+source_pages:
+- title: The Life of Hilarion
+  url: https://www.ccel.org/ccel/schaff/npnf206.vi.ii.html
+accessed_at: '2026-07-12'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+cleanup_status: cleaned
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+generated_at: '2026-07-12T18:00:00Z'
+raw_files:
+- path: .local/patristics_raw/l23-sources/western/jerome/life-of-hilarion.html
+  sha256: 8a293a57b248e37ee1f71345c3941e66566977022c9a60620eea926109f2c7a2
+  bytes: 104001
+  role: promoted_source_html
+- path: .local/patristics_raw/l23-sources/western/jerome/npnf206.pdf
+  sha256: 3a32194c246fbe728deb90e7e912932b2573ebb852923519230d659285f0f99d
+  bytes: 9391078
+  role: source_volume_pdf
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: 2580840bd6c17c7311e3f9bc55ca09ad4a2cb0649c13e2e88273b56bab754fa7
+  bytes: 2250
+  role: patristic_body_section
+- path: chapters/chapter_002.md
+  sha256: e37b9159fe7f5b32b325268b63aef13fed6aa8255f611da2319a6aff2d3a1bc7
+  bytes: 1076
+  role: patristic_body_section
+- path: chapters/chapter_003.md
+  sha256: e0b0e565c5a19743965b2cbc62b374360630500e0754bf1f52b465331963c1a2
+  bytes: 2329
+  role: patristic_body_section
+- path: chapters/chapter_004.md
+  sha256: e2a17772b94b2675cd4c98807f91dabc8b369204e7d1579c51ec0168c9edad4e
+  bytes: 1419
+  role: patristic_body_section
+- path: chapters/chapter_005.md
+  sha256: c2ce40417cfdfc4ef21e76ff6f8642324cc5117d744a91f97a5ceba5beda848c
+  bytes: 1580
+  role: patristic_body_section
+- path: chapters/chapter_006.md
+  sha256: 88125dcd8dfb7135a4e1bde0f65a357438881c675f5e9702ccb6b36543ea615e
+  bytes: 1347
+  role: patristic_body_section
+- path: chapters/chapter_007.md
+  sha256: 4d1218b08fb407c4b9ddc6f375f9040fec1ef3e4b8a9b6fa226e8cf482f97ce4
+  bytes: 843
+  role: patristic_body_section
+- path: chapters/chapter_008.md
+  sha256: 57c9ad9d525a294ee228d67c1a7b9e71563a39bff687540f98b8361d334936d4
+  bytes: 820
+  role: patristic_body_section
+- path: chapters/chapter_009.md
+  sha256: 7e307aa69935422f1318db6851099cdea90334e467e0e5152dd8d4fa2a102e72
+  bytes: 752
+  role: patristic_body_section
+- path: chapters/chapter_010.md
+  sha256: 3088dc843fea136f689c36fb281cfd699df3e5a84fea616329034fa1ab25a093
+  bytes: 1131
+  role: patristic_body_section
+- path: chapters/chapter_011.md
+  sha256: 131f1a9eda63833225bc7527fe7b1e02752c3239e9237e57d62a8e5ba0255c5c
+  bytes: 1745
+  role: patristic_body_section
+- path: chapters/chapter_012.md
+  sha256: 480ecfaeed0822154320dbacc6c6615d0b0aeb2649c08b5ead83e10166e5bc00
+  bytes: 1327
+  role: patristic_body_section
+- path: chapters/chapter_013.md
+  sha256: 895afdcc4ad1d4e1dd84a9eef4f7b4569b0c1faf2125742cf92aa6e90016d084
+  bytes: 1457
+  role: patristic_body_section
+- path: chapters/chapter_014.md
+  sha256: 06b069a84e8841db5dafa25d2f805f5d31651c0c65d2f2f06f372c8ad8df5b2f
+  bytes: 3071
+  role: patristic_body_section
+- path: chapters/chapter_015.md
+  sha256: 82185ea65a8663b637b07770e628d5e0ab87aa47fea30ac205324b8e3b3f1224
+  bytes: 977
+  role: patristic_body_section
+- path: chapters/chapter_016.md
+  sha256: cc2ee3f6d02bb6e0ad21697247e70ef66507c01a90006a16591b50d2460caea5
+  bytes: 871
+  role: patristic_body_section
+- path: chapters/chapter_017.md
+  sha256: ba0c98c57559641b8a543ee3752ea858c1c5c439ae420950a773dac40e69155b
+  bytes: 1620
+  role: patristic_body_section
+- path: chapters/chapter_018.md
+  sha256: 9b609a437e8278b10d8fb92a28ece85a03527adfdece291f85c7508e248a3592
+  bytes: 2728
+  role: patristic_body_section
+- path: chapters/chapter_019.md
+  sha256: 3f05948416bdad0fb1fd97821fad511fc9fedc5cc0971211e55650eb48ebaf6d
+  bytes: 955
+  role: patristic_body_section
+- path: chapters/chapter_020.md
+  sha256: 39966150a4c52d8e3e8b86171fbb951929a191acd8b05ba92889fef2202d0a60
+  bytes: 2900
+  role: patristic_body_section
+- path: chapters/chapter_021.md
+  sha256: 9d907bafcf3af38c86a983d0274a0aef4e90c76e9c8f9aa6294fbeb89f25b785
+  bytes: 2836
+  role: patristic_body_section
+- path: chapters/chapter_022.md
+  sha256: fef23560445dc4b503d9b0d86bc56b9b15253c34cd9cc1fd0ecdd48d75ea9202
+  bytes: 3087
+  role: patristic_body_section
+- path: chapters/chapter_023.md
+  sha256: 393fbef6ee7c5013a42e5b2d3ba752d2c3de561535814d91f7549b20ee951104
+  bytes: 2120
+  role: patristic_body_section
+- path: chapters/chapter_024.md
+  sha256: 0ffe8c1f8a184d9e7acb1a0d2c373ea4357e320534b9c8bb6c5912ee4159c904
+  bytes: 1187
+  role: patristic_body_section
+- path: chapters/chapter_025.md
+  sha256: 7f0ccd9bfd1ecdc1176a1ba27c73f2d7cb102d999912f51b6c8f0468133e37ce
+  bytes: 2134
+  role: patristic_body_section
+- path: chapters/chapter_026.md
+  sha256: 89001d5dec5ab1fa10ae241fd083afef361bead9a4fa5ff8ce0ae16b29e71168
+  bytes: 1327
+  role: patristic_body_section
+- path: chapters/chapter_027.md
+  sha256: 875c5f1fd9e790bbb07e29e74d963bc5b452c701b1e884ab3211b0ffd5619948
+  bytes: 1640
+  role: patristic_body_section
+- path: chapters/chapter_028.md
+  sha256: df69b5bba733600c248ec47b65a6f65ef0f0e5be3e6a07984fac476df982bda8
+  bytes: 1625
+  role: patristic_body_section
+- path: chapters/chapter_029.md
+  sha256: beebd00d3e6e0131609b450f4c1cfdf60c020a3d45f46f482d3579cd1587e542
+  bytes: 1933
+  role: patristic_body_section
+- path: chapters/chapter_030.md
+  sha256: a9758d58c6de6dcd3d09a59abe7739cb7ac1d48ba4b5078b766d35d60cb1bea4
+  bytes: 3397
+  role: patristic_body_section
+- path: chapters/chapter_031.md
+  sha256: dde032eefdc941defd4775be5dd50b43d5984835a7ad9098e4ba873b3872620a
+  bytes: 2548
+  role: patristic_body_section
+- path: chapters/chapter_032.md
+  sha256: a653dc24ccd1085e438eb6c725f3c2060fde7ac0657d8a38a62beb0090fb0652
+  bytes: 1604
+  role: patristic_body_section
+- path: chapters/chapter_033.md
+  sha256: 291afb0d26eb57a0f8993fda987a4d5d7edee82cab97bcf204f8048ecea445a0
+  bytes: 1865
+  role: patristic_body_section
+- path: chapters/chapter_034.md
+  sha256: 40cff6fd41b340e335c4d308537a3520022b697f205a4642a3f3d30119d9488a
+  bytes: 1762
+  role: patristic_body_section
+- path: chapters/chapter_035.md
+  sha256: 27cdb88fd310363f1edced916ce36fb8c648f3521dc066d223231a4bb754ad12
+  bytes: 1298
+  role: patristic_body_section
+- path: chapters/chapter_036.md
+  sha256: 61a62e3354a908a76d3d2845f7090b4920a00113228d8e051d8730ccf048684a
+  bytes: 889
+  role: patristic_body_section
+- path: chapters/chapter_037.md
+  sha256: 270e64ef52736b6c3fefd36e7787efbf169e5d95485ab3c408bd9d417957bb9e
+  bytes: 1820
+  role: patristic_body_section
+- path: chapters/chapter_038.md
+  sha256: 196ac7f60ec9c2242497635ceb4024235554287594e22d83c270c85aa8cec701
+  bytes: 1876
+  role: patristic_body_section
+- path: chapters/chapter_039.md
+  sha256: 292c92792303052c8a632682f8440bd5b93a0f8023a2d84def41ab1fcc8f4e88
+  bytes: 1294
+  role: patristic_body_section
+- path: chapters/chapter_040.md
+  sha256: 010c29a779d7c09efba73b76b6fee867349e5d61cf5451085417fec33779e446
+  bytes: 1903
+  role: patristic_body_section
+- path: chapters/chapter_041.md
+  sha256: f2b434885bd645eab7c768926ccb58aa8ee3a087baf929bda926c96ea83b233a
+  bytes: 1879
+  role: patristic_body_section
+- path: chapters/chapter_042.md
+  sha256: be9c710f463330cf5a106c97bb22e8c3729a8b0a9f9fa56c507dfa5ba65e92a4
+  bytes: 1764
+  role: patristic_body_section
+- path: chapters/chapter_043.md
+  sha256: b30a1b69b5895cb2a4d40f9898f709a5f1a906343e0b702d72e19bc17962b62c
+  bytes: 3054
+  role: patristic_body_section
+- path: chapters/chapter_044.md
+  sha256: 2d05cc0035068f7ac040899f32a5e70b3de39db125052c992c89470f2d16a421
+  bytes: 1204
+  role: patristic_body_section
+- path: chapters/chapter_045.md
+  sha256: db89e7c78be102046f628b806d56dc583c17f98e85bf9d344fb097d87bf94900
+  bytes: 754
+  role: patristic_body_section
+- path: chapters/chapter_046.md
+  sha256: be311dd5d0ecc784c3f172259e03a344a32d2e6d85a1f7540544a06513bc675e
+  bytes: 1003
+  role: patristic_body_section
+- path: chapters/chapter_047.md
+  sha256: 6391c17cf822d55ad48d8c3aed9189ff9ce294bad27dc2a7a01008df13ef5298
+  bytes: 1164
+  role: patristic_body_section
+- path: notes.md
+  sha256: c32907dbdb132e01e78254465ff030c6d3707f3a8389c6258a3e98f869eee803
+  bytes: 3271
+  role: source_boundary_notes
+cleanup_operations:
+- public_html_and_pdf_downloaded
+- work_boundary_selected
+- numbered_sections_split_to_chapters
+- page_markers_removed
+- translator_footnotes_separated
+- editorial_introduction_separated
+- markdown_normalized
+- citation_anchors_added
+- manifest_added
+notes_policy: NPNF editorial introduction and translator/editor footnotes separated to notes.md; Jerome’s numbered
+  narrative sections retained in chapters/.
+attribution_note: Direct work of Jerome of Stridon; subject saint is Hilarion the Great.

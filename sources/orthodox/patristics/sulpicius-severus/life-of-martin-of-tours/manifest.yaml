@@ -1,0 +1,291 @@
+saint: Sulpicius Severus
+saint_slug: sulpicius-severus
+recognized_by_evidence:
+- source: 'Orthodox Church in America, The Orthodox Faith, Church History: Monasticism'
+  url: https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fourth-century/monasticism1
+  accessed_at: '2026-07-12'
+  evidence: OCA identifies the Life of Saint Martin of Tours as written by Sulpicius Severus and treats it as an
+    Orthodox monastic witness.
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/4465/02/13/100243-appearance-of-christ-to-saint-martin-of-tours
+  accessed_at: '2026-07-12'
+  evidence: OCA commemorates Saint Martin of Tours and his vision of Christ.
+authorship_tier: tier_a_direct
+work_title: On the Life of Saint Martin of Tours
+work_slug: life-of-martin-of-tours
+genre: hagiographic_life
+language_original: lat
+language_text: en
+translator: Alexander Roberts
+edition: NPNF2-11, Sulpitius Severus, Vincent of Lerins, John Cassian (New York, 1894); CCEL HTML/PDF
+translation_context: western_public_domain_translation
+source_urls:
+- https://ccel.org/ccel/schaff/npnf211/npnf211.toc.html
+- https://ccel.org/ccel/schaff/npnf211.ii.ii.html
+download_urls:
+- https://ccel.org/ccel/s/schaff/npnf211/cache/npnf211.pdf
+- https://ccel.org/ccel/schaff/npnf211/npnf211.toc.html
+source_page_count: 28
+source_pages:
+- title: On the Life of St. Martin — preface and chapters I–XXVII
+  url: https://ccel.org/ccel/schaff/npnf211/npnf211.toc.html
+accessed_at: '2026-07-12'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+cleanup_status: cleaned
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+generated_at: '2026-07-12T18:00:00Z'
+raw_files:
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/npnf211.pdf
+  sha256: 9aadc49e1a712efc3feecdc50edb0fa499bd00220571cf4dc0b670010e7634d0
+  bytes: 9958186
+  role: source_volume_pdf
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/toc.html
+  sha256: aad80143e378ecc0e276b1bbdd813711435678c0beb65a11db0249e02e42916a
+  bytes: 299526
+  role: source_toc_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/01-npnf211.ii.ii.i.html
+  sha256: b3e374c469d1365c96091592091b29feaafde73397095f0a02894da49bd397ec
+  bytes: 24917
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/02-npnf211.ii.ii.ii.html
+  sha256: 636342a38a06970b7b7ffd48ff195ba0793ed3b58f4982c8e97dbfc0b1774fb9
+  bytes: 34299
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/03-npnf211.ii.ii.iii.html
+  sha256: 9b03b670997fec03eab641007492e89111223ff76aee48ed5b542b9ec0a0f0ae
+  bytes: 28173
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/04-npnf211.ii.ii.iv.html
+  sha256: 0aefd8c5f22443a25b0749d731717050c597e62a7d5eb44b0e2d9ca76606a1ca
+  bytes: 27261
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/05-npnf211.ii.ii.v.html
+  sha256: 8abf50a71f2770a0abf09aa4ba661b7998d4675e339c5933868725549f87340d
+  bytes: 24724
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/06-npnf211.ii.ii.vi.html
+  sha256: 0ea18c367f787b94b6aff1737262cfcd433c2eb82cea3e8ebc6bf75242da45bc
+  bytes: 25144
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/07-npnf211.ii.ii.vii.html
+  sha256: 708f73be6c9722fa4f1a4c914b4415521b05301ea2db233a82ecd04f771dee01
+  bytes: 25531
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/08-npnf211.ii.ii.viii.html
+  sha256: 669e9d27f830649f3afe98260599046a10fc746a893fae05e6af09926a06b640
+  bytes: 27196
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/09-npnf211.ii.ii.ix.html
+  sha256: 2f680964b6ab2bb9e68c143ce3e84928a3a3d6e57e5cd01f645ce0c6a5bebda3
+  bytes: 22378
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/10-npnf211.ii.ii.x.html
+  sha256: a6081227e4ffa28edcddd1ba4743435b9bf087a030101e729d8b889bd5a1eddc
+  bytes: 27645
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/11-npnf211.ii.ii.xi.html
+  sha256: c30b89576573c4de8e936a8182034f3488b8cd9d65109070f8935dc04d6db6d5
+  bytes: 26262
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/12-npnf211.ii.ii.xii.html
+  sha256: 8b5b79b16d0934dbb50c990db938c7ffdfd73818de0806ac92e39c25ef994f10
+  bytes: 23449
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/13-npnf211.ii.ii.xiii.html
+  sha256: 423cbaad4a7f5b4a27adc4992e95169e986aa0c51ae043bbe348c2c0d934954a
+  bytes: 23462
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/14-npnf211.ii.ii.xiv.html
+  sha256: 1daf936ec17537661f259c6067077e4d93fe8fc02af89746e50241d98a86b970
+  bytes: 26301
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/15-npnf211.ii.ii.xv.html
+  sha256: af495f3249a0411f0ab9006a6bff2b1501ea73e98690bfc8fa82213e1e8ccfd5
+  bytes: 24548
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/16-npnf211.ii.ii.xvi.html
+  sha256: 177423dd8aca5504eed212236d5ac59fe92504e4a8036744dbe6894cf7a89a2b
+  bytes: 22477
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/17-npnf211.ii.ii.xvii.html
+  sha256: 7584844f8b669c317243a5aada30e6458416912639e0c6fe66eac54803395fee
+  bytes: 26453
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/18-npnf211.ii.ii.xviii.html
+  sha256: 6be4ffdb0e2b469785d687b4ed3e947e58ab77d9c59108aa5427fb630a875883
+  bytes: 23804
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/19-npnf211.ii.ii.xix.html
+  sha256: 21bc0db11e59ef88d441f8c461c7ae2187c426fa792f7f72002bf5d234eec6a9
+  bytes: 22873
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/20-npnf211.ii.ii.xx.html
+  sha256: 93b9285148ac714a185cebad26f702356996a6fbee782a28a1f49e350463f344
+  bytes: 24042
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/21-npnf211.ii.ii.xxi.html
+  sha256: 1858e8d4fa99b6d3c7c738c250f2860c681ee8a1b929f9e727a27742a7456e2d
+  bytes: 26142
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/22-npnf211.ii.ii.xxii.html
+  sha256: 3c700090611294aab1a82feb23b4a62e8be8ade7a94e480d85d026465167d5f7
+  bytes: 24617
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/23-npnf211.ii.ii.xxiii.html
+  sha256: a0ea17c7afe9a5994a8e6d54fd7a91925882c212342a78033abc16c9d0d42f37
+  bytes: 25424
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/24-npnf211.ii.ii.xxiv.html
+  sha256: c9abfbb989aa61a610f5a4c1120b3b3f999f49b5d596e553e6992914ed1816bf
+  bytes: 24910
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/25-npnf211.ii.ii.xxv.html
+  sha256: b587759eb2e59ae7ad50f98fc6f24fc089395ce91fcb34951574649a6c1d1b24
+  bytes: 25563
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/26-npnf211.ii.ii.xxvi.html
+  sha256: c4afbd3c15ceaa176bf0acff20e4cd5c0c5bdcb4ebba6f8f57abbf75af46d53a
+  bytes: 24402
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/27-npnf211.ii.ii.xxvii.html
+  sha256: 2c78fabac0651b209322103aa47f922c31f45995b808ddd23f6b2508ce6fdbfc
+  bytes: 24470
+  role: source_chapter_html
+- path: .local/patristics_raw/l23-sources/western/sulpicius-severus/chapters/28-npnf211.ii.ii.xxviii.html
+  sha256: b866240052a256bf91e17affcac3f8b30332044e38ea53bfac5956a9b5402a99
+  bytes: 26977
+  role: source_chapter_html
+cleaned_files:
+- path: chapters/chapter_000.md
+  sha256: 1860ca0641afc83cc4b5ea69fd00f5db8e4a3e0d2ece8595e693ad85b65f2e7a
+  bytes: 2993
+  role: patristic_body_section
+- path: chapters/chapter_001.md
+  sha256: c02df20adb5195509f4eb79b97ebd2368b2160c9c34a71a59d4a1a8068adba79
+  bytes: 4004
+  role: patristic_body_section
+- path: chapters/chapter_002.md
+  sha256: 46268bf69c88da17d4e3c888344ce515f3cb4e47f349678fca464d39eb0e3325
+  bytes: 3635
+  role: patristic_body_section
+- path: chapters/chapter_003.md
+  sha256: f8a77954f347e45e92a545c7213354d437f449f11650fe814f1c443f594bc102
+  bytes: 3229
+  role: patristic_body_section
+- path: chapters/chapter_004.md
+  sha256: 28b25154a5023f8535e6be0b017c7d58b0d36d6d0e2b8062f48ddb3830aab00e
+  bytes: 2639
+  role: patristic_body_section
+- path: chapters/chapter_005.md
+  sha256: 496ffec0bfc25fc735e9d0eafb3028819b0131a8cdf3ba4b61c6f2d6a70b52a5
+  bytes: 3336
+  role: patristic_body_section
+- path: chapters/chapter_006.md
+  sha256: a697576cf60705efba6836690f5f8bae426f4896d36e2d9923718fdb4e53783d
+  bytes: 2871
+  role: patristic_body_section
+- path: chapters/chapter_007.md
+  sha256: db5ae8485233e45aa8c5e651552b28a30df63dc7ca979ac08e942871dbf8b9d6
+  bytes: 3233
+  role: patristic_body_section
+- path: chapters/chapter_008.md
+  sha256: 3c2b6ff39bf09129088f4a7f3cb2b9493e9f2e20d52073c803e0b20fe3f5c260
+  bytes: 1483
+  role: patristic_body_section
+- path: chapters/chapter_009.md
+  sha256: 08c49b6699c783cc10ae326757945c9f9d9ab5b9504169289cb09b13ceaee93b
+  bytes: 3128
+  role: patristic_body_section
+- path: chapters/chapter_010.md
+  sha256: bf84890eda53ece355d16d43d328ab82ee29063904b4ec2504bceceef62acba5
+  bytes: 2998
+  role: patristic_body_section
+- path: chapters/chapter_011.md
+  sha256: fc81966b57962d69c7b88674b3fa8dc842de619972e7187ec7b3568d7f4fb60d
+  bytes: 2569
+  role: patristic_body_section
+- path: chapters/chapter_012.md
+  sha256: c52d7aae69b3875e3a0f0c081ccdee150f8e39546c5dde98472210714baf8ef2
+  bytes: 2392
+  role: patristic_body_section
+- path: chapters/chapter_013.md
+  sha256: a904c83d7cb5ec9e451d66daf92af0e2bb7de9861700345d139da86637114237
+  bytes: 3781
+  role: patristic_body_section
+- path: chapters/chapter_014.md
+  sha256: 5151fbe12cf84f020a56dd0cc1c3140c01646a71a45fc7896dea2d3c91d167cb
+  bytes: 2803
+  role: patristic_body_section
+- path: chapters/chapter_015.md
+  sha256: a703a61fd7886e55aa3d24ab2604659f139120d8e861b119634cc5ceea87908a
+  bytes: 1568
+  role: patristic_body_section
+- path: chapters/chapter_016.md
+  sha256: d3d6077d75118648b3e5d2ee0880e5308fa0e610841bd4d1d0b24c3e10c19f78
+  bytes: 2890
+  role: patristic_body_section
+- path: chapters/chapter_017.md
+  sha256: 2ed5b6f26821674345130de329cc4dc1a518581ff09bc8fde9d1dca3eddb3a0e
+  bytes: 2904
+  role: patristic_body_section
+- path: chapters/chapter_018.md
+  sha256: 048b473ab258bedc3e7f0f898d49c0ad5b0f080edea7af863de120d3058405dd
+  bytes: 1937
+  role: patristic_body_section
+- path: chapters/chapter_019.md
+  sha256: 070bcf39bd09ec81d76e506f79595f720687ebf2dc6c65db56ef2faa5a36d458
+  bytes: 2505
+  role: patristic_body_section
+- path: chapters/chapter_020.md
+  sha256: b490e1ff8327cff799c30de6d988951df6b602985bd2c4f7946636d486aad955
+  bytes: 3993
+  role: patristic_body_section
+- path: chapters/chapter_021.md
+  sha256: 6e1705f7fc5e66fe98dc6c83277e643b4a73309494c4350428c6e34b2486e331
+  bytes: 2567
+  role: patristic_body_section
+- path: chapters/chapter_022.md
+  sha256: 5e5e3150957a453e14c485479868b08283d38bfa40ed065e54904ce9dc426b3f
+  bytes: 2773
+  role: patristic_body_section
+- path: chapters/chapter_023.md
+  sha256: 0b70310ac1902b664a77aba73a333beb4c0e26911538b3d5acc79c3dc6948cde
+  bytes: 3955
+  role: patristic_body_section
+- path: chapters/chapter_024.md
+  sha256: 963fcea067df636cfd0e74a4b3d0e32d41075f305ee28adb0a66297262039988
+  bytes: 3286
+  role: patristic_body_section
+- path: chapters/chapter_025.md
+  sha256: f44a11d5257aec544d166329bd2dc5eb7bbf2f7d3d500dc8b60d184967afab2d
+  bytes: 3435
+  role: patristic_body_section
+- path: chapters/chapter_026.md
+  sha256: c2f20f3c76eccff13541ac78dfd6e36d6da59e6e2db6b966d07391a0403318ed
+  bytes: 2598
+  role: patristic_body_section
+- path: chapters/chapter_027.md
+  sha256: 06d9f92977871aff2d353404f0c00ea0a0ac53cfbab12a9dbe51b253bb7d86dc
+  bytes: 2557
+  role: patristic_body_section
+- path: notes.md
+  sha256: e8343ac111cbdf5dab6bf9c8de25dc9ea9028fc9a7f5a321a99c8bf864d6c5e6
+  bytes: 14065
+  role: source_boundary_notes
+cleanup_operations:
+- public_html_and_pdf_downloaded
+- life_boundary_selected
+- preface_and_chapter_boundaries_preserved
+- page_markers_removed
+- translator_footnotes_separated
+- markdown_normalized
+- citation_anchors_added
+- manifest_added
+notes_policy: NPNF translator/editor footnotes separated to notes.md; Sulpicius’s preface and twenty-seven chapters
+  retained in chapters/.
+attribution_note: Direct work of Sulpicius Severus; subject is the Orthodox-recognized pre-schism saint Martin of
+  Tours.

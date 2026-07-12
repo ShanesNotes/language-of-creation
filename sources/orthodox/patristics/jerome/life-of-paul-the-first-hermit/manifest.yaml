@@ -1,0 +1,138 @@
+saint: Jerome of Stridon
+saint_slug: jerome
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2044/06/15/101732-saint-jerome-hieronymus-of-stridon
+  accessed_at: '2026-07-12'
+  evidence: OCA commemorates Saint Jerome of Stridon and records his ascetical and literary work.
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2025/01/15/100196-venerable-paul-of-thebes
+  accessed_at: '2026-07-12'
+  evidence: OCA commemorates Paul of Thebes; this package preserves Jerome’s public-domain Life of that saint.
+authorship_tier: tier_a_direct
+work_title: The Life of Paul the First Hermit
+work_slug: life-of-paul-the-first-hermit
+genre: hagiographic_life
+language_original: lat
+language_text: en
+translator: M. A. Fremantle
+edition: NPNF2-06, The Principal Works of St. Jerome (New York, 1893); CCEL HTML/PDF
+translation_context: western_public_domain_translation
+source_urls:
+- https://www.ccel.org/ccel/schaff/npnf206.vi.i.html
+- https://ccel.org/ccel/schaff/npnf206/npnf206.toc.html
+download_urls:
+- https://www.ccel.org/ccel/schaff/npnf206.vi.i.html
+- https://ccel.org/ccel/s/schaff/npnf206/cache/npnf206.pdf
+source_page_count: 18
+source_pages:
+- title: The Life of Paul the First Hermit
+  url: https://www.ccel.org/ccel/schaff/npnf206.vi.i.html
+accessed_at: '2026-07-12'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+cleanup_status: cleaned
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+generated_at: '2026-07-12T18:00:00Z'
+raw_files:
+- path: .local/patristics_raw/l23-sources/western/jerome/life-of-paul.html
+  sha256: 4bc674e55247d8eb8bc01fba15df95a9c4cc0f304c2c05cc9ed9145c21c6760e
+  bytes: 45351
+  role: promoted_source_html
+- path: .local/patristics_raw/l23-sources/western/jerome/npnf206.pdf
+  sha256: 3a32194c246fbe728deb90e7e912932b2573ebb852923519230d659285f0f99d
+  bytes: 9391078
+  role: source_volume_pdf
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: 7ff484632e691a194ee6413fe899a56045906e4c486ca0062b6b88c4efb7bc9e
+  bytes: 1956
+  role: patristic_body_section
+- path: chapters/chapter_002.md
+  sha256: 0efa6f1212dc736e9c9ae087294c7cb6a84f64608119823a85a411b8e61b40b3
+  bytes: 1087
+  role: patristic_body_section
+- path: chapters/chapter_003.md
+  sha256: 979e5b752efe68635d50a291f9bf8a88647bda83535f181b798c7e82f8df062e
+  bytes: 1703
+  role: patristic_body_section
+- path: chapters/chapter_004.md
+  sha256: f32cdc728b39710623ed0799759feb7787ce874864903ccc380e3416eaffb397
+  bytes: 1286
+  role: patristic_body_section
+- path: chapters/chapter_005.md
+  sha256: 1dd6af7e9510d8009c2e02d7b9220108198f128401ffa04580dc3f7338cd2874
+  bytes: 1405
+  role: patristic_body_section
+- path: chapters/chapter_006.md
+  sha256: cfbb0d8e05a05c7b1ddfc0599dd8bc85a71b2a641d533f34535bb8afef74bbf3
+  bytes: 1159
+  role: patristic_body_section
+- path: chapters/chapter_007.md
+  sha256: 9c802f7bdf7bb805ea6335400fffc76576e2b8f6acb89f806806ff8d0453a24d
+  bytes: 2160
+  role: patristic_body_section
+- path: chapters/chapter_008.md
+  sha256: 9f624fd603967808fb8b004ab59ab02970257aa27c11a1e1633ce2e5eb204666
+  bytes: 2442
+  role: patristic_body_section
+- path: chapters/chapter_009.md
+  sha256: c628ff3722c822897e862636dcdd9ff82b18c7d9cdab736928cf2fd74a0af300
+  bytes: 2480
+  role: patristic_body_section
+- path: chapters/chapter_010.md
+  sha256: 02dbd8da9eb8d62f20ee18ef11effeb51059a453acfbdaed28b59743ae3e85cd
+  bytes: 1327
+  role: patristic_body_section
+- path: chapters/chapter_011.md
+  sha256: 560f3639eee270cb71566aaa686af72ad566bf3cf31340732c9c07bc5f64d8a8
+  bytes: 1498
+  role: patristic_body_section
+- path: chapters/chapter_012.md
+  sha256: 5e6153eb4cf51092cf1a355eba81fbbf7f09c77a7d8ca3c94d5cee0fa19140af
+  bytes: 1649
+  role: patristic_body_section
+- path: chapters/chapter_013.md
+  sha256: 55aad82722421be4d3bb91126f332b6af7d75e546da9d0f65ecc9925116f4d17
+  bytes: 1037
+  role: patristic_body_section
+- path: chapters/chapter_014.md
+  sha256: 051162a04342a22335ce3b19e1fe9fdce5487e750be1fd1b876e8c2a7b5f7ffa
+  bytes: 1165
+  role: patristic_body_section
+- path: chapters/chapter_015.md
+  sha256: 05090320a0f340bb6784e7fe40145ffedb676d8c4d45af3e332a5abc1bdbc2b1
+  bytes: 981
+  role: patristic_body_section
+- path: chapters/chapter_016.md
+  sha256: 72359a35a9f84f7ba116e11857c07973656136cc8142f4d506534c9ff3d7c8af
+  bytes: 2628
+  role: patristic_body_section
+- path: chapters/chapter_017.md
+  sha256: 00368eed6401849574d375c3af195ee630d07aa9791f903d7a922e01a6cad296
+  bytes: 1469
+  role: patristic_body_section
+- path: chapters/chapter_018.md
+  sha256: d162b6df8517e5a748e1e611956d09b8225d561355eb9c9598e15ca5d4f5caa4
+  bytes: 621
+  role: patristic_body_section
+- path: notes.md
+  sha256: 47ef32b8356ffbc04b2fe814035a33f9b69a03aa845849f6ec80197886f5df32
+  bytes: 1708
+  role: source_boundary_notes
+cleanup_operations:
+- public_html_and_pdf_downloaded
+- work_boundary_selected
+- numbered_sections_split_to_chapters
+- page_markers_removed
+- translator_footnotes_separated
+- editorial_introduction_separated
+- markdown_normalized
+- citation_anchors_added
+- manifest_added
+notes_policy: NPNF editorial introduction and translator/editor footnotes separated to notes.md; Jerome’s numbered
+  narrative sections retained in chapters/.
+attribution_note: Direct work of Jerome of Stridon; subject saint is Paul of Thebes.
