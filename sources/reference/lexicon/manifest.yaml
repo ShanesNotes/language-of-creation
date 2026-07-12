@@ -1,0 +1,58 @@
+# L21 lexicon verification — consulted PD entries only (not a bulk dump).
+# Pattern mirrors sources/orthodox/patristics/*/manifest.yaml: provenance first.
+package: reference-lexicon-l21-excerpts
+created: '2026-07-11'
+purpose: Public-domain Hebrew lexicon spot-check for philology-detector Medium entries.
+rights_status: cleared_public_domain
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+notes: >
+  Minimal excerpts only (consulted headwords). Full BDB 1906 / Strong's Exhaustive
+  Concordance remain external PD sources. HALOT is NOT used (copyrighted).
+
+sources_consulted:
+  - name: Brown-Driver-Briggs Hebrew and English Lexicon (BDB)
+    year: 1906
+    rights: public_domain_US
+    access:
+      - kind: sefaria_api
+        endpoint: https://www.sefaria.org/api/words/{hebrew}
+        lexicon_labels: [BDB Dictionary, BDB Augmented Strong]
+        accessed_at: '2026-07-11'
+      - kind: biblehub_bdb_excerpts
+        base: https://biblehub.com/hebrew/
+        note: BibleHub embeds BDB text under each Strong number page
+        accessed_at: '2026-07-11'
+      - kind: archive_org_scan
+        url: https://archive.org/details/bdbbrowndriverbriggshebrewandenglishlexiconoldtestament
+        note: Full 1906 scan available; page-level citations deferred to Strong/BDB headword IDs for this pass
+
+  - name: Strong's Exhaustive Concordance of the Bible (Hebrew dictionary)
+    year: 1890
+    rights: public_domain_US
+    access:
+      - kind: biblehub_strongs
+        base: https://biblehub.com/hebrew/
+        accessed_at: '2026-07-11'
+      - kind: blueletterbible
+        example: https://www.blueletterbible.org/lexicon/h5695/kjv/wlc/0-1/
+        accessed_at: '2026-07-11'
+
+entries:
+  - id: egel-agol
+    headwords: [עֵגֶל, עָגֹל]
+    strong: [H5695, H5696]
+    excerpt_file: excerpts/egel-agol.md
+    cluster: ʿegel/ʿagol (calf/round)
+
+  - id: or-skin-light
+    headwords: [עוֹר, אוֹר]
+    strong: [H5785, H216]
+    excerpt_file: excerpts/or-skin-light.md
+    cluster: kethonet ʿor / ʿor (skin/light)
+
+  - id: gal-family
+    headwords: [גָּלַל, גַּל, גַּלְגַּל, גֻּלְגֹּלֶת]
+    strong: [H1556, H1530, H1534, H1538]
+    excerpt_file: excerpts/gal-family.md
+    cluster: gal/galgal/gulgolet (g-l-l)
