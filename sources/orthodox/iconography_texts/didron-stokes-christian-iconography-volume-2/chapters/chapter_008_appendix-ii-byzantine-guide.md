@@ -2038,7 +2038,6 @@ The Nativity of Christ. A grotto.* Within, upon the right, the Virgin kneeling; 
 
 [[DidronStokes.v2.ch08.p0529]]
 
-## 300 APPENDrX II.
 
 [[DidronStokes.v2.ch08.p0530]]
 
@@ -2090,7 +2089,6 @@ Mountains. Below, the river Jordan. Christ advances; the Harbinger shows Him to 
 
 [[DidronStokes.v2.ch08.p0546]]
 
-## 302 A.PPENDIX II.
 
 [[DidronStokes.v2.ch08.p0547]]
 
@@ -2642,7 +2640,6 @@ A garden with trees. In the middle, Christ on His knees. His hands and eyes rais
 
 [[DidronStokes.v2.ch08.p0695]]
 
-## THE HOLT PASSION. 315
 
 [[DidronStokes.v2.ch08.p0696]]
 
@@ -2686,7 +2683,6 @@ Judas detests his crime and hangs himself. The temple. Annas and Caiaphas, scrib
 
 [[DidronStokes.v2.ch08.p0707]]
 
-## 316 A.PPENDIX II.
 
 [[DidronStokes.v2.ch08.p0708]]
 
@@ -2790,7 +2786,6 @@ A great square tomb. Below it a winding-sheet unfolded, upon which the body of C
 
 [[DidronStokes.v2.ch08.p0735]]
 
-## THE HOLT PASSION. 319
 
 [[DidronStokes.v2.ch08.p0736]]
 
@@ -3046,7 +3041,6 @@ which went out early in the morning to hire labourers." (Matt, ]». i.)
 
 [[DidronStokes.v2.ch08.p0808]]
 
-## HOW TO EEPEESENT THE PARABLES. 325
 
 [[DidronStokes.v2.ch08.p0809]]
 
@@ -3122,7 +3116,6 @@ Description. — Paradise. Christ looks out from the interior. The five wise vir
 
 [[DidronStokes.v2.ch08.p0837]]
 
-## XXV. 1.)
 
 [[DidronStokes.v2.ch08.p0838]]
 
@@ -3326,7 +3319,6 @@ Houses. A table, on which a plate is laid with bread cut up in pieces. In the mi
 
 [[DidronStokes.v2.ch08.p0902]]
 
-## THE spirits' reunion. 335
 
 [[DidronStokes.v2.ch08.p0903]]
 
@@ -3582,7 +3574,6 @@ Painting. — The city of Jerusalem, adorned with gold and precious stones. It h
 
 [[DidronStokes.v2.ch08.p0973]]
 
-## HOW TO REPRESENT THE SECOND COMINO. 345
 
 [[DidronStokes.v2.ch08.p0974]]
 
@@ -3630,7 +3621,6 @@ the outside of the porch, where the same subject is seen in sculpture or the Fre
 
 [[DidronStokes.v2.ch08.p0987]]
 
-## THE FEASTS OF THE DIVINE MOTHER. 347
 
 [[DidronStokes.v2.ch08.p0988]]
 
@@ -3694,7 +3684,6 @@ Within the temple. The prophet Zacharias pronounces the benediction. Behind, oth
 
 [[DidronStokes.v2.ch08.p1008]]
 
-## THE FEASTS OF THE DIVINE MOTHER. 8<t9
 
 [[DidronStokes.v2.ch08.p1009]]
 
@@ -3746,7 +3735,6 @@ David, holding an ark, says upon his scroll: "Gazing on the
 
 [[DidronStokes.v2.ch08.p1025]]
 
-## THE FEASTS OP THE DIVINE MOTHER. 351
 
 [[DidronStokes.v2.ch08.p1026]]
 
@@ -3854,7 +3842,6 @@ Houses. The holy Virgin astonished. She holds a scroll and saith: "How shall thi
 
 [[DidronStokes.v2.ch08.p1054]]
 
-## THE STATIONS OF THE DIVINE MOTHER. S53
 
 [[DidronStokes.v2.ch08.p1055]]
 
@@ -3974,7 +3961,6 @@ The Holy Virgin and Child enthroned. To her right and left are young men and age
 
 [[DidronStokes.v2.ch08.p1087]]
 
-## THE STATIONS OF THE DIVINE MOTHER. 355
 
 [[DidronStokes.v2.ch08.p1088]]
 
@@ -4038,7 +4024,6 @@ Houses. The Holy Virgin on a throne; she holds the Lord, an infant, in her arms.
 
 [[DidronStokes.v2.ch08.p1104]]
 
-## 2 A 2
 
 [[DidronStokes.v2.ch08.p1106]]
 
@@ -4094,7 +4079,6 @@ turns his head backwards towards heaven; his right hand rests
 
 [[DidronStokes.v2.ch08.p1119]]
 
-## THE EXALTATION OP THE CROSS. 357
 
 [[DidronStokes.v2.ch08.p1120]]
 
@@ -4182,7 +4166,6 @@ side: St. Timotheus of Alexandria, Meletius of Antioch, Cyril of
 
 [[DidronStokes.v2.ch08.p1144]]
 
-## THE SEVEN HOLT SYNODS. 359
 
 [[DidronStokes.v2.ch08.p1145]]
 
@@ -4350,7 +4333,6 @@ Mountains. Ehzabeth carrying the infant John in her arms; she flies, looking beh
 
 [[DidronStokes.v2.ch08.p1190]]
 
-## THE MIRACLES OP THE SAINTS. 363
 
 [[DidronStokes.v2.ch08.p1191]]
 
@@ -4442,7 +4424,6 @@ Farther on the two hermits appear again; one carries his clothes in a roll hung 
 
 [[DidronStokes.v2.ch08.p1217]]
 
-## THE MIRACLES OF THE SAINTS. dbO
 
 [[DidronStokes.v2.ch08.p1218]]
 
@@ -4494,7 +4475,6 @@ Peter withdrawn hy an angel from the house of Herod.f A prison. In the midst of 
 
 [[DidronStokes.v2.ch08.p1233]]
 
-## THE MIRACLES OP THE SAINTS. 867
 
 [[DidronStokes.v2.ch08.p1234]]
 
@@ -4582,7 +4562,6 @@ The sea. A vessel, in the midst of which the saint is seen at prayer. A dead sai
 
 [[DidronStokes.v2.ch08.p1258]]
 
-## THE MIRACLES OF THE SAINTS. 3G9
 
 [[DidronStokes.v2.ch08.p1259]]
 
@@ -4694,7 +4673,6 @@ The saint restores a peasanfs ox to life. The saint, seated in a prison and bles
 
 [[DidronStokes.v2.ch08.p1286]]
 
-## THE MIRACLES OF THE SAINTS. 371
 
 [[DidronStokes.v2.ch08.p1287]]
 
@@ -4798,7 +4776,6 @@ The saint, taking refuge in the desert, finds a disc of silver and of gold upon 
 
 [[DidronStokes.v2.ch08.p1313]]
 
-## THE MIRACLES OF THE SAINTS. 373
 
 [[DidronStokes.v2.ch08.p1314]]
 
@@ -5106,7 +5083,6 @@ p
 
 [[DidronStokes.v2.ch08.p1392]]
 
-## ALLEGORIES AND MORALITIES. 379
 
 [[DidronStokes.v2.ch08.p1393]]
 
@@ -5142,7 +5118,6 @@ A man with an incipient beard, laid in a decent and modest manner upon an humble
 
 [[DidronStokes.v2.ch08.p1402]]
 
-## ALLEGORIES AND MORALITIES. 381
 
 [[DidronStokes.v2.ch08.p1403]]
 
@@ -5374,7 +5349,6 @@ Beginning of the fourth band. — Underneath the third order, and round the chur
 
 [[DidronStokes.v2.ch08.p1464]]
 
-## 2 c 2
 
 [[DidronStokes.v2.ch08.p1465]]
 
@@ -5646,7 +5620,6 @@ The body, at once human and divine, of our Saviour, is three cubits in height. T
 
 [[DidronStokes.v2.ch08.p1537]]
 
-## INSCRIPTIONS FOR THE TRINITY. 395
 
 [[DidronStokes.v2.ch08.p1538]]
 
@@ -5754,7 +5727,6 @@ Epithets inscribed uvon images of the Mother of God. MHP.eV (Mother of God)— T
 
 [[DidronStokes.v2.ch08.p1566]]
 
-## INSCRIPTIONS ON THE GOSPEL. 397
 
 [[DidronStokes.v2.ch08.p1567]]
 

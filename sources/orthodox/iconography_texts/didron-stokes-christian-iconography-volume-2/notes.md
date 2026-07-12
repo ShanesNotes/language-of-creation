@@ -41,11 +41,13 @@ generated_at: '2026-07-12T00:00:00Z'
 
 ## Cleaned-text and apparatus policy
 
-- Contents, illustration lists, indexes/catalogues, running headers, page
-  numbers, and separable editorial footnote blocks are excluded from primary
-  body files. Appendix I is retained separately because it is explicitly
-  published additional notes; Appendix III is retained as a separately
-  titled source appendix.
+- Contents, illustration lists, indexes/catalogues, mechanically recognized
+  running headers/page numbers, and separable editorial footnote blocks are
+  excluded from primary body files. Residual OCR header noise may remain where
+  it cannot safely be distinguished from a section title; stable paragraph
+  anchors, not OCR-derived heading rank, govern citation. Appendix I is
+  retained separately because it is explicitly published additional notes;
+  Appendix III is retained as a separately titled source appendix.
 - Cleaning joins OCR line wraps and obvious end-of-line hyphenation without
   silently modernizing historical claims. OCR defects remain possible in
   names, Greek/Latin text, captions, punctuation, and page-boundary entries;

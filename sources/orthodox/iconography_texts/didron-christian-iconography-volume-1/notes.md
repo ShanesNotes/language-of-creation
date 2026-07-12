@@ -22,8 +22,10 @@ generated_at: '2026-07-12T00:00:00Z'
 ## Cleaned-text boundary
 
 - The translator's preface, contents, illustration lists, index/catalogue
-  matter, running headers, page numbers, and separable footnote blocks are not
-  part of the cleaned body.
+  matter, mechanically recognized running headers/page numbers, and separable
+  footnote blocks are not part of the cleaned body. Residual OCR header noise
+  may remain where it cannot safely be distinguished from a section title;
+  the stable paragraph anchors, not OCR-derived heading rank, govern citation.
 - The five chapter files follow the source's large conceptual divisions and
   preserve source order. Every cleaned paragraph has an explicit stable
   anchor of the form `[[Didron.v1.chNN.pNNNN]]`.

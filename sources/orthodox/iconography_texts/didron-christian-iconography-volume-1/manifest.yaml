@@ -40,8 +40,8 @@ raw_files:
   role: source_metadata
 cleaned_files:
 - path: chapters/chapter_001_nimbus.md
-  sha256: 72d145055940c35b1b4aa73c05e6ccfbd975e0dbf80da05cbdda7ea6bd692edf
-  bytes: 141846
+  sha256: ea9fdcf099a6f125e60f65a0727b0922c57815ba63116d6caa3c1779c9655d86
+  bytes: 141817
 - path: chapters/chapter_002_aureole-and-glory.md
   sha256: b274abbe09f5be3f4447499d86e5e0f4ca726aee09c4ba6250ae235a362f9c75
   bytes: 107174
@@ -49,19 +49,19 @@ cleaned_files:
   sha256: 8988c8420d7b6cb4a59177c18d7c887591f14eb5d1666fac8fb07eebed3086b5
   bytes: 131360
 - path: chapters/chapter_004_god-the-son.md
-  sha256: bae061a90a84d5223d1b9a66aec73ea59aa379e494d49942f18037528c99be79
-  bytes: 337404
+  sha256: 7266d9e42d88599a3293738631d3ccb4dbdf7f39c06115fb2bdcb179ac30357b
+  bytes: 337317
 - path: chapters/chapter_005_holy-ghost.md
   sha256: d59552d0a94b8d82c99021a43694d3545ee64c2c9717892ac8e852f049646d57
   bytes: 167586
 - path: notes.md
-  sha256: d72b41759b74d63baf8bd3899fc7046c83506f11c9a30d391103d641c2942d44
-  bytes: 14231
+  sha256: 2e7387eabe14375edb9af422d0242d313724f6d803942673b134f30578f813a4
+  bytes: 14434
 cleanup_status: cleaned
 cleanup_operations:
 - public_domain_scan_and_ocr_downloaded
 - scan_boilerplate_front_matter_indexes_and_catalogues_excluded
-- running_headers_page_numbers_and_separable_footnotes_excluded
+- mechanically_recognized_running_headers_page_numbers_and_separable_footnotes_excluded
 - source_order_major_divisions_preserved_as_chapters
 - conservative_ocr_line_joining_and_hyphen_repair
 - paragraph_citation_anchors_added

@@ -49,14 +49,14 @@ raw_files:
   role: parallel_copy_cc0_rights_evidence
 cleaned_files:
 - path: chapters/chapter_001_trinity.md
-  sha256: b0f48a40ec502599372900fd8b439c769e0e46a0c2cad8089ef0d471595274ba
-  bytes: 147838
+  sha256: 2033e4b7f33388ca789e5c13d7346b703b29d0ef5f5d91200776f4d4577a7dca
+  bytes: 147768
 - path: chapters/chapter_002_angels.md
   sha256: 4b3a059f5ab734aab83025a170e1770b44feb487acc5b90d1ce61d4d3682bc99
   bytes: 45540
 - path: chapters/chapter_003_devils.md
-  sha256: ff574092940e9c01bc5cf31a58259addf4870ec309ae05eb86b9e5aa68a92322
-  bytes: 69224
+  sha256: 510dced8b1759e726ce764f25a082fa6ecb7ad28f6cdb7b5786f25426144eccb
+  bytes: 69189
 - path: chapters/chapter_004_death.md
   sha256: 498fd39179cef52abad19f89441fc9164c63390e9f921c6e0e66cb4bc3aee030
   bytes: 26229
@@ -70,19 +70,19 @@ cleaned_files:
   sha256: 5ae1f17c2f0c374c245616123fa4ade583677206cb250a70f6ef8e5d777773d3
   bytes: 18178
 - path: chapters/chapter_008_appendix-ii-byzantine-guide.md
-  sha256: a8f1c6ee1b90aa3cf766a8c955dc2eb030ce5c2b5c76ec1a69e1d72df888fef0
-  bytes: 297798
+  sha256: fc05c5865be9a532effd6bd581cf19b05466a35fa32a29e669a3c9bd31c9ee65
+  bytes: 296925
 - path: chapters/chapter_009_appendix-iii-biblia-pauperum.md
   sha256: 12c1b0d95d77b306bcd4a42168cac25fff1ed7881a38c774fba09323740d87c3
   bytes: 103398
 - path: notes.md
-  sha256: 0edaa18d284b952866f7038974f77d51fc4936c18f56590026d92006f4d4116e
-  bytes: 41905
+  sha256: 78c432f3c388551b3c7df8ad9f8451664bd3286d375039a13a935f70a8a417dd
+  bytes: 42104
 cleanup_status: cleaned
 cleanup_operations:
 - public_domain_scan_and_ocr_downloaded
 - scan_boilerplate_front_matter_indexes_and_catalogues_excluded
-- running_headers_page_numbers_and_separable_footnotes_excluded
+- mechanically_recognized_running_headers_page_numbers_and_separable_footnotes_excluded
 - source_order_major_divisions_and_appendices_preserved_as_chapters
 - byzantine_guide_second_part_preserved_with_per_entry_anchors
 - conservative_ocr_line_joining_and_hyphen_repair
