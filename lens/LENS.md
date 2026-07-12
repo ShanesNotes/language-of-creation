@@ -238,7 +238,7 @@ The water sequence permits a provisional conversion reading rather than simple d
 
 Inversion is the register form takes to reach a receiver already in formlessness: the message is encoded in the receiver's own medium—trickery, shock-sign, or folly—because direct speech presupposes a shared form the confused cannot parse. The same reflection mechanism can serve return or dissolution; discrimination is telos, containment, and trajectory, not the power or image alone. Judicial hardening is the license-conditions at judgment scale—the ray permitted when refusal is ratified and restraint withdrawn—not a license to read God as form-dissolver of innocents.
 
-**Witness chain:** [book] ch046 → [OSB] JDG.3:15-22, HOS.1:2, 1CO.1:18-25 → [patristic] `sources/orthodox/patristics/palladius/lausiac-history-isidora-nun-who-feigned-madness/` and `sources/orthodox/patristics/evagrius-scholasticus/ecclesiastical-history-iv-34-symeon-of-emesa/` → [OSB] 1KI.22, 2TH.2:9-12, EXO hardening sequence, ISA.6:9-10, ROM.1:24-28 → [synthesis] `wiki/concepts/inversion-register.md`.
+**Witness chain:** [book] ch046 → [OSB] JDG.3:15-22, HOS.1:2, 1CO.1:18-25 → [patristic] `sources/orthodox/patristics/palladius/lausiac-history-isidora-nun-who-feigned-madness/` §§ Pallad.lausiac.34:1-7 and `sources/orthodox/patristics/evagrius-scholasticus/ecclesiastical-history-iv-34-symeon-of-emesa/` §§ EvagSchol.eh.4.34:1-4 → [OSB] 1KI.22, 2TH.2:9-12, EXO hardening sequence, ISA.6:9-10, ROM.1:24-28 → [synthesis] `wiki/concepts/inversion-register.md`.
 
 ## Reading protocol
 
