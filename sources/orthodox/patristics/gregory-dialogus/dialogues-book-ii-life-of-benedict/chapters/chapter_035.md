@@ -9,7 +9,8 @@ cleanup_status: archive_cleaned
 cleaned_at: '2026-07-12T18:00:00Z'
 no_ingestion_performed: true
 sequence: 35
-subject_saint: Benedict of Nursia---
+subject_saint: Benedict of Nursia
+---
 
 # Chapter 35: how he saw the whole world represented before his eyes: and also the soul of Germanus, Bishop of Capua, ascending to heaven
 

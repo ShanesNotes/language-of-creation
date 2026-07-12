@@ -9,7 +9,8 @@ cleanup_status: archive_cleaned
 cleaned_at: '2026-07-12T18:00:00Z'
 no_ingestion_performed: true
 sequence: 12
-subject_saint: Benedict of Nursia---
+subject_saint: Benedict of Nursia
+---
 
 # Chapter 12: how by revelation venerable Benedict knew that his monks had eaten out of the monastery
 

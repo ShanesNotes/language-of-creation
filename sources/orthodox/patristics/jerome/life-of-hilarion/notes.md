@@ -2,7 +2,8 @@
 title: Notes for The Life of Hilarion
 work: The Life of Hilarion
 note_type: source_and_translator_notes
-generated_at: '2026-07-12T18:00:00Z'---
+generated_at: '2026-07-12T18:00:00Z'
+---
 
 # Notes for The Life of Hilarion
 

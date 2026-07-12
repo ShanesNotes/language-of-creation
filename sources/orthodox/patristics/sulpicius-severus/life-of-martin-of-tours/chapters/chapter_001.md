@@ -9,7 +9,8 @@ cleanup_status: archive_cleaned
 cleaned_at: '2026-07-12T18:00:00Z'
 no_ingestion_performed: true
 sequence: 1
-subject_saint: Martin of Tours---
+subject_saint: Martin of Tours
+---
 
 # Chapter I. Reasons for writing the Life of St. Martin.
 

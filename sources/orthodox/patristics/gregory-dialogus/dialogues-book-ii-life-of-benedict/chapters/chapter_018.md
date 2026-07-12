@@ -9,7 +9,8 @@ cleanup_status: archive_cleaned
 cleaned_at: '2026-07-12T18:00:00Z'
 no_ingestion_performed: true
 sequence: 18
-subject_saint: Benedict of Nursia---
+subject_saint: Benedict of Nursia
+---
 
 # Chapter 18: how blessed Benedict knew the hiding away of a flagon of wine
 

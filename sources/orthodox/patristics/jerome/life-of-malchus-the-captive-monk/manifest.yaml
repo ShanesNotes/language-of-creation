@@ -48,48 +48,48 @@ raw_files:
   role: source_volume_pdf
 cleaned_files:
 - path: chapters/chapter_001.md
-  sha256: 248e6b949855e289719baf55ee8efd24189c1d5f1d564b4628c7cbfd11cd8a5b
-  bytes: 1775
+  sha256: 5f1c829052498ea6bb366c020f949cc8c01480b31f91e585bfcff2eefa3f0bdb
+  bytes: 1776
   role: patristic_body_section
 - path: chapters/chapter_002.md
-  sha256: 82905e50912ea1acb9e7f43f18504db08b17c86ec9fa084bbf5ae2ecf2817607
-  bytes: 1548
+  sha256: c28dd60f31075ab570a2d9f80332de7f844685ea336c7491a96207bede2cf979
+  bytes: 1549
   role: patristic_body_section
 - path: chapters/chapter_003.md
-  sha256: c410129c647c196b9add39b3de807b1a7171f357159d2167c4bd62831866b2a1
-  bytes: 2720
+  sha256: 55e52b82ddc18100008b5aca2099f7cfc6faffefc237f7f8772f0499ec234ffe
+  bytes: 2721
   role: patristic_body_section
 - path: chapters/chapter_004.md
-  sha256: 65404dba7787202aef3fe059394b7ab911c673620d698b2a302f69219674590e
-  bytes: 1659
+  sha256: e25f160fd5133648512a255bcd10782f97d92a52c311e027197863dd613f2122
+  bytes: 1660
   role: patristic_body_section
 - path: chapters/chapter_005.md
-  sha256: 28324c498e1958ca58b45b441437c1a5e4adc882f9622adea4d4eab7db9f9999
-  bytes: 1332
+  sha256: 3c0c49a6bf833aa9ea67d8413cdf191609035969374d19de73d21dd2ba96c290
+  bytes: 1333
   role: patristic_body_section
 - path: chapters/chapter_006.md
-  sha256: d18d52eabc8045d2832f7d789715341d1397325191c011d8146636ba8cd4051a
-  bytes: 3843
+  sha256: 1834bed5c745aa79395ac02f3c18a65be715d8112edcb6604126c371ae9c7034
+  bytes: 3844
   role: patristic_body_section
 - path: chapters/chapter_007.md
-  sha256: 62e7be8cfc314b9145e6b2a3d72262b6413a0b3130d9f7019e9b836d168b2a3f
-  bytes: 1877
+  sha256: a6591ede4729eb6ca1d875b7b098fd8a043222fa7762a975c7cce0894eb57a6a
+  bytes: 1878
   role: patristic_body_section
 - path: chapters/chapter_008.md
-  sha256: 655777bc98ca0b3a7b0b498487730339c8a526f573b36f6266fd5f136847f623
-  bytes: 1955
+  sha256: dcdc10af60a300618e907a6f86be34b31d6c00aa569f35f1fc0b76807e742f2a
+  bytes: 1956
   role: patristic_body_section
 - path: chapters/chapter_009.md
-  sha256: 4c99d2b7c652b1cb91923437eb2178dab425485e890dba4b17b26e252b1d3613
-  bytes: 3656
+  sha256: 8ea1d9cf7da244d1025118315ea68849785acf24d4aa3e262e946379a9542666
+  bytes: 3657
   role: patristic_body_section
 - path: chapters/chapter_010.md
-  sha256: 838547a5ac690690a7def18124b0eac0e535c483b05fc420f187e193a4420d48
-  bytes: 1669
+  sha256: b10ee1c1cdbbcda4abb881f45ee2d2a7a1eb867df33e43ee72fb32b4973f6e94
+  bytes: 1670
   role: patristic_body_section
 - path: notes.md
-  sha256: b51b35861f20a39dcc63a2b96b55600ce74d50b2d86faf1acb9ea8aa0e42d91b
-  bytes: 2238
+  sha256: 6dec95bc943220b873f568aad5ab5000a02f0158de03a4cfaea1d7385d86b2cd
+  bytes: 2239
   role: source_boundary_notes
 cleanup_operations:
 - public_html_and_pdf_downloaded

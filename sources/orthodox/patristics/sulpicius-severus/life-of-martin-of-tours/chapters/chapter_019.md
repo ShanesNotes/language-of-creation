@@ -9,7 +9,8 @@ cleanup_status: archive_cleaned
 cleaned_at: '2026-07-12T18:00:00Z'
 no_ingestion_performed: true
 sequence: 19
-subject_saint: Martin of Tours---
+subject_saint: Martin of Tours
+---
 
 # Chapter XIX. A Letter of Martin effects a Cure, with Other Miracles.
 

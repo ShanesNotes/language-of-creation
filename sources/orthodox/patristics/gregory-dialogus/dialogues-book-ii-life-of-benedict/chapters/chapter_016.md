@@ -9,7 +9,8 @@ cleanup_status: archive_cleaned
 cleaned_at: '2026-07-12T18:00:00Z'
 no_ingestion_performed: true
 sequence: 16
-subject_saint: Benedict of Nursia---
+subject_saint: Benedict of Nursia
+---
 
 # Chapter 16: of a certain clergyman, whom venerable Benedict for a time delivered from a devil
 

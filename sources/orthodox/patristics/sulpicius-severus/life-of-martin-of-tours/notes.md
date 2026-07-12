@@ -2,7 +2,8 @@
 title: Notes for On the Life of Saint Martin of Tours
 work: On the Life of Saint Martin of Tours
 note_type: source_and_translator_notes
-generated_at: '2026-07-12T18:00:00Z'---
+generated_at: '2026-07-12T18:00:00Z'
+---
 
 # Notes for On the Life of Saint Martin of Tours
 

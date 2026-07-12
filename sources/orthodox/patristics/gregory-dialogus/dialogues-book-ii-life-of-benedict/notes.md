@@ -2,7 +2,8 @@
 title: Notes for Dialogues, Book II — The Life and Miracles of Saint Benedict
 work: Dialogues, Book II — The Life and Miracles of Saint Benedict
 note_type: source_and_translator_notes
-generated_at: '2026-07-12T18:00:00Z'---
+generated_at: '2026-07-12T18:00:00Z'
+---
 
 # Notes for Dialogues, Book II — The Life and Miracles of Saint Benedict
 
