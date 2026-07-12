@@ -51,6 +51,8 @@ shows the readout shape:
 |---|---|---|
 | David arc | 1 Samuel 16 through 1 Kings 2 | [David in Samuel–Kings](examples/david-samuel-kings.md) |
 | Judges sequence | Judges 3–7 | [Ehud, Deborah/Jael, and Gideon](examples/judges-3-7.md) |
+| Benedict at Subiaco | *Dialogues*, Book II, prologue–chapter 8 | [Benedict's withdrawal, communities, and departure](examples/benedict-dialogues-book-ii-0-8.md) |
+| Macrina's final testing | *Life of Saint Macrina* §§24–83 | [Macrina's deathbed, funeral, and burial](examples/macrina-24-83.md) |
 
 ## Cross-repo usage
 
