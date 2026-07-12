@@ -919,19 +919,16 @@
 - parody-reflection-operator: PROMOTED (6th promoted tracker) — icon-theology blocker satisfied (John of Damascus, L16 evidence); demotion trigger recorded.
 - inversion-register: remains stable — holy-fool half satisfied (L17), blocker narrowed to hardening texts alone.
 
-<<<<<<< HEAD
 ## [2026-07-11] verify | L21 lexicon verification (philology-detector Medium entries)
 - Appended: `wiki/concepts/philology-detector.md` section "## Lexicon verification (L21, 2026-07-11)" — evidence + per-entry recommendation for ʿegel/ʿagol, kethonet ʿor/ʿor, gal family spot-check.
 - Ledger Confidence updated only where PD evidence decisive: ʿegel/ʿagol Medium→High; skin/light Medium→High (homophone PD-verified; ayin≠aleph; theological weight still traditional); gal family High confirmed (g-l-l).
 - New PD excerpt package (minimal, not bulk dump): `sources/reference/lexicon/` — `manifest.yaml` + `excerpts/{egel-agol,or-skin-light,gal-family}.md` (Strong's 1890 + BDB 1906 via Sefaria API + BibleHub).
 - Orchestrator adjudicates confidence lifts; implementer recommendations only.
-=======
 ## [2026-07-11] test | L20 hardening-texts study (inversion-register sole blocker)
 - Evidence-only section appended to `wiki/concepts/inversion-register.md`: "## Hardening-texts study (L20, 2026-07-11)".
 - Corpus: `corpus/scripture/verses.jsonl` — 1KI 22:9,20–24 (OSB numbering; book code `1KI`); 2TH 2:9–12; EXO hardening arc (4:21; 7–10/14 who-hardens table; OSB 8:28 not 8:32); ISA 6:9–10; ROM 1:24–28.
 - Patristic control: Chrysostom Hom. IV on 2 Thess 2 (ch.079) + Rom 1 "gave them up"=let alone (ch.006) + Pharaoh via Rom 9 (ch.019); Damascene Exposition ch.099 cites 2 Thess 2:10–12; gaps noted (no Exodus commentary chain; no Micaiah homily found).
 - 9 quotations; Pharaoh sequencing table; 2 Thess causal clause; (a)/(b)/(c) tension map. No maturity/frontmatter/verdict change. Orchestrator adjudicates.
->>>>>>> orch/l20-hardening-grok
 
 ## [2026-07-11] adjudicate | L20 hardening study — inversion-register PROMOTED (7th)
 - Reading (b) adopted: hardening = license-conditions at judgment scale (ray permitted; refusal ratified). Residue: EXO forecast verses; MT/LXX Isa 6:10 divergence. Demotion trigger recorded. L22 queued: propagate judgment-clause into LENS via worker+review.

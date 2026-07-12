@@ -4,7 +4,7 @@ created: 2026-07-11
 updated: 2026-07-11
 sources: [pageau-interview-2026-formlessness]
 tags: [loc, pageau, inversion, judges, prophets]
-maturity: stable
+maturity: promoted
 confidence: high
 ---
 
@@ -147,3 +147,12 @@ Order on the page: (1) lawless one / Satanic lying wonders (`2TH.2:9`); (2) dece
 | (c) snake-mode counterexample | Same divine-agency surface ("send delusion," "put lying spirit," "Lord hardened") as the enemy's reflection machinery | Whether identity of *mechanism* without identity of *telos* is still a counterexample under the tracker's own discrimination rule |
 
 **No adjudication in this section.** Orchestrator owns (a)/(b)/(c). Hardening remains the tracker's sole named promotion blocker until ruled.
+
+## Adjudication (2026-07-11, orchestrator — final blocker cleared)
+
+**PROMOTED (7th).** The L20 evidence supports reading (b) across all four text-families: judicial hardening is the license-conditions operating at judgment scale — the receiver's already-chosen refusal RATIFIED, not a divine snake-mode act. The texts' own causal structure carries it: Ahab hates the true prophet before the lying spirit is commissioned (1KI.22:9 before 22:21-24); 2TH.2:10's "because they did not receive the love of the truth" precedes the sent delusion; Pharaoh's self-hardening (EXO.8:28) and the passive cluster precede the first explicit divine hardening (9:12); Isaiah's people "have closed their eyes, lest they… return" (ISA.6:10 OSB/LXX); Romans' triple "gave them up" follows the exchange. In grammar terms: hardening is **the ray permitted** — God ceasing to restrain a chosen trajectory (the sand-grain theorem's converse) — not the loop weaponized. The guardrail gains a judgment-clause: license-conditions (a)-(c) govern inversion-toward-return; hardening is their terminal case, where the receiver's refusal of return is confirmed as their form. Out-of-sample instance already in the benchmark: the Sethite threshold ("the stones became fire in their sight").
+
+**Residue held (not flattened):** EXO.4:21/7:3 forecast-hardening precedes the arc — divine-initiative language stands in tension with the sequencing evidence; OSB/LXX ISA 6:10 ("they have closed") diverges from MT's imperative — the adjudication leans on the LXX form; MT presses harder. Both recorded per doctrine.
+
+**Gates:** (1) discrimination — excludes standing-policy inversion AND excludes reading hardening as divine dissolution of innocents; (2) genres — book ch046, Judges, prophets, epistle, hagiography, gospel capstone; (3) adversarial — evidence-only protocol, two workers, orchestrator adjudication with residue; (4) out-of-sample — CoT Sethite threshold; (5) compression — jester → sign-act → holy fool → cross → judgment-clause, one register; (6) residue — above.
+**Lives at:** lens/LENS.md Guardrails (license-conditions; judgment-clause propagation queued as L22). Demotion trigger: a text where God initiates dissolution-deception toward a receiver not already in refusal — a true innocent deceived to destruction breaks (b).
