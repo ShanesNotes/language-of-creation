@@ -918,3 +918,9 @@
 ## [2026-07-11] adjudicate | wave-C blocker tests
 - parody-reflection-operator: PROMOTED (6th promoted tracker) — icon-theology blocker satisfied (John of Damascus, L16 evidence); demotion trigger recorded.
 - inversion-register: remains stable — holy-fool half satisfied (L17), blocker narrowed to hardening texts alone.
+
+## [2026-07-11] verify | L21 lexicon verification (philology-detector Medium entries)
+- Appended: `wiki/concepts/philology-detector.md` section "## Lexicon verification (L21, 2026-07-11)" — evidence + per-entry recommendation for ʿegel/ʿagol, kethonet ʿor/ʿor, gal family spot-check.
+- Ledger Confidence updated only where PD evidence decisive: ʿegel/ʿagol Medium→High; skin/light Medium→High (homophone PD-verified; ayin≠aleph; theological weight still traditional); gal family High confirmed (g-l-l).
+- New PD excerpt package (minimal, not bulk dump): `sources/reference/lexicon/` — `manifest.yaml` + `excerpts/{egel-agol,or-skin-light,gal-family}.md` (Strong's 1890 + BDB 1906 via Sefaria API + BibleHub).
+- Orchestrator adjudicates confidence lifts; implementer recommendations only.
