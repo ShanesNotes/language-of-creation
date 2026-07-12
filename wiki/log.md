@@ -909,3 +909,8 @@
 ## [2026-07-11] test | L16 John of Damascus icon/parody discriminator
 - Verified the existing three-part *On Holy Images* archive package against the staged Project Gutenberg #49917 header (Mary H. Allies, 1898 translation), recording ebook provenance and staged-file checksum in its manifest; the appended Assumption sermons remain excluded.
 - Added six direct file-and-line witnesses to [[parody-reflection-operator]] covering image/referent difference, relative honour, participation, idol termination, heathen abuse, and the ROM 6:5 _homoioma_ constraint. Evidence only; no maturity or verdict change.
+## [2026-07-11] ingest | L17 holy-fool primary material + inversion-register test evidence
+- Ingested PD excerpts (patristics lane): Palladius *Lausiac History* XXXIV (Isidora / nun who feigned madness; Clarke 1918); Evagrius Scholasticus *EH* IV.34 (Symeon of Emesa; Walford 1846).
+- Packages: `sources/orthodox/patristics/palladius/lausiac-history-isidora-nun-who-feigned-madness/`, `sources/orthodox/patristics/evagrius-scholasticus/ecclesiastical-history-iv-34-symeon-of-emesa/`.
+- Regenerated: `corpus/orthodox/*` indexes (`by_saint.md` rows for Isidora/Symeon titles).
+- Appended evidence-only section to `wiki/concepts/inversion-register.md`: "## Holy-fool test evidence (L17, 2026-07-11)" — 8 quotations, containment markers, hardening tension held open; no maturity/verdict change.
