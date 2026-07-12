@@ -1,5 +1,5 @@
 ---
-title: Appendix I: Additional Notes
+title: 'Appendix I: Additional Notes'
 author: Adolphe Napoléon Didron; completed by Margaret Stokes
 work: Christian Iconography, Volume II
 source: Internet Archive public-domain scan/OCR derivative
@@ -35,10 +35,6 @@ Fig. 150. The Trinity, Three Persons, each in Human Form, p. 81.
 [[DidronStokes.v2.ch07.p0006]]
 
 Two interesting examples of this treatment of the symbol have been brought before my notice since this work went to press, by Sir Frederic Burton, who has kindly given me the following information as to their origin. They are miniatures, painted by Jehan Foucquet, from a Prayer-book made for Maitre Etienne Chevalier, Treasurer under Charles VII. and Louis XI., belonging to Herr Ludwig Brentano, in the Taunus Platz,* Frankfort-on-the- Maine, and are said to be the finest of his productions. Foucquet visited Italy, and was in Rome in 1445. But his works show no
-
-[[DidronStokes.v2.ch07.p0007]]
-
-♦ On Jean Foucquet, see Renaissance des Arts a la Cour de France, vol. i. pp. 155, 691. Paulin Paris, MSS. fran9ais de la Bibl. du Roi, vol. ii. p. 260.
 
 [[DidronStokes.v2.ch07.p0008]]
 
@@ -96,10 +92,6 @@ deputy in the name of the Republic to the Fathers of the General
 
 Council held under Eugenius IV. The house of his family stood near the Spezieria delle Rondini, in Florence; and a shield bearing his arms — a palm-tree between two lions rampant — was inserted in the wall. As an author, Palmieri seems to have been much esteemed. He wrote — (1) La Vita di Niccolo Acdajuoli; (2) Trattato delta Vita Civile; (3) Be Captivitate Pisarum Historia; (4) Chronicon sen de Temporihus, Cronica dalla Creazione del Mondofin olV anno 1449. In addition to these published works, Matteo held another in reserve, the story of which recalls that of the little book bequeathed by our own George Herbert to " his dear brother Ferrar," with a message telling him that in it he should find " a picture of the many spiritual conflicts " that had passed betwixt God and his soul before he could subject it to his Masters will, and adding that " if he can think it may turn to the advantage of any poor dejected soul, let it be made public; if not let him burn it." Matteo's work was a poem of three cantos written after the manner of Dante in terza rima, and entitled " La Citta di Vita." It was kept secret while he lived, and laid upon his bosom in the grave. Another copy had been left by Matteo in the Medicean Library under the Proconsul's care, with directions that the codex should not be read by any one during the writer's lifetime. In it the author relates how a Sibyl appears to him in middle life, and, winning his soul by speech of all things beautiful, and showing him a vision of the Elysian Fields, she draws him on to follow her through Hell to Heaven. She reads for him the book of Nature and the Past, and declares the order of the stars and planets, and the way of Life.
 
-[[DidronStokes.v2.ch07.p0022]]
-
-** Se & mi vien gratia infasa dal Etemo
-
 [[DidronStokes.v2.ch07.p0023]]
 
 Per daraii Lume da la sancta luce In Ciel mi guidi, et mostrimi lo 'nferno;
@@ -115,10 +107,6 @@ Canto col male ben vi si riduce Et certo facil fiame, se superna
 [[DidronStokes.v2.ch07.p0026]]
 
 Virtii mi chiama ad si degno lavoro Et senza quella in van convien si cerna.
-
-[[DidronStokes.v2.ch07.p0027]]
-
-** Come mi fu di cosi fare offerto
 
 [[DidronStokes.v2.ch07.p0028]]
 
@@ -191,10 +179,6 @@ V.
 [[DidronStokes.v2.ch07.p0045]]
 
 Among the stage directions for the performance of the Mystery play of the Acts of the Apostles we read: " Fault des lunettes }X)ur Sathan." "This,'* writes M. Didron, "is a curious detail of the
-
-[[DidronStokes.v2.ch07.p0046]]
-
-♦ Dante, Paradise, canto xxxi. 1. 39. {Translated by Gary.)
 
 [[DidronStokes.v2.ch07.p0047]]
 

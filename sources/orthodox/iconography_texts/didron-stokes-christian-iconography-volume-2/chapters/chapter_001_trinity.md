@@ -48,14 +48,6 @@ The Platonists, and the philosophers of the school of Alexandria in particular, 
 
 Comparing this text with what Greek mythology teaches in reference to the three great divinities, Avho, the offspring of one common Father, are the supreme heads of the world
 
-[[DidronStokes.v2.ch01.p0010]]
-
-f " ITaT^p, iroiTjTJ^s, trotrifxa.^
-
-[[DidronStokes.v2.ch01.p0011]]
-
-X See a thesis in M. Jules Simon, entitled Commentaire du Tlmie de Platon, par Proclus, p. 1 05.
-
 [[DidronStokes.v2.ch01.p0012]]
 
 ## ^^ HISTOET OF THE DOCTEITsE OT THE TEINITT. 3
@@ -152,10 +144,6 @@ It will be necessary here to complete what was said in the chapter on the Holy G
 
 It was there observed, that this question had been pending throughout the entire course of the middle ages. Confounding the relations of the Divine persons between themselves, and with their relations towards men, the qualities of the Holy Grhost were attributed to the Son, those of the Father, but more particularly those of the Son, to the Spirit. With regard to ourselves, heaven has been distinguished from earth; things existent from all eternity have to us appeared different, in some respects, from those which have their origin in time. Theology, as may easily be supposed, is not always commensurate with history. It has consequently been stated, speaking of the Di\dne persons in their relation towards men, that the Father has manifested himself as the source of omnipotence; the Son, as the God of love; the Spirit, as the fountain of intelligence. EngraA^ugs have been given, in which each of the Divine persons is thus characterised. But it should be remembered that these engravings are exceptions; two examples only, out of several hundred subjects, have as yet come to our knowledge. Love
 
-[[DidronStokes.v2.ch01.p0036]]
-
-♦ This third example refers to plurality in general, not to triplicity. The following quotation is from the Legenda Aurea, (De Sancto Tlioma, Apostolo:) — " Tunc Apostolus coepit eos docere et duodecim gradus virtutum assignare. Primus est ut in Deum crederent, qui est unus iu essentia et trinus in personis. Deditque eis triplex exemplum sensibile, quomodo sint in una essentia tres personae. Primum est quia una est in homine sapientia, et de ilia una procedit intellectus, memoria et ingenium. Nam ingenium est, inquit, ut quod non didicisti invenias; memoria, ut non obliviscaris quod didiceris; intellectus, ut intelligas quae ostendi possunt vcl doceri. Secundum est quia in una vinea tria sunt, scilicet; lignum, folia, et fructus; et omnia tria unum sunt et una vinea sunt; Tertium est quia caput unum quatuor sensibus constat. Iu uno enira capita sunt visus, gustus, auditus, et odoratus, et haee plura sunt et unum caput sunt."
-
 [[DidronStokes.v2.ch01.p0037]]
 
 ## DEFINITION OF THE DTYINE PEKSONS.
@@ -196,25 +184,9 @@ Of these three opinions, St. Bernard adopts the second. § St. Thomas Aquinas do
 
 The Abbess Herrade adopts the second opinion held by St. Augustine. She declares that memory belongs specially
 
-[[DidronStokes.v2.ch01.p0047]]
-
-f Traite Complet de Pkilosophie, vol. iii., Ontologie, Chap, de la Tiinite Humaine, pp. 374 — 377.
-
-[[DidronStokes.v2.ch01.p0048]]
-
-X We cannot acquiesce in this opinion, for memory being the offtpring of intelligence and an immediate result of that faculty, it may be objected to the formula of St. Ambrose, that it attributes intelligence to two of the Divine persons; and besides, what, according to that theory, becomes of strength or power, which is, notwithstanding, a principal and important faculty?
-
 [[DidronStokes.v2.ch01.p0049]]
 
 II St. Thomae.Summa, pars, i., quest. 93, art. 8.
-
-[[DidronStokes.v2.ch01.p0050]]
-
-^ Bossuet. Elevations sur les Mysteres, 2^ semaine, 6« elevat., edit, in 4o, torn. X., p. 33; 4^ semaine, 7* elevat., torn, x., p. 71. Exorde du Sermon sur le Mystere de la Sainte Trinity,
-
-[[DidronStokes.v2.ch01.p0051]]
-
-** Uhomme connu par la Revelation, tom. i.
 
 [[DidronStokes.v2.ch01.p0052]]
 
@@ -235,10 +207,6 @@ Eichard de St. Victor, observing that, in all the above formularies, omnipotence
 [[DidronStokes.v2.ch01.p0056]]
 
 "t Not to dwell longer on these points, the discussion of -which is of far more importance to the future course of Christian Iconography, than to the Iconography of the middle ages, we shall content ourselves with quoting the Latin text of Richard. That profound theologian, in the Tradatus Exceptionum, lib. ii., cap. ii. {0pp. Richardi S. Vict., in fo., Rouen, 1650), writes as follows: — " Invisibilia Dei a creatura mundi per ea qua; facta sunt intellecta conspiciuntur. Tria sunt invisibilia Dei: potentia, sapientia, benignitas, Ab his tribus procedunt omnia, in his tribus consistunt omnia, per hsec tria reguntur omnia. Potentia creat, sapientia gubernat, benignitas conservat. Quse tamen tria sicut in Deo ineffabiliter unum sunt, ita in operatione separari non possunt, Potentia per benignitatem sapienter creat, sapientia per potentiam benigrie gubernat, benignitas per sapientiam potenter conservat. Potentiam manifestat creaturarum immensitas, sapientiam decor, bonitatem utilitas." Afterwards, in a treatise addressed to S. Bernard, and entitled De Tnhiis appropriatis personis in Tnnitate, lib. vi., p. 270, he considers " Cur attribuatur potentia Patri, sapientia Filio, bonitas Spiritui Sancto." Lastly, in his treatise De Tnnitate, lib. vi., p. 264, he inquires, " Quare speciali, quodam decendi modo potentia attribuitur ingenito, sapientia genito, bonitas Spiritui Sancto." He concludes thus — " Quoniam ergo in potentia exprimitur proprietas ingeniti, speciali quodam considerationis modo merito adscribitur illi. Sed quoniam in sapientia exprimitur proprietas geniti, merito et ilia juxta eundem modum adscribitur ipsi. Item iquia in bonitate proprietas Spiritus Sancti invenitur, merito et ei bonitas specialiter assignatur."
-
-[[DidronStokes.v2.ch01.p0057]]
-
-X Dante, in the Divina Commedia, Paradiso, canto x., writes thus of the Trinity; —
 
 [[DidronStokes.v2.ch01.p0058]]
 
@@ -363,10 +331,6 @@ It has been already mentioned, (Fig. 19), that Abraham prostrated himself before
 [[DidronStokes.v2.ch01.p0088]]
 
 In the Psalms of David, the Divine persons are represented as speaking; — " The Lord hath said unto me, — thou art my Son; this day have I begotten thee." (Psalm ii. 7.) " The Lord said unto my Lord, sit thou at my right hand."
-
-[[DidronStokes.v2.ch01.p0089]]
-
-t See in the Church of St. Etienne-du-mont, in the south aisle, a painted window, belonging to the sixteenth century, on which the fact, and the legend explaining it, are represented. In the Bibl. de TArsenal a manuscript {Missale pai-isienTie, Theol. lat. 1 82,) contains the three angels exactly resembling one another, and alike adored by Abraham. In Greece, at the foot of Mount Pentelicus, in a little chapel adjoining the monastery, is a picture representing Abraham entertaining the three angels at his table. Tiiese angels are completely equal, as in the Hortus deliciarum; all three wear the same kind of nimbus, marked with the Divine cross, and with b &v iu the cross branches.
 
 [[DidronStokes.v2.ch01.p0090]]
 
@@ -496,10 +460,6 @@ Fig. 134. — THE TRINITY OF EVIL.
 
 From a French Miniature of the xiii cent.*
 
-[[DidronStokes.v2.ch01.p0122]]
-
-• The above drawing is taken from a curious manuscript in the Bibliotheque Royale, entitled Emhleniata Biblica, and belonging to the thirteenth century. Few manuscripts are equally lich in miniatui-es; it contains no less than thice hundred.
-
 [[DidronStokes.v2.ch01.p0123]]
 
 ## THE MANIFESTATIONS OF THE TRINITY.
@@ -608,10 +568,6 @@ Objects in which the Trinity may be distinctly recognised both in intention and 
 
 Eight days after the great feast of Pentecost, instituted in lion our of the Holy Ghost, that of the Trinity is celebrated. Christmas, we are told, is the festival of God the Fatherjf Easter that of the Son, and Pentecost of the Holy Ghost; and eight days after Pentecost these three distinct solemni-
 
-[[DidronStokes.v2.ch01.p0150]]
-
-t At the close of the middle ages, about the period of the Renaissance, men
-
 [[DidronStokes.v2.ch01.p0151]]
 
 ## THE WOESHIP or THE TRlI^'ITr. 29
@@ -652,10 +608,6 @@ The name of Trisay-la-Sainte-Yierge, in the diocese of Lu9on, is probably derive
 
 Not only were churches and convents erected in honour of the union of the three Divine persons, but the configuration
 
-[[DidronStokes.v2.ch01.p0161]]
-
-± The life of St. Williborde was written bv Alcuin.
-
 [[DidronStokes.v2.ch01.p0162]]
 
 ## THE WORSHIP or THE TEINITT.
@@ -680,10 +632,6 @@ but the entire plan of the monastery bore inscribed upon its area, the idea of t
 
 Lastly, in a third instance, contemporaneous with the preceding, the emblematic idea of the Trinity will be seen carried even to a puerile excess, in the plan and arrangement of an immense monastery, that of Saint Eiquier.f St. Angilbert, the son-in-law of Charlemagne, one of the companions and peers of that gi'eat Emperor, retired to Centula, and there re-built the monastery of Saint Eiquier. He erected three churches, one dedicated to St. Eiquier, one to the Virgin, and a third to St. Benedict. They were connected, one with the other, by a triangular cloister. Three smaller chui'ches, at the entrance of the three gates of the monastery, were besides dedicated to St. Michael, St. Gabriel, and St. Eaphael. In the church of St. Benedict there were three altars: there were three altars also in the churches of the angels, three ciboria, and three lectoria. The monks were three hundred in number — the children of the choir one hundred, divided into three sections — thirty-three children in the two last sections, and thirty-four in the
 
-[[DidronStokes.v2.ch01.p0168]]
-
-t A long extract from tliis passage has been given verbatim, vol. i. pp. 61, 62. A further analysis of the same passage is here given: this repetition was rendered necessary by the subject at present under consideration.
-
 [[DidronStokes.v2.ch01.p0169]]
 
 ## ON" THE WOBSHIP OjP THE TEINITT. 33
@@ -700,14 +648,6 @@ The cloister of St. Kiquier is no longer in existence, but at Planes in Koussill
 
 The mother and daughters having been converted to Christianity and baptised, preached the truth, and in their turn converted a countless number of Pagans, and became
 
-[[DidronStokes.v2.ch01.p0173]]
-
-f Act SS. Ord. S. Bened., 1^ partie, du IV^ siecle be'ned., from the year 800 to 855. " Life of St. Angilbert." Angilbert, surnamed Homer in the Palatine Academy, as Charlemagne was there called David, united in his own mind, in their most brilliant and concentrated expression, the mystical ideas prevalent during the reign of the Carlovingian race. At that period, however, numerous discussions arose concerning the Trinity and the procession of the Holy Ghost.
-
-[[DidronStokes.v2.ch01.p0174]]
-
-X See the Bulletin Arclieologique, published by the " Comite Historique des Arts et Monuments," vol. i., p. 133, for a description of this church, written by M. Jaubert de Passa, a non-resident member of the committee.
-
 [[DidronStokes.v2.ch01.p0175]]
 
 themselves subjected to persecution. Being led before the proconsul, they refused to offer sacrifices to false gods, and were therefore tortured and at length beheaded. The entire legend of this interesting family from their birth to their death, is painted on one of the walls of a convent on Mount Athos.* Among the relics of virgins, in the Cathedral at Canterbury, are preserved those of St. Sophia, and her daughters, Faith, Hope, and Charity. t
@@ -723,14 +663,6 @@ This personification and genealogy of Virtue, remind us of the personification a
 [[DidronStokes.v2.ch01.p0178]]
 
 A worship so solemn, so highly developed as that rendered to the Trinity, would naturally occasion numerous representations of the three Divine persons united in one group, and this is accordingly found to be the case.
-
-[[DidronStokes.v2.ch01.p0179]]
-
-f " De reliquiis St. Sapientise et filiarum ejus, Fidei, Spei, et Charitatis" ( Vide the Monasticon Anglicamim,hy Dodsworth and Dugdale,vol i., p. 5). I discover from this singular fact, that a certain Byzantine influence was formerly in operation in England. It must be observed also, that the true Greek cross is not that ^vith four equal limbs, since Procopius, a Greek writer, asserts that the foot of the cross ought to be longer than the arms or the top. Greek crosses are with double cross arms, like those engraved above, and which were brought from Athens and from Mount Athos. Some relics procured from Greece, and presented by the Kings of France to the Sainte Chapelle at Paris, were enclosed in cases made in the form of a cross with double arms. Now, it is precisely on this plan that several of the large English cathedrals are built, and in this fact also, 1 discover that England has been subjected to a Byzantine influence, the traces of which deserve to be studied and investigated. Nothing analogous is to be found in France; Gothic or Christian art is with us '* autochthone," except in a very few instances.
-
-[[DidronStokes.v2.ch01.p0180]]
-
-X In the Manuscript of Herrade, ''■ Horitis deliciarum.^'' Philosophy is represented sitting on a throne, and pouring from her bosom the sources of the liberal arts. The floriations of her diadem are formed by three human heads^ Ethics, Logic, and Physics, as saith the Legend.
 
 [[DidronStokes.v2.ch01.p0181]]
 
@@ -811,10 +743,6 @@ The following history is given in " Jacobus de Yoragine, at the Eestival of the 
 [[DidronStokes.v2.ch01.p0200]]
 
 " In the year of our Lord 615, God permitted that his people should be scourged by the cruelty of the Pagans. Chosroes, king of the Persians, subjected to his empire all the kingdoms of the world. He visited Jerusalem, and quitted in awe the sepulchre of our Saviour; but carried away with him notwithstanding that portion of the Holy Cross, which had been deposited there by St. Helena. Chosroes, wishiug to be adored by all mankind as a deity, commanded the erection of a tower of gold and silver, ornamented with glistening gems; there too, he placed images of the sun, the moon, and stars. By means of narrow and
-
-[[DidronStokes.v2.ch01.p0201]]
-
-t A description has already been given of this interesting mosaic, of which M. Tourual favoured me with a design.
 
 [[DidronStokes.v2.ch01.p0202]]
 
@@ -1016,10 +944,6 @@ Bentro da se del suo colore istesso
 
 Mi parve piuta della nostra effige; § Perche il mio viso in lei tutto era messo.
 
-[[DidronStokes.v2.ch01.p0252]]
-
-X The Holy Ghost: Qui ex Patre Filioque procedit.
-
 [[DidronStokes.v2.ch01.p0253]]
 
 ## 48 CHRISTIAT?' TCOl^^OGEAPHY.
@@ -1079,10 +1003,6 @@ I cannot subscribe to the opinion expressed by Yasari. It seems, in the first pl
 [[DidronStokes.v2.ch01.p0267]]
 
 The three circles, an extension, and the complement of the triangle, were invented in the thirteenth century, and continued down to the sixteenth. During the period which commenced at the close of the fifteenth century and lasted
-
-[[DidronStokes.v2.ch01.p0268]]
-
-t Vasari, " Life of Michelangelo." " Lives of the Painters," translated by Mrs. Foster.— Bohn's Standard Lihrarv.
 
 [[DidronStokes.v2.ch01.p0269]]
 
@@ -1408,10 +1328,6 @@ This juxta-position does not appear until the fourteenth century. In the celebra
 
 given engravings of the ancient fresco paintings in the Catacombs. The mosaic decorating the apse in the Church of San Giovanni in Laterano, although executed between the years 1288 and 1294, contains a picture of the Trinity, in which the three symbols are still placed at a distance apart; but this is at Rome, where Christian Art long remained stationary. Even in the thirteenth and fourteenth centuries, during the period of the greatest activity in Gothic art, Roman art always sought for inspiration, in the Catacombs, and the ancient basilicas of the age of Constantine.
 
-[[DidronStokes.v2.ch01.p0350]]
-
-• Bibl. Roy., manuscript already quoted. Lavall, J 27.
-
 [[DidronStokes.v2.ch01.p0351]]
 
 "I* It must then be observed, in completion of the indications and examples
@@ -1495,14 +1411,6 @@ Fig. 145. — THE HOLT GHOST PROCEEDiyO FEOM THE FATHER AND THE SOX, AND BE-ASCE
 [[DidronStokes.v2.ch01.p0371]]
 
 From a French Miniature, xii cent.f
-
-[[DidronStokes.v2.ch01.p0372]]
-
-• On the porcli of a church at Etaiupes, the elect are seen ranged on the left of the Saviour, and the damned upon his right, in a scene representing the Last Judgment. This is contrary to the universal custom, and even to the authorit)' of Scripture, -which places the sheep, or the elect, upon the right hand, and the goats, or the damned, upon the left. Tiie sculptor of Etampes, like him of Vincennes, taking the spectator instead of God for his starting point, fixed the right and left by consideration of the person looking at the picture, not of Christ the Judge.
-
-[[DidronStokes.v2.ch01.p0373]]
-
-f This manuscript, now belonging to the municipal library of Troyes, came
 
 [[DidronStokes.v2.ch01.p0374]]
 
@@ -1591,14 +1499,6 @@ The head of the Trinity is adorned with a tiara, an imperial, or a regal crown, 
 [[DidronStokes.v2.ch01.p0395]]
 
 •f- M. le Comto de Montalerabert {Du Vandalisnie et du CathoUcisme dans r Art, in 8vo, Paris, 1839, p. 172) inveighs, and with much reason, against the cap still worn (1840) by the clergy in Paris, and which unfortunately continues in use in many dioceses; but it had not been remembered that that pointed cap was notliing more than the tiara of the thirteenth century, as drawn by the French, and perhaps, also, as it was worn in Italy by the Popes.
-
-[[DidronStokes.v2.ch01.p0396]]
-
-J See the Christ of Orcagna, given, Vol. I., Fig. 67.
-
-[[DidronStokes.v2.ch01.p0397]]
-
-^ Benedict XII. was Pope in 1334, and Urban V. in 1362; there does not appear to have been a Boniface after the ninth (1380) of that name. This must therefore be an accidental error.- Editor.
 
 [[DidronStokes.v2.ch01.p0398]]
 
@@ -1796,14 +1696,6 @@ A
 
 I
 
-[[DidronStokes.v2.ch01.p0447]]
-
-F
-
-[[DidronStokes.v2.ch01.p0448]]
-
-X
-
 [[DidronStokes.v2.ch01.p0449]]
 
 M
@@ -1847,10 +1739,6 @@ Fig. 150. — THE TRINITY IN HUMAN FORM, WITH CRUCIFORM NIMBUS AND AUREOLE OF FL
 [[DidronStokes.v2.ch01.p0459]]
 
 The form of the nimbus, the crown and the aureole; the form of the globe and its divisions, along with the objects which fill these divisions; the form of the book and of the letters in the writing contained therein; the shape, number, nature, and colour of the robes furnish archaeological characteristics by which the date of sculp-
-
-[[DidronStokes.v2.ch01.p0460]]
-
-t Vol. I. page 226, Fig. 63.
 
 [[DidronStokes.v2.ch01.p0461]]
 

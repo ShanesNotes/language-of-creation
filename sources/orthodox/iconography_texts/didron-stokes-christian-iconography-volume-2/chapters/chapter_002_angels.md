@@ -168,10 +168,6 @@ Upon these Avaters moved the spirit of God.
 
 Simple and mix'd, both form and substance, forth
 
-[[DidronStokes.v2.ch02.p0040]]
-
-f Dante, Paradiso, translated by Gary, cant. xxix.
-
 [[DidronStokes.v2.ch02.p0041]]
 
 ## 88 CHEISTIAN ICONOGRAPHY. [d.]
@@ -279,10 +275,6 @@ On an ivory in the museum of the Barberini Palace, engraved by Gori, we find, no
 [[DidronStokes.v2.ch02.p0067]]
 
 The Latins, more rational than the Easterns, have preferred representing angels under the human form. As regards the ideal, Latin nations are divisible into two classes: ultramontane or Italian, and western. Italians, nearest to that Greece who planted her foot among them at Venice, at Ravenna, and throughout all Sicily,
-
-[[DidronStokes.v2.ch02.p0068]]
-
-f Ann. Archeol. vol. i. p. 152.
 
 [[DidronStokes.v2.ch02.p0069]]
 
@@ -604,10 +596,6 @@ vTepiSpvvTai effxarias airdffTjs
 
 01 aix<pl Thv vypiarov vi^rjKol dp6voi.
 
-[[DidronStokes.v2.ch02.p0149]]
-
-*• Above all limit are set the high thi'ones around the Most High."
-
 [[DidronStokes.v2.ch02.p0150]]
 
 Two fiery wheels, winged with four wings filled with eyes. An angel's head with aureole appears below each of these wheels and rises towards the centre. The Virgin appears below near these thrones, in that choir of which she forms a part, according to Byzantine theology. She is praying, her hands raised towards heaven. Near her this inscription may be read: —
@@ -819,7 +807,3 @@ Fig. 164.
 [[DidronStokes.v2.ch02.p0202]]
 
 standing in serried ranks behind, none of whom have wings. Piero della Francesca also, in his Presepio, in the National Gallery of London, paints the noble forms of five wingless angels, who have walked across the hills to sing their simple hymn in the stable at Bethlehem (see Fig. 154).t]
-
-[[DidronStokes.v2.ch02.p0203]]
-
-t N.B. The portions of this work enclosed in brackets are by the Editor.

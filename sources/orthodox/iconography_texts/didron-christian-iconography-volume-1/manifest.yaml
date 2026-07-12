@@ -40,23 +40,23 @@ raw_files:
   role: source_metadata
 cleaned_files:
 - path: chapters/chapter_001_nimbus.md
-  sha256: 374a4fc3336df282cad6d47940f335c9274b3e6d7d03808ac7d8391f60ad05c7
-  bytes: 143714
+  sha256: 72d145055940c35b1b4aa73c05e6ccfbd975e0dbf80da05cbdda7ea6bd692edf
+  bytes: 141846
 - path: chapters/chapter_002_aureole-and-glory.md
-  sha256: 942007232417f459c4e4e5381155fd3a3d5beb9b4d8841ca61c80aeb48ee6236
-  bytes: 109512
+  sha256: b274abbe09f5be3f4447499d86e5e0f4ca726aee09c4ba6250ae235a362f9c75
+  bytes: 107174
 - path: chapters/chapter_003_god-the-father.md
-  sha256: 099ca2e38d9057984ae8bcd79c7751542c8b57bdf0c35f2dae1a45122353207a
-  bytes: 132880
+  sha256: 8988c8420d7b6cb4a59177c18d7c887591f14eb5d1666fac8fb07eebed3086b5
+  bytes: 131360
 - path: chapters/chapter_004_god-the-son.md
-  sha256: 35044ab144ccf53cd4777452554b3aecc8e2c83b5a71d065e793a5f9f79303a1
-  bytes: 341267
+  sha256: bae061a90a84d5223d1b9a66aec73ea59aa379e494d49942f18037528c99be79
+  bytes: 337404
 - path: chapters/chapter_005_holy-ghost.md
-  sha256: 4e4c5745f9557bf1bd42d7ecab95b4f227bc8f116b9fe28e8d941983307ab0da
-  bytes: 169751
+  sha256: d59552d0a94b8d82c99021a43694d3545ee64c2c9717892ac8e852f049646d57
+  bytes: 167586
 - path: notes.md
-  sha256: 239448b9c36b8652d2c3d324ca1fbddc214dcb449da2bca3a489870d5e3be42d
-  bytes: 1870
+  sha256: d72b41759b74d63baf8bd3899fc7046c83506f11c9a30d391103d641c2942d44
+  bytes: 14231
 cleanup_status: cleaned
 cleanup_operations:
 - public_domain_scan_and_ocr_downloaded

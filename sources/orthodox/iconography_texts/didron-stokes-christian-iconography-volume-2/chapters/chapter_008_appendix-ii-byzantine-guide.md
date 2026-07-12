@@ -1,5 +1,5 @@
 ---
-title: Appendix II: Byzantine Guide to Painting
+title: 'Appendix II: Byzantine Guide to Painting'
 author: Adolphe Napoléon Didron; completed by Margaret Stokes
 work: Christian Iconography, Volume II
 source: Internet Archive public-domain scan/OCR derivative
@@ -71,10 +71,6 @@ The Seraphim with six wings, two of which rise towards the head, two descend to 
 [[DidronStokes.v2.ch08.p0015]]
 
 How to represent the Tetramorph. — They have six wings, angel's face and head surrounded by nimbus; in their hands they hold the Gospels against their breast. There is an eagle between the two
-
-[[DidronStokes.v2.ch08.p0016]]
-
-f In the convent church of Cesariani on Mount Hymettus the Trinity is represented in fresco. The Father, an aged man; the Son, a man of thirty-five years; the Spirit as a dove. The bare feet of the Father and Son rest on a fiery circle with wings of fire, just as the Greek figure the. choir of angels surnamed Thrones. This winged and flaming wheel is as it were the throne of the Divine feet. Ezek. x, 12, 13. See pp. 91, 98, supra.
 
 [[DidronStokes.v2.ch08.p0017]]
 
@@ -236,10 +232,6 @@ A great ship; Noah, in front, holding a vase, lays a coat of pitch upon this woo
 
 The Deluge. A great sheet of water; many drowned men. In the midst of
 
-[[DidronStokes.v2.ch08.p0057]]
-
-## THE WONDEES OF THE ANCIENT LAW. 269
-
 [[DidronStokes.v2.ch08.p0058]]
 
 the waters the tops of mountains may he seen; the ark rests on one of them. Noah opens a window, and holds a dove in one hand.
@@ -288,10 +280,6 @@ Abraham, standing below, looks upwards. Above is the sky. A ray descends towards
 
 Abraham going into Egypt. Abraham riding, Sarah behind him. Before them is a city, at the gate of which are men watching them.
 
-[[DidronStokes.v2.ch08.p0070]]
-
-♦ This is a favourite subject in the vine districts. It appears on the fine stained glass windows of the sixteenth century, in the church of £pernay in Champagne.
-
 [[DidronStokes.v2.ch08.p0071]]
 
 ## Pharaoh^ having taken Sarah, Abraham^s wife^ is reproached by God.
@@ -339,10 +327,6 @@ Houses. Three angels * seated at table, having on a plate before them, an ox's h
 [[DidronStokes.v2.ch08.p0082]]
 
 Three angels look down on the earth out of the midst of clouds; flames descend from these clouds. Below are houses, burnt and in ruins; men's dead bodies seen among them. Upon a mountain Lot is seen flying with his two daughters. Behind is his wife, white as salt, turned back.
-
-[[DidronStokes.v2.ch08.p0083]]
-
-♦ See vol. i. of this work, p. 52, and fig. 19, p. 54.
 
 [[DidronStokes.v2.ch08.p0084]]
 
@@ -448,10 +432,6 @@ Jacob blesses the sons of Joseph, Ephraim and Manasses, and prefigures the Cross
 
 Jacob seated up in bed. Manasses before him to the right; Ephraim to the left. Jacob, having his hands upon their heads,
 
-[[DidronStokes.v2.ch08.p0110]]
-
-## I
-
 [[DidronStokes.v2.ch08.p0111]]
 
 makes the form of the cross by placing his right hand on Ephraim, and his left on Manasses.* Joseph, astonished, behind his sons.
@@ -503,10 +483,6 @@ A palace. Pharaoh seated on his throne; Moses and Aaron stand before him; in fro
 [[DidronStokes.v2.ch08.p0123]]
 
 1. Aaron, with his rod, changes the rivers and waters into blood. Elvers and fountains turned to blood. Moses stands ujiright, Aaron before him, stretches his rod towards the river. The
-
-[[DidronStokes.v2.ch08.p0124]]
-
-## VOL. n. T
 
 [[DidronStokes.v2.ch08.p0125]]
 
@@ -572,10 +548,6 @@ The sea. Women dance upon the shore. A crowd of Hebrews, men and women, having c
 
 Mountains. A space filled with water. Moses smites the water with his rod. Near him Hur and Aaron, with a crowd of Hebrews behind them and children, who drink the water.
 
-[[DidronStokes.v2.ch08.p0141]]
-
-t In certain Greek manuscripts in the Bibliotheque Nationale, Paris, the Red Sea is personified by a vigorous man, who, seizing Pharaoh, drags him, his chariot and all his army down into the abyss.
-
 [[DidronStokes.v2.ch08.p0142]]
 
 ## Moses and the people arrive at Elim, at the twelve fov/ntains and the seventy palm-trees.
@@ -611,10 +583,6 @@ Four golden columns support a tent shining with gold angels with six wings outsp
 [[DidronStokes.v2.ch08.p0150]]
 
 MoseSf having struck the rock angrily^ makes the water gush forth. Moses, standing up, strikes the stone with his rod. The water gushes forth; the children draw it in vases. A crowd of Hebrews
-
-[[DidronStokes.v2.ch08.p0151]]
-
-## T 2
 
 [[DidronStokes.v2.ch08.p0152]]
 
@@ -675,10 +643,6 @@ Jordan.
 [[DidronStokes.v2.ch08.p0166]]
 
 The Archangel Michael, clothed in warrior's garb,t holds a naked sword. Joshua, son of Nun, vnih. grey hair; he is on his knees before Michael, and unties the strings of his shoes, while gazing at Michael.
-
-[[DidronStokes.v2.ch08.p0167]]
-
-t The military costume worn by the archangel Michael and the wan-ior saints is always that of the Eoman emperors.
 
 [[DidronStokes.v2.ch08.p0168]]
 
@@ -872,10 +836,6 @@ A house. A woman holds two vases; the prophet Elijah stands before her and bless
 
 A high house. On the top a bed in which a child is laid. The prophet Elijah holds the child by its hand and breathes into its mouth; the mother stands behind him.
 
-[[DidronStokes.v2.ch08.p0216]]
-
-♦ The consecration of Saul, David or Solomon is thus represented in our Latin monuments also. In the cathedral of Rheims, the above subject occurs among the remarkable sculptures on the outer cordon of the archivolt enclosing the western rose window.
-
 [[DidronStokes.v2.ch08.p0217]]
 
 ## King Ahab goes before Elijah.
@@ -919,10 +879,6 @@ A field. Men at work with twelve pairs of oxen. EHsha on his knees holding the m
 [[DidronStokes.v2.ch08.p0227]]
 
 Elijah draws down fire to destroy two captains. A high mountain; the prophet Elijah, on the top, looks down around him. At the foot of the mountain are a multitude of dead
-
-[[DidronStokes.v2.ch08.p0228]]
-
-## aJa APPENDIX II.
 
 [[DidronStokes.v2.ch08.p0229]]
 
@@ -972,14 +928,6 @@ A forest of great trees. Two bears devour a number of children, some escape up t
 
 A great number of jars. A woman holds a Httle pot of oil and pours it into the jars; Elisha, standing, blesses the oil. Two youths carry other jars.
 
-[[DidronStokes.v2.ch08.p0241]]
-
-f " My father, my father, the chariot of Israel, and the horsemen thereof!" (2 Kings ii. 12.)
-
-[[DidronStokes.v2.ch08.p0242]]
-
-J " I have healed these waters. (2 Kings ii. 21.)
-
 [[DidronStokes.v2.ch08.p0243]]
 
 ## Elisha raises the Shunammite^s child.
@@ -1019,10 +967,6 @@ A city on a mountain. Below the city walls, a multitude of soldiers, some of who
 [[DidronStokes.v2.ch08.p0252]]
 
 A cave,.Within it clouds and a great light; Christ in the midst seated as a king upon a lofty throne of fire. Christ blesses with the right hand; He holds a scroll in the left, on which may be read: " Whom shall I send, or who will go forth to these people? " Around Him a circle of six-winged seraphim crying and saying, " Holy, holy, holy. Lord God of Sabaoth! All the earth is full of His glory." On the right the prophet Isaiah, filled with a great fear, says upon a scroll, " Woe is me, for I am a man of unclean lips! I have seen with mine eyes the King and Lord of Sabaoth! " A seraph before him holds a live coal with tongs; he places the coal on the prophet's Hps.f He holds in his left hand a scroll with these words: " This hath touched thy Mps, and hath purged thy
-
-[[DidronStokes.v2.ch08.p0253]]
-
-t This subject is sculptured on the west porch of Amiens Cathedral, at the base of a colossal statue of Isaiah. Attributes of Seraph, see p. 102 supra.
 
 [[DidronStokes.v2.ch08.p0254]]
 
@@ -1116,10 +1060,6 @@ A palace. A hand, seen as far as the wrist, traces these words upon the wall: " 
 
 A house. The prophet Daniel asleep upon a bed. Outside of the house, the sea. The four winds blow from the four parts of the sea, whence issue four beasts. The first beast is a lion with eagle's wings; Nebuchadnezzar, king of Babylon, seated above, holding a sceptre in his hand. The second is a bear armed with three rows of teeth; above him, Darius, king of Persia. The third, a leopard with four wings and four heads; above. him, Alexander, the king of Macedon, aimed with a javehn. The fourth like a black lion,
 
-[[DidronStokes.v2.ch08.p0277]]
-
-## 286 APPENDIX n.
-
 [[DidronStokes.v2.ch08.p0278]]
 
 with teeth of iron and ten horns upon his head. Three horns are broken; but in the midst of the others there arose a little horn with eyes and a mouth as a man. Above, Augustus, king of the Eomans, bearing his sceptre. What remains of the vision is given below at the Second Coming {i.e. the Last Judgment).
@@ -1196,10 +1136,6 @@ A palace. Job, seated upon a throne, looks down and rends his garments; at his s
 
 A city. Outside, Job, covered with sores, stretched on a heap of ashes; at his side stand three kings who speak to him. His wife says to him: " Curse God and die." Job looks at her with an angered face, and says to her, " Why hast thou spoken as a foolish woman? We have received good at the hand of God, why should we not also receive evil? It is the Lord's will that hath happened. * Blessed be the name of the Lord.
 
-[[DidronStokes.v2.ch08.p0297]]
-
-» »
-
 [[DidronStokes.v2.ch08.p0298]]
 
 ## Job, because of his humility, receives twofold for what he had lost.
@@ -1207,10 +1143,6 @@ A city. Outside, Job, covered with sores, stretched on a heap of ashes; at his s
 [[DidronStokes.v2.ch08.p0299]]
 
 A temple. An altar upon which an ox and a sheep are burning. Before the altar, Job is seen m prayer, clothed in regal robes. At his side are his wife, seven sons and three daughters, -with garments
-
-[[DidronStokes.v2.ch08.p0300]]
-
-## 288 APPENDIX n.
 
 [[DidronStokes.v2.ch08.p0301]]
 
@@ -1286,7 +1218,7 @@ beard. The righteous Salah, son of Cainan: an old man, five-pointed
 
 [[DidronStokes.v2.ch08.p0319]]
 
-## beard. The righteous Eber (from whom the Jews draw their name Ebrews),
+beard. The righteous Eber (from whom the Jews draw their name Ebrews),
 
 [[DidronStokes.v2.ch08.p0320]]
 
@@ -1298,7 +1230,7 @@ descending to his waist. The patriarch Isaac, son of Abraham: an old man, pointe
 
 [[DidronStokes.v2.ch08.p0322]]
 
-## long hair. The patriarch Jacob, son of Isaac: an old man, long hair, a great beard bifurcated.
+long hair. The patriarch Jacob, son of Isaac: an old man, long hair, a great beard bifurcated.
 
 [[DidronStokes.v2.ch08.p0323]]
 
@@ -1432,10 +1364,6 @@ The righteous Matthan, son of Eleazar: old man, beard trifurcated.
 
 The righteous Joseph, son of Jacob: betrothed to Mary, of whom was born Jesus, who is called Christ. (Matt. L 16.)
 
-[[DidronStokes.v2.ch08.p0356]]
-
-*1
-
 [[DidronStokes.v2.ch08.p0357]]
 
 Other ancestors outside the genealogy.
@@ -1470,7 +1398,7 @@ the law. The prophet Aaron: an old man with a large beard; he is clothed
 
 [[DidronStokes.v2.ch08.p0365]]
 
-## in a sacerdotal garment, and wears the mitre (or tiara); be holds
+in a sacerdotal garment, and wears the mitre (or tiara); be holds
 
 [[DidronStokes.v2.ch08.p0366]]
 
@@ -1532,14 +1460,6 @@ man, great beard.
 
 The first mother Eve: old, with white hair. The righteous Sarah, wife of Abraham: aged. The righteous Rebecca, wife of Isaac: aged. The righteous Leah, first wife of Jacob: the same. The righteous Rachel, second wife of Jacob: young.
 
-[[DidronStokes.v2.ch08.p0381]]
-
-## V 2
-
-[[DidronStokes.v2.ch08.p0382]]
-
-## 292 APPENDIX n.
-
 [[DidronStokes.v2.ch08.p0383]]
 
 The righteous Asenath, wife of Joseph: young.
@@ -1554,7 +1474,7 @@ The righteous Deborah, who judged Israel: aged; she wears a
 
 [[DidronStokes.v2.ch08.p0386]]
 
-## crown. The righteous Euth: young.
+crown. The righteous Euth: young.
 
 [[DidronStokes.v2.ch08.p0387]]
 
@@ -1628,10 +1548,6 @@ towards..." The prophet Ezekiel: an old man, pointed beard; he says, " The
 
 Lord says: Behold I wiU Myself search | out My sheep..." The prophet Daniel: young, beardless; he says, " The Grod of
 
-[[DidronStokes.v2.ch08.p0405]]
-
-## THE WONDEBS OF THE ANCIENT LAW. 293
-
 [[DidronStokes.v2.ch08.p0406]]
 
 heaven will raise up a kingdom which will remain indestructible
@@ -1642,7 +1558,7 @@ for centuries..." The prophet Hosea: an old man, round heard; he says, " I will
 
 [[DidronStokes.v2.ch08.p0408]]
 
-## have mercy and not sacrifice, and the knowledge of God is better
+have mercy and not sacrifice, and the knowledge of God is better
 
 [[DidronStokes.v2.ch08.p0409]]
 
@@ -1754,7 +1670,7 @@ from a mountain covered with thick cloud." Micah: " And thou, Bethlehem, land of
 
 [[DidronStokes.v2.ch08.p0436]]
 
-## the cities of Judah, for out of thee shall come forth a Governor
+the cities of Judah, for out of thee shall come forth a Governor
 
 [[DidronStokes.v2.ch08.p0437]]
 
@@ -1794,7 +1710,7 @@ sanctified to the Lord," (Luke ii. 23.) Another prophecy:
 
 [[DidronStokes.v2.ch08.p0446]]
 
-## cloud; He shall come into Egypt, and the idols of Egypt shall be
+cloud; He shall come into Egypt, and the idols of Egypt shall be
 
 [[DidronStokes.v2.ch08.p0447]]
 
@@ -1898,7 +1814,7 @@ practised treason against Me." (Ps. xh. 9.) Upon the judgment of Annas and Caiap
 
 [[DidronStokes.v2.ch08.p0472]]
 
-## witnesses did rise up; they questioned Me on things that they
+witnesses did rise up; they questioned Me on things that they
 
 [[DidronStokes.v2.ch08.p0473]]
 
@@ -1930,7 +1846,7 @@ is brought to the slaughter." (Jer. xi. 19.) Uj^on the elevation of the Cross, I
 
 [[DidronStokes.v2.ch08.p0480]]
 
-## to the slaughter; and as a sheep before her shearers is dumb, so
+to the slaughter; and as a sheep before her shearers is dumb, so
 
 [[DidronStokes.v2.ch08.p0481]]
 
@@ -1978,7 +1894,7 @@ Upon the Pentecost, Joel; " And it shall come to pass afterward
 
 [[DidronStokes.v2.ch08.p0492]]
 
-## that I will pour out my spirit upon all flesh, and your sons and
+that I will pour out my spirit upon all flesh, and your sons and
 
 [[DidronStokes.v2.ch08.p0493]]
 
@@ -2035,10 +1951,6 @@ Solon, the Athenian. — An old man: beard rounded. He says, " When He overruns 
 [[DidronStokes.v2.ch08.p0506]]
 
 Thdcydides. — Grey hair: beard trifurcate. He says, " God is a visible Ught, praise be unto Him. All things proceed from His intelligence, resolve again in His sole unity! There is no other God,
-
-[[DidronStokes.v2.ch08.p0507]]
-
-## ays APPENDIX II.
 
 [[DidronStokes.v2.ch08.p0508]]
 
@@ -2148,14 +2060,6 @@ Candlemas.^ A temple and cupola. Underneath the cupola, a table on which a golde
 
 ## The Flight into Egyjpt. Mountains. The holy Virgin seated on an ass with the child,
 
-[[DidronStokes.v2.ch08.p0535]]
-
-t The Purification Festival, Feb. 2, when lights were carried in procession, in allusion to the words, "a Light to enlighten the Gentiles" — ^a custom still practised in London in 1548.
-
-[[DidronStokes.v2.ch08.p0536]]
-
-## J He who has received God.
-
 [[DidronStokes.v2.ch08.p0537]]
 
 looks behind her at Joseph, who carries a staff and his cloak thrown over bis shoulder. A young man leads the ass and carries a rush basket.* He looks behind him at the Virgin. Before them a city and idols falliag from its walls.
@@ -2183,14 +2087,6 @@ A temple. Within Christ seated on a throne; with one hand He holds a roll, and H
 [[DidronStokes.v2.ch08.p0543]]
 
 Mountains. Below, the river Jordan. Christ advances; the Harbinger shows Him to the people, and says upon his scroll: § "Behold the Lamb of God, who taketh away the sins of the world." Christ is at a distance standing on the banks of the Jordan. The Harbinger says to Jesus on his scroll! "it is I that should be baptised of Thee, and comest Thou to me." But Christ, blessing him, says: " Prophet, suffer it to be so now, for thus it becometh us to fulfil all righteousness."
-
-[[DidronStokes.v2.ch08.p0544]]
-
-t Or Precursor: title of John the Baptist
-
-[[DidronStokes.v2.ch08.p0545]]
-
-% Apocryphal Gospel.
 
 [[DidronStokes.v2.ch08.p0546]]
 
@@ -2328,17 +2224,9 @@ The demoniacs in the country of the Gadarenes; Christ heals them and drives the 
 
 Christ heals the man sick of the palsy in a house.\\ A house. Christ with his disciples. Pharisees seated. Above
 
-[[DidronStokes.v2.ch08.p0580]]
-
-## t Matt. viii. 23; Mark iv. 35; Luke viii. 22.
-
 [[DidronStokes.v2.ch08.p0581]]
 
 I The Greeks, powerful in imagination, and ready to embrace the images of heathen mythology, personify the winds. In the great convent of Vatopedi, on Mt. Athos, the four cardinal winds are figured on the walls of the porch of the principal church. They are represented as heads without bodies, with inflated cheeks, and two great wings, with mouths wide open they blow upon the sea. Near their bristled hair may be read "Zephyrus" — "Boreas" — " Notus." Notus alone is young and beardless; the others are old and bearded. See Annales Arch., vol. i., pp. 38, 40.
-
-[[DidronStokes.v2.ch08.p0582]]
-
-## II Matt. ix. 1-8; Mark ii. 1-12; Luke v. 17-26. VOL. II. X
 
 [[DidronStokes.v2.ch08.p0583]]
 
@@ -2440,18 +2328,6 @@ Christ with His apostles; He gives His blessing. Before Him a blind man, holding
 
 A house. Christ in the midst of it with His apostles, and teaching. Outside the gate, the Holy Virgin, and James Adelphotheos, and Simeon his brother, with two other men and women. A man at Christ's side; he points to the Virgin outside.
 
-[[DidronStokes.v2.ch08.p0608]]
-
-♦ Matt. xi. 1. t Mark ii. 23.
-
-[[DidronStokes.v2.ch08.p0609]]
-
-X Matt. xii. 10 j Mark ill. 1; Luke vi. 6.
-
-[[DidronStokes.v2.ch08.p0610]]
-
-## X 2
-
 [[DidronStokes.v2.ch08.p0611]]
 
 ## Christ cures the paralysed in the Fiscma probatica*
@@ -2483,10 +2359,6 @@ The sea, with frightful and furious waves. In the mi 1st of it, a little vessel,
 [[DidronStokes.v2.ch08.p0618]]
 
 Christ blessing, and surrounded by the apostles. A great number of persons all around afilicted by divers maladies. They touch the fringe of the Saviour's garments.
-
-[[DidronStokes.v2.ch08.p0619]]
-
-## t Matt. xiv. 15.
 
 [[DidronStokes.v2.ch08.p0620]]
 
@@ -2527,14 +2399,6 @@ A mountain with three summits and peaks. Christ stands in white garments upon th
 [[DidronStokes.v2.ch08.p0629]]
 
 Christ, standing, with the apostles. Before him, at his feet, a youth, chained and laid on his back, as if dead. With the foam proceeding from his mouth, a demon issues also. The father is on his knees, holding out his hands towards Christ.
-
-[[DidronStokes.v2.ch08.p0630]]
-
-X Mark viii. 22 § Matt. xvii. 14.
-
-[[DidronStokes.v2.ch08.p0631]]
-
-## 310 APPENDIX n.
 
 [[DidronStokes.v2.ch08.p0632]]
 
@@ -2583,10 +2447,6 @@ The temple. A woman, quite bent down, leans upon a stick. Christ stands before h
 [[DidronStokes.v2.ch08.p0643]]
 
 A house. Within, Christ with the apostles. Before Him, a dropsical man, naked, only wearing drawers. He is much swollen; he leans on two crutches and looks at Christ. All around, a crowd of Jews.
-
-[[DidronStokes.v2.ch08.p0644]]
-
-## X Luke X. 25-28. § Luke xiii. 11.
 
 [[DidronStokes.v2.ch08.p0645]]
 
@@ -2643,10 +2503,6 @@ A city and a numerous company; a sycamore-tree in the midst, on the top of which
 [[DidronStokes.v2.ch08.p0658]]
 
 Christ absolves the adulterous woman. The temple. Christ is seated writing on the ground, and says: ** Let him who is ^^dthout sin among you throw the first stone." * Mark x. 21. f Luke xix. 5.
-
-[[DidronStokes.v2.ch08.p0659]]
-
-## 312 APPENDIX n.
 
 [[DidronStokes.v2.ch08.p0660]]
 
@@ -2784,10 +2640,6 @@ A house. Inside a table with bread and plates full of viands; a cup and a large 
 
 A garden with trees. In the middle, Christ on His knees. His hands and eyes raised to heaven; drops of blood fall from His face
 
-[[DidronStokes.v2.ch08.p0694]]
-
-t Judas is represented with a dark nimbus. See vol. i., p. 157.
-
 [[DidronStokes.v2.ch08.p0695]]
 
 ## THE HOLT PASSION. 315
@@ -2831,10 +2683,6 @@ A palace. Pilate, young, with a large beard and splendid vestments; his head-dre
 [[DidronStokes.v2.ch08.p0705]]
 
 Judas detests his crime and hangs himself. The temple. Annas and Caiaphas, scribes and Pharisees seated before them. A chest. Judas, standing a little bent down, with
-
-[[DidronStokes.v2.ch08.p0706]]
-
-t A kind of mitre with two points; the hat of the high priest.
 
 [[DidronStokes.v2.ch08.p0707]]
 
@@ -2940,14 +2788,6 @@ Mountains. The cross fixed in the ground with a ladder placed against it. Joseph
 
 A great square tomb. Below it a winding-sheet unfolded, upon which the body of Christ is laid, naked. The Holy Virgin, kneeling, bends over. Him and kisses His face. Joseph kisses His feet, and the Theologos,§ His right hand. Behind Joseph, Nicodemus, leaning upon the ladder, gazes at Christ. Near the Virgin, Mary Magdalene throwing up her arms to heaven and weeping; the other women, who carried spices, tear their hair. Behind them the cross with its inscription may be seen. Above Christ, the basket of Nicodemus, containing naUs, pincers, and hammer; near that a vase in the form of a small bottle.
 
-[[DidronStokes.v2.ch08.p0733]]
-
-f These women are the myrrhophorae of whom mention will be made further on.
-
-[[DidronStokes.v2.ch08.p0734]]
-
-J We have an echo, as it were, from the funereal rites of antiquity in this term, " the lamentation."
-
 [[DidronStokes.v2.ch08.p0735]]
 
 ## THE HOLT PASSION. 319
@@ -2987,10 +2827,6 @@ The tomb half open; two angels, clothed in white, seated at each end. Christ tra
 [[DidronStokes.v2.ch08.p0744]]
 
 The open tomb. Angel clothed in white is seated on the lid; he holds a lance with one hand, and with the other points to he
-
-[[DidronStokes.v2.ch08.p0745]]
-
-## 320 APPENDIX n.
 
 [[DidronStokes.v2.ch08.p0746]]
 
@@ -3088,10 +2924,6 @@ Above them, the Christ seated upon clouds, arises into heaven; He is received by
 
 The Descent of the Holy Spirit. A house.* Twelve apostles seated in a circle. Under them a little vault, in the midst of which an aged man holds, in both hands
 
-[[DidronStokes.v2.ch08.p0770]]
-
-## I
-
 [[DidronStokes.v2.ch08.p0771]]
 
 before him, a sheet contammg twelve scrolls rolled up; he wears a crown upon his head. Above him this inscription: " The World." Above the house the Holy Spirit is seen in the form of a dove; a great Hght all around. Twelve tongues of fire escape from this dove and rest upon the apostles.*
@@ -3115,10 +2947,6 @@ The subject is painted in this manner: Christ stands teaching; He holds the gosp
 [[DidronStokes.v2.ch08.p0776]]
 
 Christ with the gospel. Before Him a great crowd, some of whom appear to be patriarchs, some martyrs, and others saints, with nimbi round their heads. Angels stand near them. Heretics with
-
-[[DidronStokes.v2.ch08.p0777]]
-
-t " A sower went forth to sow his seed." (Mark iv. 2.) X *' The kingdom of heaven is like unto a man which sowed good seed." (Matt. xiii. 24.)
 
 [[DidronStokes.v2.ch08.p0778]]
 
@@ -3156,14 +2984,6 @@ Description. — St. Paul saying upon a scroll: " We speak the hidden wisdom."§
 
 Description. — Christ stands upright in the act of blessing. Before Him the holy King of India, Josaphat,^ clad in ecclesiastical robes, stands respectfully, xvear the king stands St. Earlaam,** who points with nis finger to Christ, saying on his scroll: " Behold the fioodly pearl." Behind him lie a crown, kingly robes, riches and fragments of shattered idols cast upon the ground. The Greek sages stand near, holding their scrolls. These words may be read above the figure of Christ: "Jesus Christ, the pearl of great price."
 
-[[DidronStokes.v2.ch08.p0787]]
-
-t " The kingdom of heaven is like unto leaven." (Matt. xiii. 33.)
-
-[[DidronStokes.v2.ch08.p0788]]
-
-X "The kingdom of heaven is like unto a treasure hid in a field." (Matt. xiii. 44.)
-
 [[DidronStokes.v2.ch08.p0789]]
 
 II Matt. xiii. 45.
@@ -3171,14 +2991,6 @@ II Matt. xiii. 45.
 [[DidronStokes.v2.ch08.p0790]]
 
 ## \ See the Legende Doree: De Sanctis Barlaam et Josaphet.
-
-[[DidronStokes.v2.ch08.p0791]]
-
-** This is in allusion to the legend of Barlaam the Saint, who dwelt in the desert of Sennaar, and who possessed a pearl of such wondrous virtue that, if a man approached it whose eye was not single or heart pure, he would become powerless.
-
-[[DidronStokes.v2.ch08.p0792]]
-
-## Y 2
 
 [[DidronStokes.v2.ch08.p0793]]
 
@@ -3220,14 +3032,6 @@ Parable of the Labourers hired for the day.\\
 
 Description. — Christ standing. The holy patriarchs are seen
 
-[[DidronStokes.v2.ch08.p0803]]
-
-t "What man of you having a hundred sheep." (Luke xv. 4.)
-
-[[DidronStokes.v2.ch08.p0804]]
-
-j " What woman having ten pieces of silver." (Luke xv. 8.)
-
 [[DidronStokes.v2.ch08.p0805]]
 
 take account of his servants." (Matt, xviii. 23.)
@@ -3260,14 +3064,6 @@ The Parable ofihe Two Sons* Description. — Christ standing. At one side of Him
 
 Description. — A town. The temple and sanctuary. The doctors holding papers and teaching; a crowd of Hebrews before them. In the midst of the sanctuary the Prophet Zecharias may be seen, with a soldier cutting his throat. Outside the temple, a king strikes the Prophet Micah in the face. Close by, men stone the Prophet Zachariah, son of Judas. Outside the town, the Crucifixion of Christ upon a mountain may be seen.
 
-[[DidronStokes.v2.ch08.p0813]]
-
-♦ « A certain man had two sons; and he came to the first, and said, Son, go work to-day in my vineyard." (Matt. xxi. 28.)
-
-[[DidronStokes.v2.ch08.p0814]]
-
-t "There was a certain householder which planted a vineyard.' " ("Matt xsi. 33.)
-
 [[DidronStokes.v2.ch08.p0815]]
 
 ■
@@ -3295,26 +3091,6 @@ Parahle of the Talents.%
 [[DidronStokes.v2.ch08.p0821]]
 
 Description. — Paradise. — Outside, Christ seated hke a king upon
-
-[[DidronStokes.v2.ch08.p0822]]
-
-f " The kingdom of heaven is likened unto a certain king." (Matt. xxii.
-
-[[DidronStokes.v2.ch08.p0823]]
-
-## i. 14.)
-
-[[DidronStokes.v2.ch08.p0824]]
-
-X "A certain man made a great supper, and bade many." (Luke xiv. 16.) § "A man travelling into a far country, called his servants and gave
-
-[[DidronStokes.v2.ch08.p0825]]
-
-them his goods." (Matt. xxv. v. 14.)
-
-[[DidronStokes.v2.ch08.p0826]]
-
-## HOW TO REPBESENT THE PARABLES. 327
 
 [[DidronStokes.v2.ch08.p0827]]
 
@@ -3344,18 +3120,6 @@ Description. — ^High priests, Pharisees, and doctors are seen teaching. Demons
 
 Description. — Paradise. Christ looks out from the interior. The five wise virgins carrying lighted lamps are behind Him. The five fooUsh virgins are outside, holding their lamps, which have gone out; they knock at the door of Paradise, saying: " Lord, Lord, open unto us." But Christ answers, " Verily I say unto you I know you
 
-[[DidronStokes.v2.ch08.p0834]]
-
-♦ "Every one that heareth these sayings of mine, and doeth them." (Matt. vii. 26.)
-
-[[DidronStokes.v2.ch08.p0835]]
-
-t " If the blind lead the blind, both shall fall into the ditch." (Matt. XV. 14.)
-
-[[DidronStokes.v2.ch08.p0836]]
-
-X " The kingdom of heaven shall be likened unto ten virgins.'' (Matt.
-
 [[DidronStokes.v2.ch08.p0837]]
 
 ## XXV. 1.)
@@ -3371,14 +3135,6 @@ The Parable of the Man who fell among Thieves.^ Description. — Paradise. A fie
 [[DidronStokes.v2.ch08.p0840]]
 
 The parable of the Unjust Judge.X Doscription. — Christ above in heaven. Below Him an ecclesiastic
-
-[[DidronStokes.v2.ch08.p0841]]
-
-## t Luke X. 30.
-
-[[DidronStokes.v2.ch08.p0842]]
-
-t " There was in a city a judge who feared not God," &c. (Lakexviii. 1.)
 
 [[DidronStokes.v2.ch08.p0843]]
 
@@ -3404,14 +3160,6 @@ Description. — Houses. A man wearing a purple robe and far Lat looks much emba
 
 Parable of the wicked Bich Man and Lazarus the beggar. § Description. — A palace. Inside, a table is seen, set out with a variety of dishes. A man arrayed in rich and splendid dress is
 
-[[DidronStokes.v2.ch08.p0849]]
-
-t The parable of the prodigal son is one of the most common subjects in Gothic art, especially in stained glass. It is found treated with elaborate detail on the windows of the cathedrals of Chartres and Bourges. But, in Western art, the parable itself is literally represented, not its interpretation, as with the Greeks, and as prescribed in our Guide. [See Monographie de la Cathedrale de Chartres, publiee par le Ministfere de rinstruction publique, lifere livraison; et Les Vitraux Feints de Bourges, par MM. Arthur Martin et Charles Cahier, 5i6me livraison.]
-
-[[DidronStokes.v2.ch08.p0850]]
-
-## X Luke xii. 16.
-
 [[DidronStokes.v2.ch08.p0851]]
 
 seated at this table, holding a cup in his hand. He is served by a crowd of slaves, who offer him divers dainties. In another place he is seen again, in bed, demons preying on his soul; women and children weeping around him. Below the palace gate, a naked man, full of sores, is laid upon the ground. Dogs lick his sores. David appears above him with a harp, and the ranks of angels, who receive his soul with music of divers instruments. Hell is farther on in the composition. Here the rich man is seen in flames, and saying: "Father Abraham, have mercy on me." Opposite to him is Abraham in Paradise, with Lazarus in his bosom. Abraham answers the rich man: " Son, remember that thou in thy lifetime receivedst thy good things."*
@@ -3435,10 +3183,6 @@ The Parable of the Candle.X Description. — The temple. A holy high priest prea
 [[DidronStokes.v2.ch08.p0856]]
 
 Description. — The temple. In the midst, a man on a grey horse, his arms crossed upon his breast. Near him. Death, carrying a scythe-ll Christ orders the man to be slain. The guardian angel of this man's hfe kneels before Christ, praying to Him, and saying, ** Lord, grant him yet a while."
-
-[[DidronStokes.v2.ch08.p0857]]
-
-f " No man can enter into a strong man's house," &c. (Mark ill. 27).
 
 [[DidronStokes.v2.ch08.p0858]]
 
@@ -3488,10 +3232,6 @@ Description. — The temple. Inside, a venerable old man; the high priest is pre
 
 Description. — Houses. Inside of them are Christian men — ecclesiastics, monks, laity — eating and drinking to the sound of dances and drums, and some quarreUing. Death is in their midst, mowing them down with his scythe. Christ is above them; angels, also holding scythes,T form a circle round Him. The impious and heretics are devoured by the flames of hell close by the house.
 
-[[DidronStokes.v2.ch08.p0870]]
-
-## 3da APPENDIX n.
-
 [[DidronStokes.v2.ch08.p0871]]
 
 Demons seize upon tlie men in these houses, in order to drag them down into helL
@@ -3528,21 +3268,9 @@ Description. — A house. Men eating and drinking inside. The temple near at han
 
 Description. — A church. At the gate outside, Christ holds the open gospel, saying, " I am the Door; he that entereth in through ]^Ie shall be saved." Moses is behind the gate, holding the tables of
 
-[[DidronStokes.v2.ch08.p0880]]
-
-## t ('oloss. iv. 6.
-
-[[DidronStokes.v2.ch08.p0881]]
-
-j " Light is come unto the world, and men love darkness rather than light." (John iii. 19.)
-
 [[DidronStokes.v2.ch08.p0882]]
 
 II " Labour not for the meat that perisheth." (John vi. 27.)
-
-[[DidronStokes.v2.ch08.p0883]]
-
-^ " He that entereth by the door into the sheepfold is the shepherd.** fjohu X. 1.)
 
 [[DidronStokes.v2.ch08.p0884]]
 
@@ -3572,22 +3300,6 @@ The Parable of the Eypocrite.X Description. — A man standing up with a little 
 
 Description. — ^Men standing on one side. From the mouth of one the Holy Spirit issues, an angel falls from the mouth of another, a gentle flame from another, a rose and various other precious things from the mouths of the others. Opposite to them stand another group of men, from whose mouths fall demons, serpents, svrine, thorns, and other evil things. Christ, pointing them out from a distance, says upon His scroll: " Every tree shall be known by its fruits."
 
-[[DidronStokes.v2.ch08.p0891]]
-
-• " I am the Vine, ye are the branches.** (John xv. 5.)
-
-[[DidronStokes.v2.ch08.p0892]]
-
-t This subject, as we have already stated, is painted in the little convent of Cesariani on Mount Hymettus, in the church-porch against the east wall. To the left of the door we have the material genealogy of Christ, his ancestry from Jesse to St. Joseph; on the right his spiritual posterity, the apostles. This subject of Christ as the vine, of which the apostles are branches and froit, is painted upon glass in the cathedral of Troves.
-
-[[DidronStokes.v2.ch08.p0893]]
-
-J " Why beholdest thou the straw that is in thy brother's eye? " (Matt. vii. 3.)
-
-[[DidronStokes.v2.ch08.p0894]]
-
-## S34 APPENDIX n.
-
 [[DidronStokes.v2.ch08.p0895]]
 
 ## The Parable of tha Strait Gate*
@@ -3611,10 +3323,6 @@ A cupola. Below, a table on which the holy gospel is laid. Above, the Holy Spiri
 [[DidronStokes.v2.ch08.p0900]]
 
 Houses. A table, on which a plate is laid with bread cut up in pieces. In the middle, behind this table, the form of Christ is half visible. His hands stretched out. He holds the bread in the right hand, and the chahce in the left. Before Him the gospel Ues open. On the right page is written: " Take, eat; this is My body." On the left, " Drink ye all of this, for this is My blood; " at each side the ajiostles, bending sHghtly forward, fix their gaze on Christ. Peter, foremost of the five apostles to the right, places his hand under the bread given him by Christ. John, foremost of the five apostles to
-
-[[DidronStokes.v2.ch08.p0901]]
-
-f These are both the instruments of the Passion and the articles used in the service of the Mass. The Greeks have retained the memorials of the Passion in their Mass, more than we have in the Western Church. Besides the body and blood of the sacred Victim, they have the lance, with which they still pierce the Saviour's side as Longinus did on Calvary; the sponge, the reed, and the cross; and thus the sacred drama is less effaced in the Greek than in the Western rite.
 
 [[DidronStokes.v2.ch08.p0902]]
 
@@ -3668,10 +3376,6 @@ The picture. — A grotto; St. John Theologos seated within, looking behind him;
 
 Picture [of the vision: ch. iv. 1]. — Clouds. Above them the Eternal Father, seated, holding a closed book, sealed with seven seals, in His right hand. A lamb having seven horns and seven eyes sustains, by two pedestals, the book held by the Eternal Father. Seven lighted candlesticks are before the throne, the sea [of glass like imto crystal] and the tetramorphs [evangeUcal symbols]
 
-[[DidronStokes.v2.ch08.p0915]]
-
-t Scenes from the Apocalypse are very common in "Western art. In the cathedral of Rheims, the right door of the great porch is filled with statues representing the figures in the Apocalypse. Of the three hundred »nd forty-six figures that ornament this door within and without, two nundred and sixty-five are consecrated to this mysterious subject. The tomb of Jean de Langheac, bishop of Limoges, who died in 1541, is sculptured with bas-reliefs representing scenes in the Apocalypse. The crypt of the cathedral of Auxerre was painted in fresco with scenes drawn from the Apocalypse, two of which only now remain. They belong to the end of the thirteenth century, and have been engraved for this work (see voi. i. p. 108, fig. 36; p. 309, fig. 81). Glass-painters love the Apocalypse. The western rose-window of the Ste. Chapelle of Paris is filled with this subject — it is also given in a great window in the southern transept of St. Martin-^Vignes at Troyes.
-
 [[DidronStokes.v2.ch08.p0916]]
 
 standing round. Four-and-twenty elders,* on either side, seated on tlieir golden thrones, clothed in white raiment, and having crowns of gold upon their heads. They hold golden vials full of odours in the right hand, and harps in the left. A winged angel, with hands outstretched on either side, stands below the Eternal Father, openarmed and ready to receive the prayers of the holy.
@@ -3704,10 +3408,6 @@ Picture. — Gloomy mountains. A grieat multitude, some royal, others noble, oth
 
 "After these things, I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that they should not blow
 
-[[DidronStokes.v2.ch08.p0924]]
-
-## t The words in italics w^re introduced by the copyist of the manuscript, VOL. II. ' Z
-
 [[DidronStokes.v2.ch08.p0925]]
 
 on the earth nor on the sea, nor on any tree. And I saw another angel ascending from the east, having the seal of the living God." (Chapter vii. 1.)
@@ -3731,10 +3431,6 @@ Picture. — Masses of clouds. The Eternal Father seated upon a throne in the mi
 [[DidronStokes.v2.ch08.p0930]]
 
 Picture. — Heaven. Above, the Eternal Father clothed in white, seated on a throne. Around are seven angels with trumpets, who prostrate themselves in adoration before Him. Before Him, another angel holding a golden censer, whence a smoke issues. Clouds are at His feet. Four angels look down out of them and sound their trumpets. Below, another angel may be seen with one hand stretched out; he holds a scroll in the other, on which is written: " Woe, woe, woe to the inhabiters of the earth by reason of the other voices of the trumpets of the three angels which are yet to sound." On one side the blackened sun appears, on the other the moon, a third of which has turned to blood. A multitude of stars the third of which are black, also appear. Under them a sea of glass mingled with fire. A mountain devoured by flames is in the
-
-[[DidronStokes.v2.ch08.p0931]]
-
-## ♦ See Annales ArcheologiqueSf vol. i. pt. ii.: Personifications of Air.
 
 [[DidronStokes.v2.ch08.p0932]]
 
@@ -3764,10 +3460,6 @@ Picture. — Heaven. Above, the Eternal Father, seated on a throne, and clothed 
 
 Picture. — The sky, the sea and the earth below. An angel, clothed like a cloud, with face resplendent as the sun in all its
 
-[[DidronStokes.v2.ch08.p0939]]
-
-## z 2
-
 [[DidronStokes.v2.ch08.p0940]]
 
 brightness. His feet as fire, the right foot resting on the sea, and the left on land. A Uttle book is in his hand, which he stretches out towards heaven. St. John kneels at his side, ready to receive the little book from his hand.
@@ -3795,14 +3487,6 @@ Picture. — Our Lord Jesus Christ above the clouds, seated on a high throne. Th
 [[DidronStokes.v2.ch08.p0946]]
 
 Picture. — The Holy Virgin upon clouds, with a purple robe and angel's mngs. Twelve stars around her crown. Piays like the sun's rays surround her from her head to her feet. The moon under hei feet. A red dragon, vrith seven heads and ten horns, is before her;t the dragon casts out of his mouth water as of a flood. The earth opens and swallows up the flood. Behind the dragon is a multitude of stars. The Holy Virgin is seen below, borne by two angels on a veil. Christ in her lap; clouds innumerable surroimd her.
-
-[[DidronStokes.v2.ch08.p0947]]
-
-t See vol. i. p. 162, fig. 47; fig. 184, p. 137, su^ra; fig. 223, p. 185, supra.
-
-[[DidronStokes.v2.ch08.p0948]]
-
-## I
 
 [[DidronStokes.v2.ch08.p0949]]
 
@@ -3868,10 +3552,6 @@ Painting. — The heavens are opened. Christ issues forth on clouds; He rides up
 
 seen in the MS. destroyed in the burning of Strasburg Library, the Hortus Deliciarum, Fortunately M. le Comte^ Auguste de Bastard has published a reproduction of this Babylon in his great work: Feintures et Orneiucnts des Manuscnts.
 
-[[DidronStokes.v2.ch08.p0965]]
-
-## 344!-. APPENDIX II.
-
 [[DidronStokes.v2.ch08.p0966]]
 
 They are armed with sharp swords. Kings and men of might, And soldiers riding on high horses go before. They carry swords Hke heralds of a victory; they fly looking backwards. Others are stretched dead upon the earth; others have been crushed beneath their horses, and birds of prey devour their flesh. An angel watching these birds stands beneath the sun, and says upon a scroll: " Gather yourselves together here, that ye may eat the flesh of kings, the flesh of captains, the flesh of mighty men." Near the vanquished is hell and a river of fire. Two angels, holding the beast with seven heads and Antichrist; whom they cast alive into the river of tire.*
@@ -3919,14 +3599,6 @@ Christ, clothed in white, seated on cherubim and flaming angels. He flings abroa
 [[DidronStokes.v2.ch08.p0977]]
 
 Above Him are these words: " Jesus Christ, the joy and the glory of the righteous." All the saints prepare to meet Him according to the order in which, through help of divine grace, they have arisen from earth to heaven; they are all seated upon clouds. First come the choir of apostles. 2nd, the choir of our first parents. 3rd, the choir of patriarchs. 4th, the choir of prophets. 5th, the choir of bishops. 6th, the choir of martyrs. 7th, the choir of saints. 8th, the choir of righteous kings. 9th, the choir of martyred or solitary women. All carry branches in their hands to signify their virtues. An angel flies in the air and sounds the last trumpet. The earth is below with its cities and wealth; then the sea, with its ships and its boats, gives up the dead it has destroyed, t The dead
-
-[[DidronStokes.v2.ch08.p0978]]
-
-f The Greeks in their representations of the Second Coming personify the earth and the sea. In the convent of Vatop^di on Mount Athos, the Last Judgment is painted in fresco on the western wall of the church oa
-
-[[DidronStokes.v2.ch08.p0979]]
-
-## 340 APPENDIX n.
 
 [[DidronStokes.v2.ch08.p0980]]
 
@@ -3980,14 +3652,6 @@ The righteous Judith: " The Lord Almighty will take ven» geance " (xvi. 17).
 
 The Feasts of the Divine Mother. Tlie Conception.'f Houses and gardens planted with various trees. St. Anna in the garden at prayer. Above her is an angel blessing her. A mountain * Deut. xviii. 15.
 
-[[DidronStokes.v2.ch08.p0993]]
-
-t Called Annunciation to St. Anna in « Legends of the Madonna,'* pp. 137, 143-4. Sirs. Jameson enumerates the following illustrations of this subject: Annunciation to St. Anna, Luini, in the Brera, Milan; Vision of the Virgin by St. Anna, Cesi, bologna.
-
-[[DidronStokes.v2.ch08.p0994]]
-
-## 34S APPENDIX II.
-
 [[DidronStokes.v2.ch08.p0995]]
 
 is seen outside the garden, where Joachim is seen at prayer. An angel blessing him also.
@@ -4024,21 +3688,9 @@ The temple is crowned by a magnificent cupola. The Virgin is seated beneath the 
 
 Within the temple. The prophet Zacharias pronounces the benediction. Behind, other priests point out the Holy Virgin one to another. In front, Joseph takes the Holy Virgin by the hand. Other persons stand behind.^
 
-[[DidronStokes.v2.ch08.p1004]]
-
-## f Two scenes or acts are comprised under this heading, the washing and the rocking to sleep.
-
-[[DidronStokes.v2.ch08.p1005]]
-
-J " Now there were around the temple, according to the fifteen psalms of degrees, fifteen steps to go vi\>."— Apoc. Gosp. Nat. of Mary.
-
 [[DidronStokes.v2.ch08.p1006]]
 
 [1 Gabriel thus ministering to the child Mary is carved on the stalls of Amiens Cathedral. The Virgin spinning with an angel at her side, is represented in Office of the Virgin: Bodleian, 1408, Oxford.
-
-[[DidronStokes.v2.ch08.p1007]]
-
-^ Virgin and Joseph, Luini, the Brera, Milan. The Marriage of the Virgin is omitted -in the Greek manual.
 
 [[DidronStokes.v2.ch08.p1008]]
 
@@ -4055,18 +3707,6 @@ The Divine Mother laid in the Tomb.] A tomb. Within it the apostle Peter support
 [[DidronStokes.v2.ch08.p1011]]
 
 The Assiimption of the Divine Mother.^ An open and empty tomb. The apostles astonished. Thomas, in their midst, shows them the Virgin's girdle which he holds. Above them in the air the Holy Virgin ascends to heaven on clouds. Thomas is again seen upon the clouds at the side of the Holy Virgin, and receives the girdle from her hands. §
-
-[[DidronStokes.v2.ch08.p1012]]
-
-t Mrs. Jameson mentions painting of this scene by Angelico, engraved in " Etruria Pittrice" (see "Leg. of Madonna," p. 317). Taddeo Bartoli (Siena, Pal. Publico), Parmigiano, and Fra Angelico, treated this subject.
-
-[[DidronStokes.v2.ch08.p1013]]
-
-X A. Orcagna, sculpture in San Michele. See Mrs. Jameson, "Leg. Madonna," pL xxvii. Agnolo Gaddi, fresco in Chapel della Sacratissima Cintola, Prato. Taddeo Bartoli, Palazzo Publico, Siena.
-
-[[DidronStokes.v2.ch08.p1014]]
-
-## 350 APPENDIX n.
 
 [[DidronStokes.v2.ch08.p1015]]
 
@@ -4103,10 +3743,6 @@ Gideon holding a fleece says upon his scroll: " 0 pure Virgin, this fleece has f
 [[DidronStokes.v2.ch08.p1023]]
 
 David, holding an ark, says upon his scroll: "Gazing on the
-
-[[DidronStokes.v2.ch08.p1024]]
-
-X Moses was said to have seen a vision of the Virgin and Child in the the burning bush. See p. 273, supra.
 
 [[DidronStokes.v2.ch08.p1025]]
 
@@ -4216,14 +3852,6 @@ Houses. The Holy Virgin, sitting on a throne and spinning red silk. Above, the s
 
 Houses. The holy Virgin astonished. She holds a scroll and saith: "How shall this be, seeing I know not a man?" The
 
-[[DidronStokes.v2.ch08.p1052]]
-
-■ t >.one of the examples quoted by Mrs. Jameson in the " Legends of the Madonna " quite correspond with this subject.
-
-[[DidronStokes.v2.ch08.p1053]]
-
-X Cimabue. The mystery of the Annunciation and Incarnation — or Conception — is represented in four different scenes in the Greek manual.
-
 [[DidronStokes.v2.ch08.p1054]]
 
 ## THE STATIONS OF THE DIVINE MOTHER. S53
@@ -4279,18 +3907,6 @@ The arrangement is identical with that of the Nativity of Christ; only here the 
 [[DidronStokes.v2.ch08.p1067]]
 
 The sky. A brilliant star comes forth in the midst of a ray. Beneath are moimtains. The Magi, on horseback, point out this star to one another.
-
-[[DidronStokes.v2.ch08.p1068]]
-
-t See Mrs. Jameson, " Legends of the Madonna," p. 194, on this trouble and the repentance of Joseph.
-
-[[DidronStokes.v2.ch08.p1069]]
-
-## VOL. II. 2 A
-
-[[DidronStokes.v2.ch08.p1070]]
-
-## 354 APPENDIX n.
 
 [[DidronStokes.v2.ch08.p1071]]
 
@@ -4420,17 +4036,9 @@ Houses. The Holy Virgin on a throne; she holds the Lord, an infant, in her arms.
 
 0 Mother f famed throughout the universe!.,, The Holy Virgin seated on a high throne, a footboard beneath her
 
-[[DidronStokes.v2.ch08.p1103]]
-
-t At the present day, in Mount Athos, the deacons give the note and direct the singing.
-
 [[DidronStokes.v2.ch08.p1104]]
 
 ## 2 A 2
-
-[[DidronStokes.v2.ch08.p1105]]
-
-## 356 APPENDIX II.'
 
 [[DidronStokes.v2.ch08.p1106]]
 
@@ -4454,7 +4062,7 @@ tied together in.a.roU. St. John Theologos: an old man bald; large, not very thi
 
 [[DidronStokes.v2.ch08.p1111]]
 
-## he holds the Gospel.* St. Luke, Evangelist: young, curled hair, small beard; he is
+he holds the Gospel.* St. Luke, Evangelist: young, curled hair, small beard; he is
 
 [[DidronStokes.v2.ch08.p1112]]
 
@@ -4498,7 +4106,7 @@ Before the evangelists, the tetramorph, winged beasts, each carrying the gospel,
 
 [[DidronStokes.v2.ch08.p1122]]
 
-## m * * * %
+m * * * %
 
 [[DidronStokes.v2.ch08.p1123]]
 
@@ -4572,18 +4180,6 @@ side: St. Timotheus of Alexandria, Meletius of Antioch, Cyril of
 
 ## Jerusalem. Gregory Theologos, Patriarch of Constantinople, WTites
 
-[[DidronStokes.v2.ch08.p1141]]
-
-♦ This subject, which is one of the most imposing in Greek painting, is not sufficiently dealt with here. It is described more fully in the tirst volume of this work, at pages 414-417.
-
-[[DidronStokes.v2.ch08.p1142]]
-
-t St. Nicholas, an ardent defender of the Trinity, is particularlyvenerated by the Russians, who represent him as holding three perfectly equal balls in his hands. To cause water and iire to issue from baked clay is the figure of the Trinity which includes a God in three persons, as the brick contains three elements in one substance. The creed of Athanasius proclaimed at this Council is devoted to the development of the dogma of the Trinity.
-
-[[DidronStokes.v2.ch08.p1143]]
-
-J Macedonius disputed the dinnity of the Holy Spirit.
-
 [[DidronStokes.v2.ch08.p1144]]
 
 ## THE SEVEN HOLT SYNODS. 359
@@ -4616,14 +4212,6 @@ The fifth (Ecumenical Synod at Constantinople, under Justinian the Great, in the
 
 Houses. The Holy Ghost above. The king enthroned; seated to his right and left are Vigilus, Pope of Rome, Eutychius of Constantinople, and other priests and archbishops. In front, Origen, an old man, addresses them. A demon, seated on his shoulder, holds his eyes shut.
 
-[[DidronStokes.v2.ch08.p1152]]
-
-♦ Eutyches and Dioscuros maintained that there was only one nature in Christ.
-
-[[DidronStokes.v2.ch08.p1153]]
-
-## 360 APPENDIX n.
-
 [[DidronStokes.v2.ch08.p1154]]
 
 The sixth Holy (Ecumenical Synod at Constantinople^ under Con* stantine Pogonatus* in the year 680 (160 fathers of the Church), against Eonorius, Sergius and Pyrrhus.^
@@ -4647,10 +4235,6 @@ Houses. The Holy Ghost above. King Constantine, a little child, and his mother I
 [[DidronStokes.v2.ch08.p1159]]
 
 A temple. St. Methodius, patriarch, is outside in archbishop's robes, and holding a cross. Behind him, other archbishops bearing images. Before them, deacons hold the image of Christ; two others carry the image of the Holy Virgin, called the Conductress, whose feet are shod with gold. Behind the patriarch, queen Theodore, and king Michael his son, still a child, also carry images. Behind them, priests with censers and lamps. The ascetic saints, John, Arsakios, and Isaiah, and a crowd of hermits. Near them Saint Cassia, and with her a crowd of female religious sohtaries. A vast number of others of the laity — men, women, and children — bearing crosses and tapers.
-
-[[DidronStokes.v2.ch08.p1160]]
-
-f These are the Monpthelites, who only admit a single will in Jesua
 
 [[DidronStokes.v2.ch08.p1161]]
 
@@ -4723,10 +4307,6 @@ A fortified town, spacious and beautiful. Below, tents. A crowd of soldiers, on 
 [[DidronStokes.v2.ch08.p1178]]
 
 A church. Inside, Saint Archippos, an old man with a pointed beard, is at prayer. Michael standing before him; he strikes the
-
-[[DidronStokes.v2.ch08.p1179]]
-
-## Soa APPENDIX II.
 
 [[DidronStokes.v2.ch08.p1180]]
 
@@ -4816,18 +4396,6 @@ A crowd of men, women, and children. Some are undressing; others step into the w
 
 Fhilip's wife. A palace. "Within, King Herod, an old man, seated upon a throne; Herodias near him, also seated upon a throne. A circle of
 
-[[DidronStokes.v2.ch08.p1202]]
-
-♦ This rather a common subject in France. It may be seen carved in ivory on the magnificent triptych of Poissy, now in the museum of the Louvre. This work, of Italian origin, belongs to the close of the thirteenth century.
-
-[[DidronStokes.v2.ch08.p1203]]
-
-f This subject is carved in the cathedral of Rheims, on the western wall, inside.
-
-[[DidronStokes.v2.ch08.p1204]]
-
-## 364( APPENDIX II.
-
 [[DidronStokes.v2.ch08.p1205]]
 
 soldiers surround them. The Harbinger, standing before Herod, shows him Herodias, saying, " It is not lawful for thee to have this woman." Two soldiers seize John.
@@ -4872,10 +4440,6 @@ A house with a door. Outside the door, a little staircase; at the foot of the st
 
 Farther on the two hermits appear again; one carries his clothes in a roll hung at the end of a crook; the second, in front of him, gives another man the Harbinger's head in the box. A town
 
-[[DidronStokes.v2.ch08.p1216]]
-
-t Invention, meaning discovery; Latin invenienSj to come upon or light on anything; hence to find, to discover.
-
 [[DidronStokes.v2.ch08.p1217]]
 
 ## THE MIRACLES OF THE SAINTS. dbO
@@ -4904,14 +4468,6 @@ Behind the grotto there is a small house. A hermit, an aged man with long beard,
 
 A church. The venerated head, in a golden shrine, stands in the midst. A chandelier and lighted lamps before it. On each side of the shrine two deacons hold candelabra and tapers; a bishop incenses it with a censer. At his side a king, with an incipient beard, remains standing respectfully.f Behind the king his governor and other nobles. On the other side are priests and two musicians playing the harp. A deacon, standing in the midst, conducts the music. Another singer at the king's side. A crowd of people form a circle round. This inscription is above: " The venerated head of the Harbinger revered by the king and his people." J
 
-[[DidronStokes.v2.ch08.p1224]]
-
-t This monarch is the Emperor Theodosius the Great, who brought the head of St. John the Baptist from Chalcedon to Constantinople. In the reign of Pepin this head is said to have passed from Constantinople to Poitiers, where numerous miracles were wrought by it.
-
-[[DidronStokes.v2.ch08.p1225]]
-
-X The whole legend of the beheading of John the Baptist is given in bas-relief in the cloister of the choir of Amiens cathedral, southern side.
-
 [[DidronStokes.v2.ch08.p1226]]
 
 The Miracles of the Apostle Peteb. Peter cures the man lame from his hirth. Tlie temple with steps. A man seated, his head covered with a veil, on the highest step at the temple gate; a wallet is hung from his shoulders. His hands and eyes are raised towards Peter. At his side two crutches hang agamst the temple wall. Peter, standing before him, blesses him with one hand; he holds a closed scroll in the other. John Theologos is behind him, young, beardless.
@@ -4935,10 +4491,6 @@ Peter baptises the centurion Cornelius and them that are with him* The water. In
 [[DidronStokes.v2.ch08.p1231]]
 
 Peter withdrawn hy an angel from the house of Herod.f A prison. In the midst of it Peter seated between two soldiers who sleep; he has shoes upon his feet, and two chains are lying near him upon the ground. An angel with outstretched hand stands before him.
-
-[[DidronStokes.v2.ch08.p1232]]
-
-f This subject is generally called St. Peter in chains.
 
 [[DidronStokes.v2.ch08.p1233]]
 
@@ -4988,10 +4540,6 @@ An archon seated upon a throne. A diadem upon his head. Before him, the magician
 
 Paul shaking off the viper into the fire that had bitten his hand. A fire of faggots and brushwood. Paul standing, holding his
 
-[[DidronStokes.v2.ch08.p1245]]
-
-## t Acts ziii. 6.
-
 [[DidronStokes.v2.ch08.p1246]]
 
 hands open over the fire. A viper bites his finger in the middle and hangs to it. St. Luke is near him; other soldiers and men seated in a circle, warming themselves.
@@ -5031,14 +4579,6 @@ St. Nicholas ordained priest. The same composition.
 [[DidronStokes.v2.ch08.p1255]]
 
 The sea. A vessel, in the midst of which the saint is seen at prayer. A dead sailor Hes stretched before him. Other sailors stand round astonished.
-
-[[DidronStokes.v2.ch08.p1256]]
-
-t See Mrs. Jameson, Sacred and Legendary Art, vol. ii. p. 452.
-
-[[DidronStokes.v2.ch08.p1257]]
-
-X i.e., the altar, which in the Greek church is a table, and in the Latin a tomb.
 
 [[DidronStokes.v2.ch08.p1258]]
 
@@ -5102,7 +4642,7 @@ him his epitrope (vice-emperor), Magnentius, seated upon a lower
 
 [[DidronStokes.v2.ch08.p1273]]
 
-## throne. Behind the emperor two soldiers with lances. Near theui
+throne. Behind the emperor two soldiers with lances. Near theui
 
 [[DidronStokes.v2.ch08.p1274]]
 
@@ -5256,10 +4796,6 @@ A tomb. The saint is laid in it at the bottom. Demons surround him, and strike h
 
 The saint, taking refuge in the desert, finds a disc of silver and of gold upon the road. Mountains and highway. In the midst of the highway, a great
 
-[[DidronStokes.v2.ch08.p1312]]
-
-t At Athens, in a half-ruined church near the temple of Jupiter, the legend of St. Catherine is painted in six pictures. The saint is a grand form, standing, ninibed, covered with long Ijlack hair in which jiearls are shining. She wears a radiated crown adorned with pearls. A cross in her right hand and wheel to the left. The legend of St. Eustace may also be seen at Athens in the church of the Great Virgin.
-
 [[DidronStokes.v2.ch08.p1313]]
 
 ## THE MIRACLES OF THE SAINTS. 373
@@ -5315,10 +4851,6 @@ St. Paul stretched dead upon the ground; St. Anthony covering him with a winding
 [[DidronStokes.v2.ch08.p1326]]
 
 A pit dug. Two brethren carry the saint envelopea m a shroud; one has gone dow^n into the pit, the other is outside. Near them, an axe and a shovel thrown on the ground. Above the saint, a crowd
-
-[[DidronStokes.v2.ch08.p1327]]
-
-f This subject of the meeting of Paul and Anthony is sculptured on the Ruthwell cross. See Stephens' Eunic Monuments, vol, ii. pt. 1.
 
 [[DidronStokes.v2.ch08.p1328]]
 
@@ -5376,10 +4908,6 @@ Description. — The temple. Inside, a cupola, beneath which is a table. The sai
 
 kneeling, their hands raised to heaven and their heads lying on the ground in front of them. Above them an executioner, putting his Bword in his sheath. At his side, St. Eomulus, an old man, beheaded
 
-[[DidronStokes.v2.ch08.p1342]]
-
-## ♦ See chapter on Iconography of the Soul, p. 177, supra.
-
 [[DidronStokes.v2.ch08.p1343]]
 
 by another executioner. St. Macai-ius, a youth, kneeUng; an executioner plunges his sword in his throat.
@@ -5398,7 +4926,7 @@ Description. — The saint stretched on the earth; two soldiers strike him with 
 
 [[DidronStokes.v2.ch08.p1347]]
 
-## is hung. A great stone fastened to his feet.
+is hung. A great stone fastened to his feet.
 
 [[DidronStokes.v2.ch08.p1348]]
 
@@ -5612,10 +5140,6 @@ A monk wrapped in bedclothes; a great serpent issues from his mouth. A demon ove
 
 A man with an incipient beard, laid in a decent and modest manner upon an humble bed, his eyes closed and hands crossed
 
-[[DidronStokes.v2.ch08.p1401]]
-
-t See Fig. 206, page 167, supra.
-
 [[DidronStokes.v2.ch08.p1402]]
 
 ## ALLEGORIES AND MORALITIES. 381
@@ -5647,10 +5171,6 @@ Outside the first circle make another still larger. Between these two circles, i
 [[DidronStokes.v2.ch08.p1409]]
 
 Outside this second circle, describe another still larger; divide it into twelve compartments, and put the twelve signs of the twelve months inside. Take care to place each sign near the season that Corresponds mth it. Thus, near spring, put the ram, the bull and the twins; near summer, put cancer, the lion, the virgin; near autumn, the balance, the scorjjion, the archer; near winter, Capricorn, aquarius, and the fish. Then arrange these signs according to their order, and be careful to write its name above each, as well
-
-[[DidronStokes.v2.ch08.p1410]]
-
-## t In Western art, musical instruments are very rarely given to the Seasons.
 
 [[DidronStokes.v2.ch08.p1411]]
 
@@ -5706,7 +5226,7 @@ Then to the right and left of the wheel put two angels under each half of the se
 
 [[DidronStokes.v2.ch08.p1424]]
 
-## ffoiu to paint the different elevations of the walls of a church.
+ffoiu to paint the different elevations of the walls of a church.
 
 [[DidronStokes.v2.ch08.p1425]]
 
@@ -5735,10 +5255,6 @@ Make the stems of the vine go forth from these four subjects,* dividing at the b
 [[DidronStokes.v2.ch08.p1431]]
 
 Beginning of the first and highest storey in the sanctuary. — [This topmost zone or band of paintings goes all round the church, starting from and ending with the form of the Virgin. C/ommencing at the north, which is always at the left hand looking towai-ds the sanctuary, we come round to the right, thus having included all that portion of the building allotted to the paintings of the principal gospel events.]
-
-[[DidronStokes.v2.ch08.p1432]]
-
-f In the cupola of the preat church of the convent of St. Luke in bivadia, A.D. 920, the subjects of the mosaics are, with a few exceptions, arrau;?ed in accordance with the directions of the Guide.
 
 [[DidronStokes.v2.ch08.p1433]]
 
@@ -5775,10 +5291,6 @@ Underneath, a circular band of bishops, selected at will. Under them Moses looki
 [[DidronStokes.v2.ch08.p1441]]
 
 Beyond the sanctuary, in the highest part of the first of the four
-
-[[DidronStokes.v2.ch08.p1442]]
-
-## VOL. II. 2 0 ^
 
 [[DidronStokes.v2.ch08.p1443]]
 
@@ -5860,10 +5372,6 @@ Beginning of the fourth band. — Underneath the third order, and round the chur
 
 ## Beginning of the fifth band.— Under the fourth order, the sainted
 
-[[DidronStokes.v2.ch08.p1463]]
-
-t In the east end Mary is alive and holding Christ. In the west sh» dies; living in the sunrise, she dies at sr^nset.
-
 [[DidronStokes.v2.ch08.p1464]]
 
 ## 2 c 2
@@ -5879,10 +5387,6 @@ To the west, place St. Anthony on the right, and St. Euthymius on the left; and 
 [[DidronStokes.v2.ch08.p1467]]
 
 On the left side, Gabriel holds a scroll, and traces these words in it with a reed: " With this reed I write the inmost thoughts of those who enter here; I take care of the good, but I quickly destroy the wicked." Above the door represent Christ, under the form of a Httle child of three j^ears, asleep, and lying on a carpet, ^vdth His head resting upon His hand.f The Holy Virgin stands respectfully in front of Him. Angels, holding fans, stand round in a circle; they refresh the infant Jesus by the motion of their fans. Under Him, write a title with this inscription: " 'J'he present and most holy church of the divine and sacred monastery of....
-
-[[DidronStokes.v2.ch08.p1468]]
-
-t This subject of the sleep of Jesus has been already described as represented in the convent of Philotheou on Mount Athos. (See vol. i. p. 342.) A lion sleeps at the child's feet, and there is an inscription taken from Gen. xlix. 9; " From the prey, my son, thou art gone up; he stooped down, he couched as a lion."
 
 [[DidronStokes.v2.ch08.p1469]]
 
@@ -6092,14 +5596,6 @@ Choose a number of holy men with inscriptions to place round the table. At the e
 
 If the refectory be an apartment of considerable size, and in the form of a cross, then add the Apocalypse of St. John Theologos, and choose some other subject. Outside the refectory, above the door, represent the patron of the monastery.^
 
-[[DidronStokes.v2.ch08.p1521]]
-
-## f This subject is painted In the great convent of Iviron on Mount Athos.
-
-[[DidronStokes.v2.ch08.p1522]]
-
-t The refectory is the most richly adorned portion of the monastery next to the church, the western door of which it faces. The church is entered from the west, the refectory from the east. It is a rectangular building terminating with an apse, and crossed by transepts. The nave, choir, transepts and apse are furnished with marble tables. The apse is the
-
 [[DidronStokes.v2.ch08.p1523]]
 
 ►
@@ -6127,14 +5623,6 @@ It may happen that you have to decorate a church with a barrel vault. Place the 
 [[DidronStokes.v2.ch08.p1529]]
 
 place of honour for the abbot and his vicars, and from it the fountain is visible which stands between the refectory and the church. The refectoryis intended to be the terrestrial reflection of a celestial ideal, which is the church, in which the bread and wiue of heaven are given. Its paintings are all on a golden background.
-
-[[DidronStokes.v2.ch08.p1530]]
-
-t There are two types of churches in Greece. The first is cruciform, •with branches of equal length, roofed with cupolas, five in all, like St, Mark s in Venice. The second type is long, like a basilica, without cupola or cross, like that of St. Demetrius of Salonica, and most of the basilicas of Constantine at Rome.
-
-[[DidronStokes.v2.ch08.p1531]]
-
-## 394 APPENDIX IL
 
 [[DidronStokes.v2.ch08.p1532]]
 
@@ -6190,7 +5678,7 @@ The Eternal Father — Ancient of days. (Dan. vii. 9.) The Co-eternal Son— The
 
 [[DidronStokes.v2.ch08.p1545]]
 
-## XV. 26.)
+XV. 26.)
 
 [[DidronStokes.v2.ch08.p1546]]
 
@@ -6202,11 +5690,7 @@ Within the cross marked upon the cro^vns (nimbi) of these three
 
 [[DidronStokes.v2.ch08.p1548]]
 
-## persons. Father, Son, and Holy Spirit, write these letters, OU)N (He
-
-[[DidronStokes.v2.ch08.p1549]]
-
-t In the Cathedral of Puy, M. Aug. Aymard, Correspondant de Comite Historique des Arts et Monuments, has found, in an ancient wall-painting, the divine hand represented in this Greek form of benediction. This cathedral is vaulted, with cupolas like a Byzantine church. (See vol. i. p. 407.)
+persons. Father, Son, and Holy Spirit, write these letters, OU)N (He
 
 [[DidronStokes.v2.ch08.p1550]]
 
@@ -6268,10 +5752,6 @@ The Holy Veil.
 
 Epithets inscribed uvon images of the Mother of God. MHP.eV (Mother of God)— The Merciful.— TTie Guide.f— The
 
-[[DidronStokes.v2.ch08.p1565]]
-
-f Or Conductress. This inscription 6Sr77^Tpm may be seen on a Byzantine painting on wood of the Madonna in the treasury of St, Paul of Liege.
-
 [[DidronStokes.v2.ch08.p1566]]
 
 ## INSCRIPTIONS ON THE GOSPEL. 397
@@ -6315,14 +5795,6 @@ W'lien you represent Christ with the angels. — " I beheld Satan as lightning f
 [[DidronStokes.v2.ch08.p1576]]
 
 When you represent Christ with the prophets. — " He that receiveth
-
-[[DidronStokes.v2.ch08.p1577]]
-
-## t Or the Formidable, as in the legend of the miracle of Theophilus, when she forces the devil to resign his contract.
-
-[[DidronStokes.v2.ch08.p1578]]
-
-X This title refers to a legend of St. John Damascene, the great defender of images, whose hand was cut of!' by the iconoclasts, and who, approaching a picture of the Virgin, pressed the maimed stump to her lips, and his hand sprang up like a plant. The picture by which this miracle was worked was preserved at Mount Athos in the convent of Chilandari in 1839. It had been brought from Jerusalem to Servia, and thence carried to Chilandari, which is filled with Servian monks.
 
 [[DidronStokes.v2.ch08.p1579]]
 
@@ -6379,10 +5851,6 @@ On the scroll of the Holy Virgin: " Eternal Son! word of the living Grod, born o
 [[DidronStokes.v2.ch08.p1592]]
 
 On the scroll of the Harbinger: " And I, even I, join Thy mother's
-
-[[DidronStokes.v2.ch08.p1593]]
-
-## INSCRIPTIONS FOR FESTIVALS. 399
 
 [[DidronStokes.v2.ch08.p1594]]
 

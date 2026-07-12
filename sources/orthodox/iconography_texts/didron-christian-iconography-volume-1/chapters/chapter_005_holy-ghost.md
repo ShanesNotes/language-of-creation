@@ -68,10 +68,6 @@ condensed into the terror which the name of Jehovah alone ought to inspire,* and
 
 There is a wide difference between the spirit of the Jewish religion, which makes us tremble before God like timid children before a severe father, and that of the Christian, every word of which breathes on man the caressing spirit of love. Between Jehovah and Jesus stretches an entire world. The one employs the constrictive power of severity, the other the expansive agency of hope and love. The hand of the ancient law is upraised to punish the slightest fault; the new law is a mother weeping even while she reproves the errors of her children, and caressing. while she reproaches them. “The Lord, let Him be your fear and your dread,” cried the prophet Isaiah, (Is. viii. 18.) “ Beloved, let us love one another,” said the dying Apostle St. John (1 John, iv. 7); and in thus saying he repeated, perhaps for the thousandth time, the lesson he had learned.. when leaning on the heart of his divine friend and master. In fact, while Jehovah sings, “ Enter my house in fear,” the whole moral teaching of Jesus is comprehended in the following words: “Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy strength, and with all thy mind; and thy neighbour as thyself’’t Jesus Christ is love itself; before giving his life for man he said to his disciples, “A new commandment I give unto you, that ye love one another; as I have loved you that ye also love one another. By this shall all men know that ye are my disciples, if ye have love one to another.’”’§ And the Evangelist St. John—he who so well understood the heart of
 
-[[Didron.v1.ch05.p0015]]
-
-t St. Luke x., 27. There is in the ancient law a germ of love, but it is chilled by fear; the word of Christ was needed to warm and make it grow.
-
 [[Didron.v1.ch05.p0016]]
 
 ## EE 2
@@ -147,10 +143,6 @@ Hostem repellas longius Pacemque dones protinus Ductore sic te previo, Vitemus o
 [[Didron.v1.ch05.p0034]]
 
 It is singular to find the warlike Charlemagne, whose life was one perpetual scene of warfare; who fought bloody battles in the north, south, and east of Europe, perhaps, also, in Asia, and the west, thus invoking peace. In the centre of the cupola of the Cathedral of Aix-la-Chapelle, above the tomb of Charlemagne, an enormous crown is suspended; a kind of gigantic luminary of chiselled, gilded and enamelled copper, presented by the Emperor Frederic Barbarossa. The Catholic Cesar of the Romans (Cesar Catholicus Romanorum Fridericus), as Barbarossa styles himself in that luminary, caused the eight beatitudes to be engraven below eight great lamps, by which the crown is supported; and we are astonished to find Barbarossa exclaiming, in conjunction with the inscriptions engraven beneath the lamps: “ Beati mites, quoniam ipsi possidebunt terram”—* Beati Paciricr, quoniam filii Dei vocabuntur.”? The terrible Barbarossa, albeit himself of no very pacific disposition, adds again, at the head of an inscription of eight verses, engraven on the upper part of the crown, and referring to the crown itself: —
-
-[[Didron.v1.ch05.p0035]]
-
-% Celica Jherusalem signatur imagine tali;
 
 [[Didron.v1.ch05.p0036]]
 
@@ -444,10 +436,6 @@ Many churches and monasteries have been dedicated to the third person of the Tri
 
 Christ the faith was set forth under figures, and many things were not yet made clear: to represent this, the patriarchs and prophets are painted with rolls, to signify that imperfect knowledge. But because the Apostles were perfectly taught of Christ, therefore books, which are the emblems of this perfect knowledge, are open.” From the first book of Durandus, translated by two of the founders of the Cambridge Camden Society. ]
 
-[[Didron.v1.ch05.p0109]]
-
-‘ * Vasari, Vies des Peintres; “Life of Cimabue.’? The church was rebuilt by Brunelleschi.
-
 [[Didron.v1.ch05.p0110]]
 
 lings, the sick, poor, and pilgrims were received. The hospital existed as‘late
@@ -559,10 +547,6 @@ Fig. 112.—THE HOLY SPIRIT AS A DOVE, “MOVING UPON THE FACE OF THE WATERS. *,
 [[Didron.v1.ch05.p0137]]
 
 “6 corporali specie” [bodily shape], iii. 22.) “ The heavens were opened unto him, and he saw the Spirit of God descending like a dove, and lighting upon. him.” In looking through the preceding engravings and others to be given hereafter, several “ Baptisms” will be found in which the Holy Ghost appears. See especially Fig. 53. |
-
-[[Didron.v1.ch05.p0138]]
-
-..* The miniaturist, misled by a love for the picturesque, has been very
 
 [[Didron.v1.ch05.p0139]]
 
@@ -1036,17 +1020,9 @@ to find it charged with that colour or tincture in which the hues of all the vir
 
 It has been seen that light formed an integral part of all divine figures; and that God the Father, and the Son, being considered as the sources of light, were clad in radiance, and surrounded by an atmosphere of most dazzling brightness. It was therefore indispensable that the Holy Ghost, being God, co-equal with the Father and the Son, should be represented as equally resplendent in appearance. We are told by Ermold le Noir, the historian of Louis le Débonnaire, |
 
-[[Didron.v1.ch05.p0257]]
-
-T M. le Docteur Comarmond, Librarian of the Palais Saint Pierre, at Lyons, is in possession of a Byzantine manuscript, dating from the tenth or eleventh century, and brought originally from the Grande Chartreuse. ‘The manuscript is filled with beautiful miniatures, and covered with plates of ivory, curiously carved. In the scene representing the baptism of Christ, the Holy Ghost appears under the form of a white dove, with red beak and claws, and a few black spots on the back and wings.
-
 [[Didron.v1.ch05.p0258]]
 
 Instances of this are too frequent to be cited; it will suffice to observe that doves having a red nimbus with a golden cross are sometimes met with, but the reverse is most common.
-
-[[Didron.v1.ch05.p0259]]
-
-|| Painted window of the thirteenth century, in the passage behind the Sanctuary. The Holy Ghost is there seen hovering between the waters. An engraving of the Holy Spirit, taken from this window, is given at Fig. 129.
 
 [[Didron.v1.ch05.p0260]]
 
@@ -1348,10 +1324,6 @@ the fear of the Lord.”’
 
 iS aaah 4, a!
 
-[[Didron.v1.ch05.p0335]]
-
-t In the Speculum Humane Salvationis, a MS. of the fourteenth century preserved in the Bibliothèque de l’ Arsénal (Théol. Lat. 42, B. fo. 6 recto), is a picture of David or Jesse sitting. From the bosom of the Patriarch issues a bush or rose-tree. At the top of that tree shines a rose of five petals, in the centre of which, as in a nest of flowers, a bird, a little dove, is seen. It is the Holy Ghost in fact reposing in that flower. “In the year 1007,” says the reverend Father, Dom Guéranger, (Institutions Liturgiques, vol. i., p. 309),
-
 [[Didron.v1.ch05.p0336]]
 
 ## QUALITIES PECULIAR TO THE HOLY GHOST. 475
@@ -1516,10 +1488,6 @@ Isaiah. Apocalypse. SAPIENTIA. VIRTUS. INTELLECTUS. DIVINITAS. CONSILIUM. SAPIEN
 
 Strength and wisdom are the only names found common in both texts. Strength occupies the same place, the centre
 
-[[Didron.v1.ch05.p0377]]
-
-T This gift, in the earliest Latin Biblia, and the Vulgate is as here quoted, “ divinitatem;” but in later versions it is “ divitias,” which agrees with the Greek version, “ wAovroy,”’ and our own accepted version, “ riches.””—Eb.
-
 [[Didron.v1.ch05.p0378]]
 
 II
@@ -1539,10 +1507,6 @@ We understand that wisdom, placed by Isaiah at the head of the seven gifts, may 
 [[Didron.v1.ch05.p0382]]
 
 Whatever may be the cause, still if a discrepancy so remarkable can be traced between the prophecy of Isaiah and the Apocalypse of St. John, it must be expected that differences will also be found in paintings and sculpture representing the seven spirits, the seven doves encircling the Saviour. The subject of Christ, surrounded by the seven doves, is represented on the stained glass in the Sainte Chapelle,: Paris, Notre Dame de Chartres, the church of Breuil, a village in the arrondissement of Rheims, and in the church of St. Denis. Manuscripts with miniatures, executed between the twelfth and sixteenth centuries, frequently display the same subject; but it very rarely happens that each dove bears its name attached, so that it cannot be said with certainty that the first is the Spirit of wisdom, the second | that of intelligence, &c. &c.f One manuscript, however, | belonging to the latter part of the thirteenth century, gives the seven spirits, all of whom are named, and placed in a
-
-[[Didron.v1.ch05.p0383]]
-
-£ Vergier de Solas, Suppl. Fr. 11, in fol.
 
 [[Didron.v1.ch05.p0384]]
 

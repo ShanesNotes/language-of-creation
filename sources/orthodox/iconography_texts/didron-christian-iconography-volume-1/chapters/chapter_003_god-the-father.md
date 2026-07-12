@@ -200,10 +200,6 @@ extended right hand, while in the left he holds a book. The figure, if intended 
 
 In the Cathedral of Chartres (north porch, central arch) the Creation, as related in the Book of Genesis, is sculptured in minute detail. Now, in Genesis, as has been said, the Father, the Creator, is Jehovah: neither the Son nor the Holy Ghost are mentioned unless they are signified in the words, “ Faciamus hominem ad imaginem et similitudinem nostram,’ “Let us make man in our image, after our likeness;”” “ Ht spiritus Dei ferebatur super aquas,” “ And the spirit of God moved upon the face of the waters.” (Gen. i, 26, 45.) The Father it is who speaks—who approves his own work—who creates man, and from him fashions womanft—who pronounces the prohibition and addresses the reproof. In the history of the Creation sculptured at Chartres, God is represented thirteen times, and in thirteen different bas-reliefs. The God represented in each, is not the Father; it is not Jehovah, but the Son, about thirty years of age, adorned as has been before
 
-[[Didron.v1.ch03.p0048]]
-
-t “Et edificavit Dominus Deus costam, quam tulerat de Adam, in mulierem.”—Gen. i., 22.
-
 [[Didron.v1.ch03.p0049]]
 
 described with the beautiful glossy hair overshadowing his shoulders and with the delicately shaped double-forked beard
@@ -315,10 +311,6 @@ The rank assigned to God the Father, in early Christian monuments, is frequently
 [[Didron.v1.ch03.p0076]]
 
 wisdom under the symbol of the two different kinds of manuscripts which formed the only medium through which knowledge was then imparted. The two forms were that of the rouleau, which the figure appears to hold in the left hand, and the book, properly so called, which is in the right. The book, being of greater importance in size, and also capable of containing more matter, was regarded as symbolic of the loftiest wisdom. Gulielmus Durandus, a famous liturgist,* asserts that the roll only, was placed in the hands of the Old Testament Prophets, because they saw the truth but imperfectly, and through the veil of metaphor, while the Apostles, to whom the truth was fully revealed, carry books. The remark is of the highest importance in regard to Christian Iconography, although there exist many exceptions to the fact, and many Apostles, even the Evangelists, hold only rolls, while the Prophets on the contrary have large books; another proof, in confirmation of others already quoted, that we must not always rely implicitly on the medieval writers on symbolism, Durandus, John Beleth, Jean d’Avranches, and Hugues de St. Victor.
-
-[[Didron.v1.ch03.p0077]]
-
-. * Rat. div. off., lib. i., cap. 3.
 
 [[Didron.v1.ch03.p0078]]
 
@@ -440,10 +432,6 @@ Misled by the outward, literal signification of these facts, the Gnostics instea
 
 The Gnostics rejected every explanation of these texts— obstinately determined not to understand that justice, so terrible and rigorous, was imposed by the character of the Jews, not by that of God himself, they closed their eyes to those passages of Deuteronomy in which Moses, before dying, gave his final instructions to the Jewish people, and recapitulated the crimes of which they had been guilty,
 
-[[Didron.v1.ch03.p0108]]
-
-~ “Et cibabo hostes tuos carnibus suis; et quasi musto, sanguine suo inebriabuntur.”—Tbid., Ixvi., 15, 16. “ Quia ecce Dominus in igne veniet, et quasi turbo quadrige ejus, reddere in indignatione furorem suum, et increpationem suam in flamma ignis. Quia in igne Dominus dijudicabit, et in gladio suo ad omnem carnem, et multiplicabuntur interfecti a Domino.”
-
 [[Didron.v1.ch03.p0109]]
 
 ## THE NIMBUS OF ANGELS AND SAINTS. 189
@@ -503,10 +491,6 @@ and before whom mankind must always tremble.* Jupiter, who dethroned his father,
 [[Didron.v1.ch03.p0123]]
 
 The analogy between their attributes was so obvious, that to make a portrait of God the Father, was almost like making one of Jupiter, and would have seemed like soliciting the adoration of Christians for an image that would remind them of the great Olympic Idol, held in so much veneration by the Pagans. The inclination to represent God under the character of Jupiter was so strong that, in the earliest ages of the Church, attempts were sometimes made to give the physiognomy of Jupiter even to Christ himself, to that mystic Lamb, who is the personification of the Divine attributes of gentleness and charity, + not that of strength. Weare told, in fact, that a Christian artist once attempted to draw a head of Christ after that of an image of Jupiter, but his hand became suddenly withered, and could not be restored to its natural state, except by the prayers and miraculous intervention of Gennadios, Archbishop of Constantinople.f There was consequently some-
-
-[[Didron.v1.ch03.p0124]]
-
-£ Theod. Hist. Eccles., lib. i., cap. 15; S. Joan. Damas. De imaginibus, _ orat. iii., p. 386, 387. The text of Theodoret is as follows: “ Pictori cuidam, qui Christi Domini pinxerat imaginem, manus ambæ exaruerunt. Ferebatur autem Gentilis cujuspiam hominis jussu hoc opus, sub nomine Salvatoris specie ita pinxisse, ut capillis ex utraque oris parte discretis facies nullatenus tegeretur (ea utique forma qua pagani Jovem pingunt), ut ab iis qui ipsum viderent Salvatori adorationem offerre existimaretur.”” Dante, in the fourteenth century, calls Jesus, Sovereign Jupiter.— Purgat. Canto vi.
 
 [[Didron.v1.ch03.p0125]]
 
@@ -831,14 +815,6 @@ Saint Eucher, Bishop of Lyons, in the fifth century, says, that by the hand of G
 [[Didron.v1.ch03.p0205]]
 
 St. Prosper of Aquitaine also speaks of the hand of God, which forms and models Jod as a sculptor does a statue. It seems, in fact, as if this motive originated with the Old Testament, for a number of biblical passages make mention of the hand by which all things were made, and which is
-
-[[Didron.v1.ch03.p0206]]
-
-|| See Mabillon, p. 421. Hugues Capet holds in his right hand a “ hand of Justice,” —this hand is in the act of blessing. Latin form, in every respect like the hand of God,Fig. 54.—Trans.
-
-[[Didron.v1.ch03.p0207]]
-
-T Exposition des Pseaumes, ps. exviii., at the word Jod.
 
 [[Didron.v1.ch03.p0208]]
 

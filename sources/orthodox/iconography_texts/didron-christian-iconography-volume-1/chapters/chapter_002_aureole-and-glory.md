@@ -72,10 +72,6 @@ The form of the aureole, as has been seen, is very varied; that most commonly to
 
 The external edge, confining the entire field of the aureole, is, amongst the Italians, regular and geometrical, like all the lines adopted by Christian art in Italy. It might be compared to a frame, cut out by a workman with a plane, in proof of which see the plate of the “ Ascension,” taken from an Italian Manuscript, see ante, fig. 2.
 
-[[Didron.v1.ch02.p0016]]
-
-% SAD CAPES amictus lumine sicut vestimento.” Psalm ciii., v. 2.
-
 [[Didron.v1.ch02.p0017]]
 
 ## THE FORM OF THE AUREOLE. Tet
@@ -151,10 +147,6 @@ The field of the aureole is sometimes lighted by two stars, shining near the hea
 [[Didron.v1.ch02.p0035]]
 
 blessing with the right hand, that hand occupies the place of one star, and both are necessarily placed on the left. The entire field is sometimes gemmed with stars, like the sky on a clear night,* but this is not common. The number of the rays or points of the stars, varies; some being four in number, some five, six, seven,t or even eight.§ The lefthand star sometimes has fewer rays than that on the right. When this is the case the left star is intended for the moon, and the right for the sun,|| although both are represented under the same form. The sun and moon are almost invariably introduced into representations of Christ’s ascension into heaven, and of his descending upon the earth at the last judgment; the stars also are sometimes seen. The sun, moon, and stars, presiding over the scene of Christ’s ascension, have already been distinctly shown in Fig. 16; the magnificent tympanum of the Cathedral of Autun, sculptured in the twelfth century, represents the Last Judgment, in a similar manner, with the sun on the right, and the moon on the left hand of Christ, the Judge of the world, who is inscribed within an elliptical aureole.{] In Byzantine, and modern Greek paintings of the Transfiguration, the aureole surrounding the Saviour offers a singular peculiarity of construction. It is in the form of a wheel; six rays, diverging from the centre, or nave of the wheel, extend to the felloe at the circumference; but instead of terminating there, as in an ordinary wheel, they are
-
-[[Didron.v1.ch02.p0036]]
-
-t See the personification of the Air, or of Music, a drawing of the thirteenth century, in a Pontifical, MS. in the Bibliothèque de Reims.
 
 [[Didron.v1.ch02.p0037]]
 
@@ -428,10 +420,6 @@ We give the name of glory to this combination of the nimbus and aureole, because
 
 Thus David in the Psalms, says that God shows himself in his glory, and it is even declared that the glory of God resembles flame. ||?
 
-[[Didron.v1.ch02.p0105]]
-
-|| Zxodus, xxiv, 17. “Erat autem species Gloriæ Domini quasi ignis ardens.”
-
 [[Didron.v1.ch02.p0106]]
 
 ## THE NATURE OF THE GLORY. 131
@@ -467,14 +455,6 @@ Christian saint. These rays and circles are the emblem, or, to speak more
 [[Didron.v1.ch02.p0114]]
 
 t+ Ibid., pl. cah. i., No. 103. The drawing of this Goddess is given above (Fig. 12).
-
-[[Didron.v1.ch02.p0115]]
-
-|| See the Planisphére of Bianchini, in the Musée of the Louvre; “ L’ Antiquité expliquée,”’ de Montfaueon, passim, &c.
-
-[[Didron.v1.ch02.p0116]]
-
-T Antig. Expliamée, tom. ii., pl. 224, p. 414.
 
 [[Didron.v1.ch02.p0117]]
 
@@ -532,10 +512,6 @@ is a flame which appears to surround the head of this king, for in another Hindo
 
 wo
 
-[[Didron.v1.ch02.p0131]]
-
-£ See also a Persian manuscript of the Bibliothèque Saint Geneviève, entitled, Medgialis; and the “ Livre des Augures,” a Turkish manuscript
-
 [[Didron.v1.ch02.p0132]]
 
 / a
@@ -575,14 +551,6 @@ In Flodoardt we are told, “A ray of light descended from heaven to crown St. R
 [[Didron.v1.ch02.p0141]]
 
 Glories reserved especially to God and to the Virgin
-
-[[Didron.v1.ch02.p0142]]
-
-t Histoire de l’Ealise de Reims, liv. i.
-
-[[Didron.v1.ch02.p0143]]
-
-. § Vie de St. Léger, évêque d’Autun, by an anonymous cotemporary, a monk, ‘Translated by M. Guizot, Collection des Historiens de France.
 
 [[Didron.v1.ch02.p0144]]
 
@@ -923,18 +891,6 @@ defined, and well coloured, on an Egyptian painting in the Musée of the Louvre.
 [[Didron.v1.ch02.p0228]]
 
 The nimbus was in frequent use, also, among the Greeks and Romans. In fact, in the paintings found at Herculaneum, Circe, appearing to Ulysses, is depicted wearing a nimbus precisely as the.Virgin Mary and saints are usually represented in Christian art. The sorceress is thus drawn, adorned with the glory, at the moment when Ulysses, sword in hand, attempts to force her to restore his companions, who had been transformed by her sorceries into hogs, to their proper form. A Cassandra and a Priam; three guests seated at a table, in a triclinium,t all of which are painted in the Virgil of the Vatican; § a woman on a Greek vase, engraved in the “ Antiquité Expliquée’”’ of Montfaucon; various personages painted on Greek vases, in the collection of the Louvre; the bust of the Emperor Claudius; || the Emperor Trajan sculptured on the arch of Constantine,
-
-[[Didron.v1.ch02.p0229]]
-
-$ Montfaucon (Antiquité Expliquée, tom. xiii., pl. 35, p. 84,) takes this woman for Proserpine; everything concurs to prove that she is intended for Diana, or, rather, for the Moon, the Goddess of Night. See, in fact, Seroux d’ Agincourt (Recueil de Fragments de Sculpture antique en terre cuite, pl. 28); and in L’ Atlas Allemand de la Symbolique de Creuzer, pl. 44, a representation of the Sun and Moou, each in a car drawn by four horses, and rising from the sea, to give light to the world. The Moon, whose horses are guided by the winged genius of Sleep, has the same nimbus, the same tournure and costume, and is of the same age as the Proserpine of Montfaucon. The Sun has a nimbus like the Moon, and a profusion of short rays emanate in the form of elongated pearls, from several circular cordons or rings. See, again, in the Musée Charles X., salles Étrusques, one of the large Greek vases placed on a marble table in the centre of the hall.
-
-[[Didron.v1.ch02.p0230]]
-
-|| Antiquité Expliquée, tom. v. p. 162.
-
-[[Didron.v1.ch02.p0231]]
-
-% The arch of Constantine is enriched with the spoils of that of Trajan, who is represented in bas-relief offering a sacrifice to Apollo. Trajan has around his head a circle of luminous gold, such as was formerly placed by painters on
 
 [[Didron.v1.ch02.p0232]]
 

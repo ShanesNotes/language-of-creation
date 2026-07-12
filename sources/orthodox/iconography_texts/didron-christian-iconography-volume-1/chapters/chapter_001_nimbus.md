@@ -216,10 +216,6 @@ Glass Painting of the x1rcent. St. Rémi. Rheims.
 
 with prolongations, formed ordinarily either by straight or wavy lines. Sometimes, as at St. Rémi of Rheimst, two sunflowers are inserted in the outer circle of the nimbus, this plant being considered in the vegetable kingdom
 
-[[Didron.v1.ch01.p0052]]
-
-++ From a stained glass window in the apse in the Tribune, dating from the twelfth century. It represents the Blessed Virgin and St. John the Baptist, standing beside Christ on the Cross, and bewailing the agony of the Redeemer. Both Mary and St. John wear the nimbus, and, from the top of each nimbus, rise two sun-flowers, the stalks crossing each other. The head here given is that of St. John. This idea is curious in itself, and reminds us of those Egyptian figures, from the heads of which two lotus-flowers rise in a simila manner. The great work on Egypt is full of such figures.
-
 [[Didron.v1.ch01.p0053]]
 
 as symbolic of the sun or of the light, of which the sun is the source. It here forms a sort of double feather surmounting the symbolic headdress.
@@ -311,10 +307,6 @@ Sometimes of the entire disk, only the rays or cross lines that divide the field
 [[Didron.v1.ch01.p0075]]
 
 When these intersecting lines have the form of luminous rays, they often spread and approach so nearly as almost to re-compose the disk; the rays, however, that issue from the temples and the summit of the head or brow, are longer
-
-[[Didron.v1.ch01.p0076]]
-
-++ This drawing, which is copied from the “ Biblia Sacra,” No. 6829, represents the persons of the Trinity creating Adam, whom they appear to raise from the ground. The Holy Spirit is in the form of a Dove, and has the cruciform nimbus, as well as the other two persons. This form of nimbus is a valuable archeological characteristic, and the invariable attribute of Divinity.
 
 [[Didron.v1.ch01.p0077]]
 
@@ -463,10 +455,6 @@ It seems doubtful whether it can actually have been intended to decorate the fie
 [[Didron.v1.ch01.p0113]]
 
 The propriety of the Redeemer being represented with a nimbus thus decorated, is sufficiently obvious: but why should it be worn also by the Father and the Holy Spirit? It is as if they wore the badge and insignia of the Son, which would not be very consistent. Besides, the halo
-
-[[Didron.v1.ch01.p0114]]
-
-*
 
 [[Didron.v1.ch01.p0115]]
 
@@ -740,10 +728,6 @@ I would mention, as instances of the latter style, an old carving on ivory, in t
 
 In the drawing on the following page, taken from a fresco in the Roman catacombs, || our Saviour is represented beardless, seated between the two apostles St. Peter and St. Paul, who are standing; the nimbus of our Saviour is plain,
 
-[[Didron.v1.ch01.p0183]]
-
-## || Roma Sotterranea, p. 475. _
-
 [[Didron.v1.ch01.p0184]]
 
 ## OF GOD.
@@ -791,10 +775,6 @@ Commentators having asserted that these three persons represented the divine Tri
 [[Didron.v1.ch01.p0195]]
 
 ideas have, in many cases, been adopted by Christian Art; it is not unlikely that these ideas were, in the first instance, borrowed from the Jewish faith; and Christianity, in reclaiming them from the Pagans, merely entered into possession of her own birthright.
-
-[[Didron.v1.ch01.p0196]]
-
-_ + These figures are scrupulously correct as copies, but the original drawing
 
 [[Didron.v1.ch01.p0197]]
 
@@ -1120,10 +1100,6 @@ The exceptions to this rule are very numerous, and most frequently these three a
 
 The persons of the Old Testament, particularly in the East, have all a nimbus, like the saints of the New Testament.
 
-[[Didron.v1.ch01.p0278]]
-
-## F 2
-
 [[Didron.v1.ch01.p0279]]
 
 In the West the Jewish kings, patriarchs, judges, and prophets are far less honoured. Jacques de Voragine, in the “ Legenda Aurea,” says that none of the festivals of the Old Testament saints are observed, except that of the Holy Innocents, who suffered for Christ: of the Maccabees,. whose patience and courage under torture and suffering are proposed as examples for Christians; and lastly, of St. John the Baptist, because he forms a link between the Old Testament and the Gospel.* No festivals are kept for Adam, Abel, Noah, or Abraham, nor for Moses, Samuel, David, or Isaiah; they are not called saints, they do not act as patrons, and their names are seldom selected for baptismal names. In Litanies, where the saints of Christendom are enumerated one by one, the people of the West are content to mention the Old Testament saints en masse. “ All ye patriarchs, all ye prophets, pray for us!’’ It is not thus in the Hast, either in Greece or in Asia; there they say St. Abraham, St. Isaac, St. Jacob, St. David, St. Solomon, and St. Isaiah. When an infant is baptised, biblical names are as frequently given as evangelical; it may even be affirmed that biblical names are held in greater favour in the East, and frequently preferred to others.
@@ -1183,10 +1159,6 @@ with his name written in Greek characters, “6 aytos Iodvyns 6 Ipodpouos,””
 [[Didron.v1.ch01.p0293]]
 
 St. Joseph, the foster-father of Christ, usually has the nimbus;+ still he is, in some instances, represented without it;¢ in the cloister of the choir of Notre Dame de Paris, for instance, and on a glass painting in Notre Dame de Chartres, at the extreme end of the apse. The Virgin Mary has a circular nimbus, frequently too, magnificently ornamented.§ The Virgin, the mother of God, that created being who in the worship of the middle ages, was assimilated as closely as possible with the supreme Creator and the divine Son, has rays, emanating not only from the head but also from the body and hands. She has not a cruciform nimbus, the cross rays being reserved solely to Divinity,||
-
-[[Didron.v1.ch01.p0294]]
-
-|| The cruciform nimbus, (quoted above, p. 50,) given to the infant Mary at her entrance into the world, in the missal of St. Magloire, is an isolated instance, and probably an error of the miniaturist,
 
 [[Didron.v1.ch01.p0295]]
 
@@ -1687,10 +1659,6 @@ The crown is an insignia of civil power, borne by the laity; the nimbus is eccle
 [[Didron.v1.ch01.p0419]]
 
 The Pagans, as has been already said, were familiar with the use of the nimbus, but it has been most frequently and constantly employed by Christians, and with the most varied and significant application. From the fifth or sixth century of the Christian era down to the present time the
-
-[[Didron.v1.ch01.p0420]]
-
-++ M. de Sommerard has in his possession a valuable manuscript covered with plates of ivory; these plates are fixed in a framework adorned with filagree work, and rich precious stones, unpolished. The Crucifixion is sculptured on one of these plates of ivory, and above it is seen a hand issuing from the clouds; it is the hand of God the Father presenting a crown to the divine martyr.
 
 [[Didron.v1.ch01.p0421]]
 

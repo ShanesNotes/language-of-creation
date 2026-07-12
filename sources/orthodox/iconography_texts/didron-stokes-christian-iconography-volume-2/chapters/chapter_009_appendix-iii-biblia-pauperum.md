@@ -1,5 +1,5 @@
 ---
-title: Appendix III: Text of the Biblia Pauperum
+title: 'Appendix III: Text of the Biblia Pauperum'
 author: Adolphe Napoléon Didron; completed by Margaret Stokes
 work: Christian Iconography, Volume II
 source: Internet Archive public-domain scan/OCR derivative
@@ -208,10 +208,6 @@ Vs. 1. — Jacob fled from his father's roof through fear of his brother.
 
 Vs. 2. — Daniel escaped from the snares of Saul by Michal's aid. Vs. 3. — The child Christ fled from the cruel wrath of Herod.
 
-[[DidronStokes.v2.ch09.p0050]]
-
-♦ " They shall bow themselves down at the soles of Thy feet." (Authorised Version.)
-
 [[DidronStokes.v2.ch09.p0051]]
 
 Gen. xxvii. 42, 43. — It may be read in Genesis (chap, xxvii.) that when Eebecca, mother of Esau and Jacob, heard what would in time come to pass, and that Jacob would be killed, she herself sent her son Jacob from his own land. Which thing prefigures well the flight of Christ into Egypt, whom Herod sought to destroy after His birth.
@@ -316,10 +312,6 @@ Prov. xxviii. 15. — " As a roaring lion and a hungry bear, so is the wicked ru
 
 Hosea viii. 4. — " Kings have reigned, and not by me." *
 
-[[DidronStokes.v2.ch09.p0077]]
-
-• In the Biblia Pauperum this verse is rendered " Cristi regnaverunt et non ex me."
-
 [[DidronStokes.v2.ch09.p0078]]
 
 Return from Egypt.
@@ -356,10 +348,6 @@ We read in the fourteenth chapter of Exodus (v. 23), that Pharaoh, when he was p
 
 Isa. xiL 3. — " Therefore with joy shall ye draw water out of the wells of salvation."
 
-[[DidronStokes.v2.ch09.p0087]]
-
-♦ This verse has not been identified with any passage in Hosea.
-
 [[DidronStokes.v2.ch09.p0088]]
 
 I
@@ -371,10 +359,6 @@ I
 [[DidronStokes.v2.ch09.p0090]]
 
 Ezekk xxxvi. 25. — " Then will I sprinkle clean water upon you." We read in the thirteenth chapter of the book of Numbers that the messengers who were sent to explore the Land of Promise, when they returned, brought a cluster of grapes on a staff; and when they had crossed the Jordan, they brought it as a proof of the fruitf Illness of the land: which signifies that, if we wish to enter the heavenly kingdom, we must first pass through the waters of baptism.
-
-[[DidronStokes.v2.ch09.p0091]]
-
-^Ps. Ixviii. 26. — *' Bless ye God in the congregations, even the Lord from the fountain of Israel."
 
 [[DidronStokes.v2.ch09.p0092]]
 
@@ -1704,10 +1688,6 @@ John Baptist winged Emp. Henry H.
 
 Pope Paschal,,
 
-[[DidronStokes.v2.ch09.p0424]]
-
-$ Ed. Rome, 1636. p. 627.
-
 [[DidronStokes.v2.ch09.p0425]]
 
 H See Musee Egyptien, Louvre; The Zodiac of Denderah; Atlas des Religions de VAntiquite; Peintures et Ornements des Afanuscrits, being one among a collection of treatises (MS. de la Bibliotheque Roy ale fonds de St. Germain).
@@ -1731,10 +1711,6 @@ circ. 1300
 [[DidronStokes.v2.ch09.p0430]]
 
 12th or 14th cent. circ. 800
-
-[[DidronStokes.v2.ch09.p0431]]
-
-X Atlas, pi. 19, No. 103.
 
 [[DidronStokes.v2.ch09.p0432]]
 
@@ -2196,10 +2172,6 @@ Ibid. 12th cent.
 
 ## A.D. 1358 i 301
 
-[[DidronStokes.v2.ch09.p0547]]
-
-j
-
 [[DidronStokes.v2.ch09.p0548]]
 
 circ. 1350 304
@@ -2207,10 +2179,6 @@ circ. 1350 304
 [[DidronStokes.v2.ch09.p0549]]
 
 ## ... I 306
-
-[[DidronStokes.v2.ch09.p0550]]
-
-t Similar subject at Rheims (^Divine Liturgy), also in MS. du Duo d'Anjon, Lavall, 127 in Bibl. Nat. Origin of Raphael's Disputa. See p. 231, supra.
 
 [[DidronStokes.v2.ch09.p0551]]
 

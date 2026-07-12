@@ -68,14 +68,6 @@ was not three hundred years old: it had been loaded with notes written by himsel
 
 " In the suburb of the town the wife of bishop Namatius built the basilica of St. Stephen.^ And, as she would fain adorn it with pictures, she used to hold a book on her knees, reading thereout stories of the deeds of the men of old and pointing out to the painters what they should set forth on the walls. Now on a certain day it came to pass that as she sat in the church and read, a poor man drew nigh to pray. And beholding a woman robed in black raiment, and already stricken in years, he took her for one of the needy, and drawing forth a cake of bread, he placed it in her lap and went away. But she, despising not the gift of the poor man, who had not recognised her rank, accepted the bread, and thanked him. And she placed it before her on her table, and every day she used it for the prayer of benediction, until no more thereof remained."!
 
-[[DidronStokes.v2.ch06.p0015]]
-
-f Sic Regm. Picturas in ecclesiis memorat passim Gregorius ut lib. vii. cap. 36, lib. x. cap. ult., &c.
-
-[[DidronStokes.v2.ch06.p0016]]
-
-X The church of St. Stephen, in which the incident related above
-
 [[DidronStokes.v2.ch06.p0017]]
 
 It is probable that tbe book Tised on tbis occasion by Namatia was a manual somewbat like tbat of tbe monk Dionysins in its original form, and may very possibly bave been of Byzantine origin.* In tbe early miniature paintings of France sacred subjects are constantly treated in accordance witb tbe directions given in tbis Greek Manual. Tbis is especially manifest in tbe Menologium of Basil II. Even were tbe miniatures berein contained
@@ -260,14 +252,6 @@ These subjects may still be seen repeated witb little variety on the walls of th
 
 It is on the walls of these catacombs that we are to seek the origins of Western Christian Art, and the first imagewriting of our religion. These images are held to date from, or to have been copied from works of, the second to the eighth century. They closely resemble antique painting in form and mode of conce23tion, and follow the heathen art of Rome gradually, as it degenerates into stiffness and want of form. The painting on the walls of Pagan buildings and tombs, as we learn from Maitland, J is subservient to decorative purposes, and the whole is subordinated to a particular colour on the walls. Landscapes, for instance, are painted brown on brown, green
 
-[[DidronStokes.v2.ch06.p0063]]
-
-t Eoma Sotteranea, J. S. Northcote and W. R. Brownlow, part. ii. p. 48.
-
-[[DidronStokes.v2.ch06.p0064]]
-
-X Church in the Catacombs, C. Maitland, M.D., p. 156.
-
 [[DidronStokes.v2.ch06.p0065]]
 
 0 2
@@ -300,21 +284,9 @@ logical sequence is preserved in the events of onr Lord's life, chosen for antit
 
 The first six scenes are devoted to the story of the miraculous conception and birth of Christ and the message to the Magi, proclaiming the breadth and universality of the scheme of redemption. Next comes the act in the Virgin's life that signifies her humility and obedience to law. In the scenes selected from the life of Christ after baptism, we have a sequence of symbolic acts that correspond with the phases through which the Christian soul passes in the warfare with evil, and the extension of its power, as one victory after another is gained, till life eternal is restored. Close following on the dedication of his life to His Father's cause * comes the divine strife of the moral and spiritual with the physical man; f and, consequent oi? the victory gained, is the power to bid the dead J become a living soul — the power to transfigure the thought of death itself to joy.§ Penitence sits in peace at those feet she has bathed in her tears, || and the temple is cleansed. If These are the five acts into which the mission of Christ is condensed. Then the narrative is resumed; the passion, death, and resurrection — the conspiracy, betrayal, distrust, judgment, profanation, self-ofiering, sacrifice, and the
 
-[[DidronStokes.v2.ch06.p0073]]
-
-f The Temptation of Christ.
-
-[[DidronStokes.v2.ch06.p0074]]
-
-J The Raising of Lazarus.
-
 [[DidronStokes.v2.ch06.p0075]]
 
 IJ Mary Magdalene at the feet of Christ.
-
-[[DidronStokes.v2.ch06.p0076]]
-
-^ Christ ciriving out the money-changers from the temple.
 
 [[DidronStokes.v2.ch06.p0077]]
 
@@ -388,18 +360,6 @@ accompanies each picture. The author who conceived this book and wrote these ver
 
 It is certain that this book, which appeared in MS. long before the invention of printing, was formerly called Biblia Pauperum, as it consists of a codex of the twelfth or thirteenth century, but containing only 38 figures, in the library of Wolfenbiittel.
 
-[[DidronStokes.v2.ch06.p0095]]
-
-f A measure much used by writers in the middle ages. It consists of a Latin hexameter, of which the last foot rhymes with the end of the first hemistich.
-
-[[DidronStokes.v2.ch06.p0096]]
-
-X In an old copy of the xylographic Biblia Pauperum at Florence, there is a Latin entry to the effect that St. Ansgar wrote this book for the conversion of pagans, and that it was entirely composed of signs. The first manuscript copy of which there is any authentic description was written in the old Saxon-Danish tongue. Bircherodius had seen a part of this MS. and thus describes it: "I was recently told that a certain man living in the country had a refectory hung with elegantly figured parchments. I sent thither and obtained the same to the number of eleven and in the form of full folio. The leaves were adorned on each side with figures satisfactorily large, and most beautiful Bible stories in all colours in every page, types from the Old Testament of several subjects, with the antitypes out of the New, and the prophecies relating to them: in this order, above are seen two, and below also are two prophets of the Old
-
-[[DidronStokes.v2.ch06.p0097]]
-
-of Corbey in Germany, born a.d. 801, who, in the reign of the emperor Louis the Pious was sent on a mission to the Danes.
-
 [[DidronStokes.v2.ch06.p0098]]
 
 The texts referred to accompany the drawings of the subjects, which are arranged in three compartments on each page, the j^ictures being set in an architectural framework. The subject taken from the Life of Christ, i.e. the antitype, being in the centre, the types from the Old Testament are placed at each side, with two figures of prophets and psalmists above and below. The Leonine verses on scrolls winding through the composition explain the subjects. The architectural disposition of the triptych containing these designs suggests the idea that they were intended for pattern books for the painters of church windows or decorators of cloistered walls. When Ugolino da Sienna and Pisano worked in the Duomo d'Orvieto it is very plain that they followed the general plan laid out for them in some such works, as well as did the sculptors in San Miniato in Florence, and Santa Maria, a small and now disused basilica erected in the sixth century at Toscanella, N.W. of Rome.
@@ -468,14 +428,6 @@ question is of no little weight in tlie history of Christian iconography, when w
 
 In France, as in Italy, mural painters sought in manuscript miniatures for their designs.f In Pisa, whence the
 
-[[DidronStokes.v2.ch06.p0115]]
-
-t Jean Costa in France was favourite painter of King John. He began to work in 1349. He worked alone, leaving nothing to his pupils. He sought in manuscri])t miniatures for models for his mural paintings. Miniatures were too often taken as models by mural painters, hence a dryness and minute detail in these life-size subjects which should only characterise miniatures. France was especially the home of miniature painting. Dante
-
-[[DidronStokes.v2.ch06.p0116]]
-
-» Kugler, Ilandhoo ':, p. 20, refers to the Bible of St. Paolo fuori le mure, i)reserved inSanCalisto in Trastevere See D'Agincoui't, Feinture, pp. 40-45.
-
 [[DidronStokes.v2.ch06.p0117]]
 
 ## MINIATURE PAINTING. 207
@@ -496,10 +448,6 @@ Some Italian schools took their origin, without any- Byzantine aid or example, f
 
 makes illumination an entirely Parisian art. However, there is very noble design in some Italian illuminated books. It is probable that Dante was familiar with some such text as that of the Biblia Fauperum, since in the series of sculptures described by him among the bas-relief on the second cornice of Pui'gatory were the subjects forming part of that series. The Annunciation, The Ark drawn to the house of Obed-edom, David dancing before the Ark, Michal deriding David, which he tells us were
 
-[[DidronStokes.v2.ch06.p0122]]
-
-*' so exactly wrought
-
 [[DidronStokes.v2.ch06.p0123]]
 
 With quaintest sculpture, that not there alone
@@ -511,10 +459,6 @@ Had Polycletus, but e'en nature's self
 [[DidronStokes.v2.ch06.p0125]]
 
 Been shamed." * A record of this painter exists in a parchment dated 1346, and examples of his work may be seen on the front of the great altar of St. Mark's and in the Sacristy of the Padri Conventual! at Vicenza, dated 1333. See Lanzi, vol. ii. p. 77.
-
-[[DidronStokes.v2.ch06.p0126]]
-
-t Giotto began by studying the art di minio^ i.e. the art of painting with a peculiar red colour early applied to the ornamenting and illuminating of MSS., hence the derivation of the word miniature, and oiie of the minor peculiarities which difterentiates his work from that of the Byzantine schools is the adoption of this delicate pale red in place of the darker tints of the former school.
 
 [[DidronStokes.v2.ch06.p0127]]
 
@@ -535,14 +479,6 @@ A volume containing a hundred miniatures, examples of Italian Art in the thirtee
 [[DidronStokes.v2.ch06.p0131]]
 
 In Germany the number of artists whose names are said to be connected with the Speculum and Bihlia
-
-[[DidronStokes.v2.ch06.p0132]]
-
-f See in the Sacristy of the Vatican the representation in miniature of the Acts of St. Peter and St. Paul, with some representations of the lives of our Saviour and various saints.
-
-[[DidronStokes.v2.ch06.p0133]]
-
-X Lord Lindsay, vol. ii. p. 121.
 
 [[DidronStokes.v2.ch06.p0134]]
 
@@ -640,14 +576,6 @@ the temple is found in the person of Semiramis. In the myth of this Queen of the
 
 "It is related in Medrasc that Moses, whom, when he was three years old, Bathiah, the daughter of Pharaoh, had taken from among the rushes, in the presence of Pharaoh and the Magi, took the crown from Pharaoh's head and
 
-[[DidronStokes.v2.ch06.p0158]]
-
-t Mr. Sayce observes in a note to the editor, " It is very curious to find Semiramis representing the Virgin. In the Pseudo-Lucian's treatise De I)ea Syria, Semiramis is given as the name of the Syrian Venus worshipped in the great temple of Hierapolis (the town which succeeded to Carchemish)."
-
-[[DidronStokes.v2.ch06.p0159]]
-
-X See Mirahilirt Romx. Scholastic History.
-
 [[DidronStokes.v2.ch06.p0160]]
 
 ## THE CHOICE OF THE CHILD MOSES. 213
@@ -675,10 +603,6 @@ chosen from Christian mythology, being the Fall of the Egyptian Idols before the
 [[DidronStokes.v2.ch06.p0166]]
 
 7. 'Ihe voluntary sacrifice of Codrus, king of Athens, is one of the three types of the Crucifixion of Christ. It is a tradition connected with the expedition of the Peloponnesians against Athens after the conquest of Peloponnesus by the Dorians. When the good king saw his city surrounded by the enemy, he took counsel of the god Apollo as to how his city might be saved, and the answer given by the oracle was that he, the king, must die for the city. This he resolved to do, and he rode forth alone so that the enemy might see him and slay him. But the Dorians had heard of the oracle, and knew that if they slew the king, the city would be lost to them. Therefore they allowed Codrus to pass on and return through the gates unhurt. Then Codrus divested himself of his kingly garments, and put on poor and vile clothing. He then issued forth from the city again, and his enemies, not recognising the king, thus disguised as a beggar, attacked and slew him before the city walls.f
-
-[[DidronStokes.v2.ch06.p0167]]
-
-f See Pausanias, vii. 25, English translation, ed. 1794, vol. ii, 366, chap, lii., vol. iv. 5, chap. Ivii. 2; see Lycophr. 1388, and Tzetzes' note; Herod, v. 76; Leoc. 20, sects. 194, 196; Veil. Pat. i. 2; Justin, lib. ii. 5, &c.; Strab. xiv. p. 633.
 
 [[DidronStokes.v2.ch06.p0168]]
 
@@ -743,10 +667,6 @@ This custom bears upon the Buddhist veneration for the print of Adam's foot upon
 [[DidronStokes.v2.ch06.p0183]]
 
 We have already shown that the miniature ]3aintings illustrating these Italian Mirrors of Salvation and of the Holy Virgin, are characterised by the same simplicity and human interest which distinguish the mural painting of the school of Giotto. Touches of nature appear in these works, indicating the awakening of human and kindly sympathies, through the influence of which Western Art freed itself at last from the trammels of Byzantinism. The slavish adherence of the later Greek Church painters to the methods laid down in their Manual, resulted in a stony stiifening of forms which were only copies from copies, and faces whose original wistful sadness was replaced in the copyist's hands for a vacant stare. The system of the thirteenth century in Italy led to very difierent results, for, while it still prescribed the choice and grouping of subjects, so as to subserve to a great religious dramatic scheme, yet it left the artist free to turn to nature for his models. And, only intent on the moral significance of the sacred story he was to relate, he sought for his models and backgrounds amid the daily life and scenery of his own home, just as he found the inner realities he was to symbolize by introspection of his own means, an introspection which it is the peculiarity of the artistic nature to indulge in, even in moments of all but the most disturbing passion, and to draw thence materials for art. I So it was the habit with our old English poets
-
-[[DidronStokes.v2.ch06.p0184]]
-
-X These remarks, as 1 learn from my friend Dr. Waldstein, may also apply to the days of great art in Greece. There the heroes of Homer are
 
 [[DidronStokes.v2.ch06.p0185]]
 
@@ -831,10 +751,6 @@ The great book of Nature once opened, a wider and still more magnificent Iconogr
 [[DidronStokes.v2.ch06.p0205]]
 
 As Science and History grew with Philosophy, so the necessity of arrangement of these branches of human ideas led to the great encyclopaedias of the Middle Ages which embraced the whole scheme of Nature. The v\ork, compendium, or abstract in which this scheme was epitomized, was still termed a mirror — in allusion, doubtless, to that image of St. Paul, when he says, " We now see in a mirror darkly." Hugo de St. Victor writes on this (a.d. 1150): "For now we see in a mirror darkly f [in an enigma], but then face to face. To see in a glass is to see an
-
-[[DidronStokes.v2.ch06.p0206]]
-
-f We must remember, if we would understand this passage, that the mirrors of the ancients were of bronze or polished metal.
 
 [[DidronStokes.v2.ch06.p0207]]
 
@@ -931,10 +847,6 @@ the right, the scenes after death and the history of the Invention of the Cross 
 [[DidronStokes.v2.ch06.p0230]]
 
 Before passing on to the iconographical systems illustrating the Christian scheme followed by the artists of the culminating period in Christian Art, it will be well to look back on the ground we have trodden, and where we have striven to indicate the origins of much in the highest period of Art, the history of whose development we have hitherto neglected. We have found in the first instance that the scheme of the Byzantine painter was a chronological abstract of the Hebrew Scriptures and New Testament; secondly, that the Catacomb Christian painters' scheme was symbolic and sacramental; thirdly, that the texts of the Bihlia Pauperum, and Mirror of Human Salvation, were a complete series of scenes from the life of (^hrist, selected for their symbolic signification, which was explained by types from antiquity; fourthly, that the artists of the French cathedrals enlarged their horizon, and their scheme was, to present a Mirror of the Universe, of Nature, Science, and Human History. The final scheme was that attempted in the Vatican, and most fully worked out on the walls and in the ceiling of the Sixtine Chapel by Michael Angelo and his predecessors. On the north and south walls of this building the wonders of the Old and New Law were to be displayed in eighteen scenes. Moses being the embodiment of the Old, Jesus Christ of the New. On the ceiling, the Mirror of Human Salvation was displayed, the scheme which we may say formed the plot of the Divina Commedia of Michael Angelo. f
-
-[[DidronStokes.v2.ch06.p0231]]
-
-t The artists employed on the scheme of the Old and New Law were Perugino, Luca Siguorelli, Sandro Botticelli, Cosimo Koselli, D. Ghirlandaio, and Cecchiuo Salviati.
 
 [[DidronStokes.v2.ch06.p0232]]
 
@@ -1055,10 +967,6 @@ Isaiah. Libyan Sibyl.
 [[DidronStokes.v2.ch06.p0261]]
 
 Daniel.
-
-[[DidronStokes.v2.ch06.p0262]]
-
-## t In the Byzantine Manual series. J In the Byzantine Manual
 
 [[DidronStokes.v2.ch06.p0263]]
 
@@ -1244,10 +1152,6 @@ A comparison of the dates marking distinct epochs in the history of the arts of 
 
 In a series of lectures delivered in La Sorbonne by M. Magnin (1834-5), this author referred to various illustrations of the drama, both pagan and Christian, to be found among the sculptured and painted monuments of mediaeval art in the south of France, f At Autun, M. Didron found a representation of a scene in a tragedy of Terence on the front porch of a building in that town.
 
-[[DidronStokes.v2.ch06.p0309]]
-
-t See Annales Arch. vol. vii. p. 303.
-
 [[DidronStokes.v2.ch06.p0310]]
 
 ## MYSTERY PLAYS.
@@ -1263,10 +1167,6 @@ Fig. 231.— MIXtATURE XIV. CENT., BIBL. KAT. PARIS, FOXDS LATIN NO. 5036.
 [[DidronStokes.v2.ch06.p0313]]
 
 by M. Didron to correspond in a remarkable manner with the directions for the mise en scene of the drama itself given in another ancient MS. found by M. le Baron de Girardot.f Jt illustrates the following incident in the drama. Dionysius has suffered martyrdom in company with his friends Rusticus and Eleutherius, and angels have borne their souls in a mantle up to Heaven. Regulus,
-
-[[DidronStokes.v2.ch06.p0314]]
-
-t Bibl. Nat. No. 5286, Ancien fonds Latin, folio 51. Ann. Arch, xiv. 16.
 
 [[DidronStokes.v2.ch06.p0315]]
 
@@ -1344,10 +1244,6 @@ We should study such works as these mediaeval stage directions, published by Did
 
 peai-ls, and with stole and pastoral staff, while in the scenes of the Nativity the Magi wore the costly dress of the knights and merchants of the time, rare foreign stuffs and velvet coats trimmed with fur, while the ordinary wore the costumes of citizens and peasants with pointed shoes and head-circlets of tinkling bells, all of which details are to be seen repeated in the miniatures of the early French and Italian MSS.
 
-[[DidronStokes.v2.ch06.p0334]]
-
-f See Walker, Drama in Italy, p. 49. In the person of Leo Baptists Alberti we find one who was dramatist, painter, sculptor and architect. His comedy of " Philodoxeos " appeared in his twentieth year. See Walker, ib. p. 32.
-
 [[DidronStokes.v2.ch06.p0335]]
 
 ## INFLUENCE OF THE DEAMA. 243
@@ -1423,14 +1319,6 @@ M. Durand is of opinion that the church in which this mosaic was found is of the
 [[DidronStokes.v2.ch06.p0353]]
 
 In the association of this subject with that of Goliath and David, a parallel is clearly drawn in early Christian art, between the deeds of the hero of Hebrew Scripture and that of the Greek mythology; and the study of a pavement such as this, along with the records we possess of those of Sta. Maria Maggiore at Vercelli (Lalande, Voyage en Italie, vol. i., p. 265), of the year 1040, and San Miniato, a.d. 1207, is interesting as pointing to the origin of that passage in the " Purgatorio " of Dante, canto xii., where the poet treads a pavement wrought with like symbolic forms, both pagan and Christian. Didron was the first writer we know of who drew attention to the resemblance between this description of Dante's and the older portion of the pavement of Siena cathedral, t The path of Dante leads from the purgatorial gate, up the Mountain of Healing, on the summit of which is the celestial Paradise, where he is met by Beatrice; and this portion of the pavement he describes, is at the turn in the way leading from the first to the second ledge, or cornice by which the steps in his ascent are marked. The path of the mosaic master on the floor of Siena cathedral, leads up the nave of the building from the porch to the gate of the sanctuary, where the pilgrim is met by the female form,
-
-[[DidronStokes.v2.ch06.p0354]]
-
-f St. Savin. Sur le pave, une mosaique de pierres blanches et noirs offre les signes du zodiaque avec les inscriptions latines et en caractferes remains, mais que les archeologues et quelques mosaistes savants attribuent aux artistes grecs venus a Venise dans vii^ siecle. Valery, Voyages en Italie^ ed. de Bruxelles, vol. i. liv. ii. ch. x. p. 27.
-
-[[DidronStokes.v2.ch06.p0355]]
-
-X See Vasari, ed. Bohn, i. 241-244; iv. 137, and note.
 
 [[DidronStokes.v2.ch06.p0356]]
 
@@ -1527,10 +1415,6 @@ Thus, he continues, the shield of Achilles, in Homer's 18th book of the Hiad, is
 [[DidronStokes.v2.ch06.p0379]]
 
 In another, the City of War, which is besieged by two armies, " on the wall there stood, to guard it, the dfear wives and children, and with these the old men, but the rest went forth, and their leaders were Ares and Pallas Athene, both wrought in gold, and golden was the vesture they had on." They lie in ambush, and presently come the cattle, and with them two herdsmen, playing on pipes, that took no thought of guile. The assailants fly to arms. A battle ensues, and strife. Tumult and fell Death
-
-[[DidronStokes.v2.ch06.p0380]]
-
-t See Annales Arch. vol. x. pp. 2, 16.
 
 [[DidronStokes.v2.ch06.p0381]]
 

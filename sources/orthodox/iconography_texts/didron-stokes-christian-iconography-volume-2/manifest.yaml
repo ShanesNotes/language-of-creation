@@ -49,35 +49,35 @@ raw_files:
   role: parallel_copy_cc0_rights_evidence
 cleaned_files:
 - path: chapters/chapter_001_trinity.md
-  sha256: 17ae66d448ace83d3f65d76caa67da1a99b78c4a43d37efe446e19e2e8c61638
-  bytes: 155202
+  sha256: b0f48a40ec502599372900fd8b439c769e0e46a0c2cad8089ef0d471595274ba
+  bytes: 147838
 - path: chapters/chapter_002_angels.md
-  sha256: 63ea1a837e1210b941b3353be6ed924baed602349da38b64c0f88155e70cba8a
-  bytes: 45898
+  sha256: 4b3a059f5ab734aab83025a170e1770b44feb487acc5b90d1ce61d4d3682bc99
+  bytes: 45540
 - path: chapters/chapter_003_devils.md
-  sha256: 7600a2eec79e3c3eca433bc91726a2c3756f51240180ced79335a4643f42a934
-  bytes: 72491
+  sha256: ff574092940e9c01bc5cf31a58259addf4870ec309ae05eb86b9e5aa68a92322
+  bytes: 69224
 - path: chapters/chapter_004_death.md
-  sha256: e3b05afd0224816f88aa0ba0e9b671e84e08d8124872e133b8f09eda787da858
-  bytes: 27492
+  sha256: 498fd39179cef52abad19f89441fc9164c63390e9f921c6e0e66cb4bc3aee030
+  bytes: 26229
 - path: chapters/chapter_005_soul.md
-  sha256: d281a739666d40fe9de0dc39d4b12195ceab552cae60496525bd037115e9e811
-  bytes: 23838
+  sha256: d9a88879074827a3bd3f5348db2a0a90242443be873045564b21ab14a2c99244
+  bytes: 22414
 - path: chapters/chapter_006_christian-scheme.md
-  sha256: 36e0a462d100020eca8194de8bacaea20e026341ccf66d4df16d0dd06893de3d
-  bytes: 140752
+  sha256: 4db963f80d6318e4676a3e9d849c13a68c05138a23605fd61d4228c13edc12b9
+  bytes: 135103
 - path: chapters/chapter_007_appendix-i.md
-  sha256: fce9b50e5ccd91bf645e6697eb81327b7e710d1808ff7f383991c90b95a3e6df
-  bytes: 18600
+  sha256: 5ae1f17c2f0c374c245616123fa4ade583677206cb250a70f6ef8e5d777773d3
+  bytes: 18178
 - path: chapters/chapter_008_appendix-ii-byzantine-guide.md
-  sha256: c2bfb203b6ef68f7680a9423722ddfaccdf6e4b43942ed9cfaf1a1352ce34f79
-  bytes: 316619
+  sha256: a8f1c6ee1b90aa3cf766a8c955dc2eb030ce5c2b5c76ec1a69e1d72df888fef0
+  bytes: 297798
 - path: chapters/chapter_009_appendix-iii-biblia-pauperum.md
-  sha256: 7529611da8fe9386ced6860251905ad42feca35d0bc99130293b12b9d54e9fbe
-  bytes: 104204
+  sha256: 12c1b0d95d77b306bcd4a42168cac25fff1ed7881a38c774fba09323740d87c3
+  bytes: 103398
 - path: notes.md
-  sha256: a6fc036b4e4cbd67935d0f1cf6fe93838845dc5b9bc4c52daf77de0af8959ebe
-  bytes: 3173
+  sha256: 0edaa18d284b952866f7038974f77d51fc4936c18f56590026d92006f4d4116e
+  bytes: 41905
 cleanup_status: cleaned
 cleanup_operations:
 - public_domain_scan_and_ocr_downloaded

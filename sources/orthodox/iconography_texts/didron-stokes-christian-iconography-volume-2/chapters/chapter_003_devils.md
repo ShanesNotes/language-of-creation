@@ -168,10 +168,6 @@ Fig. 169.— PERSONIFICATION OF RIVER.*
 
 like a sick man upon the sharp stones, the earth trembles, when he foams at mouth and drops his poisonous spittle on the ground, his nerves are convulsed, and the earth quakes. Among Christians, the ardent southern imagination of France personifies the inundations and caverns of the Ehone in the monster of the Tarasque.f So when Christianity expelled Vulcan, the Cyclops, and the Giants from Etna and the Lipari islands, it was only to make room for
 
-[[DidronStokes.v2.ch03.p0040]]
-
-t On the River Symbols of Antiquity, see Annales Archeol. torn. ix. pp. 107-8.
-
 [[DidronStokes.v2.ch03.p0041]]
 
 ## I 2
@@ -195,14 +191,6 @@ I now have to treat of the authors of conflagrations (incendiaries) in the histo
 [[DidronStokes.v2.ch03.p0046]]
 
 "One day," writes Frodoard, an historian, bom at Epernay in 894, and who wrote the history of the Church of Rheims — " one day St. Eemi, Archbishop of Rheims, was absorbed in prayer inside a little church in his beloved town. He thanked God for having been able to save from the snares of the demon all the most beautiful souls in his diocese, when some one announced to him that the town was on fire. Then the lamb turned to a lion; anger inflamed the face of the saint, who stamped on the flagstones of the church with terrible energy, and cried out, 'Satan, I detect thee. After all I am not yet rid of thee and thy wickedness.' The footprints where St. Remi
-
-[[DidronStokes.v2.ch03.p0047]]
-
-t Tarasque is derived from the name of a French town, Tarascon near Aries, where it was the custom on holidays to carry round the effigy of a monster or dragon. Legendes pieuses au Moycn Age, Maury, p. 147, n. 1.
-
-[[DidronStokes.v2.ch03.p0048]]
-
-J " Les miracles que Frodoard attribue aux premiers archeveques de Rheims ne sent pas racontes avec le genie d'Homere; cependant ils ont aussi excite I'enthousiasme populaire, ils ont aussi etc admis et transmis de bouche en bouche avec une foi fervente: et le tableau de St. Remi chas-
 
 [[DidronStokes.v2.ch03.p0049]]
 
@@ -251,10 +239,6 @@ He is chained to its mouth as a dog to its kennel, and yet wields his trident sc
 [[DidronStokes.v2.ch03.p0060]]
 
 One of the most extraordinary conceptions of Satan that has come down to us from the Middle Ages is that figure seated in the midst of the Hell which forms one of the four " Novissima " on the walls of the Campo Santo at Pisa, said to have been jDainted by Orcagna in conjunction with his brother Bernardo.f A vast rib or arch in the walls of pandemonium admits one into the gulf of Hell, in which Satan sits in the midst, in gigantic terror, cased in armour and crunching sinners. The punishments of the wicked are
-
-[[DidronStokes.v2.ch03.p0061]]
-
-t In another of the same series of frescoes in the Campo Santo, on the wall between the first and second entrance, demons are represented torturing St. Ranieri, which certainly date from the period when ideas and types belonging to the East begin to invade the West. These demons all have human faces, however. These scenes from the life of St. Ranieri, the patron of Pisa, were formerly held to have been painted by Simon di Martino of Siena, but this is contradicted by Kugler, who holds them to be the work of some unknown artist about the date 1360.
 
 [[DidronStokes.v2.ch03.p0062]]
 
@@ -336,10 +320,6 @@ Monstrosity is, in fact, the character of the Genius of Evil in the East. Theref
 
 In Egypt, Typhon, who is the personification of brute matter and of purely animal life, is hideous. His head is enormous, like a flattened ball in front, with gigantic ears; he has a large, fat, squat body, pendant flabby belly, legs swollen and formless as those of an elephant. The Behemoth of Job (Job xl. 15) eats grass like an ox.j He is armed with a tail long and thick as a cedar tree. Now the book of Job, like the vision of St. John, is an eminently Oriental poem. Such infernal genii as are there described may be seen on the beautiful vases of China and Japan. They
 
-[[DidronStokes.v2.ch03.p0082]]
-
-t Didron adds, " II est tout courert d'e'cailles," but scales are an attri bute of Leviathan in chap. xli. 15, not Behemoth, xl. 15.
-
 [[DidronStokes.v2.ch03.p0083]]
 
 Fig. 174. — EGYPTIAN DEVIL.
@@ -412,14 +392,6 @@ Art has translated and, as it were, commented upon the first words of Genesis; t
 
 M. Alfred de Maury (p. 136) observes: " The oldest representation of the Devil in a human form that we know of is found upon an ivory diptych which covers the manuscript entitled the Evangelistaire de Charles-le- Chauve." Here the Spirit of darkness turns his head and
 
-[[DidronStokes.v2.ch03.p0101]]
-
-f On the ancient sarcophagi and the old fresco paintings the Genius of Evil is only seen under the form of a serpent: this is the serpent who seduced Eve.
-
-[[DidronStokes.v2.ch03.p0102]]
-
-X Biblia Sacra, Bibliotheque Nat. Paris, Lat. 6.
-
 [[DidronStokes.v2.ch03.p0103]]
 
 ## [D.]
@@ -447,10 +419,6 @@ represented in the art of the sixteenth century, and even early in the fourteent
 [[DidronStokes.v2.ch03.p0109]]
 
 " Broadening from her feet. And, blackening, swallow all the land."
-
-[[DidronStokes.v2.ch03.p0110]]
-
-f See for such representations, Missal of Worms; MSS. of the tenth century. Bibl. de I'Arsenal, Paris. MSS. in Bibl. Nat. Paris, in 4°, No. 75. Cf. MSS. Bibl. Nat. 6829, in 4^ MSS. Bibl. de I'Arsenal in fo. 34. p. 40.
 
 [[DidronStokes.v2.ch03.p0111]]
 
@@ -600,10 +568,6 @@ Fig. 183. — THE DEMON AS SATTK.
 
 the Eenaissance, returning to an ancient Satyr, which has the feet and horns of a goat, but the body and head of a man. [" A time came," says M. Eeville,* " when the idea that the devil had a distinct bodily shape became settled; and this form was that of the ancient fauns and satyrs, with hoofs, protruding legs, hairy skin, tail, cloven
 
-[[DidronStokes.v2.ch03.p0148]]
-
-• History of the Devil: M. Eeville.
-
 [[DidronStokes.v2.ch03.p0149]]
 
 [d.] nomenclature of the devil. 135
@@ -623,10 +587,6 @@ Excepting the miniatures of Byzantine and Latin manuscripts, we have very few mo
 [[DidronStokes.v2.ch03.p0153]]
 
 We now pass on to the nomenclature of the Devil. The genius of evil has a multitude of names. Satan simply means Adversary. Among the Persians he is called Ahriman; Typhon among the Egyptians; Leviathan and Behemoth in the Bible; Beelzebub, Beberit, Baal, Bel, Belus, Dagon, Dragon, Astaroth, Astarte, Moloch, Militta, Asmodeus, Salmanasar, Semiramis, in Palestine and Babylonia— the angel or king of the bottomless pit whose name in the Hebrew tongue is Abaddon, but in the Greek tongue his name is Apollyon.
-
-[[DidronStokes.v2.ch03.p0154]]
-
-♦ Flabellum, or fan, is a kind of fly-brush used in the celebration of the Lord's Supper. The use of this implement is one of the oldest and least known of ecclesiastical rites. In the East, where food may be covered with swarms of flies in a moment, it was natural that the bread and wine should be guarded from them. It continued in use from the first to the thirteenth century. See Du Sommerard, Les Arts da Moyen Age, text, vol. ii. p. 195; iii. p. 251; v. p. 231, note.
 
 [[DidronStokes.v2.ch03.p0155]]
 
@@ -752,10 +712,6 @@ f\S>s
 
 \ ^'"^
 
-[[DidronStokes.v2.ch03.p0186]]
-
-f
-
 [[DidronStokes.v2.ch03.p0187]]
 
 \\l
@@ -843,10 +799,6 @@ demons. A chief named Satan or Dragon; a demon of the sea named Leopard, a demon
 [[DidronStokes.v2.ch03.p0208]]
 
 Such are all the horrible forms which characterise the devils of the thirteenth and fourteenth centuries,, as they appear sculptured and painted in our churches. In the following pages the term demon or devil will be used in-
-
-[[DidronStokes.v2.ch03.p0209]]
-
-♦ See Ann. Arch. i. 75.
 
 [[DidronStokes.v2.ch03.p0210]]
 
@@ -1132,14 +1084,6 @@ Lucifer's address to the infernal host in the mjstery play of the Passion of St.
 
 The Devil is represented in the following figure upon a seal which we suppose to have been attached to one of those curious documents used, it may be, in the mystery plays of the fifteenth and following centuries, such as the Lawsuits of Paradise; episodes in the history of the rebel angels, which were given under many various forms either in recitation or upon the stage. The allegoiy of
 
-[[DidronStokes.v2.ch03.p0281]]
-
-» Hist, of the House of Este, Lond. 1681, p. 138. This Ezzelino was the most cruel tyrant in the Marca Trivigiana, Lord of Padua, Vi^enza, Verona, and Brescia, who died in 1260. Note on translation of Aiiosto, Orl. Fur., by Sir John Harington, 1634, cant. 3, *st. 33. Dante, translated by Gary, Inf., cant, xii. 1. 109, note 3.
-
-[[DidronStokes.v2.ch03.p0282]]
-
-f Alan. Arched, torn. xv. p. 29.
-
 [[DidronStokes.v2.ch03.p0283]]
 
 ## LAWSUIT OP PARADISE.
@@ -1163,10 +1107,6 @@ wielding a prong with which he catches sinners, instead of a crosier, whilst his
 [[DidronStokes.v2.ch03.p0288]]
 
 " Seel Lucifer Matre de I'abisme d'Enfer."
-
-[[DidronStokes.v2.ch03.p0289]]
-
-## X 2
 
 [[DidronStokes.v2.ch03.p0290]]
 
@@ -1232,10 +1172,6 @@ talked with me, Whither do these bear the ephah? And he said unto me, To build i
 
 Explanation of figs, in great door of Amiens Cathedral, See Bulletin Monum. xi. and xii., by MM. Jourdain and Duval, the medallions explained by M. de Caumont, ibid. vol. xx.
 
-[[DidronStokes.v2.ch03.p0306]]
-
-t See Roxburgh ed. of The Pilgrimage of the Lyf of the Manhode^ ed. Aldis Wright, pt. iii. cap. i. p. 137.
-
 [[DidronStokes.v2.ch03.p0307]]
 
 century. The pilgrim is met by Covetoiisness as he descends a deep valley, and we learn from the description,
@@ -1283,7 +1219,3 @@ upon hire lied a mawmett* shee bar whicli made hire eyen biholde downward. The s
 [[DidronStokes.v2.ch03.p0318]]
 
 " The hondes of my yivinge ben kilte and doon from here stumpesf... Sixe hondes i haue for to gripe with in sixe maneres... for to sakke in my sak to peise me and charge me with to that ende that if i falle adoun i mowe no more ryse aygen."
-
-[[DidronStokes.v2.ch03.p0319]]
-
-t i.e. for giving with were cut.

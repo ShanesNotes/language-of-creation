@@ -68,10 +68,6 @@ The Etruscans have their exterminating angel, who has been designated as the Etr
 
 Christians had to seek in the ancient iconology for a more fitting representative of the ofispring and avenger of
 
-[[DidronStokes.v2.ch04.p0015]]
-
-t See Micali, Storia degli antichi popoli Italiani Atlas, pi. text, vol. iii. p. 10, Ix.
-
 [[DidronStokes.v2.ch04.p0016]]
 
 of Death, but she shears one golden head of the fairest in their band as she sweeps along.
@@ -91,10 +87,6 @@ Fig. 199.
 [[DidronStokes.v2.ch04.p0020]]
 
 Scandinavians. Fury-like she advances with raj^id flight,
-
-[[DidronStokes.v2.ch04.p0021]]
-
-f The Ker — black-robed — of Homer. The Furies that pursue Orestes on the painted vases described by Pausanias as well as Aeschylus were old women brandishing serpents or scythes. — King, Gnostics and their Remains^ p. 162.
 
 [[DidronStokes.v2.ch04.p0022]]
 
@@ -304,10 +296,6 @@ A series of examples of such eiforts and failures follows until we reach the thi
 
 Christ appears as the Conqueror of Death, in the Missal of Worms, a MS. of the eleventh century in the Bibl. de r Arsenal. Death, the enemy of Christ, is here represented as a demon in chains.* Christ, a kingly form with nimbed head, holds His cross in one hand, and in the other the end of the heavy chain with which His foe is bound.f In the refectory of the monastery of Vatopedi on Mount Athos, Death is represented as crushing Intemperance, personified under the image of a man who has fallen near a tomb. This Death is horrible; a human form black as night, a skeleton merely covered by a shrunken skin dried to the bones. There is a dreadful power in this figure; it holds a sickle in the right hand, and a sharp scythe in the left which it brandishes in the air and with which it cuts short the life of the drunkard; those escaping from him slay one another. This subject is accompanied by inscriptions such as, "Fear the grave; Death approaches; Behold Charon." The Death is in fact not Christian Death, which is either a crowned skeleton, or black woman with her tombstone, or frantic horseman armed with a deadly
 
-[[DidronStokes.v2.ch04.p0074]]
-
-t See Miss L. Twining, Symbols and Emblems in Christian Art, p. xxix. See La France, Tillenain.
-
 [[DidronStokes.v2.ch04.p0075]]
 
 ## DEATH AND THE POOL.
@@ -456,10 +444,6 @@ Fig. 209.
 
 the costume of the stage harlequin? "f
 
-[[DidronStokes.v2.ch04.p0112]]
-
-f See H. Green, Emblems, p. 472. Didron's illustration is taken from a " Danse Macabre " of the fifteenth century. The oldest edition of the " Danse Macabre " cited by bibliographers is that of Paris, 1484; but more than a century previous to this date French miniaturists had already figured Dances of Death in the marginal borders of their MS. Books of Hours in a similar manner to those of Simon Vostre, A magnificent MS. of the second half of the fourteenth century aftbrds a remarkable instance. It was enriched with numerous miniatures, and was presented by Louis XV. to Dr. Mead, from whose collection it came into that of M. Ambr. Firmin
-
 [[DidronStokes.v2.ch04.p0113]]
 
 ## DANCE OP DEATH.
@@ -487,10 +471,6 @@ Two similar representations of Death on onyx gems are engraved in Mr. King's edi
 [[DidronStokes.v2.ch04.p0119]]
 
 The second, a sardoine gem, executed with great finish in the Roman manner, shows a skeleton, emerging from an Fig. 211. iirn decorated with cross torches in
-
-[[DidronStokes.v2.ch04.p0120]]
-
-f '*.... Non possum ferre, Quirites,
 
 [[DidronStokes.v2.ch04.p0121]]
 

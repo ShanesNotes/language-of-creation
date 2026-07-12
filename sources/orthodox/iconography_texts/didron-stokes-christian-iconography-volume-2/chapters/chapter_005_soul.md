@@ -36,17 +36,9 @@ The nature of the emblems of the soul among the Egyptians is known from a compil
 
 The ancients held that in death the soul was delivered with the last breath through the mouth; f thus Homer,
 
-[[DidronStokes.v2.ch05.p0007]]
-
-*".... diram qui contudit hydram Notaque fatali portenta labore subegit, Comperit invidiam supremo fine domari. Urit enim fulgore suo, qui prsegravat artes Infra se positas: extinctus amabitur idem."
-
 [[DidronStokes.v2.ch05.p0008]]
 
 " He who crushed the dreadful hydra • and subdued the well-known monsters by the labours which fate ordained, by experience found that envy was a monster not to be conquered till the hour of his death. He who depresses the merits of others who are inferior to himself, blasts them by his own brilliancy. When his light is quenched his memory •will be loved."
-
-[[DidronStokes.v2.ch05.p0009]]
-
-t In Byzantine art the soul of a hypocrite is figured as a serpent issuing from his mouth as he lies on his death-bed. See Manual of Pansellnos, or Byzantine Guide to Fainting, p. 107. A very common Gnostic emblem of the soul in death is the butterfly crushed by the winged foot. King's Gnostics and their Remains, p. 1 59.
 
 [[DidronStokes.v2.ch05.p0010]]
 
@@ -132,10 +124,6 @@ human body, in the mosaics of St. Mark's at Venice, which is illustrated by Lady
 
 In Byzantine art the soul has been occasionally represented in the likeness of a human form, a white child without the Psyche wings, but translucent and surrounded by a luminous aureole white as snow, or, as it were, a mass of light solidified, suggesting a material substance
 
-[[DidronStokes.v2.ch05.p0031]]
-
-♦ Essai sur les Danses de Mort, vol. i. p. 66.
-
 [[DidronStokes.v2.ch05.p0032]]
 
 ## ICONOGRAPHY OP THE SOUL.
@@ -155,14 +143,6 @@ The conception of the soul as an infant form is of earlier date than the beginni
 [[DidronStokes.v2.ch05.p0036]]
 
 Mrs. Jameson illustrates this subject by many fine examples in Christian art, to which we may add that it appears in a bas-relief on the fa9ade of the church of St. Trophimus at Aries. And we have seen this subject in the illuminated Psalter given to St. Louis of France by his mother, Blanche of Castille.f
-
-[[DidronStokes.v2.ch05.p0037]]
-
-t Cf. Inghirami, Vasi fittiliy tab. Ixv.; Stackelberg, die Graeber der Eelknen, taf. xxi. Cf. sur le genie de la naissance, R. Rochette, Oreste'ide, par. 8, p. 2. Pausan. i. 83. Cf. Ed. Gerhard, Aus. griech. Vasenbilder, taf. Ixxxiii. t. ii. p. 15. Iris etait aussi une divinite psychopompe comma Mercure. Voyez VEn^ide, iv. 693. C'etait comme ce dieu un veritable ange.^ Cf. Platon, iv. Leg. 717. See Museum Capitolinim, iii. tab. 25.
-
-[[DidronStokes.v2.ch05.p0038]]
-
-X The struggles of angels and demons for the soul of the departed is a
 
 [[DidronStokes.v2.ch05.p0039]]
 
@@ -292,10 +272,6 @@ The numerous apparitions and miracles of Michael may be read in the ' Golden Leg
 
 In the scene where he appears to Joshua as prince of the heavenly army he is always attired as a warrior in armour, with a naked sword, his costume in Greek paintings being generally that of the Eoman emperors. He is clad in a complete suit of mail in the accompanying illustration (Fig. 221) from a MS. at Amiens, of the date 1197, and we give another illustration (Fig. 222) from the Book of Hours of Henry II., a.d. 990. This manuscript is a Gradual of the Abbey of Prume, and was executed in the lifetime of Abbot Hilderic, who died in 993, and Abbot Stephen, who died a.d. 1001.| Above the figure of Michael the following inscription may be read: " Magnum Te Michiale."
 
-[[DidronStokes.v2.ch05.p0071]]
-
-t See Codex, fol. 48. Bibl. Nat. Paris, Lat. 9448.
-
 [[DidronStokes.v2.ch05.p0072]]
 
 ## CHRISTIAN ICONOGRAHT.
@@ -327,10 +303,6 @@ of his soul's divinity. The final triumpli of Michael and his angels as related 
 [[DidronStokes.v2.ch05.p0079]]
 
 One of the grandest conceptions of the struggle of St. Michael and the Dragon was a scene only known to us now through an engraving, painted by Spinello at Arezzo on the fa9ade of the great altar in the church of St. Agnolo, or the Archangel Michael. The fresco itself and its fate have been well described by Lord Lindsay. " The composition, embracing Heaven and Chaos, was divided into three great masses; God the Father sat enthroned on the summit, in the centre Michael engaged in personal conflict with Satan, ' that old serpent,' the seven-headed dragon of the Apocalypse, while the angel host precipitated his demon proselytes over the ramparts of heaven into the lower world, in which, lowest of all, Satan was a second time represented in his new shape, horribly transformed, reclining on a rock, the monarch of the dreary region." Vasari t has described this altar,
-
-[[DidronStokes.v2.ch05.p0080]]
-
-f SeeVasari, Lives of the Painters^ vol. i. p. 268. Ed. Bohn.
 
 [[DidronStokes.v2.ch05.p0081]]
 

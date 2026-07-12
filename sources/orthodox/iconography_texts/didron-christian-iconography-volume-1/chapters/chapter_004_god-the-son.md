@@ -616,10 +616,6 @@ intended to flow. He seems to turn one last look upon his mother before giving u
 
 engraving made from an ancient cover of a psalter at Fréjus, on which this subject is represented. In this the Christian religion, standing below Jesus, who is on the cross, holds a cup to receive the blood flowing from his feet, and in addition to this, the blood from the hands is caught by the Archangels Michael and Gabriel, each of whom likewise presents a chalice. In this example we have three Graals instead of one. Besides Genoa, the cities of Auxerre and Angers each claimed the honour of possessing the true Graal: it is in fact possible that not one cup only, but several may have been employed at the Last Supper, for different purposes. In the Ladye Chapel, at the back of the apse in the Cathedral of Beauvais, is a stained glass window of the thirteenth century, in the central rose of which a crucifixion is depicted. Adam, who, according to the legend, was interred at the foot of the cross, rises entirely from the tomb: a greenish drapery is thrown over his head, and round the loins. In his left hand he holds a golden cup, to receive the blood flowing from the Saviour’s feet. The attention of antiquaries is invited to these various cups: with them the Graal originated; they contain the germ of all those epics of which the Graal has been the subject. From the apocryphal books in the first instance, from sculptured monuments, and the epics of our Champenois and Picard poets, the Bretons have drawn with lavish hands what are improperly termed their inventions. In the engraving given above, the feet of Christ, instead of being crossed and fixed with one nail, are separate and pierced with two. Previous to the thirteenth century, Christ was attached to the cross, by three or four nails, indifferently. Gulielmus Durandus is in favour of four nails, as was Gregory of Tours, long before his time. After the thirteenth century the practice of putting only three nails was definitively in the ascendant.
 
-[[Didron.v1.ch04.p0152]]
-
-*
-
 [[Didron.v1.ch04.p0153]]
 
 the right Christ is suffering; on the left he is triumphant. Here he is attached to the cross, the infamous gibbet; there he is surrounded by the aureole, the badge of divine glory. Nature, personified by mankind and the planets, appears at
@@ -655,10 +651,6 @@ In this plate, Jesus the Son of Man transformed into the Son of God, dispenses t
 [[Didron.v1.ch04.p0161]]
 
 Consequently these four attributes refer at the same time to Christ and to his Apostles. As to the place which they occupy, and the books held by each of the four, Gulielmus Durandus, in the third chapter of the first book of his Rationale divinorum Oficiorum, speaks of them as follows: “ Quandoque etiam circumpinguntur quatuor animalia secundum visionem Ezechielis et ejusdem Johannis. Facies hominis et facies leonis a dextris, et facies bovis a sinistris, et facies aquilæ desuper ipsorum quatuor. Hi sunt quatuor evangelistæ. Unde pinguntur cum libris in pedibus, quia, que verbis et scriptura docuerunt, mente et opere compleverunt.” Durandus confounds the tetramorph of Ezekiel with the four separate attributes. In the tetramorph the eagle is above, but the angel or the man is in the centre, and in this case the attributes have no books. Durandus did not fully understand his own meaning, or, perhaps, being ignorant of the actual representation, he wished to exaggerate the importance of the “ccelos aquila petendo.” Durandus always loves to find an exaggerated symbolic meaning, even at the expense of reason. The place, which, except in cases of error, the attributes of the Evangelists do, and ought invariably to occupy, is the following: beginning with Christ as the point of departure, the angel is on the right, and the eagle on the left, above; the lion on the right, and the ox on the left, below; the nature of the attributes, and the meaning they are designed to convey, renders this arrangement indispensable. To begin with the ascending line; the ox, which is the heaviest and most rude, is placed below; the lion roars on the second step, the eagle flies upon the third, and the angel rises superior to all. This order is sometimes ignorantly inverted. Errors occasioned by ignorance are of no greater importance than those daily committed by modern artists and church restorers of the present day.
-
-[[Didron.v1.ch04.p0162]]
-
-T
 
 [[Didron.v1.ch04.p0163]]
 
@@ -1059,14 +1051,6 @@ senting the various characteristics which we have just enumerated.
 [[Didron.v1.ch04.p0262]]
 
 À subject, very frequently repeated in the twelfth, thirteenth, and fourteenth centuries, leaves no room for uncertainty with regard to the person occupying the chief
-
-[[Didron.v1.ch04.p0263]]
-
-++ On a mosaic in the Church of St. Mark at Rome, the same from which the figure of Pope Gregory IV., with a square nimbus, given in the History of the Nimbus (Fig. 5), is taken. Christ is the central figure of the group; he holds an open book, on which is written, “ Ego sum lux;” “ Ego sum vita; Ego sum resurrectio.” See Ciampini, Vet. Mon., 2d pars., Fig. 37, p. 119.
-
-[[Didron.v1.ch04.p0264]]
-
-|| Monuments bearing this inscription are so common that it seems unnecessary to name them.
 
 [[Didron.v1.ch04.p0265]]
 
@@ -1532,10 +1516,6 @@ He is thus represented in the great cupolas of the Byzantine churches, receiving
 
 Christ, the conqueror of demons, the Saviour of mankind, and the Eternal Intercessor with God for men, is represented as approaching to seat himself on the right hand of the Father, who puts all earth under his feet, and assigns to him the place of honour. Then joy breaks forth in Paradise
 
-[[Didron.v1.ch04.p0381]]
-
-x 2
-
 [[Didron.v1.ch04.p0382]]
 
 and Jesus, attended by the acclamations of saints and angels, visits in triumph all the courts of heaven. The triumph of Christ is, of all subjects, that which has excited the most enthusiasm amongst artists; 16 is seen in numerous monuments, and is represented both in painting and sculpture, but always with such remarkable modifications, as impart to it the character of a new work. The eastern portion of the erypt of the Cathedral of Auxerre contains, in the vaulting of that part which corresponds with the sanctuary, a fresco painting, executed about the end of the twelfth century, and representing, in the most simple form imaginable, the triumph of Christ. The background of the picture is intersected by a cross, which, if the transverse branches were a little longer, would be a perfect Greek cross. This cross is adorned with imitations of precious stones, round, oval, and lozenge shaped, disposed in quincunxes. In the centre is a figure of Christ, on a white horse with a saddle; he holds the bridle in his left hand, and in the right, the hand of power and authority, a black staff, the rod of iron by which he governs the nations. He advances thus, having his head adorned with an azure or bluish nimbus, intersected by a cross gules; his face is turned towards the spectator. In the four compartments formed by the square in which the cross is inclosed, are four angels who form the escort of Jesus; they are all on horseback, like their master, and with wings outspread; the right hand of each, which is free, is open and raised, in token of adoring admiration. ‘And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and make war. His eyes were asa flame of fire, and on his head were many crowns; and he had a name written, that no man knew but he himself. And he was clothed witha vesture dipped in blood; and his name is called the Word of God. And the armies which were in heaven followed him upon white horses, clothed in fine linen white and clean.” Such is the language of the Apocalypse, and this the fresco’ at Auxerre interprets, although with some slight alterations, which it will be well to observe.*
@@ -1723,10 +1703,6 @@ blood for our redemption, is the lamb slain by the children of Israel, and with 
 [[Didron.v1.ch04.p0428]]
 
 Jesus on the cross with the lamb under the knife of the butcher. The services appointed for Passion week are filled with similar comparisons, “Sicut ovis ad occisionem ducetur, et quasi agnus coram tondente se obmutescet et non aperiet os suum.” “ He is broughtasa lamb to the slaughter, and as a sheep before his:shearers is dumb, so he openeth not his mouth.” Isaiah liii., 7.— Matth. xxvi., 5.—Acts viii., 32.
-
-[[Didron.v1.ch04.p0429]]
-
-~ “ Et vidi... agnum stantem tanquem occisum, habentem cornua septem, et oculos septem.” (Apoc. v.) We understand from this text how it is possible for the head of a lamb to be armed with horns even of large size, as will be scen in the examples below, Figs. 85
 
 [[Didron.v1.ch04.p0430]]
 
@@ -2216,17 +2192,9 @@ colliniat.”” (De Pudicit., cap. ii. and x.) In great museums, many of these
 
 chalices with figures of the Good Shepherd, are to be seen.
 
-[[Didron.v1.ch04.p0552]]
-
-_ + That in the bible of Charles le Chauve, and on the window of the Abbé
-
 [[Didron.v1.ch04.p0553]]
 
 Suger in St. Denis.
-
-[[Didron.v1.ch04.p0554]]
-
-t Pages 56 and 57. With regard to the plain or cruciform nimbus attri-
 
 [[Didron.v1.ch04.p0555]]
 
@@ -2348,10 +2316,6 @@ But the metaphor aspired ere long to the elevation of the figure, and a similitu
 
 # Painted windows of the Cathedral at Chartres, and the Sainte Chapelle, at Paris. M. du Sommerard (Album des Arts au Moyen Age) gives a drawing of an enamel belonging to him, and representing the repast of Jesus in the house of Simon the Pharisee. A fish is represented on a dish in the centre of the table, as forming the principal viand. This enamel is of the twelfth century.
 
-[[Didron.v1.ch04.p0585]]
-
-|| “ Piscis nomen, secundum apellationem grecam, in uno nomine per
-
 [[Didron.v1.ch04.p0586]]
 
 taking each letter of rxers for the initial of a Greek word, | we make “’Inrôvs Xpiords Oeôv Yids Swrmp.” From that time forward, oriental subtlety, always prepared for a jeu-de-mots of that description, repeated almost to satiety, religious similitudes drawn from waves and navigation, from the seas and their inhabitants. Funeral inscriptions were preceded and accompanied by the 1xers.* The rxers was even admitted into the internal composition of these inscriptions, of which a very remarkable and excellent example is supplied by the mysterious inscription at Autun; in that monument, ixers is three times repeated, perhaps four times, and in different forms of application. Jesus Christ was not only compared to the fish, which. gives itself to be eaten, but also to the fisherman by whom the fish is taken, even as Christ takes souls in the net of his love.
@@ -2363,14 +2327,6 @@ Thus on the one hand, Julius Africanus calls Jesus Christ the great fish taken b
 [[Didron.v1.ch04.p0588]]
 
 singulas litteras turbam sanctorum nominum continet ‘IX@YTZ,’ quod est latine, Jesus Christus Dei filius, Salvator.” (Optat. Milev. in Bibl. Patrum, vol. iv., lib. iii.)
-
-[[Didron.v1.ch04.p0589]]
-
-£ Julii Africani, Narratio de its que, Christo nato, in Perside acciderunt.
-
-[[Didron.v1.ch04.p0590]]
-
-|| Ichthus, in quo nomine mystice intelligitur Christus, eo quod in hujus mortalitatis abysso, velut in aquarum profunditate vivus, hoc est sine peccato, esse potuerit.” (Cité de Dieu.)
 
 [[Didron.v1.ch04.p0591]]
 
@@ -2387,10 +2343,6 @@ On the other hand, Jesus was called “fisher of men,” as he had himself given
 [[Didron.v1.ch04.p0594]]
 
 Jesus, descends into the abyss, seeking Leviathan who
-
-[[Didron.v1.ch04.p0595]]
-
-$ M. Cyprien Robert, has given a course cf lectures on Christian hieroglyphics, printed in the Université Catholique.” Vol. vi., from p. 345 to p. 352, treats of the delicate question here discussed; we have borrowed considerably from the interesting work to which we refer, and shall continue to do so. Although compelled to lay considerable restrictions on the latitude allowed by M. Robert to symbolism, and to refuse our assent to certain conclusions at which he arrives, we are nevertheless disposed to render full jüstice to the real merits of that learned and ingenious work.
 
 [[Didron.v1.ch04.p0596]]
 
@@ -2520,10 +2472,6 @@ L.;, En ipse capellas Protinus æger ago; hanc etiam vix, Tityre, duco.*
 
 Or perhaps we have a carpenter who wished his axe to be preserved;§ or a gravedigger of the catacombs with his pickaxe; or a sailor with his trident and boat re-entering a port lighted by a pharos,|| or a fisherman
 
-[[Didron.v1.ch04.p0628]]
-
-++ This funereal stone was found at Rome, in the vineyard of Sixtus the Fifth; an engraving of it is given in Rom. Sotter., p. 505.
-
 [[Didron.v1.ch04.p0629]]
 
 Eclogue the First.
@@ -2531,10 +2479,6 @@ Eclogue the First.
 [[Didron.v1.ch04.p0630]]
 
 which much may yet be said, probably has no other meaning than that here given. It seems very doubtful whether it be of such singular value as has generally been supposed.
-
-[[Didron.v1.ch04.p0631]]
-
-|| Beneath the porch of St. Maria, in Trastevere, a tumular stone is preserved, bearing incised
 
 [[Didron.v1.ch04.p0632]]
 
@@ -2595,10 +2539,6 @@ in Rome, and are all engraved in Bosio’s great work.* The large fish indicates
 [[Didron.v1.ch04.p0646]]
 
 Ÿ Ciampini Veter. Monim. and Bosio, Rom. Sotterr. In Bosio, p. 373, two plates are given representing the paintings in the eleventh chamber of the cemetery of the Saints Marcellinus and Peter. Two grave-diggers are there painted in fresco, one holding a lamp, with which he lights the labours of his companion, who is digging with a mattock, almost exactly resembling that in our drawing, Fig. 93. (See Bosio, also, pages 305 and 335, four other gravediggers using similar instruments: one of them is removing the earth with a shovel.) At page 529 (of Bosio), a grave-digger in a short tunic has his own: name, and that of his oceupation written above his head, Fosrororimus, which Bosio conceives to mean Fossor Tropurmus. Bosio expresses himself thus— “The annexed letters I believe to be intended for Fossor Trophimus, whose name may be read in the Sinopse di Doroteo, amongst those of the seventy disciples of the apostles; and he is also mentioned in an Epistle, written by St. Paul to Timothy (2nd Epistle to Timothy, iv.,20). The office of gravediggers and of burying the dead was, as we are told by St. Girolamo, the first in the church.’—St. Hieron. De Septem Gradibus Ecclesie. “Le lettere che sono appresso, credo che vogliano dire, Fossor Trophimus. Tl cui nome si legge nella sinopse di Doroteo, tra i settenta discepoli degli apostoli; e si fa di esso mentione in un’ Kpistola, che St. Paolo scrive a Timoteo. Questo grado di fossori, che sepellivano li morti, era il primo nella chiesa, come afferma St. Girolamo.” }
-
-[[Didron.v1.ch04.p0647]]
-
-t Rom. Sotterr., p. 95.
 
 [[Didron.v1.ch04.p0648]]
 
@@ -2688,10 +2628,6 @@ The design is accompanied by the following inscription:— “D, M, GAVDENTIO FE
 
 The orthographical errors here remarked, may be easily accounted for by the station in life of the deceased; his brothers, by whom the monument was erected to his memory, were probably of the same trade. Fecerwm written for fecerunt, vicsic for vixit, are curious examples of the numerous errors to be met with in the funeral inscriptions of the early Christians.
 
-[[Didron.v1.ch04.p0670]]
-
-t Bosio (Rom. Sotterr., p. 557,) gives a copy of this singular monument,
-
 [[Didron.v1.ch04.p0671]]
 
 It is far from correct, to give invariably a mystical explanation of vases, canthari,* vials, caskets, casks, lamps, candlesticks, scales, weights, flails, hammers, scissors, hatchets, bushels, tesseræ, anchors, vessels, houses, chairs, loaves, grapes, dates, olives, roses, cypresses, palm-trees, palms, hearts, birds, fishes, and quadrupeds; or to explain, by the medium of symbol or allegory, all the instruments, the tools of various trades, the domestic utensils, natural flowers, fruits, or leaves, the objects of art, the human or animal representations, and fantastic beings with which those early monuments are covered. To do so would be to give a hypothetical and often unreasonable acceptation to objects, the meaning of which is evident, simple, and not figurative; but to go so far as to apply all these symbols to Christ, as some persons have been inclined to do, would be to pass beyond all due limits, and even to transgress the bounds of propriety.
@@ -2735,10 +2671,6 @@ had become gigantic in size, into a column for his palace; being either too shor
 [[Didron.v1.ch04.p0681]]
 
 “ As the time of the Passion of the Saviour approached, the wood floated on the surface of the water, and of that piece of timber, which was of cedar, the Jews made the upright part of the cross; the cross beam was made of cypress, the piece on which his feet rested was made of palm, and the other on which the superscription was written was of olive. After the crucifixion, the Holy Cross, and the crosses of the two thieves, were thrown into the town ditch, or, according to some, into an old vault which was near at hand, and they were covered with the refuse and ruins of the city. In her extreme old age, the Empress Helena, making a pilgrimage to Jerusalem, threatened all the Jewish inhabitants with torture and death if they did not produce the Holy Cross from the place where their ancestors had concealed it; and at last an old Jew, named Judas, who had been put into prison and was nearly famished, consented to reveal the secret; he accordingly petitioned Heaven, whereupon the earth trembled, and from the fissures in the ground a delicious aromatic
-
-[[Didron.v1.ch04.p0682]]
-
-j
 
 [[Didron.v1.ch04.p0683]]
 
@@ -2943,10 +2875,6 @@ the shorter we find the choir, while the nave increases in length. In the basili
 [[Didron.v1.ch04.p0733]]
 
 But several of the English churches are built on a plan which is neither that of the Latin nor of the Greek cross properly so called, nor yet of the fau. These singular edifices are divided, not by one single transept, but by two. The first transept cuts the longitudinal nave in the centre; the lower or western portion forms the nave, properly so called; the upper part is the choir, retro-choir, or chancel (chevet) of the church. But the upper part is itself divided into two equal portions by a second transept not so long as the first. Below, that is to say, from the first to the second crossing, is the choir; above, or from the second crossing to the upper end of the church, is the retro-choir or sanctuary. The great churches of Lincoln, Beverley, Rochester and Worcester, are thus designed.* Imagine the form of the cross of Christ, against which was nailed a long, wide scroll, bearing the well-known inscription, “Jesus of Nazareth, the King of the Jews.’ The place on which this writing was affixed is shown in English churches, and forms the eastern crossing, that by which the upper end of the church is divided into two equal parts; the next is the usual transept, the cross-bar, on which the arms of the Saviour were extended.+ The above form is that of the Cross of
-
-[[Didron.v1.ch04.p0734]]
-
-++ The form just described is almost peculiar to English edifices; yet the great Church of Cluny had double transepts, and each of the four cross arms was crossed a second time. The Church of St. Quentin has two transepts, but one is of later date than the other, and does not belong to the primitive plan, but was constructed only to enlarge the building. The Abbey Church of St. Benoit sur Loire offers, though imperfectly, a form of church with a double transept. J know no other buildings in France with the same arrangement as the Churches of Cluny, St..Quentin, and St. Benoît. The celebrated window in the Church of St. Etienne de Bourges, already mentioned several times, and with which the work of MM. Martin and Cahier on the windows of that cathedral opens, presents, in a medallion of the Resurrection, Jesus Christ issuing from the tomb, and bearing in his left hand a little golden cross. This cross, by an irregularity which in our country is not unique, has a double crossing; a large double window in Notre Dame de Chartres affords another example of the same cross. The lower crossing is rather shorter than the upper. There can be no doubt of its being intended to represent the part on
 
 [[Didron.v1.ch04.p0735]]
 
@@ -3671,10 +3599,6 @@ The Greeks, who were well versed in the refinements of mysticism, naturally adop
 [[Didron.v1.ch04.p0915]]
 
 angel symbolising the Church of Soissons,in the painted window in Notre-Dame de Rheims, has the forefinger only of the hand open, and the angel of the metropolitan Church of Rheims has the entire hand open, but neither of those angels is giving a benediction.
-
-[[Didron.v1.ch04.p0916]]
-
-£ See above, Figs. 21,49, 52, God the Father and the Son, giving the Greek benediction.
 
 [[Didron.v1.ch04.p0917]]
 
