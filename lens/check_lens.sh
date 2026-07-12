@@ -48,10 +48,10 @@ while IFS= read -r line; do
     (( theorem_subheadings += 1 ))
   fi
 done < "$LENS_FILE"
-(( theorem_subheadings >= 7 )) || exit 1
+(( theorem_subheadings >= 8 )) || exit 1
 
 witness_chain_count=$(grep -Fc -- "Witness chain" "$LENS_FILE" || true)
-(( witness_chain_count >= 7 )) || exit 1
+(( witness_chain_count >= 8 )) || exit 1
 
 required_evidence_tags=("[book]" "[OSB]" "[patristic]" "[oral]" "[synthesis]")
 for tag in "${required_evidence_tags[@]}"; do
