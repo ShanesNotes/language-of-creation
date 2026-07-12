@@ -914,3 +914,7 @@
 - Packages: `sources/orthodox/patristics/palladius/lausiac-history-isidora-nun-who-feigned-madness/`, `sources/orthodox/patristics/evagrius-scholasticus/ecclesiastical-history-iv-34-symeon-of-emesa/`.
 - Regenerated: `corpus/orthodox/*` indexes (`by_saint.md` rows for Isidora/Symeon titles).
 - Appended evidence-only section to `wiki/concepts/inversion-register.md`: "## Holy-fool test evidence (L17, 2026-07-11)" — 8 quotations, containment markers, hardening tension held open; no maturity/verdict change.
+
+## [2026-07-11] adjudicate | wave-C blocker tests
+- parody-reflection-operator: PROMOTED (6th promoted tracker) — icon-theology blocker satisfied (John of Damascus, L16 evidence); demotion trigger recorded.
+- inversion-register: remains stable — holy-fool half satisfied (L17), blocker narrowed to hardening texts alone.

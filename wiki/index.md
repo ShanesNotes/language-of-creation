@@ -210,7 +210,7 @@
 - [[genealogy-as-embedded-microcosm]] — Emerging tracker for Adamic genealogy as nested microcosm.
 - [[heaven-earth-cosmological-categories]] — Emerging tracker for heaven/earth as upper/lower cosmic categories.
 - [[humanity-as-mediator]] — Emerging tracker for humanity/Adam as mediator between heaven and earth for knowledge of God in creation.
-- [[inversion-register]] — STABLE (blockers: hardening texts; holy-fool vitae): inversion as the register form takes toward a receiver in formlessness; sign-act = redeemed parody; license-conditions guardrail.
+- [[inversion-register]] — STABLE (blocker narrowed: hardening texts only; holy-fool vitae satisfied L17): inversion as the register form takes toward a receiver in formlessness; sign-act = redeemed parody; license-conditions guardrail.
 - [[knowledge-as-heaven-earth-union]] — Emerging tracker for knowledge as the joining of heaven and earth.
 - [[ladder-pillar-axis-of-space]] — Emerging tracker for Jacob's ladder/pillar as the axis of space.
 - [[language-of-creation-reconstruction]] — Emerging tracker for Pageau's reconstructed biblical language method.
@@ -219,7 +219,7 @@
 - [[linguistic-rules-of-symbolism]] — Emerging tracker for generalization/specialization as Pageau's rules of symbol formation.
 - [[lowering-meaning-raising-matter]] — Emerging tracker for materialization of meaning from above and refinement of matter from below.
 - [[meta-cognitive-reading]] — Emerging tracker for Scripture as account of knowing/perception.
-- [[parody-reflection-operator]] — STABLE (blocker: icon-theology test): reflect/conflate/strike-through-copy; AI-as-mirror claim; icon vs parody discriminator pending.
+- [[parody-reflection-operator]] — PROMOTED (lens Theorem 6; icon-theology blocker satisfied via John of Damascus L16): reflect/conflate/strike-through-copy; AI-as-mirror claim; icon vs parody discriminator pending.
 - [[microcosm-re-presentation]] — STABLE tracker for embedded re-presentations of cosmic principles.
 - [[naming-animals-hosting-angels]] — Emerging tracker for Pageau's summary of humanity's cosmic mediator role.
 - [[philology-detector]] — PROMOTED method (lens protocol step 5): 11-entry root-cluster ledger with guardrails; Babel/Noah in-text etymologies as license.

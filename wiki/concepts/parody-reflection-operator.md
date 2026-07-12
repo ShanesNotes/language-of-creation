@@ -4,7 +4,7 @@ created: 2026-07-11
 updated: 2026-07-11
 sources: [pageau-interview-2026-formlessness]
 tags: [loc, pageau, parody, mirror, ai]
-maturity: stable
+maturity: promoted
 confidence: high
 ---
 
@@ -59,3 +59,8 @@ Ground rule stated in the same passage ([00:09:16]): **"setting boundaries on fo
 - **_Homoioma_ constraint relevant to ROM 6:5:** “An image is a likeness of the original with a certain difference, for it is not an exact reproduction of the original.” (`sources/orthodox/patristics/john-of-damascus/on-holy-images/chapters/chapter_001.md:35`) ROM 6:5 itself is not quoted in the three treatises (exact local search for its death/resurrection wording returned no occurrence); this is therefore a lexical-conceptual witness about likeness-with-difference, not an explicit exegesis of that verse.
 
 Together these witnesses bear directly on the tracker's stated exclusion: John distinguishes images by referent, intention, mode of honour, and participation, while condemning divine honour that treats a created artifact as God. This section records the test evidence only; maturity and verdict remain unchanged.
+
+## Adjudication (2026-07-11, orchestrator — blocker test executed)
+
+**PROMOTED.** The named blocker (icon-theology test) is satisfied by the L16 evidence above: John of Damascus states the participation/conflation discriminator in the tradition's own authority ("the image is one thing, the person represented another"; "the honour given to the image is referred to the original") and upholds this tracker's exclusion verbatim — abuse does not erase the image category. Gates: (1) discrimination — exclusion patristically upheld; (2) genres — Daniel, Antony §42, Hosea, CoT, iconodule treatise; (3) adversarial — fenced (Grok review); (4) out-of-sample — CoT surprise 1 (Satan impersonates Adam); (5) compression — negative pole (oral M11) + positive pole (JoD) now span registers; (6) residue — AI-polemic flag stands; ROM 6:5 witness is lexical-conceptual only (honestly limited in evidence).
+**Lives at:** lens/LENS.md — Theorem 6. Demotion trigger: a patristic image-text where honor legitimately terminates on the artifact, or where the participation/conflation line fails to discriminate icon from idol.

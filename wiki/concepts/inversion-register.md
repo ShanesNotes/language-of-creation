@@ -73,3 +73,7 @@ ch046 ("The Fool"): "foolishness is also the cause of **renewal and recreation**
 ### Hardening-texts tension (open)
 
 These vitae supply return-aimed and confession-aimed material ((c) positive cases). They do **not** resolve 1 Kgs 22 / 2 Thess 2:11 (judgment-inversions that harden). Hold: holy-fool evidence bears on licensed pastoral/ascetic inversion; hardening texts remain a separate open question against the same guardrail.
+
+## Adjudication (2026-07-11, orchestrator — blocker partially cleared)
+
+**REMAINS STABLE; blocker narrowed.** The holy-fool half of the blocker is satisfied: the L17 vitae evidence shows all three license conditions operating, with the texts' own containment markers answering the Symeon near-standing worry (secret ascesis, flight from recognition, disclosure-then-departure). The hardening-texts half (1 KGS 22; 2 THS 2:11) remains open and is now the tracker's SOLE promotion blocker — the vitae explicitly do not resolve it. One more test stands between this tracker and promotion; the gates hold their line.
