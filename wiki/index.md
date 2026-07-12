@@ -210,7 +210,7 @@
 - [[genealogy-as-embedded-microcosm]] — Emerging tracker for Adamic genealogy as nested microcosm.
 - [[heaven-earth-cosmological-categories]] — Emerging tracker for heaven/earth as upper/lower cosmic categories.
 - [[humanity-as-mediator]] — Emerging tracker for humanity/Adam as mediator between heaven and earth for knowledge of God in creation.
-- [[inversion-register]] — STABLE (blocker narrowed: hardening texts only; holy-fool vitae satisfied L17): inversion as the register form takes toward a receiver in formlessness; sign-act = redeemed parody; license-conditions guardrail.
+- [[inversion-register]] — PROMOTED (7th; hardening adjudicated as ray-permitted/judgment-clause, L20; residue: EXO forecast, MT/LXX Isa 6): inversion as the register form takes toward a receiver in formlessness; sign-act = redeemed parody; license-conditions guardrail.
 - [[knowledge-as-heaven-earth-union]] — Emerging tracker for knowledge as the joining of heaven and earth.
 - [[ladder-pillar-axis-of-space]] — Emerging tracker for Jacob's ladder/pillar as the axis of space.
 - [[language-of-creation-reconstruction]] — Emerging tracker for Pageau's reconstructed biblical language method.

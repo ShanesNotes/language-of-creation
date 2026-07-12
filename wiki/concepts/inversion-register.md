@@ -77,3 +77,73 @@ These vitae supply return-aimed and confession-aimed material ((c) positive case
 ## Adjudication (2026-07-11, orchestrator — blocker partially cleared)
 
 **REMAINS STABLE; blocker narrowed.** The holy-fool half of the blocker is satisfied: the L17 vitae evidence shows all three license conditions operating, with the texts' own containment markers answering the Symeon near-standing worry (secret ascesis, flight from recognition, disclosure-then-departure). The hardening-texts half (1 KGS 22; 2 THS 2:11) remains open and is now the tracker's SOLE promotion blocker — the vitae explicitly do not resolve it. One more test stands between this tracker and promotion; the gates hold their line.
+
+## Hardening-texts study (L20, 2026-07-11)
+
+**Evidence only — no verdict.** Sole remaining promotion blocker after L17 adjudication. License-conditions under pressure (from tracker's guardrail): inversion is licensed only (a) *toward* a receiver already in confusion, (b) *contained* in a sign/person/moment (not a standing policy), (c) *aimed at return*. Hardening texts press (c) and possibly (b).
+
+**Question held open for orchestrator adjudication (not decided here):** is judicial hardening (a) a third telos alongside renewal/dissolution, (b) the license-conditions operating at judgment scale (the receiver's own chosen state ratified — "gave them up" as boundary-respect: God ceasing to restrain), or (c) a genuine counterexample where God performs snake-mode dissolution?
+
+**Local corpus / codes.** All Scripture from `corpus/scripture/verses.jsonl` (OSB mirror). Book code for Kings = `1KI` (not `1KG`; no LXX-style `3KI` in this corpus). OSB 1 Kings 22 verse order places Ahab's complaint at 22:19 and Micaiah's throne vision + lying-spirit commission at **22:20–24** (MT often numbers the vision 22:19–23). Sampled EXO hardening at 4:21; 8:15; 8:28 (OSB has no 8:32; active self-hardening is 8:28); 9:12. Patristic control from `sources/orthodox/patristics/` (and Damascene package under classics_witnesses where mirrored).
+
+### Quotations with witnesses (9)
+
+1. **Prior receiver-state — Ahab already rejects the true prophet (1KI 22).** `1KI.22:9`: "There is still one man, Micaiah the son of Imlah, by whom we may inquire of the Lord. But for myself, I hate him because he does not prophesy good concerning me, but only evil." — Witness: hatred of truthful speech *precedes* the lying-spirit scene; receiver already chooses preferred register. [[1KI.22:9]]
+
+2. **Commission of deceiving spirit — Micaiah's vision (1KI 22).** `1KI.22:21–23`: Lord asks who will "deceive Ahab… that he may go up and fall at Ramoth Gilead"; a spirit volunteers: "I will go out and be a deceiving spirit in the mouth of all his prophets." Lord: "You shall deceive him, and you shall prevail. Go and do so." Summary `1KI.22:24`: "the Lord put a lying spirit in the mouth of all these prophets of yours. So the Lord has spoken evil things against you." — Witness: heavenly council authorizes deception toward a king who already prefers flattering prophets (400 false vs one true). Telos on the page is fall/judgment, not return language. [[1KI.22:21]]–[[1KI.22:24]]
+
+3. **Causal clause — 2 Thess (love of truth refused first).** `2TH.2:10`: "and with all unrighteous deception among those who perish, **because they did not receive the love of the truth**, that they might be saved." — Witness: perishing-audience already refuses love-of-truth; causal "because" is textual, not inferred. [[2TH.2:10]]
+
+4. **Divine "send" of strong delusion (2TH 2).** `2TH.2:11–12`: "And for this reason God will send them strong delusion, that they should believe the lie, that they all may be condemned who did not believe the truth but had pleasure in unrighteousness." — Witness: "for this reason" points back to 2:10; delusion is consequent; end-clause is condemnation of those who "had pleasure in unrighteousness," not of neutrals. Lawless one's coming is "according to the working of Satan… lying wonders" (`2TH.2:9`). [[2TH.2:9]]–[[2TH.2:12]]
+
+5. **Pharaoh — divine forecast before the arc plays out.** `EXO.4:21`: "But I will harden his heart, and he will not let the people go." (Also `EXO.7:3` forecast.) — Witness: hardening named as the Lord's act in advance of the plague sequence. [[EXO.4:21]]
+
+6. **Pharaoh — passive / self-hardening early in the arc.** `EXO.7:13`: "But Pharaoh's heart was hardened…"; `EXO.8:11`: "when Pharaoh saw there was relief, his heart was hardened"; `EXO.8:15`: "Pharaoh's heart was hardened…"; **`EXO.8:28` (OSB; no 8:32):** "But **Pharaoh hardened his heart** at this time also; neither would he let the people go." — Witness: early narrative uses passive "was hardened" and at least one explicit **subject = Pharaoh** self-hardening *before* the first explicit "the Lord hardened" at 9:12. [[EXO.7:13]] [[EXO.8:11]] [[EXO.8:15]] [[EXO.8:28]]
+
+7. **Pharaoh — first explicit divine hardening + later mix.** `EXO.9:12`: "But **the Lord hardened** Pharaoh's heart; and he did not heed them, as the Lord said to Moses." Then still self: `EXO.9:34`: "he sinned yet more; and **he hardened his heart**…"; then divine again: `EXO.10:1` "I have hardened his heart…"; `EXO.10:20`, `10:27`, `11:10`, `14:4`, `14:8`, `14:17`. — Witness: verse-level agent alternates; **self-hardening language appears before first "Lord hardened" (9:12)**; after 9:12 both agents continue. Sequencing for adjudication: self/passive cluster (7–8, 9:7, 9:34) vs Lord-as-subject cluster (4:21 forecast; 9:12 onward dense). [[EXO.9:12]] [[EXO.9:34]] [[EXO.10:1]]
+
+8. **Shut eyes — Isaiah commission.** `ISA.6:9–10`: "You shall hear indeed, but not understand; and you shall see indeed, but not perceive." / "For the heart of this people has become insensitive, and their ears hear with difficulty. **They have closed their eyes**, lest they should see… and understand with their heart, and **return, and I should heal them**." — Witness: people as agents of eye-closing; "lest… return… heal" states that return/healing is what the shut eyes prevent — judgment-register that blocks (c) rather than aiming at it. [[ISA.6:9]]–[[ISA.6:10]]
+
+9. **"God gave them up / over" — Romans 1.** `ROM.1:24`: "Therefore God also **gave them up** to uncleanness, in the lusts of their hearts…"; `ROM.1:25`: "who **exchanged** the truth of God for the lie…"; `ROM.1:26`: "For this reason God **gave them up** to vile passions…"; `ROM.1:28`: "And even as they did not like to retain God in their knowledge, God **gave them over** to adebased mind…" (corpus spelling). — Witness: triple "gave them up/over" after exchange/refusal of truth; language is release-into-chosen-path, not a new foreign desire implanted *de novo* on the page. [[ROM.1:24]]–[[ROM.1:28]]
+
+### Pharaoh who-hardens sequencing (verse-level, OSB)
+
+| Anchor | Agent on the page | Gloss |
+|--------|-------------------|--------|
+| EXO.4:21, 7:3 | Lord (forecast) | "I will harden" before plagues |
+| EXO.7:13, 7:22, 8:11, 8:15, 9:7 | Passive / "was hardened" | agent ambiguous |
+| EXO.8:28, 9:34 | **Pharaoh** (active) | "Pharaoh/he hardened his heart" |
+| EXO.9:12 | **Lord** (first explicit after self-acts) | "the Lord hardened" |
+| EXO.10:1, 10:20, 10:27, 11:10, 14:4, 14:8, 14:17 | Lord | dense divine-hardening language |
+
+**Sequencing note (evidence, not verdict):** at least one clear self-hardening verse (`EXO.8:28`) and several passive/self-adjacent verses **precede** the first explicit "the Lord hardened" at `EXO.9:12`. Forecast-hardening (`EXO.4:21`) precedes everything. Does not by itself settle (a)/(b)/(c).
+
+### 2 Thess causal clause (held for adjudication)
+
+Order on the page: (1) lawless one / Satanic lying wonders (`2TH.2:9`); (2) deception among those who perish **because** they did not receive love of the truth (`2TH.2:10`); (3) **for this reason** God sends strong delusion (`2TH.2:11`); (4) that they may be condemned who did not believe but had pleasure in unrighteousness (`2TH.2:12`). Causal spine is receiver-refusal → divine delusion → condemnation — parallel surface grammar to Romans "exchanged… therefore gave them up."
+
+### Patristic control (what exists / absence honest)
+
+**Present — Chrysostom on 2 Thess 2 (incl. 2:10–12).** Package: `sources/orthodox/patristics/john-chrysostom/pauline-epistle-homilies/chapters/chapter_079.md` (Homily IV on 2 Thess 2:6–9; continues through vv. 10–12). Key lines: God permitted Antichrist's strength "In them that are perishing… who, even if he had not come, would not have believed"; cites "For because they received not the love of the truth… for this cause God will send them a working of error…"; purpose glossed as judgment-seat condemnation "that they might be without excuse." [[JohnChr.pauline-epistle-homilies.79]]
+
+**Present — Chrysostom on Rom 1 "gave them up."** Package: `sources/orthodox/patristics/john-chrysostom/homilies-on-romans-and-corinthians/chapters/chapter_006.md` (Homily III on Rom 1:18+): "He 'gave them up,' here is, **let them alone**… not by thrusting them himself, but by stripping them of his own assistance… God leave those that were not minded to receive what cometh from Him, but were **the first to bound off from Him**… What was to be done then? to drag them by compulsion and force? But this were not to make them virtuous. It remained… to leave them alone." [[JohnChr.homilies-on-romans-and-corinthians.6]]
+
+**Present — Chrysostom on Pharaoh (Rom 9 context).** Same package `…/chapters/chapter_019.md`: "Pharaoh was a vessel of wrath… who **by his own hard-heartedness** had kindled the wrath of God. For after enjoying much long-suffering, he became no better… He endured him with much long-suffering, being willing to bring him to repentance… as he would not use the long-suffering in order to repentance… He used him for the correction of others." — Witness: hard-heartedness as Pharaoh's own; long-suffering prior; use of the unrepentant for others' correction. [[JohnChr.homilies-on-romans-and-corinthians.19]]
+
+**Present — John of Damascus cites 2 Thess 2:10–12.** `sources/orthodox/patristics/john-of-damascus/exposition-of-the-orthodox-faith/chapters/chapter_099.md` (Antichrist): quotes the apostle on love-of-truth refused → strong delusion → damnation of those who had pleasure in unrighteousness; applies to those who reject Christ and receive the impostor. Does **not** develop a full theory of hardening beyond citation. [[JohnDm.exposition-of-the-orthodox-faith.99]]
+
+**Absent / not found in archive search (honest gaps):**
+- No dedicated Chrysostom homily *on Exodus* hardening verse-by-verse in the ingested packages (Pharaoh treated via Romans 9, not as an Exodus commentary chain).
+- No John-of-Damascus sustained treatise on Pharaoh's hardening beyond Exodus allusions elsewhere (e.g. Red Sea as type); 2 Thess material is Antichrist-citation, not a "gave them up" ethics of hardening.
+- No Micaiah / 1 Kings 22 lying-spirit homily located in Chrysostom or Damascene packages under the search paths used.
+- Holy-fool vitae (L17) already marked as non-resolving for this blocker.
+
+### Tension map (still open — evidence only)
+
+| Option | What the texts *can* be read to supply | What they do *not* settle here |
+|--------|----------------------------------------|--------------------------------|
+| (a) third telos | 1KI fall commission; 2TH condemn; ISA block-return; EXO Lord-as-hardener dense after 9:12 | Whether "judgment-hardening" is a named third aim equal to renewal/dissolution |
+| (b) license at judgment scale | 2TH "because… for this reason"; ROM "exchanged… gave them up"; Ahab prior hate of Micaiah; EXO self-hardening before Lord-hardened; Chrysostom "let them alone" / Pharaoh own hard-heartedness | Whether "leave alone / ratify chosen state" still satisfies license (c) *aimed at return* or redefines (c) at judgment scale |
+| (c) snake-mode counterexample | Same divine-agency surface ("send delusion," "put lying spirit," "Lord hardened") as the enemy's reflection machinery | Whether identity of *mechanism* without identity of *telos* is still a counterexample under the tracker's own discrimination rule |
+
+**No adjudication in this section.** Orchestrator owns (a)/(b)/(c). Hardening remains the tracker's sole named promotion blocker until ruled.
