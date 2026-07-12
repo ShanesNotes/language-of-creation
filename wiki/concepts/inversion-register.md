@@ -77,6 +77,7 @@ These vitae supply return-aimed and confession-aimed material ((c) positive case
 ## Adjudication (2026-07-11, orchestrator — blocker partially cleared)
 
 **REMAINS STABLE; blocker narrowed.** The holy-fool half of the blocker is satisfied: the L17 vitae evidence shows all three license conditions operating, with the texts' own containment markers answering the Symeon near-standing worry (secret ascesis, flight from recognition, disclosure-then-departure). The hardening-texts half (1 KGS 22; 2 THS 2:11) remains open and is now the tracker's SOLE promotion blocker — the vitae explicitly do not resolve it. One more test stands between this tracker and promotion; the gates hold their line.
+
 ## Hardening-texts study (L20, 2026-07-11)
 
 **Evidence only — no verdict.** Sole remaining promotion blocker after L17 adjudication. License-conditions under pressure (from tracker's guardrail): inversion is licensed only (a) *toward* a receiver already in confusion, (b) *contained* in a sign/person/moment (not a standing policy), (c) *aimed at return*. Hardening texts press (c) and possibly (b).
