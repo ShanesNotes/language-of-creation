@@ -185,6 +185,11 @@
 - On Christ and Antichrist (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/hippolytus-of-rome/on-christ-and-antichrist/manifest.yaml`
 - Refutation of All Heresies (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/hippolytus-of-rome/refutation-of-all-heresies/manifest.yaml`
 
+## Iconography reference (non-governing)
+
+- Christian Iconography: or, The History of Christian Art in the Middle Ages, Volume I (iconography_texts, tier_b_supporting, cleared_public_domain) - `sources/orthodox/iconography_texts/didron-christian-iconography-volume-1/manifest.yaml`
+- Christian Iconography: or, The History of Christian Art in the Middle Ages, Volume II (iconography_texts, tier_b_supporting, cleared_public_domain) - `sources/orthodox/iconography_texts/didron-stokes-christian-iconography-volume-2/manifest.yaml`
+
 ## Ignatius of Antioch
 
 - Epistles of Ignatius (patristics, tier_a_direct, cleared_public_domain) - `sources/orthodox/patristics/ignatius-of-antioch/epistles/manifest.yaml`

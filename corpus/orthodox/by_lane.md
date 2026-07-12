@@ -20,6 +20,11 @@
 - St Isaiah the Solitary - On Guarding the Intellect: Twenty-Seven Texts (single, en) - `sources/orthodox/classics_witnesses/works/medieval/greek/isaiah-the-solitary/on-guarding-the-intellect/text.md`
 - Various (Desert Fathers) - The Sayings of the Desert Fathers (Apophthegmata Patrum) (single, en) - `sources/orthodox/classics_witnesses/works/ancient/greek/desert-fathers/sayings-of-the-desert-fathers/text.md`
 
+## iconography_texts
+
+- Iconography reference (non-governing) - Christian Iconography: or, The History of Christian Art in the Middle Ages, Volume I (chapters, en) - `sources/orthodox/iconography_texts/didron-christian-iconography-volume-1/chapters/chapter_001_nimbus.md`
+- Iconography reference (non-governing) - Christian Iconography: or, The History of Christian Art in the Middle Ages, Volume II (chapters, en) - `sources/orthodox/iconography_texts/didron-stokes-christian-iconography-volume-2/chapters/chapter_001_trinity.md`
+
 ## patristics
 
 - Abba Philimon - Discourse (single, en) - `sources/orthodox/patristics/abba-philimon/philokalia-discourse/text.md`
