@@ -938,3 +938,6 @@
 - Guardrails: extended Inversion license conditions with judgment clause (ray permitted / not form-dissolver of innocents; residue EXO forecast + OSB/LXX vs MT ISA.6:10; demotion trigger).
 - `lens/check_lens.sh`: theorem and witness-chain floors `>=7` → `>=8`.
 - Source of truth: `wiki/concepts/inversion-register.md` (promotion adjudication). No concept edits.
+
+## [2026-07-12] adjudicate | G2 eschatology review — DEMOTION applied
+- eschatology-of-the-waters: stable/high → emerging/medium per council challenge (single-pass glue; theorem-sentence unprinted; axiom zero primary print). Fence sustained; LENS §7 unchanged (already provisional/contested). First demotion under the doctrine — gates cut both ways.

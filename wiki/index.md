@@ -203,7 +203,7 @@
 - [[discernment-as-form-diagnostics]] — PROMOTED (lens protocol step 4): patristic discernment-of-spirits as the operational arm of form/formlessness; first saints-archive attestation.
 - [[descent-and-return]] — PROMOTED (lens trajectory discriminator): loop/ray/closed-loop topology; multi-genre witnesses (ch032, Jonah 2, Rom 6, Ps 107, Antony, Incarnation).
 - [[diagram-as-visual-grammar]] — Emerging tracker for Pageau's diagrams as visual argument.
-- [[eschatology-of-the-waters]] — STABLE (blocker: council synthesis; axiom fenced): the waters' seven-stage arc ending in river-from-the-throne; formlessness converted into servant, not annihilated.
+- [[eschatology-of-the-waters]] — EMERGING (demoted on G2 council review; fence sustained; Eve-mode axiom hard-excluded): the waters' seven-stage arc ending in river-from-the-throne; formlessness converted into servant, not annihilated.
 - [[feeding-the-spiritual]] — Emerging tracker for material support making spiritual reality tangible.
 - [[formlessness-serving-form]] — PROMOTED (lens Theorem 1); tracker for Pageau's telos+containment discriminator (Eve-mode vs. snake-mode use of formlessness).
 - [[four-scales-of-humanity]] — Emerging tracker for Pageau's cosmic/individual/communal/intercommunal scale framework.
