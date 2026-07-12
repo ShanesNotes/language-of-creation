@@ -48,3 +48,14 @@ Ground rule stated in the same passage ([00:09:16]): **"setting boundaries on fo
 ## Promotion status (2026-07-11 judgment pass)
 
 **STABLE (upgraded from emerging). Promotion blocker (named):** the icon/parody discriminator (participation vs. conflation, ROM 6:5 anchor) is untested against patristic image-theology — John of Damascus / iconodule corpus absent from archive. Until that test runs, promoting an operator whose misuse collapses into iconoclasm would violate gate 1 discipline. Secondary: the AI-polemic register keeps compression stability unproven outside Pageau's newest phase. Gates already met: genres (Daniel, Antony §42, Hosea, CoT surprise 1), adversarial (fenced), out-of-sample (CoT: Satan impersonates Adam).
+
+## Icon-theology test evidence (L16, 2026-07-11)
+
+- **Reference without identity-collapse:** “The image is one thing, the person represented another; a difference is generally perceptible.” (`sources/orthodox/patristics/john-of-damascus/on-holy-images/chapters/chapter_003.md:27`)
+- **Relative honour reaches the referent:** “The honour given to the image is referred to the original.” (`sources/orthodox/patristics/john-of-damascus/on-holy-images/chapters/chapter_003.md:99`)
+- **Participation is neither nature nor self-grounded divinity:** “They are truly called gods, not by nature, but by participation.” (`sources/orthodox/patristics/john-of-damascus/on-holy-images/chapters/chapter_003.md:83`)
+- **Idolatry terminates divine honour on a creature:** “Or if any one give divine honours to the statues of men, or birds, or reptiles, or any other created thing, we anathematise him.” (`sources/orthodox/patristics/john-of-damascus/on-holy-images/chapters/chapter_002.md:37`)
+- **Abuse does not erase the image category:** “The pious practice of the Church is not to be rejected because of heathen abuse.” (`sources/orthodox/patristics/john-of-damascus/on-holy-images/chapters/chapter_002.md:49`)
+- **_Homoioma_ constraint relevant to ROM 6:5:** “An image is a likeness of the original with a certain difference, for it is not an exact reproduction of the original.” (`sources/orthodox/patristics/john-of-damascus/on-holy-images/chapters/chapter_001.md:35`) ROM 6:5 itself is not quoted in the three treatises (exact local search for its death/resurrection wording returned no occurrence); this is therefore a lexical-conceptual witness about likeness-with-difference, not an explicit exegesis of that verse.
+
+Together these witnesses bear directly on the tracker's stated exclusion: John distinguishes images by referent, intention, mode of honour, and participation, while condemning divine honour that treats a created artifact as God. This section records the test evidence only; maturity and verdict remain unchanged.

@@ -905,3 +905,7 @@
 - Docs: README start-here + current-state updated for lens/; AGENTS.md loc-lens bullet; CONTEXT.md maturation ladder cross-linked to SCHEMA promotion doctrine; SCHEMA persistence-policy wording clarified; issue-tracker orchestrate-lane note.
 - Vault: Language-of-Creation master note status refreshed.
 - Verified: check_lens.sh, check_examples.sh, unittest suite all green post-edits.
+
+## [2026-07-11] test | L16 John of Damascus icon/parody discriminator
+- Verified the existing three-part *On Holy Images* archive package against the staged Project Gutenberg #49917 header (Mary H. Allies, 1898 translation), recording ebook provenance and staged-file checksum in its manifest; the appended Assumption sermons remain excluded.
+- Added six direct file-and-line witnesses to [[parody-reflection-operator]] covering image/referent difference, relative honour, participation, idol termination, heathen abuse, and the ROM 6:5 _homoioma_ constraint. Evidence only; no maturity or verdict change.
