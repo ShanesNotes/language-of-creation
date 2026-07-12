@@ -1,0 +1,106 @@
+saint: Jerome of Stridon
+saint_slug: jerome
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2044/06/15/101732-saint-jerome-hieronymus-of-stridon
+  accessed_at: '2026-07-12'
+  evidence: OCA commemorates Saint Jerome of Stridon and records his ascetical and literary work.
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/0216/03/26/100909-saint-malchus-of-chalcis-syria
+  accessed_at: '2026-07-12'
+  evidence: OCA commemorates Malchus of Chalcis; this package preserves Jerome’s public-domain Life of that saint.
+authorship_tier: tier_a_direct
+work_title: The Life of Malchus, the Captive Monk
+work_slug: life-of-malchus-the-captive-monk
+genre: hagiographic_life
+language_original: lat
+language_text: en
+translator: M. A. Fremantle
+edition: NPNF2-06, The Principal Works of St. Jerome (New York, 1893); CCEL HTML/PDF
+translation_context: western_public_domain_translation
+source_urls:
+- https://www.ccel.org/ccel/schaff/npnf206.vi.iii.html
+- https://ccel.org/ccel/schaff/npnf206/npnf206.toc.html
+download_urls:
+- https://www.ccel.org/ccel/schaff/npnf206.vi.iii.html
+- https://ccel.org/ccel/s/schaff/npnf206/cache/npnf206.pdf
+source_page_count: 10
+source_pages:
+- title: The Life of Malchus, the Captive Monk
+  url: https://www.ccel.org/ccel/schaff/npnf206.vi.iii.html
+accessed_at: '2026-07-12'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+cleanup_status: cleaned
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+generated_at: '2026-07-12T18:00:00Z'
+raw_files:
+- path: .local/patristics_raw/l23-sources/western/jerome/life-of-malchus.html
+  sha256: 4f0b123cc70e8b70660d5bf2e24cad237bfef51ecd41e81e6dfbaefd1429856b
+  bytes: 44042
+  role: promoted_source_html
+- path: .local/patristics_raw/l23-sources/western/jerome/npnf206.pdf
+  sha256: 3a32194c246fbe728deb90e7e912932b2573ebb852923519230d659285f0f99d
+  bytes: 9391078
+  role: source_volume_pdf
+cleaned_files:
+- path: chapters/chapter_001.md
+  sha256: 5f1c829052498ea6bb366c020f949cc8c01480b31f91e585bfcff2eefa3f0bdb
+  bytes: 1776
+  role: patristic_body_section
+- path: chapters/chapter_002.md
+  sha256: c28dd60f31075ab570a2d9f80332de7f844685ea336c7491a96207bede2cf979
+  bytes: 1549
+  role: patristic_body_section
+- path: chapters/chapter_003.md
+  sha256: 55e52b82ddc18100008b5aca2099f7cfc6faffefc237f7f8772f0499ec234ffe
+  bytes: 2721
+  role: patristic_body_section
+- path: chapters/chapter_004.md
+  sha256: e25f160fd5133648512a255bcd10782f97d92a52c311e027197863dd613f2122
+  bytes: 1660
+  role: patristic_body_section
+- path: chapters/chapter_005.md
+  sha256: 3c0c49a6bf833aa9ea67d8413cdf191609035969374d19de73d21dd2ba96c290
+  bytes: 1333
+  role: patristic_body_section
+- path: chapters/chapter_006.md
+  sha256: 1834bed5c745aa79395ac02f3c18a65be715d8112edcb6604126c371ae9c7034
+  bytes: 3844
+  role: patristic_body_section
+- path: chapters/chapter_007.md
+  sha256: a6591ede4729eb6ca1d875b7b098fd8a043222fa7762a975c7cce0894eb57a6a
+  bytes: 1878
+  role: patristic_body_section
+- path: chapters/chapter_008.md
+  sha256: dcdc10af60a300618e907a6f86be34b31d6c00aa569f35f1fc0b76807e742f2a
+  bytes: 1956
+  role: patristic_body_section
+- path: chapters/chapter_009.md
+  sha256: 8ea1d9cf7da244d1025118315ea68849785acf24d4aa3e262e946379a9542666
+  bytes: 3657
+  role: patristic_body_section
+- path: chapters/chapter_010.md
+  sha256: b10ee1c1cdbbcda4abb881f45ee2d2a7a1eb867df33e43ee72fb32b4973f6e94
+  bytes: 1670
+  role: patristic_body_section
+- path: notes.md
+  sha256: 6dec95bc943220b873f568aad5ab5000a02f0158de03a4cfaea1d7385d86b2cd
+  bytes: 2239
+  role: source_boundary_notes
+cleanup_operations:
+- public_html_and_pdf_downloaded
+- work_boundary_selected
+- numbered_sections_split_to_chapters
+- page_markers_removed
+- translator_footnotes_separated
+- editorial_introduction_separated
+- markdown_normalized
+- citation_anchors_added
+- manifest_added
+notes_policy: NPNF editorial introduction and translator/editor footnotes separated to notes.md; Jerome’s numbered
+  narrative sections retained in chapters/.
+attribution_note: Direct work of Jerome of Stridon; subject saint is Malchus of Chalcis.

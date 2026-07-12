@@ -99,7 +99,7 @@ def primary_files(work_dir: Path, layout: str) -> list[Path]:
 
 def manifest_records(source_root: Path) -> list[dict[str, Any]]:
     records: list[dict[str, Any]] = []
-    for lane in ("patristics", "received_texts", "classics_witnesses"):
+    for lane in ("patristics", "received_texts", "classics_witnesses", "iconography_texts"):
         lane_root = source_root / lane
         if not lane_root.exists():
             continue

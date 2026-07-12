@@ -1,0 +1,74 @@
+saint: Iconography reference (non-governing)
+saint_slug: iconography-reference
+recognized_by_evidence:
+- source: Orthodox Church in America, The Orthodox Faith — Iconoclasm
+  url: https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/eighth-century/iconoclasm
+  accessed_at: '2026-07-12'
+  evidence: OCA presents the Orthodox Church's defense and theology of holy images; this package is a supporting historical iconography reference, not a governing doctrinal source.
+authorship_tier: tier_b_supporting
+work_title: 'Christian Iconography: or, The History of Christian Art in the Middle Ages, Volume I'
+work_slug: didron-christian-iconography-volume-1
+genre: iconography_reference
+language_original: fra
+language_text: en
+translator: E. J. Millington
+edition: Henry G. Bohn, London, 1851, volume I; Smithsonian Libraries and Archives scan via Internet Archive
+translation_context: western_public_domain_translation
+source_urls:
+- https://archive.org/details/christianiconog1didr
+- https://archive.org/metadata/christianiconog1didr
+download_urls:
+- https://archive.org/download/christianiconog1didr/christianiconog1didr.pdf
+- https://archive.org/download/christianiconog1didr/christianiconog1didr_djvu.txt
+- https://archive.org/metadata/christianiconog1didr
+accessed_at: '2026-07-12'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/l23-sources/iconography/didron-vol1-1851.pdf
+  sha256: 63bb0a137b14663cf3fff0a0a1b6b939ea669e64cd37b6de3fdc5e96cef6bf4f
+  bytes: 44206660
+  role: controlling_page_image_witness
+- path: .local/patristics_raw/l23-sources/iconography/didron-vol1-1851-djvu.txt
+  sha256: 8f1d4236b19d2b5488f3e97ed834dfc808ded2a25e9201a44d93d3008d39d5e3
+  bytes: 1247993
+  role: promoted_ocr_source
+- path: .local/patristics_raw/l23-sources/iconography/didron-vol1-1851-metadata.json
+  sha256: 1b4705c9bbaa8f9a979633bdea209f62af764097e56e10ed412337d56490eea5
+  bytes: 102387
+  role: source_metadata
+cleaned_files:
+- path: chapters/chapter_001_nimbus.md
+  sha256: ea9fdcf099a6f125e60f65a0727b0922c57815ba63116d6caa3c1779c9655d86
+  bytes: 141817
+- path: chapters/chapter_002_aureole-and-glory.md
+  sha256: b274abbe09f5be3f4447499d86e5e0f4ca726aee09c4ba6250ae235a362f9c75
+  bytes: 107174
+- path: chapters/chapter_003_god-the-father.md
+  sha256: 8988c8420d7b6cb4a59177c18d7c887591f14eb5d1666fac8fb07eebed3086b5
+  bytes: 131360
+- path: chapters/chapter_004_god-the-son.md
+  sha256: 7266d9e42d88599a3293738631d3ccb4dbdf7f39c06115fb2bdcb179ac30357b
+  bytes: 337317
+- path: chapters/chapter_005_holy-ghost.md
+  sha256: d59552d0a94b8d82c99021a43694d3545ee64c2c9717892ac8e852f049646d57
+  bytes: 167586
+- path: notes.md
+  sha256: 2e7387eabe14375edb9af422d0242d313724f6d803942673b134f30578f813a4
+  bytes: 14434
+cleanup_status: cleaned
+cleanup_operations:
+- public_domain_scan_and_ocr_downloaded
+- scan_boilerplate_front_matter_indexes_and_catalogues_excluded
+- mechanically_recognized_running_headers_page_numbers_and_separable_footnotes_excluded
+- source_order_major_divisions_preserved_as_chapters
+- conservative_ocr_line_joining_and_hyphen_repair
+- paragraph_citation_anchors_added
+- manifest_added
+notes_policy: translator/editorial front matter and separable apparatus excluded from body and documented in notes.md; controlling PDF retained locally by checksum
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Supporting public-domain historical iconography reference; non-governing for Orthodox doctrinal and contemporary icon-painting claims.
+generated_at: '2026-07-12T00:00:00Z'

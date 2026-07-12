@@ -1,0 +1,96 @@
+saint: Iconography reference (non-governing)
+saint_slug: iconography-reference
+recognized_by_evidence:
+- source: Orthodox Arts Journal, The Painter's Manual of Dionysios of Fourna and the Byzantine Church of the Monastery of Saint Gregorios
+  url: https://orthodoxartsjournal.org/the-painters-manual-of-dionysios-of-fourna-and-the-byzantine-church-of-the-monastery-of-saint-gregorios/
+  accessed_at: '2026-07-12'
+  evidence: Orthodox iconography source identifies the Hermeneia as a Mount Athos painter's reference, documents its church-image program, and identifies Byzantine Guide to Painting as its nineteenth-century English title.
+- source: Orthodox Church in America, The Orthodox Faith — Iconoclasm
+  url: https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/eighth-century/iconoclasm
+  accessed_at: '2026-07-12'
+  evidence: OCA presents the Orthodox Church's defense and theology of holy images; this manifest keeps the historical edition non-governing.
+authorship_tier: tier_b_supporting
+work_title: 'Christian Iconography: or, The History of Christian Art in the Middle Ages, Volume II'
+work_slug: didron-stokes-christian-iconography-volume-2
+genre: iconography_reference
+language_original: fra
+language_text: en
+translator: E. J. Millington; Margaret Stokes; Appendix II via Paul Durand's French translation of a Greek manuscript
+edition: George Bell and Sons, London, 1891 issue, volume II; University of Toronto scan via Internet Archive
+translation_context: western_public_domain_translation_with_byzantine_manual_appendix
+source_urls:
+- https://archive.org/details/christianiconogr02didruoft
+- https://archive.org/metadata/christianiconogr02didruoft
+- https://library.si.edu/digital-library/book/christianiconogr02didr
+download_urls:
+- https://archive.org/download/christianiconogr02didruoft/christianiconogr02didruoft.pdf
+- https://archive.org/download/christianiconogr02didruoft/christianiconogr02didruoft_djvu.txt
+- https://archive.org/metadata/christianiconogr02didruoft
+accessed_at: '2026-07-12'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/l23-sources/iconography/didron-stokes-vol2-1891.pdf
+  sha256: 1f5d5e5232371087d62fd5e5ae56808ca97e1338e3da1e9fa1a62e1d52e7c6e0
+  bytes: 30415825
+  role: controlling_page_image_witness
+- path: .local/patristics_raw/l23-sources/iconography/didron-stokes-vol2-1891-djvu.txt
+  sha256: 57482cb946279dd90c0da2799836de4262e3d004f5bdc03343e385881b2f74ae
+  bytes: 1155345
+  role: promoted_ocr_source
+- path: .local/patristics_raw/l23-sources/iconography/didron-stokes-vol2-1891-metadata.json
+  sha256: 5fde2536123b6b9585115cd491effe88e0c64dd36a0a52bf76082489e7dd70fd
+  bytes: 93093
+  role: source_metadata
+- path: .local/patristics_raw/l23-sources/iconography/smithsonian-vol2-rights.html
+  sha256: 93c3241c6d1697d777b517eab9bf8128a787b2ae147452a1f85f0ca748a269ae
+  bytes: 60413
+  role: parallel_copy_cc0_rights_evidence
+cleaned_files:
+- path: chapters/chapter_001_trinity.md
+  sha256: 2033e4b7f33388ca789e5c13d7346b703b29d0ef5f5d91200776f4d4577a7dca
+  bytes: 147768
+- path: chapters/chapter_002_angels.md
+  sha256: 4b3a059f5ab734aab83025a170e1770b44feb487acc5b90d1ce61d4d3682bc99
+  bytes: 45540
+- path: chapters/chapter_003_devils.md
+  sha256: 510dced8b1759e726ce764f25a082fa6ecb7ad28f6cdb7b5786f25426144eccb
+  bytes: 69189
+- path: chapters/chapter_004_death.md
+  sha256: 498fd39179cef52abad19f89441fc9164c63390e9f921c6e0e66cb4bc3aee030
+  bytes: 26229
+- path: chapters/chapter_005_soul.md
+  sha256: d9a88879074827a3bd3f5348db2a0a90242443be873045564b21ab14a2c99244
+  bytes: 22414
+- path: chapters/chapter_006_christian-scheme.md
+  sha256: 4db963f80d6318e4676a3e9d849c13a68c05138a23605fd61d4228c13edc12b9
+  bytes: 135103
+- path: chapters/chapter_007_appendix-i.md
+  sha256: 5ae1f17c2f0c374c245616123fa4ade583677206cb250a70f6ef8e5d777773d3
+  bytes: 18178
+- path: chapters/chapter_008_appendix-ii-byzantine-guide.md
+  sha256: fc05c5865be9a532effd6bd581cf19b05466a35fa32a29e669a3c9bd31c9ee65
+  bytes: 296925
+- path: chapters/chapter_009_appendix-iii-biblia-pauperum.md
+  sha256: 12c1b0d95d77b306bcd4a42168cac25fff1ed7881a38c774fba09323740d87c3
+  bytes: 103398
+- path: notes.md
+  sha256: 78c432f3c388551b3c7df8ad9f8451664bd3286d375039a13a935f70a8a417dd
+  bytes: 42104
+cleanup_status: cleaned
+cleanup_operations:
+- public_domain_scan_and_ocr_downloaded
+- scan_boilerplate_front_matter_indexes_and_catalogues_excluded
+- mechanically_recognized_running_headers_page_numbers_and_separable_footnotes_excluded
+- source_order_major_divisions_and_appendices_preserved_as_chapters
+- byzantine_guide_second_part_preserved_with_per_entry_anchors
+- conservative_ocr_line_joining_and_hyphen_repair
+- paragraph_and_section_citation_anchors_added
+- manifest_added
+notes_policy: translator/editorial front matter and separable apparatus excluded from primary body; published appendices remain separately bounded; controlling PDF retained locally by checksum
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Supporting historical iconography reference; Appendix II preserves the public-domain English Byzantine Guide to Painting second part but is non-governing for contemporary Orthodox practice.
+generated_at: '2026-07-12T00:00:00Z'

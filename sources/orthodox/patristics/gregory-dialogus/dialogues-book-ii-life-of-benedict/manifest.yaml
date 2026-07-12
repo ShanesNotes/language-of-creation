@@ -1,0 +1,234 @@
+saint: Gregory Dialogus
+saint_slug: gregory-dialogus
+recognized_by_evidence:
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/lives/2021/03/12/100789-saint-gregory-dialogus-pope-of-rome
+  accessed_at: '2026-07-12'
+  evidence: OCA commemorates Saint Gregory Dialogus, Pope of Rome, on March 12.
+- source: Orthodox Church in America Lives of the Saints
+  url: https://www.oca.org/saints/all-lives/1002/03/14
+  accessed_at: '2026-07-12'
+  evidence: OCA commemorates Venerable Benedict of Nursia and identifies Gregory’s second Dialogue as the principal
+    source for his Life.
+authorship_tier: tier_a_direct
+work_title: Dialogues, Book II — The Life and Miracles of Saint Benedict
+work_slug: dialogues-book-ii-life-of-benedict
+genre: hagiographic_life
+language_original: lat
+language_text: en
+translator: W. P. (anonymous 1608 English translator)
+editor: Edmund G. Gardner
+edition: The Dialogues of Saint Gregory (Philip Lee Warner / Medici Society, 1911); Roger Pearse transcription (2004)
+translation_context: western_public_domain_translation
+source_urls:
+- https://archive.org/details/dialoguesofsaint00greg
+- https://ccel.org/ccel/pearse/morefathers/files/gregory_02_dialogues_book2.htm
+- https://www.ccel.org/ccel/pearse/morefathers/files/gregory_00_dialogues_eintro.htm
+download_urls:
+- https://archive.org/download/dialoguesofsaint00greg/dialoguesofsaint00greg.pdf
+- https://archive.org/download/dialoguesofsaint00greg/dialoguesofsaint00greg_djvu.txt
+- https://archive.org/metadata/dialoguesofsaint00greg
+- https://ccel.org/ccel/pearse/morefathers/files/gregory_02_dialogues_book2.htm
+source_page_count: 39
+source_pages:
+- title: Dialogues, Book II — The Life and Miracles of Saint Benedict
+  url: https://ccel.org/ccel/pearse/morefathers/files/gregory_02_dialogues_book2.htm
+accessed_at: '2026-07-12'
+rights_status: cleared_public_domain
+source_trust_tier: 2
+file_layout: chapters
+cleanup_status: cleaned
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+generated_at: '2026-07-12T18:00:00Z'
+raw_files:
+- path: .local/patristics_raw/l23-sources/western/gregory-dialogus/dialogues.pdf
+  sha256: 0e8c24199629f45973e33ad1080f96e11f452c50fb026b08a1cd7e7b611f3417
+  bytes: 17685215
+  role: internet_archive_scan_pdf
+- path: .local/patristics_raw/l23-sources/western/gregory-dialogus/dialogues_djvu.txt
+  sha256: b2a5bdced6ad033eb78fc2caa7d4d52820dd6bb7c6764b694eda60cb0ba3212a
+  bytes: 685407
+  role: internet_archive_ocr_text
+- path: .local/patristics_raw/l23-sources/western/gregory-dialogus/metadata.json
+  sha256: 85e3aa9fb8abe1c1562d9636d935d021f5608a597ee6963298ad3c7a9f891458
+  bytes: 71519
+  role: internet_archive_metadata
+- path: .local/patristics_raw/l23-sources/western/gregory-dialogus/gregory-book2-pearse.html
+  sha256: f24df73b8733ba28d288694be86e2c3c2dc287a2d69059c124853c2987c3c054
+  bytes: 127147
+  role: promoted_source_html
+cleaned_files:
+- path: chapters/chapter_000.md
+  sha256: 8d6730fe98698b3067e58ef063996e07773d022ba6531046922ad07926f5fa4b
+  bytes: 2173
+  role: patristic_body_section
+- path: chapters/chapter_001.md
+  sha256: f643c5ae8300824e3732b302942affac9b5dc1b721bd2dd384d917cb0e1905e7
+  bytes: 6131
+  role: patristic_body_section
+- path: chapters/chapter_002.md
+  sha256: 573445d341dbf8af52d7cbc18830db06be755633203efcacb010c187e963d2b3
+  bytes: 3583
+  role: patristic_body_section
+- path: chapters/chapter_003.md
+  sha256: 98f1929656adab4d5efe763f49a71fc178e81c5468df97862e8f90ef8b656c67
+  bytes: 9992
+  role: patristic_body_section
+- path: chapters/chapter_004.md
+  sha256: bc32a9267599aa3ed3363c2ef761eea70a036a21dcdb7604058e1c98459b27e0
+  bytes: 2713
+  role: patristic_body_section
+- path: chapters/chapter_005.md
+  sha256: 6bdee4ea98db47bcea2da1af310dd89232636cefca8a58583acbc4f240fbfc1e
+  bytes: 2435
+  role: patristic_body_section
+- path: chapters/chapter_006.md
+  sha256: 4fe8c3ba2cf92f0aa459efb206719bd6440314eec6a1a1ba773ed15f399726a9
+  bytes: 1627
+  role: patristic_body_section
+- path: chapters/chapter_007.md
+  sha256: 2db51802213585f0b6fc681c09852024b1634da3f50b248eeb3a8c846f21705b
+  bytes: 2679
+  role: patristic_body_section
+- path: chapters/chapter_008.md
+  sha256: f81951211d7cc263b60472b2a1f37ebc3ae121aea1be139a07521d6bfcacc531
+  bytes: 8875
+  role: patristic_body_section
+- path: chapters/chapter_009.md
+  sha256: a7efcad15a4fb1b2fcee6b5867e8e637c33b1b7a2c9ac90f2ddaf7c1f8506dd1
+  bytes: 1405
+  role: patristic_body_section
+- path: chapters/chapter_010.md
+  sha256: eb515ae72879d6a28ef28283fc1f318a5509f7eecd13c1c3fa2f8b9bfe1f807c
+  bytes: 1476
+  role: patristic_body_section
+- path: chapters/chapter_011.md
+  sha256: 36c3ff89b8be9d14d30f56a9a3d1dd45abaade33cc6722122b08f379600bf51a
+  bytes: 2324
+  role: patristic_body_section
+- path: chapters/chapter_012.md
+  sha256: 3056c632c20e2d02abea49ba01ed55f1255698061381288f84d94fcbaf710196
+  bytes: 2194
+  role: patristic_body_section
+- path: chapters/chapter_013.md
+  sha256: 284c982d9547bc418f8bb5b5ee3be1454bc13009567363767e3457167e658832
+  bytes: 3320
+  role: patristic_body_section
+- path: chapters/chapter_014.md
+  sha256: c735337e35047d60f1265e2ce2cc477778ec7a5d383a4b255348de3afdb52d04
+  bytes: 2731
+  role: patristic_body_section
+- path: chapters/chapter_015.md
+  sha256: ea0b07d6f5de4429d2deb7d0d0e91b22fdcc83faece531be526f81276dde2b31
+  bytes: 2838
+  role: patristic_body_section
+- path: chapters/chapter_016.md
+  sha256: a62a69019b6a292c3d1f45e0c0e290ae5f273bcd74d51fba650971d5f54f913e
+  bytes: 6171
+  role: patristic_body_section
+- path: chapters/chapter_017.md
+  sha256: a16985ebae1444a38bf77042e23c901e218c37d211e59dbf6129a0a34fb9b9b9
+  bytes: 2122
+  role: patristic_body_section
+- path: chapters/chapter_018.md
+  sha256: 1b43f2996336b38f1675a3a7ede2d2a9741da7f6d061c0b1c804d50782deb3e0
+  bytes: 1593
+  role: patristic_body_section
+- path: chapters/chapter_019.md
+  sha256: 38e5957c9e78917591ff0fd86534495548398fa27b8dd52c5b1642c94d460ed9
+  bytes: 1821
+  role: patristic_body_section
+- path: chapters/chapter_020.md
+  sha256: 3aec706cb4de1b387f1a216a0d19fd0d4dfc44ff49d3c4f6f323df5ba5a478fe
+  bytes: 1695
+  role: patristic_body_section
+- path: chapters/chapter_021.md
+  sha256: 6cb8f949581c2ec95a18c6a6824d381fc0ecc764c82e4a17ae53c0b6e9a74910
+  bytes: 3020
+  role: patristic_body_section
+- path: chapters/chapter_022.md
+  sha256: f4e0c233e089cc658a7574303680a5a9045d0ac73dadd69c5e8a7747b07fe56f
+  bytes: 3728
+  role: patristic_body_section
+- path: chapters/chapter_023.md
+  sha256: 0e49824dca1c556550fff5000c53e196a41e63f92e7916c0ceb14cfd4319bc4d
+  bytes: 4538
+  role: patristic_body_section
+- path: chapters/chapter_024.md
+  sha256: dac1e5b4e37f421be73fefdfc91f8d01a3ec6a62f585687cf5cd9c11f7d66253
+  bytes: 1772
+  role: patristic_body_section
+- path: chapters/chapter_025.md
+  sha256: 0a7791d5fd008e843d4567d68f9690b919c79b5b2325a6b511351de7970887f5
+  bytes: 1706
+  role: patristic_body_section
+- path: chapters/chapter_026.md
+  sha256: 600bcfe2f2bdd535930a0f255da514e4769cc9d160b2b8c66b9900105280388a
+  bytes: 960
+  role: patristic_body_section
+- path: chapters/chapter_027.md
+  sha256: 62ac34e9958db05dee3cedb42b77e22e8b8e1d198de0c43520a44b65cb37155c
+  bytes: 2251
+  role: patristic_body_section
+- path: chapters/chapter_028.md
+  sha256: 882ca6b7c9d973b7f6f29211e0a7583aedcae19c0d28341d1a38758f5353bc52
+  bytes: 2097
+  role: patristic_body_section
+- path: chapters/chapter_029.md
+  sha256: caef856e680d3b42a1ae008f8de239130adb869e3f45bce5f8cc18d47a2e41f1
+  bytes: 1641
+  role: patristic_body_section
+- path: chapters/chapter_030.md
+  sha256: f7064aff3b31f58f42ff774db4db84634877f7aa96e3f3ab09561401a5372298
+  bytes: 2900
+  role: patristic_body_section
+- path: chapters/chapter_031.md
+  sha256: 929dff9c9bcb65503dbb8480d0503a3c94497fc92e3c482cec9dda73af18516a
+  bytes: 3581
+  role: patristic_body_section
+- path: chapters/chapter_032.md
+  sha256: 3c11307c0e5a7da16f06e3dfe22459bfda94c739292f5550380a48fe1e6e2c5a
+  bytes: 3216
+  role: patristic_body_section
+- path: chapters/chapter_033.md
+  sha256: 7155cc3befbb2a41f24cc998eddcabf8c68b91db8e76a755a8cf3cd0f9039963
+  bytes: 4262
+  role: patristic_body_section
+- path: chapters/chapter_034.md
+  sha256: 7015cbdba7b27b797d89453ff658279b327eb874970e3e2bd8a34d48241778de
+  bytes: 1345
+  role: patristic_body_section
+- path: chapters/chapter_035.md
+  sha256: 1877858bde165d5dbeb0344b003957ef8631190235e725eb5383abc23f64d8dd
+  bytes: 5649
+  role: patristic_body_section
+- path: chapters/chapter_036.md
+  sha256: 5180732179b788ea8c1061e95482800c6dcc39804f1eee4c1c3fe6a865106b1c
+  bytes: 1273
+  role: patristic_body_section
+- path: chapters/chapter_037.md
+  sha256: 287d3befa247cf5dac8d7180f3d1250424c8159a82e19dce1a481c935ded1a21
+  bytes: 2498
+  role: patristic_body_section
+- path: chapters/chapter_038.md
+  sha256: 333cb5d5a2433cfa40794115a4fd09a44d0d3ccfd9d4a4aca1709d6890efbb80
+  bytes: 3388
+  role: patristic_body_section
+- path: notes.md
+  sha256: 8d7da2fc69420a8ae6eaa62e8ee67179e4ef181e6e24c645c98dfc6e2d05d3f3
+  bytes: 1861
+  role: source_boundary_notes
+cleanup_operations:
+- public_domain_scan_and_transcription_downloaded
+- book_ii_boundary_selected
+- chapter_boundaries_preserved
+- page_markers_removed
+- editorial_notes_separated
+- markdown_normalized
+- citation_anchors_added
+- manifest_added
+notes_policy: Gardner editorial introduction, endnotes, illustrations, and transcription footnotes separated to
+  notes.md; authorial prologue and thirty-eight chapters retained in chapters/.
+attribution_note: Direct work of Gregory Dialogus; Book II is the traditional Life of Benedict of Nursia.

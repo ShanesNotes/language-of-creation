@@ -8,7 +8,7 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
 
 | lane | count | role |
 | --- | --- | --- |
-| patristics | 156 | Saint-authored, saint-attributed, and traditional patristic works |
+| patristics | 163 | Saint-authored, saint-attributed, and traditional patristic works |
 | received_texts | 13 | Conciliar, canonical, apostolic-fathers, and liturgical received texts |
 | classics_witnesses | 17 | Public Classics work records copied as Orthodox/patristic parallel witnesses |
 | legacy_fathers | 4 | Legacy OPA Fathers extraction directories preserved as source witnesses |
@@ -21,16 +21,16 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
 ```json
 {
   "by_authorship_tier": {
-    "tier_a_direct": 102,
-    "tier_b_supporting": 16,
+    "tier_a_direct": 108,
+    "tier_b_supporting": 18,
     "tier_b_traditional": 48,
-    "tier_c_received_collection": 14,
+    "tier_c_received_collection": 15,
     "tier_d_conciliar_received": 5,
     "topic_parallel_hagiography_non_governing": 1
   },
   "by_file_layout": {
-    "chapters": 98,
-    "single": 88
+    "chapters": 106,
+    "single": 89
   },
   "by_genre": {
     "anthropological_treatise": 1,
@@ -65,13 +65,14 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
     "eschatological_treatise": 1,
     "fragment_collection": 2,
     "greek": 14,
-    "hagiographic_life": 2,
-    "hagiography": 1,
+    "hagiographic_life": 8,
+    "hagiography": 2,
     "historical_treatise": 1,
     "homily": 3,
     "homily_collection": 1,
     "hymn_homily": 1,
     "hymnography": 1,
+    "iconography_reference": 2,
     "latin": 2,
     "letter": 10,
     "letter_collection": 4,
@@ -101,15 +102,16 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
   },
   "by_lane": {
     "classics_witnesses": 17,
-    "patristics": 156,
+    "iconography_texts": 2,
+    "patristics": 163,
     "received_texts": 13
   },
   "by_language_text": {
-    "en": 169,
+    "en": 178,
     "grc": 17
   },
   "by_rights_status": {
-    "cleared_public_domain": 92,
+    "cleared_public_domain": 101,
     "public_full_download_local_use": 17,
     "user_rights_approved": 77
   },
@@ -124,10 +126,10 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
   "legacy_fathers_files": 101,
   "legacy_fathers_work_dirs": 4,
   "osb_study_files": 168,
-  "records": 186,
+  "records": 195,
   "reference_files": 33,
   "source_root": "sources/orthodox",
-  "unique_saints_or_received_sources": 62
+  "unique_saints_or_received_sources": 66
 }
 ```
 
