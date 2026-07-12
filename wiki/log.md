@@ -918,3 +918,9 @@
 ## [2026-07-11] adjudicate | wave-C blocker tests
 - parody-reflection-operator: PROMOTED (6th promoted tracker) — icon-theology blocker satisfied (John of Damascus, L16 evidence); demotion trigger recorded.
 - inversion-register: remains stable — holy-fool half satisfied (L17), blocker narrowed to hardening texts alone.
+
+## [2026-07-11] test | L20 hardening-texts study (inversion-register sole blocker)
+- Evidence-only section appended to `wiki/concepts/inversion-register.md`: "## Hardening-texts study (L20, 2026-07-11)".
+- Corpus: `corpus/scripture/verses.jsonl` — 1KI 22:9,20–24 (OSB numbering; book code `1KI`); 2TH 2:9–12; EXO hardening arc (4:21; 7–10/14 who-hardens table; OSB 8:28 not 8:32); ISA 6:9–10; ROM 1:24–28.
+- Patristic control: Chrysostom Hom. IV on 2 Thess 2 (ch.079) + Rom 1 "gave them up"=let alone (ch.006) + Pharaoh via Rom 9 (ch.019); Damascene Exposition ch.099 cites 2 Thess 2:10–12; gaps noted (no Exodus commentary chain; no Micaiah homily found).
+- 9 quotations; Pharaoh sequencing table; 2 Thess causal clause; (a)/(b)/(c) tension map. No maturity/frontmatter/verdict change. Orchestrator adjudicates.
