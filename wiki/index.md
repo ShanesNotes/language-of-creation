@@ -197,7 +197,7 @@
 - [[authority-power-exchange]] — Emerging tracker for authority descending into distributed communal power.
 - [[boundary-by-word]] — PROMOTED (lens Theorem 2): containment is legal not mechanical; sand-grain theorem (Basil Hom. 4 / Jer 5:22); why the snake's weapon is speech.
 - [[cherubim-as-knowledge-throne]] — STABLE tracker for cherubim as supports, guardians, throne/mounts, and tetramorphic image of divine knowledge.
-- [[composite-derivations]] — STABLE (blocker: second clean derivation benchmark): flood/temple/exile/garment derived from primitives+operators; bronze-sea forward hit.
+- [[composite-derivations]] — PROMOTED (8th; Barnabas benchmark 10/10, predictor≠scorer, SHA-verified): flood/temple/exile/garment derived from primitives+operators; bronze-sea forward hit.
 - [[creation-as-language]] — Emerging tracker for creation as divine language ordered into meaning.
 - [[dentrocentric-perspective]] — Emerging tracker for Pageau's tree/garden-centered recovery stance.
 - [[discernment-as-form-diagnostics]] — PROMOTED (lens protocol step 4): patristic discernment-of-spirits as the operational arm of form/formlessness; first saints-archive attestation.

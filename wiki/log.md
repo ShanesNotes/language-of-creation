@@ -941,3 +941,6 @@
 
 ## [2026-07-12] adjudicate | G2 eschatology review — DEMOTION applied
 - eschatology-of-the-waters: stable/high → emerging/medium per council challenge (single-pass glue; theorem-sentence unprinted; axiom zero primary print). Fence sustained; LENS §7 unchanged (already provisional/contested). First demotion under the doctrine — gates cut both ways.
+
+## [2026-07-12] adjudicate | Barnabas benchmark — composite-derivations PROMOTED (8th)
+- 10/10 HIT under strict protocol (cold predictor Codex; independent scorer Grok; SHA integrity). Residue: numerology/calendar outside method; supersession strains the loop grammar. Demotion trigger recorded.

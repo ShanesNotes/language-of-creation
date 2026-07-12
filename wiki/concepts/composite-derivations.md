@@ -4,7 +4,7 @@ created: 2026-07-11
 updated: 2026-07-11
 sources: [pageau-interview-2026-formlessness]
 tags: [loc, pageau, grammar, derivation]
-maturity: stable
+maturity: promoted
 confidence: high
 ---
 
@@ -51,3 +51,8 @@ Four composites derived from the skeleton; every forced consequence found in the
 ## Promotion status (2026-07-11 judgment pass)
 
 **STABLE (upgraded from emerging). Promotion blocker (named):** the flood/temple/exile derivations were checked against a corpus the deriving agent had partially read — contamination flagged at creation. CoT served as the clean control for the grammar generally, but the derivation METHOD needs one more benchmark: derive composites for a text nobody has read (candidate: an unread saint's vita or an extra-biblical cosmogony), prediction-first. Gates met: generativity (bronze-sea forced consequence; garment novel derivation), out-of-sample partially via CoT.
+
+## Adjudication (2026-07-12, orchestrator — blocker cleared by second clean benchmark)
+
+**PROMOTED (8th).** The named blocker (contamination-free benchmark) is satisfied by the Barnabas run at a stricter protocol than the original: predictions authored cold by one seat (Codex, LENS + title facts only, no text access), SHA-footered, scored by the other seat (Grok) after integrity verification — 10/10 HIT with quoted witnesses, ~80% coverage, seven surprises. Gates: (1) discrimination — the method forces failable consequences; the scorer's own laundering-ban (gematria ≠ philology) is the exclusion in operation; (2) genres — book-internal derivations, Syriac legend (CoT), 2nd-c. Greek epistle; (3) adversarial — scorer-independence + prior qualified review; (4) out-of-sample — two clean benchmarks; (5) compression — method identical across runs; (6) residue — numerology/millennial-calendar first-class in Barnabas yet outside the method; supersession refuses return for the prior form-bearer (a real strain on the loop grammar, recorded).
+**Lives at:** lens/LENS.md Reading protocol (scale-port + derivation moves) + lens/benchmarks/. Demotion trigger: a clean-protocol benchmark scoring below ~6/10 on a symbolically dense text, or contamination discovered in either existing run.
