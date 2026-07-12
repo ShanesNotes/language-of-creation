@@ -4,8 +4,8 @@ created: 2026-07-11
 updated: 2026-07-11
 sources: [pageau-interview-2026-formlessness]
 tags: [loc, pageau, revelation, waters, eschatology]
-maturity: stable
-confidence: high
+maturity: emerging
+confidence: medium
 ---
 
 # Eschatology of the waters
@@ -41,3 +41,7 @@ Free-hunt discovery (iteration 16): Scripture gives the waters a complete narrat
 ## Promotion status (2026-07-11 judgment pass)
 
 **STABLE (upgraded from emerging). Promotion blocker (named):** Grok correction 12 stands — "Eve-mode is the direction of cosmic history" is forbidden as axiom without council synthesis; and the seven-stage arc is a single-pass construction (one night, one agent). REV 22:1 crystal-river datum is admitted. Gates met: discrimination (threat-abolition vs. fluid-conversion excludes flat 21:1/22:1 contradiction readings), genres (Torah/prophets/gospels/apocalypse), residue (lake-of-fire counter-reservoir held as hypothesis).
+
+## Adjudication (2026-07-12, orchestrator — DEMOTED on council review)
+
+**DEMOTED stable → emerging; confidence high → medium.** G2 (lens/reviews/grok-eschatology-review.md) sustains the fence: stages 5-7 are strong OSB hits, but stages 1-4 carry qualified overclaims, the seven-stage arc is single-pass constructive glue, the conversion theorem-sentence is printed nowhere in primary corpus, and the Eve-mode-cosmic-history axiom is CHALLENGED outright (zero primary print) — it remains hard-excluded. The orchestrator's earlier stable/high grant outran the evidence; the doctrine's demotion clause exists for exactly this. LENS §7 keeps its provisional/contested subtitle unchanged. Path back to stable: multi-agent ratification of the arc's constructive glue + a patristic conversion-tradition witness (currently thin: one Cyprian quote).
