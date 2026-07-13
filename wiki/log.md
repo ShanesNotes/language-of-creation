@@ -944,3 +944,8 @@
 
 ## [2026-07-12] adjudicate | Barnabas benchmark — composite-derivations PROMOTED (8th)
 - 10/10 HIT under strict protocol (cold predictor Codex; independent scorer Grok; SHA integrity). Residue: numerology/calendar outside method; supersession strains the loop grammar. Demotion trigger recorded.
+
+## [2026-07-12] seal | GODSDOG: WARRIOR volume-2 predictions authored blind
+- Added `wiki/sources/godsdog-warrior-predictions.md` before any Codex access to the volume-2 artifact; orchestrator commit remains the seal.
+- Registered companion Tier A, interview Tier A′, and volume-1-announced Tier A″ exclusions; 16 Tier-B rows; N1–N9 discrimination controls.
+- Pre-registered per-volume serialization rule: absent pattern in the complete 168-page artifact is MISS, never “untestable.” Seat rotation: author Codex, scorer Grok, adversarial re-check Claude; trinity blind encounter precedes scoring.

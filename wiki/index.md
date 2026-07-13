@@ -5,6 +5,8 @@
 
 ## Sources
 
+- [[godsdog-warrior-predictions]] — Sealed, per-volume predictions for *GODSDOG: WARRIOR*; Tier A/A′/A″ exclusions, 16 gate-4 probes, and serialized-artifact no-softening clause.
+
 - [[cot-benchmark-2026-07-11]] — Out-of-sample benchmark: 7/7 clean hits on prediction-first protocol; still-point and oath-boundary confirmed in the text's own words.
 - [[dream-loop-synthesis-2026-07-11]] — Master synthesis of the overnight solo run: two-layer language (Creation + Renewal), seven theorems, stable trackers, honest limits.
 
