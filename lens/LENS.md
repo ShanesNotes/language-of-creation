@@ -94,6 +94,16 @@ or multiplicity can act without dissolving the governing form.
 **Canonical instance:** [OSB] the waters are gathered and dry land appears under a spoken
 limit in GEN.1:9-10.
 
+**God's Dog refinement — provisional / contested.** One form may have nested limits
+with different work: an inward threshold can block access to a higher source while an
+outward shell prevents dissolution; a guard may exclude and preserve without making every
+exclusion preservative ([companion] *The Secrets of God's Dog*, pp. 39, 53-56;
+[synthesis](../wiki/sources/council-synthesis-godsdog.md)). **Promotion blockers:**
+gate 2, independent multi-genre recurrence for the paired limits; gate 5, lexical
+control of guard/block/preserve; and gate 4, a cold graphic-novel test. **Exclusion:**
+do not collapse every boundary into one onion-layer system or infer that danger and
+privation are secretly good.
+
 ### Descend / return
 
 **Definition:** enter a lower, fluid, dangerous, or dissolving state and come back
@@ -126,6 +136,17 @@ message reaches a confused receiver or so confusion becomes a standing world.
 **Canonical instance:** [OSB] the right-hand Benjaminite Ehud delivers judgment with his
 left hand and a concealed word in JDG.3:15-22.
 
+**God's Dog refinement — provisional / contested.** When a crossing delays disclosure
+of identity or agency until passage is complete, test `trick` as bounded inversion,
+not as a separate operator ([companion] p. 45 n. 3; [local source
+routes](../wiki/sources/godsdog-source-routes.md) §§1, 2.2, 4). The companion's
+Nessus/Ovid example is not locally held. **Promotion blockers:** gate 2, recurrence
+of this exact move beyond the Christopher source-family; gate 3, an independent
+hostile pass; gate 5, stable restatement beyond delayed disclosure; and gate 4, a
+cold graphic-novel test. **Exclusion:** surprise, deception, death-through-death, or
+crossing water alone does not qualify, and a claimed good outcome never licenses an
+unbounded lie.
+
 ### Reflect / parody
 
 **Definition:** copy a form into a pliable medium, conflate the copy with its source,
@@ -134,13 +155,22 @@ and use the copy to displace or attack the source.
 **Canonical instance:** [OSB] the serpent repeats the death formula with a minimal negation,
 making a counterfeit of the command in GEN.3:4.
 
+**God's Dog refinement — provisional / contested.** Composite remains instantiate
+parody only when the text relates them to a source they invert, conflate, or displace;
+the companion explicitly calls the Giant City an inversion and parody of Babel
+([companion] pp. 30-31; [synthesis](../wiki/sources/council-synthesis-godsdog.md)).
+**Promotion blockers:** gate 2, an independent third witness genre for this assembly
+test, and gate 4, a cold graphic-novel test. **Exclusion:** miscellany, ruin, mixture,
+or ugly construction by itself is not parody.
+
 ## Discriminators
 
 Shared imagery never decides moral valence. The same water, serpent, darkness,
 descent, criticism, test, mask, or inversion may
 serve opposed ends.
 
-Run all four discriminators before assigning a role or verdict.
+Run the four established discriminators before assigning a role or verdict. Use the
+provisional composition check below only when the reading makes a part-whole claim.
 
 ### Telos
 
@@ -180,6 +210,24 @@ to replace the source.
 
 This discriminator separates icon-like mediation from parody-like reflection.
 
+### Composition — provisional / contested
+
+Ask whether parts remain definite and related through a whole, or become a vague
+aggregate whose part-whole relations cannot be stated. This tests articulation, not
+purity ([companion] pp. 30-31, 58-59;
+[synthesis](../wiki/sources/council-synthesis-godsdog.md)). **Promotion blockers:**
+gate 2, independent multi-genre recurrence for the exact discriminator; gate 5, a
+stable restatement of `definite`, `related`, and `whole`; and gate 4, a cold
+graphic-novel test. **Exclusion:** hybridity, mixed ancestry, multiple media, or
+fourfold form alone proves neither confusion nor articulation.
+
+**Philology note / partial witness:** the companion's fractal hinge uses an MT-style
+EZK.10:14 in which a cherub face replaces the ox/bull face of EZK.1:10. The local
+OSB/LXX EZK.10:14 instead identifies the cherubim as the living creatures seen by the
+River Chebar; it does not contain that substitution. The local OSB therefore witnesses
+the four faces at EZK.1:10 but only partially witnesses the hybrid-versus-fractal
+argument ([source-routes dossier](../wiki/sources/godsdog-source-routes.md) §1.1).
+
 The verdict must name the discriminator evidence.
 
 "Snake-mode because serpent" and "Eve-mode because water renews" are invalid verdicts.
@@ -189,7 +237,8 @@ The verdict must name the discriminator evidence.
 These are provisional, contested compressions for testing readings, not established
 doctrines or names used by Pageau or the saints. Evidence grades remain separate:
 `[book]` = Pageau chNNN; `[OSB]` = local Scripture anchor; `[patristic]` = primary
-path plus section; `[oral]` = interview timestamp; `[synthesis]` = wiki inference;
+path plus section; `[oral]` = interview timestamp; `[companion]` = *The Secrets of
+God's Dog* page; `[synthesis]` = wiki inference;
 `[private CoT]` = the gitignored Budge substrate.
 
 ### 1. Discriminator theorem — provisional / contested
@@ -275,6 +324,9 @@ Do not begin with a symbol list.
    Record telos, boundedness, trajectory, and reference for every moral or functional
    verdict.
 
+   When a reading makes a part-whole claim, also record the provisional Composition
+   check; omit it for claims to which composition is irrelevant.
+
    If the evidence is missing or mixed, write "undecided" rather than inferring
    valence from imagery.
 
@@ -297,6 +349,14 @@ Do not begin with a symbol list.
    narrative.
 
    A failed port weakens the generalization but need not erase a local reading.
+
+   **God's Dog refinement — provisional / contested.** Treat a declared macro/micro
+   mapping as a hypothesis about a repeated relation; name both the invariant and the
+   level-specific differences ([companion] pp. 26, 39-46;
+   [synthesis](../wiki/sources/council-synthesis-godsdog.md)). **Promotion blockers:**
+   gate 2, three independently anchored witness genres for the exact relation, and
+   gate 4, a cold graphic-novel test. **Exclusion:** shared imagery, authorial
+   declaration, or `larger version of` language alone does not establish a scale port.
 
 7. **Write the mandatory resistance log.**
 
@@ -341,7 +401,7 @@ Use this template without omitting empty or resistant fields.
 
 | move | operator | discriminator verdict | witness |
 |---|---|---|---|
-| neutral move description | operator; provisional roles and law | telos; boundedness; trajectory; reference | exact textual location |
+| neutral move description | operator; provisional roles and law | telos; boundedness; trajectory; reference; Composition when applicable | exact textual location |
 
 ### Philology notes
 
