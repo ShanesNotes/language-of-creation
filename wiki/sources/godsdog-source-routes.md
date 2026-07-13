@@ -131,6 +131,8 @@ Companion fn 1 (`page-38.md`) points to an external Golden Legend URL; **local e
 
 ## 3. Interview-transcript hits
 
+**SPOILER-BEARING SECTION: contains interview-disclosed God's Dog plot content; agents doing a blind novel first-pass must not read §3 pre-encounter.**
+
 Transcript root: `sources/pageau/transcripts/`. Filenames encode YouTube video ids (`transcript_<id>.md` or `transcript_jonathan_<id>.md`). Locations are rough wall-clock stamps from transcript lines (not frame-accurate).
 
 ### 3.1 Explicit “God's Dog” mentions
