@@ -52,9 +52,19 @@ Priority candidates and gap families:
   Opuscula, liturgical-theology witnesses.
 - St. John of Damascus: Exact Exposition, On Holy Images, canons/hymnography,
   Octoechos attribution witnesses.
-- St. Sophronius of Jerusalem: *Life of St. Mary of Egypt* remains deferred;
-  the English witness located in L23 lacked translator, edition, and license
-  metadata, so no public-domain translation could be verified for ingestion.
+- St. Sophronius of Jerusalem: *Life of St. Mary of Egypt* rights hunt completed
+  in L24. Ingested the qualifying 1890 EETS *Ælfric's Lives of Saints* witness:
+  series modern English almost entirely by Miss Gunning and Miss Wilkinson,
+  revised and edited by Walter W. Skeat (this chapter is not individually
+  assigned); explicit lineage is
+  Sophronian Greek tradition → Paul the Deacon's Latin → anonymous Old English
+  → 1890 modern English. Internet Archive records `NOT_IN_COPYRIGHT` (US).
+  Rejected the translator-unknown parish web family, modern copyrighted Kouli /
+  Thekla-Katherine / Ward / Magennis / Pepin-Feiss / Curtin translations, modern
+  HTM and Chrysostom Press witnesses, and the public-domain Caxton, Baring-Gould,
+  and Butler texts because those are abbreviated derivatives or notices rather
+  than this Vita. Exact URLs and failure reasons are retained in the work's
+  `notes.md`.
 - St. Symeon the New Theologian, St. Gregory Palamas, St. Mark of Ephesus,
   St. Photios the Great, St. Nicholas Cabasilas, St. Nicodemus of the Holy
   Mountain, St. Theophan the Recluse, St. Ignatius Brianchaninov: include only

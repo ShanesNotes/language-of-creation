@@ -1,0 +1,97 @@
+saint: Sophronius of Jerusalem
+saint_slug: sophronius-of-jerusalem
+subject_saint: Mary of Egypt
+recognized_by_evidence:
+- source: Orthodox Church in America, Venerable Mary of Egypt
+  url: https://www.oca.org/saints/lives/2026/04/01/100963-venerable-mary-of-egypt
+  accessed_at: '2026-07-12'
+  evidence: The official OCA life commemorates Saint Mary of Egypt and recounts the Zosimas tradition represented by this Vita.
+- source: Ælfric's Lives of Saints, Volume II, title and opening lineage
+  url: https://archive.org/details/aelfricslivessa00librgoog
+  accessed_at: '2026-07-12'
+  evidence: The 1890 edition prints the full modern-English Death of St. Mary of Egypt and identifies Paul the Deacon's Greek-to-Latin translation lineage.
+authorship_tier: tier_b_traditional
+work_title: Death of St. Mary of Egypt
+work_slug: death-of-st-mary-of-egypt
+genre: hagiographic_life
+language_original: ang
+language_text: en
+translator: Miss Gunning and Miss Wilkinson (series modern-English version almost entirely; individual chapter not assigned), revised by Walter W. Skeat
+editor: Walter W. Skeat
+edition: Ælfric's Lives of Saints, Volume II, Early English Text Society Original Series 76 and 82, London, 1885–1890, pp. 3–53
+translation_context: public_domain_modern_english_of_old_english_latin_tradition_vita
+source_language_lineage: Greek Vita traditionally attributed to Sophronius > Paul the Deacon's Latin > anonymous Old English > 1890 modern English
+source_urls:
+- https://archive.org/details/aelfricslivessa00librgoog
+- https://archive.org/metadata/aelfricslivessa00librgoog
+- https://archive.org/details/aelfricslivesof01aelf
+- https://roep.site.ox.ac.uk/article/the-old-english-life-of-st-mary-of-egypt-by-hugh-magennis
+- https://en.wikisource.org/wiki/%C3%86lfric%27s_Lives_of_Saints/Death_of_St._Mary_of_Egypt
+download_urls:
+- https://archive.org/download/aelfricslivessa00librgoog/aelfricslivessa00librgoog.pdf
+- https://archive.org/download/aelfricslivessa00librgoog/aelfricslivessa00librgoog_djvu.txt
+source_pages:
+- title: Internet Archive 1890 scan
+  url: https://archive.org/details/aelfricslivessa00librgoog
+- title: Internet Archive rights and provenance metadata
+  url: https://archive.org/metadata/aelfricslivessa00librgoog
+- title: Volume I preliminary notice with series translator credit
+  url: https://archive.org/details/aelfricslivesof01aelf
+- title: Oxford Old English Prose Lives of Saints bibliography
+  url: https://roep.site.ox.ac.uk/article/the-old-english-life-of-st-mary-of-egypt-by-hugh-magennis
+- title: Wikisource transcription of the same 1890 modern-English leaves
+  url: https://en.wikisource.org/wiki/%C3%86lfric%27s_Lives_of_Saints/Death_of_St._Mary_of_Egypt
+accessed_at: '2026-07-12'
+rights_status: cleared_public_domain
+rights_evidence: Internet Archive metadata records NOT_IN_COPYRIGHT in the US; the English edition was published in 1890 and the retained scan declares the book public domain.
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/l24-sources/mary-rights/aelfrics-lives-saints-vol2-skeat-1890.pdf
+  sha256: cf5cee1f2535bd64c2f788474e641be81b2f409ffc9970fc039e15fa3c862ce1
+  bytes: 9481671
+  role: controlling_source_scan_and_rights_witness
+- path: .local/patristics_raw/l24-sources/mary-rights/aelfrics-lives-saints-vol2-skeat-1890-ocr.txt
+  sha256: 29db70ff40f30286751b1b839f2eb29f1cb3a24d03236e80aa3c224430353980
+  bytes: 502259
+  role: controlling_source_ocr
+- path: .local/patristics_raw/l24-sources/mary-rights/aelfrics-lives-saints-ia-metadata.json
+  sha256: 1d5e44fa48a727c432328a41dbb6d658f4a359e05966128db50877a2f875fbb0
+  bytes: 6181
+  role: rights_and_provenance_metadata
+- path: .local/patristics_raw/l24-sources/mary-rights/aelfric-mary-wikisource-rendered.json
+  sha256: 5656371dc44ee4167abe250661c24e2364194a7e29c6f882fdbe875e0b648529
+  bytes: 82941
+  role: transcription_cleaning_aid_collated_to_scan
+- path: .local/patristics_raw/l24-sources/mary-rights/aelfrics-lives-saints-vol1-preface-ocr.txt
+  sha256: fff03244eb1ca916ed28d2d776a7d2d4071a2ee61df7069a93bc20ad6fc4386d
+  bytes: 1248946
+  role: exact_series_translator_credit_witness
+- path: .local/patristics_raw/l24-sources/mary-rights/aelfrics-lives-saints-vol1-ia-metadata.json
+  sha256: 6444232332d193ef0bc6cc8408b3f1bb0d9281e3623df5dfcaa739dd8626a90e
+  bytes: 106926
+  role: translator_credit_witness_provenance_metadata
+cleaned_files:
+- path: chapters/01-death-of-st-mary-of-egypt.md
+  sha256: 49673021675fa81db396e1c74ebfcf881860fe2be2285250148359e4cf20084f
+  bytes: 53866
+  role: hagiographic_body_latin_old_english_tradition_witness
+- path: notes.md
+  sha256: 7c76505d484cbcb682fd18ee71bb4c783fe9b64574ba4425a70e6c66ab79f885
+  bytes: 5469
+  role: rights_attribution_lineage_and_editorial_notes
+cleanup_status: cleaned
+cleanup_operations:
+- public_domain_scan_ocr_metadata_and_rights_evidence_downloaded
+- modern_english_facing_pages_isolated
+- old_english_text_manuscript_collation_footnotes_and_publisher_matter_separated
+- scan_and_transcription_collated
+- source_headings_preserved
+- stable_citation_anchors_added
+- manifest_added
+notes_policy: Skeat's footnotes and manuscript apparatus, Old English facing text, printed line and page numbers, and rights-hunt evidence are separated to notes.md; the 1890 modern-English Vita only is in chapters/.
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Traditional Sophronian Vita source family; this is explicitly the Paul-Latin to anonymous-Old-English to 1890-modern-English witness, not a direct Greek-to-English translation.
+generated_at: '2026-07-12T00:00:00Z'

@@ -1,0 +1,93 @@
+saint: Desert Fathers (Budge collection)
+saint_slug: e-a-wallis-budge
+recognized_by_evidence:
+- source: Orthodox Church in America, Venerable and God-bearing Father Anthony the Great
+  url: https://www.oca.org/saints/lives/2026/01/17/100216-venerable-and-god-bearing-father-anthony-the-great
+  accessed_at: '2026-07-12'
+  evidence: The official OCA life commemorates Saint Anthony, one of the principal Fathers represented in the sayings.
+- source: The 1907 edition title page and volume description
+  url: https://archive.org/details/ParadiseOfTheHolyFathersV2
+  accessed_at: '2026-07-12'
+  evidence: The source identifies Volume II as the counsels and questions and answers generally known as the Sayings of the Fathers of Egypt.
+authorship_tier: tier_c_received_collection
+work_title: The Paradise or Garden of the Holy Fathers, Volume II
+work_slug: paradise-of-the-holy-fathers-volume-2
+genre: sayings_and_ascetic_counsels
+language_original: syr
+language_text: en
+translator: E. A. Wallis Budge
+editor: E. A. Wallis Budge
+compiler: Anan-Isho (Syriac recension; traditional attribution recorded by the edition)
+edition: Chatto & Windus, London, 1907, Volume II
+translation_context: public_domain_english_translation_from_syriac_received_collection
+source_urls:
+- https://archive.org/details/ParadiseOfTheHolyFathersV2
+- https://archive.org/metadata/ParadiseOfTheHolyFathersV2
+- https://archive.org/details/paradiseorgarden02anan
+download_urls:
+- https://archive.org/download/ParadiseOfTheHolyFathersV2/ParadiseOfTheHolyFathersV2.pdf
+- https://archive.org/download/ParadiseOfTheHolyFathersV2/ParadiseOfTheHolyFathersV2_djvu.txt
+- https://archive.org/download/paradiseorgarden02anan/paradiseorgarden02anan_djvu.txt
+source_pages:
+- title: Internet Archive controlling public-domain item
+  url: https://archive.org/details/ParadiseOfTheHolyFathersV2
+- title: Internet Archive controlling metadata record
+  url: https://archive.org/metadata/ParadiseOfTheHolyFathersV2
+- title: Princeton Theological Seminary Library OCR cross-witness
+  url: https://archive.org/details/paradiseorgarden02anan
+accessed_at: '2026-07-12'
+rights_status: cleared_public_domain
+rights_evidence: Internet Archive metadata carries the Creative Commons Public Domain Mark 1.0; English edition published in 1907.
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/patristics_raw/l24-sources/eastern/paradise-holy-fathers-v2.pdf
+  sha256: 7589eb8363d858104205a1badebc21625cf22a20c29b376d4eaaf0055e1375f2
+  bytes: 9115288
+  role: controlling_source_scan
+- path: .local/patristics_raw/l24-sources/eastern/paradise-holy-fathers-v2-djvu.txt
+  sha256: 3e8f6f51f675816bdb0d36b6af5a4e363204e1571e3c4531485982c2112d309e
+  bytes: 967437
+  role: controlling_source_ocr
+- path: .local/patristics_raw/l24-sources/eastern/ParadiseOfTheHolyFathersV2.metadata.json
+  sha256: c0aabc862f485be57128c3d05d6c291b41ac41697a3e448e296c6cc8030f77dd
+  bytes: 7643
+  role: rights_and_provenance_metadata
+- path: .local/patristics_raw/l24-sources/volume2-recon/paradiseorgarden02anan_djvu.txt
+  sha256: 0390ab503364de72f8720ee838bef42edb98dbd86a13c04c66ac16f97dadf659
+  bytes: 1138769
+  role: promoted_ocr_cross_witness
+- path: .local/patristics_raw/l24-sources/volume2-recon/paradiseorgarden02anan.metadata.json
+  sha256: 166bb321bb5291248965fbbb24761461ff64c8075f03e67326dede07dbc23ccd
+  bytes: 71337
+  role: cross_witness_provenance_metadata
+cleaned_files:
+- path: chapters/01-sayings-of-the-fathers-book-1.md
+  sha256: ddec6ef41bb341b2da5fdf9ccb6b364c55c8a6587eb01e74b2c079113516c188
+  bytes: 420983
+  role: sayings_and_ascetic_counsels_book_1
+- path: chapters/02-sayings-of-the-fathers-book-2.md
+  sha256: fd5f15fbfbaa15e50213166fee9fd36da2c8856062ca2dfca53ffa750f4c2e62
+  bytes: 543932
+  role: sayings_and_ascetic_counsels_book_2_with_appendix
+- path: notes.md
+  sha256: adcf4e40e7e99086fb54998120ce75bdc84cd4e6ff97e846dea7c85d3927cd47
+  bytes: 4027
+  role: source_and_editorial_notes
+cleanup_status: cleaned
+cleanup_operations:
+- public_domain_scans_ocr_and_metadata_downloaded
+- two_printed_books_split_to_chapters
+- fourteen_book_1_and_three_book_2_internal_headings_preserved
+- explicit_editorial_variant_readings_separated
+- indices_front_matter_page_numbers_running_headers_and_digitizer_marks_removed
+- conservative_line_wrap_and_hyphenation_joining
+- major_division_and_page_joins_collated
+- stable_citation_anchors_added
+- manifest_added
+notes_policy: Budge's explicitly labelled variant readings, indices, title and publisher matter, and source-boundary cautions are separated to notes.md; translated sayings and the printed appendix only in chapters/.
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+attribution_note: Received Syriac sayings collection with many underlying speakers; Budge is translator/editor and directory placement follows the acquisition contract.
+generated_at: '2026-07-12T00:00:00Z'
