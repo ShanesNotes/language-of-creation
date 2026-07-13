@@ -1,0 +1,172 @@
+---
+artifact: loc_novel_predictions
+type: source
+source_slug: godsdog
+status: sealed_pre_encounter
+created: 2026-07-12
+novel_sha256: e45d31ca5bc3973fa914bc354db93b6b5179f65a64f28899123556a4a147ef3c
+novel_pages: 118
+seal: git commit SHA of this page is the seal; page unread by all agents at sealing
+tags: [loc, benchmark, godsdog, predictions, sealed]
+confidence: medium
+---
+
+# God's Dog novel — sealed predictions (gate-4 bench)
+
+Prediction-first, out-of-sample test of lens candidates deepened from the *Secrets of God's Dog* companion against the unread *God's Dog* graphic novel (118 pp; sha256 below). Protocol matches the register of the Cave of Treasures benchmark (`wiki/sources/cot-benchmark-2026-07-11.md`): write predictions **before** reading the novel; exclude companion- and interview-announced plot (Tier A / A-prime) from clean credit; score HIT / PARTIAL / MISS with criteria; log misses as residue.
+
+**Novel identifier (unopened):**
+
+- path (source-private): `sources/pageau/godsdog-novel.pdf`
+- sha256: `e45d31ca5bc3973fa914bc354db93b6b5179f65a64f28899123556a4a147ef3c`
+- pages: 118
+
+**Seal:** the git commit that introduces this file is the seal timestamp. At sealing, no agent on this branch has opened, extracted, rendered, searched, or read the novel PDF.
+
+**Inputs used (companion + lens + author-announced public routes):**
+
+- `lens/LENS.md` (deepened: provisional Composition; Bound/contain two-limits; Invert/trick; scale-port; Reflect/parody assembly)
+- `wiki/sources/council-synthesis-godsdog.md` (CANDIDATE PRIMITIVES + held-out benchmark section)
+- `wiki/sources/godsdog-lens-deepening-2026-07-12.md` (gate verdicts / named G4 blockers)
+- `wiki/sources/godsdog-source-routes.md` (includes §3 interview routes; spoiler-bearing — see Tier A-prime)
+- agent first-pass journals under `agent_wikis/{claude,codex,grok}/godsdog-first-pass.md`
+- companion neutral pages under `sources/pageau/godsdog/text/` (Tier A licensing only)
+
+**Blindness definition:** **Blind** means the **novel PDF / novel text is unopened** (no extract, render, search, OCR, or read of `sources/pageau/godsdog-novel.pdf`). It does **not** mean ignorance of all author-announced content. Companion text and public interviews routed in dossier §3 are **author-announced** and are classified **Tier A / Tier A-prime** — expected matches, **excluded from gate-4 credit**.
+
+**Non-access statement:** The author agent of this page did **not** access `sources/pageau/godsdog-novel.pdf` in any form (open, extract, render, search, OCR, or read). Predictions may be licensed by companion, synthesis, dossier (including interview plot disclosures listed as Tier A-prime), journals, and LENS — not by any knowledge of the novel's unopened panels or continuous plot.
+
+---
+
+## Scoring protocol
+
+| Rule | Detail |
+|------|--------|
+| Who scores | A later reader who has opened the novel **after** this seal, preferably an agent or human who did not author these predictions. Council may reconcile disputed PARTIALs. |
+| Encounter before scoring (user ruling, 2026-07-12) | The trinity (claude, codex, grok) encounters the novel **blind first** — independent first-pass journals, without re-reading this page pre-encounter and without peer novel-journals — and scoring happens only afterward. |
+| Seat-priming caveats | The Grok seat authored this page and the orchestrator (Claude) reviewed it at sealing; both novel journals carry a priming caveat. The primary scoring evidence is the **novel text itself** against these rows; first-pass journals are secondary color. |
+| Outcomes | **HIT** — criterion met with clear panel/text evidence. **PARTIAL** — related pattern present but criterion incomplete, or only once weakly. **MISS** — criterion not met; counter-evidence optional. |
+| PARTIAL argument | Scorer must cite the nearest scene and name which clause of the criterion failed (e.g. "crossing present; delayed disclosure absent"). PARTIAL does not clear gate 4 alone; it may support a later re-prediction. |
+| Gate-4 credit | **Only Tier B HITs** count toward gate 4 (out-of-sample hit) for the named candidate. **Tier A and Tier A-prime are excluded** as low-information / author-announced (companion or public interview). |
+| Misses → residue | Every Tier B **MISS** (and material surprises) must be logged under gate-6 residue honesty: what the lens cannot express, what contradicted the pattern, what belongs to another register. Do not quietly drop misses. |
+| Exclusions | Pre-announced companion plot (Tier A), interview-announced novel disclosures (Tier A-prime), pure character-name presence, and generic "adventure happens" moves do not score. |
+| Surprise log | Patterns the novel shows that no prediction covered belong in a post-score **Surprises** section (CoT register), not retrofitted as hits. |
+
+After scoring, update (or append) a scorecard section; do not rewrite sealed prediction rows except to mark Result columns.
+
+---
+
+## TIER A — companion-licensed (excluded from gate-4 credit)
+
+These are things the companion **directly announces**. Listing them prevents later scorer inflation. A match here is expected and **does not** clear gate 4 for any candidate.
+
+| # | Prediction (companion-announced) | Companion locus | Gate-4 credit |
+|---|----------------------------------|-----------------|---------------|
+| A1 | Cast includes George, Daniel, Mercurius, and Reprobus/Christopher as the four main characters | p. 5 | **Excluded** |
+| A2 | Four protagonists are compositionally tied to Paradise four-rivers + humors (Mercurius sanguine, Daniel phlegmatic, Christopher melancholic, George choleric) as design intent | p. 5 | **Excluded** (design declared; narrative operation is Tier B) |
+| A3 | Story explores consequences of the Fall and the effect of the **garments of skin** | p. 3 | **Excluded** |
+| A4 | Plot includes a **hunt for the world's first relic** with cosmic stakes | p. 3 | **Excluded** |
+| A5 | **St. Michael** appears (or is imaged) with flaming sword and **kills / will kill the Leviathan** in the grand cosmic story | p. 26 | **Excluded** |
+| A6 | Michael is presented as the **macro version of George** (cosmic vs human dragon-slaying) as authorial mapping | p. 26 | **Excluded** as declaration; relational port is Tier B |
+| A7 | **Giant City** appears as Nimrod-linked parody/inversion of Babel: stitched residues, architectural monsters | pp. 30–31 | **Excluded** as setting announcement |
+| A8 | **Samson** narrative material is wired into Christopher's character/arc (Matthieu key) | p. 59 | **Excluded** |
+| A9 | Matthieu's cherub / flaming-sword essay is intended as a **key for deciphering** the story's imagery | pp. 53, 59 | **Excluded** (authorial promise, not a structural hit) |
+| A10 | Companion also names Gideon, Balaam's donkey, golden calf, and Dinah as related narrative veins | p. 59 | **Excluded** — presence of any one named vein is Tier A if merely cited; only unexpected *operation* of the key may be argued later as surprise, not as pre-registered B |
+
+**Tier A scoring note:** Mark A-rows YES/NO for completeness only. Do not add them to any candidate's gate-4 numerator.
+
+---
+
+## TIER A-PRIME — interview-announced disclosures (excluded from gate-4)
+
+Public interviews routed in `godsdog-source-routes.md` §3 disclose **specific novel plot content** that is not merely companion design language. These are **author-announced**, not out-of-sample. A match here is expected and **does not** clear gate 4. Sweep of dossier §3 (2026-07-12 fix-up): only §3.1 lines name *God's Dog* story events; §3.2–§3.4 are legend/symbolic discussion or companion-parallel veins already under Tier A, not further novel-plot spoilers.
+
+| # | Interview-announced disclosure | Transcript locus | Gate-4 credit |
+|---|--------------------------------|------------------|---------------|
+| AP1 | **Later in the story**, giants **conjure / bring up a magical (ancient) being**; scene staged with them **playing flutes** | `transcript_jonathan_3D2bRWrbKUU.md` ~L199–201 (~00:54:10) | **Excluded** |
+| AP2 | Novel includes the **ascent of Elijah** drawn **with horses**; and a **second ascent later in the story** (identity of that second ascent not stated) | `transcript_jonathan_f--wBUEAxjY.md` ~L207 (~00:56:26) | **Excluded** |
+| AP3 | **Garments of skin** are one of the **most important plot elements**; they are identified as the **very first relic** (first artificial / civilizational power-object); **hairy garments** emphasized in the story | same file ~L297–299 (~01:20:55–01:21:27) | **Excluded** — identity of the first relic is announced; mediation grammar of use remains Tier B (see B14) |
+
+**Tier A-prime scoring note:** Mark AP-rows YES/NO for completeness only. Do not add them to any candidate's gate-4 numerator. Relic *identity* (garments of skin = first relic) is AP3 / companion A3+A4 fusion; only unannounced *operation* may still be argued under B14.
+
+---
+
+## TIER B — lens-derived, out-of-sample (gate-4 eligible)
+
+Predictions the companion and interviews do **not** state as finished-story outcomes. Each tests a named candidate / LENS entry and its **G4 blocker** from `godsdog-lens-deepening-2026-07-12.md`. Confidence is prior belief, not score.
+
+Required coverage: Composition; two-limits under Bound/contain; trick-as-bounded-inversion; macro/micro scale port; quaternity party operation; axis-placement semantics — plus additional licensed candidates.
+
+| # | Prediction | Tests (candidate / LENS entry) · G4 blocker targeted | Scoring criterion (HIT / PARTIAL / MISS) | Conf. |
+|---|------------|------------------------------------------------------|------------------------------------------|-------|
+| B1 | **Composition discriminator (hybrid vs fractal staging).** In at least one peak success or right-ordering climax, the novel will stage **articulated part–whole** (parts remain definite and related through a stated or clearly pictured whole — e.g. ordered fourfold, nested whole-in-part, coordinated party functions). In at least one peak failure, parody, or antagonist triumph, it will stage **confused aggregate** (stitched, cyclical, self-consuming, or indefinite mixture) rather than treating mixture itself as the evil. | **Composition** (provisional LENS discriminator); Hybrid vs fractal cherub; Ordered mixture · **G4** for Composition / ordered-mixture refinement | **HIT:** both poles appear with readable narrative/visual contrast and neither pole is mere purity-vs-mixed ancestry. **PARTIAL:** only one pole clearly staged, or contrast is decorative without story consequence. **MISS:** success and failure are not compositionally distinguished that way (e.g. all mixtures look the same, or evil = hybridity alone). | med |
+| B2 | **Two-limits refinement (Bound / contain).** A single crisis or sequence will put **two differently functioning nested limits** to work: one more **inward** (blocks or mediates access to a higher source / holy center) and one more **outward** (shell, garment, or margin that buffers against dissolution or chaos). The two will not be narrated as the same wall doing one job. | **Two limits / onion layers** refining **Bound / contain**; Double-valenced garment support · **G4** for two-limits + nested Bound/contain | **HIT:** one continuous episode (or tight sequence) shows both limit-functions with distinct work. **PARTIAL:** both limits appear in the book but never in one linked crisis, or functions blur. **MISS:** only a single generic boundary type appears, or every boundary is collapsed into one ladder/onion with interchangeable rungs. | med |
+| B3 | **Trick as bounded inversion in a crossing.** At least one boundary crossing (water preferred; ford/gate/threshold acceptable if clearly a *crossing*) will **delay disclosure of identity or agency until passage is complete**, so the receiver (or reader) learns who/what was carried or who acted only after the crossing. Mere ambush, costume, or surprise without delayed identity/agency does not count. | **Trick operator** as bounded case of **Invert** · **G4** for trick/Invert refinement | **HIT:** delayed identity/agency disclosure is enacted in-story at a crossing, with the delay causally tied to the crossing. **PARTIAL:** delay of some fact occurs near a crossing but not of identity/agency, or disclosure is incomplete. **MISS:** crossings are transparent, or "tricks" are only combat feints / lies without the delayed-disclosure structure. | med |
+| B4 | **Macro/micro scale port (unannounced instance).** Beyond authorial label, the novel will show the **same invariant relation** (not merely the same creature-image) at **two scales**, with at least one **level-specific difference** (stakes, body, weapon, consequence). The companion-announced **Michael = macro George / both slay dragons** pairing (p. 26; A5–A6) is **not** a clean gate-4 instance: that two-scale map and who-slays-what are pre-named. | **Macro/micro scale operator** refining scale-port protocol · **G4** for scale-port | **HIT:** a two-scale invariant relation that is **not** the companion- or interview-named Michael/George dragon-slaying map, with scorer-named relation + level difference grounded in panels/text. **PARTIAL (cap for announced pair):** staged operation of Michael/George (or equivalent announced map) that goes beyond the companion's sentence — may earn PARTIAL only, **never a clean HIT**. Parallel imagery without shared relation, or relation without difference, is also PARTIAL. **MISS:** only one scale appears in narrative operation, or "macro" is just a larger drawing of the same beat with no relational port. | med |
+| B5 | **Quaternity party operation.** Under narrative pressure (combat, trial, journey fork, or moral choice), the four protagonists will **do complementary work** that is not reducible to "four people stand together" — i.e. distinct functions or temperaments press on one another in a way consistent with an intentional fourfold design (humor/river poles may be explicit or only structural). | **Quaternity / four-rivers party grammar** (workshop; G4 is the main blocker) · **G4** | **HIT:** ≥1 scene where fourfold complementarity is narratively consequential (outcome depends on differentiated roles). **PARTIAL:** paired contrasts only (2+2) or four present but one/two do all the work. **MISS:** party is interchangeable squad; fourfold design never operates. | low |
+| B6 | **Axis-placement semantics.** The **same motif** (serpent, sword-mark, crown, flame, or equivalent vertical token) will appear in **two different axial positions** (e.g. underfoot vs head; hilt vs tip; low margin vs high center) with **changed narrative function** (defeat vs authority; distinction vs self-attack; etc.). Position alone without function change fails. | **Axis-placement semantics** (workshop) · **G4** (after visual control) | **HIT:** same motif, two positions, function change shown in-story. **PARTIAL:** two placements without clear function shift, or function shift without shared motif. **MISS:** vertical imagery is ornamental only, or each symbol has only one fixed height/meaning. | low |
+| B7 | **Kill / tame / convert differentiation.** Threshold contact with dangerous/monstrous force will **not** use a single universal response. The novel will enact at least **two** of: slaying, leashing/constraint, conversion-to-guard, or carrier/service — applied to different contacts or phases, with some narrative reason for the difference (even if criteria stay implicit). | **Kill / tame / convert** (workshop) · **G4** + operational criteria residue | **HIT:** ≥2 distinct response-types enacted with differentiable targets or phases. **PARTIAL:** two types named or shown once weakly without contrast. **MISS:** every monster is only killed, or only befriended, with no second mode. | med |
+| B8 | **Christophoros carrier moment.** At least once, a **limit body / foreign / edge figure** will **carry or bear** a higher form (holy person, name, light, relic-charge, or explicit Christ-figure) across danger so that the edge is vehicle rather than merely threat or mascot. | **Christophoros carrier / rider-vehicle** (workshop) · **G4** | **HIT:** carrying is plot-operative (without the carry, the higher form does not pass). **PARTIAL:** carrier imagery without load-bearing plot role. **MISS:** edge figures only attack or only decorate; no bearing vocation. | med |
+| B9 | **River / crossing as identity assay.** In at least one crossing, transit will **disclose** name, allegiance, weight, or vocation that was hidden or unsettled before the crossing — not mere travel between maps. | **River as identity assay** (workshop) · **G4** | **HIT:** a specific property is revealed *by* the crossing. **PARTIAL:** revelation happens near water without causal link, or only mood shifts. **MISS:** crossings never disclose identity properties. | med |
+| B10 | **Confused-city: plot-consequential failed whole-relation.** Companion already announces Giant City as Nimrod-linked Babel parody / stitched residues (A7; pp. 30–31). Setting existence + parody framing therefore earn **nothing**. Out-of-sample claim: when that (or equivalent) composite assembly operates, its **incoherence causes failure, exploit, or betrayal in-story** — i.e. failed whole-relation is **plot-operative**, not caption atmosphere. | **Confused city** refining **Reflect / parody** · **G4** | **HIT:** a scene where the assembly's failed articulation / stitched incoherence **causes** narrative failure, exploit, or betrayal (outcome turns on the broken whole-relation). **PARTIAL:** incoherence is shown but does not drive outcome, or danger is generic combat without compositionally failed relation. **MISS:** city is only backdrop / announced parody setting (A7 exhausted); mixture never operates. | med |
+| B11 | **Double-valenced garment / limit.** A protective edge-structure (skin, armor, foreign body, wall, or "garment" analogue) will in one arc be **both necessary buffer and real danger** — death-and-protection without collapsing into "danger was secretly good all along." | **Double-valenced garment / limit** refining **Bound / contain** · **G4** | **HIT:** same structure shows both threat and protection with moral asymmetry preserved (cost remains real). **PARTIAL:** two valences on different objects only. **MISS:** garments/limits are only costume, only good, or only evil. | med |
+| B12 | **Sword dual register.** Distinguishing / ordering cut (logos-like separation that clarifies) and **self-defeating or self-turning division** will both appear as sword/flame behaviors or consequences — not collapsed into one "swords are bad/good" rule. | **Sword as distinguishing logos** (workshop) · **G4** after G2 | **HIT:** both registers enacted or clearly opposed in outcomes. **PARTIAL:** only one register; second merely verbal. **MISS:** sword is only a weapon skin with no distinguishing vs self-turning contrast. | low |
+| B13 | **Keep = block and preserve together.** A gate, guard, or cherub-like hold will simultaneously **prevent unlawful entry** and **preserve a way/life/source** — exclusion and conservation in one office, not pure lockout and not pure welcome. | **`Keep` as block and preserve** under **Bound / contain** · **G4** | **HIT:** one office/scene does both jobs. **PARTIAL:** two different guards split the jobs. **MISS:** guards only block or only protect without the pair. | low |
+| B14 | **Artifact / relic as constrained mediation (not raw power-up).** The hunted first relic / central sacred object will function as **constrained mediation** — right approach, office, purity, or limit required — rather than as unbounded magic battery anyone can wield equally. **Identity of the relic as garments of skin is Tier A-prime (AP3)** and companion-framed (A3–A4); naming that identity earns **no** B14 credit. Only the **mediation-constraint grammar** (unannounced) is scoreable. | **Three-stage mediation** / **Artifact as constrained mediation** (workshop) · **G4** for mediation keys | **HIT:** misuse or right-use rules are shown; constraint is plot-real — **without** treating "it is the garments of skin / first relic" as the hit. **PARTIAL:** object is holy / power-bearing but mediation rules stay vague. **MISS:** pure MacGuffin power with no mediation grammar; or scorer credits only the announced identity (AP3/A3/A4). | med |
+| B15 | **Ordered mixture vs purity trap (party vs city).** The protagonists' own mixed, impossible, multi-source composition will be allowed to **succeed when articulated**, while an antagonist composite fails when confused — so the moral line tracks **order of relations**, not blood purity or "no mixture." | **Ordered mixture rather than purity** → Composition purity exclusion · **G4** | **HIT:** explicit or strongly staged contrast between successful articulated mixture and failed confused mixture involving the heroes' own hybridity. **PARTIAL:** heroes are mixed but success attributed only to virtue speeches, not composition. **MISS:** good = pure lineage / single nature; mixed bodies are only villains. | med |
+| B16 | **Non-mastery control (Daniel pole).** The doubting / monastic / non-warrior pole will contribute a **necessary check** (question, grief, refusal of mastery, liturgical or humble act) without which a purely martial solution would fail or corrupt — i.e. doubt is not dead weight. | Quaternity support; council note on Daniel · **G4** for party grammar side-condition | **HIT:** a non-warrior act changes outcome or prevents false victory. **PARTIAL:** doubt is characterized but never operative. **MISS:** Daniel-type figure is comic relief only or absent from pressure scenes. | low |
+
+**Minimum gate-4 interest set:** B1–B6 are the required structural probes. B7–B16 extend coverage to other G4-blocked workshop/refined candidates. A candidate may claim gate-4 support only from its mapped B-row HIT(s).
+
+---
+
+## NEGATIVE PREDICTIONS (discrimination gate in action)
+
+Things the lens / deepening **says should not** appear as governing patterns. A clear **violation** is demotion-relevant counterevidence (especially against Composition, Bound/contain refinements, Invert/trick, and scale-port exclusions). Score each as **HELD** (negative prediction confirmed — bad pattern absent or rejected by the story) / **VIOLATED** (story treats the forbidden pattern as true) / **UNTESTED**.
+
+| # | Negative prediction (should NOT govern) | Why the lens forbids it | If VIOLATED |
+|---|------------------------------------------|-------------------------|-------------|
+| N1 | **Hybridity or mixed ancestry alone marks evil** (purity = good). Villains may be hybrids; heroes must not be saved by pure blood/nature as the moral rule. | Composition exclusion: hybridity ≠ confusion; ordered mixture criterion | Demotes Composition / ordered-mixture toward purity taxonomy; G1 failure |
+| N2 | **Every boundary is the same onion rung** — one interchangeable limit system with no distinct inner/outer work. | Bound/contain two-limits exclusion: do not collapse every boundary into one ladder | Demotes two-limits refinement; forces residue rewrite of Bound/contain |
+| N3 | **Any surprise, lie, or water scene counts as the "trick" operator.** Deception-without-delayed-disclosure or crossing-without-identity-assay becomes the story's cleverness grammar. | Invert/trick exclusions: surprise, deception, death-through-death, or water alone do not qualify | Demotes trick refinement; shows G5 drift of "trick" |
+| N4 | **Macro is only "bigger same picture"** with no invariant relation and no level-specific difference (author says "macro version" and art merely scales up). | Scale-port exclusion: shared imagery / declaration ≠ port | Blocks G4 for macro/micro; weakens scale-port tightening |
+| N5 | **Dangerous margins are secretly always good** (garments of skin, monsters, foreign edge rewritten as harmless inclusion without remainder of threat). | Double-valenced garment exclusion: do not infer danger/privation are secretly good | Demotes garment/limit refinement; ethical over-smoothing |
+
+At least N1–N3 are mandatory for the discrimination gate; N4–N5 add scale and valence controls.
+
+---
+
+## Post-score template (do not fill until novel is read)
+
+```text
+## Scores (filled after unsealing)
+
+| # | Result | Evidence (page/panel) | Notes |
+|---|--------|----------------------|-------|
+| A1–A10 | YES/NO only | | excluded from G4 |
+| AP1–AP3 | YES/NO only | | excluded from G4 (interview) |
+| B1–B16 | HIT/PARTIAL/MISS | | G4-eligible |
+| N1–N5 | HELD/VIOLATED/UNTESTED | | demotion-relevant |
+
+## Clean gate-4 tally
+- List B-row HITs only, mapped to candidates.
+- PARTIALs listed separately; do not inflate.
+
+## Surprises
+- Patterns present that no B-row predicted.
+
+## Residue / resistance (gate 6)
+- Every MISS and every VIOLATED negative, with lens impact.
+```
+
+---
+
+## Provenance and discipline
+
+- **Held-out:** graphic novel unread at seal (`council-synthesis-godsdog.md` held-out benchmark section). Blindness = novel text unopened; not ignorance of companion or public-interview author announcements (Tier A / A-prime).
+- **No plot invention:** Tier B predicts structural operations the lens licenses; it does not invent scenes, dialogue, or endings beyond falsifiable pattern claims.
+- **No raw source dumps:** companion citations are page pointers only; interview loci are transcript pointers only.
+- **Non-access (repeat):** author agent did not open, extract, render, search, or read `sources/pageau/godsdog-novel.pdf`.
+- **Fix-up 2026-07-12:** Tier A-prime + blindness redefinition; B4/B10/B14 tightened after blind-finder audit (interview/companion leakage into gate-4-eligible rows).
+
+When this page is scored, prefer the CoT benchmark's honesty: high hit rate means nothing if Tier A or A-prime was smuggled into the numerator, and misses are more valuable than forced fits.
