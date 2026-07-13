@@ -10,7 +10,7 @@ generated_at: '2026-07-12T18:00:00Z'
 ## Provenance and rights
 
 - Author: Saint Jerome of Stridon.
-- Translation: M. A. Fremantle, in *A Select Library of Nicene and Post-Nicene Fathers*, Second Series, volume 6 (New York, 1893).
+- Translation: W. H. Fremantle, with assistance from G. Lewis and W. G. Martley, in *A Select Library of Nicene and Post-Nicene Fathers*, Second Series, volume 6 (New York, 1893).
 - Host: Christian Classics Ethereal Library (CCEL), which supplies the NPNF volume PDF and structured HTML.
 - Public-domain basis: the English edition was published in 1893; this prepared witness is marked `cleared_public_domain`.
 - Source: https://www.ccel.org/ccel/schaff/npnf206.vi.ii.html

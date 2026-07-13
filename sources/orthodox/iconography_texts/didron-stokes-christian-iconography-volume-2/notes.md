@@ -68,6 +68,10 @@ been performed.
 
 The following source footnotes, editorial cross-references, and illustration/caption notes were mechanically separated from the primary chapter bodies. Their former local anchors are retained here for reversible source comparison.
 
+### Appendix II editorial front matter
+
+- [[DidronStokes.v2.ch08.p0004]] M. Durand's translation of this work from the Greek was enriched with many interesting notes by M. Didron. They appear here only in an abridged form, for the editor found that the substance of many of them was worked into other printed writings of his, which have been incorporated in this volume, so that to have printed them in extenso would have been needless repetition.
+
 ### chapter_001_trinity.md
 
 - [[DidronStokes.v2.ch01.p0010]] f " ITaT^p, iroiTjTJ^s, trotrifxa.^

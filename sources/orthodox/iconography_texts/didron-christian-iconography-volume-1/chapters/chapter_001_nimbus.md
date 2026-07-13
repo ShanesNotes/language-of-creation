@@ -1300,14 +1300,6 @@ to the rectangular form. This peculiarity is, even now, the subject of critical 
 
 The Benedictine monks of Solesmes, who have devoted. much attention and research to the study of the square nimbus, give a very different explanation of this circumstance.* “ We must take leave to remark,’ say they, “that the difference in the manner of representing Liberius may possibly have arisen from the fall of that Pope, + and the slighter veneration with which he was, in consequence, regarded by the Roman Catholic Church. It appears that he was never honoured by that Church with particular worship, as was the case with all his predecessors, and a great number of his immediate successors. The inferior estimation in which his memory was held may have been thus expressed by an external sign.” This explanation is ingenious, but it does not appear to be strictly archæological. It will serve, however, to confirm the opinion already set forth of the symbolic signification attached to the square nimbus, namely, that that figure is inferior to the circle, and that the square, or rectangle, is a circle broken and diminished. It may have been given to Liberius, as the Benedictines imagine, in order to make a degrading distinction between him and the other popes, who are adorned with a circular nimbus, just as, in heraldry, one abates, t by marks of degradation, the armorial bearings of an attainted noble, or of a noble who has forfeited his rights.
 
-[[Didron.v1.ch01.p0330]]
-
-Writers on Heraldry have given certain figures, which, it is pretended, were formerly added to the coats of arms of such as were to be punished and branded for cowardice, fornication, slander, adultery, treason, or murder, to which they give the name of “ Abatements of Honour;” but they have only produced one instance of such whimsical bearings. Arms, being marks of honour, cannot admit of any note of infamy; nor would anybody, nowa-days, bear them if so branded.—Æncyc. Britann., Art. “ Heraldry.”
-
-[[Didron.v1.ch01.p0331]]
-
-‘€ Abatement,’ a certain mark of disgrace added to the coat-armoury of certain persons. Abatements are called in Latin Diminationes vel discernula Armorum, of which Guillim mentions nine different sorts, as follow:— 1. The Delf, exactly a square in the middle of the coat. 2. An Escutcheon reversed, or a small escutcheon turned upside down in the middle of the coat.
-
 [[Didron.v1.ch01.p0332]]
 
 ## NIMBUS OF PERSONS LIVING. 79
@@ -1315,10 +1307,6 @@ Writers on Heraldry have given certain figures, which, it is pretended, were for
 [[Didron.v1.ch01.p0333]]
 
 The square or rectangular nimbus is found in Italy, on various frescoes, old enamels, ivories, or ancient mosaics, and the miniatures of illuminated MSS. That form of nimbus is peculiar to Italy, and never to be met with either in Greece, Germany, England, or Spain.* In Italy, the square nimbus is most lavishly employed, and under various configurations; sometimes it is simply rectangular, as in the case of the Popes Gregory and Pascal, already mentioned; + at times it is actually in the form of a tablet, with an indication of solidity and thickness, as in the examples given by Ciampini, in the second part of his work. t Occasionally, it assumes the form of a triptych, the head resting on the centre tablet at the back, the two shutters being “half opened, as in the models engraved by Seroux d'Agincourt; or it has the form of a square picture, with the field and frame, as is also shown by Seroux d’Agincourt;$ or it is in the form of a roll, partially unfolded, as in the example given below. || Possibly, other varieties of this
-
-[[Didron.v1.ch01.p0334]]
-
-3. A Point parted dexter, when the upper right corner of the escutcheon is parted from the whole. 4. A Point in Point, when the ends of two arched lines are joined in the middle of the escutcheon so as to part off the base from the rest. 5. A Point Champagne, or a hollow arched line cutting off the base of the escutcheon. 6. A Plain Point, or a straight line parting off the base of the escutcheon. 7. A Gore, or two hollow lines between the sinister chief and the sinister base. 8. A Gusset, a line sloping a little, and then perpendicular from the upper corner to the bottom or base. These eight Abatements, if ever they were used, required to be of a stained colour, 4. e., Sanguine or Tenne; but it is supposed by modern heraldic writers, that these distinctions were only imaginary. 9. The ninth and last Abatement is when the whole coat is reversed, which was never done but to a traitor. An instance of this kind occurs in the arms of Sir Andrew de Harcla, knight, who, for his treachery towards his master, King Edward II., by taking a bribe from the Scots, was first degraded, then drawn, hanged, beheaded and quartered, in 1322. He beareth white, a red cross, and in the first quarter a black martlet, as in the annexed cut, the shield being reversed.””— Selden. “ Tit. of Honour,” pp. 337,338. Guillim, Disp. of Herald.—Extract from Crabb’s Technological Dictionary, art.“ Abatement.”—Trans.,
 
 [[Didron.v1.ch01.p0335]]
 

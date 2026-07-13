@@ -24,10 +24,6 @@ sequence: 8
 
 ## AND FROM FRENCH INTO ENGLISH BY MARGARET STOKES.
 
-[[DidronStokes.v2.ch08.p0004]]
-
-M. Durand's translation of this work from the Greek was enriched with many interesting notes by M. Didron. They appear here only in an abridged form, for the editor found that the substance of many of them was worked into other printed writings of his, which have been incorporated in this volume, so that to have printed them in extenso would have been needless repetition.
-
 [[DidronStokes.v2.ch08.p0005]]
 
 {See pp. 189-191.)
