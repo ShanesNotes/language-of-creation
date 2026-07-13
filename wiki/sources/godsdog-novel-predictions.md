@@ -2,7 +2,9 @@
 artifact: loc_novel_predictions
 type: source
 source_slug: godsdog
-status: sealed_pre_encounter
+status: scored_draft_pending_adversarial_check
+scored: 2026-07-12
+scorer: claude (post-seal full encounter, 118/118 pp; did not author predictions; priming caveat on record in scorer journal)
 created: 2026-07-12
 novel_sha256: e45d31ca5bc3973fa914bc354db93b6b5179f65a64f28899123556a4a147ef3c
 novel_pages: 118
@@ -170,3 +172,97 @@ At least N1–N3 are mandatory for the discrimination gate; N4–N5 add scale an
 - **Fix-up 2026-07-12:** Tier A-prime + blindness redefinition; B4/B10/B14 tightened after blind-finder audit (interview/companion leakage into gate-4-eligible rows).
 
 When this page is scored, prefer the CoT benchmark's honesty: high hit rate means nothing if Tier A or A-prime was smuggled into the numerator, and misses are more valuable than forced fits.
+
+---
+
+## Scores (filled after unsealing — DRAFT, pending adversarial re-check)
+
+**Scorer:** Claude, 2026-07-12, after full 118-page image encounter (novel has no text layer; quotes are transcriptions from lettering). **Volume caveat:** the book is **volume 1 of an unfinished story** (ends on a cliffhanger: the giants' king learns the skins are found). Several rows are therefore unmet **by truncation**, not by counter-evidence; these are marked and must not be silently converted to misses of the lens. **Status:** draft until an agent who did not produce this scorecard re-checks each HIT against the cited pages (dispatched to Codex).
+
+### Tier A (YES/NO only; excluded from G4)
+
+| # | Present in vol. 1? | Evidence | Notes |
+|---|--------------------|----------|-------|
+| A1 | YES | cast throughout | Reprobus present; "Christopher" name not yet conferred |
+| A2 | NO (as on-page declaration) | — | temperaments consistent with design but never declared in-novel |
+| A3 | YES | prologue pp7–16; plot throughout | |
+| A4 | YES | pp48, 112–116 | giants hunt the skins; George is Guardian |
+| A5 | YES | pp12–14 | Michael vs serpent-sea in Daniel's manuscript (vision register) |
+| A6 | YES (visual staging) | pp12–14 vs pp49–54 | manuscript Michael icon adjacent to George's dragon flashback |
+| A7 | YES | pp81–84, 111–116 | Babel ziggurat, stitched craft, marked giants |
+| A8 | NO (not yet explicit) | closest: "hairy beast" motif pp59 | likely later-volume |
+| A9 | YES (imagery present) | pp10, 14 | cherub → Michael flaming-sword staging |
+| A10 | NO | — | none of the named veins appear in vol. 1 |
+
+### Tier A′ (YES/NO only; excluded from G4)
+
+| # | Present in vol. 1? | Notes |
+|---|--------------------|-------|
+| AP1 | NO | no flute-conjuring scene; the sealed pit-dragon (p84) is plausibly the being to be conjured — later volume |
+| AP2 | NO (uncertain) | closest: chariot/wheel illumination p5 in Daniel's codex; no staged ascent |
+| AP3 | YES | skins central; hairy garments emphasized; first-relic identity carried by Daniel's manuscript frame |
+
+### Tier B (G4-eligible)
+
+| # | Result | Evidence (page) | Notes |
+|---|--------|-----------------|-------|
+| B1 | **HIT** (flag: council reconcile) | success pole: p53 (dragon climax staged as literal cross of five panels — parts articulated through a pictured whole), pp97–98 (beast incorporated under stated covenant), pp73–78 (mixed company + related beast defeats raiders); failure pole: p84 (pit ringed with scrambled letters), pp113–114 (Nimrod stitching hides, caged animals, stitch-shaped desecration sigil), p82/p112 (giants' quarrels, court distrust) | Both poles staged with narrative consequence; evil is tracked to confusion/desecration craft, not to mixture as such |
+| B2 | PARTIAL | nearest: Giant City walls (outer) + sealed lettered pit-grate over the deep at the tower base (inner), pp81–84; skins-concealment (inner, mediates access to relic) vs camp margin (outer), pp39–46 | Clause failed: both limit-functions never do distinct work in **one linked crisis**; nesting is pictorial/setting-level in vol. 1 |
+| B3 | PARTIAL | nearest: beast's daylight entry into the camp circle → personhood disclosed only after entry completes ("FORGIVE ME… / It can SPEAK?"), pp86–89; night-raid agency disclosed only in aftermath ("that monster most likely SAVED our lives"), pp73–78 | Clause failed: no water/ford crossing; delay's causal tie to the *crossing itself* is arguable, not enacted mechanics |
+| B4 | **HIT** (unannounced instance) | Mercurius : little dog :: George : Reprobus — same invariant relation (guardian-dog wards the camp under a master's command) at two scales: p43–44 (small dog barks the beast down; "Mercurius, control your DOG"), p95 ("he will be MY responsibility"), pp97–98 (covenant/training as the macro leash) | Level-specific differences: stakes (nuisance vs giants/relic), instrument (voice/collar vs covenant/sword-threat), body. Not the announced Michael/George map. Third rung (George as *God's* dog) implied by title but not yet on-page — noted, not credited |
+| B5 | PARTIAL | integration sequence pp85–98: George (rule/covenant), Daniel (advocacy that reverses a completed farewell), Mercurius (burial of the enemy + tunic conferral), beast (repentance); Victor/Simon as counter-pressures | Clause failed: differentiated roles operate across a **sequence**, not one scene; actors ≠ exactly the canonical four; some feed/advocacy attributions ambiguous in image-only reading |
+| B6 | **HIT** | same motif (serpent), two axial positions, changed function: sealed **below** the grate in blackness (imprisoned chaos, p84; cf. Michael over the serpent-sea, p14) vs worn **on the brow** as Nimrod's cobra-uraeus crown (claimed authority, p115) | Underfoot/below = defeat-containment; head = (false) sovereignty. Secondary instance: George's sword planted point-down as covenant-boundary (pp97–98) vs leveled killing edge (p54) |
+| B7 | **HIT** (strongest row) | Symeon's riddle names the taxonomy: "THREE kinds of beasts… the kind you KILL, the kind you TAME, and the kind you LEAVE ALONE" (p58); enacted: dragon killed (pp49–54), Reprobus fed→tested→covenanted (pp58, 66–67, 97–98) with explicit suspension ("not the kind I should kill. At least not YET"; "HIM?… That's what I want to find out"), pit-dragon sealed/left alone (p84) | Differentiation reasoned via the personhood test; all three verbs instantiated |
+| B8 | PARTIAL | beast carries a frail pilgrim on its back on the march (p107); playful shoulder-carry (p106) | Clause failed: load is a weak pilgrim, not a "higher form"; not across danger; plot-operativeness weak. Carrier **vocation begun**, defining carry presumably later volume |
+| B9 | MISS (by absence) | no river/ford crossing staged in vol. 1; nearest analogue (camp-threshold entry) is already B3's evidence | Untestable this volume; log as residue, defer re-test to vol. 2 |
+| B10 | PARTIAL | incoherence shown operating: giants' gate-quarrel (p82), prince intercepting intelligence meant for the king / spy's distrust ("I will only tell the KING", p112), stitched-craft court (pp113–116) | Clause failed: broken whole-relation does not yet **cause** an in-story failure/exploit/betrayal; betrayal-seed planted, outcome deferred |
+| B11 | **HIT** | same structure (Skins of Adam) both buffer and danger with cost real: blessing stated + enacted (holds death at bay, prologue pp11–13; dragon victory pp49–54) and curse enacted in plot (Daniel's sister lost — "Every BLESSING they carry is accompanied by a CURSE… and so my sister was LOST", pp55–56; the skins draw the beast and **lead the giant-thieves to the camp**, pp44, 80) | Moral asymmetry preserved: the loss is mourned, never rationalized as secretly good. Distinct from A3 (announced theme) — this is the enacted two-valence with real cost |
+| B12 | PARTIAL | distinguishing register: George's clarifying cut (p54) and sword-as-covenant-line (pp97–98), restraint commands with drawn blade (pp40–46); self-turning register enacted via **other blades**: drunk's knife provokes mauling (p45), Victor's night knife-hunt precipitates chaos (pp70–72), archer's arrow strikes the camp's own defender (p74) | Clause failed: the self-defeating division never runs through the **sword motif itself**; strict shared-motif reading caps at PARTIAL |
+| B13 | **HIT** | one office does both jobs: George blocks the mob's pursuit AND preserves the beast for determination while protecting pilgrims ("Leave the beast… FULL RESPONSIBILITY. If it's ever necessary, I'll kill it MYSELF", p46; "watching him carefully… we might be able to help HIM… then I'll KILL it", p67); guardianship of skins = conceal (block) + hand down (preserve) in one office (p48); pit-grate blocks the dragon's rising AND preserves it (p84) | Exclusion and conservation in a single keeper, three independent instances |
+| B14 | PARTIAL | constraint grammar present but thin: concealment discipline (hidden in plain view, pp36–38, 48), guardianship office with succession duty (pp12–13, 48), real cost of bearing (pp55–56) | Clause failed: no enacted right-use/misuse or approach rule — the skins are never *used* on-page in vol. 1; mediation rules stay implicit. Identity (AP3) not credited |
+| B15 | **HIT** (flag: council reconcile) | heroes' own mixed composition succeeds when articulated: company of rogues/monks/soldiers + monster, integration by explicit relation (feeding, covenant, clothing, naming pp58–104); the raid outcome turns on the related-outsider fighting for the camp (pp73–78); purity-reflex voiced (Victor: "I don't want THOSE along", p95) and rebutted in-story ("He SAVED us"); antagonist composite = confused/marked aggregation (pp80–84, 113–114) | Moral line tracks order-of-relations, not blood: the maximal hybrid is welcomed under articulation; note: at raid time the covenant was not yet cut (relation was feeding-in-progress) |
+| B16 | **HIT** | non-warrior act changes outcome: after the formal farewell is complete ("We wish you a safe journey"), **Daniel** — ex-monk, the doubter — reverses it: "I would like the stranger to continue on WITH US" (p94), making the whole Christopher trajectory possible; supporting: Mercurius's burial of the enemy giant (p85) creates the grave at which the beast kneels and first speaks (pp86–88) | Doubt/humility operative, not dead weight |
+
+### Negative predictions
+
+| # | Result | Evidence |
+|---|--------|----------|
+| N1 | HELD | maximal hybrid (beast) redeemed via relation; villainy tracked to desecration/confusion craft (mark, stitching), not mixed ancestry; no pure-blood salvation anywhere |
+| N2 | HELD | boundaries differentiated by function: permeable guarded camp margin, social city walls, absolute lettered pit-seal, relational covenant, epistemic concealment — not interchangeable rungs |
+| N3 | HELD | governing "trick" is principled bounded concealment (hide-in-plain-view riddle); mob's projections ("CERBERUS has come out of hell!") staged as false reading; deception-as-cleverness never valorized |
+| N4 | HELD | observed ports carry invariant relation + level differences (B4, B6); no mere scale-up governs |
+| N5 | HELD (strong) | threat remainder preserved throughout: beast still mauls, rages at contempt (p96), kill-clause stands (p98); skins' curse costs a life (p56); Simon's "how can FREEDOM be dangerous?" romanticism is voiced and counter-weighted in-story, not endorsed |
+
+### Clean gate-4 tally (draft — pending adversarial re-check)
+
+HITs by candidate (Tier B only):
+
+- **Composition (provisional discriminator)** — B1; supported by B15 (purity exclusion side)
+- **Macro/micro scale-port protocol** — B4
+- **Axis-placement semantics (workshop)** — B6
+- **Kill / tame / leave-alone (workshop)** — B7
+- **Double-valenced garment / limit → Bound/contain** — B11
+- **Keep = block and preserve → Bound/contain** — B13
+- **Ordered mixture → Composition purity exclusion** — B15
+- **Quaternity side-condition / non-mastery check** — B16
+
+PARTIALs (no G4 credit; re-prediction material): B2, B3, B5, B8, B10, B12, B14. MISS: B9.
+
+### Surprises (no B-row predicted these)
+
+- **Two-faced coin seals as physical inversion-pairs:** tetramorph faces / many-eyed wheel (pp17–18); rampant dog / desecration-glyph-in-scrambled-ring (pp109–110); lamassu / triple-dog (pp117–118). Obverse/reverse as compressed thesis.
+- **Confusion as ornament:** scrambled pseudo-letter rings on both the pit-rim and the coin reverse — Babel's broken language used as the giants' boundary-material, against the scribe's real writing in the frame.
+- **Nimrod as stitcher-craftsman:** the composition-counterfeit personified — needle, thread, hides, caged living animals as parts-stock, stitch-shaped sigil tattooed on the working hand, cobra-uraeus crown (pp113–116).
+- **In-story dual-witness philology:** ISA.26:14 quoted over the dead giant in its LXX/Douay "giants" form (MT: *rephaim*) — "Let not the dead live… let not the GIANTS rise again" (p80); JUDE 1:12–13 as verbatim caption liturgy over the Giant City (pp81–84); 1CO.15:46 quoted by George as the beast's trajectory doctrine (p59).
+- **A taming ordo (investiture sequence):** feed → enemy-burial → speech/repentance at the grave → clothing (tunic) → naming (Reprobus rejected, "Leatherhead" — a skin-name — accepted) → covenant with kill-clause → carrying service (pp58–107). The lens has operators for pieces; the *ordered sequence* itself was unpredicted.
+- **Register-shift as mediation:** flat icon style for the manuscript cosmology vs naturalistic style for the story; the frame constrains what the cosmology can claim (it is Daniel's book, and Daniel doubts).
+
+### Residue / resistance (gate 6)
+
+- **Volume truncation is benchmark residue:** predictions were written against "the novel" as a finished story; vol. 1 ends mid-arc. B9's MISS and the absence of AP1/AP2/A8/A10 are by-truncation. Lesson for future seals: pre-register the possibility of serialized/incomplete artifacts and define per-volume scoring.
+- **B9 (river identity-assay):** zero water crossings staged; the lens's water-crossing emphasis found no test surface. If vol. 2 stages the Christopher river without identity-assay structure, that becomes real counter-evidence.
+- **B12 strict-motif failure:** self-turning division ran through knife/arrow, never the sword motif itself. Either the candidate's motif-strictness is wrong (weapon-register, not sword-token) or the pattern is weaker than claimed. Re-predict with the register question explicit.
+- **B14 (mediation grammar):** the relic is carried and costs, but is never *used*; no approach/office/purity rule enacted. The three-stage mediation candidate remains G4-blocked.
+- **B2 (two-limits):** nesting appears as setting, never as one crisis operating both limits distinctly — the refinement stays short of gate 4.
+- **Attribution uncertainty residue:** image-only transcription leaves several speaker attributions unsettled (p61 continue-speaker; p74 "George, what have you done!?"); scoring avoided rows where these mattered, but council should reconcile.
+
