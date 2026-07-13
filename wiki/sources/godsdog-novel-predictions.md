@@ -40,6 +40,8 @@ Prediction-first, out-of-sample test of lens candidates deepened from the *Secre
 | Rule | Detail |
 |------|--------|
 | Who scores | A later reader who has opened the novel **after** this seal, preferably an agent or human who did not author these predictions. Council may reconcile disputed PARTIALs. |
+| Encounter before scoring (user ruling, 2026-07-12) | The trinity (claude, codex, grok) encounters the novel **blind first** — independent first-pass journals, without re-reading this page pre-encounter and without peer novel-journals — and scoring happens only afterward. |
+| Seat-priming caveats | The Grok seat authored this page and the orchestrator (Claude) reviewed it at sealing; both novel journals carry a priming caveat. The primary scoring evidence is the **novel text itself** against these rows; first-pass journals are secondary color. |
 | Outcomes | **HIT** — criterion met with clear panel/text evidence. **PARTIAL** — related pattern present but criterion incomplete, or only once weakly. **MISS** — criterion not met; counter-evidence optional. |
 | PARTIAL argument | Scorer must cite the nearest scene and name which clause of the criterion failed (e.g. "crossing present; delayed disclosure absent"). PARTIAL does not clear gate 4 alone; it may support a later re-prediction. |
 | Gate-4 credit | **Only Tier B HITs** count toward gate 4 (out-of-sample hit) for the named candidate. Tier A is excluded as low-information / companion-leaked. |
