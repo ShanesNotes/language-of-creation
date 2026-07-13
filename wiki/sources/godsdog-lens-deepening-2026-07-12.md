@@ -69,3 +69,41 @@ the reading. Hebrew MT Ezekiel and Greek LXX Ezekiel are not locally held; they 
 named acquisition candidates for this class of question. Until a cold graphic-novel
 benchmark and the named gate-specific tests run, these changes are questions with
 exclusions, not a new ontology.
+
+---
+
+## Gate-4 outcomes — God's Dog novel benchmark (appended 2026-07-12, post-encounter)
+
+The cold benchmark named above has now run: trinity blind encounter (3 journals),
+Claude scored the sealed rows (`godsdog-novel-predictions.md`), Codex adversarially
+re-checked every claimed HIT against the pages, Claude reconciled accepting all
+re-check verdicts. Serialization caveat: the artifact is an unfinished first volume;
+a second volume is in custody unopened.
+
+**G4 CLEARED (clean Tier-B hits, re-check survived):**
+
+- **Quaternity / four-rivers party grammar** — B5 (canonical four do differentiated,
+  consequential work in the integration episode) + B16 (non-mastery check: Daniel's
+  advocacy reverses a completed farewell). Two independent rows.
+- **Axis-placement semantics** — B6 (serpent sealed below the pit-grate vs cobra-uraeus
+  worn on the antagonist king's brow; same motif, changed function).
+- **Kill / tame / leave-alone** — B7 (taxonomy named in-story as a riddle AND all three
+  verbs enacted with reasoned differentiation via a personhood test). The prior
+  "operational criteria" residue is materially answered: the novel supplies the
+  criterion (him-vs-it determination) explicitly.
+- **Double-valenced garment / limit** (already a Bound/contain refinement in LENS) —
+  B11 (same gift both buffer and curse, cost unreversed).
+
+**G4 STILL OPEN (downgraded or unmet on re-check):** Composition discriminator (B1 —
+success pole staged, failure pole never plot-operative this volume), scale-port (B4 —
+spliced evidence), two-limits (B2), trick-as-bounded-inversion (B3), carrier (B8),
+confused-city consequence (B10), sword dual register (B12), keep-as-one-office (B13),
+mediation grammar (B14), ordered-mixture contrast (B15). **MISS:** river identity
+assay (B9 — no water crossing in 118 pages; true miss, logged as residue).
+
+**Negative predictions:** N1–N5 all HELD (discrimination gate exercised; no demotions).
+
+G4 clearance here is one gate, not promotion. Kill/tame/leave-alone, axis-placement,
+and quaternity-party remain workshop candidates now holding G4 evidence; their
+remaining gates (esp. G2 multi-genre recurrence beyond the Pageau corpus, G5
+compression) still gate any LENS entry. Council decides promotions.
