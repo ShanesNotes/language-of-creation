@@ -88,6 +88,7 @@
 ## Desert Fathers (Budge collection)
 
 - The Paradise or Garden of the Holy Fathers, Volume I (patristics, tier_c_received_collection, cleared_public_domain) - `sources/orthodox/patristics/e-a-wallis-budge/paradise-of-the-holy-fathers-volume-1/manifest.yaml`
+- The Paradise or Garden of the Holy Fathers, Volume II (patristics, tier_c_received_collection, cleared_public_domain) - `sources/orthodox/patristics/e-a-wallis-budge/paradise-of-the-holy-fathers-volume-2/manifest.yaml`
 
 ## Diadochos of Photiki
 
@@ -354,6 +355,10 @@
 - The Divine Liturgy of James the Holy Apostle and Brother of the Lord (received_texts, tier_c_received_collection, cleared_public_domain) - `sources/orthodox/received_texts/liturgical/divine-liturgy-of-st-james/manifest.yaml`
 - The Divine Liturgy of the Holy Apostle and Evangelist Mark (received_texts, tier_c_received_collection, cleared_public_domain) - `sources/orthodox/received_texts/liturgical/divine-liturgy-of-st-mark/manifest.yaml`
 - The Liturgy of the Blessed Apostles (received_texts, tier_c_received_collection, cleared_public_domain) - `sources/orthodox/received_texts/liturgical/liturgy-of-the-blessed-apostles/manifest.yaml`
+
+## Sophronius of Jerusalem
+
+- Death of St. Mary of Egypt (patristics, tier_b_traditional, cleared_public_domain) - `sources/orthodox/patristics/sophronius-of-jerusalem/death-of-st-mary-of-egypt/manifest.yaml`
 
 ## St Isaiah the Solitary
 

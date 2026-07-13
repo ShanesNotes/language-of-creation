@@ -8,7 +8,7 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
 
 | lane | count | role |
 | --- | --- | --- |
-| patristics | 163 | Saint-authored, saint-attributed, and traditional patristic works |
+| patristics | 165 | Saint-authored, saint-attributed, and traditional patristic works |
 | received_texts | 13 | Conciliar, canonical, apostolic-fathers, and liturgical received texts |
 | classics_witnesses | 17 | Public Classics work records copied as Orthodox/patristic parallel witnesses |
 | legacy_fathers | 4 | Legacy OPA Fathers extraction directories preserved as source witnesses |
@@ -23,13 +23,13 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
   "by_authorship_tier": {
     "tier_a_direct": 108,
     "tier_b_supporting": 18,
-    "tier_b_traditional": 48,
-    "tier_c_received_collection": 15,
+    "tier_b_traditional": 49,
+    "tier_c_received_collection": 16,
     "tier_d_conciliar_received": 5,
     "topic_parallel_hagiography_non_governing": 1
   },
   "by_file_layout": {
-    "chapters": 106,
+    "chapters": 108,
     "single": 89
   },
   "by_genre": {
@@ -65,7 +65,7 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
     "eschatological_treatise": 1,
     "fragment_collection": 2,
     "greek": 14,
-    "hagiographic_life": 8,
+    "hagiographic_life": 9,
     "hagiography": 2,
     "historical_treatise": 1,
     "homily": 3,
@@ -89,6 +89,7 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
     "prayer_commentary": 1,
     "prayer_text": 2,
     "received_canon": 1,
+    "sayings_and_ascetic_counsels": 1,
     "sayings_collection": 1,
     "scriptural_theological_commentary": 1,
     "scripture_commentary": 6,
@@ -103,15 +104,15 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
   "by_lane": {
     "classics_witnesses": 17,
     "iconography_texts": 2,
-    "patristics": 163,
+    "patristics": 165,
     "received_texts": 13
   },
   "by_language_text": {
-    "en": 178,
+    "en": 180,
     "grc": 17
   },
   "by_rights_status": {
-    "cleared_public_domain": 101,
+    "cleared_public_domain": 103,
     "public_full_download_local_use": 17,
     "user_rights_approved": 77
   },
@@ -126,10 +127,10 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
   "legacy_fathers_files": 101,
   "legacy_fathers_work_dirs": 4,
   "osb_study_files": 168,
-  "records": 195,
+  "records": 197,
   "reference_files": 33,
   "source_root": "sources/orthodox",
-  "unique_saints_or_received_sources": 66
+  "unique_saints_or_received_sources": 67
 }
 ```
 

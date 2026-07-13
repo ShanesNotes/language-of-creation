@@ -68,6 +68,7 @@
 - Cyril of Jerusalem - Catechetical Lectures (chapters, en) - `sources/orthodox/patristics/cyril-of-jerusalem/catechetical-lectures/chapters/chapter_002.md`
 - Desert Fathers - Sayings of the Desert Fathers, Alphabetical Collection (chapters, en) - `sources/orthodox/patristics/desert-fathers/sayings-alphabetical-collection/chapters/chapter_001_prologue.md`
 - Desert Fathers (Budge collection) - The Paradise or Garden of the Holy Fathers, Volume I (chapters, en) - `sources/orthodox/patristics/e-a-wallis-budge/paradise-of-the-holy-fathers-volume-1/chapters/01-life-of-saint-anthony.md`
+- Desert Fathers (Budge collection) - The Paradise or Garden of the Holy Fathers, Volume II (chapters, en) - `sources/orthodox/patristics/e-a-wallis-budge/paradise-of-the-holy-fathers-volume-2/chapters/01-sayings-of-the-fathers-book-1.md`
 - Diadochos of Photiki - Definitions (single, en) - `sources/orthodox/patristics/diadochos-of-photiki/philokalia-definitions/text.md`
 - Diadochos of Photiki - On Spiritual Knowledge and Discrimination: 100 Texts (single, en) - `sources/orthodox/patristics/diadochos-of-photiki/philokalia-on-spiritual-knowledge-and-discrimination-100-texts/text.md`
 - Dionysius of Alexandria - Extant Fragments (chapters, en) - `sources/orthodox/patristics/dionysius-of-alexandria/extant-fragments/chapters/chapter_001.md`
@@ -172,6 +173,7 @@
 - Peter of Damaskos - Book II: Twenty-Four Discourses (single, en) - `sources/orthodox/patristics/peter-of-damaskos/philokalia-book-ii-twenty-four-discourses/text.md`
 - Philotheos of Sinai - Forty Texts on Watchfulness (single, en) - `sources/orthodox/patristics/philotheos-of-sinai/philokalia-forty-texts-on-watchfulness/text.md`
 - Polycarp of Smyrna - Epistle to the Philippians (chapters, en) - `sources/orthodox/patristics/polycarp-of-smyrna/epistle-to-the-philippians/chapters/chapter_001.md`
+- Sophronius of Jerusalem - Death of St. Mary of Egypt (chapters, en) - `sources/orthodox/patristics/sophronius-of-jerusalem/death-of-st-mary-of-egypt/chapters/01-death-of-st-mary-of-egypt.md`
 - Sulpicius Severus - On the Life of Saint Martin of Tours (chapters, en) - `sources/orthodox/patristics/sulpicius-severus/life-of-martin-of-tours/chapters/chapter_000.md`
 - Symeon Metaphrastis - Paraphrase of the Homilies of St Makarios: I. Spiritual Perfection (single, en) - `sources/orthodox/patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-i-spiritual-perfection/text.md`
 - Symeon Metaphrastis - Paraphrase of the Homilies of St Makarios: II. Prayer (single, en) - `sources/orthodox/patristics/symeon-metaphrastis/philokalia-paraphrase-of-st-makarios-ii-prayer/text.md`
