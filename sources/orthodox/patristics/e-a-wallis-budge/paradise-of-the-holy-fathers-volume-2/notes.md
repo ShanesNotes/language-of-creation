@@ -22,16 +22,16 @@ generated_at: "2026-07-12T00:00:00Z"
 - The received Syriac compilation is traditionally associated with Anan-Isho and contains sayings attributed to many Desert Fathers. This archive placement follows the acquisition contract and does not assert single authorship.
 - Frontispiece, title and publisher matter, and the Scripture/general indices on pp. 337–350 are excluded from the body.
 
-## Separated editorial apparatus
+## Editorial apparatus and retained source text
 
 - Page 108, after Book I saying 461, gives a variant form of the exchange between Archbishop Theophilus and the Nitrian abba: the monks' distinguishing practice is said to be continual self-condemnation without judging their neighbours; Theophilus answers that there is no other way. This explicit variant was not spliced into the received sequence.
 - Page 129, after Book I saying 579, replaces “he rose up and prayed” with a physiological comparison: the natural member is likened to a tank spout or roof conduit that carries off water; the stone then falls as in the received saying. This explicitly introduced manuscript alternative is retained here rather than appended to the saying.
-- Page 269, after Book II saying 575, substitutes a chaste widow for the holy man who signs the vessel before drinking; the Calumniator then falls from the vessel like a flash of fire. The following narrative about that widow remains in the body, but Budge's explicitly labelled alternate version is kept here rather than duplicated in the saying.
-- Inline parenthetical translation glosses printed as part of the running translation remain with the body; explicitly labelled variants do not.
+- Page 269, within Book II saying 706 (anchor `Budge.paradise.v2.sayings.2:0682`), contains Budge's “Another version” widow retelling of the vessel story. It is retained in the body as source running text, not separated as apparatus.
+- Inline parenthetical translation glosses and source text printed as part of the running translation remain with the body; the two separately printed Page 108 and Page 129 alternatives above are retained in these notes.
 
 ## Cleaning and citation policy
 
-- The Princeton OCR was collated against the controlling scan at all major divisions, at Chapters XIII–XIV where the controlling OCR is garbled, at all three removed variant blocks, and at the terminal boundary before the indices.
+- The Princeton OCR was collated against the controlling scan at all major divisions, at Chapters XIII–XIV where the controlling OCR is garbled, at the two separated variant blocks, at the retained saying 706 variant, and at the terminal boundary before the indices.
 - Repeated running heads, page numbers, printer signatures, and digitizer marks were removed. Line-wrap hyphenation was joined conservatively; translation wording and spelling were not modernized.
 - Stable locators use `Budge.paradise.v2.sayings.<book>:NNNN`. They are archive-local anchors and do not replace the source's visible saying numbers.
 - The final page join was checked through Book I saying 635 and Book II's closing Appendix saying 706; no paragraph text was interleaved across a running head.
