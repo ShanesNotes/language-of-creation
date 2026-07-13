@@ -954,3 +954,7 @@
 - Trinity blind encounter (a3bad79) preceded scoring per user ruling; grok scorer-seat factual base page-verified via addendum (07683cc) after late-batch confabulation was caught by cross-seat divergence — process held.
 - Reconciled scorecard appended to `wiki/sources/godsdog-warrior-predictions.md`: **1 HIT (B6 naming/christening) / 11 PARTIAL / 4 MISS (B3, B4, B7, B8); N1–N9 HELD**. Adversarial re-check demoted two draft HITs (B9 rite-vs-transit; B13 offices-split/non-killing); scorer accepted both with page evidence.
 - Gate-4 outcomes appended to `godsdog-lens-deepening-2026-07-12.md`. G4 ≠ promotion; G2/G5 still gate LENS entry.
+
+## [2026-07-13] adjudicate | God's Dog promotion council — kill/tame/leave-alone PROMOTED (9th)
+- Two-seat gate dossiers (Codex ×3, Grok ×2), orchestrator on-disk verification of every counted witness, hostile audit of the sole promote claim. Result: **differentiated response to dangerous contact** promoted into LENS Discriminators (G2 via OSB Deuteronomy 2/20 + Jerome *Life of Hilarion* 23/39 + benchmark family; all six gates). Hilarion two-class note recorded in the entry, not hidden.
+- Stay-workshop with sharpened G2 blockers: naming-grammar (new concept page, stable — needs one non-Christopher full-grammar genre), double-valence garment (*Life of Moses* now held but wrong relation — honest miss), quaternity (G5 canonical preserved), axis-placement (G5 now met; needs third genre).

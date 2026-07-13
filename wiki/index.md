@@ -5,6 +5,7 @@
 
 ## Sources
 
+- [[godsdog-promotion-council-2026-07-13]] — Promotion adjudication of the five gate-4 candidates: kill/tame/leave-alone PROMOTED (9th) as the Response discriminator; four honest G2 blockers named.
 - [[godsdog-warrior-predictions]] — Sealed, per-volume predictions for *GODSDOG: WARRIOR*; Tier A/A′/A″ exclusions, 16 gate-4 probes, and serialized-artifact no-softening clause.
 
 - [[cot-benchmark-2026-07-11]] — Out-of-sample benchmark: 7/7 clean hits on prediction-first protocol; still-point and oath-boundary confirmed in the text's own words.

@@ -170,7 +170,9 @@ descent, criticism, test, mask, or inversion may
 serve opposed ends.
 
 Run the four established discriminators before assigning a role or verdict. Use the
-provisional composition check below only when the reading makes a part-whole claim.
+provisional composition check below only when the reading makes a part-whole claim,
+and the response check only when a reading selects or predicts a response to a
+dangerous contact.
 
 ### Telos
 
@@ -230,6 +232,26 @@ dig site, not a disqualifier
 ([source-routes dossier](../wiki/sources/godsdog-source-routes.md) §1.1).
 The named deepening step is source-language verification in Hebrew MT and Greek LXX
 Ezekiel, neither currently locally held.
+
+### Response — promoted 2026-07-13 (differentiated response to dangerous contact)
+
+When a contact poses demonstrated danger, ask what the text gives as its status and
+conduct **before** classifying the enacted or predicted response as **destruction**
+(terminal end of the contact's represented agency), **governable order** (an actual
+continuing constraint — not sympathy, healing, conversion, or baptism alone), or
+**maintained separation** (active non-engagement or a kept boundary, including a
+seal — not neglect). Source alias: *kill / tame / leave-alone*.
+
+The selection criterion is always source-given — personhood in the benchmark
+narrative, inheritance/covenant and peace-response in OSB `DEU.2:5, 2:9, 2:19,
+2:24; 20:10–17`, victim/vehicle vs persistent predator in Jerome
+(`Jerome.life-of-hilarion.23:1; 39:1`) — never supplied by the analyst.
+**Exclusions:** appearance, otherness, species, or marginality never select the
+response; human beings are never "tameable"; sacramental transformation is not
+beast-management; a witness needs ≥2 non-equivalent responses with a stated reason,
+or an explicit threefold rule. Six gates passed; adjudication and demotion trigger:
+[promotion council](../wiki/sources/godsdog-promotion-council-2026-07-13.md);
+tracker: `wiki/concepts/differentiated-response-to-dangerous-contact.md`.
 
 The verdict must name the discriminator evidence.
 
