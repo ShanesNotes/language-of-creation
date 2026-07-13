@@ -375,7 +375,7 @@ def write_index(source_root: Path, output_root: Path, records: list[dict[str, An
         ["legacy_fathers", summary["legacy_fathers_work_dirs"], "Legacy OPA Fathers extraction directories preserved as source witnesses"],
         ["reference", summary["reference_files"], "Reference, liturgical, prayer, lectionary, and glossary files"],
         ["osb_study", summary["osb_study_files"], "OSB footnotes, articles, and lectionary notes"],
-        ["iconography", summary["iconography_files"], "Local image witnesses; provenance manifests still backlogged"],
+        ["iconography", summary["iconography_files"], "Local image witnesses; per-image provenance manifests present (photo rights unknown where noted)"],
     ]
     index = [
         "# Orthodox Witness Source Index",

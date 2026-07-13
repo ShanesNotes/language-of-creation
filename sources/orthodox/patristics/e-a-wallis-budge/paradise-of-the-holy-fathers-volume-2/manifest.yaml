@@ -71,21 +71,21 @@ cleaned_files:
   bytes: 543932
   role: sayings_and_ascetic_counsels_book_2_with_appendix
 - path: notes.md
-  sha256: adcf4e40e7e99086fb54998120ce75bdc84cd4e6ff97e846dea7c85d3927cd47
-  bytes: 4027
+  sha256: b0d04282f9b1a23e507b1d82e8b3985f5348c01a34ba7e4a6b5e1ac6e445c02e
+  bytes: 4044
   role: source_and_editorial_notes
 cleanup_status: cleaned
 cleanup_operations:
 - public_domain_scans_ocr_and_metadata_downloaded
 - two_printed_books_split_to_chapters
 - fourteen_book_1_and_three_book_2_internal_headings_preserved
-- explicit_editorial_variant_readings_separated
+- two_separately_printed_editorial_variant_readings_moved_to_notes
 - indices_front_matter_page_numbers_running_headers_and_digitizer_marks_removed
 - conservative_line_wrap_and_hyphenation_joining
 - major_division_and_page_joins_collated
 - stable_citation_anchors_added
 - manifest_added
-notes_policy: Budge's explicitly labelled variant readings, indices, title and publisher matter, and source-boundary cautions are separated to notes.md; translated sayings and the printed appendix only in chapters/.
+notes_policy: The separately printed Page 108 and Page 129 alternatives, indices, title and publisher matter, and source-boundary cautions are separated to notes.md; Budge's running translation, including the saying 706 "Another version" passage, and the printed appendix remain in chapters/.
 notes_extracted: true
 repo_status: prepared_not_ingested
 no_ingestion_performed: true
