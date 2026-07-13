@@ -1584,46 +1584,6 @@ period, to Lactantius, St. Augustine, and St. Jerome; they are spoken of in the 
 
 sonification. This colossus, bends beneath the little Jesus as beneath an enormous weight: he is leaning on the stem of a palm-tree, which he uses as a staff. Beside the Martyrs, appear the Confessors, St. Augustine, St. Ambrose, whom we believe to recognise by their mitres; the aged St. Jerome, in the robes ofan ordinary priest, not of a cardinal, as it was then the favourite custom to represent him. Next, the brilliant Emperor Charlemagne, clad in full armour of wrought or forged iron, the crown upon his head * and the sceptre on his right shoulder: his left hand rests upon the guard of his sword, and he walks by the side of the poor Saint Roch, who, clad. in pilgrim garments, appears utterly worn out by his long journeyings. Behind this crowd we discover, emerging from the gates of a city, the different religious orders; the Benedictines, the original
 
-[[Didron.v1.ch04.p0399]]
-
-el his crown, which is divided into eight parts, is made of gold, weighing 14 pounds, and is still preserved (1827) at Nuremberg. (Now, I believe, at Vienna.) The fore-part of the crown is decorated with twelve jewels, all
-
-[[Didron.v1.ch04.p0400]]
-
-unpolished. On the second part, on the right hand, is our Saviour, sitting between two cherubs, with each four wings, whereof two are upward, two downward, and under this motto: ‘Per ME REGES REGNANT.
-
-[[Didron.v1.ch04.p0401]]
-
-“The third part, on the same side, has only gems and pearls. On the fourth part is King Hezekiah sitting, holding his head with his right hand, and by his side Isaiah the Prophet with a scroll, whereon is this motto:
-
-[[Didron.v1.ch04.p0402]]
-
-‘Ecce aDJICIAM SUPER Dies Tuos 15 ANNos.’ Also, over the head of these figures, §Isatas Propuera, ‘ Ezecutas Rex.’
-
-[[Didron.v1.ch04.p0403]]
-
-“The fifth part, which is behind, contains jewels semé. The szxth part has the effigy of a king, crowned, and a scroll in his hand, with these words,
-
-[[Didron.v1.ch04.p0404]]
-
-‘Honor REGIS JUDICIUM DILIGIT, as also, over his head, Rex Davin.’
-
-[[Didron.v1.ch04.p0405]]
-
-“The seventh part is only of gems; but the eighth has a king, sitting, with his crown upon his head, and on a scroll which he holds in both hands, is this motto:
-
-[[Didron.v1.ch04.p0406]]
-
-‘Time Dominum, and ‘ReGEM AMATE,’ as likewise over his head, ‘ Rex Sotomon,’
-
-[[Didron.v1.ch04.p0407]]
-
-“On the top of this crown is a cross, whose fore-part contains seventeen jewels, and in the top of the cross are these words:
-
-[[Didron.v1.ch04.p0408]]
-
-‘THS Nazarenus Rex Jupæorum, as also in the arch or semicircle, these: ‘CHVONRADUS, DEI GRATIA ROMANORUM IMPERATOR AUG’ which shows that the semicircle was added after Charlemagne’s time by the Emperor Conrad.—Trans.
-
 [[Didron.v1.ch04.p0409]]
 
 possessors of the Priory of Brou; the Augustines, into whose hands it subsequently passed; the preaching friars or Dominicans; the Minors, or Franciscans; the Carthusians or disciples of St. Bruno. All are clad in costumes fashioned according to the rules of their order and of its appropriate colour. These monks, like the martyrs and confessors preceding them, are represented by the chiefs of each order, St. Benedict, St. Dominic, St. Francis, St. Bruno; they are supposed to be followed by a crowd of persons, who have not as yet passed the walls of the city and who throng to the gates. This city represents the earth, which is constantly giving birth to a new race of saints.

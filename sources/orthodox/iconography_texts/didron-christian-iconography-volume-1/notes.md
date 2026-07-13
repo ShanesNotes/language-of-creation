@@ -120,3 +120,31 @@ The following source footnotes, editorial cross-references, and illustration/cap
 
 - [[Didron.v1.ch05.p0109]] ‘ * Vasari, Vies des Peintres; “Life of Cimabue.’? The church was rebuilt by Brunelleschi.
 - [[Didron.v1.ch05.p0138]] ..* The miniaturist, misled by a love for the picturesque, has been very
+
+## Apparatus moved during adversarial-gate verification
+
+### chapter_001_nimbus.md
+
+- [[Didron.v1.ch01.p0330]] Writers on Heraldry have given certain figures, which, it is pretended, were formerly added to the coats of arms of such as were to be punished and branded for cowardice, fornication, slander, adultery, treason, or murder, to which they give the name of “ Abatements of Honour;” but they have only produced one instance of such whimsical bearings. Arms, being marks of honour, cannot admit of any note of infamy; nor would anybody, nowa-days, bear them if so branded.—Æncyc. Britann., Art. “ Heraldry.”
+- [[Didron.v1.ch01.p0331]] ‘€ Abatement,’ a certain mark of disgrace added to the coat-armoury of certain persons. Abatements are called in Latin Diminationes vel discernula Armorum, of which Guillim mentions nine different sorts, as follow:— 1. The Delf, exactly a square in the middle of the coat. 2. An Escutcheon reversed, or a small escutcheon turned upside down in the middle of the coat.
+- [[Didron.v1.ch01.p0334]] 3. A Point parted dexter, when the upper right corner of the escutcheon is parted from the whole. 4. A Point in Point, when the ends of two arched lines are joined in the middle of the escutcheon so as to part off the base from the rest. 5. A Point Champagne, or a hollow arched line cutting off the base of the escutcheon. 6. A Plain Point, or a straight line parting off the base of the escutcheon. 7. A Gore, or two hollow lines between the sinister chief and the sinister base. 8. A Gusset, a line sloping a little, and then perpendicular from the upper corner to the bottom or base. These eight Abatements, if ever they were used, required to be of a stained colour, 4. e., Sanguine or Tenne; but it is supposed by modern heraldic writers, that these distinctions were only imaginary. 9. The ninth and last Abatement is when the whole coat is reversed, which was never done but to a traitor. An instance of this kind occurs in the arms of Sir Andrew de Harcla, knight, who, for his treachery towards his master, King Edward II., by taking a bribe from the Scots, was first degraded, then drawn, hanged, beheaded and quartered, in 1322. He beareth white, a red cross, and in the first quarter a black martlet, as in the annexed cut, the shield being reversed.””— Selden. “ Tit. of Honour,” pp. 337,338. Guillim, Disp. of Herald.—Extract from Crabb’s Technological Dictionary, art.“ Abatement.”—Trans.,
+
+### chapter_004_god-the-son.md
+
+- [[Didron.v1.ch04.p0399]] el his crown, which is divided into eight parts, is made of gold, weighing 14 pounds, and is still preserved (1827) at Nuremberg. (Now, I believe, at Vienna.) The fore-part of the crown is decorated with twelve jewels, all
+- [[Didron.v1.ch04.p0400]] unpolished. On the second part, on the right hand, is our Saviour, sitting between two cherubs, with each four wings, whereof two are upward, two downward, and under this motto: ‘Per ME REGES REGNANT.
+- [[Didron.v1.ch04.p0401]] “The third part, on the same side, has only gems and pearls. On the fourth part is King Hezekiah sitting, holding his head with his right hand, and by his side Isaiah the Prophet with a scroll, whereon is this motto:
+- [[Didron.v1.ch04.p0402]] ‘Ecce aDJICIAM SUPER Dies Tuos 15 ANNos.’ Also, over the head of these figures, §Isatas Propuera, ‘ Ezecutas Rex.’
+- [[Didron.v1.ch04.p0403]] “The fifth part, which is behind, contains jewels semé. The szxth part has the effigy of a king, crowned, and a scroll in his hand, with these words,
+- [[Didron.v1.ch04.p0404]] ‘Honor REGIS JUDICIUM DILIGIT, as also, over his head, Rex Davin.’
+- [[Didron.v1.ch04.p0405]] “The seventh part is only of gems; but the eighth has a king, sitting, with his crown upon his head, and on a scroll which he holds in both hands, is this motto:
+- [[Didron.v1.ch04.p0406]] ‘Time Dominum, and ‘ReGEM AMATE,’ as likewise over his head, ‘ Rex Sotomon,’
+- [[Didron.v1.ch04.p0407]] “On the top of this crown is a cross, whose fore-part contains seventeen jewels, and in the top of the cross are these words:
+- [[Didron.v1.ch04.p0408]] ‘THS Nazarenus Rex Jupæorum, as also in the arch or semicircle, these: ‘CHVONRADUS, DEI GRATIA ROMANORUM IMPERATOR AUG’ which shows that the semicircle was added after Charlemagne’s time by the Emperor Conrad.—Trans.
+
+### chapter_005_holy-ghost.md
+
+- [[Didron.v1.ch05.p0210]] “ Fama, malum quo non aliud velocius ullum Mobilitate viget, viresque acquirit eundo.”
+- [[Didron.v1.ch05.p0211]] The ancients also represent the thunderbolt with wings.
+- [[Didron.v1.ch05.p0211]] This mosaic is at Vatopedi, one of the principal convents of Mount Athos.
+- [[Didron.v1.ch05.p0508]] (continued at former [[Didron.v1.ch05.p0510]]) It may, perhaps, be possible to assign the absence of the Holy Ghost from the various painted and sculptured figures which have just been noticed, to a cause widely different either from forgetfulness or ill-will. Such representations, which, during the middle ages, were extremely frequent, are identical in every feature, excepting only the absence of the third Divine person, with those in which the three are united, and which we call Trinities. Still, when the Holy Ghost is absent, the artist may possibly have intended to depict, not a Trinity, but some other subject. The Father gives his Son to the world, and the Son offers himself for the salvation of mankind to die upon the cross; and it is the gift of the Father, and the sacrifice made by our Saviour, that the artist has sought to represent. Regarded in this light, the subject painted on the windows of S. Denis by the command of Suger, finds a very natural interpretation, and the same will serve also for the painted window at Troyes, the stall at Vieux Brissac, and the miniature in the Missal of Poictiers.

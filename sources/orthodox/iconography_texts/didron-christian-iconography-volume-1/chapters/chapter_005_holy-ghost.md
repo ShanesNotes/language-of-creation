@@ -832,14 +832,6 @@ The middle ages, faithful to the ideas of paganism,
 
 representing the air winged, holding under his feet and in his hands the four heads, also winged, of Zephyr, Auster, Aquilon and Eurus. Outstretched and powerful wings are seen on the winds painted in the pastoral of St. Gregory, which in 1836 was preserved in the bishopric of Autun, where I had an opportunity of examining it. Upon the Lavatory, lavabo, brought from the Abbey of St. Denis, and now placed in the Ecole des Beauxarts, Jupiter, Diana, and Aer are sculptured in high relief; eachFig. 117.—WINGED TETRAW)RPH, BORNE ON has two wings on the head, fixed WINGED AND FIERY WHEELS. near the ears. This curious monu- Byzantine Mosaic, of the x1 cent.* ment is of the thirteenth century.
 
-[[Didron.v1.ch05.p0210]]
-
-“ Fama, malum quo non aliud velocius ullum Mobilitate viget, viresque acquirit eundo.”
-
-[[Didron.v1.ch05.p0211]]
-
-The ancients also represent the thunderbolt with wings. ++ This mosaic is at Vatopedi, one of the principal convents of Mount Athos.
-
 [[Didron.v1.ch05.p0212]]
 
 which it completed and carried to perfection with singular felicity, always regarded wings and ornithological forms as attributes of rapidity. Consequently, the angel or SPrRIT of youth, whom nothing can fatigue, and whose course nothing can arrest, is properly represented winged. In iact he is thus seen in a manuscript from which several subjects have already been borrowed.*
@@ -2004,17 +1996,9 @@ Severus, a heretic, who condemned the representing of the Holy Ghost under the f
 
 These facts are mentioned in order to direct the attention of antiquaries to the fact of the absence or presence of the Holy Ghost in representations of the Trinity, not with a view to drawing conclusions which may possibly be premature.f
 
-[[Didron.v1.ch05.p0508]]
-
-t+ It may, perhaps, be possible to assign the absence of the Holy Ghost from the various painted and sculptured figures which have just been noticed, to a cause widely different either from forgetfulness or ill-will. Such representations, which, during the middle ages, were extremely frequent, are identical in every feature, excepting only the absence of the third Divine person, with those in which the three are united, and which we call Trinities. Still, when the
-
 [[Didron.v1.ch05.p0509]]
 
 These outrages offeréd to the Holy Ghost were not confined to the earliest ages of Christianity alone; in the eleventh, twelfth, and thirteenth centuries men went so far as to question whether it could be right to raise churches in his honour, as had been done by Abelard.* The Holy ‘Ghost, as has been shown, gave his name to many sacred edifices; but there was something insulting even in raising such a question.:
-
-[[Didron.v1.ch05.p0510]]
-
-Holy Ghost is absent, the artist may possibly have intended to depict, not a Trinity, but some other subject. The Father gives his Son to the world, and the Son offers himself for the salvation of mankind to die upon the cross; and it is the gift of the Father, and the sacrifice made by our Saviour, that the artist has sought to represent. Regarded in this light, the subject painted on the windows of S. Denis by the command of Suger, finds a very natural interpretation, and the same will serve also for the painted window at Troyes, the stall at Vieux Brissac, and the miniature in the Missal of Poictiers.
 
 [[Didron.v1.ch05.p0511]]
 
