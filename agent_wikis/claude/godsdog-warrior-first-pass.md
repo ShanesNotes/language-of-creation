@@ -84,3 +84,9 @@ Marked as live intuitions, not conclusions:
 - Christopher at Symeon's monastery: the stylite who authored the three-kinds taxonomy meets the beast that broke it.
 - George's penance arc continuing — whether the icon-carver becomes an icon-defender against the giants' anti-iconography.
 - Victor: bereaved, cursing at the cage bars, riding off alone — the company's own candidate for the next defection.
+
+---
+
+## Addendum 2026-07-13 — speaker correction (page re-verification)
+
+On re-verifying image 153 (printed 150) during the pre-scoring re-check: the "YOU ARE CURSED" speaker at the cage bars is the orange-haired armored man — **George**, not Victor as my running notes had it. George speaks both the curse-acknowledgment and the "I'M SORRY" on that page, which sharpens the inversion-pair reading (curse and apology from the same mouth that fastened the blessing). Victor's last confirmed on-page beat is the knife confrontation on printed 147; the departing hooded rider on printed 150 is plausibly but not certainly him. The "Victor… cursing at the cage bars" line in *What to watch next* should be read with this correction. First-pass text above remains as written.

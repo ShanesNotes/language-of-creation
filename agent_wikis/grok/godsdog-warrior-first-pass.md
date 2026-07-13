@@ -258,3 +258,76 @@ Local OSB targets opened by *this* volume’s own images and dialogue. Exact ref
 8. **Where companion over-prepared us:** Did prior Christophoros confidence blunt the shock of the murder — and should council deliberately *under*-weight essay hope until later volumes earn it again?
 9. **Title *Warrior*:** Success-name, irony-name, or name of the *mode of power* the skins always threaten to become when separator fails to stay bridge?
 10. **What must next volume answer first:** skins recovery, George’s fate, Reprobus’s repentance, or the giant war?
+
+---
+
+## Addendum 2026-07-13 — page-verified corrections (pre-scoring re-check)
+
+Method: re-opened only `sources/pageau/godsdog-warrior/pages/` images listed below. Did not open peer journals or the predictions seal. Image file number = printed page number + 3 (e.g. image 150 shows footer `147`). Short lettering quotes only; no raw dumps.
+
+### 1. “Reprobus kills George — sword through George; George dead”
+
+**Original claim (this journal):** Crypt catastrophe; Reprobus puts sword through George; George dead; skins stolen mid-chaos; prison argument follows (architecture rows for pp. 137–152; attention shift “crypt death”; companion surprise #1).
+
+**What the re-opened pages show:**
+- **Images 137–149:** Post-Simon chase → confession → ossuary hide → company seeks Reprobus → **baptism in a font** → orange-haired general (scale armor, red cape) interrupts → dog chained and led out. No panel shows a sword entering George.
+- **Image 150** (printed `147`): Orange-haired armored man stands in public with the white-robed dog. Dark-bearded man (Victor) addresses him **by name**: lettering `THERE IS BLOOD ON YOUR HANDS, GEORGE.` So the orange-haired armored man **is George, alive**.
+- **Image 151** (printed `148`): Cage wagon; dog inside; craftsman at the bars: `GEORGE-- UHMM, GENERAL!` / `IT IS READY. I FINISHED IT AS YOU ASKED.`
+- **Image 152** (printed `149`): At the cage bars, the finished object changes hands — a **dragon-tooth pendant** on a chain (engraved Christ-carrier image). George hangs it; dog’s hands grip the bars: `DON'T REJECT ME...`
+- **Image 153** (printed `150`): George faces the caged dog through the bars: `YOU ARE CURSED.` Then walks away with Mercurius beside the cage-cart: `I'M SORRY.` **George is alive** on this page and leaves under his own power.
+
+**CORRECTED.** George is not killed in vol. 2’s climax. Reprobus kills **Simon** earlier; George interrupts the baptism aftermath (objecting, then chaining the dog for custody), is publicly named George while armored, receives the tooth, and remains standing at image 153. The “sword through George / George dead” beat is a factual confabulation — not on these pages.
+
+### 2. “skins stolen by OG from George’s corpse”
+
+**Original claim:** Pale giant (OG) takes the skins from George’s corpse during Holy Friday chaos (architecture + “What the story does” §6).
+
+**What the re-opened pages show:**
+- No image in the re-check set (and none among 137–153) shows skins being stripped from a corpse, or OG taking skins at Jerusalem.
+- Because George is not a corpse on these pages, “from George’s corpse” has no diegetic base here.
+- Later story pages instead treat skins as **still to be recovered**: image **159** (printed `156`), guardian dialogue: `WE ARE ONLY TO RECOVER THE SKINS.` OG appears in the giants’ city arc seeking a **scroll**, not as on-page thief of skins from George’s body.
+
+**CORRECTED.** No page shows skins taken by OG from George’s corpse. That claim is unsupported by page evidence; skins remain a live recovery object into the giants’ epilogue.
+
+### 3. Baptism scene (journal had none)
+
+**Original claim:** Journal architecture and attention map jump from Simon/ossuary to “crypt death” with **no baptism / naming**.
+
+**What the re-opened pages show:**
+- **Images 139–141** (printed ~136–138): Clerical debate whether to baptize the dog. Lettering includes `I DO NOT WANT TO BE REMEMBERED AS ALEXANDRIOS THE DOG BAPTIZER.` and Daniel’s `MY NAME IS DANIEL. I AM RESPONSIBLE FOR THAT BEAST.` Bishop/font setup; dog recognizes `DANIEL!` / `MERCURIUS!`
+- **Image 142** (printed `139`): Full **water immersion** of the dog-head figure under baptismal water; concurrent cavalry arrival; `LET THE GENERAL THROUGH!`
+- **Image 143** (printed `140`): Dog in white baptismal garment; George draws steel; Daniel intervenes: `I WON'T LET YOU DESTROY HIM...` George: `YOU BAPTIZED HIM?!` / `THIS IS A SCANDAL!`
+- **Image 144** (printed `141`): New name spoken. Daniel: `HE HAS A NAME NOW.` / `I NAMED HIM CHRISTOPHER.` Objection (George): `CHRISTOPHER?! THE CARRIER OF CHRIST? THIS IS BLASPHEMY.`
+
+**CORRECTED.** There is a full immersion baptism (bishop Alexandrios / font sequence; Daniel present and naming). New name lettering: **`CHRISTOPHER`**. Explicit objection: **`THIS IS BLASPHEMY`** (and the Carrier-of-Christ challenge). Omitting this scene was a major structural miss.
+
+### 4. “pp. 153–168 end matter: process sketches”
+
+**Original claim:** Images ~153–168 = process sketches, credits, publisher close; “process art of armored dog with skins…”
+
+**What the re-opened pages show (images 153–161, panel-by-panel sense):**
+- **153** (printed `150`): Story close of Jerusalem cage beat — George alive (`YOU ARE CURSED.` / `I'M SORRY.`), **not** a sketch page.
+- **154–157** (printed ~151–154): **Story content** — giants’/imperial city, broken classical ruins, verse/caption sequence over banquet and city overlook (poetic banners, not process notes).
+- **158–160** (printed ~155–157): **Story content** — pale advisor (OG) seeks a **scroll** from relic-guardian **Hymir** (`WHAT DO YOU WANT, OG?`; `AS GUARDIAN OF THE RELICS, HYMIR...`; `THAT SCROLL IS NOT TO BE TRIFLED WITH.`; `WE ARE ONLY TO RECOVER THE SKINS.`).
+- **161** (printed ~158): Full-bleed **wax/seal medallion** on black field — **not** a process sketch. English inscription on the seal: **`TRAMPLING OF DEATH BY DEATH`** (with central Christ figure, Α / Ω, angel heads).
+- **162+**: Gallery/credits territory begins (`GODSDOG` / `GALLERY`); true end-matter is later than this journal claimed.
+
+**CORRECTED.** Images 153–161 are **continuing story** (verse sequence in a giants’ city; OG seeking scroll from a relic-guardian; seal close-up), not process sketches. Image 161 shows a circular seal inscribed **`TRAMPLING OF DEATH BY DEATH`**.
+
+### 5. Tavern sequence — who dies; what Reprobus confesses
+
+**Original claim:** Reprobus kills Simon; priest hides him; confession implied in undercity aftermath (architecture pp. 121–136).
+
+**What the re-opened pages show:**
+- **Images 128–129** (printed ~125–126): Bone bait / mockery; red-haired companion attacked; sound effect `SHHLUUKK`; onlooker lettering **`SIMON.`**
+- **Image 131** (printed `128`): Simon’s body face-down; Reprobus sees bloody hands and flees.
+- **Images 134–135** (printed `131–132`): Church confession. Priest: `WHAT IS IT, MY SON?` Dog: `NEED...CONFESS` / `GOT ANGRY...` then `...KILLED A MAN.` Priest: `COME WITH ME.`
+
+**CONFIRMED** on who dies (**Simon**) and on the confession core (**got angry** / **killed a man**). Minor note: the decisive kill is tavern/undercity violence (not a later “crypt” kill of George). The journal’s Simon-death line holds; the double-murder (Simon + George) does not.
+
+---
+
+### Failure-mode note (for scorer-seat weighting)
+
+Likely mode: **late-encounter degradation + tragic-schema confabulation**, not willful invention. Mid-book training/war/mythic track was dense; by Jerusalem I compressed aftermath into a single “catastrophe” template (edge-creature kills master → relic stolen → cage) that fits series anxiety and vol.1 kill/tame tension better than the actual page grammar. I misread the orange-haired armored general as a separate authority figure instead of George, then filled the missing “George dies” beat with a crypt sword. Baptism/Christopher naming and the giants’-city verse epilogue were collapsed into “end matter / process art,” which suggests **batch glossing of the final ~30 images** rather than panel-faithful reading. Simon’s murder and the confession were retained accurately — so the failure is **selective late-plot inversion**, not total blindness. For scoring: treat this seat’s **sealed first-pass symbolic intuitions** as provisional where they depend on “George dead / skins stolen from corpse / no baptism / process end”; treat page-anchored claims above as the corrected factual base. Blind first-pass text above this addendum remains as-written for audit; it is not rewritten.
+
