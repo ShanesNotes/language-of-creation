@@ -24,8 +24,10 @@ without turning this repo into a graph, embedding, or interpretation project.
   `tools/build_orthodox_source_index.py`.
 - Compare this import against the latest OPA G022/G023 archive export if OPA has
   moved past `e64fe2b666ab3c7572abcaf7b6703d111d1c69b9`.
-- Add provenance manifests for `iconography/` or quarantine those images into an
-  explicit unmanifested lane.
+- ~~Add provenance manifests for `iconography/` or quarantine those images into an
+  explicit unmanifested lane.~~ Done 2026-07-12: nine per-image
+  `*.manifest.yaml` files under `iconography/` (local OPA import attestation +
+  subject/tradition/checksum/rights); no quarantines required.
 - Maintain lane-level READMEs when new lanes are added; current source lanes all
   have entry READMEs.
 - Review `corpus/orthodox/classics_crosswalk.md` and classify remaining records

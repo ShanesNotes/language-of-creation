@@ -1,0 +1,37 @@
+artifact: image_provenance_manifest
+image_file: theotokos-enthroned.jpg
+subject: Theotokos Enthroned with Christ Child (Kyriotissa / enthroned type)
+subject_type: theotokos_enthroned
+tradition: byzantine
+era: medieval Byzantine / post-Byzantine type (panel age not securely dated from file alone)
+holding_institution: not identified from local file
+identification_confidence: high
+identification_notes: |
+  Enthroned Mother of God with Christ Child on lap, two angels in upper corners, gold ground, MP ΘΥ monograms. Classic Kyriotissa/enthroned type. Specific named wonder-working instance not securely matched.
+source_attestation:
+  local_import:
+    source_path: /home/ark/orthodoxphronema/iconography/theotokos-enthroned.jpg
+    imported_at: '2026-06-27'
+    import_receipt: sources/orthodox/import_receipt.yaml
+    opa_git_ref: e64fe2b666ab3c7572abcaf7b6703d111d1c69b9
+    note: Copied into LOC sources/orthodox/iconography during 2026-06-27 Orthodox witness import from OPA.
+  online_reference:
+    url: https://en.wikipedia.org/wiki/Theotokos
+    note: Type/context reference only; not a claim of a specific Commons file identity.
+rights_status: work_likely_public_domain_photograph_rights_unknown
+rights_notes: |
+  Pre-modern style panel is likely public domain as a work; photograph rights for this local JPEG are not reconstructed.
+checksum:
+  algorithm: sha256
+  value: 761d620e38c7592a8e89f9ebe9ed10c43f868b281a5044c32b28aeaae3a9b930
+  bytes: 301683
+dimensions:
+  width: 622
+  height: 1023
+imported_at: '2026-06-27'
+manifest_generated_at: '2026-07-12'
+repo_status: source_private_image_witness
+no_ingestion_performed: true
+quarantined: false
+interpretation_status: none
+notes: Custody metadata only. No symbolic reading, embeddings, graph links, or production retrieval registration.

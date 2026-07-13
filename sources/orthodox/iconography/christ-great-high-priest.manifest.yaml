@@ -1,0 +1,37 @@
+artifact: image_provenance_manifest
+image_file: christ-great-high-priest.jpg
+subject: Christ the Great High Priest (archieratical vestments and crown)
+subject_type: christ_great_high_priest
+tradition: byzantine_greek
+era: post-Byzantine / modern Greek type (panel age not securely dated from file alone)
+holding_institution: not identified; local photo shows panel on red display wall
+identification_confidence: high
+identification_notes: |
+  Standard Orthodox type: Christ as bishop-king with mitre/crown, polystavrion, omophorion, open Gospel. Greek inscriptions IC XC and open Gospel text. Specific atelier or museum label not reconstructed.
+source_attestation:
+  local_import:
+    source_path: /home/ark/orthodoxphronema/iconography/christ-great-high-priest.jpg
+    imported_at: '2026-06-27'
+    import_receipt: sources/orthodox/import_receipt.yaml
+    opa_git_ref: e64fe2b666ab3c7572abcaf7b6703d111d1c69b9
+    note: Copied into LOC sources/orthodox/iconography during 2026-06-27 Orthodox witness import from OPA.
+  online_reference:
+    url: https://en.wikipedia.org/wiki/Christ_Pantocrator
+    note: Type is Christ as Great High Priest (archieratical); Wikipedia Pantocrator page is general Christ-type context only, not a file match.
+rights_status: work_status_uncertain_photograph_rights_unknown
+rights_notes: |
+  If the panel is modern workshop production, the painted work may still be under copyright; photograph rights also unknown. Retained under local-source attestation for private source-prep only.
+checksum:
+  algorithm: sha256
+  value: 72eff977bd49717490f57fa4de144629f706853d8f1781b1d6f213670f176c0c
+  bytes: 102467
+dimensions:
+  width: 702
+  height: 960
+imported_at: '2026-06-27'
+manifest_generated_at: '2026-07-12'
+repo_status: source_private_image_witness
+no_ingestion_performed: true
+quarantined: false
+interpretation_status: none
+notes: Custody metadata only. No symbolic reading, embeddings, graph links, or production retrieval registration.

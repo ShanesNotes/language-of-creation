@@ -1,0 +1,36 @@
+artifact: image_provenance_manifest
+image_file: iconostasis2.jpg
+subject: Orthodox parish iconostasis with Platytera / enthroned Theotokos apse
+subject_type: iconostasis_interior_photograph
+tradition: modern_parish_orthodox
+era: contemporary church interior
+holding_institution: parish not identified from local file
+identification_confidence: medium
+identification_notes: |
+  Contemporary carved-wood iconostasis with central Theotokos and Child in apse, feast icons, and angelic flanks; chandelier and carpeted solea. No EXIF camera identity. Specific parish not reconstructed.
+source_attestation:
+  local_import:
+    source_path: /home/ark/orthodoxphronema/iconography/iconostasis2.jpg
+    imported_at: '2026-06-27'
+    import_receipt: sources/orthodox/import_receipt.yaml
+    opa_git_ref: e64fe2b666ab3c7572abcaf7b6703d111d1c69b9
+    note: Copied into LOC sources/orthodox/iconography during 2026-06-27 Orthodox witness import from OPA.
+  online_reference: null
+  online_reference_note: No public online source reconstructed; custody rests on local-source attestation only.
+rights_status: modern_photograph_rights_unknown_local_attestation
+rights_notes: |
+  Modern photograph of a living parish interior. Photographer, parish permission, and license are not reconstructed. Retained only as private local source-prep witness under OPA→LOC import attestation.
+checksum:
+  algorithm: sha256
+  value: 5170d47c5629110bf43b716a5c1e285e031770b3112d38dbdcd2a19e70b844c5
+  bytes: 120572
+dimensions:
+  width: 960
+  height: 638
+imported_at: '2026-06-27'
+manifest_generated_at: '2026-07-12'
+repo_status: source_private_image_witness
+no_ingestion_performed: true
+quarantined: false
+interpretation_status: none
+notes: Custody metadata only. No symbolic reading, embeddings, graph links, or production retrieval registration.

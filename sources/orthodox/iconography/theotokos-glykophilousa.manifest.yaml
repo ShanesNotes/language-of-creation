@@ -1,0 +1,37 @@
+artifact: image_provenance_manifest
+image_file: theotokos-glykophilousa.jpg
+subject: Theotokos Glykophilousa (Sweet-kissing / Eleousa type)
+subject_type: theotokos_glykophilousa
+tradition: cretan_greek
+era: Cretan / post-Byzantine type (panel age not securely dated from file alone)
+holding_institution: not identified from local file
+identification_confidence: high
+identification_notes: |
+  Glykophilousa/Eleousa: Virgin cheek-to-cheek with Child; Child in white flowered tunic, red sash, orange himation, scroll; corner angels; Greek inscription on right. Standard Cretan-school affectionate type. Exact named instance not securely matched.
+source_attestation:
+  local_import:
+    source_path: /home/ark/orthodoxphronema/iconography/theotokos-glykophilousa.jpg
+    imported_at: '2026-06-27'
+    import_receipt: sources/orthodox/import_receipt.yaml
+    opa_git_ref: e64fe2b666ab3c7572abcaf7b6703d111d1c69b9
+    note: Copied into LOC sources/orthodox/iconography during 2026-06-27 Orthodox witness import from OPA.
+  online_reference:
+    url: https://orthodoxwiki.org/Panagia_Glykophilousa
+    note: Type reference for Glykophilousa; not a claim that this file is a particular published specimen.
+rights_status: work_likely_public_domain_photograph_rights_unknown
+rights_notes: |
+  Pre-modern style panel is likely public domain as a work; photograph rights for this local JPEG are not reconstructed.
+checksum:
+  algorithm: sha256
+  value: 3ad23b8bc8fd42d99255a6fd129ac4ff33919ffdb281ed384105f445f83cd85f
+  bytes: 473499
+dimensions:
+  width: 1080
+  height: 1526
+imported_at: '2026-06-27'
+manifest_generated_at: '2026-07-12'
+repo_status: source_private_image_witness
+no_ingestion_performed: true
+quarantined: false
+interpretation_status: none
+notes: Custody metadata only. No symbolic reading, embeddings, graph links, or production retrieval registration.

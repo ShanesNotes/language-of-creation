@@ -14,7 +14,7 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
 | legacy_fathers | 4 | Legacy OPA Fathers extraction directories preserved as source witnesses |
 | reference | 33 | Reference, liturgical, prayer, lectionary, and glossary files |
 | osb_study | 168 | OSB footnotes, articles, and lectionary notes |
-| iconography | 10 | Local image witnesses; provenance manifests still backlogged |
+| iconography | 19 | Local image witnesses; provenance manifests still backlogged |
 
 ## Summary
 
@@ -122,7 +122,7 @@ This is a navigation surface only. It does not interpret, chunk, embed, or graph
     "present": true,
     "raw_files_included": false
   },
-  "iconography_files": 10,
+  "iconography_files": 19,
   "legacy_fathers_files": 101,
   "legacy_fathers_work_dirs": 4,
   "osb_study_files": 168,
