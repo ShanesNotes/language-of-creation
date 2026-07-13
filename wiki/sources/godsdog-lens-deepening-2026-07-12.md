@@ -1,5 +1,6 @@
 ---
 artifact: loc_lens_deepening
+type: source
 source_slug: godsdog
 status: provisional
 created: 2026-07-12

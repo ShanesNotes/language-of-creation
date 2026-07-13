@@ -1,5 +1,6 @@
 ---
 artifact: loc_novel_predictions
+type: source
 source_slug: godsdog
 status: sealed_pre_encounter
 created: 2026-07-12
