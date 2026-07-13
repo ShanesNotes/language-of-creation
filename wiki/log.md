@@ -949,3 +949,8 @@
 - Added `wiki/sources/godsdog-warrior-predictions.md` before any Codex access to the volume-2 artifact; orchestrator commit remains the seal.
 - Registered companion Tier A, interview Tier A′, and volume-1-announced Tier A″ exclusions; 16 Tier-B rows; N1–N9 discrimination controls.
 - Pre-registered per-volume serialization rule: absent pattern in the complete 168-page artifact is MISS, never “untestable.” Seat rotation: author Codex, scorer Grok, adversarial re-check Claude; trinity blind encounter precedes scoring.
+
+## [2026-07-13] score | GODSDOG: WARRIOR vol-2 benchmark closed
+- Trinity blind encounter (a3bad79) preceded scoring per user ruling; grok scorer-seat factual base page-verified via addendum (07683cc) after late-batch confabulation was caught by cross-seat divergence — process held.
+- Reconciled scorecard appended to `wiki/sources/godsdog-warrior-predictions.md`: **1 HIT (B6 naming/christening) / 11 PARTIAL / 4 MISS (B3, B4, B7, B8); N1–N9 HELD**. Adversarial re-check demoted two draft HITs (B9 rite-vs-transit; B13 offices-split/non-killing); scorer accepted both with page evidence.
+- Gate-4 outcomes appended to `godsdog-lens-deepening-2026-07-12.md`. G4 ≠ promotion; G2/G5 still gate LENS entry.

@@ -201,3 +201,87 @@ Blind first-pass completion: claude [date/path]; codex [date/path]; grok [date/p
 - **Non-access (repeat):** Codex did not open, extract, render, OCR, search, or read `sources/pageau/godsdog-warrior.pdf` in any form.
 
 When this page is scored, a clean MISS is more valuable than a generous PARTIAL, and a narrow HIT is more valuable than a high hit rate built from announced continuation.
+
+---
+
+## Scores (filled after unsealing)
+
+Scorer: grok · Adversarial re-check: claude · Reconciled 2026-07-13 (draft + re-check + reconciliation in `.scratch/orchestrate/godsdog-lens/warrior-score-*.md`)
+Blind first-pass completion (all before scoring, commit a3bad79): claude 2026-07-13 `agent_wikis/claude/godsdog-warrior-first-pass.md`; codex 2026-07-13 `agent_wikis/codex/godsdog-warrior-first-pass.md`; grok 2026-07-13 `agent_wikis/grok/godsdog-warrior-first-pass.md` (+ page-verified factual addendum, commit 07683cc, before scorer seat opened).
+Page convention: cites are image pages (`page-NNN.png`); printed footer = N−3. All verdicts rest on pages re-opened during the scoring run; first-pass journals were orientation only.
+
+### Announced tiers (zero G4 credit)
+
+| # | Present? | Evidence (page/panel) | Notes |
+|---|----------|-----------------------|-------|
+| A4 | YES | img 064, 100 (skins-as-birthright hunt) | excluded |
+| A5 | NO | no present-action Michael/Leviathan payoff | excluded |
+| A6 | NO | no on-page Michael=George mapping | excluded; not laundered into B4 |
+| A7 | YES | img 095–098 giant-city parody; img 082 Babel | excluded |
+| A8 | YES (light) | Samson hair joke in training arc | excluded |
+| A9 | YES (imagery) | tooth icon img 152; coda seal img 161 | imagery ≠ operation |
+| A10 | PARTIAL | Esau/Nimrod/Cain veins dominate; Gideon/Balaam/calf/Dinah absent | excluded |
+| AP1 | NO | no flute-conjuring in artifact | announced-absent |
+| AP2 | YES (mythic) | img 012 Elijah fiery ascent | excluded |
+| AP3 | YES | skins as inheritance object throughout | presence only |
+| AS1–AS4 | YES / partial | remnant plot continues; company travels; Jerusalem reached; serpent-release not re-staged | setup continuation |
+| AS5 | YES | name unresolved until baptism (img 139→144) | excluded as setup; B6 scored on its own clauses |
+
+### Tier B
+
+| # | Result | Evidence (page/panel) | Failed clause if PARTIAL / residue if MISS |
+|---|--------|-----------------------|---------------------------------------------|
+| B1 | PARTIAL | success pole img 055–061 ("WE'RE ALL STILL ALIVE!"); giant composite img 095–098 | failure pole not causally plot-operative; Babel fall lettered as skins-curse (img 083), not part–whole causation |
+| B2 | PARTIAL | wall img 116; shepherd/font gate img 139–144 | functions blur across the wall; cleanest inward limit (training presence, img 046) episode-separated |
+| B3 | MISS | undercity invitation img 120; door-lie img 138 ("emissary from Symeon") | lies/feints explicitly excluded; no crossing-caused delayed disclosure |
+| B4 | MISS | dragon co-slay img 108–110; mythic serpent escapes img 077 | no same relation at two scales; escape ≠ co-slaying |
+| B5 | PARTIAL | rules img 043–046; kit img 105–108; ordeal img 109–110; baptism/name img 142–144 | no publicly ratified office: name contested ("THIS IS BLASPHEMY"), departs chained (img 147–148); chains re-accepted under threat (img 145) |
+| B6 | **HIT** | no-name (img 139) → vocation-test (img 109–110 passed; img 128–134 failed + confession) → authoritative baptismal naming accepted behaviorally (img 142–144, 152) → consequence: Daniel's responsibility, Symeon re-route, George's contest-then-gift | — |
+| B7 | MISS | coda coin one-faced (img 161); crumbs-vs-vomit verse duel is verbal, not a token | pair-grammar migrated from token to argumentative method (see Surprises) |
+| B8 | MISS | child-carry img 027; name/icon announce office (img 144, 152); coin prefigures waves (img 161) | no load-bearing of higher form through danger; serialized MISS, no vol-3 deferral |
+| B9 | PARTIAL (reconciled from draft HIT) | immersion img 142 → "I NAMED HIM CHRISTOPHER" img 144 | naming is ministerial rite, not disclosure **by transit**; no crossing lettering; ferry assay remains prefigured only |
+| B10 | PARTIAL | incoherence pictured img 095–098; city still deliberates coherently img 100 | incoherence visible, not causal |
+| B11 | PARTIAL | Gan silent img 095; Og seeks scroll against policy img 159–160 | breach incomplete in-artifact; no causal damage to center's plan |
+| B12 | PARTIAL | ordering cut img 108–110, 143 ("I'M DRAWING THE LINE") | second register absent; Victor's knife (img 150) excluded by motif-strictness |
+| B13 | PARTIAL (reconciled from draft HIT) | George prevent img 055–064; church gate img 136–139; Hymir img 158–160 | each candidate fails one clause: preserve-by-non-killing (George), two-offices split (bishop's door-order vs priest's shelter), title+ambiguous panel (Hymir) |
+| B14 | PARTIAL | restrictions stated img 012, 064, 159 | no access/use rule tested on the plot; scroll stays sealed |
+| B15 | PARTIAL | articulated success img 055–061 (own clauses) | confusion-caused failure pole absent (independent of B1) |
+| B16 | PARTIAL | mark medallion img 082; mark-sealed scroll img 160 | seal marks boundary but is causally inert this volume |
+
+### Negative predictions
+
+| # | Result | Evidence (page/panel) | Candidate consequence if VIOLATED |
+|---|--------|-----------------------|----------------------------------|
+| N1 | HELD | hybrid trained/baptized (img 046, 142–144); "no rules" path → murder (img 128–131) | — |
+| N2 | HELD | training presence / wall / shepherd-gate / cage / custody / scroll-seal do distinct work | — |
+| N3 | HELD | B3 refused for lies; B9 kept narrow and demoted on crossing-hood | — |
+| N4 | HELD | B4 MISS; no enlargement credited | — |
+| N5 | HELD | baptized AND "YOU ARE CURSED" (img 153), caged; kill stands (img 131, 134–135) | — |
+| N6 | HELD | cape/armor (img 105–108) never treated as christening; B5 kept PARTIAL | — |
+| N7 | HELD | one-faced coda not forced into B7 | — |
+| N8 | HELD | Og dissent ≠ defection; B11 PARTIAL | — |
+| N9 | HELD | seal inert; no automatic Babel credit; tooth Greek is legible sacred script, not pseudo-script | — |
+
+### Clean gate-4 tally
+
+- **HIT: B6 only** — naming/christening changes relation (candidate: naming-grammar / christening arc).
+- **PARTIAL (no credit): B1, B2, B5, B9, B10, B11, B12, B13, B14, B15, B16.**
+- **MISS: B3, B4, B7, B8** (serialized-artifact clause applied; nothing scored "untestable").
+- Negatives violated: none.
+
+### Surprises
+
+- Baptism-after-murder as the volume's center of gravity; dragon-kill deliberately not the climax.
+- Chains snapped by baptismal strength, then re-imposed/accepted under threat (img 145) — freedom-and-limit beyond B5's wording.
+- Residue poem in the giants' city (img 155–157): "RESIDUE: CUT OFF, THROWN OUT, NEGLECTED — RISE IN THE END!" → "NOTHING IS TRUE, ALL IS PERMITTED" — margin doctrine voiced from inside the margin, terminating in antinomianism.
+- One-faced coda coin "TRAMPLING OF DEATH BY DEATH" (img 161) answering vol-1's two-faced coin without operating as B7; inversion-pair grammar migrated from token to verbal/structural method (crumbs-vs-vomit, sheep/wolf clothing).
+- Og as temporal defection (residue claiming futurity) mirroring Simon company-side — fractal defection in both camps, neither completed.
+
+### Residue / resistance (gate 6)
+
+- B1/B10/B15 share an uncompleted failure pole: confused-composite causation still never plot-operative across two volumes. Re-test only with the causal clause intact.
+- B3 (crossing-trick), B4 (scale-port), B7 (operating pair-token), B8 (enacted carrier) remain open; B8 and B9 are strongly announced for vol 3 by the coda coin — future seals must treat that prefiguration as announced-adjacent, not fresh.
+- B9 demotion ground: rite-vs-transit distinction — a future row must define "crossing" before scoring, or the ambiguity recurs.
+- B13: Og-vs-Hymir is a staged test of keep-as-one-office under pressure; strong re-predict.
+- B11/B14/B16 all blocked by the same in-artifact incompleteness (scroll sealed, breach pending) — one vol-3 event could clear or kill all three; seals must keep them independent rows anyway.
+- Scorer-seat integrity note: the scorer's blind first-pass contained late-batch factual confabulations (corrected by page-verified addendum, commit 07683cc, before scoring). All scoring verdicts were required to cite pages re-opened during the run; the adversarial re-check verified criteria fidelity and demoted two draft HITs. Process held; the failure mode (long image-sequence degradation) is now a known hazard for image-only encounters.

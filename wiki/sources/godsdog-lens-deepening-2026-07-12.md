@@ -107,3 +107,40 @@ G4 clearance here is one gate, not promotion. Kill/tame/leave-alone, axis-placem
 and quaternity-party remain workshop candidates now holding G4 evidence; their
 remaining gates (esp. G2 multi-genre recurrence beyond the Pageau corpus, G5
 compression) still gate any LENS entry. Council decides promotions.
+
+## Gate-4 outcomes — God's Dog vol 2 (WARRIOR) benchmark (appended 2026-07-13, post-encounter)
+
+Second serialized out-of-sample test. Seal: commit 4c96a9e (author codex); trinity blind
+encounter commit a3bad79; reconciled scoring (scorer grok, adversarial re-check claude)
+appended to `godsdog-warrior-predictions.md`. Per-volume serialization clause applied:
+no row scored "untestable."
+
+**G4 CLEARED (clean Tier-B hit, re-check survived):**
+
+- **Naming/christening grammar** — B6 (vocation-test → authoritative baptismal naming
+  → accepted → plot-real relational consequence: responsibility transfer, re-routed
+  destination, contested-then-ratified office-name "Christopher"). The vol-1 residue
+  (name offered without acceptance) is materially answered.
+
+**G4 STILL OPEN (PARTIAL on re-check):** composition failure pole (B1), two-limits (B2),
+investiture-to-ratified-office (B5), river assay (B9 — demoted from draft HIT: baptism
+is rite, not transit; define "crossing" before any future scoring), confused-city
+consequence (B10), inside-defector (B11 — Og breach pending), sword dual register (B12),
+keep-as-one-office (B13 — demoted from draft HIT: functions split across officers or
+preserved only by non-killing; Og-vs-Hymir stages the vol-3 test), mediation access rule
+(B14), ordered-mixture contrast (B15), scrambled-letters operation (B16 — mark-seal
+present, causally inert).
+
+**MISS:** crossing-trick (B3), scale-port (B4), operating pair-token (B7), enacted
+carrier (B8). The coda coin announces B8/B9 material for vol 3 — future seals must
+treat that as announced-adjacent.
+
+**Negative predictions:** N1–N9 all HELD (two volumes, zero discrimination violations).
+
+Cross-volume note: vol 1 cleared four candidates (quaternity-party, axis-placement,
+kill/tame/leave-alone, double-valence garment); vol 2 cleared one (naming grammar).
+The falling clear-rate under tightened criteria is the gate working, not the lens
+failing: nine of eleven PARTIALs failed on a single named clause, and the recurring
+blocker (causal failure-pole; completed breach) is a property of an unfinished serial.
+G4 clearance is one gate, not promotion — G2 multi-genre recurrence and G5 compression
+still gate LENS entry. Council decides promotions.
