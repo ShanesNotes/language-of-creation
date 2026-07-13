@@ -1,0 +1,260 @@
+author: Jacobus de Voragine
+author_slug: jacobus-de-voragine
+work_title: The Golden Legend (Legenda Aurea), selected lives
+work_slug: the-golden-legend-selected-lives
+tradition: latin
+era: medieval
+genre: hagiography
+language_original: lat
+language_text: en
+translator: William Caxton
+editor: F. S. Ellis
+edition: The Golden Legend or Lives of the Saints, Temple Classics, 7 volumes, J. M. Dent and Co., 1900
+translation_context: public_domain_caxton_english_modernized_by_ellis_western_parallel_non_governing
+source_language_lineage: Jacobus de Voragine's Latin collection > an early French translation chiefly used by Caxton, collated with Latin and English legends > Caxton's English edition, first printed 1483 > F. S. Ellis's lightly corrected Temple Classics edition, 1900
+inclusion_tier: topic_parallel_hagiography_non_governing
+subject_saints:
+- Andrew the Apostle
+- Nicholas of Myra
+- Anthony the Great of Egypt
+- Sebastian the Martyr
+- Blaise of Sebaste
+- Longinus the Centurion
+- Mary of Egypt
+- George the Greatmartyr
+- Margaret of Antioch
+- Christopher of Lycia
+- Cosmas and Damian
+- Michael the Archangel
+- Eustathius Placidas
+- Theodore (generic Caxton/Ellis heading)
+- Martin of Tours
+- Catherine of Alexandria
+- Demetrius of Thessalonica
+selection_note: Required L26 flagship lives plus high-value saints and feast material present in the Temple Classics edition; selected by comparison with the warrior-saints recognition roster and major Orthodox commemorations. No whole-volume body is duplicated in this package.
+source_urls:
+- https://sourcebooks.fordham.edu/basis/goldenlegend/
+- https://archive.org/details/TheGoldenLegendV1
+- https://archive.org/details/TheGoldenLegendV2
+- https://archive.org/details/TheGoldenLegendV3
+- https://archive.org/details/TheGoldenLegendV4
+- https://archive.org/details/TheGoldenLegendV5
+- https://archive.org/details/TheGoldenLegendV6
+- https://archive.org/details/TheGoldenLegendV7
+download_urls:
+- https://archive.org/download/TheGoldenLegendV1/TheGoldenLegendV1.pdf
+- https://archive.org/download/TheGoldenLegendV1/TheGoldenLegendV1_djvu.txt
+- https://archive.org/download/TheGoldenLegendV2/TheGoldenLegendV2.pdf
+- https://archive.org/download/TheGoldenLegendV2/TheGoldenLegendV2_djvu.txt
+- https://archive.org/download/TheGoldenLegendV3/TheGoldenLegendV3.pdf
+- https://archive.org/download/TheGoldenLegendV3/TheGoldenLegendV3_djvu.txt
+- https://archive.org/download/TheGoldenLegendV4/TheGoldenLegendV4.pdf
+- https://archive.org/download/TheGoldenLegendV4/TheGoldenLegendV4_djvu.txt
+- https://archive.org/download/TheGoldenLegendV5/TheGoldenLegendV5.pdf
+- https://archive.org/download/TheGoldenLegendV5/TheGoldenLegendV5_djvu.txt
+- https://archive.org/download/TheGoldenLegendV6/TheGoldenLegendV6.pdf
+- https://archive.org/download/TheGoldenLegendV6/TheGoldenLegendV6_djvu.txt
+- https://archive.org/download/TheGoldenLegendV7/TheGoldenLegendV7.pdf
+- https://archive.org/download/TheGoldenLegendV7/TheGoldenLegendV7_djvu.txt
+source_pages:
+- title: Fordham edition index, lineage, volume table, and transcription notice
+  url: https://sourcebooks.fordham.edu/basis/goldenlegend/
+- title: Internet Archive volume 1 scan and Public Domain Mark metadata
+  url: https://archive.org/details/TheGoldenLegendV1
+- title: Internet Archive volume 2 scan and Public Domain Mark metadata
+  url: https://archive.org/details/TheGoldenLegendV2
+- title: Internet Archive volume 3 scan and Public Domain Mark metadata
+  url: https://archive.org/details/TheGoldenLegendV3
+- title: Internet Archive volume 4 scan and Public Domain Mark metadata
+  url: https://archive.org/details/TheGoldenLegendV4
+- title: Internet Archive volume 5 scan and Public Domain Mark metadata
+  url: https://archive.org/details/TheGoldenLegendV5
+- title: Internet Archive volume 6 scan and Public Domain Mark metadata
+  url: https://archive.org/details/TheGoldenLegendV6
+- title: Internet Archive volume 7 scan and Public Domain Mark metadata
+  url: https://archive.org/details/TheGoldenLegendV7
+accessed_at: '2026-07-12'
+rights_status: cleared_public_domain
+rights_evidence: The Temple Classics edition and Ellis modernization were published in 1900, more than 95 years ago and before the United States public-domain cutoff; Internet Archive identifies each of the seven 1900 volumes with the Public Domain Mark. Caxton's English witness was first printed in 1483. Fordham's separately conditioned electronic transcription was used only as a correction aid, not as the rights basis; see notes.md.
+rights_urls:
+- https://www.copyright.gov/what-is-copyright/
+- https://www.copyright.gov/circs/circ15a.pdf
+- https://creativecommons.org/publicdomain/mark/1.0/
+source_trust_tier: 2
+file_layout: chapters
+raw_files:
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV1.pdf
+  sha256: 4d1f4dab54f41650c1351ec03c10dd2fcc81b76892f98ffe3e5181d589ebbccd
+  bytes: 1158851
+  role: series_title_leaf_and_lineage_witness_not_body_source
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV1-metadata.json
+  sha256: 18cc42976a8be7d2b41d5c057b3e2efd8e66ae6e480886169295754542942f2b
+  bytes: 8775
+  role: rights_and_provenance_metadata
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV1_djvu.txt
+  sha256: e0fb1d5c3addedbab1685e8e7beef43f0e4df9e5f15dd8098270b26c32c43c14
+  bytes: 469218
+  role: edition_prologue_and_lineage_ocr_not_selected_body_source
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV2.pdf
+  sha256: 480cbf0f3560bdb8e3e17c5f948cf209f542d5ea3a624976e4f46400f9ffa6dc
+  bytes: 6621908
+  role: controlling_public_domain_scan_selected_lives
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV2-metadata.json
+  sha256: 8b52d9d31828e6383a1885609c3922a4609cad78d8e9782296e057cd7a2d4eed
+  bytes: 8246
+  role: rights_and_provenance_metadata
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV2_djvu.txt
+  sha256: 2c099413d7ebbd86671267a9e56b4f17105d16847b2d38374bf61ebb68ef6264
+  bytes: 511432
+  role: controlling_public_domain_ocr_selected_lives
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV3.pdf
+  sha256: 6176f0ac593abad452303a99dfce9f106e8d21a5aa012456e8de457086f64486
+  bytes: 6586436
+  role: controlling_public_domain_scan_selected_lives
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV3-metadata.json
+  sha256: 7997f62c68e8f03eb54213d8ba0c8051fdf245a7fab50a1cfd9e7d3270311f69
+  bytes: 63597
+  role: rights_and_provenance_metadata
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV3_djvu.txt
+  sha256: a235d104cbc7f6603b30b2f6facf3a7c3d26ead08fa43532e3355ceb8b9548f0
+  bytes: 630461
+  role: controlling_public_domain_ocr_selected_lives
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV4.pdf
+  sha256: 7229a137081613fb6663c16d340d65e75ce4951ea5f4dd6b751d28ef5c59c81f
+  bytes: 6654274
+  role: controlling_public_domain_scan_selected_lives
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV4-metadata.json
+  sha256: 149bcecde5b55c3d65ba5f5058a59f47e060a232a855ae22a55b6bfb9b97a2e0
+  bytes: 8243
+  role: rights_and_provenance_metadata
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV4_djvu.txt
+  sha256: b03f66cc1344cec20871fc2a8056ceb67959cc532ddbb2ed18f23f245a36a388
+  bytes: 491181
+  role: controlling_public_domain_ocr_selected_lives
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV5.pdf
+  sha256: 13d0e362a4bf3cb59f5dd1619718020ce37e7e02c334663f6149d975e0323b44
+  bytes: 5906628
+  role: controlling_public_domain_scan_selected_lives
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV5-metadata.json
+  sha256: e30251b15a6316a659c5378b07e29f46ea3f09e1a215ee152a43b1127ef6ca28
+  bytes: 8504
+  role: rights_and_provenance_metadata
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV5_djvu.txt
+  sha256: 0a918f8c969a12ebc083bd6a8c43bec4027431047910e298bd57205fc546cbdd
+  bytes: 458505
+  role: controlling_public_domain_ocr_selected_lives
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV6.pdf
+  sha256: 0421de72ffd219c77763c28e6009de7963f2a29dcc9acda3f0d386ed281f54c5
+  bytes: 6718783
+  role: controlling_public_domain_scan_selected_lives
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV6-metadata.json
+  sha256: b250af63d046fe094711d993ec5bd523134a837d53438ca73195f415c6a44986
+  bytes: 7822
+  role: rights_and_provenance_metadata
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV6_djvu.txt
+  sha256: ec7037af2b08270f632fc791c724a8f6bca36bf6ff0cae41fa4c8128e2ed44a5
+  bytes: 494623
+  role: controlling_public_domain_ocr_selected_lives
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV7.pdf
+  sha256: 23292ee3a399b12d8250d12762870c9d21a5d9268bbe55be3da32e5848c65879
+  bytes: 6744910
+  role: controlling_public_domain_scan_selected_lives
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV7-metadata.json
+  sha256: 6cb4fe14dfb59597a33d76d931362c146835c55e3aba63c887bc179accd4f61b
+  bytes: 62472
+  role: rights_and_provenance_metadata
+- path: .local/classics_raw/l26-golden-legend-rights/TheGoldenLegendV7_djvu.txt
+  sha256: e3b2aa37b5ffd1cee254a5f7f4353fc27d478d70f86dde28b7a2ade82eff4181
+  bytes: 606767
+  role: controlling_public_domain_ocr_selected_lives
+cleaned_files:
+- path: chapters/st-andrew.md
+  sha256: ab7f4a3ce843928e84a171a1daa1292feaa4792de53dd3f48745ecac80807b21
+  bytes: 27030
+  role: selected_hagiographic_body
+- path: chapters/st-nicholas.md
+  sha256: 0f6cf1cc1814f293a4cc85c393a4ecd8bc95dead897b19475c957a70038191cf
+  bytes: 21942
+  role: selected_hagiographic_body
+- path: chapters/st-anthony-of-egypt.md
+  sha256: e1bdce951937e03da0f95fe8b436b73cf96ba90e875865e5531e817dc6b4ba2e
+  bytes: 12442
+  role: selected_hagiographic_body
+- path: chapters/st-sebastian.md
+  sha256: 447cd2c94e010259aa2c1541daa96f8ce4a6b2909945af5acc5a9cb3dd5d19bd
+  bytes: 22813
+  role: selected_hagiographic_body
+- path: chapters/st-blaise.md
+  sha256: 98875941bcef96e2dbc24d9337cb201cd3d70b54870c124082c3e9edb0f399ea
+  bytes: 8928
+  role: selected_hagiographic_body
+- path: chapters/st-longinus.md
+  sha256: d0d6d2464f29396018dc35868bc69f5e667db7efd470646029784c3d552288c4
+  bytes: 5492
+  role: selected_hagiographic_body
+- path: chapters/st-mary-of-egypt.md
+  sha256: d889e516b3905d76772596a3eaa48b05d7bbac83771f0c0920de0a0d0d21a9cb
+  bytes: 8252
+  role: selected_hagiographic_body_cross_witness
+- path: chapters/st-george.md
+  sha256: 9a4622c1f33008613651c1318af8ea738ca8079f43fbd726f70cfa2701c6ec80
+  bytes: 14861
+  role: selected_hagiographic_body
+- path: chapters/st-margaret.md
+  sha256: 7da9eb6ba43c8c63296b6045fb13bb5817f9b6cfb2a08176a7a4873002c91c98
+  bytes: 10275
+  role: selected_hagiographic_body
+- path: chapters/st-christopher.md
+  sha256: 9f03fb336ebfdb277871604107c91b213c7a31b15ac51db285a913af1265a7a1
+  bytes: 14326
+  role: selected_hagiographic_body_western_parallel
+- path: chapters/sts-cosmas-and-damian.md
+  sha256: e9ed82b10a71dcc17a227e2da3ebd67dd7472f0835c12c6f786851a18b24cf92
+  bytes: 8495
+  role: selected_hagiographic_body
+- path: chapters/st-michael-the-archangel.md
+  sha256: bd0c8dd375f6a3258175eaf111d73291d41145f7531fdcf331f93df080cceef3
+  bytes: 32276
+  role: selected_feast_body
+- path: chapters/st-eustace.md
+  sha256: 56a9f65e8dcacf46a05cfc0071d4f4094f71c962dd7ecd7c016e75450fbc1b94
+  bytes: 18090
+  role: selected_hagiographic_body
+- path: chapters/st-theodore.md
+  sha256: 0a628bb1fb023c6e1139d3b0f02731c45a6ed6f0fa2d3e35bfc65fe346883459
+  bytes: 2736
+  role: selected_hagiographic_body_identity_caution
+- path: chapters/st-martin-of-tours.md
+  sha256: 64d75d0dc27aa750d5774d5f38cf29789404421877749cbc5a8eca1c3c90c0d2
+  bytes: 29435
+  role: selected_hagiographic_body
+- path: chapters/st-catherine-of-alexandria.md
+  sha256: 378208677c1881d3d1f2eff673d2baebcbb56239fe28c0aac911fa8f584abb06
+  bytes: 51942
+  role: selected_hagiographic_body
+- path: chapters/st-demetrius.md
+  sha256: d8ffbdded255b27b3b7b9c760946a370ac4ba6f87b55eba6f08d9293cb40b6bd
+  bytes: 4763
+  role: selected_hagiographic_body
+- path: notes.md
+  sha256: 2e5b3e4228ec9a27a9e8a33e6f5eb4157d09cc43ead8d401f192b678865453ab
+  bytes: 2846
+  role: rights_attribution_lineage_and_editorial_notes
+cleanup_status: cleaned
+cleanup_operations:
+- public_domain_scans_and_metadata_downloaded
+- publication_date_editor_translation_and_volume_lineage_verified
+- selected_chapter_boundaries_and_printed_page_spans_checked
+- whole_volume_body_excluded_from_new_package
+- sourcebook_site_boilerplate_and_electronic_editorial_notes_excluded
+- markdown_normalized
+- stable_citation_anchors_added
+- manifest_added
+notes_policy: Rights analysis, lineage cautions, scan/transcription roles, and Orthodox-scope cautions are separated to notes.md; chapters contain only selected public-domain 1900 life or feast bodies.
+notes_extracted: true
+repo_status: prepared_not_ingested
+no_ingestion_performed: true
+agent_exposure_status: topic_guide_parallel_witness
+citation_scheme: repo_path_plus_stable_paragraph_anchor
+attribution_note: Western medieval parallel witness. The package preserves Caxton/Ellis wording and does not promote its details as Orthodox received, liturgical, or governing hagiography.
+generated_at: '2026-07-12T00:00:00Z'
