@@ -1,0 +1,37 @@
+artifact: image_provenance_manifest
+image_file: christ-pantocrator.jpg
+subject: Christ Pantocrator (closed Gospel book)
+subject_type: christ_pantocrator
+tradition: russian_orthodox
+era: late medieval to early modern Russian type (panel age not securely dated from file alone)
+holding_institution: not identified from local file
+identification_confidence: medium
+identification_notes: |
+  Half-length Pantocrator with closed jeweled Gospel, blue himation over gold-striated chiton, red lower border; Russian/post-Byzantine school character. Specific museum inventory or painter not reconstructed from this file.
+source_attestation:
+  local_import:
+    source_path: /home/ark/orthodoxphronema/iconography/christ-pantocrator.jpg
+    imported_at: '2026-06-27'
+    import_receipt: sources/orthodox/import_receipt.yaml
+    opa_git_ref: e64fe2b666ab3c7572abcaf7b6703d111d1c69b9
+    note: Copied into LOC sources/orthodox/iconography during 2026-06-27 Orthodox witness import from OPA.
+  online_reference:
+    url: https://en.wikipedia.org/wiki/Christ_Pantocrator
+    note: Type reference only; not a claim that this file is a particular Wikipedia/Commons upload.
+rights_status: work_likely_public_domain_photograph_rights_unknown
+rights_notes: |
+  If the panel is pre-modern as style suggests, the painted work is public domain by age; local photograph rights are not reconstructed. Exact panel date/institution not confirmed.
+checksum:
+  algorithm: sha256
+  value: 29c73f801b75adaa9362508ced6c75e2a197d545bcbda204cf9157f7976f3c62
+  bytes: 443343
+dimensions:
+  width: 900
+  height: 1311
+imported_at: '2026-06-27'
+manifest_generated_at: '2026-07-12'
+repo_status: source_private_image_witness
+no_ingestion_performed: true
+quarantined: false
+interpretation_status: none
+notes: Custody metadata only. No symbolic reading, embeddings, graph links, or production retrieval registration.

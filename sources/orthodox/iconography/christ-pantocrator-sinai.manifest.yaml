@@ -1,0 +1,37 @@
+artifact: image_provenance_manifest
+image_file: christ-pantocrator-sinai.jpg
+subject: Christ Pantocrator of Sinai
+subject_type: christ_pantocrator
+tradition: early_byzantine
+era: 6th century
+holding_institution: 'Saint Catherine''s Monastery, Mount Sinai, Egypt'
+identification_confidence: high
+identification_notes: |
+  Well-known mid-6th-century encaustic icon; one of the earliest surviving Pantocrator images. Local file matches this historic work by visual identity (not byte-identical to any single Commons photograph checked).
+source_attestation:
+  local_import:
+    source_path: /home/ark/orthodoxphronema/iconography/christ-pantocrator-sinai.jpg
+    imported_at: '2026-06-27'
+    import_receipt: sources/orthodox/import_receipt.yaml
+    opa_git_ref: e64fe2b666ab3c7572abcaf7b6703d111d1c69b9
+    note: Copied into LOC sources/orthodox/iconography during 2026-06-27 Orthodox witness import from OPA.
+  online_reference:
+    url: https://commons.wikimedia.org/wiki/File:Christ_Icon_Sinai_6th_century.jpg
+    note: Commons reference for the same historic work; local JPEG provenance as photograph is not traced to a specific photographer or license.
+rights_status: work_public_domain_photograph_rights_unknown
+rights_notes: |
+  The 6th-century icon is public domain as a work of antiquity. Photograph/digitization rights for this local file are not reconstructed.
+checksum:
+  algorithm: sha256
+  value: 46d32dee8db6a30c9028ea00cc05f4d72140bd14c814d80f6ca2ba7815f933cd
+  bytes: 2322701
+dimensions:
+  width: 1439
+  height: 2725
+imported_at: '2026-06-27'
+manifest_generated_at: '2026-07-12'
+repo_status: source_private_image_witness
+no_ingestion_performed: true
+quarantined: false
+interpretation_status: none
+notes: Custody metadata only. No symbolic reading, embeddings, graph links, or production retrieval registration.
