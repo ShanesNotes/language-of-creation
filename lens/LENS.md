@@ -221,12 +221,15 @@ stable restatement of `definite`, `related`, and `whole`; and gate 4, a cold
 graphic-novel test. **Exclusion:** hybridity, mixed ancestry, multiple media, or
 fourfold form alone proves neither confusion nor articulation.
 
-**Philology note / partial witness:** the companion's fractal hinge uses an MT-style
-EZK.10:14 in which a cherub face replaces the ox/bull face of EZK.1:10. The local
-OSB/LXX EZK.10:14 instead identifies the cherubim as the living creatures seen by the
-River Chebar; it does not contain that substitution. The local OSB therefore witnesses
-the four faces at EZK.1:10 but only partially witnesses the hybrid-versus-fractal
-argument ([source-routes dossier](../wiki/sources/godsdog-source-routes.md) §1.1).
+**Philology note / dual witness:** the companion's MT-style EZK.10:14 replaces the
+ox/bull face of EZK.1:10 with a cherub face. The local OSB/LXX EZK.10:14 instead
+identifies the cherubim as the living creatures seen by the River Chebar. These are
+two independent text-family witnesses angled at the same whole-in-part claim:
+substitution-form and identity-form. Their divergence is supportive evidence and a
+dig site, not a disqualifier
+([source-routes dossier](../wiki/sources/godsdog-source-routes.md) §1.1).
+The named deepening step is source-language verification in Hebrew MT and Greek LXX
+Ezekiel, neither currently locally held.
 
 The verdict must name the discriminator evidence.
 
@@ -409,6 +412,11 @@ Use this template without omitting empty or resistant fields.
 - **Root-family or textual relation:**
 - **Grammatical work performed:**
 - **Translation gap and verification status:**
+
+When witness translations diverge, record both readings and their text-families.
+Treat divergence as a dig site toward the source languages, never by itself as a
+disqualifier. Two angles on the same pattern count as text-family corroboration,
+pending source-language control.
 
 ### Resistance log
 

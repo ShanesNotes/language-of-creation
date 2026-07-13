@@ -20,7 +20,7 @@ honesty.
 
 | Candidate | Gates passed today (of 6; one-line justification each) | Named blocker | Decision |
 |---|---|---|---|
-| Hybrid vs. fractal cherub | **G1 ✓** Articulation is distinguished from purity or hybridity.<br>**G2 ✗** Companion and oral parallels do not supply three independent genres; OSB is only a partial witness.<br>**G3 ✓** Council fenced the foreigner/hybrid tension and exact-geometry claim.<br>**G4 ✗** No cold graphic-novel prediction has run.<br>**G5 ✗** “Fractal,” “four-faced,” and “ordered mixture” still drift at their edges.<br>**G6 ✓** The EZK.10:14 divergence and unseen plot are live residue. | **G2 + G5 + G4:** independent genres, stable composition terms, then a cold graphic-novel prediction; OSB/LXX EZK.10:14 lacks the companion's MT-style cherub-face substitution. | **enters-LENS-as-provisional** — as a composition discriminator with the philology fence, not as a moral taxonomy. |
+| Hybrid vs. fractal cherub | **G1 ✓** Articulation is distinguished from purity or hybridity.<br>**G2 ✗** Companion/oral evidence plus two text-family angles do not yet supply three independent genres.<br>**G3 ✓** Council fenced the foreigner/hybrid tension and exact-geometry claim.<br>**G4 ✗** No cold graphic-novel prediction has run.<br>**G5 ✗** “Fractal,” “four-faced,” and “ordered mixture” still drift at their edges.<br>**G6 ✓** Missing source-language control and the unseen plot are live residue. | **G2 + G5 + G4:** independent genres, stable composition terms under Hebrew MT / Greek LXX source-language control, then a cold graphic-novel prediction. | **enters-LENS-as-provisional** — as a composition discriminator with the dual-witness note, not as a moral taxonomy. |
 | Two limits / onion layers | **G1 ✓** The verdict forbids collapsing every boundary into one ladder.<br>**G2 ✗** Companion plus Scripture do not reach three independent witness genres.<br>**G3 ✓** Council fenced the proposed universal layer system.<br>**G4 ✗** The narrative benchmark has not run.<br>**G5 ✗** Horizons, veils, onion layers, and ladder rungs are not yet extension-stable.<br>**G6 ✓** The source-local Tabernacle analogy and scale risk remain explicit. | **G2 + G5 + G4:** a third independent genre, stable limit vocabulary, and a cold test of distinct inner/outer work. | **refines-existing-LENS-entry** — narrows `Bound / contain` to permit differently functioning nested limits. |
 | Trick operator in water crossings | **G1 ✓** Surprise, deception, and crossing alone are excluded.<br>**G2 ✗** The exact move remains inside one Christopher/crossing source-family.<br>**G3 ✗** Council fenced, but did not independently confirm, the single-agent elevation.<br>**G4 ✗** No prediction has been tested on the graphic novel.<br>**G5 ✗** “Trick” expands unstably from delayed disclosure to reversal and death-through-death.<br>**G6 ✓** Dependence on companion p. 45 n. 3 and the local Golden Legend is stated; Ovid/Nessus is not locally held. | **G2 + G3 + G5 + G4:** bounded recurrence, hostile review, stable delayed-disclosure wording, then a cold narrative hit. | **refines-existing-LENS-entry** — remains a constrained case of `Invert`, not a new operator. |
 | Macro/micro scale operator | **G1 ✓** Analogy and authorial declaration are excluded from proving identity.<br>**G2 ✗** The exact relation lacks three independently anchored local genres.<br>**G3 ✓** Council required scale-transfer controls and preserved level differences.<br>**G4 ✗** Plot-level consequences remain unseen.<br>**G5 ✓** The relation/invariant formulation survives the existing scale-port register.<br>**G6 ✓** Failed ports and unrestricted scale-slippage remain mandatory residue. | **G2 + G4:** three anchored genres for one invariant relation, then a cold plot prediction. | **refines-existing-LENS-entry** — tightens the existing scale-port test. |
@@ -43,7 +43,7 @@ honesty.
 - `Bound / contain` was refined by **Two limits / onion layers**, **Double-valenced garment / limit**, and **Keep as block and preserve**: nested limits may do different work, but no universal onion system or secretly-good danger follows.
 - `Invert` was refined by **Trick operator in water crossings**: `trick` remains a bounded case of inversion, with deception and mere crossing excluded.
 - `Reflect / parody` was refined by **Confused city / anti-fractal architecture**: composite remains count only when a named source is inverted, conflated, or displaced; `anti-fractal` was not imported.
-- A provisional `Composition` discriminator was added under license from **Hybrid vs. fractal cherub** and **Ordered mixture rather than purity**, including the mandatory OSB/LXX EZK.10:14 partial-witness note, an applicability line in protocol step 4, and the matching Symbolic Readout field.
+- A provisional `Composition` discriminator was added under license from **Hybrid vs. fractal cherub** and **Ordered mixture rather than purity**, including the OSB/LXX and MT-style EZK.10:14 dual-witness note, an applicability line in protocol step 4, and the matching Symbolic Readout field.
 - The existing scale-port protocol was tightened by **Macro/micro scale operator**: the invariant and level-specific differences must both be named.
 - The evidence vocabulary now defines `[companion]` for the page citations used by all five licensed changes.
 
@@ -61,8 +61,10 @@ articles, eastern Christopher bodies, and the Mercurius dog-convert body remain 
 names or absences, not local anchors.
 The Golden Legend is a locally held Western parallel, not governing Orthodox witness.
 
-Finally, the hybrid/fractal entry is only partially witnessed by the local OSB/LXX:
-EZK.1:10 contains the four faces, but EZK.10:14 does not contain the MT-style
-cherub-for-ox substitution on which the companion's fractal argument turns. Until a
-cold graphic-novel benchmark and the named gate-specific tests run, these changes are
-questions with exclusions, not a new ontology.
+Finally, the hybrid/fractal entry has two supportive text-family angles: the MT-style
+cherub-for-ox substitution and the OSB/LXX identity of the cherubim with the River
+Chebar living creatures. Their divergence points deeper rather than counting against
+the reading. Hebrew MT Ezekiel and Greek LXX Ezekiel are not locally held; they are
+named acquisition candidates for this class of question. Until a cold graphic-novel
+benchmark and the named gate-specific tests run, these changes are questions with
+exclusions, not a new ontology.
