@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Virgil",
+  "author_slug": "virgil",
+  "work": "eclogues",
+  "work_title": "The Eclogues",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues/manifest.yaml",
+  "source_manifest_sha256": "c1d163b498933d4aa63dbe0c9e5f36bf5ef4a3ab34ef73acb2a0c290ac5fcf4d",
+  "translator": "James Rhoades",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "eclogues",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues/text.md",
+        "sha256": "149982169075d00ca0cb9e1306339a16ee814fa0f686ee1708eea02b4e2a1fce",
+        "bytes": 47379
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "450c552a0e63fe5203f2317aba2c8d81801bb49ede0860602bf8eba22041e7ed",
+    "body_bytes": 47227
+  },
+  "reconstructed_body_sha256": "450c552a0e63fe5203f2317aba2c8d81801bb49ede0860602bf8eba22041e7ed",
+  "reconstructed_body_bytes": 47227,
+  "chapters": [
+    {
+      "path": "chapters/eclogue_01.md",
+      "unit": "eclogue_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues/text.md",
+      "source_line_start": 9,
+      "source_line_end": 144,
+      "body_sha256": "cea8c9ae7d349d72402d2b088e5dc9a72a47f0f2129b76680f61e03338e894a0",
+      "body_bytes": 4616,
+      "file_sha256": "76b79df0109e4ef5b1730febc517cf1053e00f9861cb8637c99dfa820308defa",
+      "file_bytes": 4795
+    },
+    {
+      "path": "chapters/eclogue_02.md",
+      "unit": "eclogue_02",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues/text.md",
+      "source_line_start": 145,
+      "source_line_end": 241,
+      "body_sha256": "b726a2c3544e4c12045ea951b60d543b19ae81bb36baf798fc2dc6682c0cebe7",
+      "body_bytes": 3921,
+      "file_sha256": "affbe7583f81a9bde589eb470cac2b24caf5a14051dd5970871e43c67e10345d",
+      "file_bytes": 4100
+    },
+    {
+      "path": "chapters/eclogue_03.md",
+      "unit": "eclogue_03",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues/text.md",
+      "source_line_start": 242,
+      "source_line_end": 482,
+      "body_sha256": "d38fa2409994b1569d6824fc8e96304442f7f8625968d7a0068c7852ad22c4c1",
+      "body_bytes": 6813,
+      "file_sha256": "2604b0af0b16e90e22c92e5c2ce747ebc7339af3f69adc0a8e7711b65eb30d19",
+      "file_bytes": 6992
+    },
+    {
+      "path": "chapters/eclogue_04.md",
+      "unit": "eclogue_04",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues/text.md",
+      "source_line_start": 483,
+      "source_line_end": 571,
+      "body_sha256": "a527460b8ee20821632c42ee3e0463b32ac4d7fefaf65a0137512db4ca368863",
+      "body_bytes": 3469,
+      "file_sha256": "cc7cf07a49b8ae33c8fcce23a530bb64a4cf28cf09f553e8cf1814712bcbf76a",
+      "file_bytes": 3648
+    },
+    {
+      "path": "chapters/eclogue_05.md",
+      "unit": "eclogue_05",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues/text.md",
+      "source_line_start": 572,
+      "source_line_end": 727,
+      "body_sha256": "7d314476359f6b4bb8277d2537225a634938338d172724dda552bed3314121d9",
+      "body_bytes": 5151,
+      "file_sha256": "2a817b020029e59a06d0b4fb34a24aa745b67ff48e45a1b98fa578fb714a7778",
+      "file_bytes": 5330
+    },
+    {
+      "path": "chapters/eclogue_06.md",
+      "unit": "eclogue_06",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues/text.md",
+      "source_line_start": 728,
+      "source_line_end": 845,
+      "body_sha256": "470cee65ce0111045add3617e264433e4e50aae1bbfab253f5e0c8540d3b2449",
+      "body_bytes": 4831,
+      "file_sha256": "53fb1e62d346584a7086597f7446ea05d7ec3aa6ea4e28c2f4df48e1a6e30529",
+      "file_bytes": 5010
+    },
+    {
+      "path": "chapters/eclogue_07.md",
+      "unit": "eclogue_07",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues/text.md",
+      "source_line_start": 846,
+      "source_line_end": 969,
+      "body_sha256": "644eec2fac36e0d10d7ffe3bfceea61294b1fad394d30fa5f7e13023408cd435",
+      "body_bytes": 4044,
+      "file_sha256": "c102167b74f2977a531014dd05ed7cb1d468d88b7f5514b1b94444e247c3f154",
+      "file_bytes": 4223
+    },
+    {
+      "path": "chapters/eclogue_08.md",
+      "unit": "eclogue_08",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues/text.md",
+      "source_line_start": 970,
+      "source_line_end": 1149,
+      "body_sha256": "3b01f582678cf6b48d49f7ff1bed74f5c98f7451ccdd759c9806fc26cec36b08",
+      "body_bytes": 6424,
+      "file_sha256": "01f7152d27548809b43b834549d9a9ec77a897cf9078e3217cd73912b4200fe4",
+      "file_bytes": 6603
+    },
+    {
+      "path": "chapters/eclogue_09.md",
+      "unit": "eclogue_09",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues/text.md",
+      "source_line_start": 1150,
+      "source_line_end": 1270,
+      "body_sha256": "ca85f2826ad8602895f2f5ad8a0d768c2c0a380190e863303d7ce6f6fd19e335",
+      "body_bytes": 3782,
+      "file_sha256": "e96dce2eecf86297aefc033a2974b475104c7a127f6a12a17ef56b7128383ddd",
+      "file_bytes": 3961
+    },
+    {
+      "path": "chapters/eclogue_10.md",
+      "unit": "eclogue_10",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues/text.md",
+      "source_line_start": 1271,
+      "source_line_end": 1372,
+      "body_sha256": "0c08db0bc8bfd59c4aecfeb2681d474d3089f7916d842f1fb9cbc5a47c628432",
+      "body_bytes": 4176,
+      "file_sha256": "f1541f5a82a204eb931c7d9ef9a9bf593acb0f93d7c600c21c73d8c432c77b97",
+      "file_bytes": 4355
+    }
+  ]
+}

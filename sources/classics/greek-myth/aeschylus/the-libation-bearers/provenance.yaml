@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Aeschylus",
+  "author_slug": "aeschylus",
+  "work": "the-libation-bearers",
+  "work_title": "The Libation Bearers",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/the-libation-bearers",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/the-libation-bearers/manifest.yaml",
+  "source_manifest_sha256": "323ba3d018012a720511b4853637bb3918deba35ee846e58ba5e762759d2bf0d",
+  "translator": "E. D. A. Morshead",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "play",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/the-libation-bearers/text.md",
+        "sha256": "1cc332eb6eae27c806473eab46f58344958feff073e235cbf6ecb0f9f0c58977",
+        "bytes": 54719
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "a5091c1e1efa4fb97bd61f16120a3b323ba2d187e76687e572ad098351aa3b92",
+    "body_bytes": 54562
+  },
+  "reconstructed_body_sha256": "a5091c1e1efa4fb97bd61f16120a3b323ba2d187e76687e572ad098351aa3b92",
+  "reconstructed_body_bytes": 54562,
+  "chapters": [
+    {
+      "path": "chapters/play_01.md",
+      "unit": "play_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/the-libation-bearers/text.md",
+      "source_line_start": 9,
+      "source_line_end": 1705,
+      "body_sha256": "a5091c1e1efa4fb97bd61f16120a3b323ba2d187e76687e572ad098351aa3b92",
+      "body_bytes": 54562,
+      "file_sha256": "92458ca1b2455c7d8b38e80258842aefe43d90b2d8992673d2758748956b0034",
+      "file_bytes": 54769
+    }
+  ]
+}

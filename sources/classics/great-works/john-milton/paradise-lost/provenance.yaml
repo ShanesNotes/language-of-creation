@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "pack": "great-works",
+  "author": "John Milton",
+  "author_slug": "john-milton",
+  "work": "paradise-lost",
+  "work_title": "Paradise Lost",
+  "source_work_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost",
+  "source_manifest_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost/manifest.yaml",
+  "source_manifest_sha256": "44ddf8e4d8d5c7be204064aab2c281c5e87d6facf7e2c57a9235b892eab81bfa",
+  "translator": "John Milton",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "paradise_lost",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost/text.md",
+        "sha256": "82abf632d1bcf2ba812c5611d54ffcc85c8101255bf4674fcd83de6a621af34d",
+        "bytes": 462968
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "6e6f2f71975ca8d25d1714b4fe766caddfcff62fd6676af24e0eb0161e64aec3",
+    "body_bytes": 462824
+  },
+  "reconstructed_body_sha256": "6e6f2f71975ca8d25d1714b4fe766caddfcff62fd6676af24e0eb0161e64aec3",
+  "reconstructed_body_bytes": 462824,
+  "chapters": [
+    {
+      "path": "chapters/book_01.md",
+      "unit": "book_01",
+      "source_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost/text.md",
+      "source_line_start": 9,
+      "source_line_end": 876,
+      "body_sha256": "a947f48ab0b8d4ecb69c7b0d41e7400a12befe5ed5f876915512968bf1ad2d9e",
+      "body_bytes": 35507,
+      "file_sha256": "6d651601a903a0763e6f2c8b4e179da3ca704081addcc19c60a8235321c57e16",
+      "file_bytes": 35697
+    },
+    {
+      "path": "chapters/book_02.md",
+      "unit": "book_02",
+      "source_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost/text.md",
+      "source_line_start": 877,
+      "source_line_end": 1969,
+      "body_sha256": "8aac57770d5cb7d85e5392c343ed0368e9b3b6482459d3b71d44500b21f39611",
+      "body_bytes": 46372,
+      "file_sha256": "c05ff19a2d00716ec3826d838a838535d5ff5b6f6bab4b6030c5097e046f7c0a",
+      "file_bytes": 46562
+    },
+    {
+      "path": "chapters/book_03.md",
+      "unit": "book_03",
+      "source_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost/text.md",
+      "source_line_start": 1970,
+      "source_line_end": 2737,
+      "body_sha256": "b76aada224612b2b66a764f19ca0ff1b0a3dbda801c99345071e7127a44c62db",
+      "body_bytes": 32474,
+      "file_sha256": "65ce43e0b1cc0c16be8dcb18f1fec402dc863f041fc41a15cb3f19a98694da92",
+      "file_bytes": 32664
+    },
+    {
+      "path": "chapters/book_04.md",
+      "unit": "book_04",
+      "source_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost/text.md",
+      "source_line_start": 2738,
+      "source_line_end": 3801,
+      "body_sha256": "6df2bdd9e570dbc8fc709da7a804a04eae76b10e415e5581357d6409f6ef7c92",
+      "body_bytes": 44934,
+      "file_sha256": "69ae8cc0c5d6a55d40c272216b759412a25274b5862d3e126775b1e29f8cc3a2",
+      "file_bytes": 45124
+    },
+    {
+      "path": "chapters/book_05.md",
+      "unit": "book_05",
+      "source_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost/text.md",
+      "source_line_start": 3802,
+      "source_line_end": 4755,
+      "body_sha256": "b67a862d235097381dcb2110364acf867855f4bf4a52ad122556d6a5b7f1f642",
+      "body_bytes": 39579,
+      "file_sha256": "a0dffdb04e86830ae30aff535019d22928fe3e460f4d87756632a74c0d24fd17",
+      "file_bytes": 39769
+    },
+    {
+      "path": "chapters/book_06.md",
+      "unit": "book_06",
+      "source_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost/text.md",
+      "source_line_start": 4756,
+      "source_line_end": 5708,
+      "body_sha256": "7a391beafef91078b8486a39d55c5ac90d04b5676067b9c61a73b227a2902cf0",
+      "body_bytes": 40040,
+      "file_sha256": "8ea0cc7807fa7dc56402164472a6567c6d6cbf1d05679146f1004110b87f58da",
+      "file_bytes": 40230
+    },
+    {
+      "path": "chapters/book_07.md",
+      "unit": "book_07",
+      "source_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost/text.md",
+      "source_line_start": 5709,
+      "source_line_end": 7046,
+      "body_sha256": "d18e131283273cc77f18510eed6fd434c0087882ea1e89a0bc4015bbc531696c",
+      "body_bytes": 56344,
+      "file_sha256": "49f5f6f1f1c27a1692d936dbdbe228488e3d0f1729f011b09e5ac1153fbd9bf4",
+      "file_bytes": 56534
+    },
+    {
+      "path": "chapters/book_08.md",
+      "unit": "book_08",
+      "source_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost/text.md",
+      "source_line_start": 7047,
+      "source_line_end": 8293,
+      "body_sha256": "f0df723a7603398d21d6c11fd7d79eaf5391b1622de2f0a80bfc13cf829ab915",
+      "body_bytes": 51602,
+      "file_sha256": "52bca4311c4dab648cea80d69e02b72aaf1ca7adac7c581cc06861fa6d85f64c",
+      "file_bytes": 51792
+    },
+    {
+      "path": "chapters/book_09.md",
+      "unit": "book_09",
+      "source_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost/text.md",
+      "source_line_start": 8294,
+      "source_line_end": 9451,
+      "body_sha256": "0df507225e721b34f61af6e8a27065e858369fa8ae7e3df7b3bfc088ba7d5452",
+      "body_bytes": 48459,
+      "file_sha256": "1f4ffec13e47dbf11e0366a71a028a7e86e981f62a81d4b10af3cc9a9ac50eea",
+      "file_bytes": 48649
+    },
+    {
+      "path": "chapters/book_10.md",
+      "unit": "book_10",
+      "source_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost/text.md",
+      "source_line_start": 9452,
+      "source_line_end": 11054,
+      "body_sha256": "77a9261ecbc80a865e51c3bd009012ebfef129064066050f4580d3ae3d0696d1",
+      "body_bytes": 67513,
+      "file_sha256": "c8f598f0258e5b8cd19cfdf112d6c5339367e9a94a1ed2a1b0b9e292f4a87ea6",
+      "file_bytes": 67703
+    }
+  ]
+}

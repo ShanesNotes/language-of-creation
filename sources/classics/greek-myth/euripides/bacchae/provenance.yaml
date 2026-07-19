@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Euripides",
+  "author_slug": "euripides",
+  "work": "bacchae",
+  "work_title": "Bacchae",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/euripides/bacchae",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/euripides/bacchae/manifest.yaml",
+  "source_manifest_sha256": "064c673c3c14e5c6cf78d219af7e1d548502d084d9f4e038ce7b61145fa948e3",
+  "translator": "Gilbert Murray",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "play",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/euripides/bacchae/text.md",
+        "sha256": "6981404ed8b2d18d08373e72629136013230ec8d67fdbff253bb00c3af588425",
+        "bytes": 87817
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "bad8c10db95f292153ddb2186f4642e6280978a17a69d3bdb77d841f791cd39b",
+    "body_bytes": 87675
+  },
+  "reconstructed_body_sha256": "bad8c10db95f292153ddb2186f4642e6280978a17a69d3bdb77d841f791cd39b",
+  "reconstructed_body_bytes": 87675,
+  "chapters": [
+    {
+      "path": "chapters/play_01.md",
+      "unit": "play_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/euripides/bacchae/text.md",
+      "source_line_start": 9,
+      "source_line_end": 2891,
+      "body_sha256": "bad8c10db95f292153ddb2186f4642e6280978a17a69d3bdb77d841f791cd39b",
+      "body_bytes": 87675,
+      "file_sha256": "3385d81cb03437f43035c7e479d83d98f6c9f99c92aca219a0708a5caa877e08",
+      "file_bytes": 87853
+    }
+  ]
+}

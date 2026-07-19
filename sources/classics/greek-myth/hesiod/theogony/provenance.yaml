@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Hesiod",
+  "author_slug": "hesiod",
+  "work": "theogony",
+  "work_title": "Theogony",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/hesiod/theogony",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/hesiod/theogony/manifest.yaml",
+  "source_manifest_sha256": "d7d9d4a0f12a6e8162721f0b81bb45713994815baf17a98ab33379d16472c635",
+  "translator": "Hugh G. Evelyn-White",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "single_work",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/hesiod/theogony/text.md",
+        "sha256": "d421b695649e3c2ca9adf8a23b9f74b4fd31595bf0a69e7a5d98fe0e52cc9cbc",
+        "bytes": 56488
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "c111908f41ecefc14717cd77edc154307502cfb632a239a3bcc709d81c6d506b",
+    "body_bytes": 56344
+  },
+  "reconstructed_body_sha256": "c111908f41ecefc14717cd77edc154307502cfb632a239a3bcc709d81c6d506b",
+  "reconstructed_body_bytes": 56344,
+  "chapters": [
+    {
+      "path": "chapters/work_01.md",
+      "unit": "work_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/hesiod/theogony/text.md",
+      "source_line_start": 9,
+      "source_line_end": 199,
+      "body_sha256": "c111908f41ecefc14717cd77edc154307502cfb632a239a3bcc709d81c6d506b",
+      "body_bytes": 56344,
+      "file_sha256": "1dda7940525b85ccabca382abfa613169f18a2d2481318fcc290d5e15edbe462",
+      "file_bytes": 56527
+    }
+  ]
+}

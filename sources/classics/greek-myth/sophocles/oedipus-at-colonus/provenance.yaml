@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Sophocles",
+  "author_slug": "sophocles",
+  "work": "oedipus-at-colonus",
+  "work_title": "Oedipus at Colonus",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/sophocles/oedipus-at-colonus",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/sophocles/oedipus-at-colonus/manifest.yaml",
+  "source_manifest_sha256": "f34b884fa136a36e4860b1906030f8353183dec57c3404cfc47180f6ad753c4c",
+  "translator": "F. Storr",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "play",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/sophocles/oedipus-at-colonus/text.md",
+        "sha256": "3eaf6401febae2f8b812b268ef4fb2433194fe6357edc6bd8e45e0fbcdfa2706",
+        "bytes": 80402
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "014f008c33bae681e717f2a6b065897addf5ef5e62ae856c97e9ad150be8247c",
+    "body_bytes": 80252
+  },
+  "reconstructed_body_sha256": "014f008c33bae681e717f2a6b065897addf5ef5e62ae856c97e9ad150be8247c",
+  "reconstructed_body_bytes": 80252,
+  "chapters": [
+    {
+      "path": "chapters/play_01.md",
+      "unit": "play_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/sophocles/oedipus-at-colonus/text.md",
+      "source_line_start": 9,
+      "source_line_end": 3496,
+      "body_sha256": "014f008c33bae681e717f2a6b065897addf5ef5e62ae856c97e9ad150be8247c",
+      "body_bytes": 80252,
+      "file_sha256": "a8776b03bace3d677af5e88e42f5850941f27d0c66097f3f6c44a07a7f9ee27a",
+      "file_bytes": 80446
+    }
+  ]
+}

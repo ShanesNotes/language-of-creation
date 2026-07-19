@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Virgil",
+  "author_slug": "virgil",
+  "work": "aeneid",
+  "work_title": "Aeneid",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/manifest.yaml",
+  "source_manifest_sha256": "9f6b63c5741b2ab7d900a20799d44be82b15a74ce749f38a99a26f4aea58e812",
+  "translator": "John Dryden",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "aeneid",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+        "sha256": "eadc06cb8733704d4e0a55b17ad5fa8e3c1110b828d5793d6c7040cc99057dbb",
+        "bytes": 712268
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "a95a2e9cc057f90fc55266473c507690a2123c13f665e0a9d042ee6eb582715d",
+    "body_bytes": 712135
+  },
+  "reconstructed_body_sha256": "a95a2e9cc057f90fc55266473c507690a2123c13f665e0a9d042ee6eb582715d",
+  "reconstructed_body_bytes": 712135,
+  "chapters": [
+    {
+      "path": "chapters/book_01.md",
+      "unit": "book_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+      "source_line_start": 9,
+      "source_line_end": 1137,
+      "body_sha256": "b7fb6db38032bd9fafd473335c060424c402a85ac2a2cb56ce17421300d79c63",
+      "body_bytes": 55563,
+      "file_sha256": "804f4973b0177a898a5ce8ee1a3cac9c5fb66c664e731c26446bd9bc5be8ce12",
+      "file_bytes": 55733
+    },
+    {
+      "path": "chapters/book_02.md",
+      "unit": "book_02",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+      "source_line_start": 1138,
+      "source_line_end": 2280,
+      "body_sha256": "a34c7fd29c082a011b29e7f23756039ac3b7b969fd30426b223c398ab95828fc",
+      "body_bytes": 57098,
+      "file_sha256": "dbdbad9b7021a59c2d52404ca9a81079ad2291e1bb5cad6fd147ea2578f2d3d6",
+      "file_bytes": 57268
+    },
+    {
+      "path": "chapters/book_03.md",
+      "unit": "book_03",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+      "source_line_start": 2281,
+      "source_line_end": 3279,
+      "body_sha256": "b4b9db6cbd384539b3324b5616b20801e71db4e5b3053f7c85be762ca8d992e8",
+      "body_bytes": 48796,
+      "file_sha256": "e8db9bdfe13059ff2786bddc7b63cf7867a2d219246d47e23d66a85d47e774cb",
+      "file_bytes": 48966
+    },
+    {
+      "path": "chapters/book_04.md",
+      "unit": "book_04",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+      "source_line_start": 3280,
+      "source_line_end": 4352,
+      "body_sha256": "fa1c1314b585eb72f79766307ca3ceae9786fef8e0b5dcf96e86dbe92d5f8cab",
+      "body_bytes": 52445,
+      "file_sha256": "7ab6ba6c162eb491b6a4ecc7e0e90ef39778f0f7433db27cc1b122db00b4a6f5",
+      "file_bytes": 52615
+    },
+    {
+      "path": "chapters/book_05.md",
+      "unit": "book_05",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+      "source_line_start": 4353,
+      "source_line_end": 5551,
+      "body_sha256": "b325977c650a7ea56bd8ac2993d61355565eb2733ce81ac36cdecf482f672420",
+      "body_bytes": 59727,
+      "file_sha256": "1df46a89f9d4f5f0cbc419ea79ce3255c9cba530a2fe75e7c34a91724efca2ef",
+      "file_bytes": 59897
+    },
+    {
+      "path": "chapters/book_06.md",
+      "unit": "book_06",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+      "source_line_start": 5552,
+      "source_line_end": 6844,
+      "body_sha256": "21939dd909b79b764fc7d6271b30daed884477bdf216186fbd483dcc7f0373a6",
+      "body_bytes": 64885,
+      "file_sha256": "3f40cacfd0771147f30b916fe46217da3ad247ede7dde522167ddf6cd96a7049",
+      "file_bytes": 65055
+    },
+    {
+      "path": "chapters/book_07.md",
+      "unit": "book_07",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+      "source_line_start": 6845,
+      "source_line_end": 8018,
+      "body_sha256": "32537db66e181743b6d5c6576ba148fd1d917048682bd12fe10716e86b42df19",
+      "body_bytes": 57302,
+      "file_sha256": "bdd9c726e8be4752b8a4bbea95a417d5d93c2a2a8da0acaabe6cdeaaad9675c5",
+      "file_bytes": 57472
+    },
+    {
+      "path": "chapters/book_08.md",
+      "unit": "book_08",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+      "source_line_start": 8019,
+      "source_line_end": 9036,
+      "body_sha256": "affa5a2c126fffc557194599b0386a58489d0940f2d79c64eeb2a851a991aec3",
+      "body_bytes": 50863,
+      "file_sha256": "0c2afd38c40f85f65b81a1da3e9df24880a4ad947b2d901f221601022df68075",
+      "file_bytes": 51033
+    },
+    {
+      "path": "chapters/book_09.md",
+      "unit": "book_09",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+      "source_line_start": 9037,
+      "source_line_end": 10211,
+      "body_sha256": "96d606747332ecb57d68a601cf46f8fb9179e0c6185ab15fbaa09c1d019d7bb2",
+      "body_bytes": 57518,
+      "file_sha256": "08cd382488cbb845647c8518734b8d34a027ea5c928632e345f49cda9528a954",
+      "file_bytes": 57688
+    },
+    {
+      "path": "chapters/book_10.md",
+      "unit": "book_10",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+      "source_line_start": 10212,
+      "source_line_end": 11606,
+      "body_sha256": "83f7d50dd11a5a82342f44806701575de3d6d809a3b58c8a399c9e375395756b",
+      "body_bytes": 68205,
+      "file_sha256": "42d364d571e892c12225cf11d62bfd537c9f61cc7c8376629be19aacc6a0df2d",
+      "file_bytes": 68375
+    },
+    {
+      "path": "chapters/book_11.md",
+      "unit": "book_11",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+      "source_line_start": 11607,
+      "source_line_end": 12991,
+      "body_sha256": "eeb97d06587f18fae8cca8c497a50961adccdf56505d5e3d55b3ede656c9fcce",
+      "body_bytes": 68265,
+      "file_sha256": "26d37cbebd1ddf92abf753e0fb5f35aa82a93c1f3145d8c4a8ceaba7ce6c6f63",
+      "file_bytes": 68435
+    },
+    {
+      "path": "chapters/book_12.md",
+      "unit": "book_12",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid/text.md",
+      "source_line_start": 12992,
+      "source_line_end": 14458,
+      "body_sha256": "0d358ae213722fc18839a6ae41a8e7241308c5b2b16f50b230df36ba3c13fdfe",
+      "body_bytes": 71468,
+      "file_sha256": "098c7e3eb3a25b0c3ae8afb9d3ad4d4a965f7d15061acfdc7bc65d499a3a46c4",
+      "file_bytes": 71638
+    }
+  ]
+}

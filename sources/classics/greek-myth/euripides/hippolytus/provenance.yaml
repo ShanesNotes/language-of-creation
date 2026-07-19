@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Euripides",
+  "author_slug": "euripides",
+  "work": "hippolytus",
+  "work_title": "Hippolytus",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/euripides/hippolytus",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/euripides/hippolytus/manifest.yaml",
+  "source_manifest_sha256": "d8c4f6ccb2186b9ab3fdf6994b272294993369da67681bc4a286ba5a69ea9973",
+  "translator": "Gilbert Murray",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "play",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/euripides/hippolytus/text.md",
+        "sha256": "3e871227dc09ec760e7cb039ac2bbe4ae8fa2f108fbe84ff86c4325d83539186",
+        "bytes": 81821
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "d20cfac11fab9a5b656428764e5970d5cba704695b58b44ab603abce1da0366f",
+    "body_bytes": 81665
+  },
+  "reconstructed_body_sha256": "d20cfac11fab9a5b656428764e5970d5cba704695b58b44ab603abce1da0366f",
+  "reconstructed_body_bytes": 81665,
+  "chapters": [
+    {
+      "path": "chapters/play_01.md",
+      "unit": "play_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/euripides/hippolytus/text.md",
+      "source_line_start": 9,
+      "source_line_end": 2357,
+      "body_sha256": "d20cfac11fab9a5b656428764e5970d5cba704695b58b44ab603abce1da0366f",
+      "body_bytes": 81665,
+      "file_sha256": "913c0fae7645a0e030ff575025cae29f1b2fb99ded5715a0e327a7783e6002a5",
+      "file_bytes": 81849
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Homer",
+  "author_slug": "homer",
+  "work": "odyssey",
+  "work_title": "Odyssey",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/manifest.yaml",
+  "source_manifest_sha256": "c5bd597f8bffbb755db3d1016e0d8fa7f35be81275e5842738bb2db69d1c5371",
+  "translator": "Samuel Butler",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "books",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+        "sha256": "1d991f9f0f57370d6dee47ed96ca692a7e9279b897fff6239560bc425ec03ca7",
+        "bytes": 616745
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "283da8833b3669d16dc3365491e13a85f7766d57fa62916bc818478042194695",
+    "body_bytes": 616609
+  },
+  "reconstructed_body_sha256": "283da8833b3669d16dc3365491e13a85f7766d57fa62916bc818478042194695",
+  "reconstructed_body_bytes": 616609,
+  "chapters": [
+    {
+      "path": "chapters/book_01.md",
+      "unit": "book_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 9,
+      "source_line_end": 78,
+      "body_sha256": "6164662b2ca48b04c66f7686342e9e8fc92e3f7e848d7fe3cd6ed867ff64e9e4",
+      "body_bytes": 21627,
+      "file_sha256": "45aa435789c74f7ea21051485d2f9891fe78aa21874b0c950c629850641f3f7f",
+      "file_bytes": 21800
+    },
+    {
+      "path": "chapters/book_02.md",
+      "unit": "book_02",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 79,
+      "source_line_end": 152,
+      "body_sha256": "639ec1e69fa198213007d5ec3d4ebf62f2464c2220f7dbc31af53f89f400f61c",
+      "body_bytes": 22135,
+      "file_sha256": "ce763fd5d27782ce51a483e23b223b0e40f2ea9bcbb30b0088aa9e9c97710918",
+      "file_bytes": 22308
+    },
+    {
+      "path": "chapters/book_03.md",
+      "unit": "book_03",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 153,
+      "source_line_end": 232,
+      "body_sha256": "3d2be91a5db253691c7f250f9b9518c49207cdc75ae74e9b019e9ec7d30f53ef",
+      "body_bytes": 25320,
+      "file_sha256": "a4cd7e4aad7a3869bf8320e2dc940c1d13999e613596f3c15e991b408c8022ce",
+      "file_bytes": 25493
+    },
+    {
+      "path": "chapters/book_04.md",
+      "unit": "book_04",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 233,
+      "source_line_end": 398,
+      "body_sha256": "071464142c6820ffcca370a461bf3c1b00860a1a454cbd3dd4020912ca6a5bc9",
+      "body_bytes": 42377,
+      "file_sha256": "9e03e23201a126e1cf91e9534148affac9c28f2716285eb055730d0bc2ad60a0",
+      "file_bytes": 42550
+    },
+    {
+      "path": "chapters/book_05.md",
+      "unit": "book_05",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 399,
+      "source_line_end": 476,
+      "body_sha256": "9e388db5ef3180a785300e96d43ca519aae95bac363f153f866e7f1069f358ac",
+      "body_bytes": 24287,
+      "file_sha256": "a5b38f45090f447a0b4e8cf24fbf2f6d7238a20023dc7ebf4fec3e6f479cd079",
+      "file_bytes": 24460
+    },
+    {
+      "path": "chapters/book_06.md",
+      "unit": "book_06",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 477,
+      "source_line_end": 532,
+      "body_sha256": "a74cabef9675885f28372c5d32390beadaf79cf6f295a9abb68bd2ce0a37ce6b",
+      "body_bytes": 17895,
+      "file_sha256": "a4c0944f62aaa0b5cc10105a390a63f5fde86f9264eb00b685c6146a57a6820a",
+      "file_bytes": 18068
+    },
+    {
+      "path": "chapters/book_07.md",
+      "unit": "book_07",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 533,
+      "source_line_end": 594,
+      "body_sha256": "554f57394a9b1d9f24029d6a8c6e7aee8be773f401903d8a1cbc3fadfe9e2c11",
+      "body_bytes": 17824,
+      "file_sha256": "a0b8d585ca74b1918736066537f4a4f0dcb0bda371e29c4cb68c58277dad2dbc",
+      "file_bytes": 17997
+    },
+    {
+      "path": "chapters/book_08.md",
+      "unit": "book_08",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 595,
+      "source_line_end": 698,
+      "body_sha256": "0c7029550956e59e8e1fbb5196ff789947e198ecb71a3d97b83f58db2c9b9784",
+      "body_bytes": 29924,
+      "file_sha256": "60d86a027a6f3a3db65aabaa30d84f08ce4891d227efcf8429853b55691c0203",
+      "file_bytes": 30097
+    },
+    {
+      "path": "chapters/book_09.md",
+      "unit": "book_09",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 699,
+      "source_line_end": 790,
+      "body_sha256": "18dd9419d6cead00dfe07e9d0c9bdce637ec6d00ed959e0d9b400b040b5abeca",
+      "body_bytes": 29778,
+      "file_sha256": "1fc2abe04aa22d25b2678156b3cbe2f78a5f8081e329f5b3e3c2b2a138088a39",
+      "file_bytes": 29951
+    },
+    {
+      "path": "chapters/book_10.md",
+      "unit": "book_10",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 791,
+      "source_line_end": 892,
+      "body_sha256": "c32aab44b34b27b779e69c462128e69f512ecdf6d904edfd4ef4e529e47f84d5",
+      "body_bytes": 29371,
+      "file_sha256": "b2655efb820ef391003f0158f61eb8a2b970ce860414d2e884d978512922fc22",
+      "file_bytes": 29544
+    },
+    {
+      "path": "chapters/book_11.md",
+      "unit": "book_11",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 893,
+      "source_line_end": 1004,
+      "body_sha256": "b4238834d5634e9cffa4c58f974cd445f5a5fbf1de6d4208e7027e92c32033bd",
+      "body_bytes": 31497,
+      "file_sha256": "9d6ca70614434252dc6e788a62e5864efa408fa9fd94dcf9ac0d4712b4bc4a37",
+      "file_bytes": 31670
+    },
+    {
+      "path": "chapters/book_12.md",
+      "unit": "book_12",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 1005,
+      "source_line_end": 1086,
+      "body_sha256": "b4d89c246767ef5841b568e25f533a338a41e1f62ce823d08c43bebab1836fa6",
+      "body_bytes": 23805,
+      "file_sha256": "4794f53bad37db317a73e82442f1e73b66fa20ef289542c12a9b3ccf47d0e74a",
+      "file_bytes": 23978
+    },
+    {
+      "path": "chapters/book_13.md",
+      "unit": "book_13",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 1087,
+      "source_line_end": 1166,
+      "body_sha256": "43d82d7486343f7637a715aed4889948103963ea2f223c4d30218db70556cad1",
+      "body_bytes": 22222,
+      "file_sha256": "d7f91da5706398e58bffcb25aecef9f8d295ee500ac224e00c660c19ddb46028",
+      "file_bytes": 22395
+    },
+    {
+      "path": "chapters/book_14.md",
+      "unit": "book_14",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 1167,
+      "source_line_end": 1240,
+      "body_sha256": "06e3c2df2a6c3ebe02175179dbbde4ae61eb6ba93bd1a5908e683341baaf1a90",
+      "body_bytes": 27674,
+      "file_sha256": "2027666ac6ce5b25e10a7ecb6f55465af1d3426397aeebe0cc841932591e6728",
+      "file_bytes": 27847
+    },
+    {
+      "path": "chapters/book_15.md",
+      "unit": "book_15",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 1241,
+      "source_line_end": 1340,
+      "body_sha256": "7aef7c546f102763f5ab6dc4fd64ed0d850bb8bdf296f3c063a69ac821952083",
+      "body_bytes": 28366,
+      "file_sha256": "fe807263c72cf67cff8f78d61de5ba689cf3dc71134629b66df69bc10a4d44e5",
+      "file_bytes": 28539
+    },
+    {
+      "path": "chapters/book_16.md",
+      "unit": "book_16",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 1341,
+      "source_line_end": 1434,
+      "body_sha256": "e14355604ab4abc6a9e288b0f732257c9909846292d4d3420bd0511a8598caa5",
+      "body_bytes": 23691,
+      "file_sha256": "1cc84c1b6cf9ca74f844fc5fa2cbf5b4307efb997f3f454fd938d7b461c4c904",
+      "file_bytes": 23864
+    },
+    {
+      "path": "chapters/book_17.md",
+      "unit": "book_17",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 1435,
+      "source_line_end": 1564,
+      "body_sha256": "dcfcc03802528c268d21baed056887e2a82fe450104341f61a0df004200b8413",
+      "body_bytes": 30923,
+      "file_sha256": "6988db35a783fe160bdd993f0a6ce12af05e9e1054a0fb0b163b4d3da471738d",
+      "file_bytes": 31096
+    },
+    {
+      "path": "chapters/book_18.md",
+      "unit": "book_18",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 1565,
+      "source_line_end": 1650,
+      "body_sha256": "79e38a6427885954b1f60e59c25c4e80b2760011eff839b3de7e055ef681099f",
+      "body_bytes": 21996,
+      "file_sha256": "063ed9808930e47094a6360f44a74195f3b1edf0216fb5860b7efa2c0d16bf3c",
+      "file_bytes": 22169
+    },
+    {
+      "path": "chapters/book_19.md",
+      "unit": "book_19",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 1651,
+      "source_line_end": 1732,
+      "body_sha256": "51cfe5905caee844acd92cb323ac88832c4d0c48acfbbf807fce25e6bc7921a4",
+      "body_bytes": 31631,
+      "file_sha256": "ef75b2670beff6f9725255e6710753963492c4dc419e70780c72602d9b4e1e0d",
+      "file_bytes": 31804
+    },
+    {
+      "path": "chapters/book_20.md",
+      "unit": "book_20",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 1733,
+      "source_line_end": 1808,
+      "body_sha256": "d058ce14564ae8abe66b5e95b756d32955a145e7051751a0be6e3f45e1c42bbd",
+      "body_bytes": 20569,
+      "file_sha256": "6e395499dba6bc02ecd530695401e0c34e3862fad52997305a5e88dc35b7b55a",
+      "file_bytes": 20742
+    },
+    {
+      "path": "chapters/book_21.md",
+      "unit": "book_21",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 1809,
+      "source_line_end": 1896,
+      "body_sha256": "69c04f83c5b6664301693bac830c99ec4a2834984c4fb9a94a6f9c5d945858ce",
+      "body_bytes": 22225,
+      "file_sha256": "ba0211c5840c8caec0f0c24eda0b19104ef4db2f591e4024e75a9b00dc643246",
+      "file_bytes": 22398
+    },
+    {
+      "path": "chapters/book_22.md",
+      "unit": "book_22",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 1897,
+      "source_line_end": 2004,
+      "body_sha256": "d726ab7694ad8909b3e3a2932660ae1bd1b0311fd97c2d77e65d2a74102b89b8",
+      "body_bytes": 24323,
+      "file_sha256": "e6a332abcabf6f9a287617e33f7c1a6e8dc1105e651ed117e13573bf17bf5da0",
+      "file_bytes": 24496
+    },
+    {
+      "path": "chapters/book_23.md",
+      "unit": "book_23",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 2005,
+      "source_line_end": 2066,
+      "body_sha256": "f72180b44886b6dfc4697883b4e2290c8a18c14a58ad616672b9792eda9af1c4",
+      "body_bytes": 19388,
+      "file_sha256": "ece90c909979451db31323b9ec3d8b97eb0da5e294fac0f6c5e6502befdfdb15",
+      "file_bytes": 19561
+    },
+    {
+      "path": "chapters/book_24.md",
+      "unit": "book_24",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey/text.md",
+      "source_line_start": 2067,
+      "source_line_end": 2159,
+      "body_sha256": "7b25ad7e867ac227fc86b36ab8fbe274899e6d75e44db3416b25932ab85df6e0",
+      "body_bytes": 27761,
+      "file_sha256": "eaac3fbbfb18b74ba8dd76045761a1efba1fd50b38ca24e2be5be11932b4bb2a",
+      "file_bytes": 27934
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Ovid",
+  "author_slug": "ovid",
+  "work": "metamorphoses",
+  "work_title": "The Metamorphoses of Publius Ovidius Naso",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/manifest.yaml",
+  "source_manifest_sha256": "bc46c861bcd293c4f02bb0231c64e9a21c2ebfd32db9162ef0a53010e066f440",
+  "translator": "J. J. Howard",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "metamorphoses",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+        "sha256": "62e6743b6e0ad358547a053d3e27f5aba53ef0627ad1591f1122d1e463e197ef",
+        "bytes": 728132
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "fa4d39e07be03d3af8027ffdcbcc2d2f62be630fdc408c5e7e62c755a10b9cec",
+    "body_bytes": 727963
+  },
+  "reconstructed_body_sha256": "fa4d39e07be03d3af8027ffdcbcc2d2f62be630fdc408c5e7e62c755a10b9cec",
+  "reconstructed_body_bytes": 727963,
+  "chapters": [
+    {
+      "path": "chapters/book_01.md",
+      "unit": "book_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 9,
+      "source_line_end": 986,
+      "body_sha256": "58e918944ed0c7fd7b95468318f1093b4500bf2839eb18fbafa6a14bfd98037e",
+      "body_bytes": 44802,
+      "file_sha256": "4ca8e52dfdb58e6b3cfdd5dab1c98af439850a30ef28b1c0bd38a462c94eddec",
+      "file_bytes": 44985
+    },
+    {
+      "path": "chapters/book_02.md",
+      "unit": "book_02",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 987,
+      "source_line_end": 2102,
+      "body_sha256": "10c18863e590cd3f44fbd75faca3771d7c613143e0943ef87e7ac39231ce0dce",
+      "body_bytes": 51911,
+      "file_sha256": "ee2b36fb0bac3b7154386962cd5e1c8e041c108869eab15c427e6fcdabca4e24",
+      "file_bytes": 52094
+    },
+    {
+      "path": "chapters/book_03.md",
+      "unit": "book_03",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 2103,
+      "source_line_end": 3082,
+      "body_sha256": "0f271d08fad7d769b8711555126e2c996f1c3f1e8e7f067af32910475d1dbb1c",
+      "body_bytes": 45366,
+      "file_sha256": "b5d546e20578e3cc9ccbb774d7c83082d8a210c28e4e6ec177d1745a2ea92e27",
+      "file_bytes": 45549
+    },
+    {
+      "path": "chapters/book_04.md",
+      "unit": "book_04",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 3083,
+      "source_line_end": 4192,
+      "body_sha256": "a34415b0efe24418160fd961c08652cbbc06cd9384a9a75dcd1e24a8fb8a1d76",
+      "body_bytes": 51190,
+      "file_sha256": "5caab15a0d664d65bc68b06012697f1902dd3613ce3046775720e9e71e63fbfc",
+      "file_bytes": 51373
+    },
+    {
+      "path": "chapters/book_05.md",
+      "unit": "book_05",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 4193,
+      "source_line_end": 5104,
+      "body_sha256": "420dd211193cb8ff97dd7a70ea3bf06343d6d03f23c537ee25a48ca5c86f4ab4",
+      "body_bytes": 41736,
+      "file_sha256": "55c1d64b391af92318217e90d015229261b1a5f60a769d43d60c8959a02b8dcb",
+      "file_bytes": 41919
+    },
+    {
+      "path": "chapters/book_06.md",
+      "unit": "book_06",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 5105,
+      "source_line_end": 6094,
+      "body_sha256": "cd3f2d22f2304536b8b0194a013001fc1b03d422ce2b2430119635353ecde48c",
+      "body_bytes": 45038,
+      "file_sha256": "213a19eaf3011be2b3d1446884f86964d48616df7732bbcf9b05c1bec0422819",
+      "file_bytes": 45221
+    },
+    {
+      "path": "chapters/book_07.md",
+      "unit": "book_07",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 6095,
+      "source_line_end": 7206,
+      "body_sha256": "4c11436977d5586595170add862e6588476b9203bffcb4edaf585c80e7bbbac6",
+      "body_bytes": 51194,
+      "file_sha256": "cd1cc77d11a223d3e285ce0aa6213ca221febd9a0bc154941822c0d26fe51270",
+      "file_bytes": 51377
+    },
+    {
+      "path": "chapters/book_08.md",
+      "unit": "book_08",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 7207,
+      "source_line_end": 8429,
+      "body_sha256": "bbd80a72c4e26a1f55ddad8293be219394b24e0425e97dc076b9e1cb3baf7756",
+      "body_bytes": 56106,
+      "file_sha256": "d3b5605a39e0f538e712b849245aba2f9c7e0f9985e093b7851a42f1a3d4ca09",
+      "file_bytes": 56289
+    },
+    {
+      "path": "chapters/book_09.md",
+      "unit": "book_09",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 8430,
+      "source_line_end": 9487,
+      "body_sha256": "3d1788e785e34592be6c3b417a0572d48219828399961da2803e82cc27ec27b5",
+      "body_bytes": 48180,
+      "file_sha256": "4080587d9406b5ec75ab3bf050c6dc12f9842b6148059bc85c4b3c87ad130011",
+      "file_bytes": 48363
+    },
+    {
+      "path": "chapters/book_10.md",
+      "unit": "book_10",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 9488,
+      "source_line_end": 10461,
+      "body_sha256": "640c1da617eb6207849f3829653875fbb958f1c6cd83985f6f831b23ab55a6a7",
+      "body_bytes": 44944,
+      "file_sha256": "c3770be7cdbdac2b7ad15b357b2509bafa39441b64e5f92aea10fadaad732ce3",
+      "file_bytes": 45127
+    },
+    {
+      "path": "chapters/book_11.md",
+      "unit": "book_11",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 10462,
+      "source_line_end": 11526,
+      "body_sha256": "89d207fb6fe3f4acaaeea25215487dd3f63f353523e2a17e07fa094477f62479",
+      "body_bytes": 48718,
+      "file_sha256": "20587b147942b1814933a437aaa57cbfc1e1c2cbd69e0f76d173830343b5b56e",
+      "file_bytes": 48901
+    },
+    {
+      "path": "chapters/book_12.md",
+      "unit": "book_12",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 11527,
+      "source_line_end": 12374,
+      "body_sha256": "78030c3faed452b4f62609d3548b04545a2cc618d8e0b18555bff8bb5533c7ca",
+      "body_bytes": 38878,
+      "file_sha256": "b002ccf5b355949bb175e5b830106927c2ca36fc2af1ad5e2087ce2ece318ec4",
+      "file_bytes": 39061
+    },
+    {
+      "path": "chapters/book_13.md",
+      "unit": "book_13",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 12375,
+      "source_line_end": 13656,
+      "body_sha256": "f4d993ba28ec4d269e72e86c0ff8a57f0f11c09a849f78ae37ffdcf5ed8e7f27",
+      "body_bytes": 58606,
+      "file_sha256": "3135ca43d01ebb188421f52ad843f857250c08258e7b0ce1f63cbf3b25a32e00",
+      "file_bytes": 58789
+    },
+    {
+      "path": "chapters/book_14.md",
+      "unit": "book_14",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 13657,
+      "source_line_end": 14771,
+      "body_sha256": "c6bc5b2b07f0d60b6df476bb2d5d1cdbe02df66e56f497c1774fec3eec1c97da",
+      "body_bytes": 50547,
+      "file_sha256": "02c0e8326255f31b36a3215c35e9eb301326ff42a145dc5e38620e99c96de495",
+      "file_bytes": 50730
+    },
+    {
+      "path": "chapters/book_15.md",
+      "unit": "book_15",
+      "source_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses/text.md",
+      "source_line_start": 14772,
+      "source_line_end": 15886,
+      "body_sha256": "7e01e103eb49e1a86f460dddf1cce05ee90c0bb945335bd19bd8a503df9a148c",
+      "body_bytes": 50747,
+      "file_sha256": "d2352628dddc58c0a057166bf079aabd9cf4c70cc56e5db65fd413bd3dc79d20",
+      "file_bytes": 50930
+    }
+  ]
+}

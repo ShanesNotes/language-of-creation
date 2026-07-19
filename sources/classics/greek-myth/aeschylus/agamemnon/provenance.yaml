@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Aeschylus",
+  "author_slug": "aeschylus",
+  "work": "agamemnon",
+  "work_title": "Agamemnon",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/agamemnon",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/agamemnon/manifest.yaml",
+  "source_manifest_sha256": "a6be82df734569992995fe931517ae15a1e94e1e6ccad53530443b8ce565583a",
+  "translator": "Gilbert Murray",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "play",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/agamemnon/text.md",
+        "sha256": "67beaeaeade51b9cc952b81490a16f6c48f5cd245a1d602864ed86d6bf5ddd61",
+        "bytes": 84625
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "b766ae954c812b7254083a3d859be4d9d312e8e3aeddf61a1ff48015f9a692eb",
+    "body_bytes": 84481
+  },
+  "reconstructed_body_sha256": "b766ae954c812b7254083a3d859be4d9d312e8e3aeddf61a1ff48015f9a692eb",
+  "reconstructed_body_bytes": 84481,
+  "chapters": [
+    {
+      "path": "chapters/play_01.md",
+      "unit": "play_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/agamemnon/text.md",
+      "source_line_start": 9,
+      "source_line_end": 2541,
+      "body_sha256": "b766ae954c812b7254083a3d859be4d9d312e8e3aeddf61a1ff48015f9a692eb",
+      "body_bytes": 84481,
+      "file_sha256": "e281907b52d92a8dba5f3bfe96137bd71d518b2b9c9f6e289a3508061506ff67",
+      "file_bytes": 84663
+    }
+  ]
+}

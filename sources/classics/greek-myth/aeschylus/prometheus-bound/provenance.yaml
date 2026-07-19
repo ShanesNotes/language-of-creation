@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Aeschylus",
+  "author_slug": "aeschylus",
+  "work": "prometheus-bound",
+  "work_title": "Prometheus Bound",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/prometheus-bound",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/prometheus-bound/manifest.yaml",
+  "source_manifest_sha256": "8ce9a642b22eb7d694c8508d38528c08028fe90f9202f96ac2f44f4f0a2e9e96",
+  "translator": "Theodore Alois Buckley",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "play",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/prometheus-bound/text.md",
+        "sha256": "4e269226c54a4aadb2c33a57e4f046f4eaef31555c1d94dc403a3030996534c5",
+        "bytes": 56862
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "0a9e7847630aef656640724e5168cbb1f0cbbb4e376f3568a3af3863bdcb3d48",
+    "body_bytes": 56703
+  },
+  "reconstructed_body_sha256": "0a9e7847630aef656640724e5168cbb1f0cbbb4e376f3568a3af3863bdcb3d48",
+  "reconstructed_body_bytes": 56703,
+  "chapters": [
+    {
+      "path": "chapters/play_01.md",
+      "unit": "play_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/prometheus-bound/text.md",
+      "source_line_start": 9,
+      "source_line_end": 1123,
+      "body_sha256": "0a9e7847630aef656640724e5168cbb1f0cbbb4e376f3568a3af3863bdcb3d48",
+      "body_bytes": 56703,
+      "file_sha256": "75fc67565ed31965444d4873ef9b3a8d0a76061acac441529eff847d924cee90",
+      "file_bytes": 56907
+    }
+  ]
+}

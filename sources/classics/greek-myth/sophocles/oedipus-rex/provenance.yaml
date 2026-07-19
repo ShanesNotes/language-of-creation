@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Sophocles",
+  "author_slug": "sophocles",
+  "work": "oedipus-rex",
+  "work_title": "Oedipus Rex",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/sophocles/oedipus-rex",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/sophocles/oedipus-rex/manifest.yaml",
+  "source_manifest_sha256": "943f2fabbd58744f22802cb56d3e24c6285b0201a208dedc5e7355ca780a2636",
+  "translator": "Gilbert Murray",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "play",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/sophocles/oedipus-rex/text.md",
+        "sha256": "07d0195e75fb6719149d742572e2eaa3d934c6e35ef369a094744d6d6a888dbb",
+        "bytes": 87261
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "52c328d07c47db97f127897d64a5977d68e63ec09df1b4b201f83835fe298dfa",
+    "body_bytes": 87115
+  },
+  "reconstructed_body_sha256": "52c328d07c47db97f127897d64a5977d68e63ec09df1b4b201f83835fe298dfa",
+  "reconstructed_body_bytes": 87115,
+  "chapters": [
+    {
+      "path": "chapters/play_01.md",
+      "unit": "play_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/sophocles/oedipus-rex/text.md",
+      "source_line_start": 9,
+      "source_line_end": 3336,
+      "body_sha256": "52c328d07c47db97f127897d64a5977d68e63ec09df1b4b201f83835fe298dfa",
+      "body_bytes": 87115,
+      "file_sha256": "57e0550ca65713b524e627a1dd967e4b2e0cd0f670c394d2167bbd4843783819",
+      "file_bytes": 87301
+    }
+  ]
+}

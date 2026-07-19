@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "source_archive": "/home/ark/classics",
+  "destination_lane": "sources/classics",
+  "base_commit": "59b09c10fdfa9d4c3fcc36784d93edd692df6e58",
+  "policy": "neutral_public_domain_parallel_witness_source_prep",
+  "counts": {
+    "packs": 2,
+    "promoted_works": 20,
+    "rejected_duplicates": 1,
+    "chapter_files": 243
+  },
+  "packs": [
+    "great-works",
+    "greek-myth"
+  ],
+  "promoted_works": [
+    {
+      "path": "greek-myth/homer/iliad",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad",
+      "source_manifest_sha256": "dd85884f1f13bcab02f1293afbe4b330bb6f444a6523c4ac4d0a2915703300c2",
+      "provenance_sha256": "9a614569eb9abe36daaf9a98d635cca0ef2c22a0f45296877d2e5e46f415f389",
+      "chapter_count": 24,
+      "source_body_sha256": "b5b508bb08bccc30755b3b4425d8525f549f90940041307b4c35cf7418a8b671"
+    },
+    {
+      "path": "greek-myth/homer/odyssey",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/homer/odyssey",
+      "source_manifest_sha256": "c5bd597f8bffbb755db3d1016e0d8fa7f35be81275e5842738bb2db69d1c5371",
+      "provenance_sha256": "9c86db4f35244ad431768f172694a90eeb87885805f010d9189c5c7bd5ba30d2",
+      "chapter_count": 24,
+      "source_body_sha256": "283da8833b3669d16dc3365491e13a85f7766d57fa62916bc818478042194695"
+    },
+    {
+      "path": "greek-myth/hesiod/theogony",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/hesiod/theogony",
+      "source_manifest_sha256": "d7d9d4a0f12a6e8162721f0b81bb45713994815baf17a98ab33379d16472c635",
+      "provenance_sha256": "b946af9de15184f5febae5e2bda1c0dcff51e050154ca58071607f97f2cbe058",
+      "chapter_count": 1,
+      "source_body_sha256": "c111908f41ecefc14717cd77edc154307502cfb632a239a3bcc709d81c6d506b"
+    },
+    {
+      "path": "greek-myth/anonymous/the-homeric-hymns",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/anonymous/the-homeric-hymns",
+      "source_manifest_sha256": "e17c0201ba8015c06ef8003954e2054f608ebecda49c5090661c3438a6e90ff3",
+      "provenance_sha256": "38012f03326031145e95f9e6eedb81e5714048cd1af26edc218a654b82067553",
+      "chapter_count": 33,
+      "source_body_sha256": "3f035f2ef8a30bcc104dfef3f8801dfd50110ff4fe0b1f36a8603f0b1f639d18"
+    },
+    {
+      "path": "greek-myth/aeschylus/agamemnon",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/agamemnon",
+      "source_manifest_sha256": "a6be82df734569992995fe931517ae15a1e94e1e6ccad53530443b8ce565583a",
+      "provenance_sha256": "f6275f61e6b73c0b2ba64e8eee15858072bf7eda6264ce6a280f8a09877d60d8",
+      "chapter_count": 1,
+      "source_body_sha256": "b766ae954c812b7254083a3d859be4d9d312e8e3aeddf61a1ff48015f9a692eb"
+    },
+    {
+      "path": "greek-myth/aeschylus/the-libation-bearers",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/the-libation-bearers",
+      "source_manifest_sha256": "323ba3d018012a720511b4853637bb3918deba35ee846e58ba5e762759d2bf0d",
+      "provenance_sha256": "352e471c0ddea0300e022f93c18d3ec6cd37c1023f93f6f790c6cfb30a88d9b7",
+      "chapter_count": 1,
+      "source_body_sha256": "a5091c1e1efa4fb97bd61f16120a3b323ba2d187e76687e572ad098351aa3b92"
+    },
+    {
+      "path": "greek-myth/aeschylus/the-eumenides",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/the-eumenides",
+      "source_manifest_sha256": "e0aad0d359dec3859f000582a47dd00f30a42923323552810b506ce5074b673a",
+      "provenance_sha256": "9e1349988be733a09966fb7b1090f33b159aefec11fe0217f888ca18a8949d6c",
+      "chapter_count": 1,
+      "source_body_sha256": "71f78db4601a46846dec2caea72e9752254787da1d75e5ecd9dbcd20a700cf71"
+    },
+    {
+      "path": "greek-myth/aeschylus/prometheus-bound",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/prometheus-bound",
+      "source_manifest_sha256": "8ce9a642b22eb7d694c8508d38528c08028fe90f9202f96ac2f44f4f0a2e9e96",
+      "provenance_sha256": "caac37a800add37854c33b139977db31e44a8799aa965ab9946af84cedcb7139",
+      "chapter_count": 1,
+      "source_body_sha256": "0a9e7847630aef656640724e5168cbb1f0cbbb4e376f3568a3af3863bdcb3d48"
+    },
+    {
+      "path": "greek-myth/sophocles/oedipus-rex",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/sophocles/oedipus-rex",
+      "source_manifest_sha256": "943f2fabbd58744f22802cb56d3e24c6285b0201a208dedc5e7355ca780a2636",
+      "provenance_sha256": "cd571e9428404111497432e735fb76415c3ad49b58150d3e4f68b707378ad5bf",
+      "chapter_count": 1,
+      "source_body_sha256": "52c328d07c47db97f127897d64a5977d68e63ec09df1b4b201f83835fe298dfa"
+    },
+    {
+      "path": "greek-myth/sophocles/oedipus-at-colonus",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/sophocles/oedipus-at-colonus",
+      "source_manifest_sha256": "f34b884fa136a36e4860b1906030f8353183dec57c3404cfc47180f6ad753c4c",
+      "provenance_sha256": "bd1e35b6584c73d1b4b4dfa0257999bd7c29504e102361451ecba12421e84ee2",
+      "chapter_count": 1,
+      "source_body_sha256": "014f008c33bae681e717f2a6b065897addf5ef5e62ae856c97e9ad150be8247c"
+    },
+    {
+      "path": "greek-myth/sophocles/antigone",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/sophocles/antigone",
+      "source_manifest_sha256": "8b06773b80c8a0d3d6fea91098212fbf0fa027993292d76b9fe0ffcef3d79c8e",
+      "provenance_sha256": "7d4b828f1cba40496aa2d503545479e76e51fd89796ffb31850610b9b2285235",
+      "chapter_count": 1,
+      "source_body_sha256": "adaa5fba1a5b5a475cfab37ba1fed846fc5bdcbdde5e7a250c8cee3cb023dfca"
+    },
+    {
+      "path": "greek-myth/euripides/bacchae",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/euripides/bacchae",
+      "source_manifest_sha256": "064c673c3c14e5c6cf78d219af7e1d548502d084d9f4e038ce7b61145fa948e3",
+      "provenance_sha256": "f2fec2af18d0e8511cc4af08c823a6e8ca9f3c53bdedef331ee1ca850600f4c1",
+      "chapter_count": 1,
+      "source_body_sha256": "bad8c10db95f292153ddb2186f4642e6280978a17a69d3bdb77d841f791cd39b"
+    },
+    {
+      "path": "greek-myth/euripides/medea",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/euripides/medea",
+      "source_manifest_sha256": "9a5d4f00b83da2884ad438d4cb82f7d3828d18f3c0e885226bd5aac5258ec212",
+      "provenance_sha256": "b26f5940def1b5fbd9b9f44130979f9d25511eb4faaa4f678dd33b3eb44ffce9",
+      "chapter_count": 1,
+      "source_body_sha256": "6de64a1307dbe94416f92b1c97f9cfade879fc035390a9cbf6c78b49f024390e"
+    },
+    {
+      "path": "greek-myth/euripides/hippolytus",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/euripides/hippolytus",
+      "source_manifest_sha256": "d8c4f6ccb2186b9ab3fdf6994b272294993369da67681bc4a286ba5a69ea9973",
+      "provenance_sha256": "bdd29cdf5e493cff523543d6194cab7fea75f4e808a919ab0ab73d98290b10d0",
+      "chapter_count": 1,
+      "source_body_sha256": "d20cfac11fab9a5b656428764e5970d5cba704695b58b44ab603abce1da0366f"
+    },
+    {
+      "path": "greek-myth/pindar/victory-odes",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/pindar/victory-odes",
+      "source_manifest_sha256": "d2ab12b3a75c7d91d744376bd6268d4a2bd46a9665abddfc721196098d903b9b",
+      "provenance_sha256": "b01b913e6520af15a65f6d46ae2d39fabc38f14311869ac7217e5b2d51fc3a49",
+      "chapter_count": 4,
+      "source_body_sha256": "2c664e014b7b3f6d8983c958a9a5b73c400623e44d5afc4d5bd235b5b72c72dc"
+    },
+    {
+      "path": "greek-myth/virgil/aeneid",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/latin/virgil/aeneid",
+      "source_manifest_sha256": "9f6b63c5741b2ab7d900a20799d44be82b15a74ce749f38a99a26f4aea58e812",
+      "provenance_sha256": "f10d8621dca4d17ae8a6fccb0a9b93d364b37ee379c3da4e4e2aefd545488d62",
+      "chapter_count": 12,
+      "source_body_sha256": "a95a2e9cc057f90fc55266473c507690a2123c13f665e0a9d042ee6eb582715d"
+    },
+    {
+      "path": "greek-myth/virgil/eclogues",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/latin/virgil/eclogues",
+      "source_manifest_sha256": "c1d163b498933d4aa63dbe0c9e5f36bf5ef4a3ab34ef73acb2a0c290ac5fcf4d",
+      "provenance_sha256": "e28a1ddbc779566282781fcd1c192a54653597472db274adf230010efedf8614",
+      "chapter_count": 10,
+      "source_body_sha256": "450c552a0e63fe5203f2317aba2c8d81801bb49ede0860602bf8eba22041e7ed"
+    },
+    {
+      "path": "greek-myth/ovid/metamorphoses",
+      "source_work_path": "/home/ark/classics/archive/works/ancient/latin/ovid/metamorphoses",
+      "source_manifest_sha256": "bc46c861bcd293c4f02bb0231c64e9a21c2ebfd32db9162ef0a53010e066f440",
+      "provenance_sha256": "bab84e84ddfcfacef37b1be3ad694ebbba00b2c8d478111f7615f64944b40638",
+      "chapter_count": 15,
+      "source_body_sha256": "fa4d39e07be03d3af8027ffdcbcc2d2f62be630fdc408c5e7e62c755a10b9cec"
+    },
+    {
+      "path": "great-works/dante-alighieri/the-divine-comedy",
+      "source_work_path": "/home/ark/classics/archive/works/medieval/italian/dante-alighieri/the-divine-comedy",
+      "source_manifest_sha256": "b22b2ed867dc1f8b3acc66aff0ac5f40d044ae9d820c91a53b12c86512a4e7d0",
+      "provenance_sha256": "713ac2c41aac0a2aa43c72200edae10c07a74932a49f3316b7118c50d018225a",
+      "chapter_count": 100,
+      "source_body_sha256": "7c1bcd49f697dfd1c43f092485dd4b91bf79dece6944d07933ec50a26240e0d2"
+    },
+    {
+      "path": "great-works/john-milton/paradise-lost",
+      "source_work_path": "/home/ark/classics/archive/works/modern/english/john-milton/paradise-lost",
+      "source_manifest_sha256": "44ddf8e4d8d5c7be204064aab2c281c5e87d6facf7e2c57a9235b892eab81bfa",
+      "provenance_sha256": "a34fb26cef47528dd2495ba3923d196cfe72ec4055d55637539c1847af3dd8a4",
+      "chapter_count": 10,
+      "source_body_sha256": "6e6f2f71975ca8d25d1714b4fe766caddfcff62fd6676af24e0eb0161e64aec3"
+    }
+  ],
+  "rejected_duplicates": [
+    {
+      "source_work_path": "/home/ark/classics/archive/works/ancient/greek/homeric-tradition/homeric-hymns",
+      "source_manifest_sha256": "46a949342d091d239bc771804ab57088a4ab6f0b67e2c116c793fab0eb15a81d",
+      "source_text_sha256": "697baf42db45dde32eb49d4f4a921c0a9390be278730b8319c46b3bcc19db51e",
+      "decision": "rejected_duplicate",
+      "reason": "Andrew Lang witness has 33 headed units but no separately headed Hymn I to Dionysus and begins with reordered or unnumbered major hymns; the promoted Hugh G. Evelyn-White witness preserves the complete consecutive canonical sequence I-XXXIII.",
+      "selected_instead": "/home/ark/classics/archive/works/ancient/greek/anonymous/the-homeric-hymns"
+    }
+  ]
+}

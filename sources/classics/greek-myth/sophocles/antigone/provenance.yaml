@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Sophocles",
+  "author_slug": "sophocles",
+  "work": "antigone",
+  "work_title": "Antigone",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/sophocles/antigone",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/sophocles/antigone/manifest.yaml",
+  "source_manifest_sha256": "8b06773b80c8a0d3d6fea91098212fbf0fa027993292d76b9fe0ffcef3d79c8e",
+  "translator": "Francis Storr",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "play",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/sophocles/antigone/text.md",
+        "sha256": "9b7ac783e8b7c4ad7ffa1cfa88e89814a041febd7b5b3128d98ce45ae1ee9c7e",
+        "bytes": 58387
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "adaa5fba1a5b5a475cfab37ba1fed846fc5bdcbdde5e7a250c8cee3cb023dfca",
+    "body_bytes": 58248
+  },
+  "reconstructed_body_sha256": "adaa5fba1a5b5a475cfab37ba1fed846fc5bdcbdde5e7a250c8cee3cb023dfca",
+  "reconstructed_body_bytes": 58248,
+  "chapters": [
+    {
+      "path": "chapters/play_01.md",
+      "unit": "play_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/sophocles/antigone/text.md",
+      "source_line_start": 9,
+      "source_line_end": 2204,
+      "body_sha256": "adaa5fba1a5b5a475cfab37ba1fed846fc5bdcbdde5e7a250c8cee3cb023dfca",
+      "body_bytes": 58248,
+      "file_sha256": "387eb4762cd2ea721ea17732baf85c31b9acbdda765c75d0ff9ca7cb8f19e9ab",
+      "file_bytes": 58427
+    }
+  ]
+}

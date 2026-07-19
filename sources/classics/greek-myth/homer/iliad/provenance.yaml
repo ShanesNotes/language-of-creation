@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Homer",
+  "author_slug": "homer",
+  "work": "iliad",
+  "work_title": "Iliad",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/manifest.yaml",
+  "source_manifest_sha256": "dd85884f1f13bcab02f1293afbe4b330bb6f444a6523c4ac4d0a2915703300c2",
+  "translator": "Samuel Butler",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "iliad",
+  "source_text": {
+    "layout": "chapter_files",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_01.md",
+        "sha256": "7d3aa8e0139e8b453c5fab27456f223fe79d97b7aabc9617601272d182face94",
+        "bytes": 31195
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_02.md",
+        "sha256": "7b95ba2f773ff71ea19ed9831311a2e1cef6edf138696cbb93ab0f973bdd5302",
+        "bytes": 43534
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_03.md",
+        "sha256": "8248b9890a13466dddf5cef5a1abd5a8a2ec8af69c86e2e01e136326770dfd66",
+        "bytes": 21984
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_04.md",
+        "sha256": "3c0f82169dab0b11d74e170573e2cdd6b071f3d3e996a466cbd917f3bf562f59",
+        "bytes": 27315
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_05.md",
+        "sha256": "2284f276dd76674ad8618af2c4f5c66f7fab8b68e7b8ee76dbc32fe21928d0cd",
+        "bytes": 46199
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_06.md",
+        "sha256": "5a8b76fe274dc2c4fc7f94524568613f8f7a966e160e6eec30bf125cc01e0f1e",
+        "bytes": 26800
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_07.md",
+        "sha256": "fb63521db05b648689bdf6d7310264ac6b7050cfbbc66166890533f07ebb22ed",
+        "bytes": 23885
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_08.md",
+        "sha256": "0766662de8b694bed9092cf7118e9b0ca4430ee5b2813d0831a8db0a8df8db14",
+        "bytes": 28726
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_09.md",
+        "sha256": "e0b27cbb14854b1a5376b6b577d0239dc6b698c64bbbb4cd77136c6416f039b1",
+        "bytes": 36132
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_10.md",
+        "sha256": "4aed734e6ed88d30e79046051ad6f28dbb634c97ff5bf5965e5c47afe67e9bcc",
+        "bytes": 29400
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_11.md",
+        "sha256": "ec14f5bf8341d6db88e529778272d466e55d1a2483df9f27105ece6e59125ae2",
+        "bytes": 45695
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_12.md",
+        "sha256": "e1f5463d3d1e8bb8a060a1ecbf14b5a57e48bca2054083d54249a91d4b4044b2",
+        "bytes": 25413
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_13.md",
+        "sha256": "eeb00220cbe00c10dbeb5a88ad661002fb90b8badbd95389135ad7eca8a52a94",
+        "bytes": 45274
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_14.md",
+        "sha256": "f1a2989519e8a2dd0459dbd18544ae1a47520ef5b9425fbd9c5899b844a309f0",
+        "bytes": 27966
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_15.md",
+        "sha256": "a3bc57005e5d30d26b6736b002dd6adbcdf1b428ef9710282268dec52a52cc7f",
+        "bytes": 39357
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_16.md",
+        "sha256": "89d1abc767bf017e3af02e4088ac25b93ebb892e46618bd2626530e16ba33c9a",
+        "bytes": 47756
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_17.md",
+        "sha256": "b7d4f6e546ce1340bcd37927eb344575989daa50e206078a0a16dea443cd974b",
+        "bytes": 38697
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_18.md",
+        "sha256": "0ad56ad209df82771dd1bf7e79d672b7d8b49208270b749ca4260f4e1c37c853",
+        "bytes": 31971
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_19.md",
+        "sha256": "4736bfed9c2bc83645d1b869436bd7c9a5ad98f1f8d4c08f73b8050e2baf8efb",
+        "bytes": 21332
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_20.md",
+        "sha256": "5d3d8cc4480e092e6b7243a7bdb1dc165d57ba606616ae6029956fa0eb0b946d",
+        "bytes": 26955
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_21.md",
+        "sha256": "83065f221e616dd945b8d9ad4e9e0ee087c04ae4f4b77efd5678340fe734e894",
+        "bytes": 32821
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_22.md",
+        "sha256": "54f1499532949405bf74fc3b5646e7e362851f74d56f06beee13f9618a47b352",
+        "bytes": 28604
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_23.md",
+        "sha256": "d08dd69cc75f64d58ee1e86e828e0f549baf95161f664eef63ffd824d9f2f24e",
+        "bytes": 47687
+      },
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_24.md",
+        "sha256": "52c08cbc01bdfee6443faf1624cbe087fad10e4378b791394d6b0121310c2d39",
+        "bytes": 43391
+      }
+    ],
+    "body_definition": "concatenated bytes after each source chapter YAML frontmatter delimiter, book_01 through book_24",
+    "body_sha256": "b5b508bb08bccc30755b3b4425d8525f549f90940041307b4c35cf7418a8b671",
+    "body_bytes": 814666
+  },
+  "reconstructed_body_sha256": "b5b508bb08bccc30755b3b4425d8525f549f90940041307b4c35cf7418a8b671",
+  "reconstructed_body_bytes": 814666,
+  "chapters": [
+    {
+      "path": "chapters/book_01.md",
+      "unit": "book_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_01.md",
+      "source_line_start": 10,
+      "source_line_end": 120,
+      "body_sha256": "72cc23afdb18890dc81f42afdd68f773f36eeaf01384666350bc9b5ca9efea65",
+      "body_bytes": 31053,
+      "file_sha256": "e60e1e2f2ed4ec5a43ca639e0d94b10a0d9d836277ccdc506713ad763f638415",
+      "file_bytes": 31222
+    },
+    {
+      "path": "chapters/book_02.md",
+      "unit": "book_02",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_02.md",
+      "source_line_start": 10,
+      "source_line_end": 178,
+      "body_sha256": "b977228b0bbc834a00dd6b91b02977c3b8401b933789f429bb5b0c8c7be8f7af",
+      "body_bytes": 43392,
+      "file_sha256": "a7a3d19d93f975578b761b6cf23fc2ede743d049a43256b81d6b151a0f0fda8d",
+      "file_bytes": 43561
+    },
+    {
+      "path": "chapters/book_03.md",
+      "unit": "book_03",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_03.md",
+      "source_line_start": 10,
+      "source_line_end": 94,
+      "body_sha256": "86c64966ca52fe15195175cd916301f5529973f41b82d19cd7fa9bcd28fc64a1",
+      "body_bytes": 21842,
+      "file_sha256": "f1c99f81fefac418d1a98f02e259e2356c2732fc11a3cae6cb667c5540868b0c",
+      "file_bytes": 22011
+    },
+    {
+      "path": "chapters/book_04.md",
+      "unit": "book_04",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_04.md",
+      "source_line_start": 10,
+      "source_line_end": 90,
+      "body_sha256": "9bf0429db44fb346fe8833618f51998d1aff26c46110183691ada742c6273b83",
+      "body_bytes": 27173,
+      "file_sha256": "1138614a8762ea46ba5eeb1afbf489095b33a7c8648ab4737577a1344aaa647e",
+      "file_bytes": 27342
+    },
+    {
+      "path": "chapters/book_05.md",
+      "unit": "book_05",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_05.md",
+      "source_line_start": 10,
+      "source_line_end": 146,
+      "body_sha256": "5a20937c3dab22fbeefb6b29b48a215cdc8498c701e1fd08ad4b71140b7ddd62",
+      "body_bytes": 46057,
+      "file_sha256": "96388f6959059cffc1c32d4a51e3127caf9810d029faf221d4c0782717915c25",
+      "file_bytes": 46226
+    },
+    {
+      "path": "chapters/book_06.md",
+      "unit": "book_06",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_06.md",
+      "source_line_start": 10,
+      "source_line_end": 82,
+      "body_sha256": "37fc3ac0f2de5b1b8814950fbaacfb26ec1c5eb726c01ec4eee1739428e479aa",
+      "body_bytes": 26658,
+      "file_sha256": "2409eace020172f4ebe4faec0ee41efbd45475e0744c4a3d0edbc53e2d9e7e1e",
+      "file_bytes": 26827
+    },
+    {
+      "path": "chapters/book_07.md",
+      "unit": "book_07",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_07.md",
+      "source_line_start": 10,
+      "source_line_end": 82,
+      "body_sha256": "62ecb3bb0447de21d64128dd8818c66765549761dace050e5025e1fce4ef3889",
+      "body_bytes": 23743,
+      "file_sha256": "5090600e0bb331bd29a2e504717ce9d38829e5d2c317dad071a51d9b52c1b5fb",
+      "file_bytes": 23912
+    },
+    {
+      "path": "chapters/book_08.md",
+      "unit": "book_08",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_08.md",
+      "source_line_start": 10,
+      "source_line_end": 94,
+      "body_sha256": "c0ad36bd370e4067fabfca363b499e8d519f81de4ac68b1b27318fa208e89217",
+      "body_bytes": 28584,
+      "file_sha256": "67372adb7fd4c69902342a9eeaf468f65924cbf23017afef702079b1c8708965",
+      "file_bytes": 28753
+    },
+    {
+      "path": "chapters/book_09.md",
+      "unit": "book_09",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_09.md",
+      "source_line_start": 10,
+      "source_line_end": 80,
+      "body_sha256": "788f0c8fc36d99637d209c4499b57b5a7002d57399c9b63c190e1ae2e2101f42",
+      "body_bytes": 35990,
+      "file_sha256": "7f6c96cd212bb782d6874e0afe741e025bf48a68c7ecc573ea3be3906c1d5ad4",
+      "file_bytes": 36159
+    },
+    {
+      "path": "chapters/book_10.md",
+      "unit": "book_10",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_10.md",
+      "source_line_start": 10,
+      "source_line_end": 108,
+      "body_sha256": "4e242c7afce7a353468ad5e451d851e678eeb7570eb7b2e3616f0d012046fb4d",
+      "body_bytes": 29257,
+      "file_sha256": "077878b8d1bdc0de2b0210cb5423803f897de791801cf3ca89d59146c6128c21",
+      "file_bytes": 29426
+    },
+    {
+      "path": "chapters/book_11.md",
+      "unit": "book_11",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_11.md",
+      "source_line_start": 10,
+      "source_line_end": 122,
+      "body_sha256": "0d1c6e4cff63f634b3e75897ba498358cf8d21b87585cb4bd4155d2d2d3b5239",
+      "body_bytes": 45552,
+      "file_sha256": "3ced202b41d9775d4a2cc3f145f769664030ffd6497061249e688c53cf7e43a1",
+      "file_bytes": 45721
+    },
+    {
+      "path": "chapters/book_12.md",
+      "unit": "book_12",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_12.md",
+      "source_line_start": 10,
+      "source_line_end": 54,
+      "body_sha256": "308a7d8f21b306a5822be1f1a0f9617a36685842343fcb82943ccdababa05a0a",
+      "body_bytes": 25270,
+      "file_sha256": "c05107903a5476edfc038f98eee5d17a67a89e52d417db5e0c4e75f949e8e541",
+      "file_bytes": 25439
+    },
+    {
+      "path": "chapters/book_13.md",
+      "unit": "book_13",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_13.md",
+      "source_line_start": 10,
+      "source_line_end": 120,
+      "body_sha256": "87609ccb576070add4b0499519dd98cbbe235e3518eb03c749a8072dd0712da0",
+      "body_bytes": 45131,
+      "file_sha256": "269a230d86bc7f76d5965a52994d112c35cdd2793d2c7c9e66a863d8e3b005bc",
+      "file_bytes": 45300
+    },
+    {
+      "path": "chapters/book_14.md",
+      "unit": "book_14",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_14.md",
+      "source_line_start": 10,
+      "source_line_end": 92,
+      "body_sha256": "101f40aefc961c15eaae2d61a807bec75a08d2cc4eb6a70e5e8c82b7cce7cdbd",
+      "body_bytes": 27823,
+      "file_sha256": "2fe8abe5a07cac8981e28c668ff1295a6e270b75e386b142cef782affea498be",
+      "file_bytes": 27992
+    },
+    {
+      "path": "chapters/book_15.md",
+      "unit": "book_15",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_15.md",
+      "source_line_start": 10,
+      "source_line_end": 120,
+      "body_sha256": "eb37d40154d98bef02f40062e9e31df1bf17d5e4208f623e01679c4dea5205f0",
+      "body_bytes": 39214,
+      "file_sha256": "548440c1bbcd7257a82249dc9643ec038b700bc90ecc109220b56ed06ff2ae6c",
+      "file_bytes": 39383
+    },
+    {
+      "path": "chapters/book_16.md",
+      "unit": "book_16",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_16.md",
+      "source_line_start": 10,
+      "source_line_end": 120,
+      "body_sha256": "3aa72b64587738ea7105ae3b8d5433be594550d71556e603d83946d4c958036f",
+      "body_bytes": 47613,
+      "file_sha256": "e8b3ca4b4d2b6c56546ea9cbb42ab65206a666bf5b4cf59348da119e673f4c7b",
+      "file_bytes": 47782
+    },
+    {
+      "path": "chapters/book_17.md",
+      "unit": "book_17",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_17.md",
+      "source_line_start": 10,
+      "source_line_end": 112,
+      "body_sha256": "ab2cb4fa3737e59227388a0e2f4b5fa3a10536a4d7785727ae45f5e83831ee6d",
+      "body_bytes": 38554,
+      "file_sha256": "bb8e33d9ccee95f01b0b84c6bbcb2dd7e62dbe815fcb7492980ec7eb0817cf03",
+      "file_bytes": 38723
+    },
+    {
+      "path": "chapters/book_18.md",
+      "unit": "book_18",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_18.md",
+      "source_line_start": 10,
+      "source_line_end": 108,
+      "body_sha256": "1afbb0a434f627f053f8d0afa3172b395589a3e20b27866b39e48c9c5be3c237",
+      "body_bytes": 31828,
+      "file_sha256": "8377b5a9034035029427f6d3be868a236de6729c21fd2f32c3f94a7f9174b9bb",
+      "file_bytes": 31997
+    },
+    {
+      "path": "chapters/book_19.md",
+      "unit": "book_19",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_19.md",
+      "source_line_start": 10,
+      "source_line_end": 74,
+      "body_sha256": "6a17b197625f56fba3f4f171fc660b3db4ff925fa9b58ca8e332f4effd92105c",
+      "body_bytes": 21189,
+      "file_sha256": "aa9ad377b3275fe0e12696bb2fc16fb531e7d79889bcb1e40c95b71f32e5a600",
+      "file_bytes": 21358
+    },
+    {
+      "path": "chapters/book_20.md",
+      "unit": "book_20",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_20.md",
+      "source_line_start": 10,
+      "source_line_end": 84,
+      "body_sha256": "2f855581f563a87a2c5f8dba78f0c5c0bb8507b826019181d7c59ea1d8c21542",
+      "body_bytes": 26812,
+      "file_sha256": "28c054bd735b795865fee0964f1bc18751a45da034a7887d93fb6ec39d674582",
+      "file_bytes": 26981
+    },
+    {
+      "path": "chapters/book_21.md",
+      "unit": "book_21",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_21.md",
+      "source_line_start": 10,
+      "source_line_end": 90,
+      "body_sha256": "58d9b3f9c88bfb6052a2f8505845ebe92f1b6cf0dbd14fd0d2b5a276b71aefcd",
+      "body_bytes": 32678,
+      "file_sha256": "313b4635d1be37dce0fe0d1487df0a14208a03df3a6f5653d1e165b385608bc7",
+      "file_bytes": 32847
+    },
+    {
+      "path": "chapters/book_22.md",
+      "unit": "book_22",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_22.md",
+      "source_line_start": 10,
+      "source_line_end": 78,
+      "body_sha256": "e9b3f3b046ef76c2e84da8e1c76e1ddf3c20f22a075affbf8ce9d4becf3c9e9b",
+      "body_bytes": 28461,
+      "file_sha256": "f08618790150bff3de1b433eaa3ccfa09f2e0213dc9f8e206bbb4b4a612167c6",
+      "file_bytes": 28630
+    },
+    {
+      "path": "chapters/book_23.md",
+      "unit": "book_23",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_23.md",
+      "source_line_start": 10,
+      "source_line_end": 142,
+      "body_sha256": "2c1598bda253c2ce6e078e37e6d333a2d46fae2cdf718ca25db30e177bfc270e",
+      "body_bytes": 47544,
+      "file_sha256": "bb70d812f921e522d578c6df76afc37d000b334eaf69a420df623dae2435127c",
+      "file_bytes": 47713
+    },
+    {
+      "path": "chapters/book_24.md",
+      "unit": "book_24",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/homer/iliad/chapters/book_24.md",
+      "source_line_start": 10,
+      "source_line_end": 124,
+      "body_sha256": "37217b975859f1be00adf3d92e3ae34ece48de874b986110a273813c163f7fe2",
+      "body_bytes": 43248,
+      "file_sha256": "348f70b4500dac6bcfc2b94e07eab4aaca2ecfb5ad7169387fd1eadd02b96602",
+      "file_bytes": 43417
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Aeschylus",
+  "author_slug": "aeschylus",
+  "work": "the-eumenides",
+  "work_title": "The Eumenides",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/the-eumenides",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/the-eumenides/manifest.yaml",
+  "source_manifest_sha256": "e0aad0d359dec3859f000582a47dd00f30a42923323552810b506ce5074b673a",
+  "translator": "E. D. A. Morshead",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "play",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/the-eumenides/text.md",
+        "sha256": "7549246a60c9896df4f6ac087b19778ec38b5f96e9fe013d91b6f37e3781f2a3",
+        "bytes": 54283
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "71f78db4601a46846dec2caea72e9752254787da1d75e5ecd9dbcd20a700cf71",
+    "body_bytes": 54133
+  },
+  "reconstructed_body_sha256": "71f78db4601a46846dec2caea72e9752254787da1d75e5ecd9dbcd20a700cf71",
+  "reconstructed_body_bytes": 54133,
+  "chapters": [
+    {
+      "path": "chapters/play_01.md",
+      "unit": "play_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/aeschylus/the-eumenides/text.md",
+      "source_line_start": 9,
+      "source_line_end": 1610,
+      "body_sha256": "71f78db4601a46846dec2caea72e9752254787da1d75e5ecd9dbcd20a700cf71",
+      "body_bytes": 54133,
+      "file_sha256": "ea0607bb9934883c2f8e6f6de3da154d487262aaa15d6a00776f430778f58014",
+      "file_bytes": 54326
+    }
+  ]
+}

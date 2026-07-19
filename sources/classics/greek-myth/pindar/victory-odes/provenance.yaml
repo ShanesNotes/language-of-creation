@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "pack": "greek-myth",
+  "author": "Pindar",
+  "author_slug": "pindar",
+  "work": "victory-odes",
+  "work_title": "The Extant Odes of Pindar",
+  "source_work_path": "/home/ark/classics/archive/works/ancient/greek/pindar/victory-odes",
+  "source_manifest_path": "/home/ark/classics/archive/works/ancient/greek/pindar/victory-odes/manifest.yaml",
+  "source_manifest_sha256": "d2ab12b3a75c7d91d744376bd6268d4a2bd46a9665abddfc721196098d903b9b",
+  "translator": "Ernest Myers",
+  "rights_status": "public_full_download_local_use",
+  "split_strategy": "ode_groups",
+  "source_text": {
+    "layout": "single_text",
+    "files": [
+      {
+        "path": "/home/ark/classics/archive/works/ancient/greek/pindar/victory-odes/text.md",
+        "sha256": "32b19e4de290fe749b7bcdfc648dce3a88081e79772a50e0c1cb148b0f769f7b",
+        "bytes": 258741
+      }
+    ],
+    "body_definition": "bytes after the closing source YAML frontmatter delimiter",
+    "body_sha256": "2c664e014b7b3f6d8983c958a9a5b73c400623e44d5afc4d5bd235b5b72c72dc",
+    "body_bytes": 258573
+  },
+  "reconstructed_body_sha256": "2c664e014b7b3f6d8983c958a9a5b73c400623e44d5afc4d5bd235b5b72c72dc",
+  "reconstructed_body_bytes": 258573,
+  "chapters": [
+    {
+      "path": "chapters/olympian_01.md",
+      "unit": "olympian_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/pindar/victory-odes/text.md",
+      "source_line_start": 9,
+      "source_line_end": 1577,
+      "body_sha256": "eedab9f1f6decba92331d10592873ea2717398a3df9d981296d1380fee74eeca",
+      "body_bytes": 71483,
+      "file_sha256": "9d9e2bcdb22d44fdcabd1e3d4812a3e8a9cb50ff65287f6a80004e7623de1322",
+      "file_bytes": 71670
+    },
+    {
+      "path": "chapters/pythian_01.md",
+      "unit": "pythian_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/pindar/victory-odes/text.md",
+      "source_line_start": 1578,
+      "source_line_end": 3447,
+      "body_sha256": "1bc5bf3cb289c1cfad0adec76131161433f7e00935db306a240ee272f9439410",
+      "body_bytes": 87836,
+      "file_sha256": "6815c3babc2beacac8d8cfc44afb30295f5e75dd00751fa45e357cdfcfa004bb",
+      "file_bytes": 88022
+    },
+    {
+      "path": "chapters/nemean_01.md",
+      "unit": "nemean_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/pindar/victory-odes/text.md",
+      "source_line_start": 3448,
+      "source_line_end": 4763,
+      "body_sha256": "eed52826d73a8492e9f548a82f25bb74e3d1b9353b4784a547ef07feae6e6f7f",
+      "body_bytes": 58693,
+      "file_sha256": "395f65fd817058bbed5cb3cbe07af0e7075fd584739c7ccb0c3d242c2be3c13b",
+      "file_bytes": 58878
+    },
+    {
+      "path": "chapters/isthmian_01.md",
+      "unit": "isthmian_01",
+      "source_path": "/home/ark/classics/archive/works/ancient/greek/pindar/victory-odes/text.md",
+      "source_line_start": 4764,
+      "source_line_end": 5683,
+      "body_sha256": "303f333dc40c960081d0dcb6e9445e950636d76f7a56bbb5b2bf3a970044113b",
+      "body_bytes": 40561,
+      "file_sha256": "e8c2eda72343be3b66427611dc490e7b2ed4e0a656b1007234df0ad81af91252",
+      "file_bytes": 40748
+    }
+  ]
+}
