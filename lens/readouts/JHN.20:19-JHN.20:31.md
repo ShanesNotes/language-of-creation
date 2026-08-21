@@ -107,7 +107,7 @@ confidenceLedger:
   - id: c8
     claim: The shut place still holds the assembly when He stands in the midst, twice; the same wounded one is known inside that closure.
     rating: derived
-    evidence: [{grade: OSB, ref: JHN.20:19}, {grade: OSB, ref: JHN.20:20}, {grade: OSB, ref: JHN.20:26}]
+    evidence: [{grade: OSB, ref: JHN.20:19}, {grade: OSB, ref: JHN.20:20}, {grade: OSB, ref: JHN.20:26}, {grade: OSB, ref: JHN.20:27}]
     inference: Both evenings name shut doors; both show Him standing in the midst with the wounds.
   - id: c9
     claim: The shut doors are a refused container because fear is negative.
