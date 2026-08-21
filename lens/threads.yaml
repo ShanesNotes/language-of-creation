@@ -2,77 +2,116 @@ schemaId: loc.lectionary-threads.v1
 additionalWitnesses:
   day:2026-06-16/d1: [MAT.10:13, ROM.7:23, ROM.7:24, ROM.7:25, ROM.8:2]
 projectionOperators:
+  1CO.4:9-1CO.4:16: [invert, test]
+  1JN.3:21-1JN.4:6: [reflect-parody, test]
+  1JN.4:20-1JN.5:5: [invert, reflect-parody, test]
+  1TH.4:13-1TH.4:17: [descend-return, invert]
+  2CO.4:6-2CO.4:15: [bound-contain, descend-return, test]
+  DEU.10:14-DEU.10:21: [invert, test]
+  DEU.1:8-DEU.1:17: [invert, test]
   EXO.24:12-EXO.24:18: [bound-contain]
+  EZK.43:27-EZK.44:4: [bound-contain, test]
+  GAL.1:11-GAL.1:19: [invert, test]
+  GAL.5:22-GAL.6:2: [invert, test]
+  HEB.13:17-HEB.13:21: [descend-return, test]
+  HEB.13:7-HEB.13:16: [invert, test, transgress]
+  HEB.2:11-HEB.2:18: [descend-return, invert, test]
+  HEB.7:26-HEB.8:2: [bound-contain, descend-return, invert]
+  ISA.43:9-ISA.43:14: [invert, test]
+  JHN.10:1-JHN.10:9: [invert, test, transgress]
+  JHN.10:9-JHN.10:16: [invert, test]
+  JHN.15:17-JHN.16:2: [invert, reflect-parody, test]
+  JHN.20:1-JHN.20:10: [invert, test]
+  JHN.20:11-JHN.20:18: [descend-return, test]
+  JHN.20:19-JHN.20:31: [bound-contain, test]
+  JHN.21:15-JHN.21:25: [invert, test]
+  JHN.5:24-JHN.5:30: [invert, test]
+  LUK.10:38-LUK.11:28: [invert, reflect-parody, test]
+  LUK.1:39-LUK.1:56: [bound-contain, invert, test]
+  LUK.21:12-LUK.21:19: [invert, test, transgress]
+  LUK.24:1-LUK.24:12: [invert, test]
+  LUK.24:12-LUK.24:35: [descend-return, test]
+  LUK.24:36-LUK.24:53: [bound-contain, descend-return, test]
+  LUK.6:17-LUK.6:23: [descend-return, invert]
   LUK.9:28-LUK.9:36: [bound-contain, test, transgress]
   MAT.10:9-MAT.10:15: [bound-contain, invert, test]
+  MAT.11:27-MAT.11:30: [invert]
   MAT.17:1-MAT.17:9: [bound-contain, descend-return, transgress]
+  MAT.28:16-MAT.28:20: [bound-contain, invert, test]
+  MRK.16:1-MRK.16:8: [invert, test]
+  MRK.16:9-MRK.16:20: [descend-return, invert, test]
+  PHP.2:5-PHP.2:11: [descend-return, invert, test]
+  PRO.10:31-PRO.11:12: [invert, test]
+  PRO.9:1-PRO.9:11: [bound-contain, invert, test]
   ROM.7:14-ROM.8:2: [bound-contain, test]
+  WIS.3:1-WIS.3:9: [bound-contain, invert, test]
+  WIS.4:7-WIS.4:15: [invert, test]
+  WIS.5:15-WIS.6:3: [bound-contain, invert, test]
 threads:
   - id: bound-contain
-    label: Limits that hold
+    label: Limits
     operatorSpine: [bound-contain]
-    inclusionRule: A named limit (place, time, command, vessel, inventory, or spoken identity) is established or kept, and the move stays answerable to that limit.
+    inclusionRule: A named vessel, place, or inventory contains the form through the span's close. A spoken identity, a mere command, or a refused container do not qualify.
     excludes: [GEN.3:1-GEN.3:7, 2SA.11:1-2SA.11:27, DAN.5:1-DAN.5:31]
     exemplars:
       - EXO.24:12-EXO.24:18
-      - LUK.9:28-LUK.9:36
       - MAT.10:9-MAT.10:15
-      - MAT.17:1-MAT.17:9
-    nearMisses: [ROM.7:14-ROM.8:2]
+      - 2CO.4:6-2CO.4:15
+    nearMisses: [ROM.7:14-ROM.8:2, LUK.9:28-LUK.9:36, MAT.17:1-MAT.17:9]
     minPericopes: 3
     maxCoveragePct: 15
     valenceFromImagery: false
     status: stable
   - id: descend-return
-    label: Descent and return
+    label: Descent
     operatorSpine: [descend-return]
     inclusionRule: A form enters a lower, dangerous, or dissolving state and comes back as the same form, renewed or restored, inside the span.
     excludes: [GEN.4:8-GEN.4:16, 2KI.25:1-2KI.25:21, ACT.5:1-ACT.5:11]
-    exemplars: [MAT.17:1-MAT.17:9]
+    exemplars: [MAT.17:1-MAT.17:9, PHP.2:5-PHP.2:11, LUK.24:12-LUK.24:35]
     nearMisses: [EXO.24:12-EXO.24:18, LUK.9:28-LUK.9:36]
     minPericopes: 3
     maxCoveragePct: 15
     valenceFromImagery: false
     status: stable
   - id: invert
-    label: An expected ranking reversed
+    label: Reversal
     operatorSpine: [invert]
     inclusionRule: An expected value, direction, hierarchy, or register is reversed so a message reaches its receiver or so a ranking is turned.
     excludes: [GEN.1:9-GEN.1:10, EXO.20:1-EXO.20:17, JAS.5:13-JAS.5:20]
-    exemplars: [MAT.10:9-MAT.10:15]
+    exemplars: [MAT.10:9-MAT.10:15, LUK.6:17-LUK.6:23, 1CO.4:9-1CO.4:16]
     nearMisses: [ROM.7:14-ROM.8:2]
     minPericopes: 3
     maxCoveragePct: 15
     valenceFromImagery: false
     status: stable
   - id: reflect-parody
-    label: A copy that displaces
+    label: Counterfeit
     operatorSpine: [reflect-parody]
     inclusionRule: A form is copied into a pliable medium, the copy is conflated with its source, and the copy is used to displace or attack the source.
     excludes: [JON.2:1-JON.2:10, DEU.8:1-DEU.8:10, GEN.1:9-GEN.1:10]
-    exemplars: []
+    exemplars: [LUK.10:38-LUK.11:28, JHN.15:17-JHN.16:2, 1JN.4:20-1JN.5:5]
     nearMisses: [LUK.9:28-LUK.9:36, MAT.17:1-MAT.17:9]
     minPericopes: 3
     maxCoveragePct: 15
     valenceFromImagery: false
     status: stable
   - id: test
-    label: What a pressure reveals
+    label: Testing
     operatorSpine: [test]
     inclusionRule: Pressure or a question is applied that reveals whether a form adheres to its law.
     excludes: [GEN.1:1-GEN.1:5, RUT.4:13-RUT.4:22, LUK.2:1-LUK.2:7]
-    exemplars: [ROM.7:14-ROM.8:2, MAT.10:9-MAT.10:15]
+    exemplars: [ROM.7:14-ROM.8:2, MAT.10:9-MAT.10:15, JHN.21:15-JHN.21:25]
     nearMisses: [LUK.9:28-LUK.9:36]
     minPericopes: 3
     maxCoveragePct: 15
     valenceFromImagery: false
     status: stable
   - id: transgress
-    label: A boundary crossed
+    label: Crossing
     operatorSpine: [transgress]
     inclusionRule: A boundary is crossed, denied, or redescribed in a way that violates the law defining the relation on either side.
     excludes: [GEN.1:1-GEN.1:5, EXO.20:1-EXO.20:17, PHI.4:4-PHI.4:9]
-    exemplars: [LUK.9:28-LUK.9:36, MAT.17:1-MAT.17:9]
+    exemplars: [LUK.9:28-LUK.9:36, MAT.17:1-MAT.17:9, JHN.10:1-JHN.10:9]
     nearMisses: [MAT.10:9-MAT.10:15]
     minPericopes: 3
     maxCoveragePct: 15

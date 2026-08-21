@@ -50,9 +50,16 @@ class LectionaryExportTests(unittest.TestCase):
 
             pericopes = json.loads((first / "pericopes.json").read_text())
             syntheses = json.loads((first / "syntheses.json").read_text())
-            self.assertEqual(len(pericopes["records"]), 5)
+            self.assertGreaterEqual(len(pericopes["records"]), 45)
+            operators = {record["pericopeId"]: record["operators"] for record in pericopes["records"]}
             self.assertEqual(
-                {record["pericopeId"]: record["operators"] for record in pericopes["records"]},
+                {key: operators[key] for key in (
+                    "EXO.24:12-EXO.24:18",
+                    "LUK.9:28-LUK.9:36",
+                    "MAT.10:9-MAT.10:15",
+                    "MAT.17:1-MAT.17:9",
+                    "ROM.7:14-ROM.8:2",
+                )},
                 {
                     "EXO.24:12-EXO.24:18": ["bound-contain"],
                     "LUK.9:28-LUK.9:36": ["bound-contain", "test", "transgress"],

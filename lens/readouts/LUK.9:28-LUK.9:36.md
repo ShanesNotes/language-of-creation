@@ -184,7 +184,7 @@ projection:
   status: approved
   note: "Jesus takes Peter, John, and James up the mountain to pray (Luke 9:28). While he prays, his face is altered, and Moses and Elijah speak of his decease at Jerusalem (Luke 9:29–31). Peter offers three tabernacles, not knowing what he said (Luke 9:33). A cloud overshadows them; a voice names Jesus the beloved Son and commands that he be heard (Luke 9:34–35). When the voice ceases, Jesus is found alone, and they tell no one in those days (Luke 9:36). The three-tabernacle offer does not stand: the voice names one Son, and the scene closes on Jesus alone."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8]
-  threadIds: [bound-contain, transgress]
+  threadIds: [transgress]
 ---
 
 # Luke 9:28–36 — Symbolic Lens
