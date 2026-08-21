@@ -109,7 +109,12 @@ def validate_approved_source(record: dict[str, Any], source: Path) -> None:
 
 
 def wrapper(records: list[dict[str, Any]], *, indexes: dict[str, Any] | None = None) -> dict[str, Any]:
-    document: dict[str, Any] = {"schemaId": SCHEMA_ID, "schemaVersion": SCHEMA_VERSION, "records": records}
+    document: dict[str, Any] = {
+        "schemaId": SCHEMA_ID,
+        "schemaVersion": SCHEMA_VERSION,
+        "threadClaimsRequired": True,
+        "records": records,
+    }
     if indexes is not None:
         document["indexes"] = indexes
     return document
@@ -187,15 +192,17 @@ def selected_claims(
     return sorted(claims, key=lambda item: item["id"])
 
 
-def load_threads() -> tuple[list[dict[str, Any]], dict[str, list[str]], dict[str, list[str]]]:
-    data = yaml.safe_load(THREADS.read_text(encoding="utf-8"))
+def load_threads(
+    threads_path: Path = THREADS,
+) -> tuple[list[dict[str, Any]], dict[str, list[str]], dict[str, list[str]]]:
+    data = yaml.safe_load(threads_path.read_text(encoding="utf-8"))
     if (
         data.get("schemaId") != "loc.lectionary-threads.v1"
         or not isinstance(data.get("threads"), list)
         or not isinstance(data.get("projectionOperators"), dict)
         or not isinstance(data.get("additionalWitnesses"), dict)
     ):
-        raise ExportError(f"{THREADS}: invalid thread catalog")
+        raise ExportError(f"{threads_path}: invalid thread catalog")
     records = []
     for thread in data["threads"]:
         clean = dict(thread)
@@ -204,15 +211,66 @@ def load_threads() -> tuple[list[dict[str, Any]], dict[str, list[str]], dict[str
         records.append(clean)
     ids = [thread["id"] for thread in records]
     if len(ids) != len(set(ids)):
-        raise ExportError(f"{THREADS}: duplicate thread id")
+        raise ExportError(f"{threads_path}: duplicate thread id")
     operators = {pericope_id: sorted(set(values)) for pericope_id, values in data["projectionOperators"].items()}
     additional_witnesses = {claim_id: sorted(set(values)) for claim_id, values in data["additionalWitnesses"].items()}
     return sorted(records, key=lambda item: item["id"]), operators, additional_witnesses
 
 
+def projected_thread_claims(record: dict[str, Any], source: Path, unit_id: str, claim_prefix: str) -> dict[str, list[str]]:
+    projection = record["projection"]
+    thread_ids = projection.get("threadIds", [])
+    if len(thread_ids) != len(set(thread_ids)):
+        raise ExportError(f"{source}: unit {unit_id}: projection.threadIds contains duplicates")
+
+    selected_claim_ids = projection.get("claimIds", [])
+    thread_claims = projection.get("threadClaims", {})
+    if not isinstance(thread_claims, dict):
+        raise ExportError(f"{source}: unit {unit_id}: projection.threadClaims must be an object")
+
+    expected = set(thread_ids)
+    actual = set(thread_claims)
+    for thread_id in sorted(expected - actual):
+        raise ExportError(
+            f"{source}: unit {unit_id}: thread {thread_id!r} is assigned in projection.threadIds but "
+            f"projection.threadClaims.{thread_id} is missing; add projection.threadClaims.{thread_id} "
+            "using claim ids selected by projection.claimIds"
+        )
+    extras = sorted(actual - expected)
+    if extras:
+        raise ExportError(
+            f"{source}: unit {unit_id}: projection.threadClaims has keys not assigned by "
+            f"projection.threadIds: {extras}"
+        )
+
+    output: dict[str, list[str]] = {}
+    for thread_id in sorted(expected):
+        claim_ids = thread_claims[thread_id]
+        if not isinstance(claim_ids, list) or not claim_ids:
+            raise ExportError(
+                f"{source}: unit {unit_id}: projection.threadClaims.{thread_id} must be a non-empty list "
+                "of claim ids selected by projection.claimIds"
+            )
+        if any(not isinstance(claim_id, str) for claim_id in claim_ids):
+            raise ExportError(
+                f"{source}: unit {unit_id}: projection.threadClaims.{thread_id} must contain only claim id strings"
+            )
+        if len(claim_ids) != len(set(claim_ids)):
+            raise ExportError(f"{source}: unit {unit_id}: projection.threadClaims.{thread_id} contains duplicates")
+        unknown = sorted(set(claim_ids) - set(selected_claim_ids))
+        if unknown:
+            raise ExportError(
+                f"{source}: unit {unit_id}: projection.threadClaims.{thread_id} names claims not selected "
+                f"by projection.claimIds: {unknown}"
+            )
+        output[thread_id] = sorted(f"{claim_prefix}/{claim_id}" for claim_id in claim_ids)
+    return output
+
+
 def pericope_record(record: dict[str, Any], source: Path, operators_by_pericope: dict[str, list[str]]) -> dict[str, Any]:
     pericope_id = record["pericopeId"]
     claims = selected_claims(record, source, pericope_id)
+    thread_claims = projected_thread_claims(record, source, pericope_id, pericope_id)
     if pericope_id not in operators_by_pericope:
         raise ExportError(f"{source}: approved projection has no reviewed operator set")
     operators = operators_by_pericope[pericope_id]
@@ -236,6 +294,7 @@ def pericope_record(record: dict[str, Any], source: Path, operators_by_pericope:
         "claims": claims,
         "operators": operators,
         "threadIds": sorted(record["projection"].get("threadIds", [])),
+        "threadClaims": thread_claims,
         "chapterIds": sorted(record["chapterIds"]),
         "bookCode": record["bookCode"],
     }
@@ -257,6 +316,7 @@ def synthesis_record(record: dict[str, Any], source: Path, additional_witnesses:
     if not isinstance(basis, dict) or sorted(basis) != pericope_ids:
         raise ExportError(f"{source}: basis keys must exactly match pericopeIds")
     claims = selected_claims(record, source, f"day:{record['date']}", additional_witnesses)
+    thread_claims = projected_thread_claims(record, source, f"day:{record['date']}", f"day:{record['date']}")
     return {
         "signatureId": computed,
         "label": record["label"],
@@ -270,6 +330,7 @@ def synthesis_record(record: dict[str, Any], source: Path, additional_witnesses:
         "note": record["projection"].get("note") if claims else None,
         "claims": claims,
         "threadIds": sorted(record["projection"].get("threadIds", [])),
+        "threadClaims": thread_claims,
     }
 
 
@@ -286,16 +347,18 @@ def calendar_days(lectionary_root: Path) -> tuple[dict[str, list[dict[str, Any]]
     return by_year, by_date
 
 
-def build_documents(lectionary_root: Path) -> dict[str, dict[str, Any]]:
-    threads, operators_by_pericope, additional_witnesses = load_threads()
+def build_documents(
+    lectionary_root: Path, *, readouts: Path = READOUTS, threads_path: Path = THREADS
+) -> dict[str, dict[str, Any]]:
+    threads, operators_by_pericope, additional_witnesses = load_threads(threads_path)
     pericopes = []
-    for path in sorted(READOUTS.glob("*.md")):
+    for path in sorted(readouts.glob("*.md")):
         record = frontmatter(path)
         if record["projection"]["status"] == "approved":
             validate_approved_source(record, path)
             pericopes.append(pericope_record(record, path, operators_by_pericope))
     syntheses = []
-    for path in sorted((READOUTS / "days").glob("*.md")):
+    for path in sorted((readouts / "days").glob("*.md")):
         record = frontmatter(path)
         if record["projection"]["status"] == "approved":
             validate_approved_source(record, path)
