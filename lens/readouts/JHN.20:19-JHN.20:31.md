@@ -123,7 +123,7 @@ projection:
   threadIds: [bound-contain, test]
   threadClaims:
     bound-contain: [c8]
-    test: [c4]
+    test: [c5]
 ---
 
 # John 20:19–31 — Symbolic Lens

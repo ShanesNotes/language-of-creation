@@ -166,11 +166,9 @@ projection:
   status: approved
   note: "Martha welcomed Him into her house; Mary sat at His feet; one thing is needed, and Mary's good part will not be taken (Luke 10:38–42). He taught them to pray; a shut door still opens to persistence; the Father gives the Holy Spirit to those who ask (Luke 11:1–13). Some said He cast out demons by Beelzebub; if by the finger of God, the kingdom has come (Luke 11:15, 11:20). A swept house may be reoccupied worse (Luke 11:24–26). Blessed, more than the womb that bore Him, are those who hear the word of God and keep it (Luke 11:27–28)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
-  threadIds: [invert, reflect-parody, test]
+  threadIds: [invert]
   threadClaims:
     invert: [c6]
-    reflect-parody: [c7]
-    test: [c3]
 ---
 
 # Luke 10:38–11:28 — Symbolic Lens

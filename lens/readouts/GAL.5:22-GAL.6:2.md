@@ -92,9 +92,8 @@ projection:
   status: approved
   note: "The fruit of the Spirit is named; against such there is no law (Galatians 5:22–23). Those who are Christ's have crucified the flesh with its passions (Galatians 5:24). If we live in the Spirit, walk in the Spirit; do not become conceited (Galatians 5:25–26). If a man is overtaken, you who are spiritual restore him in gentleness, considering yourself lest you be tempted (Galatians 6:1). Bear one another's burdens, and so fulfill the law of Christ (Galatians 6:2)."
   claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [test]
-  threadClaims:
-    test: [c6]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Galatians 5:22–6:2 — Symbolic Lens

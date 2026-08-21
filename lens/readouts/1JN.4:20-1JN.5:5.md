@@ -90,11 +90,6 @@ confidenceLedger:
     rating: attested
     evidence: [{grade: OSB, ref: 1JN.5:4}, {grade: OSB, ref: 1JN.5:5}]
     inference: null
-  - id: c6
-    claim: The I-love-God saying is named a lie when paired with hate of the seen brother; love of the unseen is not granted apart from the seen.
-    rating: derived
-    evidence: [{grade: OSB, ref: 1JN.4:20}, {grade: OSB, ref: 1JN.4:21}]
-    inference: 20 names the liar; 21 restates the commandment as must love the brother also.
   - id: c7
     claim: Not burdensome is a descent of the law into formlessness.
     rating: speculative
@@ -105,11 +100,10 @@ textDefects:
 projection:
   status: approved
   note: "If someone says, I love God, and hates his brother, he is a liar; how can he love God whom he has not seen if he does not love the brother he has seen (1 John 4:20). He who loves God must love his brother also (1 John 4:21). Whoever believes that Jesus is the Christ is born of God (1 John 5:1). This is the love of God, that we keep His commandments, and they are not burdensome (1 John 5:3). The victory that has overcome the world is our faith, the faith of the one who believes that Jesus is the Son of God (1 John 5:4–5)."
-  claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [invert, reflect-parody]
+  claimIds: [c1, c2, c3, c4, c5]
+  threadIds: [reflect-parody]
   threadClaims:
-    invert: [c6]
-    reflect-parody: [c6]
+    reflect-parody: [c1]
 ---
 
 # 1 John 4:20–5:5 — Symbolic Lens
@@ -170,5 +164,4 @@ projection:
 | Whoever believes that Jesus is the Christ is born of God, and everyone who loves Him who begot also loves him who is begotten of Him. By this we know that we love the children of God, when we love God and keep His commandments. | attested | 1JN.5:1, 1JN.5:2 | Direct |
 | This is the love of God, that we keep His commandments. And His commandments are not burdensome. | attested | 1JN.5:3 | Direct |
 | Whatever is born of God overcomes the world. This is the victory that has overcome the world — our faith. Who is he who overcomes the world, but he who believes that Jesus is the Son of God. | attested | 1JN.5:4, 1JN.5:5 | Direct |
-| The I-love-God saying is named a lie when paired with hate of the seen brother; love of the unseen is not granted apart from the seen. | derived | 1JN.4:20, 1JN.4:21 | 20 names the liar; 21 restates the commandment as must love the brother also. |
 | Not burdensome is a descent of the law into formlessness. | speculative | 1JN.5:3 | A ranking of weight, not a dissolving of commandment; capped out. |

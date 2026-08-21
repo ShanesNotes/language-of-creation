@@ -110,9 +110,8 @@ projection:
   status: approved
   note: "After breakfast Jesus asked Peter three times, Do you love Me, and three times charged him to feed or tend His sheep; Peter was grieved at the third (John 21:15–17). When old, another will carry him where he does not wish, signifying the death by which he would glorify God; Follow Me (John 21:18–19). Asked about the beloved disciple, Jesus said, If I will that he remain till I come, what is that to you; a saying that he would not die is not what Jesus said (John 21:21–23)."
   claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [reflect-parody, test]
+  threadIds: [test]
   threadClaims:
-    reflect-parody: [c6]
     test: [c1]
 ---
 

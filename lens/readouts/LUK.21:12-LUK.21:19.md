@@ -107,9 +107,8 @@ projection:
   status: approved
   note: "They will lay hands on you, deliver you to synagogues and prisons, and bring you before kings for His name's sake; it will turn out as testimony (Luke 21:12–13). Do not meditate beforehand what to answer; He will give a mouth and wisdom adversaries cannot contradict (Luke 21:14–15). Some will be put to death, and you will be hated; not a hair of your head shall be lost; by patience possess your souls (Luke 21:16–19)."
   claimIds: [c1, c2, c3, c4, c5]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c5]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Luke 21:12–19 — Symbolic Lens

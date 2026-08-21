@@ -92,9 +92,8 @@ projection:
   status: approved
   note: "Do not be ignorant concerning those who have fallen asleep, lest you sorrow as others who have no hope (1 Thessalonians 4:13). If we believe Jesus died and rose, God will bring with Him those who sleep in Jesus (1 Thessalonians 4:14). The living will not precede the asleep; the Lord will descend; the dead in Christ will rise first; then the living will be caught up together with them to meet the Lord in the air, and always be with the Lord (1 Thessalonians 4:15–17)."
   claimIds: [c1, c2, c3, c4, c5]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c3]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # 1 Thessalonians 4:13–17 — Symbolic Lens

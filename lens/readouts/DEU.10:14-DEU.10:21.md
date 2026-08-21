@@ -106,9 +106,8 @@ projection:
   status: approved
   note: "Heaven and earth belong to the Lord (Deuteronomy 10:14). He chose the fathers and you above all nations; circumcise the heart, and do not be stiff-necked (Deuteronomy 10:15–16). He shows no partiality; He loves the resident alien with food and clothing; therefore love the resident aliens, for you were aliens in Egypt (Deuteronomy 10:17–19). Fear Him, serve Him, hold fast; He is your boast, who did the great things you saw (Deuteronomy 10:20–21)."
   claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c6]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Deuteronomy 10:14–21 — Symbolic Lens

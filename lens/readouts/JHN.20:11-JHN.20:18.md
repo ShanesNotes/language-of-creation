@@ -112,9 +112,8 @@ projection:
   status: approved
   note: "Mary stood weeping at the tomb, saw two angels where the body had lain, and said they had taken her Lord (John 20:11–13). She turned, saw Jesus, did not know Him, and supposed a gardener (John 20:14–15). He said, Do not cling to Me, for I have not yet ascended; go tell the brethren He is ascending to His Father and theirs (John 20:17). She told the disciples she had seen the Lord (John 20:18)."
   claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [test]
-  threadClaims:
-    test: [c2]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # John 20:11–18 — Symbolic Lens
