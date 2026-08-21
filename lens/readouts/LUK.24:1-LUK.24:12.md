@@ -110,7 +110,9 @@ projection:
   status: approved
   note: "They came to the tomb with spices, found the stone rolled away, and did not find the body (Luke 24:1–3). Two men asked why they sought the living among the dead; He is not here, but is risen (Luke 24:4–6). They remembered His Galilee word of crucifixion and third-day rising, and told the eleven, who took it as idle tales (Luke 24:6–11). Peter ran, saw the linen lying by themselves, and departed marveling (Luke 24:12)."
   claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [invert, test]
+  threadIds: [invert]
+  threadClaims:
+    invert: [c6]
 ---
 
 # Luke 24:1–12 — Symbolic Lens

@@ -9,7 +9,7 @@ historicalArc:
   actors: righteous men; the ungodly; the Lord; a city; those without leadership
   sequence: "the appointed span begins at 10:31, which is missing from the stored Proverbs 10 (that chapter ends at v.28); stored text resumes at 11:1 with deceitful scales versus a righteous weight; arrogance and dishonor versus the humble; a righteous man's death leaves regret, the ungodly's destruction brings joy; righteousness cuts straight paths; upright men are delivered, lawless taken to destruction; a righteous man's hope does not perish; a righteous man escapes a snare, the ungodly is handed over; a snare in the ungodly's mouth; a city stays upright by the righteous and is razed by the ungodly's mouths; a man lacking discernment treats citizens with contempt, a discerning man keeps quiet; a double-tongued man reveals council, a faithful man conceals; those with no leadership fall like leaves, salvation in much counsel"
   norms: righteous weight is acceptable; the humble mouth meditates on wisdom; there is salvation in much counsel
-  ending: "salvation in much counsel; 10:31 itself is not in the app text"
+  ending: "salvation in much counsel"
 moves:
   - id: M1
     description: deceitful scales are an abomination; a righteous weight is acceptable; arrogance enters with dishonor; the humble mouth meditates on wisdom
@@ -110,9 +110,10 @@ textDefects:
     note: "app scripture.db has no PRO.10:29–31; chapter 10 max verse is 28"
 projection:
   status: approved
-  note: "The appointed opening verse is missing from the stored English, which ends Proverbs 10 at verse 28. Deceitful scales are an abomination; a righteous weight is acceptable (Proverbs 11:1). When a righteous man dies, his hope does not perish; the ungodly's boast perishes (Proverbs 11:6). A city stays upright in the righteous' good things and is razed by ungodly mouths (Proverbs 11:9). Those with no leadership fall like leaves; there is salvation in much counsel (Proverbs 11:12)."
-  claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [invert]
+  note: "Deceitful scales are an abomination; a righteous weight is acceptable (Proverbs 11:1). When a righteous man dies, his hope does not perish; the ungodly's boast perishes (Proverbs 11:6). A city stays upright in the righteous' good things and is razed by ungodly mouths (Proverbs 11:9). Those with no leadership fall like leaves; there is salvation in much counsel (Proverbs 11:12)."
+  claimIds: [c1, c2, c3, c4, c5]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Proverbs 10:31–11:12 — Symbolic Lens
@@ -144,7 +145,7 @@ projection:
 
 **Explicit norms and causes:** righteous weight is acceptable; the humble mouth meditates on wisdom; there is salvation in much counsel
 
-**Ending or unresolved state:** salvation in much counsel; 10:31 itself is not in the app text
+**Ending or unresolved state:** salvation in much counsel
 
 ## Symbolic Readout
 

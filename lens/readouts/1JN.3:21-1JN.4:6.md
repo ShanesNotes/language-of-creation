@@ -106,7 +106,9 @@ projection:
   status: approved
   note: "If our heart does not condemn us, we have confidence toward God (1 John 3:21). His commandment is to believe on the name of His Son Jesus Christ and love one another (1 John 3:23). Do not believe every spirit; test the spirits (1 John 4:1). Every spirit that confesses Jesus Christ has come in the flesh is of God; the spirit that does not is the spirit of the Antichrist, already in the world (1 John 4:2–3). He who is in you is greater than he who is in the world; by hearing, the spirit of truth and of error is known (1 John 4:4–6)."
   claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [test, reflect-parody]
+  threadIds: [test]
+  threadClaims:
+    test: [c3]
 ---
 
 # 1 John 3:21–4:6 — Symbolic Lens

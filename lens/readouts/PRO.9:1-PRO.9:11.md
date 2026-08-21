@@ -110,7 +110,8 @@ projection:
   status: approved
   note: "Wisdom built her house and supported it with seven pillars; she mixed her wine and prepared her table (Proverbs 9:1–2). She sent her servants inviting those without discernment to turn aside, eat and drink, forsake lack of discernment, and live (Proverbs 9:3–6). Reproof of evil men brings hate; reproof of a wise man brings love (Proverbs 9:8). The fear of the Lord is the beginning of wisdom (Proverbs 9:10). No guest is shown entering the house."
   claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [bound-contain]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Proverbs 9:1–11 — Symbolic Lens

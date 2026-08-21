@@ -97,6 +97,8 @@ projection:
   note: "Obey those who rule, who watch for your souls and must give account; let them do so with joy, not grief (Hebrews 13:17). Pray for us, that the writer may be restored the sooner (Hebrews 13:18–19). The God of peace who brought up our Lord Jesus from the dead, that great Shepherd of the sheep, make you complete in every good work to do His will, through Jesus Christ (Hebrews 13:20–21)."
   claimIds: [c1, c2, c3, c4]
   threadIds: [descend-return]
+  threadClaims:
+    descend-return: [c3]
 ---
 
 # Hebrews 13:17–21 — Symbolic Lens

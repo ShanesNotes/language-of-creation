@@ -117,7 +117,8 @@ projection:
   status: approved
   note: "Remember those who rule, who spoke the word of God; follow their faith (Hebrews 13:7). Jesus Christ is the same yesterday, today, and forever (Hebrews 13:8). We have an altar from which those who serve the tabernacle have no right to eat (Hebrews 13:10). Jesus suffered outside the gate; let us go forth to Him outside the camp, bearing His reproach (Hebrews 13:12–13). Here we have no continuing city; offer praise, do good, and share (Hebrews 13:14–16)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
-  threadIds: [transgress]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Hebrews 13:7–16 — Symbolic Lens

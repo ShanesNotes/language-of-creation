@@ -184,7 +184,8 @@ projection:
   status: approved
   note: "After six days Jesus takes Peter, James, and John up a mountain by themselves and is transfigured (Matthew 17:1–2). Moses and Elijah appear, talking with him (Matthew 17:3). Peter offers three tabernacles if Jesus wishes (Matthew 17:4). A voice from a bright cloud names Jesus the beloved Son and commands that he be heard (Matthew 17:5). The disciples fall afraid; Jesus touches them and says arise; they see Jesus only (Matthew 17:6–8). Coming down, he commands them to tell the vision to no one until the Son of Man is risen from the dead (Matthew 17:9). The three-tabernacle offer does not stand."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9]
-  threadIds: [descend-return, transgress]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Matthew 17:1–9 — Symbolic Lens

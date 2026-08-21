@@ -111,8 +111,9 @@ textDefects:
 projection:
   status: approved
   note: "After the Sabbath, Mary Magdalene, Mary of James, and Salome came to anoint Him and found the stone rolled away (Mark 16:1–4). In the tomb a young man said they sought Jesus of Nazareth, who was crucified; He is risen, He is not here; tell His disciples and Peter He goes before them to Galilee (Mark 16:5–7). They fled and said nothing to anyone, for they were afraid (Mark 16:8)."
-  claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [invert]
+  claimIds: [c1, c2, c3, c4, c5]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Mark 16:1–8 — Symbolic Lens

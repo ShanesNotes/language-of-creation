@@ -105,7 +105,9 @@ projection:
   status: approved
   note: "Go in and inherit the land sworn to Abraham, Isaac, and Jacob (Deuteronomy 1:8). Moses was not able to bear them alone; they chose wise men, and he made leaders of thousands down to tens, and judges (Deuteronomy 1:9–15). Hear cases and judge righteously, including the resident alien; show no partiality; the judgment is God's; the too-hard case, bring to me (Deuteronomy 1:16–17)."
   claimIds: [c1, c2, c3, c4, c5]
-  threadIds: [test]
+  threadIds: [invert]
+  threadClaims:
+    invert: [c5]
 ---
 
 # Deuteronomy 1:8–17 — Symbolic Lens

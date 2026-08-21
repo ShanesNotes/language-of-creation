@@ -111,6 +111,9 @@ projection:
   note: "Let this mind be in you which was also in Christ Jesus, who, being in the form of God, did not consider equality with God robbery (Philippians 2:5–6). He made Himself of no reputation, taking a bondservant's form, and humbled Himself to death, even the death of the cross (Philippians 2:7–8). Therefore God highly exalted Him and gave Him the name above every name, that every knee should bow and every tongue confess that Jesus Christ is Lord, to the glory of God the Father (Philippians 2:9–11)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [descend-return, invert]
+  threadClaims:
+    descend-return: [c6]
+    invert: [c6]
 ---
 
 # Philippians 2:5–11 — Symbolic Lens

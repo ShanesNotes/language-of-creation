@@ -147,7 +147,10 @@ projection:
   status: approved
   note: "Jesus forbids gold, silver, copper, bag, extra tunic, sandals, and staffs; a worker is worthy of his food (Matthew 10:9–10). In each town they are to inquire who is worthy and stay until they go out (Matthew 10:11). A household greeting of peace rests on a worthy house or returns to the senders (Matthew 10:12–13). Where they are not received, they depart and shake the dust from their feet; a heavier judgment is reserved to the day of judgment, compared with Sodom and Gomorrah (Matthew 10:14–15). Rejected peace is not spent; the workers do not themselves destroy the city."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
-  threadIds: [bound-contain, test, invert]
+  threadIds: [invert, test]
+  threadClaims:
+    invert: [c1]
+    test: [c2]
 ---
 
 # Matthew 10:9–15 — Symbolic Lens

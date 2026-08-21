@@ -111,6 +111,8 @@ projection:
   note: "The righteous live forever; their care is by the Most High (Wisdom of Solomon 5:15). They shall receive a kingly dwelling and a crown from the Lord's hand, who will shelter them (Wisdom of Solomon 5:16). He takes zeal as armor and turns creation into weapons against the senseless; lawlessness overturns the thrones of rulers (Wisdom of Solomon 5:17, 5:23). Kings are told their power was given from the Lord, who will search their works and plans (Wisdom of Solomon 6:1–3). The dwelling is promised, not shown as already occupied."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [invert]
+  threadClaims:
+    invert: [c6]
 ---
 
 # Wisdom of Solomon 5:15–6:3 — Symbolic Lens

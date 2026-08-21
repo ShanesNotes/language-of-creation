@@ -112,7 +112,9 @@ projection:
   status: approved
   note: "Mary entered the house of Zacharias and greeted Elizabeth; the babe leaped, and Elizabeth, filled with the Holy Spirit, blessed her as the mother of her Lord (Luke 1:40–43). Blessed is she who believed (Luke 1:45). He has put down the mighty from their thrones and exalted the lowly; filled the hungry and sent the rich empty (Luke 1:52–53). Mary remained about three months and returned to her house (Luke 1:56)."
   claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [invert, test]
+  threadIds: [invert]
+  threadClaims:
+    invert: [c6]
 ---
 
 # Luke 1:39–56 — Symbolic Lens

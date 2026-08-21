@@ -121,6 +121,9 @@ projection:
   note: "Two were going to Emmaus; Jesus drew near, and their eyes were restrained so they did not know Him (Luke 24:13–16). He said the Christ ought to have suffered and entered His glory, and He expounded the Scriptures concerning Himself (Luke 24:25–27). They constrained Him to abide; at bread their eyes were opened, they knew Him, and He vanished (Luke 24:29–31). That hour they returned to Jerusalem; He was known in the breaking of bread (Luke 24:33–35)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [descend-return, test]
+  threadClaims:
+    descend-return: [c7]
+    test: [c3]
 ---
 
 # Luke 24:12–35 — Symbolic Lens

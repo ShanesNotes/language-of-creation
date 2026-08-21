@@ -94,6 +94,8 @@ projection:
   note: "He came down with them and stood on a level place; a multitude from Judea, Jerusalem, Tyre, and Sidon came to hear and be healed, and power went out from Him and healed them all (Luke 6:17–19). He called the poor blessed, for theirs is the kingdom of God; the hungry shall be filled, and those who weep shall laugh (Luke 6:20–21). When men hate and cast out their name as evil for the Son of Man's sake, they are to rejoice, for their reward is great in heaven, as their fathers did to the prophets (Luke 6:22–23)."
   claimIds: [c1, c2, c3, c4, c5]
   threadIds: [invert]
+  threadClaims:
+    invert: [c5]
 ---
 
 # Luke 6:17–23 — Symbolic Lens

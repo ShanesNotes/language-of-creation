@@ -121,6 +121,9 @@ projection:
   note: "Evening of the first day, doors shut for fear, Jesus stood in the midst, said Peace, and showed His hands and side (John 20:19–20). He sent them as the Father sent Him, breathed, and spoke of sins forgiven or retained (John 20:21–23). Thomas would not believe without the wounds; eight days later, doors shut, Jesus came, and Thomas said, My Lord and my God (John 20:24–28). Blessed are those who have not seen and yet have believed; these are written that you may believe (John 20:29–31)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8]
   threadIds: [bound-contain, test]
+  threadClaims:
+    bound-contain: [c8]
+    test: [c4]
 ---
 
 # John 20:19–31 — Symbolic Lens

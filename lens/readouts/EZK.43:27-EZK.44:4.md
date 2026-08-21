@@ -111,6 +111,8 @@ projection:
   note: "On the eighth day the priests shall offer on the altar, and the Lord shall accept you (Ezekiel 43:27). The outer east gate of the sanctuary was shut; it shall not be opened, and no man shall pass through, because the Lord God of Israel will enter by it (Ezekiel 44:1–2). The prince will sit in it to eat bread, going in and out by the gate chamber (Ezekiel 44:3). By the north gate the house of the Lord was full of glory, and the prophet fell on his face (Ezekiel 44:4)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [bound-contain]
+  threadClaims:
+    bound-contain: [c6]
 ---
 
 # Ezekiel 43:27–44:4 — Symbolic Lens

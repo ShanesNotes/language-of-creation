@@ -117,7 +117,9 @@ projection:
   status: approved
   note: "Jesus stood in their midst; they supposed a spirit; He showed hands and feet, flesh and bones, and ate broiled fish in their presence (Luke 24:36–43). He opened the Scriptures: the Christ to suffer and rise; they are witnesses, and are to tarry in Jerusalem until power from on high (Luke 24:44–49). He blessed them at Bethany and was carried up; they returned to Jerusalem and were continually in the temple (Luke 24:50–53)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
-  threadIds: [descend-return, bound-contain]
+  threadIds: [invert]
+  threadClaims:
+    invert: [c7]
 ---
 
 # Luke 24:36–53 — Symbolic Lens

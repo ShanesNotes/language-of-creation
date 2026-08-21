@@ -52,12 +52,12 @@ threads:
     label: Limits
     operatorSpine: [bound-contain]
     inclusionRule: A named vessel, place, or inventory contains the form through the span's close. A spoken identity, a mere command, or a refused container do not qualify.
-    excludes: [GEN.3:1-GEN.3:7, 2SA.11:1-2SA.11:27, DAN.5:1-DAN.5:31]
+    excludes: [GEN.3:1-GEN.3:7, 2SA.11:1-2SA.11:27, DAN.5:1-DAN.5:30]
     exemplars:
       - EXO.24:12-EXO.24:18
-      - MAT.10:9-MAT.10:15
       - 2CO.4:6-2CO.4:15
-    nearMisses: [ROM.7:14-ROM.8:2, LUK.9:28-LUK.9:36, MAT.17:1-MAT.17:9]
+      - EZK.43:27-EZK.44:4
+    nearMisses: [ROM.7:14-ROM.8:2, LUK.9:28-LUK.9:36, MAT.17:1-MAT.17:9, MAT.10:9-MAT.10:15, PRO.9:1-PRO.9:11, LUK.24:36-LUK.24:53]
     minPericopes: 3
     maxCoveragePct: 15
     valenceFromImagery: false
@@ -67,8 +67,8 @@ threads:
     operatorSpine: [descend-return]
     inclusionRule: A form enters a lower, dangerous, or dissolving state and comes back as the same form, renewed or restored, inside the span.
     excludes: [GEN.4:8-GEN.4:16, 2KI.25:1-2KI.25:21, ACT.5:1-ACT.5:11]
-    exemplars: [MAT.17:1-MAT.17:9, PHP.2:5-PHP.2:11, LUK.24:12-LUK.24:35]
-    nearMisses: [EXO.24:12-EXO.24:18, LUK.9:28-LUK.9:36]
+    exemplars: [PHP.2:5-PHP.2:11, LUK.24:12-LUK.24:35, HEB.13:17-HEB.13:21]
+    nearMisses: [EXO.24:12-EXO.24:18, LUK.9:28-LUK.9:36, HEB.2:11-HEB.2:18, HEB.7:26-HEB.8:2, MAT.17:1-MAT.17:9, JHN.20:11-JHN.20:18, LUK.24:36-LUK.24:53]
     minPericopes: 3
     maxCoveragePct: 15
     valenceFromImagery: false
@@ -79,7 +79,7 @@ threads:
     inclusionRule: An expected value, direction, hierarchy, or register is reversed so a message reaches its receiver or so a ranking is turned.
     excludes: [GEN.1:9-GEN.1:10, EXO.20:1-EXO.20:17, JAS.5:13-JAS.5:20]
     exemplars: [MAT.10:9-MAT.10:15, LUK.6:17-LUK.6:23, 1CO.4:9-1CO.4:16]
-    nearMisses: [ROM.7:14-ROM.8:2]
+    nearMisses: [ROM.7:14-ROM.8:2, PRO.10:31-PRO.11:12, MRK.16:1-MRK.16:8]
     minPericopes: 3
     maxCoveragePct: 15
     valenceFromImagery: false
@@ -90,7 +90,7 @@ threads:
     inclusionRule: A form is copied into a pliable medium, the copy is conflated with its source, and the copy is used to displace or attack the source.
     excludes: [JON.2:1-JON.2:10, DEU.8:1-DEU.8:10, GEN.1:9-GEN.1:10]
     exemplars: [LUK.10:38-LUK.11:28, JHN.15:17-JHN.16:2, 1JN.4:20-1JN.5:5]
-    nearMisses: [LUK.9:28-LUK.9:36, MAT.17:1-MAT.17:9]
+    nearMisses: [LUK.9:28-LUK.9:36, MAT.17:1-MAT.17:9, 1JN.3:21-1JN.4:6]
     minPericopes: 3
     maxCoveragePct: 15
     valenceFromImagery: false
@@ -101,7 +101,7 @@ threads:
     inclusionRule: Pressure or a question is applied that reveals whether a form adheres to its law.
     excludes: [GEN.1:1-GEN.1:5, RUT.4:13-RUT.4:22, LUK.2:1-LUK.2:7]
     exemplars: [ROM.7:14-ROM.8:2, MAT.10:9-MAT.10:15, JHN.21:15-JHN.21:25]
-    nearMisses: [LUK.9:28-LUK.9:36]
+    nearMisses: [LUK.9:28-LUK.9:36, DEU.1:8-DEU.1:17, LUK.1:39-LUK.1:56, JHN.5:24-JHN.5:30, LUK.21:12-LUK.21:19, LUK.24:1-LUK.24:12]
     minPericopes: 3
     maxCoveragePct: 15
     valenceFromImagery: false
@@ -110,9 +110,9 @@ threads:
     label: Crossing
     operatorSpine: [transgress]
     inclusionRule: A boundary is crossed, denied, or redescribed in a way that violates the law defining the relation on either side.
-    excludes: [GEN.1:1-GEN.1:5, EXO.20:1-EXO.20:17, PHI.4:4-PHI.4:9]
-    exemplars: [LUK.9:28-LUK.9:36, MAT.17:1-MAT.17:9, JHN.10:1-JHN.10:9]
-    nearMisses: [MAT.10:9-MAT.10:15]
+    excludes: [GEN.1:1-GEN.1:5, EXO.20:1-EXO.20:17, PHP.4:4-PHP.4:9]
+    exemplars: [JHN.10:1-JHN.10:9]
+    nearMisses: [MAT.10:9-MAT.10:15, LUK.9:28-LUK.9:36, MAT.17:1-MAT.17:9, HEB.13:7-HEB.13:16, JHN.15:17-JHN.16:2, LUK.21:12-LUK.21:19]
     minPericopes: 3
     maxCoveragePct: 15
     valenceFromImagery: false

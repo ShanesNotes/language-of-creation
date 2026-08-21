@@ -116,6 +116,9 @@ projection:
   note: "God who commanded light out of darkness has shone in hearts the knowledge of His glory in the face of Jesus Christ (2 Corinthians 4:6). This treasure is in earthen vessels, that the power may be of God and not of us (2 Corinthians 4:7). Hard-pressed, they are not crushed; they carry the dying of Jesus so that His life may be manifested in mortal flesh (2 Corinthians 4:8–11). He who raised Jesus will raise them and present them with the addressees (2 Corinthians 4:14)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [bound-contain, test]
+  threadClaims:
+    bound-contain: [c7]
+    test: [c3]
 ---
 
 # 2 Corinthians 4:6–15 — Symbolic Lens

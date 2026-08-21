@@ -106,7 +106,8 @@ projection:
   status: approved
   note: "He who hears the Son's word and believes Him who sent Him has everlasting life, shall not come into judgment, and has passed from death into life (John 5:24). The hour is coming, and now is, when the dead will hear the Son of God and live (John 5:25). All in the graves will hear His voice and come forth, to resurrection of life or of condemnation (John 5:28–29). The Son does nothing of Himself; He judges as He hears, seeking the Father's will (John 5:30)."
   claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [invert, test]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # John 5:24–30 — Symbolic Lens
