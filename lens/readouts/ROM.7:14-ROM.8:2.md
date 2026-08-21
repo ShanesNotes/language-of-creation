@@ -189,7 +189,8 @@ projection:
   status: approved
   note: "The law is spiritual; the speaker is carnal, sold under sin (Romans 7:14). He does not do what he wills, and so agrees the law is good (Romans 7:15–16). Sin dwells in him; a law in his members captivates him (Romans 7:17, 23). He asks who will deliver him from this body of death, thanks God through Jesus Christ, and still states that mind and flesh serve different laws (Romans 7:24–25). There is now no condemnation to those in Christ Jesus; the law of the Spirit of life has made him free (Romans 8:1–2). This span does not decide whether the 7:25 split is ended or relocated."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9]
-  threadIds: [test]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Romans 7:14–8:2 — Symbolic Lens
