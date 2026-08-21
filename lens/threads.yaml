@@ -43,6 +43,7 @@ projectionOperators:
   PHP.2:5-PHP.2:11: [descend-return, invert, test]
   PRO.10:31-PRO.11:12: [invert, test]
   PRO.9:1-PRO.9:11: [bound-contain, invert, test]
+  ROM.7:14-ROM.8:2: [bound-contain, test]
   WIS.3:1-WIS.3:9: [bound-contain, invert, test]
   WIS.4:7-WIS.4:15: [invert, test]
   WIS.5:15-WIS.6:3: [bound-contain, invert, test]
