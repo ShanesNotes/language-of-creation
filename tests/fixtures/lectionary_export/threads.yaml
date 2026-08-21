@@ -1,0 +1,16 @@
+schemaId: loc.lectionary-threads.v1
+additionalWitnesses: {}
+projectionOperators:
+  MAT.10:9-MAT.10:15: [test]
+threads:
+  - id: test
+    label: What a pressure reveals
+    operatorSpine: [test]
+    inclusionRule: Pressure or a question reveals whether a form adheres to its law.
+    excludes: [EXO.20:1-EXO.20:17, GEN.1:1-GEN.1:5, LUK.2:1-LUK.2:7]
+    exemplars: [MAT.10:9-MAT.10:15]
+    nearMisses: [LUK.9:28-LUK.9:36]
+    minPericopes: 3
+    maxCoveragePct: 15
+    valenceFromImagery: false
+    status: stable
