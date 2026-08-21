@@ -79,7 +79,7 @@ threads:
     inclusionRule: An expected value, direction, hierarchy, or register is reversed so a message reaches its receiver or so a ranking is turned.
     excludes: [GEN.1:9-GEN.1:10, EXO.20:1-EXO.20:17, JAS.5:13-JAS.5:20]
     exemplars: [MAT.10:9-MAT.10:15, LUK.6:17-LUK.6:23, 1CO.4:9-1CO.4:16]
-    nearMisses: [ROM.7:14-ROM.8:2, PRO.10:31-PRO.11:12, MRK.16:1-MRK.16:8]
+    nearMisses: [ROM.7:14-ROM.8:2, MRK.16:1-MRK.16:8]
     minPericopes: 3
     maxCoveragePct: 15
     valenceFromImagery: false
