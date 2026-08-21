@@ -1,0 +1,80 @@
+schemaId: loc.lectionary-threads.v1
+additionalWitnesses:
+  day:2026-06-16/d1: [MAT.10:13, ROM.7:23, ROM.7:24, ROM.7:25, ROM.8:2]
+projectionOperators:
+  EXO.24:12-EXO.24:18: [bound-contain]
+  LUK.9:28-LUK.9:36: [bound-contain, test, transgress]
+  MAT.10:9-MAT.10:15: [bound-contain, invert, test]
+  MAT.17:1-MAT.17:9: [bound-contain, descend-return, transgress]
+  ROM.7:14-ROM.8:2: [bound-contain, test]
+threads:
+  - id: bound-contain
+    label: Limits that hold
+    operatorSpine: [bound-contain]
+    inclusionRule: A named limit (place, time, command, vessel, inventory, or spoken identity) is established or kept, and the move stays answerable to that limit.
+    excludes: [GEN.3:1-GEN.3:7, 2SA.11:1-2SA.11:27, DAN.5:1-DAN.5:31]
+    exemplars:
+      - EXO.24:12-EXO.24:18
+      - LUK.9:28-LUK.9:36
+      - MAT.10:9-MAT.10:15
+      - MAT.17:1-MAT.17:9
+    nearMisses: [ROM.7:14-ROM.8:2]
+    minPericopes: 3
+    maxCoveragePct: 15
+    valenceFromImagery: false
+    status: stable
+  - id: descend-return
+    label: Descent and return
+    operatorSpine: [descend-return]
+    inclusionRule: A form enters a lower, dangerous, or dissolving state and comes back as the same form, renewed or restored, inside the span.
+    excludes: [GEN.4:8-GEN.4:16, 2KI.25:1-2KI.25:21, ACT.5:1-ACT.5:11]
+    exemplars: [MAT.17:1-MAT.17:9]
+    nearMisses: [EXO.24:12-EXO.24:18, LUK.9:28-LUK.9:36]
+    minPericopes: 3
+    maxCoveragePct: 15
+    valenceFromImagery: false
+    status: stable
+  - id: invert
+    label: An expected ranking reversed
+    operatorSpine: [invert]
+    inclusionRule: An expected value, direction, hierarchy, or register is reversed so a message reaches its receiver or so a ranking is turned.
+    excludes: [GEN.1:9-GEN.1:10, EXO.20:1-EXO.20:17, JAS.5:13-JAS.5:20]
+    exemplars: [MAT.10:9-MAT.10:15]
+    nearMisses: [ROM.7:14-ROM.8:2]
+    minPericopes: 3
+    maxCoveragePct: 15
+    valenceFromImagery: false
+    status: stable
+  - id: reflect-parody
+    label: A copy that displaces
+    operatorSpine: [reflect-parody]
+    inclusionRule: A form is copied into a pliable medium, the copy is conflated with its source, and the copy is used to displace or attack the source.
+    excludes: [JON.2:1-JON.2:10, DEU.8:1-DEU.8:10, GEN.1:9-GEN.1:10]
+    exemplars: []
+    nearMisses: [LUK.9:28-LUK.9:36, MAT.17:1-MAT.17:9]
+    minPericopes: 3
+    maxCoveragePct: 15
+    valenceFromImagery: false
+    status: stable
+  - id: test
+    label: What a pressure reveals
+    operatorSpine: [test]
+    inclusionRule: Pressure or a question is applied that reveals whether a form adheres to its law.
+    excludes: [GEN.1:1-GEN.1:5, RUT.4:13-RUT.4:22, LUK.2:1-LUK.2:7]
+    exemplars: [ROM.7:14-ROM.8:2, MAT.10:9-MAT.10:15]
+    nearMisses: [LUK.9:28-LUK.9:36]
+    minPericopes: 3
+    maxCoveragePct: 15
+    valenceFromImagery: false
+    status: stable
+  - id: transgress
+    label: A boundary crossed
+    operatorSpine: [transgress]
+    inclusionRule: A boundary is crossed, denied, or redescribed in a way that violates the law defining the relation on either side.
+    excludes: [GEN.1:1-GEN.1:5, EXO.20:1-EXO.20:17, PHI.4:4-PHI.4:9]
+    exemplars: [LUK.9:28-LUK.9:36, MAT.17:1-MAT.17:9]
+    nearMisses: [MAT.10:9-MAT.10:15]
+    minPericopes: 3
+    maxCoveragePct: 15
+    valenceFromImagery: false
+    status: stable
