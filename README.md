@@ -71,4 +71,13 @@ python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py -
 python3 .codex/skills/loc-council-synthesis/scripts/build_council_synthesis.py --chapter N --write
 ```
 
+Approved Lens projections cross into Lectionary through the guarded exporter:
+
+```bash
+python3 tools/export_lectionary.py
+python3 tools/export_lectionary.py --out /tmp/symbolic
+```
+
+The exporter requires a sibling Lectionary checkout because Lectionary owns the trusted JSON Schema, bundled calendars, OSB address space, and `content/tools/symbolic-guard.mjs`. Set `LECTIONARY_ROOT` or pass `--lectionary-root` when it cannot discover that checkout. It validates a temporary export with the Lectionary guard before publishing any target files.
+
 See [AGENTS.md](AGENTS.md) for the full study session reference.

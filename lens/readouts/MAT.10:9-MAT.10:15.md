@@ -78,7 +78,7 @@ moves:
       law: the day of judgment
     discriminators:
       telos: rank that city's judgment as heavier than Sodom and Gomorrah's
-      boundedness: "in the day of judgment" — not now, not by the workers
+      boundedness: '"in the day of judgment" — not now, not by the workers'
       trajectory: ray toward that day
       reference: Sodom and Gomorrah are a comparison, not a script the missionaries enact
     witness: MAT.10:15
@@ -99,7 +99,7 @@ scalePorts:
     status: Sodom is a comparison in a judgment-day saying, not a port of Genesis 19's whole arc into this charge
 resistanceLog:
   unexpressed: This span is instruction, not a narrated journey. No actual house is entered. Sandals and staffs as gear stay inventory; they are not read as cosmic equipment. Sodom and Gomorrah remain a comparison, not a second story told here.
-  counterevidence: "Worthy" is not defined beyond inquiry and the peace-test. The workers do not enact Sodom's fate. Extra tunic and metals are forbidden; the text does not say the workers go unclothed or unpaid — they are worthy of food.
+  counterevidence: '"Worthy" is not defined beyond inquiry and the peace-test. The workers do not enact Sodom''s fate. Extra tunic and metals are forbidden; the text does not say the workers go unclothed or unpaid — they are worthy of food.'
   failedScalePort: Dust is not earth-as-formlessness. Sodom is not a cosmic-formlessness port. Poverty of purse is not Eve-mode by image. Invert is ranking on the day of judgment, not a licensed restorative trick toward a confused receiver.
   falsify: A charge that told them to stock gold, or to destroy the unreceiving city themselves, or that made rejected peace vanish, would revise the reading.
 confidenceLedger:
@@ -132,7 +132,7 @@ confidenceLedger:
     claim: Peace is not spent by rejection; it returns to the sender if the house is not worthy.
     rating: derived
     evidence: [{grade: OSB, ref: MAT.10:13}]
-    inference: "Let your peace return to you" names a recovery, not a loss of the greeting.
+    inference: '"Let your peace return to you" names a recovery, not a loss of the greeting.'
   - id: c7
     claim: The workers' act toward non-reception is departure and dust-shaking; the heavier judgment is reserved to the day of judgment, not enacted by them.
     rating: derived
@@ -144,7 +144,7 @@ confidenceLedger:
     evidence: [{grade: OSB, ref: MAT.10:10}, {grade: OSB, ref: MAT.10:14}]
     inference: Inventory and dust without a second in-span relation; both capped out.
 projection:
-  status: proposed
+  status: approved
   note: "Jesus forbids gold, silver, copper, bag, extra tunic, sandals, and staffs; a worker is worthy of his food (Matthew 10:9–10). In each town they are to inquire who is worthy and stay until they go out (Matthew 10:11). A household greeting of peace rests on a worthy house or returns to the senders (Matthew 10:12–13). Where they are not received, they depart and shake the dust from their feet; a heavier judgment is reserved to the day of judgment, compared with Sodom and Gomorrah (Matthew 10:14–15). Rejected peace is not spent; the workers do not themselves destroy the city."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [bound-contain, test, invert]

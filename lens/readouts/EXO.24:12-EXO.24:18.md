@@ -65,7 +65,7 @@ moves:
       telos: the glory is seen from below
       boundedness: "on the top of the mountain"
       trajectory: undecided — appearance, not consumption of Israel in this span
-      reference: "like a burning fire" — likeness, not identity of the Lord with the fire
+      reference: '"like a burning fire" — likeness, not identity of the Lord with the fire'
     witness: EXO.24:17
   - id: M5
     description: Moses goes into the midst of the cloud and is on the mountain forty days and forty nights
@@ -99,7 +99,7 @@ scalePorts:
 resistanceLog:
   unexpressed: Six days, the seventh day, and forty days and nights remain chronological. They are not read as creation-week or trial-number symbols. Joshua's office and the elders' legal difficulties stay administrative.
   counterevidence: The promised return to the elders (24:14) is not shown. The tablets are promised (24:12) and not handed in this span. Glory "like a burning fire" does not consume Israel here.
-  failedScalePort: Fire is not judgment-by-image. Cloud is not formlessness-by-image. Forty is not a wilderness-trial port. Descend-return is not granted: glory descends, Moses goes up and in, and no return is narrated.
+  failedScalePort: "Fire is not judgment-by-image. Cloud is not formlessness-by-image. Forty is not a wilderness-trial port. Descend-return is not granted: glory descends, Moses goes up and in, and no return is narrated."
   falsify: A close that handed the tablets and returned Moses to the elders inside this span would complete the promised loop; a fire that consumed Israel on the spot would change the telos of the sight.
 confidenceLedger:
   - id: c1
@@ -136,14 +136,14 @@ confidenceLedger:
     claim: The span sets a promised return to the elders that it does not complete; Moses remains in the cloud.
     rating: derived
     evidence: [{grade: OSB, ref: EXO.24:14}, {grade: OSB, ref: EXO.24:18}]
-    inference: "Wait here until we come back" is spoken; the last verb is remaining on the mountain forty days and nights.
+    inference: '"Wait here until we come back" is spoken; the last verb is remaining on the mountain forty days and nights.'
   - id: c8
     claim: The six-and-seventh-day pattern is a creation-week scale port, and the fire is a judgment-form.
     rating: speculative
     evidence: [{grade: OSB, ref: EXO.24:16}, {grade: OSB, ref: EXO.24:17}]
     inference: Chronological numbers and fire-imagery without a second in-span relation; both are capped out.
 projection:
-  status: proposed
+  status: approved
   note: "The Lord calls Moses up the mountain to receive stone tablets written so he may teach them (Exodus 24:12). Joshua goes with him; the elders are told to wait until they come back, with Aaron and Hur (Exodus 24:13–14). The cloud covers the mountain; the glory of God descends; on the seventh day the Lord calls Moses from the cloud (Exodus 24:15–16). Israel sees the Lord's glory like a burning fire on the top (Exodus 24:17). Moses enters the cloud and remains forty days and forty nights (Exodus 24:18). The promised return to the elders is not narrated in this reading."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [bound-contain]
