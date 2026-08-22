@@ -70,7 +70,7 @@ resistanceLog:
   falsify: "A close that made the beloved disciple deathless by Jesus' word, or that dropped Follow Me, would revise the reading."
 confidenceLedger:
   - id: c1
-    claim: After breakfast Jesus asked Simon, son of Jonah, three times whether he loved Him, and three times told him to feed or tend His lambs and sheep; Peter was grieved at the third asking.
+    claim: After breakfast Jesus asked Simon, son of Jonah, three times whether he loved Him; each time Peter answered, Lord, You know that I love You, and each time Jesus told him to feed or tend His lambs and sheep; Peter was grieved at the third asking.
     rating: attested
     evidence: [{grade: OSB, ref: JHN.21:15}, {grade: OSB, ref: JHN.21:16}, {grade: OSB, ref: JHN.21:17}]
     inference: null
@@ -108,7 +108,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "After breakfast Jesus asked Simon, son of Jonah, three times whether he loved Him, and three times told him to feed or tend His lambs and sheep; Peter was grieved at the third asking. The brethren's saying that the disciple would not die displaces what was spoken; the text restores the conditional remain and the charge Follow Me. When old, another will carry him where he does not wish, signifying the death by which he would glorify God; Follow Me (John 21:18–19)."
+  note: "After breakfast Jesus asked Simon, son of Jonah, three times whether he loved Him; each time Peter answered, Lord, You know that I love You, and each time Jesus told him to feed or tend His lambs and sheep; Peter was grieved at the third asking. The brethren's saying that the disciple would not die displaces what was spoken; the text restores the conditional remain and the charge Follow Me. When old, another will carry him where he does not wish, signifying the death by which he would glorify God; Follow Me (John 21:18–19)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [test]
   threadClaims:
@@ -171,7 +171,7 @@ projection:
 
 | claim | rating | evidence | inference or limitation |
 |---|---|---|---|
-| After breakfast Jesus asked Simon, son of Jonah, three times whether he loved Him, and three times told him to feed or tend His lambs and sheep; Peter was grieved at the third asking. | attested | JHN.21:15, JHN.21:16, JHN.21:17 | Direct |
+| After breakfast Jesus asked Simon, son of Jonah, three times whether he loved Him; each time Peter answered, Lord, You know that I love You, and each time Jesus told him to feed or tend His lambs and sheep; Peter was grieved at the third asking. | attested | JHN.21:15, JHN.21:16, JHN.21:17 | Direct |
 | When Peter was younger he girded himself and walked where he wished; when old another will gird him and carry him where he does not wish; this signified by what death he would glorify God; Jesus said, Follow Me. | attested | JHN.21:18, JHN.21:19 | Direct |
 | Peter, seeing the disciple whom Jesus loved following, asked, what about this man; Jesus said, If I will that he remain till I come, what is that to you? You follow Me. | attested | JHN.21:20, JHN.21:21, JHN.21:22 | Direct |
 | A saying went out that this disciple would not die; yet Jesus did not say he would not die, but If I will that he remain till I come, what is that to you. | attested | JHN.21:23 | Direct |
