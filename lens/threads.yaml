@@ -1466,6 +1466,7 @@ threads:
   - EPH.2:4-EPH.2:10
   - ACT.12:12-ACT.12:17
   - EXO.14:15-EXO.14:29
+  - EXO.13:20-EXO.15:19
   minPericopes: 3
   maxCoveragePct: 15
   valenceFromImagery: false
@@ -1485,8 +1486,6 @@ threads:
   - LUK.1:39-LUK.1:56
   - MAT.20:1-MAT.20:16
   - MRK.8:34-MRK.9:1
-  - ACT.2:1-ACT.2:11
-  - DAN.2:31-DAN.2:45
   nearMisses:
   - ROM.7:14-ROM.8:2
   - MRK.16:1-MRK.16:8
@@ -1506,6 +1505,9 @@ threads:
   - MAT.28:1-MAT.28:20
   - ACT.12:25-ACT.13:12
   - ACT.10:34-ACT.10:43
+  - ACT.14:6-ACT.14:18
+  - ACT.2:1-ACT.2:11
+  - DAN.2:31-DAN.2:45
   minPericopes: 3
   maxCoveragePct: 15
   valenceFromImagery: false
@@ -1571,6 +1573,11 @@ threads:
   - ISA.6:1-ISA.6:12
   - LUK.1:24-LUK.1:38
   - ACT.8:18-ACT.8:25
+  - 2KI.2:1-2KI.2:14
+  - 2KI.2:6-2KI.2:14
+  - 1KI.17:1-1KI.17:23
+  - 1KI.17:8-1KI.17:24
+  - 1KI.18:30-1KI.18:39
   minPericopes: 3
   maxCoveragePct: 15
   valenceFromImagery: false

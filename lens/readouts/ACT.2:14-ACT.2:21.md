@@ -109,17 +109,12 @@ confidenceLedger:
     rating: attested
     evidence: [{grade: OSB, ref: 'ACT.2:20'}]
     inference: null
-  - id: c7
-    claim: "The cited speech says it shall come to pass that whoever calls on the name of the LORD."
-    rating: attested
-    evidence: [{grade: OSB, ref: 'ACT.2:21'}]
-    inference: null
 textDefects:
   []
 projection:
   status: approved
-  note: "Peter stands up with the eleven, raises his voice, and tells men of Judea and all who dwell in Jerusalem to let this be known and to heed his words (Acts 2:14). Peter says these are not drunk, as you suppose, since it is only the third hour of the day (Acts 2:15). Peter says this is what was spoken by the prophet Joel (Acts 2:16). The cited speech has God showing wonders in heaven above and signs in the earth beneath: blood and fire and vapor of smoke (Acts 2:19). The cited speech says it shall come to pass that whoever calls on the name of the LORD (Acts 2:21)."
-  claimIds: [c1, c2, c3, c4, c5, c6, c7]
+  note: "Peter stands up with the eleven, raises his voice, and tells men of Judea and all who dwell in Jerusalem to let this be known and to heed his words (Acts 2:14). Peter says these are not drunk, as you suppose, since it is only the third hour of the day (Acts 2:15). Peter says this is what was spoken by the prophet Joel (Acts 2:16). The cited speech has God showing wonders in heaven above and signs in the earth beneath: blood and fire and vapor of smoke (Acts 2:19)."
+  claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: []
   threadClaims: {}
 ---
@@ -183,4 +178,3 @@ projection:
 | The cited speech has God saying that in the last days he will pour out of his Spirit on all flesh, that sons and daughters shall prophesy, young men see visions, and old men dream dreams, and that he will pour out his Spirit on his menservants and maidservants in those days and they shall prophesy. | attested | ACT.2:17, ACT.2:18 | Direct |
 | The cited speech has God showing wonders in heaven above and signs in the earth beneath: blood and fire and vapor of smoke. | attested | ACT.2:19 | Direct |
 | The cited speech has the sun turned into darkness and the moon into blood before the coming of the great and awesome day of the LORD. | attested | ACT.2:20 | Direct |
-| The cited speech says it shall come to pass that whoever calls on the name of the LORD. | attested | ACT.2:21 | Direct |

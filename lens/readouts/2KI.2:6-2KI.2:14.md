@@ -135,9 +135,8 @@ projection:
   status: approved
   note: "Elisha's seeing of the taking-up meets the condition Elijah set for the double portion of his spirit to be upon Elisha. Elijah tells Elisha to stay because the Lord sent him on to the Jordan, but Elisha swears he will not leave him, and both go on (2 Kings 2:6). Fifty sons of the prophets stand facing them at a distance while the two stand by the Jordan (2 Kings 2:7). Elijah strikes the water with his rolled mantle; the water divides this way and that; the two cross on dry ground (2 Kings 2:8). During the crossing Elisha asks a double portion of Elijah's spirit (2 Kings 2:9)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10]
-  threadIds: [test]
-  threadClaims:
-    test: [c10]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # 2 Kings 2:6–14 — Symbolic Lens

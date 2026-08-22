@@ -119,20 +119,14 @@ confidenceLedger:
     rating: attested
     evidence: [{grade: OSB, ref: '1KI.18:39'}]
     inference: null
-  - id: c11
-    claim: "Elijah asks the Lord to answer this day with fire so the people know He is God; fire consumes the offering and they say, Truly the Lord is God."
-    rating: derived
-    evidence: [{grade: OSB, ref: '1KI.18:32'}, {grade: OSB, ref: '1KI.18:33'}, {grade: OSB, ref: '1KI.18:34'}, {grade: OSB, ref: '1KI.18:35'}]
-    inference: "18:32–33 ask for a fire-answer so the people know; 18:34–35 the fire falls and they confess He is God."
 textDefects:
   []
 projection:
   status: approved
-  note: "Elijah asks the Lord to answer this day with fire so the people know He is God; fire consumes the offering and they say, Truly the Lord is God. Elijah has four pots of water poured on the whole burnt offering and the unlit firewood, then a second time and a third time (1 Kings 18:30). The water ran all about the altar, and the furrow became filled with water (1 Kings 18:31). The people seized the prophets of Baal; Elijah brought them down to the Brook Kishon and slaughtered them (1 Kings 18:36)."
-  claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c11]
-  threadIds: [test]
-  threadClaims:
-    test: [c11]
+  note: "Elijah has four pots of water poured on the whole burnt offering and the unlit firewood, then a second time and a third time (1 Kings 18:30). The water ran all about the altar, and the furrow became filled with water (1 Kings 18:31). The people seized the prophets of Baal; Elijah brought them down to the Brook Kishon and slaughtered them (1 Kings 18:36)."
+  claimIds: [c1, c2, c3, c4, c5, c6, c7, c8]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # 1 Kings 18:30–39 — Symbolic Lens
@@ -200,4 +194,3 @@ projection:
 | The people seized the prophets of Baal; Elijah brought them down to the Brook Kishon and slaughtered them. | attested | 1KI.18:36 | Direct |
 | Elijah tells Ahab to go up, eat and drink, for there is a sound of rain; Ahab goes up to eat and drink, and Elijah goes up to the top of Carmel and bows with his face between his knees. | attested | 1KI.18:37, 1KI.18:38 | Direct |
 | The servant looked toward the sea and said, 'There is nothing'; Elijah said, 'Go again seven times, and return to me seven times.' | attested | 1KI.18:39 | Direct |
-| Elijah asks the Lord to answer this day with fire so the people know He is God; fire consumes the offering and they say, Truly the Lord is God. | derived | 1KI.18:32, 1KI.18:33, 1KI.18:34, 1KI.18:35 | 18:32–33 ask for a fire-answer so the people know; 18:34–35 the fire falls and they confess He is God. |

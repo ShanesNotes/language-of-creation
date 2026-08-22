@@ -159,9 +159,8 @@ projection:
   status: approved
   note: "Elisha meets Elijah’s stated seeing-condition for the double portion, though the narrator never restates that the portion was given. As the time came to be for the Lord to take up Elijah into heaven by a whirlwind, Elijah and Elisha went from Gilgal (2 Kings 2:1). Elisha answers Elijah’s stay-here requests with “As the Lord lives, and as your soul lives, I will not leave you!” and they go on to Bethel, Jericho, and the Jordan (2 Kings 2:2–6). Fifty men of the sons of the prophets stand facing them at a distance while the two stand by the Jordan (2 Kings 2:7)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12]
-  threadIds: [test]
-  threadClaims:
-    test: [c12]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # 2 Kings 2:1–14 — Symbolic Lens

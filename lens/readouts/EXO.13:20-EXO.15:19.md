@@ -177,23 +177,17 @@ confidenceLedger:
     rating: derived
     evidence: [{grade: OSB, ref: 'EXO.14:22'}, {grade: OSB, ref: 'EXO.14:29'}, {grade: OSB, ref: 'EXO.15:19'}]
     inference: "14:22 and 14:29 name the waters as a wall; 15:19 still has Israel walking on dry ground in the midst of the sea."
-  - id: c17
-    claim: "Israel went into the midst of the sea on dry ground, and the Lord saved them that day; they saw the Egyptians dead on the seashore."
-    rating: derived
-    evidence: [{grade: OSB, ref: 'EXO.14:22'}, {grade: OSB, ref: 'EXO.14:30'}]
-    inference: "14:22 they go into the midst; 14:30 the Lord saved them that day and they saw the Egyptians dead on the seashore."
 textDefects:
   - ref: EXO.14:1
     kind: split
     note: "Stored English opens mid-clause without a speaker line and repeats the camping instruction completed in EXO.14:2."
 projection:
   status: approved
-  note: "The waters were a wall to Israel on their right and left, and at the close they still walked on dry ground in the midst of the sea. Israel went into the midst of the sea on dry ground, and the Lord saved them that day; they saw the Egyptians dead on the seashore. God led Israel by a pillar of cloud by day and a pillar of fire by night, and those pillars did not depart from before all the people (Exodus 13:21–22). When Pharaoh drew near, Israel was very afraid, cried out to the Lord, and said it was better to serve the Egyptians than to die in the desert (Exodus 14:10–12)."
-  claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c16, c17]
-  threadIds: [bound-contain, descend-return]
+  note: "The waters were a wall to Israel on their right and left, and at the close they still walked on dry ground in the midst of the sea. God led Israel by a pillar of cloud by day and a pillar of fire by night, and those pillars did not depart from before all the people (Exodus 13:21–22). When Pharaoh drew near, Israel was very afraid, cried out to the Lord, and said it was better to serve the Egyptians than to die in the desert (Exodus 14:10–12)."
+  claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c16]
+  threadIds: [bound-contain]
   threadClaims:
     bound-contain: [c16]
-    descend-return: [c17]
 ---
 
 # Exodus 13:20–15:19 — Symbolic Lens
@@ -294,4 +288,3 @@ projection:
 | They sang, Bring them in and plant them in the mountain of their inheritance, and The Lord reigns forever and ever and ever. | attested | EXO.15:17, EXO.15:18 | Direct |
 | The closing verse says Pharaoh's horses went with his chariots and horsemen into the sea, the Lord brought back the waters of the sea upon them, and the children of Israel walked on dry ground in the midst of the sea. | attested | EXO.15:19 | Direct |
 | The waters were a wall to Israel on their right and left, and at the close they still walked on dry ground in the midst of the sea. | derived | EXO.14:22, EXO.14:29, EXO.15:19 | 14:22 and 14:29 name the waters as a wall; 15:19 still has Israel walking on dry ground in the midst of the sea. |
-| Israel went into the midst of the sea on dry ground, and the Lord saved them that day; they saw the Egyptians dead on the seashore. | derived | EXO.14:22, EXO.14:30 | 14:22 they go into the midst; 14:30 the Lord saved them that day and they saw the Egyptians dead on the seashore. |

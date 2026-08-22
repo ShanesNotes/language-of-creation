@@ -99,11 +99,11 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The Lord will send a famine across the land, not a famine of bread nor a thirst for water, but famine to hear the words of the Lord. In that day, says the Lord God, the sun will set at noon, and the light of day will grow dark over the land (Amos 8:9). The Lord will turn your feasts into mourning and all your songs into lamentation, place sackcloth on every waist, and make every head bald (Amos 8:10). They shall be as one mourning a beloved one, and those with them as a day of grief (Amos 8:10). The waters will be unsettled as far as the sea (Amos 8:12)."
+  note: "The Lord will turn your feasts into mourning and all your songs into lamentation, place sackcloth on every waist, and make every head bald. In that day, says the Lord God, the sun will set at noon, and the light of day will grow dark over the land (Amos 8:9). The Lord will send a famine across the land, not a famine of bread nor a thirst for water, but famine to hear the words of the Lord (Amos 8:11). They shall be as one mourning a beloved one, and those with them as a day of grief (Amos 8:10). The waters will be unsettled as far as the sea (Amos 8:12)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [invert]
   threadClaims:
-    invert: [c4]
+    invert: [c2]
 ---
 
 # Amos 8:9–12 — Symbolic Lens

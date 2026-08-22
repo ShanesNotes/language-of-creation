@@ -82,7 +82,7 @@ confidenceLedger:
     evidence: [{grade: OSB, ref: '1JN.4:6'}]
     inference: null
   - id: c7
-    claim: "The confession that Jesus Christ has come in the flesh is the question that carries out the command to test the spirits, whether they are of God."
+    claim: "The confession that Jesus Christ has come in the flesh is the criterion that carries out the command to test the spirits, whether they are of God."
     rating: derived
     evidence: [{grade: OSB, ref: '1JN.4:1'}, {grade: OSB, ref: '1JN.4:2'}]
     inference: "After the command to test spirits whether they are of God, the next sentence supplies 'By this you know the Spirit of God' as that confession-mark."
@@ -90,7 +90,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The confession that Jesus Christ has come in the flesh is the question that carries out the command to test the spirits, whether they are of God. The Beloved are told not to believe every spirit but to test the spirits, whether they are of God, because many false prophets have gone out into the world (1 John 4:1). Every spirit that confesses that Jesus Christ has come in the flesh is of God (1 John 4:2). Every spirit that does not confess that Jesus Christ has come in the flesh is not of God, and this is the spirit of the Antichrist, already in the world (1 John 4:3)."
+  note: "The confession that Jesus Christ has come in the flesh is the criterion that carries out the command to test the spirits, whether they are of God. The Beloved are told not to believe every spirit but to test the spirits, whether they are of God, because many false prophets have gone out into the world (1 John 4:1). Every spirit that confesses that Jesus Christ has come in the flesh is of God (1 John 4:2). Every spirit that does not confess that Jesus Christ has come in the flesh is not of God, and this is the spirit of the Antichrist, already in the world (1 John 4:3)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [test]
   threadClaims:
@@ -154,4 +154,4 @@ projection:
 | The little children are of God and have overcome them, because He who is in them is greater than he who is in the world. | attested | 1JN.4:4 | Direct |
 | They are of the world, therefore they speak as of the world, and the world hears them. | attested | 1JN.4:5 | Direct |
 | We are of God; he who knows God hears us, and he who is not of God does not hear us; by this we know the spirit of truth and the spirit of error. | attested | 1JN.4:6 | Direct |
-| The confession that Jesus Christ has come in the flesh is the question that carries out the command to test the spirits, whether they are of God. | derived | 1JN.4:1, 1JN.4:2 | After the command to test spirits whether they are of God, the next sentence supplies 'By this you know the Spirit of God' as that confession-mark. |
+| The confession that Jesus Christ has come in the flesh is the criterion that carries out the command to test the spirits, whether they are of God. | derived | 1JN.4:1, 1JN.4:2 | After the command to test spirits whether they are of God, the next sentence supplies 'By this you know the Spirit of God' as that confession-mark. |

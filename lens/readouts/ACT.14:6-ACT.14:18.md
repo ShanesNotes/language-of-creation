@@ -126,9 +126,8 @@ projection:
   status: approved
   note: "The apostles' insistence that they are men of the same nature answers the crowd's claim that gods have come down in the likeness of men, reasserting a creaturely distinction the naming had erased. They became aware of it and fled to Lystra and Derbe, cities of Lycaonia, and to the surrounding region, and were preaching the gospel there (Acts 14:6–7). In Lystra a man without strength in his feet, a cripple from his mother's womb who had never walked, heard Paul speaking (Acts 14:8–9). They called Barnabas Zeus and Paul Hermes, because he was the chief speaker (Acts 14:12)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c11]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Acts 14:6–18 — Symbolic Lens

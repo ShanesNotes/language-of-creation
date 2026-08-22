@@ -9,7 +9,7 @@ historicalArc:
   actors: "the Lord, Moses, Aaron and his sons, the children of Israel"
   sequence: "The Lord speaks to Moses and, on the first day of the first month, the new moon, tells him to set up the tabernacle of testimony; Moses is to put the ark of the testimony in it and cover the ark with the veil, bring in the table and its offering and the lamp-stand and its lamps, set the gold incense altar before the ark and put up the door veil, and set the burnt-offering altar before the door; he is to put a cover over the tabernacle and consecrate everything pertaining to it, then anoint the tabernacle, its utensils, and the burnt-offering altar so they are holy and the altar most holy; he is to bring Aaron and his sons to the doors, wash them with water, put the holy garments on Aaron and anoint him to minister as priest, put garments on the sons, and anoint them as their father for an everlasting priesthood throughout their generations; Moses does according to all the Lord commanded him; in the first month of the second year after their departure from Egypt, on the first day of the month, the tabernacle is set up; Moses sets up the tabernacle with capitals, bars, and posts, spreads the curtains and puts the upper veil on it, puts the testimonies into the ark and inserts its poles, brings the ark in and hangs the covering veil to partition it off, places the table on the north outside the veil with the offertory bread, the lamp-stand on the south with its lamps before the Lord, the gold altar in front of the veil with the incense compound, and the burnt-offering altar before the doors, then sets the court all around and finishes all the work; the cloud covers the tabernacle of testimony and the Lord’s glory fills it, and Moses is not able to enter because the cloud overshadowed it; whenever the cloud ascended from the tabernacle, Israel prepared to depart with their belongings, but if it did not ascend they did not prepare until it did; throughout all their journeys, before all Israel, the cloud was above the tabernacle by day and fire over it by night"
   norms: "The Lord commands the dated setup, the named placements, the anointing, and the priestly washing and vesting; Moses does according to all the Lord commanded him, and later steps repeat “as the Lord commanded Moses”; anointing consecrates the tabernacle and utensils as holy and the burnt-offering altar as most holy; Aaron’s house is anointed to minister as priests, and their anointing is an everlasting priesthood throughout their generations; Israel does not prepare to depart until the cloud ascended"
-  ending: "The stored span closes with the cloud above the tabernacle by day and fire over it by night throughout Israel’s journeys, Moses still not able to enter the filled tent; verses 33–35 are not shown"
+  ending: "The span closes with the cloud above the tabernacle by day and fire over it by night throughout Israel’s journeys, Moses still not able to enter the filled tent"
 moves:
   - id: M1
     description: "command Moses to set up and anoint the tabernacle of testimony and to wash, vest, and anoint Aaron and his sons as priests"
@@ -139,11 +139,6 @@ confidenceLedger:
     rating: attested
     evidence: [{grade: OSB, ref: 'EXO.40:32'}]
     inference: null
-  - id: c16
-    claim: "The tabernacle of testimony is filled with the Lord's glory, and the cloud remains above that tabernacle through the span's close."
-    rating: derived
-    evidence: [{grade: OSB, ref: 'EXO.40:28'}, {grade: OSB, ref: 'EXO.40:32'}]
-    inference: "40:28 the tabernacle is filled with the Lord's glory; 40:32 the cloud is still above the tabernacle by day, and fire over it by night."
 textDefects:
   - ref: EXO.40:33
     kind: missing
@@ -156,11 +151,10 @@ textDefects:
     note: "verse absent from scripture.db"
 projection:
   status: approved
-  note: "The tabernacle of testimony is filled with the Lord's glory, and the cloud remains above that tabernacle through the span's close. On the first day of the first month, the new moon, the Lord commands Moses to set up the tabernacle of testimony (Exodus 40:1–2). Moses is to put the ark of the testimony in the tabernacle and cover the ark with the veil (Exodus 40:3). Anointing consecrates the tabernacle and everything in it as holy, and the altar of burnt offerings as most holy (Exodus 40:8–9). Thus Moses did; according to all the Lord commanded him, so he did (Exodus 40:14)."
-  claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c16]
-  threadIds: [bound-contain]
-  threadClaims:
-    bound-contain: [c16]
+  note: "On the first day of the first month, the new moon, the Lord commands Moses to set up the tabernacle of testimony (Exodus 40:1–2). Moses is to put the ark of the testimony in the tabernacle and cover the ark with the veil (Exodus 40:3). Anointing consecrates the tabernacle and everything in it as holy, and the altar of burnt offerings as most holy (Exodus 40:8–9). Thus Moses did; according to all the Lord commanded him, so he did (Exodus 40:14)."
+  claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Exodus 40:1–35 — Symbolic Lens
@@ -189,7 +183,7 @@ projection:
 
 **Explicit norms and causes:** The Lord commands the dated setup, the named placements, the anointing, and the priestly washing and vesting; Moses does according to all the Lord commanded him, and later steps repeat “as the Lord commanded Moses”; anointing consecrates the tabernacle and utensils as holy and the burnt-offering altar as most holy; Aaron’s house is anointed to minister as priests, and their anointing is an everlasting priesthood throughout their generations; Israel does not prepare to depart until the cloud ascended
 
-**Ending or unresolved state:** The stored span closes with the cloud above the tabernacle by day and fire over it by night throughout Israel’s journeys, Moses still not able to enter the filled tent; verses 33–35 are not shown
+**Ending or unresolved state:** The span closes with the cloud above the tabernacle by day and fire over it by night throughout Israel’s journeys, Moses still not able to enter the filled tent
 
 ## Symbolic Readout
 
@@ -230,4 +224,3 @@ projection:
 | Moses was not able to enter the tabernacle of testimony because the cloud overshadowed it, and the glory of the Lord filled the tabernacle. | attested | EXO.40:29 | Direct |
 | Whenever the cloud ascended from the tabernacle, the children of Israel prepared to depart with their belongings; if the cloud did not ascend, they did not prepare to depart until the cloud ascended. | attested | EXO.40:30, EXO.40:31 | Direct |
 | Before all Israel, throughout all their journeys, the cloud was above the tabernacle by day, and fire was over it by night. | attested | EXO.40:32 | Direct |
-| The tabernacle of testimony is filled with the Lord's glory, and the cloud remains above that tabernacle through the span's close. | derived | EXO.40:28, EXO.40:32 | 40:28 the tabernacle is filled with the Lord's glory; 40:32 the cloud is still above the tabernacle by day, and fire over it by night. |

@@ -180,10 +180,9 @@ projection:
   status: approved
   note: "The same child who had no breath left in him cried out after Elijah called for his soul to come back, and was given living to his mother. After the child had no breath and she charged Elijah with killing her son, she said she now knows he is a man of God, and the word of the Lord in his mouth is the truth. The bin of flour was not used up, and the jar of oil did not run dry, according to the word the Lord spoke by Elijah (1 Kings 17:12). Obadiah took a hundred prophets and hid them, fifty to a cave, and fed them with bread and water (1 Kings 17:24)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16, c17, c20, c21]
-  threadIds: [descend-return, test]
+  threadIds: [descend-return]
   threadClaims:
     descend-return: [c20]
-    test: [c21]
 ---
 
 # 1 Kings 17:8–24 — Symbolic Lens

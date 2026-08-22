@@ -136,9 +136,8 @@ projection:
   status: approved
   note: "The hearers' expectation that Galilean speakers would not be understood in the nations' birth languages is reversed: each hears in his own language the wonderful works of God. When the Day of Pentecost had fully come, they were all with one accord in one place (Acts 2:1). A sound from heaven as of a rushing mighty wind filled the whole house where they were sitting (Acts 2:2). Divided tongues as of fire appeared to them, and one sat upon each of them (Acts 2:3). They were all filled with the Holy Spirit and began to speak with other tongues, as the Spirit gave them utterance (Acts 2:4)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c11]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c11]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Acts 2:1–11 — Symbolic Lens

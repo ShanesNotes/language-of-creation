@@ -142,9 +142,8 @@ projection:
   status: approved
   note: "The expected ranking of the great standing image is reversed: a stone cut without hands grinds it to powder and becomes a mountain filling all the earth. The king saw one great image, very large, excellent in appearance, standing before him, and its vision was fearful (Daniel 2:31). The image had a head of fine gold; hands, chest, and arms of silver; stomach and thighs of copper; legs of iron; and feet partly iron and partly clay (Daniel 2:32–33). A stone cut out of a mountain without hands struck the image on its feet of iron and clay and ground them to powder (Daniel 2:34)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c14]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c14]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Daniel 2:31–45 — Symbolic Lens
