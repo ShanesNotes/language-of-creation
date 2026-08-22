@@ -104,7 +104,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "He commands them to love one another; the world hates them because He chose them out of it, as it hated Him first (John 15:17–19). A servant is not greater than his master; if they persecuted Him they will persecute them (John 15:20). They have seen and hated both Him and the Father without cause (John 15:24–25). The Helper will testify; they will bear witness (John 15:26–27). They will be put out of the synagogues; whoever kills them will think he offers God service (John 16:2)."
+  note: "Killing is ranked as an offering in the killers' thought; that ranking is the warning's point, not the text's endorsement. He commands them to love one another; the world hates them because He chose them out of it, as it hated Him first (John 15:17–19). A servant is not greater than his master; if they persecuted Him they will persecute them (John 15:20). They have seen and hated both Him and the Father without cause (John 15:24–25). The Helper will testify; they will bear witness (John 15:26–27)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: []
   threadClaims: {}

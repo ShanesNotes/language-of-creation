@@ -91,7 +91,7 @@ textDefects:
     note: stored English reads aspectacle
 projection:
   status: approved
-  note: "God has displayed the apostles last, as men condemned to death, a spectacle to the world, to angels and to men (1 Corinthians 4:9). They are fools, weak, and dishonored, while the addressees are called wise, strong, and distinguished (1 Corinthians 4:10). To this hour they hunger and are beaten; being reviled, they bless (1 Corinthians 4:11–12). He writes not to shame but to warn them as children begotten through the gospel: imitate me (1 Corinthians 4:14–16)."
+  note: "Expected honor of apostleship is reversed: they are last and spectacle, while the addressees are called wise and distinguished. God has displayed the apostles last, as men condemned to death, a spectacle to the world, to angels and to men (1 Corinthians 4:9). They are fools, weak, and dishonored, while the addressees are called wise, strong, and distinguished (1 Corinthians 4:10). To this hour they hunger and are beaten; being reviled, they bless (1 Corinthians 4:11–12). He writes not to shame but to warn them as children begotten through the gospel: imitate me (1 Corinthians 4:14–16)."
   claimIds: [c1, c2, c3, c4, c5]
   threadIds: [invert]
   threadClaims:

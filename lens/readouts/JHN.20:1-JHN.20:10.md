@@ -108,7 +108,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Mary Magdalene went to the tomb early, saw the stone taken away, and told Peter and the other disciple that the Lord had been taken, location unknown (John 20:1–2). They ran; Peter went in and saw the linen cloths and the handkerchief folded apart; the other disciple went in, saw, and believed (John 20:4–8). As yet they did not know the Scripture that He must rise from the dead, and they went away to their homes (John 20:9–10)."
+  note: "Belief here is attached to seeing the linen, while the Scripture of rising is still not known; the Lord is not seen. Mary Magdalene went to the tomb early, saw the stone taken away, and told Peter and the other disciple that the Lord had been taken, location unknown (John 20:1–2). They ran; Peter went in and saw the linen cloths and the handkerchief folded apart; the other disciple went in, saw, and believed (John 20:4–8). As yet they did not know the Scripture that He must rise from the dead, and they went away to their homes (John 20:9–10)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: []
   threadClaims: {}

@@ -89,7 +89,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "All things have been delivered to the Son by the Father; no one knows the Son except the Father, nor the Father except the Son and the one to whom the Son wills to reveal Him (Matthew 11:27). He calls the laboring and heavy laden to come, and He will give them rest (Matthew 11:28). They are to take His yoke and learn from Him, for He is gentle and lowly in heart; His yoke is easy and His burden light (Matthew 11:29–30)."
+  note: "The expected pairing of a yoke with heaviness is reversed: those already heavy laden are promised rest under an easy yoke. All things have been delivered to the Son by the Father; no one knows the Son except the Father, nor the Father except the Son and the one to whom the Son wills to reveal Him (Matthew 11:27). He calls the laboring and heavy laden to come, and He will give them rest (Matthew 11:28). They are to take His yoke and learn from Him, for He is gentle and lowly in heart; His yoke is easy and His burden light (Matthew 11:29–30)."
   claimIds: [c1, c2, c3, c4, c5]
   threadIds: [invert]
   threadClaims:

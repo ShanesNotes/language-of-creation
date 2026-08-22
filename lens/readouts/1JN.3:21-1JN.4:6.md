@@ -104,7 +104,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "If our heart does not condemn us, we have confidence toward God (1 John 3:21). His commandment is to believe on the name of His Son Jesus Christ and love one another (1 John 3:23). Do not believe every spirit; test the spirits (1 John 4:1). Every spirit that confesses Jesus Christ has come in the flesh is of God; the spirit that does not is the spirit of the Antichrist, already in the world (1 John 4:2–3). He who is in you is greater than he who is in the world; by hearing, the spirit of truth and of error is known (1 John 4:4–6)."
+  note: "Do not believe every spirit, but test the spirits, whether they are of God, because many false prophets have gone out into the world. The false-prophet spirit occupies speech-about-God without the flesh-confession; testing is the named discriminator, not imagery. If our heart does not condemn us, we have confidence toward God (1 John 3:21). His commandment is to believe on the name of His Son Jesus Christ and love one another (1 John 3:23). He who is in you is greater than he who is in the world; by hearing, the spirit of truth and of error is known (1 John 4:4–6)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [test]
   threadClaims:

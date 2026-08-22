@@ -110,7 +110,7 @@ textDefects:
     note: "app 20:16 is Mary's gardener speech (standard 20:15b); the naming Mary / Rabboni of standard 20:16 is absent"
 projection:
   status: approved
-  note: "Mary stood weeping at the tomb, saw two angels where the body had lain, and said they had taken her Lord (John 20:11–13). She turned, saw Jesus, did not know Him, and supposed a gardener (John 20:14–15). He said, Do not cling to Me, for I have not yet ascended; go tell the brethren He is ascending to His Father and theirs (John 20:17). She told the disciples she had seen the Lord (John 20:18)."
+  note: "He is present to be seen, yet not to be held; the ascent remains future, so the return is not closed as a remaining. Mary stood weeping at the tomb, saw two angels where the body had lain, and said they had taken her Lord (John 20:11–13). She turned, saw Jesus, did not know Him, and supposed a gardener (John 20:14–15). He said, Do not cling to Me, for I have not yet ascended; go tell the brethren He is ascending to His Father and theirs (John 20:17). She told the disciples she had seen the Lord (John 20:18)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: []
   threadClaims: {}

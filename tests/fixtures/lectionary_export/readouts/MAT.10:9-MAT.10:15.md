@@ -34,7 +34,7 @@ resistanceLog:
   falsify: A command to remain in every house would overturn the stated test.
 projection:
   status: approved
-  note: The workers inquire who is worthy, greet the house, and let peace rest or return.
+  note: The house's reception determines whether the workers' peace rests there or returns. The workers inquire who is worthy, greet the house, and let peace rest or return.
   claimIds: [c2, c1]
   threadIds: [test]
   threadClaims:

@@ -99,7 +99,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The gospel Paul preached is not according to man, nor received from man, but through the revelation of Jesus Christ (Galatians 1:11–12). He had persecuted the church; when God revealed His Son in him, he did not confer with flesh and blood nor go up at once to Jerusalem, but went to Arabia and returned to Damascus (Galatians 1:13–17). After three years he saw Peter in Jerusalem fifteen days, and none of the other apostles except James, the Lord's brother (Galatians 1:18–19)."
+  note: "The gospel's source is ranked off man and off immediate conferral, even though a later bounded visit to Peter is told. The gospel Paul preached is not according to man, nor received from man, but through the revelation of Jesus Christ (Galatians 1:11–12). He had persecuted the church; when God revealed His Son in him, he did not confer with flesh and blood nor go up at once to Jerusalem, but went to Arabia and returned to Damascus (Galatians 1:13–17). After three years he saw Peter in Jerusalem fifteen days, and none of the other apostles except James, the Lord's brother (Galatians 1:18–19)."
   claimIds: [c1, c2, c3, c4, c5]
   threadIds: []
   threadClaims: {}

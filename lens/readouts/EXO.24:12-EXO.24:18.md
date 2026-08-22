@@ -144,7 +144,7 @@ confidenceLedger:
     inference: Chronological numbers and fire-imagery without a second in-span relation; both are capped out.
 projection:
   status: approved
-  note: "The Lord calls Moses up the mountain to receive stone tablets written so he may teach them (Exodus 24:12). Joshua goes with him; the elders are told to wait until they come back, with Aaron and Hur (Exodus 24:13–14). The cloud covers the mountain; the glory of God descends; on the seventh day the Lord calls Moses from the cloud (Exodus 24:15–16). Israel sees the Lord's glory like a burning fire on the top (Exodus 24:17). Moses enters the cloud and remains forty days and forty nights (Exodus 24:18). The promised return to the elders is not narrated in this reading."
+  note: "Moses went into the midst of the cloud and was on the mountain forty days and forty nights. The named purpose of the ascent is the written tablets for teaching, not the fire-sight from below. The span sets a promised return to the elders that it does not complete; Moses remains in the cloud. The Lord calls Moses up the mountain to receive stone tablets written so he may teach them (Exodus 24:12). Joshua goes with him; the elders are told to wait until they come back, with Aaron and Hur (Exodus 24:13–14). Israel sees the Lord's glory like a burning fire on the top (Exodus 24:17)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [bound-contain]
   threadClaims:

@@ -104,7 +104,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The sanctifier and the sanctified are all of one; He is not ashamed to call them brethren (Hebrews 2:11). The children partook of flesh and blood; He shared the same, that through death He might destroy the devil and release those bound by fear of death (Hebrews 2:14–15). He gives aid to Abraham's seed, not to angels (Hebrews 2:16). Having suffered, being tempted, He is able to aid those who are tempted (Hebrews 2:18)."
+  note: "The sharing of flesh and blood is for a path through death that aims at the devil's destruction and the bound's release, not for aid to angels. The sanctifier and the sanctified are all of one; He is not ashamed to call them brethren (Hebrews 2:11). The children partook of flesh and blood; He shared the same, that through death He might destroy the devil and release those bound by fear of death (Hebrews 2:14–15). He gives aid to Abraham's seed, not to angels (Hebrews 2:16). Having suffered, being tempted, He is able to aid those who are tempted (Hebrews 2:18)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: []
   threadClaims: {}

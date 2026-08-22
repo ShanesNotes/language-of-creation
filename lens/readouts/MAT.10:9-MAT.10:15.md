@@ -145,7 +145,7 @@ confidenceLedger:
     inference: Inventory and dust without a second in-span relation; both capped out.
 projection:
   status: approved
-  note: "Jesus forbids gold, silver, copper, bag, extra tunic, sandals, and staffs; a worker is worthy of his food (Matthew 10:9–10). In each town they are to inquire who is worthy and stay until they go out (Matthew 10:11). A household greeting of peace rests on a worthy house or returns to the senders (Matthew 10:12–13). Where they are not received, they depart and shake the dust from their feet; a heavier judgment is reserved to the day of judgment, compared with Sodom and Gomorrah (Matthew 10:14–15). Rejected peace is not spent; the workers do not themselves destroy the city."
+  note: "Peace is not spent by rejection; it returns to the sender if the house is not worthy. The workers' act toward non-reception is departure and dust-shaking; the heavier judgment is reserved to the day of judgment, not enacted by them. Jesus forbids gold, silver, copper, bag, extra tunic, sandals, and staffs; a worker is worthy of his food (Matthew 10:9–10). In each town they are to inquire who is worthy and stay until they go out (Matthew 10:11). A household greeting of peace rests on a worthy house or returns to the senders (Matthew 10:12–13)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: []
   threadClaims: {}

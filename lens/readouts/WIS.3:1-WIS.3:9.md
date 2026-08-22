@@ -145,7 +145,7 @@ confidenceLedger:
 textDefects: []
 projection:
   status: approved
-  note: "The souls of the righteous are in the hand of God, and no torture will ever touch them (Wisdom of Solomon 3:1). In the eyes of the undiscerning they seemed to have died, and their departure was counted as misfortune and destruction; but they are at peace (Wisdom of Solomon 3:2–3). God tested them like gold in a furnace and accepted them as a whole burnt offering (Wisdom of Solomon 3:5–6). At their visitation they will shine forth and judge nations (Wisdom of Solomon 3:7–8). Those who trust in Him will understand truth (Wisdom of Solomon 3:9)."
+  note: "The undiscerning ranking of their death as misfortune and destruction is reversed by the stated peace and by their remaining in God's hand. The souls of the righteous are in the hand of God, and no torture will ever touch them (Wisdom of Solomon 3:1). In the eyes of the undiscerning they seemed to have died, and their departure was counted as misfortune and destruction; but they are at peace (Wisdom of Solomon 3:2–3). God tested them like gold in a furnace and accepted them as a whole burnt offering (Wisdom of Solomon 3:5–6)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [invert, test]
   threadClaims:

@@ -108,7 +108,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The eleven went to Galilee, to the mountain Jesus had appointed; they worshiped, but some doubted (Matthew 28:16–17). He said all authority in heaven and on earth had been given to Him (Matthew 28:18). They are to make disciples of all nations, baptizing in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all He commanded (Matthew 28:19–20). He is with them always, to the end of the age (Matthew 28:20)."
+  note: "The appointed mountain is the place that holds the meeting through the close; the going is commanded from there, not shown. The eleven went to Galilee, to the mountain Jesus had appointed; they worshiped, but some doubted (Matthew 28:16–17). He said all authority in heaven and on earth had been given to Him (Matthew 28:18). They are to make disciples of all nations, baptizing in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all He commanded (Matthew 28:19–20). He is with them always, to the end of the age (Matthew 28:20)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: []
   threadClaims: {}
