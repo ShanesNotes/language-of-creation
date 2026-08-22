@@ -1,252 +1,920 @@
 schemaId: loc.lectionary-threads.v1
 additionalWitnesses:
-  day:2026-06-16/d1: [MAT.10:13, ROM.7:23, ROM.7:24, ROM.7:25, ROM.8:2]
+  day:2026-06-16/d1:
+  - MAT.10:13
+  - ROM.7:23
+  - ROM.7:24
+  - ROM.7:25
+  - ROM.8:2
 projectionOperators:
-  1CO.10:1-1CO.10:4: [bound-contain]
-  1CO.10:12-1CO.10:22: [test, bound-contain, transgress]
-  1CO.10:23-1CO.10:28: [bound-contain]
-  1CO.10:28-1CO.11:7: [bound-contain]
-  1CO.10:5-1CO.10:12: [transgress]
-  1CO.11:23-1CO.11:32: [bound-contain, transgress, test]
-  1CO.11:31-1CO.12:6: [bound-contain]
-  1CO.11:8-1CO.11:22: [bound-contain, test, transgress]
-  1CO.12:12-1CO.12:26: [bound-contain, test, invert]
-  1CO.12:27-1CO.13:8: [bound-contain, test]
-  1CO.12:7-1CO.12:11: [bound-contain]
-  1CO.13:4-1CO.14:5: [bound-contain]
-  1CO.14:20-1CO.14:25: [bound-contain]
-  1CO.14:26-1CO.14:40: [bound-contain, test]
-  1CO.14:6-1CO.14:19: [bound-contain]
-  1CO.15:1-1CO.15:11: [bound-contain, descend-return]
-  1CO.15:12-1CO.15:19: [bound-contain]
-  1CO.15:29-1CO.15:38: [test, descend-return]
-  1CO.15:39-1CO.15:45: [invert]
-  1CO.15:47-1CO.15:57: [invert]
-  1CO.15:58-1CO.16:3: [bound-contain]
-  1CO.1:1-1CO.1:9: [bound-contain]
-  1CO.1:10-1CO.1:18: [bound-contain, transgress, test]
-  1CO.1:18-1CO.1:24: [invert]
-  1CO.1:18-1CO.2:2: [invert, bound-contain]
-  1CO.1:26-1CO.1:29: [invert, bound-contain]
-  1CO.1:3-1CO.1:9: [bound-contain]
-  1CO.2:6-1CO.2:9: [bound-contain, invert]
-  1CO.4:9-1CO.4:16: [invert, test]
-  1JN.1:1-1JN.1:7: [bound-contain, transgress]
-  1JN.2:18-1JN.3:10: [test, transgress, bound-contain]
-  1JN.3:21-1JN.4:6: [test, reflect-parody]
-  1JN.4:11-1JN.4:16: [bound-contain]
-  1JN.4:20-1JN.5:5: [reflect-parody, invert, test]
-  1KI.8:22-1KI.8:30: [bound-contain, test, descend-return]
-  1PE.1:1-1PE.2:10: [descend-return, test, bound-contain, invert]
-  1PE.1:1-1PE.2:6: [descend-return, test, bound-contain]
-  1PE.1:13-1PE.1:19: [bound-contain]
-  1PE.1:3-1PE.1:9: [descend-return, bound-contain, test]
-  1PE.2:11-1PE.2:24: [bound-contain, test, descend-return]
-  1PE.2:21-1PE.3:9: [bound-contain, descend-return, invert]
-  1PE.4:1-1PE.4:11: [bound-contain]
-  1TH.4:13-1TH.4:17: [invert, descend-return]
-  1TH.5:14-1TH.5:23: [bound-contain, test]
-  1TI.3:14-1TI.4:5: [descend-return, transgress, invert, bound-contain]
-  2CO.4:6-2CO.4:15: [bound-contain, test, descend-return]
-  2TI.2:1-2TI.2:10: [bound-contain, descend-return, invert]
-  2TI.2:20-2TI.2:26: [bound-contain, descend-return]
-  2TI.3:16-2TI.4:4: [bound-contain, transgress]
-  2TI.4:9-2TI.4:22: [transgress, descend-return]
-  ACT.11:19-ACT.11:30: [bound-contain]
-  ACT.12:1-ACT.12:11: [bound-contain, descend-return]
-  ACT.13:25-ACT.13:33: [test, transgress, descend-return, bound-contain]
-  ACT.19:1-ACT.19:8: [test, bound-contain]
-  ACT.6:8-ACT.7:60: [transgress, bound-contain, descend-return, test, invert, reflect-parody]
-  BAR.3:35-BAR.4:4: [bound-contain, descend-return]
-  COL.1:12-COL.1:18: [bound-contain]
-  COL.1:3-COL.1:6: [bound-contain]
-  COL.3:12-COL.3:16: [bound-contain]
-  COL.3:4-COL.3:11: [bound-contain]
-  DEU.10:14-DEU.10:21: [test, invert]
-  DEU.1:8-DEU.1:17: [test, invert]
-  EPH.1:16-EPH.1:23: [bound-contain, invert]
-  EPH.2:11-EPH.2:13: [bound-contain]
-  EPH.5:1-EPH.5:8: [bound-contain]
-  EPH.5:8-EPH.5:19: [bound-contain, invert]
-  EPH.6:10-EPH.6:17: [bound-contain]
-  EXO.15:22-EXO.16:1: [descend-return, invert, test]
-  EXO.24:12-EXO.24:18: [bound-contain]
-  EXO.2:5-EXO.2:10: [descend-return, bound-contain]
-  EZK.43:27-EZK.44:4: [test, bound-contain]
-  GAL.1:11-GAL.1:19: [invert, test]
-  GAL.2:16-GAL.2:20: [bound-contain, test, transgress, descend-return]
-  GAL.3:15-GAL.3:22: [bound-contain]
-  GAL.3:23-GAL.3:29: [bound-contain]
-  GAL.3:8-GAL.3:12: [bound-contain]
-  GAL.4:22-GAL.4:31: [bound-contain, invert]
-  GAL.5:22-GAL.6:2: [invert, test]
-  GAL.6:11-GAL.6:18: [transgress, invert, bound-contain]
-  GEN.14:14-GEN.14:20: [descend-return, bound-contain]
-  GEN.1:1-GEN.1:13: [bound-contain]
-  GEN.22:1-GEN.22:18: [test, bound-contain]
-  GEN.28:10-GEN.28:17: [bound-contain, invert]
-  HEB.10:1-HEB.10:18: [test, bound-contain]
-  HEB.11:33-HEB.12:2: [invert, descend-return, test, bound-contain]
-  HEB.11:8-HEB.11:16: [bound-contain, invert]
-  HEB.13:17-HEB.13:21: [test, descend-return]
-  HEB.13:7-HEB.13:16: [test, transgress, invert]
-  HEB.1:1-HEB.1:12: [bound-contain, test]
-  HEB.1:10-HEB.2:3: [bound-contain]
-  HEB.2:11-HEB.2:18: [invert, descend-return, test]
-  HEB.3:5-HEB.3:19: [bound-contain, test, transgress]
-  HEB.4:1-HEB.4:13: [test, bound-contain]
-  HEB.7:18-HEB.7:25: [invert, bound-contain]
-  HEB.7:26-HEB.8:2: [descend-return, invert, bound-contain]
-  HEB.7:7-HEB.7:17: [bound-contain, test]
-  HEB.8:7-HEB.8:13: [transgress, bound-contain, invert]
-  HEB.9:1-HEB.9:7: [bound-contain]
-  HEB.9:8-HEB.9:23: [bound-contain]
-  ISA.12:3-ISA.12:6: [bound-contain]
-  ISA.1:16-ISA.1:20: [bound-contain, invert, test]
-  ISA.35:1-ISA.35:10: [invert, bound-contain, descend-return]
-  ISA.43:9-ISA.43:14: [test, invert]
-  ISA.49:8-ISA.49:15: [bound-contain, invert, test]
-  ISA.50:4-ISA.50:11: [bound-contain, descend-return, test, transgress]
-  ISA.52:13-ISA.54:1: [invert, descend-return, bound-contain]
-  ISA.55:1-ISA.55:13: [invert, bound-contain, descend-return]
-  ISA.60:1-ISA.60:16: [bound-contain, invert, transgress, descend-return]
-  ISA.61:1-ISA.61:9: [bound-contain, invert]
-  ISA.61:10-ISA.62:5: [bound-contain, invert]
-  ISA.6:1-ISA.6:12: [test, bound-contain, invert]
-  ISA.7:10-ISA.8:10: [test, invert, bound-contain, transgress]
-  ISA.9:6-ISA.9:7: [invert]
-  JAS.1:1-JAS.1:12: [test, bound-contain, invert]
-  JAS.1:1-JAS.1:18: [test, bound-contain, transgress]
-  JAS.1:13-JAS.1:27: [bound-contain, transgress]
-  JAS.1:19-JAS.1:27: [bound-contain]
-  JAS.2:1-JAS.2:13: [bound-contain, test, transgress]
-  JAS.2:14-JAS.2:26: [test, bound-contain]
-  JAS.3:1-JAS.3:10: [bound-contain, transgress]
-  JAS.3:11-JAS.4:6: [bound-contain, test, transgress]
-  JAS.4:7-JAS.5:9: [bound-contain, descend-return, transgress, invert]
-  JER.11:18-JER.12:15: [transgress, test, invert, descend-return]
-  JHN.10:1-JHN.10:9: [transgress, test, invert]
-  JHN.10:9-JHN.10:16: [invert, test]
-  JHN.15:17-JHN.16:2: [test, invert, reflect-parody]
-  JHN.17:1-JHN.17:13: [bound-contain]
-  JHN.19:25-JHN.21:25: [bound-contain, descend-return, invert, test]
-  JHN.19:6-JHN.19:35: [test, bound-contain, descend-return]
-  JHN.1:35-JHN.1:51: [test, bound-contain, invert]
-  JHN.1:43-JHN.1:51: [test, invert]
-  JHN.20:1-JHN.20:10: [test, invert]
-  JHN.20:11-JHN.20:18: [test, descend-return]
-  JHN.20:19-JHN.20:31: [bound-contain, test]
-  JHN.21:1-JHN.21:14: [bound-contain]
-  JHN.21:15-JHN.21:25: [test, invert]
-  JHN.5:1-JHN.5:4: [bound-contain]
-  JHN.5:24-JHN.5:30: [invert, test]
-  JHN.6:35-JHN.6:39: [bound-contain, descend-return]
-  JHN.8:21-JHN.8:30: [invert, test, bound-contain]
-  JUD.1:1-JUD.1:10: [bound-contain, transgress]
-  LUK.10:1-LUK.10:15: [bound-contain, descend-return, invert]
-  LUK.10:16-LUK.10:21: [bound-contain, descend-return, invert]
-  LUK.10:38-LUK.11:28: [test, reflect-parody, invert]
-  LUK.12:2-LUK.12:12: [bound-contain, invert]
-  LUK.12:32-LUK.12:40: [bound-contain, invert]
-  LUK.13:18-LUK.13:29: [bound-contain, invert]
-  LUK.14:1-LUK.14:11: [test, invert]
-  LUK.16:10-LUK.16:15: [test, bound-contain, invert]
-  LUK.17:20-LUK.17:25: [invert, bound-contain, descend-return]
-  LUK.17:3-LUK.17:10: [bound-contain, invert]
-  LUK.18:2-LUK.18:8: [bound-contain]
-  LUK.18:31-LUK.18:34: [bound-contain, descend-return]
-  LUK.19:12-LUK.19:28: [test]
-  LUK.19:37-LUK.19:44: [invert]
-  LUK.19:45-LUK.19:48: [transgress]
-  LUK.1:24-LUK.1:38: [invert, test]
-  LUK.1:39-LUK.1:56: [test, invert, bound-contain]
-  LUK.20:1-LUK.20:8: [test]
-  LUK.20:19-LUK.20:26: [test]
-  LUK.20:27-LUK.20:44: [test, bound-contain]
-  LUK.20:9-LUK.20:18: [invert]
-  LUK.21:12-LUK.21:19: [transgress, test, invert]
-  LUK.21:28-LUK.21:33: [bound-contain, invert]
-  LUK.21:37-LUK.22:8: [transgress]
-  LUK.21:5-LUK.21:24: [invert, bound-contain, descend-return]
-  LUK.23:32-LUK.23:49: [descend-return, invert, test, bound-contain]
-  LUK.24:1-LUK.24:12: [invert, test]
-  LUK.24:12-LUK.24:35: [descend-return, test]
-  LUK.24:36-LUK.24:53: [invert, test, bound-contain]
-  LUK.2:1-LUK.2:20: [bound-contain]
-  LUK.2:22-LUK.2:40: [bound-contain, test]
-  LUK.4:16-LUK.4:22: [bound-contain, test]
-  LUK.4:22-LUK.4:30: [test, invert, transgress, bound-contain]
-  LUK.5:1-LUK.5:11: [test, invert]
-  LUK.6:17-LUK.6:23: [descend-return, invert]
-  LUK.7:17-LUK.7:30: [test, invert, transgress]
-  LUK.7:36-LUK.7:50: [descend-return, test, invert]
-  LUK.8:16-LUK.8:21: [bound-contain, invert]
-  LUK.9:28-LUK.9:36: [bound-contain, test, transgress]
-  MAT.10:16-MAT.10:22: [descend-return, invert, test]
-  MAT.10:32-MAT.11:1: [bound-contain, invert]
-  MAT.10:37-MAT.11:1: [bound-contain, invert]
-  MAT.10:9-MAT.10:15: [bound-contain, test, invert]
-  MAT.11:2-MAT.11:15: [test, bound-contain, invert]
-  MAT.11:27-MAT.11:30: [invert]
-  MAT.13:54-MAT.13:58: [test, invert]
-  MAT.14:1-MAT.14:13: [invert, bound-contain, descend-return]
-  MAT.17:1-MAT.17:9: [bound-contain, test, transgress, descend-return]
-  MAT.1:18-MAT.1:25: [bound-contain, invert]
-  MAT.20:1-MAT.20:16: [test, invert]
-  MAT.21:33-MAT.21:42: [transgress, invert]
-  MAT.27:62-MAT.27:66: [bound-contain]
-  MAT.28:1-MAT.28:20: [descend-return, invert, reflect-parody, bound-contain]
-  MAT.28:16-MAT.28:20: [bound-contain, test, invert]
-  MAT.2:1-MAT.2:12: [invert, test]
-  MAT.2:13-MAT.2:23: [descend-return, invert]
-  MAT.3:1-MAT.3:11: [bound-contain, test, invert]
-  MAT.3:13-MAT.3:17: [descend-return, bound-contain]
-  MAT.4:18-MAT.4:23: [invert, bound-contain]
-  MAT.4:25-MAT.5:12: [bound-contain, invert]
-  MAT.5:14-MAT.5:19: [bound-contain]
-  MAT.8:23-MAT.8:27: [descend-return, test]
-  MAT.9:9-MAT.9:13: [invert]
-  MRK.10:11-MRK.10:16: [bound-contain]
-  MRK.10:17-MRK.10:27: [test, invert]
-  MRK.10:2-MRK.10:12: [test, bound-contain]
-  MRK.10:23-MRK.10:32: [test, invert, descend-return, bound-contain]
-  MRK.10:46-MRK.10:52: [test, invert]
-  MRK.11:1-MRK.11:11: [bound-contain, test]
-  MRK.11:11-MRK.11:23: [test, bound-contain, transgress]
-  MRK.11:22-MRK.11:26: [bound-contain]
-  MRK.11:27-MRK.11:33: [test]
-  MRK.12:1-MRK.12:12: [bound-contain, test, transgress, invert]
-  MRK.12:38-MRK.12:44: [transgress, invert]
-  MRK.13:1-MRK.13:8: [transgress, test, reflect-parody, bound-contain]
-  MRK.16:1-MRK.16:8: [test, invert]
-  MRK.16:9-MRK.16:20: [test, invert, descend-return]
-  MRK.1:1-MRK.1:8: [invert]
-  MRK.1:9-MRK.1:11: [descend-return, bound-contain]
-  MRK.1:9-MRK.1:15: [descend-return, test]
-  MRK.3:13-MRK.3:19: [bound-contain]
-  MRK.6:7-MRK.6:13: [bound-contain]
-  MRK.8:11-MRK.8:21: [test, bound-contain]
-  MRK.8:22-MRK.8:26: [bound-contain, test, descend-return]
-  MRK.8:30-MRK.8:34: [bound-contain, descend-return, transgress, invert]
-  MRK.8:34-MRK.9:1: [invert]
-  MRK.9:10-MRK.9:16: [bound-contain, test, transgress]
-  MRK.9:33-MRK.9:41: [test, invert, bound-contain, transgress]
-  MRK.9:42-MRK.10:1: [bound-contain]
-  PHP.2:5-PHP.2:11: [test, descend-return, invert]
-  PRO.10:31-PRO.11:12: [invert, test]
-  PRO.3:19-PRO.3:34: [bound-contain]
-  PRO.8:22-PRO.8:30: [bound-contain]
-  PRO.9:1-PRO.9:11: [bound-contain, test, invert]
-  ROM.13:11-ROM.14:4: [bound-contain]
-  ROM.6:3-ROM.6:11: [descend-return]
-  ROM.7:14-ROM.8:2: [test, bound-contain]
-  ROM.8:28-ROM.8:39: [bound-contain]
-  TIT.1:15-TIT.2:10: [bound-contain, transgress]
-  TIT.1:5-TIT.2:1: [bound-contain, transgress]
-  TIT.2:11-TIT.3:7: [bound-contain, descend-return]
-  WIS.3:1-WIS.3:9: [bound-contain, invert, test]
-  WIS.4:7-WIS.4:15: [invert, test]
-  WIS.5:15-WIS.6:3: [bound-contain, invert, test]
+  1CO.10:1-1CO.10:4:
+  - bound-contain
+  1CO.10:12-1CO.10:22:
+  - test
+  - bound-contain
+  - transgress
+  1CO.10:23-1CO.10:28:
+  - bound-contain
+  1CO.10:28-1CO.11:7:
+  - bound-contain
+  1CO.10:5-1CO.10:12:
+  - transgress
+  1CO.11:23-1CO.11:32:
+  - bound-contain
+  - transgress
+  - test
+  1CO.11:31-1CO.12:6:
+  - bound-contain
+  1CO.11:8-1CO.11:22:
+  - bound-contain
+  - test
+  - transgress
+  1CO.12:12-1CO.12:26:
+  - bound-contain
+  - test
+  - invert
+  1CO.12:27-1CO.13:8:
+  - bound-contain
+  - test
+  1CO.12:7-1CO.12:11:
+  - bound-contain
+  1CO.13:4-1CO.14:5:
+  - bound-contain
+  1CO.14:20-1CO.14:25:
+  - bound-contain
+  1CO.14:26-1CO.14:40:
+  - bound-contain
+  - test
+  1CO.14:6-1CO.14:19:
+  - bound-contain
+  1CO.15:1-1CO.15:11:
+  - bound-contain
+  - descend-return
+  1CO.15:12-1CO.15:19:
+  - bound-contain
+  1CO.15:29-1CO.15:38:
+  - test
+  - descend-return
+  1CO.15:39-1CO.15:45:
+  - invert
+  1CO.15:47-1CO.15:57:
+  - invert
+  1CO.15:58-1CO.16:3:
+  - bound-contain
+  1CO.16:13-1CO.16:24:
+  - bound-contain
+  1CO.16:4-1CO.16:12:
+  - bound-contain
+  1CO.1:1-1CO.1:9:
+  - bound-contain
+  1CO.1:10-1CO.1:18:
+  - bound-contain
+  - transgress
+  - test
+  1CO.1:18-1CO.1:24:
+  - invert
+  1CO.1:18-1CO.2:2:
+  - invert
+  - bound-contain
+  1CO.1:26-1CO.1:29:
+  - invert
+  - bound-contain
+  1CO.1:3-1CO.1:9:
+  - bound-contain
+  1CO.2:6-1CO.2:9:
+  - bound-contain
+  - invert
+  1CO.2:9-1CO.3:8:
+  - bound-contain
+  1CO.3:18-1CO.3:23:
+  - invert
+  - bound-contain
+  1CO.3:9-1CO.3:17:
+  - bound-contain
+  - test
+  1CO.4:1-1CO.4:5:
+  - bound-contain
+  1CO.4:17-1CO.5:5:
+  - bound-contain
+  - test
+  - transgress
+  1CO.4:5-1CO.4:8:
+  - bound-contain
+  - test
+  - invert
+  1CO.4:9-1CO.4:16:
+  - invert
+  - test
+  1CO.5:6-1CO.5:8:
+  - test
+  - bound-contain
+  1CO.5:9-1CO.6:11:
+  - bound-contain
+  - transgress
+  - descend-return
+  1CO.6:12-1CO.6:20:
+  - bound-contain
+  1CO.6:20-1CO.7:12:
+  - bound-contain
+  1CO.7:12-1CO.7:24:
+  - bound-contain
+  - invert
+  1CO.7:24-1CO.7:35:
+  - bound-contain
+  - invert
+  1CO.7:35-1CO.8:7:
+  - bound-contain
+  - invert
+  1CO.8:8-1CO.9:2:
+  - bound-contain
+  - transgress
+  - test
+  1CO.9:13-1CO.9:18:
+  - bound-contain
+  - invert
+  1CO.9:2-1CO.9:12:
+  - test
+  - bound-contain
+  1JN.1:1-1JN.1:7:
+  - bound-contain
+  - transgress
+  1JN.1:8-1JN.2:6:
+  - transgress
+  - bound-contain
+  - test
+  1JN.2:18-1JN.3:10:
+  - test
+  - transgress
+  - bound-contain
+  1JN.2:7-1JN.2:17:
+  - bound-contain
+  - test
+  1JN.3:21-1JN.4:6:
+  - test
+  - reflect-parody
+  1JN.4:1-1JN.4:6:
+  - test
+  1JN.4:11-1JN.4:16:
+  - bound-contain
+  1JN.4:12-1JN.4:19:
+  - bound-contain
+  1JN.4:20-1JN.5:5:
+  - reflect-parody
+  - invert
+  - test
+  1KI.17:1-1KI.17:23:
+  - bound-contain
+  - test
+  - descend-return
+  1KI.17:8-1KI.17:24:
+  - test
+  - bound-contain
+  - descend-return
+  1KI.18:30-1KI.18:39:
+  - bound-contain
+  - test
+  1KI.19:19-1KI.19:21:
+  - transgress
+  - bound-contain
+  - descend-return
+  1KI.19:3-1KI.19:16:
+  - bound-contain
+  - test
+  - invert
+  1KI.7:51-1KI.8:11:
+  - bound-contain
+  1KI.8:22-1KI.8:30:
+  - bound-contain
+  - test
+  - descend-return
+  1PE.1:1-1PE.2:10:
+  - descend-return
+  - test
+  - bound-contain
+  - invert
+  1PE.1:1-1PE.2:6:
+  - descend-return
+  - test
+  - bound-contain
+  1PE.1:13-1PE.1:19:
+  - bound-contain
+  1PE.1:3-1PE.1:9:
+  - descend-return
+  - bound-contain
+  - test
+  1PE.2:11-1PE.2:24:
+  - bound-contain
+  - test
+  - descend-return
+  1PE.2:21-1PE.3:9:
+  - bound-contain
+  - descend-return
+  - invert
+  1PE.3:10-1PE.3:22:
+  - bound-contain
+  - test
+  - descend-return
+  1PE.4:1-1PE.4:11:
+  - bound-contain
+  1PE.4:12-1PE.5:5:
+  - test
+  - descend-return
+  - bound-contain
+  1PE.5:6-1PE.5:14:
+  - bound-contain
+  - descend-return
+  1TH.1:1-1TH.1:5:
+  - bound-contain
+  1TH.1:6-1TH.1:10:
+  - bound-contain
+  - descend-return
+  1TH.3:9-1TH.3:13:
+  - bound-contain
+  1TH.4:1-1TH.4:12:
+  - bound-contain
+  1TH.4:13-1TH.4:17:
+  - invert
+  - descend-return
+  1TH.5:1-1TH.5:8:
+  - invert
+  - bound-contain
+  1TH.5:14-1TH.5:23:
+  - bound-contain
+  - test
+  1TI.1:1-1TI.1:7:
+  - bound-contain
+  - transgress
+  1TI.1:15-1TI.1:17:
+  - descend-return
+  1TI.1:8-1TI.1:14:
+  - bound-contain
+  - descend-return
+  1TI.3:1-1TI.3:13:
+  - bound-contain
+  - test
+  1TI.3:14-1TI.4:5:
+  - descend-return
+  - transgress
+  - invert
+  - bound-contain
+  1TI.4:4-1TI.4:16:
+  - bound-contain
+  1TI.4:9-1TI.4:15:
+  - bound-contain
+  1TI.5:1-1TI.5:10:
+  - bound-contain
+  1TI.5:11-1TI.5:21:
+  - transgress
+  - bound-contain
+  1TI.5:22-1TI.6:11:
+  - bound-contain
+  - transgress
+  - descend-return
+  1TI.6:11-1TI.6:16:
+  - bound-contain
+  2CO.4:6-2CO.4:15:
+  - bound-contain
+  - test
+  - descend-return
+  2TI.2:1-2TI.2:10:
+  - bound-contain
+  - descend-return
+  - invert
+  2TI.2:20-2TI.2:26:
+  - bound-contain
+  - descend-return
+  2TI.3:16-2TI.4:4:
+  - bound-contain
+  - transgress
+  2TI.4:9-2TI.4:22:
+  - transgress
+  - descend-return
+  ACT.11:19-ACT.11:30:
+  - bound-contain
+  ACT.12:1-ACT.12:11:
+  - bound-contain
+  - descend-return
+  ACT.13:25-ACT.13:33:
+  - test
+  - transgress
+  - descend-return
+  - bound-contain
+  ACT.19:1-ACT.19:8:
+  - test
+  - bound-contain
+  ACT.6:8-ACT.7:60:
+  - transgress
+  - bound-contain
+  - descend-return
+  - test
+  - invert
+  - reflect-parody
+  BAR.3:35-BAR.4:4:
+  - bound-contain
+  - descend-return
+  COL.1:12-COL.1:18:
+  - bound-contain
+  COL.1:3-COL.1:6:
+  - bound-contain
+  COL.3:12-COL.3:16:
+  - bound-contain
+  COL.3:4-COL.3:11:
+  - bound-contain
+  DEU.10:14-DEU.10:21:
+  - test
+  - invert
+  DEU.1:8-DEU.1:17:
+  - test
+  - invert
+  EPH.1:16-EPH.1:23:
+  - bound-contain
+  - invert
+  EPH.2:11-EPH.2:13:
+  - bound-contain
+  EPH.5:1-EPH.5:8:
+  - bound-contain
+  EPH.5:8-EPH.5:19:
+  - bound-contain
+  - invert
+  EPH.6:10-EPH.6:17:
+  - bound-contain
+  EXO.15:22-EXO.16:1:
+  - descend-return
+  - invert
+  - test
+  EXO.24:12-EXO.24:18:
+  - bound-contain
+  EXO.2:5-EXO.2:10:
+  - descend-return
+  - bound-contain
+  EZK.43:27-EZK.44:4:
+  - test
+  - bound-contain
+  GAL.1:11-GAL.1:19:
+  - invert
+  - test
+  GAL.2:16-GAL.2:20:
+  - bound-contain
+  - test
+  - transgress
+  - descend-return
+  GAL.3:15-GAL.3:22:
+  - bound-contain
+  GAL.3:23-GAL.3:29:
+  - bound-contain
+  GAL.3:8-GAL.3:12:
+  - bound-contain
+  GAL.4:22-GAL.4:31:
+  - bound-contain
+  - invert
+  GAL.5:22-GAL.6:2:
+  - invert
+  - test
+  GAL.6:11-GAL.6:18:
+  - transgress
+  - invert
+  - bound-contain
+  GEN.14:14-GEN.14:20:
+  - descend-return
+  - bound-contain
+  GEN.1:1-GEN.1:13:
+  - bound-contain
+  GEN.22:1-GEN.22:18:
+  - test
+  - bound-contain
+  GEN.28:10-GEN.28:17:
+  - bound-contain
+  - invert
+  HEB.10:1-HEB.10:18:
+  - test
+  - bound-contain
+  HEB.11:33-HEB.12:2:
+  - invert
+  - descend-return
+  - test
+  - bound-contain
+  HEB.11:8-HEB.11:16:
+  - bound-contain
+  - invert
+  HEB.13:17-HEB.13:21:
+  - test
+  - descend-return
+  HEB.13:7-HEB.13:16:
+  - test
+  - transgress
+  - invert
+  HEB.1:1-HEB.1:12:
+  - bound-contain
+  - test
+  HEB.1:10-HEB.2:3:
+  - bound-contain
+  HEB.2:11-HEB.2:18:
+  - invert
+  - descend-return
+  - test
+  HEB.3:5-HEB.3:19:
+  - bound-contain
+  - test
+  - transgress
+  HEB.4:1-HEB.4:13:
+  - test
+  - bound-contain
+  HEB.7:18-HEB.7:25:
+  - invert
+  - bound-contain
+  HEB.7:26-HEB.8:2:
+  - descend-return
+  - invert
+  - bound-contain
+  HEB.7:7-HEB.7:17:
+  - bound-contain
+  - test
+  HEB.8:7-HEB.8:13:
+  - transgress
+  - bound-contain
+  - invert
+  HEB.9:1-HEB.9:7:
+  - bound-contain
+  HEB.9:8-HEB.9:23:
+  - bound-contain
+  ISA.12:3-ISA.12:6:
+  - bound-contain
+  ISA.1:16-ISA.1:20:
+  - bound-contain
+  - invert
+  - test
+  ISA.35:1-ISA.35:10:
+  - invert
+  - bound-contain
+  - descend-return
+  ISA.43:9-ISA.43:14:
+  - test
+  - invert
+  ISA.49:8-ISA.49:15:
+  - bound-contain
+  - invert
+  - test
+  ISA.50:4-ISA.50:11:
+  - bound-contain
+  - descend-return
+  - test
+  - transgress
+  ISA.52:13-ISA.54:1:
+  - invert
+  - descend-return
+  - bound-contain
+  ISA.55:1-ISA.55:13:
+  - invert
+  - bound-contain
+  - descend-return
+  ISA.60:1-ISA.60:16:
+  - bound-contain
+  - invert
+  - transgress
+  - descend-return
+  ISA.61:1-ISA.61:9:
+  - bound-contain
+  - invert
+  ISA.61:10-ISA.62:5:
+  - bound-contain
+  - invert
+  ISA.6:1-ISA.6:12:
+  - test
+  - bound-contain
+  - invert
+  ISA.7:10-ISA.8:10:
+  - test
+  - invert
+  - bound-contain
+  - transgress
+  ISA.9:6-ISA.9:7:
+  - invert
+  JAS.1:1-JAS.1:12:
+  - test
+  - bound-contain
+  - invert
+  JAS.1:1-JAS.1:18:
+  - test
+  - bound-contain
+  - transgress
+  JAS.1:13-JAS.1:27:
+  - bound-contain
+  - transgress
+  JAS.1:19-JAS.1:27:
+  - bound-contain
+  JAS.2:1-JAS.2:13:
+  - bound-contain
+  - test
+  - transgress
+  JAS.2:14-JAS.2:26:
+  - test
+  - bound-contain
+  JAS.3:1-JAS.3:10:
+  - bound-contain
+  - transgress
+  JAS.3:11-JAS.4:6:
+  - bound-contain
+  - test
+  - transgress
+  JAS.4:7-JAS.5:9:
+  - bound-contain
+  - descend-return
+  - transgress
+  - invert
+  JER.11:18-JER.12:15:
+  - transgress
+  - test
+  - invert
+  - descend-return
+  JHN.10:1-JHN.10:9:
+  - transgress
+  - test
+  - invert
+  JHN.10:9-JHN.10:16:
+  - invert
+  - test
+  JHN.15:17-JHN.16:2:
+  - test
+  - invert
+  - reflect-parody
+  JHN.17:1-JHN.17:13:
+  - bound-contain
+  JHN.19:25-JHN.21:25:
+  - bound-contain
+  - descend-return
+  - invert
+  - test
+  JHN.19:6-JHN.19:35:
+  - test
+  - bound-contain
+  - descend-return
+  JHN.1:35-JHN.1:51:
+  - test
+  - bound-contain
+  - invert
+  JHN.1:43-JHN.1:51:
+  - test
+  - invert
+  JHN.20:1-JHN.20:10:
+  - test
+  - invert
+  JHN.20:11-JHN.20:18:
+  - test
+  - descend-return
+  JHN.20:19-JHN.20:31:
+  - bound-contain
+  - test
+  JHN.21:1-JHN.21:14:
+  - bound-contain
+  JHN.21:15-JHN.21:25:
+  - test
+  - invert
+  JHN.5:1-JHN.5:4:
+  - bound-contain
+  JHN.5:24-JHN.5:30:
+  - invert
+  - test
+  JHN.6:35-JHN.6:39:
+  - bound-contain
+  - descend-return
+  JHN.8:21-JHN.8:30:
+  - invert
+  - test
+  - bound-contain
+  JUD.1:1-JUD.1:10:
+  - bound-contain
+  - transgress
+  LUK.10:1-LUK.10:15:
+  - bound-contain
+  - descend-return
+  - invert
+  LUK.10:16-LUK.10:21:
+  - bound-contain
+  - descend-return
+  - invert
+  LUK.10:38-LUK.11:28:
+  - test
+  - reflect-parody
+  - invert
+  LUK.12:2-LUK.12:12:
+  - bound-contain
+  - invert
+  LUK.12:32-LUK.12:40:
+  - bound-contain
+  - invert
+  LUK.13:18-LUK.13:29:
+  - bound-contain
+  - invert
+  LUK.14:1-LUK.14:11:
+  - test
+  - invert
+  LUK.16:10-LUK.16:15:
+  - test
+  - bound-contain
+  - invert
+  LUK.17:20-LUK.17:25:
+  - invert
+  - bound-contain
+  - descend-return
+  LUK.17:3-LUK.17:10:
+  - bound-contain
+  - invert
+  LUK.18:2-LUK.18:8:
+  - bound-contain
+  LUK.18:31-LUK.18:34:
+  - bound-contain
+  - descend-return
+  LUK.19:12-LUK.19:28:
+  - test
+  LUK.19:37-LUK.19:44:
+  - invert
+  LUK.19:45-LUK.19:48:
+  - transgress
+  LUK.1:24-LUK.1:38:
+  - invert
+  - test
+  LUK.1:39-LUK.1:56:
+  - test
+  - invert
+  - bound-contain
+  LUK.20:1-LUK.20:8:
+  - test
+  LUK.20:19-LUK.20:26:
+  - test
+  LUK.20:27-LUK.20:44:
+  - test
+  - bound-contain
+  LUK.20:9-LUK.20:18:
+  - invert
+  LUK.21:12-LUK.21:19:
+  - transgress
+  - test
+  - invert
+  LUK.21:28-LUK.21:33:
+  - bound-contain
+  - invert
+  LUK.21:37-LUK.22:8:
+  - transgress
+  LUK.21:5-LUK.21:24:
+  - invert
+  - bound-contain
+  - descend-return
+  LUK.23:32-LUK.23:49:
+  - descend-return
+  - invert
+  - test
+  - bound-contain
+  LUK.24:1-LUK.24:12:
+  - invert
+  - test
+  LUK.24:12-LUK.24:35:
+  - descend-return
+  - test
+  LUK.24:36-LUK.24:53:
+  - invert
+  - test
+  - bound-contain
+  LUK.2:1-LUK.2:20:
+  - bound-contain
+  LUK.2:22-LUK.2:40:
+  - bound-contain
+  - test
+  LUK.4:16-LUK.4:22:
+  - bound-contain
+  - test
+  LUK.4:22-LUK.4:30:
+  - test
+  - invert
+  - transgress
+  - bound-contain
+  LUK.5:1-LUK.5:11:
+  - test
+  - invert
+  LUK.6:17-LUK.6:23:
+  - descend-return
+  - invert
+  LUK.7:17-LUK.7:30:
+  - test
+  - invert
+  - transgress
+  LUK.7:36-LUK.7:50:
+  - descend-return
+  - test
+  - invert
+  LUK.8:16-LUK.8:21:
+  - bound-contain
+  - invert
+  LUK.9:28-LUK.9:36:
+  - bound-contain
+  - test
+  - transgress
+  MAT.10:16-MAT.10:22:
+  - descend-return
+  - invert
+  - test
+  MAT.10:32-MAT.11:1:
+  - bound-contain
+  - invert
+  MAT.10:37-MAT.11:1:
+  - bound-contain
+  - invert
+  MAT.10:9-MAT.10:15:
+  - bound-contain
+  - test
+  - invert
+  MAT.11:2-MAT.11:15:
+  - test
+  - bound-contain
+  - invert
+  MAT.11:27-MAT.11:30:
+  - invert
+  MAT.13:54-MAT.13:58:
+  - test
+  - invert
+  MAT.14:1-MAT.14:13:
+  - invert
+  - bound-contain
+  - descend-return
+  MAT.17:1-MAT.17:9:
+  - bound-contain
+  - test
+  - transgress
+  - descend-return
+  MAT.1:18-MAT.1:25:
+  - bound-contain
+  - invert
+  MAT.20:1-MAT.20:16:
+  - test
+  - invert
+  MAT.21:33-MAT.21:42:
+  - transgress
+  - invert
+  MAT.27:62-MAT.27:66:
+  - bound-contain
+  MAT.28:1-MAT.28:20:
+  - descend-return
+  - invert
+  - reflect-parody
+  - bound-contain
+  MAT.28:16-MAT.28:20:
+  - bound-contain
+  - test
+  - invert
+  MAT.2:1-MAT.2:12:
+  - invert
+  - test
+  MAT.2:13-MAT.2:23:
+  - descend-return
+  - invert
+  MAT.3:1-MAT.3:11:
+  - bound-contain
+  - test
+  - invert
+  MAT.3:13-MAT.3:17:
+  - descend-return
+  - bound-contain
+  MAT.4:18-MAT.4:23:
+  - invert
+  - bound-contain
+  MAT.4:25-MAT.5:12:
+  - bound-contain
+  - invert
+  MAT.5:14-MAT.5:19:
+  - bound-contain
+  MAT.8:23-MAT.8:27:
+  - descend-return
+  - test
+  MAT.9:9-MAT.9:13:
+  - invert
+  MRK.10:11-MRK.10:16:
+  - bound-contain
+  MRK.10:17-MRK.10:27:
+  - test
+  - invert
+  MRK.10:2-MRK.10:12:
+  - test
+  - bound-contain
+  MRK.10:23-MRK.10:32:
+  - test
+  - invert
+  - descend-return
+  - bound-contain
+  MRK.10:46-MRK.10:52:
+  - test
+  - invert
+  MRK.11:1-MRK.11:11:
+  - bound-contain
+  - test
+  MRK.11:11-MRK.11:23:
+  - test
+  - bound-contain
+  - transgress
+  MRK.11:22-MRK.11:26:
+  - bound-contain
+  MRK.11:27-MRK.11:33:
+  - test
+  MRK.12:1-MRK.12:12:
+  - bound-contain
+  - test
+  - transgress
+  - invert
+  MRK.12:38-MRK.12:44:
+  - transgress
+  - invert
+  MRK.13:1-MRK.13:8:
+  - transgress
+  - test
+  - reflect-parody
+  - bound-contain
+  MRK.16:1-MRK.16:8:
+  - test
+  - invert
+  MRK.16:9-MRK.16:20:
+  - test
+  - invert
+  - descend-return
+  MRK.1:1-MRK.1:8:
+  - invert
+  MRK.1:9-MRK.1:11:
+  - descend-return
+  - bound-contain
+  MRK.1:9-MRK.1:15:
+  - descend-return
+  - test
+  MRK.3:13-MRK.3:19:
+  - bound-contain
+  MRK.6:7-MRK.6:13:
+  - bound-contain
+  MRK.8:11-MRK.8:21:
+  - test
+  - bound-contain
+  MRK.8:22-MRK.8:26:
+  - bound-contain
+  - test
+  - descend-return
+  MRK.8:30-MRK.8:34:
+  - bound-contain
+  - descend-return
+  - transgress
+  - invert
+  MRK.8:34-MRK.9:1:
+  - invert
+  MRK.9:10-MRK.9:16:
+  - bound-contain
+  - test
+  - transgress
+  MRK.9:33-MRK.9:41:
+  - test
+  - invert
+  - bound-contain
+  - transgress
+  MRK.9:42-MRK.10:1:
+  - bound-contain
+  PHP.2:5-PHP.2:11:
+  - test
+  - descend-return
+  - invert
+  PRO.10:31-PRO.11:12:
+  - invert
+  - test
+  PRO.3:19-PRO.3:34:
+  - bound-contain
+  PRO.8:22-PRO.8:30:
+  - bound-contain
+  PRO.9:1-PRO.9:11:
+  - bound-contain
+  - test
+  - invert
+  ROM.13:11-ROM.14:4:
+  - bound-contain
+  ROM.6:3-ROM.6:11:
+  - descend-return
+  ROM.7:14-ROM.8:2:
+  - test
+  - invert
+  - bound-contain
+  ROM.8:28-ROM.8:39:
+  - bound-contain
+  TIT.1:15-TIT.2:10:
+  - bound-contain
+  - transgress
+  TIT.1:5-TIT.2:1:
+  - bound-contain
+  - transgress
+  TIT.2:11-TIT.3:7:
+  - bound-contain
+  - descend-return
+  WIS.3:1-WIS.3:9:
+  - bound-contain
+  - invert
+  - test
+  WIS.4:7-WIS.4:15:
+  - invert
+  - test
+  WIS.5:15-WIS.6:3:
+  - bound-contain
+  - invert
+  - test
 threads:
 - id: bound-contain
   label: Limits
