@@ -166,7 +166,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Jude, a bondservant of Jesus Christ and brother of James, writes to those who are called, sanctified by God the Father, and preserved in Jesus Christ (Jude 1:1). Jude found it necessary to write exhorting the beloved to contend earnestly for the faith which was once for all delivered to the saints (Jude 1:3). Certain ungodly men have crept in unnoticed, who turn the grace of our God into lewdness and deny the only Lord God and our Lord Jesus Christ (Jude 1:4). Those men long ago were marked out for this condemnation (Jude 1:4)."
+  note: "The angels who did not keep their proper domain but left their own abode He has reserved in everlasting chains under darkness for the judgment of the great day. Jude, a bondservant of Jesus Christ and brother of James, writes to those who are called, sanctified by God the Father, and preserved in Jesus Christ (Jude 1:1). Jude found it necessary to write exhorting the beloved to contend earnestly for the faith which was once for all delivered to the saints (Jude 1:3). Those men long ago were marked out for this condemnation (Jude 1:4)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10]
   threadIds: [transgress]
   threadClaims:

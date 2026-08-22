@@ -181,11 +181,10 @@ textDefects:
   []
 projection:
   status: approved
-  note: "After the Sabbath, as the first day of the week began to dawn, Mary Magdalene and the other Mary came to see the tomb (Matthew 28:1). An angel of the Lord descended from heaven, rolled back the stone from the door, and sat on it (Matthew 28:2). The guards shook for fear of the angel and became like dead men (Matthew 28:4). The angel told the women they seek Jesus who was crucified, that He is not here, and that He is risen, as He said (Matthew 28:5–6). Jesus met the women as they went; they held Him by the feet and worshiped Him (Matthew 28:9)."
+  note: "The paid soldier-saying copies the body's absence into a theft story meant to be commonly reported instead of the risen announcement. After the Sabbath, as the first day of the week began to dawn, Mary Magdalene and the other Mary came to see the tomb (Matthew 28:1). An angel of the Lord descended from heaven, rolled back the stone from the door, and sat on it (Matthew 28:2). The guards shook for fear of the angel and became like dead men (Matthew 28:4). The angel told the women they seek Jesus who was crucified, that He is not here, and that He is risen, as He said (Matthew 28:5–6)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c14]
-  threadIds: [invert, reflect-parody]
+  threadIds: [reflect-parody]
   threadClaims:
-    invert: [c4]
     reflect-parody: [c14]
 ---
 

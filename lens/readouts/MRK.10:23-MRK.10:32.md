@@ -143,7 +143,7 @@ textDefects:
     note: "Stored English glues time-houses and persecutions-and with hyphens and no spaces around the dashes."
 projection:
   status: approved
-  note: "He said it is easier for a camel to go through the eye of a needle than for a rich man to enter the kingdom of God (Mark 10:25). They were greatly astonished, saying among themselves, Who then can be saved? (Mark 10:26). Jesus looked at them and said, With men it is impossible, but not with God; for with God all things are possible (Mark 10:27). They were on the road going up to Jerusalem, and Jesus was going before them; they were amazed, and as they followed they were afraid; He took the twelve aside again and began to tell them the things that would happen to Him (Mark 10:32)."
+  note: "He said many who are first will be last, and the last first. He said it is easier for a camel to go through the eye of a needle than for a rich man to enter the kingdom of God (Mark 10:25). They were greatly astonished, saying among themselves, Who then can be saved? (Mark 10:26). Jesus looked at them and said, With men it is impossible, but not with God; for with God all things are possible (Mark 10:27)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8]
   threadIds: [invert]
   threadClaims:

@@ -111,7 +111,7 @@ textDefects:
     note: ""
 projection:
   status: approved
-  note: "God, according to His abundant mercy, has begotten the addressees again to a living hope through the resurrection of Jesus Christ from the dead (1 Peter 1:3). The inheritance is incorruptible and undefiled and does not fade away, reserved in heaven for them (1 Peter 1:4). They are kept by the power of God through faith for salvation ready to be revealed in the last time (1 Peter 1:5). They greatly rejoice, though now for a little while, if need be, they have been grieved by various trials (1 Peter 1:6). They receive the end of their faith, the salvation of their souls (1 Peter 1:9)."
+  note: "The genuineness of their faith, much more precious than gold that perishes though it is tested by fire, may be found to praise, honor, and glory at the revelation of Jesus Christ. God, according to His abundant mercy, has begotten the addressees again to a living hope through the resurrection of Jesus Christ from the dead (1 Peter 1:3). The inheritance is incorruptible and undefiled and does not fade away, reserved in heaven for them (1 Peter 1:4). They are kept by the power of God through faith for salvation ready to be revealed in the last time (1 Peter 1:5)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [test]
   threadClaims:

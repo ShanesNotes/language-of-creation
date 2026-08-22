@@ -95,7 +95,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Wise men from the East came to Jerusalem asking where He is who has been born King of the Jews (Matthew 2:1–2). Herod was troubled; the scribes said Bethlehem, for the prophet wrote it is not the least (Matthew 2:3–6). The star led them to the house; they saw the Child with Mary, worshiped, and opened gifts; warned not to return to Herod, they went home another way (Matthew 2:9–12)."
+  note: "Bethlehem, named not the least, is where they find the Child; the expected least-town ranking is turned by the cited prophet. Wise men from the East came to Jerusalem asking where He is who has been born King of the Jews (Matthew 2:1–2). Herod was troubled; the scribes said Bethlehem, for the prophet wrote it is not the least (Matthew 2:3–6). The star led them to the house; they saw the Child with Mary, worshiped, and opened gifts; warned not to return to Herod, they went home another way (Matthew 2:9–12)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [invert]
   threadClaims:

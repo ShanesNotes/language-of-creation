@@ -94,7 +94,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Jesus came from Galilee to John at the Jordan to be baptized; John tried to prevent Him, then permitted it to fulfill all righteousness (Matthew 3:13–15). When He had been baptized, He came up immediately from the water; the heavens were opened, and the Spirit of God descended like a dove and alighted upon Him (Matthew 3:16). A voice from heaven said, This is My beloved Son, in whom I am well pleased (Matthew 3:17)."
+  note: "The same one who comes to be baptized in the Jordan comes up from the water; the Spirit then alights upon Him. Jesus came from Galilee to John at the Jordan to be baptized; John tried to prevent Him, then permitted it to fulfill all righteousness (Matthew 3:13–15). When He had been baptized, He came up immediately from the water; the heavens were opened, and the Spirit of God descended like a dove and alighted upon Him (Matthew 3:16). A voice from heaven said, This is My beloved Son, in whom I am well pleased (Matthew 3:17)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [descend-return]
   threadClaims:

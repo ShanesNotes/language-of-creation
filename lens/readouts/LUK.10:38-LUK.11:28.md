@@ -164,7 +164,7 @@ textDefects:
     note: stored astronger
 projection:
   status: approved
-  note: "Martha welcomed Him into her house; Mary sat at His feet; one thing is needed, and Mary's good part will not be taken (Luke 10:38–42). He taught them to pray; a shut door still opens to persistence; the Father gives the Holy Spirit to those who ask (Luke 11:1–13). Some said He cast out demons by Beelzebub; if by the finger of God, the kingdom has come (Luke 11:15, 11:20). A swept house may be reoccupied worse (Luke 11:24–26). Blessed, more than the womb that bore Him, are those who hear the word of God and keep it (Luke 11:27–28)."
+  note: "A woman said, Blessed is the womb that bore You, and the breasts which nursed You. He said, More than that, blessed are those who hear the word of God and keep it. The Beelzebub-saying copies the casting-out onto the ruler of demons; He answers with division and with the finger of God, so the copy is not granted as source. Martha welcomed Him into her house; Mary sat at His feet; one thing is needed, and Mary's good part will not be taken (Luke 10:38–42). He taught them to pray; a shut door still opens to persistence; the Father gives the Holy Spirit to those who ask (Luke 11:1–13)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [invert]
   threadClaims:

@@ -142,11 +142,10 @@ textDefects:
   []
 projection:
   status: approved
-  note: "All marveled at His gracious words and said, Is this not Joseph's son (Luke 4:22). He said no prophet is accepted in his own country (Luke 4:24). Elijah was sent to a widow of Zarephath, and Elisha cleansed Naaman the Syrian, not the many in Israel (Luke 4:25–27). The synagogue, filled with wrath, thrust Him out of the city to the brow of the hill to throw Him down; passing through the midst of them, He went His way (Luke 4:28–30)."
+  note: "By thrusting Him out of the city they enact the unacceptance of a prophet in his own country that He had just stated. All marveled at His gracious words and said, Is this not Joseph's son (Luke 4:22). He said no prophet is accepted in his own country (Luke 4:24). Elijah was sent to a widow of Zarephath, and Elisha cleansed Naaman the Syrian, not the many in Israel (Luke 4:25–27). The synagogue, filled with wrath, thrust Him out of the city to the brow of the hill to throw Him down; passing through the midst of them, He went His way (Luke 4:28–30)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c9]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c3]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Luke 4:22–30 — Symbolic Lens

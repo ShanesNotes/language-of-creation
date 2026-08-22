@@ -109,7 +109,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The first covenant had ordinances of divine service and an earthly sanctuary (Hebrews 9:1). A tabernacle was prepared: the first part, with lampstand, table, and showbread, called the sanctuary, and behind the second veil the Holiest of All (Hebrews 9:2–3). The ark held the golden pot of manna, Aaron's rod that budded, and the tablets (Hebrews 9:4). Priests always went into the first part; the high priest went alone into the second once a year, not without blood (Hebrews 9:6–7)."
+  note: "The ark of the covenant is the named vessel in which the pot of manna, Aaron's rod, and the tablets are; the yearly entry does not take them out. The first covenant had ordinances of divine service and an earthly sanctuary (Hebrews 9:1). A tabernacle was prepared: the first part, with lampstand, table, and showbread, called the sanctuary, and behind the second veil the Holiest of All (Hebrews 9:2–3). The ark held the golden pot of manna, Aaron's rod that budded, and the tablets (Hebrews 9:4)."
   claimIds: [c1, c2, c3, c4, c5, c6, c9]
   threadIds: [bound-contain]
   threadClaims:

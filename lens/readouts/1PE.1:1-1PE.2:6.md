@@ -190,7 +190,7 @@ textDefects:
     note: "forever.'Now glues the closing quote to Now without a space"
 projection:
   status: approved
-  note: "God has begotten them again to a living hope through the resurrection of Jesus Christ from the dead; an inheritance is reserved in heaven (1 Peter 1:3–4). They have been grieved by trials so that the genuineness of their faith, tested by fire, may be found to praise (1 Peter 1:6–7). As He who called them is holy, they are to be holy; they were redeemed with Christ's precious blood (1 Peter 1:15–19). Born again through the abiding word, they are built as living stones into a spiritual house (1 Peter 1:23; 2:4–5). He who believes on the Zion cornerstone will not be shamed (1 Peter 2:6)."
+  note: "The genuineness of their faith, more precious than gold that perishes, is tested by fire so that it may be found to praise, honor, and glory at the revelation of Jesus Christ. God has begotten them again to a living hope through the resurrection of Jesus Christ from the dead; an inheritance is reserved in heaven (1 Peter 1:3–4). They have been grieved by trials so that the genuineness of their faith, tested by fire, may be found to praise (1 Peter 1:6–7). As He who called them is holy, they are to be holy; they were redeemed with Christ's precious blood (1 Peter 1:15–19)."
   claimIds: [c1, c2, c3, c4, c5, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16, c17]
   threadIds: [test]
   threadClaims:

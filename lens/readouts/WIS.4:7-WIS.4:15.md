@@ -107,7 +107,7 @@ confidenceLedger:
 textDefects: []
 projection:
   status: approved
-  note: "Though a righteous man may die before his time, he shall be at rest (Wisdom of Solomon 4:7). Discernment is gray hair, and a spotless life is the maturity of old age (Wisdom of Solomon 4:9). A man pleasing to God, living among sinners, was taken up lest evil change his understanding (Wisdom of Solomon 4:10–11). In a short time he fulfilled long years; the Lord took him early from the midst of evil (Wisdom of Solomon 4:13–14). Peoples saw this but did not understand that grace and mercy are with His elect (Wisdom of Solomon 4:14–15). Length of years is not the honor this span ranks."
+  note: "Honor of age is relocated from length of years to discernment and a spotless life, so early rest is not ranked as loss. Though a righteous man may die before his time, he shall be at rest (Wisdom of Solomon 4:7). Discernment is gray hair, and a spotless life is the maturity of old age (Wisdom of Solomon 4:9). A man pleasing to God, living among sinners, was taken up lest evil change his understanding (Wisdom of Solomon 4:10–11). In a short time he fulfilled long years; the Lord took him early from the midst of evil (Wisdom of Solomon 4:13–14). Length of years is not the honor this span ranks."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [invert]
   threadClaims:

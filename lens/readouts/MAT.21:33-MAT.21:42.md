@@ -91,7 +91,7 @@ confidenceLedger:
     evidence: [{grade: OSB, ref: 'MAT.21:42'}]
     inference: null
   - id: c6
-    claim: "They name the vineyard's boundary and the heir, then cast the son out and kill him to seize what is not theirs."
+    claim: "They name the heir, then cast the son out and kill him to seize what is not theirs."
     rating: derived
     evidence: [{grade: OSB, ref: 'MAT.21:38'}, {grade: OSB, ref: 'MAT.21:39'}]
     inference: "21:38 names heir and inheritance; 21:39 enacts casting-out and killing."
@@ -104,11 +104,10 @@ textDefects:
   []
 projection:
   status: approved
-  note: "A landowner planted a vineyard, leased it, and sent servants for fruit; the vinedressers beat and killed them (Matthew 21:33–36). Last he sent his son; they said, This is the heir, and they cast him out of the vineyard and killed him (Matthew 21:37–39). They answered that the owner will destroy those men and lease to others; the stone the builders rejected has become the chief cornerstone (Matthew 21:40–42)."
+  note: "They name the heir, then cast the son out and kill him to seize what is not theirs. A landowner planted a vineyard, leased it, and sent servants for fruit; the vinedressers beat and killed them (Matthew 21:33–36). Last he sent his son; they said, This is the heir, and they cast him out of the vineyard and killed him (Matthew 21:37–39). They answered that the owner will destroy those men and lease to others; the stone the builders rejected has become the chief cornerstone (Matthew 21:40–42)."
   claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [transgress]
-  threadClaims:
-    transgress: [c6]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Matthew 21:33–42 — Symbolic Lens
@@ -169,5 +168,5 @@ projection:
 | Last he sent his son, saying they will respect my son; they said, This is the heir. Come, let us kill him and seize his inheritance, and they cast him out of the vineyard and killed him. | attested | MAT.21:37, MAT.21:38, MAT.21:39 | Direct |
 | He asked what the owner will do; they said he will destroy those wicked men and lease to other vinedressers who will render the fruits. | attested | MAT.21:40, MAT.21:41 | Direct |
 | Jesus said, The stone which the builders rejected has become the chief cornerstone. | attested | MAT.21:42 | Direct |
-| They name the vineyard's boundary and the heir, then cast the son out and kill him to seize what is not theirs. | derived | MAT.21:38, MAT.21:39 | 21:38 names heir and inheritance; 21:39 enacts casting-out and killing. |
+| They name the heir, then cast the son out and kill him to seize what is not theirs. | derived | MAT.21:38, MAT.21:39 | 21:38 names heir and inheritance; 21:39 enacts casting-out and killing. |
 | The hedge contains the vinedressers through the close. | speculative | MAT.21:33, MAT.21:39 | He is cast out; they do not remain as lawful tenants; capped out. |

@@ -109,11 +109,10 @@ textDefects:
   []
 projection:
   status: approved
-  note: "An angel told Joseph to take the Child and His mother, flee to Egypt, and stay until word, for Herod would seek to destroy Him (Matthew 2:13). He departed by night and was there until Herod's death, that Out of Egypt I called My Son might be fulfilled (Matthew 2:14–15). Herod killed the male children in Bethlehem two years old and under (Matthew 2:16). When Herod was dead, they came into the land of Israel, then, fearing Archelaus, dwelt in Nazareth (Matthew 2:19–23)."
+  note: "The same Child is taken into Egypt to escape destruction and is brought back into the land of Israel after Herod is dead. An angel told Joseph to take the Child and His mother, flee to Egypt, and stay until word, for Herod would seek to destroy Him (Matthew 2:13). He departed by night and was there until Herod's death, that Out of Egypt I called My Son might be fulfilled (Matthew 2:14–15). Herod killed the male children in Bethlehem two years old and under (Matthew 2:16). When Herod was dead, they came into the land of Israel, then, fearing Archelaus, dwelt in Nazareth (Matthew 2:19–23)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
-  threadIds: [descend-return]
-  threadClaims:
-    descend-return: [c7]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Matthew 2:13–23 — Symbolic Lens

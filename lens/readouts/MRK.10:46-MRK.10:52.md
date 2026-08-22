@@ -103,7 +103,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Blind Bartimaeus, the son of Timaeus, sat by the road begging as Jesus went out of Jericho with His disciples and a great multitude (Mark 10:46). Hearing it was Jesus of Nazareth, he cried out, Jesus, Son of David, have mercy on me, and when many warned him to be quiet he cried out all the more the same plea (Mark 10:47–48). Jesus stood still and commanded him to be called; throwing aside his garment, the blind man rose and came to Jesus (Mark 10:49–50). Jesus asked, What do you want Me to do for you; the blind man said, Rabboni, that I may receive my sight (Mark 10:51–52)."
+  note: "The many's warning toward silence is reversed when Jesus commands the same man to be called. Blind Bartimaeus, the son of Timaeus, sat by the road begging as Jesus went out of Jericho with His disciples and a great multitude (Mark 10:46). Hearing it was Jesus of Nazareth, he cried out, Jesus, Son of David, have mercy on me, and when many warned him to be quiet he cried out all the more the same plea (Mark 10:47–48). Jesus stood still and commanded him to be called; throwing aside his garment, the blind man rose and came to Jesus (Mark 10:49–50)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [test, invert]
   threadClaims:

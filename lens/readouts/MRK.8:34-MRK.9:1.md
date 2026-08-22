@@ -76,7 +76,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "He said, Whoever desires to come after Me, let him deny himself, take up his cross, and follow Me (Mark 8:34). Whoever desires to save his life will lose it, but whoever loses his life for My sake and the gospel's will save it (Mark 8:35). Whoever is ashamed of Me, the Son of Man will be ashamed of when He comes (Mark 8:38). Some standing here will not taste death till they see the kingdom of God present with power (Mark 9:1)."
+  note: "The expected saving of one's life is reversed: whoever loses his life for His sake and the gospel's will save it. He said, Whoever desires to come after Me, let him deny himself, take up his cross, and follow Me (Mark 8:34). Whoever is ashamed of Me, the Son of Man will be ashamed of when He comes (Mark 8:38). Some standing here will not taste death till they see the kingdom of God present with power (Mark 9:1)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [invert]
   threadClaims:

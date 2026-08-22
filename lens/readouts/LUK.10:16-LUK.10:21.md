@@ -137,7 +137,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "He who hears the seventy hears Him, and he who rejects them rejects Him who sent Him (Luke 10:16). The seventy returned with joy: even the demons were subject in His name (Luke 10:17). He said He saw Satan fall like lightning from heaven, and gave them authority over the enemy's power (Luke 10:18–19). They are not to rejoice that the spirits are subject, but that their names are written in heaven (Luke 10:20). He thanked the Father for hiding these things from the wise and prudent and revealing them to babes (Luke 10:21)."
+  note: "Hiding these things from the wise and prudent while revealing them to babes reverses who receives them. He who hears the seventy hears Him, and he who rejects them rejects Him who sent Him (Luke 10:16). The seventy returned with joy: even the demons were subject in His name (Luke 10:17). He said He saw Satan fall like lightning from heaven, and gave them authority over the enemy's power (Luke 10:18–19). They are not to rejoice that the spirits are subject, but that their names are written in heaven (Luke 10:20)."
   claimIds: [c1, c2, c3, c4, c5, c6, c8]
   threadIds: [invert]
   threadClaims:

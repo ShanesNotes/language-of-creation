@@ -110,7 +110,7 @@ textDefects:
     note: stored afulfillment
 projection:
   status: approved
-  note: "Mary entered the house of Zacharias and greeted Elizabeth; the babe leaped, and Elizabeth, filled with the Holy Spirit, blessed her as the mother of her Lord (Luke 1:40–43). Blessed is she who believed (Luke 1:45). He has put down the mighty from their thrones and exalted the lowly; filled the hungry and sent the rich empty (Luke 1:52–53). Mary remained about three months and returned to her house (Luke 1:56)."
+  note: "Expected thrones and fullness are reversed in the song; the visit itself ends with her return to her own house, so Zacharias's house does not contain through the close. Mary entered the house of Zacharias and greeted Elizabeth; the babe leaped, and Elizabeth, filled with the Holy Spirit, blessed her as the mother of her Lord (Luke 1:40–43). Blessed is she who believed (Luke 1:45). He has put down the mighty from their thrones and exalted the lowly; filled the hungry and sent the rich empty (Luke 1:52–53). Mary remained about three months and returned to her house (Luke 1:56)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [invert]
   threadClaims:

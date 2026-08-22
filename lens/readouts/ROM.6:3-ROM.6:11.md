@@ -95,7 +95,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "As many as were baptized into Christ Jesus were baptized into His death (Romans 6:3). We were buried with Him through baptism into death, that as Christ was raised, we also should walk in newness of life (Romans 6:4). If we died with Christ, we believe we shall also live with Him; He dies no more (Romans 6:8–9). Reckon yourselves dead to sin but alive to God in Christ Jesus our Lord (Romans 6:11)."
+  note: "The same ones baptized into His death are buried with Him and are to walk as He was raised; His own dying is closed by a raising that dies no more. As many as were baptized into Christ Jesus were baptized into His death (Romans 6:3). We were buried with Him through baptism into death, that as Christ was raised, we also should walk in newness of life (Romans 6:4). If we died with Christ, we believe we shall also live with Him; He dies no more (Romans 6:8–9). Reckon yourselves dead to sin but alive to God in Christ Jesus our Lord (Romans 6:11)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [descend-return]
   threadClaims:

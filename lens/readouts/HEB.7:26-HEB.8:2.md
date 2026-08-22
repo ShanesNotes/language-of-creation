@@ -103,7 +103,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Such a High Priest is fitting for us, holy, undefiled, separate from sinners, become higher than the heavens (Hebrews 7:26). He offered Himself once for all, not daily first for His own sins (Hebrews 7:27). The law appoints weak men; the later oath appoints the Son perfected forever (Hebrews 7:28). We have such a High Priest seated at the right hand of the Majesty in the heavens, minister of the true tabernacle which the Lord erected, not man (Hebrews 8:1–2)."
+  note: "The same one who offered Himself once is the one seated as minister of the Lord-erected tabernacle; the daily weak appointment is not the last word. Such a High Priest is fitting for us, holy, undefiled, separate from sinners, become higher than the heavens (Hebrews 7:26). He offered Himself once for all, not daily first for His own sins (Hebrews 7:27). The law appoints weak men; the later oath appoints the Son perfected forever (Hebrews 7:28)."
   claimIds: [c1, c2, c3, c4, c5]
   threadIds: []
   threadClaims: {}

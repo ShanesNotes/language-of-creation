@@ -240,7 +240,7 @@ textDefects:
     note: "shave-with and river-the glue words across the razor clause"
 projection:
   status: approved
-  note: "The Lord tells Ahaz to ask a sign for himself from the Lord his God, either in the depth or in the height above (Isaiah 7:11). Ahaz says he will not ask, nor will he tempt the Lord (Isaiah 7:12). Isaiah tells the house of David they weary men and asks whether they will weary the Lord also (Isaiah 7:13). The Lord Himself will give a sign: the virgin shall conceive and bear a Son, and they shall call His name Immanuel (Isaiah 7:14). Butter and honey He shall eat before He knows to prefer evil or choose the good (Isaiah 7:15)."
+  note: "Ahaz is told to ask a sign from the Lord his God, and he says he will not ask, nor tempt the Lord. The Lord tells Ahaz to ask a sign for himself from the Lord his God, either in the depth or in the height above (Isaiah 7:11). Isaiah tells the house of David they weary men and asks whether they will weary the Lord also (Isaiah 7:13). The Lord Himself will give a sign: the virgin shall conceive and bear a Son, and they shall call His name Immanuel (Isaiah 7:14). Butter and honey He shall eat before He knows to prefer evil or choose the good (Isaiah 7:15)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16, c17, c18, c19, c30]
   threadIds: [test]
   threadClaims:

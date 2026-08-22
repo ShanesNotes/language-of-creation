@@ -92,11 +92,10 @@ textDefects:
     note: "stored sacrifice.'For glues the citation close to For I did not come"
 projection:
   status: approved
-  note: "He saw Matthew at the tax office, said Follow Me, and he followed (Matthew 9:9). Many tax collectors and sinners sat at table with Him; the Pharisees asked why He eats with them (Matthew 9:10–11). He said those who are well have no need of a physician, but those who are sick; I desire mercy and not sacrifice; I did not come to call the righteous, but sinners, to repentance (Matthew 9:12–13)."
+  note: "The expected table-honor of the well and the righteous is turned: He sits with tax collectors and sinners and says He came to call sinners, not the righteous. He saw Matthew at the tax office, said Follow Me, and he followed (Matthew 9:9). Many tax collectors and sinners sat at table with Him; the Pharisees asked why He eats with them (Matthew 9:10–11). He said those who are well have no need of a physician, but those who are sick; I desire mercy and not sacrifice; I did not come to call the righteous, but sinners, to repentance (Matthew 9:12–13)."
   claimIds: [c1, c2, c3, c4, c5, c6]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c6]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Matthew 9:9–13 — Symbolic Lens

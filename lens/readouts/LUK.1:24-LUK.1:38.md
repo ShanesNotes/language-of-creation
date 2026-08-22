@@ -105,12 +105,11 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Elizabeth conceived, and the Lord took away her reproach (Luke 1:24–25). Gabriel was sent to Mary in Nazareth; she will conceive in her womb a Son, Jesus, called the Son of the Highest (Luke 1:26–33). She asked how, since she did not know a man; the Spirit will overshadow her; Elizabeth, called barren, is in her sixth month (Luke 1:34–37). Mary said, Let it be to me according to your word (Luke 1:38)."
+  note: "She who was called barren has conceived; the expected reproach of barrenness is turned. Mary's How can this be is answered, and she consents, Let it be to me according to your word, so the question discloses her receiving of the word. Elizabeth conceived, and the Lord took away her reproach (Luke 1:24–25). Gabriel was sent to Mary in Nazareth; she will conceive in her womb a Son, Jesus, called the Son of the Highest (Luke 1:26–33). She asked how, since she did not know a man; the Spirit will overshadow her; Elizabeth, called barren, is in her sixth month (Luke 1:34–37)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9]
-  threadIds: [invert, test]
+  threadIds: [invert]
   threadClaims:
     invert: [c8]
-    test: [c9]
 ---
 
 # Luke 1:24–38 — Symbolic Lens

@@ -222,7 +222,7 @@ textDefects:
     note: "quote glues to They in offense.'They stumble"
 projection:
   status: approved
-  note: "Their inheritance is incorruptible, undefiled, and unfading, reserved in heaven for them (1 Peter 1:4). They are kept by the power of God through faith for salvation ready to be revealed in the last time (1 Peter 1:5). They have been grieved by various trials for a little while, if need be (1 Peter 1:6). The genuineness of their faith is tested by fire so that it may be found to praise, honor, and glory at the revelation of Jesus Christ (1 Peter 1:7). They once were not a people but are now the people of God; they had not obtained mercy but now have obtained mercy (1 Peter 2:10)."
+  note: "The genuineness of their faith is tested by fire so that it may be found to praise, honor, and glory at the revelation of Jesus Christ. Their inheritance is incorruptible, undefiled, and unfading, reserved in heaven for them (1 Peter 1:4). They are kept by the power of God through faith for salvation ready to be revealed in the last time (1 Peter 1:5). They have been grieved by various trials for a little while, if need be (1 Peter 1:6). They once were not a people but are now the people of God; they had not obtained mercy but now have obtained mercy (1 Peter 2:10)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13]
   threadIds: [test, invert]
   threadClaims:

@@ -139,15 +139,15 @@ confidenceLedger:
     evidence: [{grade: OSB, ref: 'ISA.35:6'}, {grade: OSB, ref: 'ISA.35:8'}, {grade: OSB, ref: 'ISA.35:10'}]
     inference: "Water, a way, and a return to Zion do not by themselves identify this oracle with the Exodus narrative."
   - id: c11
-    claim: "Those dispersed, from the thirsty desert, shall return and come to Zion with gladness."
+    claim: "Those dispersed shall return and come to Zion with gladness."
     rating: derived
-    evidence: [{grade: OSB, ref: 'ISA.35:1'}, {grade: OSB, ref: 'ISA.35:8'}, {grade: OSB, ref: 'ISA.35:10'}]
-    inference: "35:1 addresses the thirsty desert; 35:8 names those dispersed walking the holy way; 35:10 has those gathered return and come to Zion."
+    evidence: [{grade: OSB, ref: 'ISA.35:8'}, {grade: OSB, ref: 'ISA.35:10'}]
+    inference: "35:8 names those dispersed walking the holy way; 35:10 has those gathered return and come to Zion."
 textDefects:
   []
 projection:
   status: approved
-  note: "The thirsty desert is told to be glad, rejoice exceedingly, and blossom as a lily (Isaiah 35:1). The desert places of the Jordan shall blossom abundantly and receive the glory of Lebanon and the honor of Carmel, and My people shall see the glory of the Lord and the majesty of our God (Isaiah 35:2). Relaxed hands and feeble knees are told to be strong; the fainthearted are told to be comforted, be strong, and not fear; our God renders judgment and will render it, and He will come and save us (Isaiah 35:3–4)."
+  note: "Those dispersed shall return and come to Zion with gladness. The thirsty desert is told to be glad, rejoice exceedingly, and blossom as a lily (Isaiah 35:1). The desert places of the Jordan shall blossom abundantly and receive the glory of Lebanon and the honor of Carmel, and My people shall see the glory of the Lord and the majesty of our God (Isaiah 35:2). Relaxed hands and feeble knees are told to be strong; the fainthearted are told to be comforted, be strong, and not fear; our God renders judgment and will render it, and He will come and save us (Isaiah 35:3–4)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c11]
   threadIds: []
   threadClaims: {}
@@ -218,4 +218,4 @@ projection:
 | No lion shall be there, nor shall ravenous animals go up on it or be found there, but the redeemed shall walk in it. | attested | ISA.35:9 | Direct |
 | Those gathered by the Lord shall return and come to Zion with gladness and everlasting gladness over their head; praise and exceeding joy will be on their head, gladness shall possess them, and pain, sorrow, and sighing fled away. | attested | ISA.35:10 | Direct |
 | The watered desert and the holy way tempt a new-Exodus-road reading, but the span never names Egypt, a sea, or a covenant, and the way’s stated work is to keep out the unclean and the lion. | speculative | ISA.35:6, ISA.35:8, ISA.35:10 | Water, a way, and a return to Zion do not by themselves identify this oracle with the Exodus narrative. |
-| Those dispersed, from the thirsty desert, shall return and come to Zion with gladness. | derived | ISA.35:1, ISA.35:8, ISA.35:10 | 35:1 addresses the thirsty desert; 35:8 names those dispersed walking the holy way; 35:10 has those gathered return and come to Zion. |
+| Those dispersed shall return and come to Zion with gladness. | derived | ISA.35:8, ISA.35:10 | 35:8 names those dispersed walking the holy way; 35:10 has those gathered return and come to Zion. |

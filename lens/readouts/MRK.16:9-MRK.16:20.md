@@ -108,7 +108,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Rising early the first day, He appeared first to Mary Magdalene; those who heard did not believe (Mark 16:9–11). He appeared in another form to two walking; they also were not believed (Mark 16:12–13). He appeared to the eleven at table, rebuked their unbelief, and sent them to preach to every creature (Mark 16:14–15). After speaking, He was received up and sat at the right hand of God; they went out and preached, the Lord working with them (Mark 16:19–20)."
+  note: "The same one who rose and was not believed when reported is the one received up; the eleven are sent after being rebuked. Rising early the first day, He appeared first to Mary Magdalene; those who heard did not believe (Mark 16:9–11). He appeared in another form to two walking; they also were not believed (Mark 16:12–13). He appeared to the eleven at table, rebuked their unbelief, and sent them to preach to every creature (Mark 16:14–15). After speaking, He was received up and sat at the right hand of God; they went out and preached, the Lord working with them (Mark 16:19–20)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: []
   threadClaims: {}

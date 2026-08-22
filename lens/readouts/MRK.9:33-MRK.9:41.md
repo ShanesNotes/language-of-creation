@@ -151,7 +151,7 @@ textDefects:
     note: "stored English reads took little child with the article before little dropped"
 projection:
   status: approved
-  note: "In the house in Capernaum He asked what they disputed on the road (Mark 9:33). They kept silent, for they had disputed who would be the greatest (Mark 9:34). He said, if anyone desires to be first, he shall be last of all and servant of all (Mark 9:35). He took a little child, set him in the midst, and took him in His arms (Mark 9:36). John said they forbade a man casting out demons in His name because he does not follow them; Jesus said, Do not forbid him; he who is not against us is on our side (Mark 9:38–40). Whoever gives you a cup of water in My name will not lose his reward (Mark 9:41)."
+  note: "He sat down, called the twelve, and said if anyone desires to be first, he shall be last of all and servant of all. In the house in Capernaum He asked what they disputed on the road (Mark 9:33). They kept silent, for they had disputed who would be the greatest (Mark 9:34). He took a little child, set him in the midst, and took him in His arms (Mark 9:36). John said they forbade a man casting out demons in His name because he does not follow them; Jesus said, Do not forbid him; he who is not against us is on our side (Mark 9:38–40)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9]
   threadIds: [invert]
   threadClaims:

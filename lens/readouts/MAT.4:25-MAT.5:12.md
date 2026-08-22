@@ -104,7 +104,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Great multitudes followed Him from Galilee, Decapolis, Jerusalem, Judea, and beyond the Jordan (Matthew 4:25). He went up on a mountain, sat, and taught His disciples (Matthew 5:1–2). He called the poor in spirit blessed, for theirs is the kingdom of heaven; mourners, meek, hungry for righteousness, merciful, pure in heart, and peacemakers are named with their goods; the persecuted have the kingdom (Matthew 5:3–10). When they revile you for His sake, rejoice, for so they persecuted the prophets (Matthew 5:11–12)."
+  note: "The expected honor of the full, the un-persecuted, and the well-spoken is reversed: the poor in spirit have the kingdom, and reviling for His sake is ranked with the prophets. Great multitudes followed Him from Galilee, Decapolis, Jerusalem, Judea, and beyond the Jordan (Matthew 4:25). He went up on a mountain, sat, and taught His disciples (Matthew 5:1–2). He called the poor in spirit blessed, for theirs is the kingdom of heaven; mourners, meek, hungry for righteousness, merciful, pure in heart, and peacemakers are named with their goods; the persecuted have the kingdom (Matthew 5:3–10)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [invert]
   threadClaims:

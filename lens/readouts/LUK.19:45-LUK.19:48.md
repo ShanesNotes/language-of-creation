@@ -61,7 +61,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "He went into the temple and began to drive out those who bought and sold in it (Luke 19:45). He said, It is written, My house is a house of prayer, but you have made it a den of thieves (Luke 19:46). He was teaching daily in the temple (Luke 19:47). The chief priests, scribes, and leaders sought to destroy Him and were unable, for all the people were very attentive to hear Him (Luke 19:47–48)."
+  note: "He said, It is written, My house is a house of prayer, but you have made it a den of thieves. He went into the temple and began to drive out those who bought and sold in it (Luke 19:45). He was teaching daily in the temple (Luke 19:47). The chief priests, scribes, and leaders sought to destroy Him and were unable, for all the people were very attentive to hear Him (Luke 19:47–48)."
   claimIds: [c1, c2, c3, c4]
   threadIds: [transgress]
   threadClaims:

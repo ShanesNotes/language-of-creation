@@ -113,7 +113,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "He said, I am the door; if anyone enters by Him, he will be saved and will go in and out and find pasture (John 10:9). The thief comes to steal, kill, and destroy; He came that they may have life (John 10:10). The good shepherd gives His life for the sheep; a hireling sees the wolf and flees, because he does not care (John 10:11–13). He knows His sheep and lays down His life; other sheep not of this fold He must bring, and there will be one flock and one shepherd (John 10:14–16)."
+  note: "Care is disclosed by giving life, against the hireling's flight; expected paid guardianship is reversed. He said, I am the door; if anyone enters by Him, he will be saved and will go in and out and find pasture (John 10:9). The thief comes to steal, kill, and destroy; He came that they may have life (John 10:10). The good shepherd gives His life for the sheep; a hireling sees the wolf and flees, because he does not care (John 10:11–13). He knows His sheep and lays down His life; other sheep not of this fold He must bring, and there will be one flock and one shepherd (John 10:14–16)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [invert]
   threadClaims:

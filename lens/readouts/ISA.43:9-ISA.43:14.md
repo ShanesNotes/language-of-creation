@@ -104,7 +104,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Nations are gathered and told to bring witnesses (Isaiah 43:9). You are My witnesses, and I am a witness, and My Servant whom I chose, that you may know I am He; before Me no other God (Isaiah 43:10). Besides Me there is no one who saves; no one can deliver out of My hands (Isaiah 43:11–13). For your sake He will send to Babylon; the Chaldeans shall be bound in ships (Isaiah 43:14)."
+  note: "The lawsuit ranks other gods and reversible work off; Israel is named as witness, not as a second savior. Nations are gathered and told to bring witnesses (Isaiah 43:9). You are My witnesses, and I am a witness, and My Servant whom I chose, that you may know I am He; before Me no other God (Isaiah 43:10). Besides Me there is no one who saves; no one can deliver out of My hands (Isaiah 43:11–13). For your sake He will send to Babylon; the Chaldeans shall be bound in ships (Isaiah 43:14)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: []
   threadClaims: {}

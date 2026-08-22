@@ -120,9 +120,8 @@ projection:
   status: approved
   note: "If that first covenant had been faultless, no place would have been sought for a second (Hebrews 8:7). Finding fault with them, He says days are coming when He will make a new covenant with the house of Israel and with the house of Judah (Hebrews 8:8). The new covenant is not according to the covenant He made with their fathers in the day He took them by the hand to lead them out of Egypt (Hebrews 8:9). They did not continue in His covenant, and He disregarded them (Hebrews 8:9). In that He says 'A new covenant,' He has made the first obsolete (Hebrews 8:13)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c8]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Hebrews 8:7–13 — Symbolic Lens

@@ -124,7 +124,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Paul came to Ephesus and found some disciples (Acts 19:1). He asked whether they received the Holy Spirit when they believed, and into what they were baptized; they had not heard whether there is a Holy Spirit, and had been baptized into John's baptism (Acts 19:2–4). Hearing him, they were baptized in the name of the Lord Jesus; when he laid hands on them, the Holy Spirit came upon them, and they spoke with tongues and prophesied (Acts 19:5–6). He spoke in the synagogue three months concerning the kingdom of God (Acts 19:8)."
+  note: "Paul's questions whether they received the Holy Spirit when they believed, and into what they were baptized, reveal that they had not heard of the Holy Spirit and had John's baptism only. Paul came to Ephesus and found some disciples (Acts 19:1). Hearing him, they were baptized in the name of the Lord Jesus; when he laid hands on them, the Holy Spirit came upon them, and they spoke with tongues and prophesied (Acts 19:5–6). He spoke in the synagogue three months concerning the kingdom of God (Acts 19:8)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c12]
   threadIds: [test]
   threadClaims:

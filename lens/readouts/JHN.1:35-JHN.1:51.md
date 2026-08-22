@@ -184,7 +184,7 @@ textDefects:
     note: "wrote-Jesus glues the citation clause to the name without a following space"
 projection:
   status: approved
-  note: "John looks at Jesus walking and says, Behold the Lamb of God (John 1:36). The two disciples hear John speak and follow Jesus (John 1:37). Jesus turns, sees them following, and asks, What do you seek? (John 1:38). They call him Rabbi, translated Teacher, ask where he is staying, hear Come and see, come and see, and remain with him that day (John 1:39). Andrew finds his brother Simon, says We have found the Messiah, translated the Christ, and brings him to Jesus (John 1:41–42). Jesus says Simon the son of Jonah shall be called Cephas, translated A Stone (John 1:43)."
+  note: "Nathanael's confession reverses the value he had placed on Nazareth. John looks at Jesus walking and says, Behold the Lamb of God (John 1:36). The two disciples hear John speak and follow Jesus (John 1:37). Jesus turns, sees them following, and asks, What do you seek? (John 1:38). They call him Rabbi, translated Teacher, ask where he is staying, hear Come and see, come and see, and remain with him that day (John 1:39). Andrew finds his brother Simon, says We have found the Messiah, translated the Christ, and brings him to Jesus (John 1:41–42)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c16]
   threadIds: [invert]
   threadClaims:

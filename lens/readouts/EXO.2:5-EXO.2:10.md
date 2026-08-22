@@ -89,7 +89,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Pharaoh's daughter came down to the river, saw the ark among the reeds, and had it brought; she opened it, saw the child crying, and said, This is one of the Hebrews' children (Exodus 2:5–6). His mother was paid to nurse him (Exodus 2:7–9). When he was grown he became Pharaoh's daughter's son, and she named him Moses, Because I drew him out of the water (Exodus 2:10)."
+  note: "The same child taken from the ark in the river is drawn out of the water and named from that drawing-out. Pharaoh's daughter came down to the river, saw the ark among the reeds, and had it brought; she opened it, saw the child crying, and said, This is one of the Hebrews' children (Exodus 2:5–6). His mother was paid to nurse him (Exodus 2:7–9). When he was grown he became Pharaoh's daughter's son, and she named him Moses, Because I drew him out of the water (Exodus 2:10)."
   claimIds: [c1, c2, c3, c4, c5]
   threadIds: [descend-return]
   threadClaims:

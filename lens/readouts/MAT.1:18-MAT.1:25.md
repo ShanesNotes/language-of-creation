@@ -158,11 +158,10 @@ textDefects:
     note: "stored English reads 'being just man' with the article a dropped before just"
 projection:
   status: approved
-  note: "After His mother Mary was betrothed to Joseph, before they came together, she was found with child of the Holy Spirit (Matthew 1:18). Joseph her husband, being just man and not wanting to make her a public example, was minded to put her away secretly (Matthew 1:19). While Joseph thought about these things, an angel of the Lord appeared to him in a dream, saying he should not be afraid to take Mary his wife, for that which is conceived in her is of the Holy Spirit (Matthew 1:20)."
+  note: "Joseph does not carry out the secret putting-away he had been minded to do; after the dream he takes Mary as his wife. After His mother Mary was betrothed to Joseph, before they came together, she was found with child of the Holy Spirit (Matthew 1:18). Joseph her husband, being just man and not wanting to make her a public example, was minded to put her away secretly (Matthew 1:19)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c9]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Matthew 1:18–25 — Symbolic Lens

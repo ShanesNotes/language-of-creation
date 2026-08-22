@@ -92,7 +92,7 @@ textDefects:
     note: "heading A Storm Calmed leaks before Now when He got into a boat"
 projection:
   status: approved
-  note: "He got into a boat and the disciples followed; a great tempest covered the boat with waves while He slept (Matthew 8:23–24). They awoke Him, Lord, save us, we are perishing. He said, Why are you fearful, O you of little faith, then rebuked the winds and the sea, and there was great calm (Matthew 8:25–26). The men marveled that even winds and sea obey Him (Matthew 8:27)."
+  note: "The question Why are you fearful names little faith as what the tempest reveals in them, and He stills the sea. He got into a boat and the disciples followed; a great tempest covered the boat with waves while He slept (Matthew 8:23–24). They awoke Him, Lord, save us, we are perishing. He said, Why are you fearful, O you of little faith, then rebuked the winds and the sea, and there was great calm (Matthew 8:25–26). The men marveled that even winds and sea obey Him (Matthew 8:27)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [test]
   threadClaims:

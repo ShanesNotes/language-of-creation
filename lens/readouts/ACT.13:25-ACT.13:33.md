@@ -9,7 +9,7 @@ historicalArc:
   actors: "John, unnamed speakers (we), sons of the family of Abraham, those who fear God, Jerusalem dwellers and their rulers, Him/Jesus, the Prophets' voices, Pilate, God, those who came up with Him from Galilee to Jerusalem, the people, the fathers, us their children"
   sequence: "John finishes his course and denies that he is He, pointing to One coming after him whose sandals he is not worthy to loose; the speaker addresses sons of Abraham's family and those who fear God as those to whom the word of this salvation has been sent; Jerusalem's dwellers and rulers, not knowing Him nor the Prophets' voices read every Sabbath, fulfill those voices by condemning Him; they find no cause for death yet ask Pilate that He be put to death; having fulfilled all written concerning Him, they take Him down from the tree and lay Him in a tomb; God raises Him from the dead; those who came up with Him from Galilee to Jerusalem see Him for many days and are His witnesses to the people; the speakers declare the promise made to the fathers as glad tidings; God has fulfilled this for us their children by raising Jesus, and the second Psalm is introduced without its quoted words"
   norms: "John is not He and is not worthy to loose the Coming One's sandals; the word of this salvation is sent to Abraham's family and God-fearers; the Prophets' voices are read every Sabbath; they found no cause for death in Him; all that was written concerning Him is to be fulfilled; God raised Him from the dead; the promise made to the fathers is fulfilled for their children in raising Jesus; the second Psalm is invoked as written"
-  ending: "God has fulfilled the fathers' promise by raising Jesus; the second Psalm is named but not quoted; the speaker and the hearers' reply are not shown"
+  ending: "God has fulfilled the fathers' promise by raising Jesus; the speaker and the hearers' reply are not shown"
 moves:
   - id: M1
     description: "John finishes his course, asks who they think he is, and denies that he is He"
@@ -136,7 +136,7 @@ textDefects:
 projection:
   status: approved
   note: "As John was finishing his course, he said he is not He, and that One comes after him whose sandals he is not worthy to loose (Acts 13:25). The word of this salvation has been sent to sons of the family of Abraham and those among them who fear God (Acts 13:26). Those who dwell in Jerusalem and their rulers did not know Him nor the Prophets' voices read every Sabbath, and have fulfilled those voices in condemning Him (Acts 13:27). Though they found no cause for death in Him, they asked Pilate that He should be put to death (Acts 13:28). God raised Him from the dead (Acts 13:30)."
-  claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9]
+  claimIds: [c1, c2, c3, c4, c5, c6, c7, c8]
   threadIds: []
   threadClaims: {}
 ---
@@ -166,7 +166,7 @@ projection:
 
 **Explicit norms and causes:** John is not He and is not worthy to loose the Coming One's sandals; the word of this salvation is sent to Abraham's family and God-fearers; the Prophets' voices are read every Sabbath; they found no cause for death in Him; all that was written concerning Him is to be fulfilled; God raised Him from the dead; the promise made to the fathers is fulfilled for their children in raising Jesus; the second Psalm is invoked as written
 
-**Ending or unresolved state:** God has fulfilled the fathers' promise by raising Jesus; the second Psalm is named but not quoted; the speaker and the hearers' reply are not shown
+**Ending or unresolved state:** God has fulfilled the fathers' promise by raising Jesus; the speaker and the hearers' reply are not shown
 
 ## Symbolic Readout
 

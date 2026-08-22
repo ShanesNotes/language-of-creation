@@ -108,7 +108,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Whoever does not enter the sheepfold by the door but climbs another way is a thief and a robber; the shepherd enters by the door (John 10:1–2). He calls his own sheep by name and leads them out; they follow his voice and will not follow a stranger (John 10:3–5). They did not understand the illustration (John 10:6). He said, I am the door of the sheep; if anyone enters by Him, he will be saved and will go in and out and find pasture (John 10:7–9)."
+  note: "He who does not enter the sheepfold by the door but climbs up some other way is a thief and a robber; he who enters by the door is the shepherd of the sheep. The other-way climb is ranked as theft against entry by the door; going in and out is the saved use of that door, not a remaining inside. He calls his own sheep by name and leads them out; they follow his voice and will not follow a stranger (John 10:3–5). They did not understand the illustration (John 10:6)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [transgress]
   threadClaims:

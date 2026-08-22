@@ -151,7 +151,7 @@ confidenceLedger:
   - id: c12
     claim: "The Pharisee's ranking that a sinner's touch counts against a prophet is reversed when Jesus ranks that same woman's touching, washing, kissing, and anointing as the much love of the one forgiven much."
     rating: derived
-    evidence: [{grade: OSB, ref: 'LUK.7:39'}, {grade: OSB, ref: 'LUK.7:47'}]
+    evidence: [{grade: OSB, ref: 'LUK.7:39'}, {grade: OSB, ref: 'LUK.7:44'}, {grade: OSB, ref: 'LUK.7:45'}, {grade: OSB, ref: 'LUK.7:46'}, {grade: OSB, ref: 'LUK.7:47'}]
     inference: "Verse 39 treats her touching as what a prophet would know and refuse, while verse 47, after the host-gift contrast, treats her acts as much love tied to many sins forgiven."
   - id: c13
     claim: "A reading that the alabaster flask, tears, and hair contain cosmic waters, or that the Pharisee's house is a higher/lower vessel, overreaches this meal's named host-gifts, denarii, sins, love, faith, and peace."
@@ -162,7 +162,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "One of the Pharisees asked Jesus to eat with him, and Jesus went to the Pharisee's house and sat down to eat (Luke 7:36). A woman in the city who was a sinner, when she knew that Jesus sat at the table in the Pharisee's house, brought an alabaster flask of fragrant oil (Luke 7:37). She stood at His feet behind Him weeping, washed His feet with her tears, wiped them with the hair of her head, kissed His feet, and anointed them with the fragrant oil (Luke 7:38). Simon supposed the one whom the creditor forgave more, and Jesus said he had rightly judged (Luke 7:43–44)."
+  note: "The Pharisee's ranking that a sinner's touch counts against a prophet is reversed when Jesus ranks that same woman's touching, washing, kissing, and anointing as the much love of the one forgiven much. One of the Pharisees asked Jesus to eat with him, and Jesus went to the Pharisee's house and sat down to eat (Luke 7:36). A woman in the city who was a sinner, when she knew that Jesus sat at the table in the Pharisee's house, brought an alabaster flask of fragrant oil (Luke 7:37). Simon supposed the one whom the creditor forgave more, and Jesus said he had rightly judged (Luke 7:43–44)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12]
   threadIds: [invert]
   threadClaims:
@@ -239,5 +239,5 @@ projection:
 | Jesus said to her, Your sins are forgiven. | attested | LUK.7:48 | Direct |
 | Those who sat at the table with Him began to say to themselves, Who is this who even forgives sins? | attested | LUK.7:49 | Direct |
 | Jesus said to the woman, Your faith has saved you. Go in peace. | attested | LUK.7:50 | Direct |
-| The Pharisee's ranking that a sinner's touch counts against a prophet is reversed when Jesus ranks that same woman's touching, washing, kissing, and anointing as the much love of the one forgiven much. | derived | LUK.7:39, LUK.7:47 | Verse 39 treats her touching as what a prophet would know and refuse, while verse 47, after the host-gift contrast, treats her acts as much love tied to many sins forgiven. |
+| The Pharisee's ranking that a sinner's touch counts against a prophet is reversed when Jesus ranks that same woman's touching, washing, kissing, and anointing as the much love of the one forgiven much. | derived | LUK.7:39, LUK.7:44, LUK.7:45, LUK.7:46, LUK.7:47 | Verse 39 treats her touching as what a prophet would know and refuse, while verse 47, after the host-gift contrast, treats her acts as much love tied to many sins forgiven. |
 | A reading that the alabaster flask, tears, and hair contain cosmic waters, or that the Pharisee's house is a higher/lower vessel, overreaches this meal's named host-gifts, denarii, sins, love, faith, and peace. | speculative | LUK.7:37, LUK.7:46 | The flask, tears, and house appear only as meal-objects and places of omitted or given hospitality, with no second scale stated for them. |

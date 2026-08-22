@@ -118,7 +118,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "God tested Abraham and told him to take Isaac, his beloved son, to the land of Moriah and offer him as a whole burnt offering (Genesis 22:1–2). Abraham bound Isaac on the altar and took the knife; the Angel called from heaven, Do not lay your hand on the lad, for now I know you fear God, since you have not spared your beloved son (Genesis 22:9–12). He offered a ram in the place of his son (Genesis 22:13). Blessing was sworn because he obeyed (Genesis 22:16–18)."
+  note: "The test is applied in the command to offer Isaac, and what it reveals is named: now I know you fear God, because he did not spare his beloved son. God tested Abraham and told him to take Isaac, his beloved son, to the land of Moriah and offer him as a whole burnt offering (Genesis 22:1–2). Abraham bound Isaac on the altar and took the knife; the Angel called from heaven, Do not lay your hand on the lad, for now I know you fear God, since you have not spared your beloved son (Genesis 22:9–12). He offered a ram in the place of his son (Genesis 22:13)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8]
   threadIds: [test]
   threadClaims:

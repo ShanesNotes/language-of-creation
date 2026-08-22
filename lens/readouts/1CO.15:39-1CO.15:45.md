@@ -83,7 +83,7 @@ textDefects:
     note: "glued period between living being and The last Adam"
 projection:
   status: approved
-  note: "All flesh is not the same; celestial and terrestrial bodies differ in glory, and sun, moon, and stars differ in glory (1 Corinthians 15:39–41). So also is the resurrection of the dead: sown in corruption, raised in incorruption; sown in dishonor, raised in glory; sown in weakness, raised in power; sown a natural body, raised a spiritual body (1 Corinthians 15:42–44). It is written, The first man Adam became a living being. The last Adam became a life-giving spirit (1 Corinthians 15:45)."
+  note: "The expected sown register is reversed at raising: dishonor to glory, weakness to power, natural body to spiritual body. All flesh is not the same; celestial and terrestrial bodies differ in glory, and sun, moon, and stars differ in glory (1 Corinthians 15:39–41). So also is the resurrection of the dead: sown in corruption, raised in incorruption; sown in dishonor, raised in glory; sown in weakness, raised in power; sown a natural body, raised a spiritual body (1 Corinthians 15:42–44). It is written, The first man Adam became a living being."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8]
   threadIds: [invert]
   threadClaims:

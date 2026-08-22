@@ -38,7 +38,7 @@ Format: pericopeId · operators · threads · claims attested/derived · note? �
 - HEB.2:11-HEB.2:18 · ops[descend-return,invert,test] · threads[] · claims 5 att / 1 der · note yes · undecided-disc 2 · textDefects —
 - JHN.5:24-JHN.5:30 · ops[invert,test] · threads[] · claims 5 att / 1 der · note yes · undecided-disc 1 · textDefects —
 - JHN.20:1-JHN.20:10 · ops[invert,test] · threads[] · claims 5 att / 1 der · note yes · undecided-disc 0 · textDefects —
-- LUK.24:36-LUK.24:53 · ops[bound-contain,descend-return,test] · threads[invert] · claims 6 att / 1 der · note yes · undecided-disc 0 · textDefects LUK.24:42:split
+- LUK.24:36-LUK.24:53 · ops[invert,test,bound-contain] · threads[invert] · claims 6 att / 1 der · note yes · undecided-disc 0 · textDefects LUK.24:42:split
 - 1CO.4:9-1CO.4:16 · ops[invert,test] · threads[invert] · claims 4 att / 1 der · note yes · undecided-disc 1 · textDefects 1CO.4:9:split
 - HEB.13:7-HEB.13:16 · ops[invert,test,transgress] · threads[] · claims 6 att / 1 der · note yes · undecided-disc 2 · textDefects HEB.13:7:mash
 - JHN.15:17-JHN.16:2 · ops[invert,reflect-parody,test] · threads[] · claims 5 att / 1 der · note yes · undecided-disc 1 · textDefects —

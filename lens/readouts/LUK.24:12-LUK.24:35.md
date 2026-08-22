@@ -118,7 +118,7 @@ textDefects:
     note: stored English reads avision of angels
 projection:
   status: approved
-  note: "Two were going to Emmaus; Jesus drew near, and their eyes were restrained so they did not know Him (Luke 24:13–16). He said the Christ ought to have suffered and entered His glory, and He expounded the Scriptures concerning Himself (Luke 24:25–27). They constrained Him to abide; at bread their eyes were opened, they knew Him, and He vanished (Luke 24:29–31). That hour they returned to Jerusalem; He was known in the breaking of bread (Luke 24:33–35)."
+  note: "The same two who went out unrecognized with Him return to Jerusalem once He is known; the knowing does not keep Him at the table. Two were going to Emmaus; Jesus drew near, and their eyes were restrained so they did not know Him (Luke 24:13–16). He said the Christ ought to have suffered and entered His glory, and He expounded the Scriptures concerning Himself (Luke 24:25–27). They constrained Him to abide; at bread their eyes were opened, they knew Him, and He vanished (Luke 24:29–31). That hour they returned to Jerusalem; He was known in the breaking of bread (Luke 24:33–35)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: []
   threadClaims: {}

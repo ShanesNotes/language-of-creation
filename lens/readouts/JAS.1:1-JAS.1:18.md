@@ -142,11 +142,11 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Patience is to have its perfect work, that they may be perfect and complete, lacking nothing (James 1:4). If anyone lacks wisdom he is to ask of God, who gives to all liberally and without reproach, and it will be given to him (James 1:5). He who doubts is like a wave of the sea driven and tossed by the wind, must not suppose he will receive anything from the Lord, and is a double-minded man unstable in all his ways (James 1:6–8). Of His own will He brought us forth by the word of truth, that we might be a kind of firstfruits of His creatures (James 1:18)."
+  note: "The brethren are to count it all joy when they fall into various trials, knowing that the testing of their faith produces patience. Patience is to have its perfect work, that they may be perfect and complete, lacking nothing (James 1:4). If anyone lacks wisdom he is to ask of God, who gives to all liberally and without reproach, and it will be given to him (James 1:5). He who doubts is like a wave of the sea driven and tossed by the wind, must not suppose he will receive anything from the Lord, and is a double-minded man unstable in all his ways (James 1:6–8)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9]
   threadIds: [test]
   threadClaims:
-    test: [c1]
+    test: [c1, c6]
 ---
 
 # James 1:1–18 — Symbolic Lens

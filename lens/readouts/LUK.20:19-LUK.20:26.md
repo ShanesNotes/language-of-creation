@@ -81,7 +81,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The chief priests and scribes sought to lay hands on Him but feared the people (Luke 20:19). They sent spies who pretended to be righteous, to seize on His words and deliver Him to the governor, and asked if it is lawful to pay taxes to Caesar (Luke 20:20–22). He perceived their craftiness and said, Why do you test Me? (Luke 20:23). The denarius has Caesar's image; He said, Render to Caesar the things that are Caesar's, and to God the things that are God's (Luke 20:24–25). They could not catch Him in His words; they marveled and kept silent (Luke 20:26)."
+  note: "He names their tax question as a test, and the denarius answer leaves them unable to catch Him in His words. The chief priests and scribes sought to lay hands on Him but feared the people (Luke 20:19). They sent spies who pretended to be righteous, to seize on His words and deliver Him to the governor, and asked if it is lawful to pay taxes to Caesar (Luke 20:20–22). He perceived their craftiness and said, Why do you test Me? (Luke 20:23). The denarius has Caesar's image; He said, Render to Caesar the things that are Caesar's, and to God the things that are God's (Luke 20:24–25)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8]
   threadIds: [test]
   threadClaims:

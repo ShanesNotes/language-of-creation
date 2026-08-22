@@ -139,7 +139,7 @@ textDefects:
     note: "Stored English ends with leftover nested quotes: our eyes'? '"
 projection:
   status: approved
-  note: "At vintage-time he sent a servant to the vinedressers, that he might receive some of the fruit of the vineyard from the vinedressers (Mark 12:2). They took the servant and beat him and sent him away empty-handed; they threw stones at another, wounded him in the head, and sent him away shamefully treated; they killed another, and many others, beating some and killing some (Mark 12:3–5). They sought to lay hands on Him, but feared the multitude, for they knew He had spoken the parable against them; so they left Him and went away (Mark 12:12)."
+  note: "He asked whether they had even read this Scripture: The stone which the builders rejected has become the chief cornerstone; this was the Lord's doing, and it is marvelous in our eyes. At vintage-time he sent a servant to the vinedressers, that he might receive some of the fruit of the vineyard from the vinedressers (Mark 12:2). They took the servant and beat him and sent him away empty-handed; they threw stones at another, wounded him in the head, and sent him away shamefully treated; they killed another, and many others, beating some and killing some (Mark 12:3–5)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8]
   threadIds: [invert]
   threadClaims:

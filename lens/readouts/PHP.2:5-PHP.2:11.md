@@ -108,7 +108,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Let this mind be in you which was also in Christ Jesus, who, being in the form of God, did not consider equality with God robbery (Philippians 2:5–6). He made Himself of no reputation, taking a bondservant's form, and humbled Himself to death, even the death of the cross (Philippians 2:7–8). Therefore God highly exalted Him and gave Him the name above every name, that every knee should bow and every tongue confess that Jesus Christ is Lord, to the glory of God the Father (Philippians 2:9–11)."
+  note: "The same one who goes down to the death of the cross is the one God exalts; the therefore joins the low point to the name above every name. Let this mind be in you which was also in Christ Jesus, who, being in the form of God, did not consider equality with God robbery (Philippians 2:5–6). He made Himself of no reputation, taking a bondservant's form, and humbled Himself to death, even the death of the cross (Philippians 2:7–8)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [descend-return, invert]
   threadClaims:

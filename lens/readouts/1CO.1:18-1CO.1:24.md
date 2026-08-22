@@ -90,7 +90,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The message of the cross is foolishness to those perishing, but to us who are being saved it is the power of God (1 Corinthians 1:18). God has made foolish the wisdom of this world; it pleased Him through the foolishness of the preached message to save those who believe (1 Corinthians 1:20–21). Jews request a sign and Greeks seek wisdom, but we preach Christ crucified, a stumbling block and foolishness, and to the called, the power of God and the wisdom of God (1 Corinthians 1:22–24)."
+  note: "The expected honor of the world's wisdom is reversed: God makes that wisdom foolish, and the crucified, a stumbling block, is power and wisdom to the called. The message of the cross is foolishness to those perishing, but to us who are being saved it is the power of God (1 Corinthians 1:18). God has made foolish the wisdom of this world; it pleased Him through the foolishness of the preached message to save those who believe (1 Corinthians 1:20–21)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [invert]
   threadClaims:

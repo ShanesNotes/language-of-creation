@@ -113,7 +113,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The speaker asks the Lord God of Israel to keep what He promised David (1 Kings 8:22–23). Will God indeed dwell with men on earth? Heaven is not sufficient for Him, much less this temple (1 Kings 8:24). Eyes are to be open toward this temple, the place of which He said, My name shall be there; He will hear in His dwelling place in heaven (1 Kings 8:26–27). When Israel is defeated because they sinned, they are to turn back, confess, and pray in this house (1 Kings 8:30)."
+  note: "The temple holds the Lord's name and the direction of prayer, while the Lord's dwelling and hearing remain in heaven, and the building is not treated as sufficient for God. The speaker asks the Lord God of Israel to keep what He promised David (1 Kings 8:22–23). Will God indeed dwell with men on earth? Heaven is not sufficient for Him, much less this temple (1 Kings 8:24). Eyes are to be open toward this temple, the place of which He said, My name shall be there; He will hear in His dwelling place in heaven (1 Kings 8:26–27)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: []
   threadClaims: {}

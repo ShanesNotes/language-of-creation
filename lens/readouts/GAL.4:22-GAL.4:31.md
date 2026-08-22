@@ -102,7 +102,7 @@ confidenceLedger:
   - id: c6
     claim: "It is written that the barren who does not bear should rejoice, and that the desolate has many more children than she who has a husband."
     rating: attested
-    evidence: [{grade: OSB, ref: 'GAL.4:27'}, {grade: OSB, ref: 'GAL.4:29'}]
+    evidence: [{grade: OSB, ref: 'GAL.4:27'}]
     inference: null
   - id: c7
     claim: "The brethren, as Isaac was, are children of promise."
@@ -147,7 +147,7 @@ textDefects:
     note: "After the persecution sentence, ‘For the desolate has many more children Than she who has a husband.’ closes a quote not opened in this verse; ‘Than’ is capitalized mid-clause."
 projection:
   status: approved
-  note: "Abraham had two sons, one by a bondwoman, one by a freewoman; these things are symbolic of two covenants, Hagar corresponding to present Jerusalem in bondage, and the Jerusalem above free, mother of us all (Galatians 4:22–26). The brethren, as Isaac was, are children of promise (Galatians 4:28). He born according to the flesh persecuted him born according to the Spirit; Scripture says, Cast out the bondwoman and her son (Galatians 4:29–30). So the brethren are not children of the bondwoman but of the free (Galatians 4:31)."
+  note: "It is written that the barren who does not bear should rejoice, and that the desolate has many more children than she who has a husband. Abraham had two sons, one by a bondwoman, one by a freewoman; these things are symbolic of two covenants, Hagar corresponding to present Jerusalem in bondage, and the Jerusalem above free, mother of us all (Galatians 4:22–26). The brethren, as Isaac was, are children of promise (Galatians 4:28). He born according to the flesh persecuted him born according to the Spirit; Scripture says, Cast out the bondwoman and her son (Galatians 4:29–30)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10]
   threadIds: [invert]
   threadClaims:
@@ -221,7 +221,7 @@ projection:
 | These things are symbolic: they are the two covenants, the one from Mount Sinai which gives birth to bondage, which is Hagar. | attested | GAL.4:24 | Direct |
 | This Hagar is Mount Sinai in Arabia and corresponds to Jerusalem which now is, and is in bondage with her children. | attested | GAL.4:25 | Direct |
 | The Jerusalem above is free, which is the mother of us all. | attested | GAL.4:26 | Direct |
-| It is written that the barren who does not bear should rejoice, and that the desolate has many more children than she who has a husband. | attested | GAL.4:27, GAL.4:29 | Direct |
+| It is written that the barren who does not bear should rejoice, and that the desolate has many more children than she who has a husband. | attested | GAL.4:27 | Direct |
 | The brethren, as Isaac was, are children of promise. | attested | GAL.4:28 | Direct |
 | He who was born according to the flesh then persecuted him who was born according to the Spirit, even so it is now. | attested | GAL.4:29 | Direct |
 | Scripture says, Cast out the bondwoman and her son, for the son of the bondwoman shall not be heir with the son of the freewoman. | attested | GAL.4:30 | Direct |

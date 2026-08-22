@@ -94,7 +94,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Obey those who rule, who watch for your souls and must give account; let them do so with joy, not grief (Hebrews 13:17). Pray for us, that the writer may be restored the sooner (Hebrews 13:18–19). The God of peace who brought up our Lord Jesus from the dead, that great Shepherd of the sheep, make you complete in every good work to do His will, through Jesus Christ (Hebrews 13:20–21)."
+  note: "May the God of peace who brought up our Lord Jesus from the dead, that great Shepherd of the sheep, through the blood of the everlasting covenant, make you complete in every good work to do His will, working in you what is well pleasing in His sight, through Jesus Christ. The completing asked for the addressees is grounded in God having already brought up Jesus from the dead. Obey those who rule, who watch for your souls and must give account; let them do so with joy, not grief (Hebrews 13:17). Pray for us, that the writer may be restored the sooner (Hebrews 13:18–19)."
   claimIds: [c1, c2, c3, c4]
   threadIds: [descend-return]
   threadClaims:

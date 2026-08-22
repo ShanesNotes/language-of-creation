@@ -97,7 +97,7 @@ textDefects:
     note: "stored sting?O Hades glues the two taunts"
 projection:
   status: approved
-  note: "The first man was of the earth, of dust; the second Man is the Lord from heaven; we have borne the image of the man of dust and shall bear the image of the heavenly Man (1 Corinthians 15:47–49). We shall all be changed at the last trumpet; this corruptible must put on incorruption; then death is swallowed up in victory (1 Corinthians 15:51–54). Thanks be to God who gives us the victory through our Lord Jesus Christ (1 Corinthians 15:57)."
+  note: "The expected lastness of dust and of death is turned: the second Man is from heaven, and death is swallowed up in victory. The first man was of the earth, of dust; the second Man is the Lord from heaven; we have borne the image of the man of dust and shall bear the image of the heavenly Man (1 Corinthians 15:47–49). We shall all be changed at the last trumpet; this corruptible must put on incorruption; then death is swallowed up in victory (1 Corinthians 15:51–54). Thanks be to God who gives us the victory through our Lord Jesus Christ (1 Corinthians 15:57)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [invert]
   threadClaims:

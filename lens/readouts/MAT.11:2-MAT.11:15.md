@@ -137,7 +137,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "John, having heard in prison about the works of Christ, sent two of his disciples, who asked Jesus, 'Are You the Coming One, or do we look for another?' (Matthew 11:2–3). Jesus told them to go tell John the things they hear and see: the blind see, the lame walk, lepers are cleansed, the deaf hear, the dead are raised, and the poor have the gospel preached to them, and He added that blessed is he who is not offended because of Him (Matthew 11:4–6)."
+  note: "Jesus said that among those born of women there has not risen one greater than John the Baptist, but he who is least in the kingdom of heaven is greater than he. John, having heard in prison about the works of Christ, sent two of his disciples, who asked Jesus, 'Are You the Coming One, or do we look for another?' (Matthew 11:2–3)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [invert]
   threadClaims:

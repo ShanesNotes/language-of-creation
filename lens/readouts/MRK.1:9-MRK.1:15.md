@@ -103,7 +103,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "He saw the heavens parting and the Spirit descending upon him like a dove, and a voice from heaven said, You are My beloved Son, in whom I am well pleased (Mark 1:10–11). The Spirit drove him into the wilderness, and he was there forty days, tempted by Satan, with the wild beasts, while the angels ministered to him (Mark 1:12–13). After John was put in prison, Jesus came to Galilee preaching the gospel of the kingdom of God, saying the time is fulfilled, the kingdom of God is at hand, repent, and believe in the gospel (Mark 1:14–15)."
+  note: "Jesus came from Nazareth of Galilee, was baptized by John in the Jordan, and came up from the water. He saw the heavens parting and the Spirit descending upon him like a dove, and a voice from heaven said, You are My beloved Son, in whom I am well pleased (Mark 1:10–11). The Spirit drove him into the wilderness, and he was there forty days, tempted by Satan, with the wild beasts, while the angels ministered to him (Mark 1:12–13)."
   claimIds: [c1, c2, c3, c4]
   threadIds: [descend-return]
   threadClaims:

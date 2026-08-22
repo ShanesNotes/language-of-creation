@@ -99,9 +99,8 @@ projection:
   status: approved
   note: "When He had come to His own country, He taught them in their synagogue (Matthew 13:54). They were astonished and asked where this Man got this wisdom and these mighty works (Matthew 13:54). They ask whether this is the carpenter's son, and name His mother Mary and His brothers James, Joses, Simon, and Judas (Matthew 13:55). They ask whether His sisters are not all with them, and where then this Man got all these things (Matthew 13:56). They were offended at Him (Matthew 13:57). Jesus said a prophet is not without honor except in his own country and in his own house (Matthew 13:58)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c6]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Matthew 13:54–58 — Symbolic Lens

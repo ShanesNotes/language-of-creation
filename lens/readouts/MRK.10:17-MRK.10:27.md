@@ -133,7 +133,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Jesus asks why the man calls Him good and says no one is good but One, that is, God (Mark 10:18). Jesus names commandments the man knows: do not commit adultery, murder, steal, bear false witness, or defraud, and honor father and mother (Mark 10:19). The man answers that he has kept all these things from his youth (Mark 10:20). The man is sad at this word and goes away sorrowful, for he had great possessions (Mark 10:22). Jesus says, 'With men it is impossible, but not with God; for with God all things are possible.' (Mark 10:27)."
+  note: "He told the man one thing he lacked: sell whatever he has, give to the poor, take up the cross, and follow; the man was sad at this word and went away sorrowful, for he had great possessions. Jesus asks why the man calls Him good and says no one is good but One, that is, God (Mark 10:18). Jesus names commandments the man knows: do not commit adultery, murder, steal, bear false witness, or defraud, and honor father and mother (Mark 10:19). The man answers that he has kept all these things from his youth (Mark 10:20)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c15]
   threadIds: [test]
   threadClaims:

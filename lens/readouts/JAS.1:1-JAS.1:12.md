@@ -133,7 +133,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "James, a bondservant of God and of the Lord Jesus Christ, greets the twelve tribes which are scattered abroad (James 1:1). The brethren are told to count it all joy when they fall into various trials, knowing that the testing of their faith produces patience (James 1:2–3). Patience is to have its perfect work, that they may be perfect and complete, lacking nothing (James 1:4). If anyone lacks wisdom, he is to ask of God, who gives to all liberally and without reproach, and it will be given to him (James 1:5)."
+  note: "Blessed is the man who endures temptation; when he has been approved, he will receive the crown of life which the Lord has promised to those who love Him. James, a bondservant of God and of the Lord Jesus Christ, greets the twelve tribes which are scattered abroad (James 1:1). The brethren are told to count it all joy when they fall into various trials, knowing that the testing of their faith produces patience (James 1:2–3). Patience is to have its perfect work, that they may be perfect and complete, lacking nothing (James 1:4)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9]
   threadIds: [test]
   threadClaims:

@@ -144,7 +144,7 @@ textDefects:
     note: "wrote-Jesus glues the clause end to the name without spacing or punctuation."
 projection:
   status: approved
-  note: "Jesus says Simon the son of Jonah shall be called Cephas, which is translated, A Stone (John 1:43). The following day Jesus wanted to go to Galilee, found Philip, and said to him, Follow Me (John 1:43). Philip found Nathanael and said they have found Him of whom Moses in the law, and also the prophets, wrote: Jesus of Nazareth, the son of Joseph (John 1:45). Nathanael asked whether anything good can come out of Nazareth, and Philip said, Come and see (John 1:46–47). Jesus said of Nathanael, Behold, an Israelite indeed, in whom is no deceit (John 1:47)."
+  note: "Nathanael's confession as Son of God and King of Israel reverses his question whether anything good can come out of Nazareth. Jesus says Simon the son of Jonah shall be called Cephas, which is translated, A Stone (John 1:43). The following day Jesus wanted to go to Galilee, found Philip, and said to him, Follow Me (John 1:43). Philip found Nathanael and said they have found Him of whom Moses in the law, and also the prophets, wrote: Jesus of Nazareth, the son of Joseph (John 1:45). Jesus said of Nathanael, Behold, an Israelite indeed, in whom is no deceit (John 1:47)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10]
   threadIds: [invert]
   threadClaims:

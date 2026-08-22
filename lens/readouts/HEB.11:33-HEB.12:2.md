@@ -149,9 +149,8 @@ projection:
   status: approved
   note: "Through faith some subdued kingdoms, stopped lions' mouths, quenched fire, and out of weakness were made strong (Hebrews 11:33–34). Women received their dead raised; others were tortured, not accepting deliverance, that they might obtain a better resurrection (Hebrews 11:35–36). All these obtained a good testimony through faith and did not receive the promise (Hebrews 11:39). Surrounded by a cloud of witnesses, they are to run the race looking unto Jesus, who endured the cross, despised the shame, and has sat down at the right hand of the throne of God (Hebrews 12:1–2)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9]
-  threadIds: [descend-return]
-  threadClaims:
-    descend-return: [c9]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Hebrews 11:33–12:2 — Symbolic Lens

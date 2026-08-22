@@ -84,7 +84,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The brethren are told to see their calling: not many wise according to the flesh, not many mighty, not many noble, are called (1 Corinthians 1:26). God has chosen the foolish things of the world to put to shame the wise, and the weak things of the world to put to shame the things which are mighty (1 Corinthians 1:27). God has chosen the base things of the world and the things which are despised, and the things which are not, to bring to nothing the things that are (1 Corinthians 1:28). The choosing is so that no flesh should glory in His presence (1 Corinthians 1:29)."
+  note: "God has chosen the foolish things of the world to put to shame the wise, and the weak things of the world to put to shame the things which are mighty. The brethren are told to see their calling: not many wise according to the flesh, not many mighty, not many noble, are called (1 Corinthians 1:26). God has chosen the base things of the world and the things which are despised, and the things which are not, to bring to nothing the things that are (1 Corinthians 1:28). The choosing is so that no flesh should glory in His presence (1 Corinthians 1:29)."
   claimIds: [c1, c2, c3, c4]
   threadIds: [invert]
   threadClaims:

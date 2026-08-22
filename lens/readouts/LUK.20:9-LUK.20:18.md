@@ -83,7 +83,7 @@ textDefects:
     note: "mid-clause capital Has become in the stone citation"
 projection:
   status: approved
-  note: "A man planted a vineyard, leased it, and went into a far country for a long time (Luke 20:9). Sent servants for fruit are beaten, shamed, wounded, and cast out (Luke 20:10–12). He sent his beloved son; they said, This is the heir, and they cast him out and killed him (Luke 20:13–15). He will destroy those vinedressers and give the vineyard to others; they said, Certainly not (Luke 20:16–17). He asked, the stone which the builders rejected has become the chief cornerstone (Luke 20:17). Whoever falls on that stone will be broken; on whomever it falls, it will grind him to powder (Luke 20:18)."
+  note: "He said, What then is this that is written: The stone which the builders rejected Has become the chief cornerstone? A man planted a vineyard, leased it, and went into a far country for a long time (Luke 20:9). Sent servants for fruit are beaten, shamed, wounded, and cast out (Luke 20:10–12). He sent his beloved son; they said, This is the heir, and they cast him out and killed him (Luke 20:13–15). He will destroy those vinedressers and give the vineyard to others; they said, Certainly not (Luke 20:16–17)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8]
   threadIds: [invert]
   threadClaims:

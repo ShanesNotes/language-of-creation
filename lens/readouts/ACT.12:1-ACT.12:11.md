@@ -90,7 +90,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Herod killed James with the sword and seized Peter during the Days of Unleavened Bread (Acts 12:1–3). Peter was kept in prison under four squads; the church prayed (Acts 12:4–5). Bound with two chains between soldiers, he slept; an angel stood by him, the chains fell, and the iron gate opened of its own accord (Acts 12:6–10). Come to himself, Peter said the Lord had sent His angel and delivered him from Herod's hand (Acts 12:11)."
+  note: "The same Peter who sleeps bound in the prison is led out the iron gate and knows himself delivered; the lower custody does not hold through the close. Herod killed James with the sword and seized Peter during the Days of Unleavened Bread (Acts 12:1–3). Peter was kept in prison under four squads; the church prayed (Acts 12:4–5). Bound with two chains between soldiers, he slept; an angel stood by him, the chains fell, and the iron gate opened of its own accord (Acts 12:6–10). Come to himself, Peter said the Lord had sent His angel and delivered him from Herod's hand (Acts 12:11)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [descend-return]
   threadClaims:

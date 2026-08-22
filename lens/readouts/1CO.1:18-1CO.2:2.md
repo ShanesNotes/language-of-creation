@@ -133,7 +133,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "God has made foolish the wisdom of this world; the world through wisdom did not know God, and it pleased God through the foolishness of the message preached to save those who believe (1 Corinthians 1:20–21). Jews request a sign and Greeks seek after wisdom, but the speakers preach Christ crucified, to the Jews a stumbling block and to the Greeks foolishness (1 Corinthians 1:22–23). Paul did not come with excellence of speech or of wisdom declaring the testimony of God, and determined not to know anything among them except Jesus Christ and Him crucified (1 Corinthians 2:1–2)."
+  note: "The foolishness of God is wiser than men, and the weakness of God is stronger than men. God has made foolish the wisdom of this world; the world through wisdom did not know God, and it pleased God through the foolishness of the message preached to save those who believe (1 Corinthians 1:20–21). Jews request a sign and Greeks seek after wisdom, but the speakers preach Christ crucified, to the Jews a stumbling block and to the Greeks foolishness (1 Corinthians 1:22–23)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10]
   threadIds: [invert]
   threadClaims:

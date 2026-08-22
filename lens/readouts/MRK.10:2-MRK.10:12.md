@@ -147,11 +147,11 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The Pharisees came and asked Him whether it is lawful for a man to divorce his wife, testing Him (Mark 10:2). He answered and said to them, What did Moses command you? (Mark 10:3). They said Moses permitted a man to write a certificate of divorce and to dismiss her (Mark 10:4). Jesus said Moses wrote this precept because of the hardness of their heart (Mark 10:5). From the beginning of the creation God made them male and female (Mark 10:6). For this reason a man shall leave his father and mother and be joined to his wife (Mark 10:7)."
+  note: "The Pharisees came and asked Him whether it is lawful for a man to divorce his wife, testing Him. He answered and said to them, What did Moses command you? (Mark 10:3). They said Moses permitted a man to write a certificate of divorce and to dismiss her (Mark 10:4). Jesus said Moses wrote this precept because of the hardness of their heart (Mark 10:5). From the beginning of the creation God made them male and female (Mark 10:6). For this reason a man shall leave his father and mother and be joined to his wife (Mark 10:7)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11]
   threadIds: [test]
   threadClaims:
-    test: [c1]
+    test: [c1, c4, c5, c6, c7, c8]
 ---
 
 # Mark 10:2–12 — Symbolic Lens

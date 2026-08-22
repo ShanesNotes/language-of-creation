@@ -161,7 +161,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Jesus will confess before his Father in heaven whoever confesses him before men, and will deny before his Father whoever denies him before men (Matthew 10:32–33). Jesus tells hearers not to think he came to bring peace on earth; he did not come to bring peace but a sword (Matthew 10:34). Jesus says he has come to set a man against his father, a daughter against her mother, and a daughter-in-law against her mother-in-law, and that a man's enemies will be those of his own household (Matthew 10:35–36)."
+  note: "He who finds his life will lose it, and he who loses his life for Jesus' sake will find it. Jesus will confess before his Father in heaven whoever confesses him before men, and will deny before his Father whoever denies him before men (Matthew 10:32–33). Jesus tells hearers not to think he came to bring peace on earth; he did not come to bring peace but a sword (Matthew 10:34). Jesus says he has come to set a man against his father, a daughter against her mother, and a daughter-in-law against her mother-in-law, and that a man's enemies will be those of his own household (Matthew 10:35–36)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10]
   threadIds: [invert]
   threadClaims:

@@ -171,16 +171,16 @@ projectionOperators:
   LUK.23:32-LUK.23:49: [descend-return, invert, test, bound-contain]
   LUK.24:1-LUK.24:12: [invert, test]
   LUK.24:12-LUK.24:35: [descend-return, test]
-  LUK.24:36-LUK.24:53: [descend-return, test, bound-contain]
+  LUK.24:36-LUK.24:53: [invert, test, bound-contain]
   LUK.2:1-LUK.2:20: [bound-contain]
   LUK.2:22-LUK.2:40: [bound-contain, test]
   LUK.4:16-LUK.4:22: [bound-contain, test]
   LUK.4:22-LUK.4:30: [test, invert, transgress, bound-contain]
   LUK.5:1-LUK.5:11: [test, invert]
   LUK.6:17-LUK.6:23: [descend-return, invert]
-  LUK.7:17-LUK.7:30: [test, bound-contain, transgress]
+  LUK.7:17-LUK.7:30: [test, invert, transgress]
   LUK.7:36-LUK.7:50: [descend-return, test, invert]
-  LUK.8:16-LUK.8:21: [bound-contain]
+  LUK.8:16-LUK.8:21: [bound-contain, invert]
   LUK.9:28-LUK.9:36: [bound-contain, test, transgress]
   MAT.10:16-MAT.10:22: [descend-return, invert, test]
   MAT.10:32-MAT.11:1: [bound-contain, invert]
@@ -199,7 +199,7 @@ projectionOperators:
   MAT.28:16-MAT.28:20: [bound-contain, test, invert]
   MAT.2:1-MAT.2:12: [invert, test]
   MAT.2:13-MAT.2:23: [descend-return, invert]
-  MAT.3:1-MAT.3:11: [bound-contain, test]
+  MAT.3:1-MAT.3:11: [bound-contain, test, invert]
   MAT.3:13-MAT.3:17: [descend-return, bound-contain]
   MAT.4:18-MAT.4:23: [invert, bound-contain]
   MAT.4:25-MAT.5:12: [bound-contain, invert]
@@ -212,7 +212,7 @@ projectionOperators:
   MRK.10:23-MRK.10:32: [test, invert, descend-return, bound-contain]
   MRK.10:46-MRK.10:52: [test, invert]
   MRK.11:1-MRK.11:11: [bound-contain, test]
-  MRK.11:11-MRK.11:23: [test, bound-contain]
+  MRK.11:11-MRK.11:23: [test, bound-contain, transgress]
   MRK.11:22-MRK.11:26: [bound-contain]
   MRK.11:27-MRK.11:33: [test]
   MRK.12:1-MRK.12:12: [bound-contain, test, transgress, invert]
@@ -306,6 +306,8 @@ threads:
   - ISA.35:1-ISA.35:10
   - TIT.2:11-TIT.3:7
   - 1PE.2:21-1PE.3:9
+  - HEB.11:33-HEB.12:2
+  - MAT.2:13-MAT.2:23
   minPericopes: 3
   maxCoveragePct: 15
   valenceFromImagery: false
@@ -336,6 +338,12 @@ threads:
   - LUK.2:22-LUK.2:40
   - LUK.21:28-LUK.21:33
   - PRO.3:19-PRO.3:34
+  - HEB.8:7-HEB.8:13
+  - MAT.1:18-MAT.1:25
+  - LUK.4:22-LUK.4:30
+  - MAT.13:54-MAT.13:58
+  - MAT.9:9-MAT.9:13
+  - MAT.28:1-MAT.28:20
   minPericopes: 3
   maxCoveragePct: 15
   valenceFromImagery: false
@@ -395,6 +403,8 @@ threads:
   - JHN.10:1-JHN.10:9
   - MRK.11:27-MRK.11:33
   - LUK.20:1-LUK.20:8
+  - ISA.6:1-ISA.6:12
+  - LUK.1:24-LUK.1:38
   minPericopes: 3
   maxCoveragePct: 15
   valenceFromImagery: false
@@ -420,6 +430,7 @@ threads:
   - JHN.15:17-JHN.16:2
   - LUK.21:12-LUK.21:19
   - MRK.12:1-MRK.12:12
+  - MAT.21:33-MAT.21:42
   minPericopes: 3
   maxCoveragePct: 15
   valenceFromImagery: false

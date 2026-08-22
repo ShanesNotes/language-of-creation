@@ -127,7 +127,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "In the beginning God made heaven and earth; the earth was invisible and unfinished, and the Spirit of God hovered over the water (Genesis 1:1–2). He spoke light, divided it from darkness, and named Day and Night; evening and morning, one day (Genesis 1:3–5). He made a firmament dividing water from water and called it Heaven (Genesis 1:6–8). The water under heaven was gathered into one place, dry land appeared, and He named Earth and Seas (Genesis 1:9–10). The earth brought forth herb and fruit tree according to kind; evening and morning were the third day (Genesis 1:11–13)."
+  note: "The waters gathered into their places and the dry land named Earth remain the named place that holds the plants through the third day's close. In the beginning God made heaven and earth; the earth was invisible and unfinished, and the Spirit of God hovered over the water (Genesis 1:1–2). He spoke light, divided it from darkness, and named Day and Night; evening and morning, one day (Genesis 1:3–5). He made a firmament dividing water from water and called it Heaven (Genesis 1:6–8)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [bound-contain]
   threadClaims:

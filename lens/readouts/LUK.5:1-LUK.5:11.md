@@ -95,7 +95,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The multitude pressed to hear the word of God by the Lake of Gennesaret; He taught from Simon's boat (Luke 5:1–3). He said, Launch out into the deep and let down your nets. Simon said they had caught nothing all night, nevertheless at His word he would let down the net (Luke 5:4–5). They caught a great number; Simon said, Depart from me, I am a sinful man. They brought the boats to land, forsook all, and followed Him (Luke 5:6–11)."
+  note: "The command to let down the nets after a night of nothing reveals Simon's adherence: nevertheless at Your word I will let down the net, and they catch. The multitude pressed to hear the word of God by the Lake of Gennesaret; He taught from Simon's boat (Luke 5:1–3). He said, Launch out into the deep and let down your nets. They caught a great number; Simon said, Depart from me, I am a sinful man. They brought the boats to land, forsook all, and followed Him (Luke 5:6–11)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [test]
   threadClaims:

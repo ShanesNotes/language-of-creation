@@ -27,7 +27,7 @@ moves:
     witness: "LUK.8:16-LUK.8:18"
   - id: M2
     description: "Answers a blocked family visit by naming as mother and brothers those who hear the word of God and do it"
-    operator: bound-contain
+    operator: invert
     roles:
       formBearer: "His mother-and-brothers relation"
       formServer: "those who hear the word of God and do it"
@@ -106,7 +106,7 @@ textDefects:
     note: "stored alampstand glues the article to lampstand"
 projection:
   status: approved
-  note: "No one lights a lamp and covers it with a vessel or puts it under a bed, but sets it out so those who enter may see the light (Luke 8:16). Nothing hidden will not come to light; take heed how you hear (Luke 8:17–18). His mother and brothers could not approach because of the crowd; He said, My mother and My brothers are these who hear the word of God and do it (Luke 8:19–21)."
+  note: "The names mother and brothers are relocated from those standing outside to those who hear the word of God and do it. No one lights a lamp and covers it with a vessel or puts it under a bed, but sets it out so those who enter may see the light (Luke 8:16). Nothing hidden will not come to light; take heed how you hear (Luke 8:17–18). His mother and brothers could not approach because of the crowd; He said, My mother and My brothers are these who hear the word of God and do it (Luke 8:19–21)."
   claimIds: [c2, c3, c4, c5, c6, c7, c9, c10]
   threadIds: [invert]
   threadClaims:
@@ -143,7 +143,7 @@ projection:
 | move | operator | discriminator verdict | witness |
 |---|---|---|---|
 | Places a lit lamp on a lampstand rather than covering it with a vessel or putting it under a bed, declares that hidden things will come to light, and commands heed in hearing under a have-or-take measure | bound / contain; law = a lit lamp is set on a lampstand so those who enter may see the light; nothing hidden will not come to light; take heed how you hear | telos: that those who enter may see the light; boundedness: place: lampstand; refused coverings: vessel and bed; command: take heed how you hear; trajectory: ray; reference: undecided — the lamp is not presented as a copy of another source; seeming versus having is named without an enacted copy | LUK.8:16-LUK.8:18 |
-| Answers a blocked family visit by naming as mother and brothers those who hear the word of God and do it | bound / contain; law = My mother and My brothers are these who hear the word of God and do it | telos: to name as mother and brothers those who hear the word of God and do it; boundedness: place: standing outside, unable to approach because of the crowd; criterion: hear the word of God and do it; trajectory: undecided — they come and remain outside, and the span does not return them inside or send them away; reference: participation — hearers-and-doers receive the names mother and brothers without the answer erasing Him as the one they desire to see | LUK.8:19-LUK.8:21 |
+| Answers a blocked family visit by naming as mother and brothers those who hear the word of God and do it | invert; law = My mother and My brothers are these who hear the word of God and do it | telos: to name as mother and brothers those who hear the word of God and do it; boundedness: place: standing outside, unable to approach because of the crowd; criterion: hear the word of God and do it; trajectory: undecided — they come and remain outside, and the span does not return them inside or send them away; reference: participation — hearers-and-doers receive the names mother and brothers without the answer erasing Him as the one they desire to see | LUK.8:19-LUK.8:21 |
 
 ## Philology notes
 

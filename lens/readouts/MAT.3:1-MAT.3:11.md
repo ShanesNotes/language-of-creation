@@ -67,6 +67,20 @@ moves:
       trajectory: "ray"
       reference: "participation: John keeps his baptism distinct from the coming one’s and does not claim the mightier office"
     witness: "MAT.3:11"
+  - id: M5
+    description: "John turns the expected claim We have Abraham as our father by naming stones as the source from which God is able to raise up children to Abraham"
+    operator: invert
+    roles:
+      formBearer: "the expected Abraham-father claim"
+      formServer: "John the Baptist"
+      formDissolver: "none named"
+      law: "do not think to say, We have Abraham as our father; God is able to raise up children to Abraham from these stones"
+    discriminators:
+      telos: "turn the expected Abraham-father exemption so a ranking of children to Abraham reaches its hearers"
+      boundedness: "these stones; the spoken claim they must not think"
+      trajectory: "undecided"
+      reference: "participation: stones remain stones, not identified as Abraham"
+    witness: "MAT.3:9"
 philology:
   []
 scalePorts:
@@ -133,7 +147,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "John the Baptist came preaching in the wilderness of Judea and said, Repent, for the kingdom of heaven is at hand (Matthew 3:1–2). The narrator identifies John as the one spoken of by the prophet Isaiah: the voice of one crying in the wilderness, Prepare the way of the Lord; Make His paths straight (Matthew 3:3). John was clothed in camel’s hair with a leather belt around his waist, and his food was locusts and wild honey (Matthew 3:4)."
+  note: "The expected claim We have Abraham as our father is turned: God is able to raise up children to Abraham from these stones. John the Baptist came preaching in the wilderness of Judea and said, Repent, for the kingdom of heaven is at hand (Matthew 3:1–2). The narrator identifies John as the one spoken of by the prophet Isaiah: the voice of one crying in the wilderness, Prepare the way of the Lord; Make His paths straight (Matthew 3:3). John was clothed in camel’s hair with a leather belt around his waist, and his food was locusts and wild honey (Matthew 3:4)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c11]
   threadIds: [invert]
   threadClaims:
@@ -177,6 +191,7 @@ projection:
 | Jerusalem, Judea, and the Jordan region go out to John and are baptized in the Jordan, confessing their sins | bound / contain; law = they were baptized by him in the Jordan, confessing their sins | telos: Confession of sins under the baptism John administers in the Jordan; boundedness: place: the Jordan; office: baptism by John; trajectory: undecided; reference: participation: the crowds receive John’s baptism while confessing | MAT.3:5-MAT.3:6 |
 | John questions Pharisees and Sadducees coming to his baptism, demands fruits of repentance, and warns that fruitless trees already stand under the ax | test; law = bear fruits worthy of repentance; do not think to say, We have Abraham as our father; every tree which does not bear good fruit is cut down and thrown into the fire | telos: Require fruits worthy of repentance and refuse a spoken Abrahamic exemption; fruitless trees are for cutting and fire; boundedness: office/place: his baptism, to which they are coming; time: even now the ax is laid to the root; command: bear fruits worthy of repentance; trajectory: ray; reference: he blocks conflation of saying We have Abraham as our father with being Abraham’s children; God remains able to raise children from these stones | MAT.3:7-MAT.3:10 |
 | John limits his baptism to water unto repentance and ranks the coming one as the mightier baptizer with the Holy Spirit and fire | bound / contain; law = I indeed baptize you with water unto repentance; whose sandals I am not worthy to carry; He will baptize you with the Holy Spirit and fire | telos: Rank the coming one as mightier and name a baptism with the Holy Spirit and fire beyond John’s water baptism; boundedness: office: John’s baptism limited to water unto repentance; unworthiness to carry sandals; trajectory: ray; reference: participation: John keeps his baptism distinct from the coming one’s and does not claim the mightier office | MAT.3:11 |
+| John turns the expected claim We have Abraham as our father by naming stones as the source from which God is able to raise up children to Abraham | invert; law = do not think to say, We have Abraham as our father; God is able to raise up children to Abraham from these stones | telos: turn the expected Abraham-father exemption so a ranking of children to Abraham reaches its hearers; boundedness: these stones; the spoken claim they must not think; trajectory: undecided; reference: participation: stones remain stones, not identified as Abraham | MAT.3:9 |
 
 ## Philology notes
 

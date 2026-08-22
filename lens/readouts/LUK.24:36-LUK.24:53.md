@@ -13,7 +13,7 @@ historicalArc:
 moves:
   - id: M1
     description: He stands in their midst; they suppose a spirit; He shows flesh and bones and eats
-    operator: descend-return
+    operator: invert
     roles:
       formBearer: the frightened disciples
       formServer: Jesus who shows hands and feet and eats
@@ -115,7 +115,7 @@ textDefects:
     note: stored English reads apiece of abroiled fish
 projection:
   status: approved
-  note: "Jesus stood in their midst; they supposed a spirit; He showed hands and feet, flesh and bones, and ate broiled fish in their presence (Luke 24:36–43). He opened the Scriptures: the Christ to suffer and rise; they are witnesses, and are to tarry in Jerusalem until power from on high (Luke 24:44–49). He blessed them at Bethany and was carried up; they returned to Jerusalem and were continually in the temple (Luke 24:50–53)."
+  note: "The spirit-supposition is turned by flesh, bones, and eating; after the carrying-up they remain in the temple. Jesus stood in their midst; they supposed a spirit; He showed hands and feet, flesh and bones, and ate broiled fish in their presence (Luke 24:36–43). He opened the Scriptures: the Christ to suffer and rise; they are witnesses, and are to tarry in Jerusalem until power from on high (Luke 24:44–49). He blessed them at Bethany and was carried up; they returned to Jerusalem and were continually in the temple (Luke 24:50–53)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7]
   threadIds: [invert]
   threadClaims:
@@ -156,7 +156,7 @@ projection:
 
 | move | operator | discriminator verdict | witness |
 |---|---|---|---|
-| He stands in their midst; they suppose a spirit; He shows flesh and bones and eats | descend / return; law = a spirit does not have flesh and bones as you see I have | telos: identify the same one against the spirit-supposition; boundedness: hands, feet, food in their presence; trajectory: from supposed spirit to eating presence; reference: flesh and bones distinguish Him from a spirit | LUK.24:36-43 |
+| He stands in their midst; they suppose a spirit; He shows flesh and bones and eats | invert; law = a spirit does not have flesh and bones as you see I have | telos: identify the same one against the spirit-supposition; boundedness: hands, feet, food in their presence; trajectory: from supposed spirit to eating presence; reference: flesh and bones distinguish Him from a spirit | LUK.24:36-43 |
 | He opens their understanding; the Christ to suffer and rise; they are witnesses; tarry in the city until power from on high | test; law = tarry in the city of Jerusalem until you are endued with power from on high | telos: bind their going to a stay in the city; boundedness: Jerusalem; the Promise of the Father; trajectory: ray toward a power not yet given; reference: witnesses of these things, not replacements of Him | LUK.24:44-49 |
 | He leads them to Bethany, blesses, is carried up; they return to Jerusalem and are continually in the temple | bound / contain; law = they were continually in the temple praising and blessing God | telos: return them to the temple as the place of praise after the carrying-up; boundedness: Bethany; the temple in Jerusalem; trajectory: loop of going out to Bethany and returning to the temple, where they remain; reference: He is carried up; they are in the temple, not fused with the ascent | LUK.24:50-53 |
 

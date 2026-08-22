@@ -41,7 +41,7 @@ moves:
     witness: "MRK.11:14"
   - id: M3
     description: "Jesus drives buyers and sellers from the temple, overturns money-changers' tables and dove-sellers' seats, blocks carrying wares through, and cites the house of prayer against a den of thieves"
-    operator: bound-contain
+    operator: transgress
     roles:
       formBearer: "the temple, named My house"
       formServer: "Jesus"
@@ -142,7 +142,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "In response Jesus said to the tree, Let no one eat fruit from you ever again, and His disciples heard it (Mark 11:14–15). He would not allow anyone to carry wares through the temple (Mark 11:16). Jesus said, Have faith in God; whoever says to this mountain, Be removed and be cast into the sea, and does not doubt in his heart but believes that those things he says will be done, he will have whatever he says (Mark 11:22–23)."
+  note: "He taught that it is written, My house shall be called a house of prayer for all nations, but they have made it a den of thieves. In response Jesus said to the tree, Let no one eat fruit from you ever again, and His disciples heard it (Mark 11:14–15). He would not allow anyone to carry wares through the temple (Mark 11:16). Jesus said, Have faith in God; whoever says to this mountain, Be removed and be cast into the sea, and does not doubt in his heart but believes that those things he says will be done, he will have whatever he says (Mark 11:22–23)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9]
   threadIds: [transgress]
   threadClaims:
@@ -186,7 +186,7 @@ projection:
 |---|---|---|---|
 | Jesus goes to a leafy fig tree to see if He would find something on it and finds nothing but leaves | test; law = none named | telos: to see if perhaps He would find something on it; boundedness: this tree, approached from afar then come to; trajectory: undecided; reference: undecided | MRK.11:12-MRK.11:13 |
 | Jesus tells the fig tree that no one is to eat fruit from it ever again | bound / contain; law = Let no one eat fruit from you ever again | telos: that no one eat fruit from this tree ever again; boundedness: this tree; the prohibition is spoken as ever again; trajectory: ray; reference: undecided | MRK.11:14 |
-| Jesus drives buyers and sellers from the temple, overturns money-changers' tables and dove-sellers' seats, blocks carrying wares through, and cites the house of prayer against a den of thieves | bound / contain; law = My house shall be called a house of prayer for all nations | telos: keep the house a house of prayer for all nations rather than a den of thieves; boundedness: the temple; He would not allow anyone to carry wares through it; trajectory: ray; reference: participation: the house is kept under its written name, against being made a den of thieves | MRK.11:15-MRK.11:17 |
+| Jesus drives buyers and sellers from the temple, overturns money-changers' tables and dove-sellers' seats, blocks carrying wares through, and cites the house of prayer against a den of thieves | transgress; law = My house shall be called a house of prayer for all nations | telos: keep the house a house of prayer for all nations rather than a den of thieves; boundedness: the temple; He would not allow anyone to carry wares through it; trajectory: ray; reference: participation: the house is kept under its written name, against being made a den of thieves | MRK.11:15-MRK.11:17 |
 | Passing by in the morning, they see the fig tree dried up from the roots, and Peter names it as the tree Jesus cursed, now withered | test; law = the prior word Peter names as a curse | telos: Peter calls them to look: the cursed tree has withered away; boundedness: this fig tree, dried up from the roots; trajectory: ray; reference: undecided | MRK.11:20-MRK.11:21 |
 | Jesus commands faith in God and says that whoever tells this mountain to be removed and cast into the sea, without doubting in the heart, will have whatever he says | bound / contain; law = Have faith in God; does not doubt in his heart | telos: he will have whatever he says; boundedness: this mountain; the heart that does not doubt; faith in God; trajectory: undecided; reference: participation: speech is to be believed as done while faith remains in God | MRK.11:22-MRK.11:23 |
 

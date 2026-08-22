@@ -96,7 +96,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "A nobleman went into a far country to receive a kingdom and to return; he gave ten servants ten minas, Do business till I come (Luke 19:12–13). Citizens said, We will not have this man to reign over us (Luke 19:14). When he returned he called the servants to know what each had gained; the first two are set over cities, and the one who kept the mina in a handkerchief is judged out of his own mouth (Luke 19:15–23). The mina is given to the one who has ten; enemies who would not have him reign are to be slain (Luke 19:24–27). He went on ahead, going up to Jerusalem (Luke 19:28)."
+  note: "The returned nobleman's calling of the servants to show each gain is a test: the one who hid the mina in a handkerchief is judged wicked out of his own mouth. A nobleman went into a far country to receive a kingdom and to return; he gave ten servants ten minas, Do business till I come (Luke 19:12–13). Citizens said, We will not have this man to reign over us (Luke 19:14). When he returned he called the servants to know what each had gained; the first two are set over cities, and the one who kept the mina in a handkerchief is judged out of his own mouth (Luke 19:15–23)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11]
   threadIds: [test]
   threadClaims:

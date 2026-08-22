@@ -90,7 +90,7 @@ textDefects:
     note: "aquadrans glues the article to quadrans."
 projection:
   status: approved
-  note: "He says they devour widows' houses and for a pretense make long prayers, and that these will receive greater condemnation (Mark 12:40). Jesus sat opposite the treasury and saw how the people put money into the treasury, and many who were rich put in much (Mark 12:41). One poor widow came and threw in two mites (Mark 12:42). He says they all put in out of their abundance, but she out of her poverty put in all that she had, her whole livelihood (Mark 12:44)."
+  note: "He called His disciples to Himself and said that this poor widow has put in more than all those who have given to the treasury. He says they devour widows' houses and for a pretense make long prayers, and that these will receive greater condemnation (Mark 12:40). Jesus sat opposite the treasury and saw how the people put money into the treasury, and many who were rich put in much (Mark 12:41). One poor widow came and threw in two mites (Mark 12:42). He says they all put in out of their abundance, but she out of her poverty put in all that she had, her whole livelihood (Mark 12:44)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [invert]
   threadClaims:

@@ -137,7 +137,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "The little flock is not to fear; the Father is pleased to give them the kingdom (Luke 12:32). They are to sell, give alms, and keep treasure in the heavens that does not fail (Luke 12:33). Servants are to be girded and watching for the master's return from the wedding; those found watching are blessed, and the master will gird himself and serve them (Luke 12:35–37). They are to be ready, for the Son of Man comes at an hour they do not expect (Luke 12:40)."
+  note: "The master takes up the servants' girding and serves them, reversing who serves whom at the table. The little flock is not to fear; the Father is pleased to give them the kingdom (Luke 12:32). They are to sell, give alms, and keep treasure in the heavens that does not fail (Luke 12:33). Servants are to be girded and watching for the master's return from the wedding; those found watching are blessed, and the master will gird himself and serve them (Luke 12:35–37). They are to be ready, for the Son of Man comes at an hour they do not expect (Luke 12:40)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9]
   threadIds: [invert]
   threadClaims:

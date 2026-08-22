@@ -201,7 +201,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "My Servant shall have wisdom, and He shall be exalted and glorified exceedingly (Isaiah 52:13). Many shall be astonished at You, and Your form and glory shall be dishonored by men (Isaiah 52:14). Many nations shall marvel at Him, and kings shall shut their mouth, because they to whom no report was brought concerning Him shall see, and they who did not hear shall understand (Isaiah 52:15). Speakers ask who has believed our report, and to whom the arm of the Lord was revealed (Isaiah 53:1)."
+  note: "The Servant whose form is dishonored and lacking honor is the one who shall be exalted and glorified exceedingly. Many shall be astonished at You, and Your form and glory shall be dishonored by men (Isaiah 52:14). Many nations shall marvel at Him, and kings shall shut their mouth, because they to whom no report was brought concerning Him shall see, and they who did not hear shall understand (Isaiah 52:15). Speakers ask who has believed our report, and to whom the arm of the Lord was revealed (Isaiah 53:1)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16, c20]
   threadIds: [invert]
   threadClaims:

@@ -151,7 +151,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "He compares the kingdom of God to a mustard seed which a man took and put in his garden; it grew and became a large tree, and the birds of the air nested in its branches (Luke 13:18–19). He likens the kingdom of God to leaven which a woman took and hid in three measures of meal till it was all leavened (Luke 13:20–21). He went through the cities and villages, teaching, and journeying toward Jerusalem (Luke 13:22). There will be weeping and gnashing of teeth when they see Abraham and Isaac and Jacob and all the prophets in the kingdom of God, and themselves thrust out (Luke 13:28)."
+  note: "Those who ate and drank in His presence are thrust out, while people from east, west, north, and south sit down in the kingdom of God. He compares the kingdom of God to a mustard seed which a man took and put in his garden; it grew and became a large tree, and the birds of the air nested in its branches (Luke 13:18–19). He likens the kingdom of God to leaven which a woman took and hid in three measures of meal till it was all leavened (Luke 13:20–21). He went through the cities and villages, teaching, and journeying toward Jerusalem (Luke 13:22)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c11]
   threadIds: [invert]
   threadClaims:

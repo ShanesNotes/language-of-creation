@@ -84,7 +84,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Jesus came from Nazareth of Galilee and was baptized by John in the Jordan (Mark 1:9). Coming up from the water, He saw the heavens parting and the Spirit descending upon Him like a dove (Mark 1:10). A voice from heaven said, You are My beloved Son, in whom I am well pleased (Mark 1:11)."
+  note: "The same one who is baptized in the Jordan comes up from the water; the Spirit then comes upon Him. Jesus came from Nazareth of Galilee and was baptized by John in the Jordan (Mark 1:9). Coming up from the water, He saw the heavens parting and the Spirit descending upon Him like a dove (Mark 1:10). A voice from heaven said, You are My beloved Son, in whom I am well pleased (Mark 1:11)."
   claimIds: [c1, c2, c3, c4]
   threadIds: [descend-return]
   threadClaims:

@@ -10,7 +10,7 @@ projection:
 
 # Wave 1 — production ledger
 
-Author: Grok. Blind finders (Codex/Opus) audit after this file; Shane samples n=45 (this wave follows a re-authoring). Nothing ships on the author's word.
+Author: Grok. Finders (Codex/Opus) audited; this file records the finder pass. Shane samples n=45. Nothing ships on the author's word.
 
 **Lens pin:** `1bddd2a6ee2d6685ca999a7c14c52d58376a1fa4:lens/LENS.md` blob `b65034111c46c24d5ff09cbd557c8d6b10733546`.
 
@@ -38,7 +38,7 @@ Format: pericopeId · operators · threads · claims attested/derived · note? �
 - ACT.12:1-ACT.12:11 · ops[bound-contain,descend-return] · threads[descend-return] · claims 5 att / 1 der · note yes · undecided-disc 0 · textDefects —
 - ACT.19:1-ACT.19:8 · ops[test,bound-contain] · threads[test] · claims 9 att / 1 der · note yes · undecided-disc 1 · textDefects —
 - GAL.4:22-GAL.4:31 · ops[bound-contain,invert] · threads[invert] · claims 10 att / 0 der · note yes · undecided-disc 3 · textDefects GAL.4:24:mash;GAL.4:25:mash;GAL.4:27:mash;GAL.4:28:mash;GAL.4:29:mash
-- HEB.11:33-HEB.12:2 · ops[invert,descend-return,test,bound-contain] · threads[descend-return] · claims 9 att / 0 der · note yes · undecided-disc 6 · textDefects —
+- HEB.11:33-HEB.12:2 · ops[invert,descend-return,test,bound-contain] · threads[] · claims 9 att / 0 der · note yes · undecided-disc 6 · textDefects —
 - ISA.12:3-ISA.12:6 · ops[bound-contain] · threads[] · claims 3 att / 0 der · note yes · undecided-disc 3 · textDefects —
 - ISA.35:1-ISA.35:10 · ops[invert,bound-contain,descend-return] · threads[] · claims 8 att / 1 der · note yes · undecided-disc 3 · textDefects —
 - ISA.60:1-ISA.60:16 · ops[bound-contain,invert,transgress,descend-return] · threads[] · claims 12 att / 0 der · note yes · undecided-disc 3 · textDefects —
@@ -47,18 +47,18 @@ Format: pericopeId · operators · threads · claims attested/derived · note? �
 - JAS.2:1-JAS.2:13 · ops[bound-contain,test,transgress] · threads[] · claims 11 att / 0 der · note yes · undecided-disc 7 · textDefects —
 - JHN.17:1-JHN.17:13 · ops[bound-contain] · threads[] · claims 13 att / 0 der · note yes · undecided-disc 3 · textDefects —
 - JUD.1:1-JUD.1:10 · ops[bound-contain,transgress] · threads[transgress] · claims 10 att / 0 der · note yes · undecided-disc 5 · textDefects —
-- LUK.8:16-LUK.8:21 · ops[bound-contain] · threads[invert] · claims 7 att / 1 der · note yes · undecided-disc 2 · textDefects LUK.8:16:split
+- LUK.8:16-LUK.8:21 · ops[bound-contain,invert] · threads[invert] · claims 7 att / 1 der · note yes · undecided-disc 2 · textDefects LUK.8:16:split
 - MAT.11:2-MAT.11:15 · ops[test,bound-contain,invert] · threads[invert] · claims 7 att / 0 der · note yes · undecided-disc 8 · textDefects —
-- MAT.13:54-MAT.13:58 · ops[test,invert] · threads[invert] · claims 7 att / 0 der · note yes · undecided-disc 2 · textDefects MAT.13:58:mash
-- MAT.2:13-MAT.2:23 · ops[descend-return,invert] · threads[descend-return] · claims 6 att / 1 der · note yes · undecided-disc 0 · textDefects —
+- MAT.13:54-MAT.13:58 · ops[test,invert] · threads[] · claims 7 att / 0 der · note yes · undecided-disc 2 · textDefects MAT.13:58:mash
+- MAT.2:13-MAT.2:23 · ops[descend-return,invert] · threads[] · claims 6 att / 1 der · note yes · undecided-disc 0 · textDefects —
 - MAT.5:14-MAT.5:19 · ops[bound-contain] · threads[] · claims 6 att / 0 der · note yes · undecided-disc 5 · textDefects —
 - EPH.5:8-EPH.5:19 · ops[bound-contain,invert] · threads[] · claims 10 att / 0 der · note yes · undecided-disc 3 · textDefects EPH.5:14:mash
 - HEB.1:1-HEB.1:12 · ops[bound-contain,test] · threads[] · claims 9 att / 0 der · note yes · undecided-disc 4 · textDefects —
 - LUK.13:18-LUK.13:29 · ops[bound-contain,invert] · threads[invert] · claims 8 att / 1 der · note yes · undecided-disc 8 · textDefects —
-- LUK.4:22-LUK.4:30 · ops[test,invert,transgress,bound-contain] · threads[invert] · claims 7 att / 1 der · note yes · undecided-disc 7 · textDefects —
-- LUK.7:17-LUK.7:30 · ops[test,bound-contain,transgress] · threads[invert] · claims 9 att / 0 der · note yes · undecided-disc 4 · textDefects —
+- LUK.4:22-LUK.4:30 · ops[test,invert,transgress,bound-contain] · threads[] · claims 7 att / 1 der · note yes · undecided-disc 7 · textDefects —
+- LUK.7:17-LUK.7:30 · ops[test,invert,transgress] · threads[invert] · claims 9 att / 0 der · note yes · undecided-disc 4 · textDefects —
 - LUK.12:2-LUK.12:12 · ops[bound-contain,invert] · threads[] · claims 8 att / 0 der · note yes · undecided-disc 6 · textDefects LUK.12:6:mash
-- MAT.3:1-MAT.3:11 · ops[bound-contain,test] · threads[invert] · claims 8 att / 1 der · note yes · undecided-disc 1 · textDefects —
+- MAT.3:1-MAT.3:11 · ops[bound-contain,test,invert] · threads[invert] · claims 8 att / 1 der · note yes · undecided-disc 1 · textDefects —
 - 1CO.1:18-1CO.1:24 · ops[invert] · threads[invert] · claims 5 att / 1 der · note yes · undecided-disc 2 · textDefects —
 - 1CO.1:26-1CO.1:29 · ops[invert,bound-contain] · threads[invert] · claims 4 att / 0 der · note yes · undecided-disc 3 · textDefects —
 - 1CO.10:1-1CO.10:4 · ops[bound-contain] · threads[] · claims 4 att / 0 der · note yes · undecided-disc 1 · textDefects —
@@ -69,7 +69,7 @@ Format: pericopeId · operators · threads · claims attested/derived · note? �
 - 1PE.1:3-1PE.1:9 · ops[descend-return,bound-contain,test] · threads[test] · claims 7 att / 0 der · note yes · undecided-disc 2 · textDefects 1PE.1:9:mash
 - 1PE.2:11-1PE.2:24 · ops[bound-contain,test,descend-return] · threads[] · claims 13 att / 0 der · note yes · undecided-disc 5 · textDefects 1PE.2:24:mash
 - ACT.11:19-ACT.11:30 · ops[bound-contain] · threads[] · claims 9 att / 0 der · note yes · undecided-disc 2 · textDefects —
-- ACT.13:25-ACT.13:33 · ops[test,transgress,descend-return,bound-contain] · threads[] · claims 9 att / 0 der · note yes · undecided-disc 1 · textDefects ACT.13:32:mash
+- ACT.13:25-ACT.13:33 · ops[test,transgress,descend-return,bound-contain] · threads[] · claims 8 att / 0 der · note yes · undecided-disc 1 · textDefects ACT.13:32:mash
 - ACT.6:8-ACT.7:60 · ops[transgress,bound-contain,descend-return,test,invert,reflect-parody] · threads[reflect-parody] · claims 16 att / 1 der · note yes · undecided-disc 3 · textDefects ACT.7:32:mash;ACT.7:37:mash;ACT.7:34:mash
 - BAR.3:35-BAR.4:4 · ops[bound-contain,descend-return] · threads[] · claims 9 att / 0 der · note yes · undecided-disc 4 · textDefects —
 - EXO.15:22-EXO.16:1 · ops[descend-return,invert,test] · threads[] · claims 9 att / 0 der · note yes · undecided-disc 5 · textDefects EXO.15:22:mash
@@ -86,7 +86,7 @@ Format: pericopeId · operators · threads · claims attested/derived · note? �
 - ISA.50:4-ISA.50:11 · ops[bound-contain,descend-return,test,transgress] · threads[] · claims 8 att / 0 der · note yes · undecided-disc 2 · textDefects —
 - ISA.52:13-ISA.54:1 · ops[invert,descend-return,bound-contain] · threads[invert] · claims 16 att / 1 der · note yes · undecided-disc 10 · textDefects —
 - ISA.55:1-ISA.55:13 · ops[invert,bound-contain,descend-return] · threads[] · claims 8 att / 0 der · note yes · undecided-disc 4 · textDefects —
-- ISA.6:1-ISA.6:12 · ops[test,bound-contain,invert] · threads[test] · claims 10 att / 0 der · note yes · undecided-disc 1 · textDefects —
+- ISA.6:1-ISA.6:12 · ops[test,bound-contain,invert] · threads[] · claims 10 att / 0 der · note yes · undecided-disc 1 · textDefects —
 - ISA.61:1-ISA.61:9 · ops[bound-contain,invert] · threads[] · claims 10 att / 0 der · note yes · undecided-disc 4 · textDefects —
 - ISA.7:10-ISA.8:10 · ops[test,invert,bound-contain,transgress] · threads[test] · claims 19 att / 1 der · note yes · undecided-disc 5 · textDefects ISA.7:17:mash;ISA.7:20:mash
 - ISA.9:6-ISA.9:7 · ops[invert] · threads[] · claims 2 att / 0 der · note yes · undecided-disc 2 · textDefects —
@@ -106,17 +106,17 @@ Format: pericopeId · operators · threads · claims attested/derived · note? �
 - LUK.4:16-LUK.4:22 · ops[bound-contain,test] · threads[] · claims 8 att / 0 der · note yes · undecided-disc 8 · textDefects LUK.4:18:mash
 - LUK.5:1-LUK.5:11 · ops[test,invert] · threads[test] · claims 6 att / 1 der · note yes · undecided-disc 0 · textDefects —
 - LUK.7:36-LUK.7:50 · ops[descend-return,test,invert] · threads[invert] · claims 11 att / 1 der · note yes · undecided-disc 5 · textDefects —
-- MAT.1:18-MAT.1:25 · ops[bound-contain,invert] · threads[invert] · claims 8 att / 1 der · note yes · undecided-disc 3 · textDefects MAT.1:19:split
+- MAT.1:18-MAT.1:25 · ops[bound-contain,invert] · threads[] · claims 8 att / 1 der · note yes · undecided-disc 3 · textDefects MAT.1:19:split
 - MAT.10:32-MAT.11:1 · ops[bound-contain,invert] · threads[invert] · claims 10 att / 0 der · note yes · undecided-disc 4 · textDefects —
 - MAT.10:37-MAT.11:1 · ops[bound-contain,invert] · threads[invert] · claims 6 att / 0 der · note yes · undecided-disc 5 · textDefects —
 - MAT.2:1-MAT.2:12 · ops[invert,test] · threads[invert] · claims 6 att / 1 der · note yes · undecided-disc 0 · textDefects —
 - MAT.20:1-MAT.20:16 · ops[test,invert] · threads[invert] · claims 5 att / 1 der · note yes · undecided-disc 0 · textDefects —
-- MAT.21:33-MAT.21:42 · ops[transgress,invert] · threads[transgress] · claims 5 att / 1 der · note yes · undecided-disc 1 · textDefects —
+- MAT.21:33-MAT.21:42 · ops[transgress,invert] · threads[] · claims 5 att / 1 der · note yes · undecided-disc 1 · textDefects —
 - MAT.27:62-MAT.27:66 · ops[bound-contain] · threads[] · claims 5 att / 0 der · note yes · undecided-disc 0 · textDefects —
-- MAT.28:1-MAT.28:20 · ops[descend-return,invert,reflect-parody,bound-contain] · threads[invert,reflect-parody] · claims 12 att / 1 der · note yes · undecided-disc 2 · textDefects —
+- MAT.28:1-MAT.28:20 · ops[descend-return,invert,reflect-parody,bound-contain] · threads[reflect-parody] · claims 12 att / 1 der · note yes · undecided-disc 2 · textDefects —
 - MAT.3:13-MAT.3:17 · ops[descend-return,bound-contain] · threads[descend-return] · claims 5 att / 1 der · note yes · undecided-disc 0 · textDefects —
 - MAT.8:23-MAT.8:27 · ops[descend-return,test] · threads[test] · claims 5 att / 1 der · note yes · undecided-disc 1 · textDefects MAT.8:23:mash
-- MAT.9:9-MAT.9:13 · ops[invert] · threads[invert] · claims 5 att / 1 der · note yes · undecided-disc 2 · textDefects MAT.9:13:mash
+- MAT.9:9-MAT.9:13 · ops[invert] · threads[] · claims 5 att / 1 der · note yes · undecided-disc 2 · textDefects MAT.9:13:mash
 - MRK.1:1-MRK.1:8 · ops[invert] · threads[] · claims 5 att / 0 der · note yes · undecided-disc 0 · textDefects MRK.1:2:mash
 - MRK.10:2-MRK.10:12 · ops[test,bound-contain] · threads[test] · claims 11 att / 0 der · note yes · undecided-disc 7 · textDefects —
 - MRK.11:22-MRK.11:26 · ops[bound-contain] · threads[] · claims 4 att / 0 der · note yes · undecided-disc 5 · textDefects —
@@ -134,7 +134,7 @@ Format: pericopeId · operators · threads · claims attested/derived · note? �
 - TIT.2:11-TIT.3:7 · ops[bound-contain,descend-return] · threads[] · claims 10 att / 0 der · note yes · undecided-disc 3 · textDefects —
 - 1CO.15:47-1CO.15:57 · ops[invert] · threads[invert] · claims 6 att / 1 der · note yes · undecided-disc 0 · textDefects 1CO.15:55:mash
 - COL.3:12-COL.3:16 · ops[bound-contain] · threads[] · claims 5 att / 0 der · note yes · undecided-disc 5 · textDefects —
-- LUK.1:24-LUK.1:38 · ops[invert,test] · threads[invert,test] · claims 7 att / 2 der · note yes · undecided-disc 2 · textDefects —
+- LUK.1:24-LUK.1:38 · ops[invert,test] · threads[invert] · claims 7 att / 2 der · note yes · undecided-disc 2 · textDefects —
 - LUK.10:1-LUK.10:15 · ops[bound-contain,descend-return,invert] · threads[] · claims 12 att / 0 der · note yes · undecided-disc 5 · textDefects —
 - LUK.17:3-LUK.17:10 · ops[bound-contain,invert] · threads[] · claims 8 att / 0 der · note yes · undecided-disc 1 · textDefects LUK.17:4:mash;LUK.17:6:mash;LUK.17:10:mash
 - LUK.21:37-LUK.22:8 · ops[transgress] · threads[] · claims 10 att / 0 der · note yes · undecided-disc 2 · textDefects —
@@ -144,7 +144,7 @@ Format: pericopeId · operators · threads · claims attested/derived · note? �
 - MRK.1:9-MRK.1:15 · ops[descend-return,test] · threads[descend-return] · claims 4 att / 0 der · note yes · undecided-disc 6 · textDefects —
 - MRK.10:11-MRK.10:16 · ops[bound-contain] · threads[] · claims 6 att / 0 der · note yes · undecided-disc 5 · textDefects —
 - MRK.10:46-MRK.10:52 · ops[test,invert] · threads[test,invert] · claims 5 att / 1 der · note yes · undecided-disc 1 · textDefects —
-- MRK.11:11-MRK.11:23 · ops[test,bound-contain] · threads[transgress] · claims 9 att / 0 der · note yes · undecided-disc 5 · textDefects —
+- MRK.11:11-MRK.11:23 · ops[test,bound-contain,transgress] · threads[transgress] · claims 9 att / 0 der · note yes · undecided-disc 5 · textDefects —
 - MRK.11:27-MRK.11:33 · ops[test] · threads[] · claims 5 att / 0 der · note yes · undecided-disc 5 · textDefects MRK.11:30:mash;MRK.11:32:mash
 - MRK.12:1-MRK.12:12 · ops[bound-contain,test,transgress,invert] · threads[invert] · claims 8 att / 0 der · note yes · undecided-disc 3 · textDefects MRK.12:11:mash
 - MRK.6:7-MRK.6:13 · ops[bound-contain] · threads[] · claims 7 att / 0 der · note yes · undecided-disc 2 · textDefects MRK.6:8:mash
@@ -179,7 +179,7 @@ Format: pericopeId · operators · threads · claims attested/derived · note? �
 - HEB.11:8-HEB.11:16 · ops[bound-contain,invert] · threads[] · claims 9 att / 0 der · note yes · undecided-disc 0 · textDefects HEB.11:12:mash
 - HEB.3:5-HEB.3:19 · ops[bound-contain,test,transgress] · threads[] · claims 14 att / 0 der · note yes · undecided-disc 4 · textDefects —
 - HEB.7:18-HEB.7:25 · ops[invert,bound-contain] · threads[] · claims 9 att / 0 der · note yes · undecided-disc 5 · textDefects —
-- HEB.8:7-HEB.8:13 · ops[transgress,bound-contain,invert] · threads[invert] · claims 9 att / 0 der · note yes · undecided-disc 3 · textDefects —
+- HEB.8:7-HEB.8:13 · ops[transgress,bound-contain,invert] · threads[] · claims 9 att / 0 der · note yes · undecided-disc 3 · textDefects —
 - HEB.9:8-HEB.9:23 · ops[bound-contain] · threads[] · claims 13 att / 0 der · note yes · undecided-disc 1 · textDefects HEB.9:9:split
 - JAS.1:1-JAS.1:18 · ops[test,bound-contain,transgress] · threads[test] · claims 9 att / 0 der · note yes · undecided-disc 5 · textDefects —
 - JAS.1:19-JAS.1:27 · ops[bound-contain] · threads[] · claims 8 att / 0 der · note yes · undecided-disc 7 · textDefects —
@@ -223,18 +223,68 @@ Format: pericopeId · operators · threads · claims attested/derived · note? �
 
 ## Totals
 
-- Authored with notes: 200 / 200 (silent notes: 0; silent threads: 133)
-- Claims shipped: 1658 attested, 43 derived (derived share 2.5%)
-- Threaded units: 67 / 200 (34%). Most units carry 0–1 threads.
-- Thread histogram over 200 units (claim text must name the inclusionRule object):
-  - `invert`: 38 (19% of this wave; 50/954 = 5.2% of corpus with wave 0 — ceiling 15% = 143)
+- Authored with notes: 200 / 200 (silent notes: 0; silent threads: 142)
+- Claims shipped: 1657 attested, 43 derived (derived share 2.5%)
+- Threaded units: 58 / 200 (29%). Most units carry 0–1 threads.
+- Thread histogram over 200 units after finder pass (claim text must name the inclusionRule object):
+  - `invert`: 32 (16% of this wave; 44/954 = 4.6% of corpus with wave 0 — ceiling 15% = 143)
   - `bound-contain`: 2 (1% of this wave; 8/954 = 0.8% of corpus with wave 0 — ceiling 15% = 143)
-  - `test`: 17 (8% of this wave; 23/954 = 2.4% of corpus with wave 0 — ceiling 15% = 143)
-  - `descend-return`: 8 (4% of this wave; 12/954 = 1.3% of corpus with wave 0 — ceiling 15% = 143)
-  - `transgress`: 4 (2% of this wave; 5/954 = 0.5% of corpus with wave 0 — ceiling 15% = 143)
+  - `test`: 15 (8% of this wave; 21/954 = 2.2% of corpus with wave 0 — ceiling 15% = 143)
+  - `descend-return`: 6 (3% of this wave; 10/954 = 1.0% of corpus with wave 0 — ceiling 15% = 143)
+  - `transgress`: 3 (1.5% of this wave; 4/954 = 0.4% of corpus with wave 0 — ceiling 15% = 143)
   - `reflect-parody`: 2 (1% of this wave; 3/954 = 0.3% of corpus with wave 0 — ceiling 15% = 143)
+- Pass #0 histogram (authoring, pre-finder): invert 38 (19%), test 17 (8%), descend-return 8 (4%), transgress 4 (2%), bound-contain 2 (1%), reflect-parody 2 (1%). Threaded 67 / 200. Attested claims 1658.
 - Undecided discriminator slots present in 185 units (undecided is legal).
 - Genre mix of the 200: Epistle 87, Gospel 84, Prophets 15, Torah 6, Acts 5, Wisdom 2, Histories 1.
+
+## Finder pass
+
+Applied 2026-08-21 from `/home/ark/lectionary/.scratch/wayfinder-symbolic/waves/wave-1-adjudication.md`. Confirmed items and Contested→settled drops only. Guard additions and app-text corrections were out of scope. Contested claims that were refuted stand.
+
+### Applied (Confirmed)
+
+**Operator adds** (thread already earned; spine operator was missing from the move / `operators[]` — do not drop the thread):
+- `LUK.7:17-LUK.7:30` invert (ranking move, c7)
+- `LUK.8:16-LUK.8:21` invert (mother/brothers relocation, c10)
+- `MAT.3:1-MAT.3:11` invert (Abraham-from-stones ranking, c11; new M5)
+- `MRK.11:11-MRK.11:23` transgress (house-of-prayer / den-of-thieves, c6; Crossing exemplar)
+- `LUK.24:36-LUK.24:53` invert (spirit-supposition turned by flesh and eating, c7; wave 0)
+
+**Unearned thread drop:** `MAT.28:1-MAT.28:20` invert (c4 is an announcement; no expected value reversed). `reflect-parody` / c14 stands.
+
+**threadClaims completed:**
+- `MRK.10:2-MRK.10:12` test — added c4–c8 (10:5–9 hardness and marriage law)
+- `JAS.1:1-JAS.1:18` test — added c6 (1:12 "approved")
+
+**Witness / predicate:**
+- `ISA.35:1-ISA.35:10` c11 — deleted "from the thirsty desert"
+- `MAT.21:33-MAT.21:42` c6 — deleted "the vineyard's boundary"
+- `LUK.7:36-LUK.7:50` c12 — added 7:44–46
+- `JHN.19:25-JHN.21:25` c4 +19:38,39,41 · c10 +21:4 · c11 +21:16
+- `ACT.6:8-ACT.7:60` c21 rewritten to the text's order (induced men → stirred people → seized → council false witnesses); `reflect-parody` stays
+- `ACT.13:25-ACT.13:33` c9 deleted; "named but not quoted" stripped from `arc.ending` (ACT 13:33 truncated in the app text; routed to corrections)
+- `GAL.4:22-GAL.4:31` c6 witnesses → [4:27] (GAL 4:27–29 scramble routed to corrections)
+
+**Note rule** (all 245 records, wave 0 included): every shipped derived claim's text appears verbatim in `note`; a threaded unit's note opens with a `threadClaims` sentence; summary follows; ≤600 chars (shorten the summary, never the observation). Units with no derived claim and no remaining thread keep their summary notes. No new claims invented.
+
+### Settled drops (too-close → drop; each recorded as a near-miss)
+
+`HEB.8:7-HEB.8:13` invert · `ISA.6:1-ISA.6:12` test · `LUK.1:24-LUK.1:38` test · `MAT.1:18-MAT.1:25` invert · `LUK.4:22-LUK.4:30` invert · `MAT.13:54-MAT.13:58` invert · `MAT.21:33-MAT.21:42` transgress (consistency with `MRK.12:1-MRK.12:12` near-miss) · `HEB.11:33-HEB.12:2` descend-return · `MAT.2:13-MAT.2:23` descend-return · `MAT.9:9-MAT.9:13` invert.
+
+Kept (refuted; claims stand, no thread rides on the keep): `ISA.52:13-ISA.54:1` c20 · `1CO.1:1-1CO.1:9` / `1CO.1:3-1CO.1:9` c1/c3 · `HEB.9:1-HEB.9:7` c9 · `1CO.15:47-1CO.15:57` c7 · `ACT.12:1-ACT.12:11` c6 · `MAT.4:25-MAT.5:12` c6 · `MAT.2:1-MAT.2:12` c7 · `LUK.2:22-LUK.2:40` c9.
+
+### Histogram before → after (wave 1)
+
+| thread | before | after |
+|---|---|---|
+| invert | 38 (19%; 50/954) | 32 (16%; 44/954) |
+| test | 17 (8%; 23/954) | 15 (8%; 21/954) |
+| descend-return | 8 (4%; 12/954) | 6 (3%; 10/954) |
+| transgress | 4 (2%; 5/954) | 3 (1.5%; 4/954) |
+| bound-contain | 2 (1%; 8/954) | 2 (1%; 8/954) |
+| reflect-parody | 2 (1%; 3/954) | 2 (1%; 3/954) |
+
+Threaded units 67 → 58. Attested claims 1658 → 1657 (c9 unshipped). Derived 43 unchanged. Corpus share remains well under the 15% = 143 ceiling.
 
 ## Stress log (by genre)
 
@@ -243,7 +293,7 @@ Lens version is pinned; no mid-run LENS.md edits. Strains recorded for finder at
 ### Gospel (Matthew, Mark, Luke, John)
 - Passion-prediction and deny-self/cross commands tempt Descent without an enacted lower leg (MRK.8:30–34; the lose/save saying in MRK.8:34–9:1 is Reversal, not Descent).
 - Temple sandwich (fig tree / house of prayer) earns Crossing when the written house-law and den-of-thieves making are in one claim (MRK.11:11–23; LUK.19:45–48). Fig-as-temple scale-port stays capped.
-- Rejected-stone saying earns Reversal in both Mark and Luke vineyard units; the lease-killing is Crossing only when one claim names the fruit-right and the killing (MAT.21 does; MRK.12 near-miss).
+- Rejected-stone saying earns Reversal in Mark and Luke vineyard units; the lease-killing was dropped as Crossing on MAT.21 (near-miss, consistency with MRK.12).
 - Authority questions (MRK.11:27; LUK.20:1) apply pressure but often reveal calculation rather than adherence; left unthreaded.
 - Widow's two mites earn Reversal (more than all) without needing the scribes' devouring as Counterfeit.
 - Baptism-in-Jordan plus coming-up is the clean Descent pattern (MRK.1:9–11 / 1:9–15; MAT.3:13–17). Wilderness temptation in Mark does not, by itself, close a return.
@@ -255,7 +305,7 @@ Lens version is pinned; no mid-run LENS.md edits. Strains recorded for finder at
 - Vessel-in-a-great-house (2TI.2:20–26) is the named-inventory image; the house is not shown holding through 2:26's snare, so Limits is a near-miss.
 - House of God = church (1TI.3:14–15) is spoken identity, not Limits.
 - Washing of regeneration (TIT.3:5) names a former foolishness and a saving; it is not a return of the same form (near-miss Descent).
-- First covenant made obsolete (HEB.8:13) earns Reversal; mere annulling of a weak commandment (HEB.7:18) was left unthreaded as denial of precedence.
+- First covenant made obsolete (HEB.8:13) was dropped as Reversal (near-miss: supersession, not a turned ranking); mere annulling of a weak commandment (HEB.7:18) stays unthreaded as denial of precedence.
 - Faith tested by fire / trials producing patience earn Testing when the claim names both the pressure and what it reveals (1PE.1:7; JAS.1:2–3).
 - Sown-in-dishonor / raised-in-glory (1CO.15:42–44) is Reversal of the body's own register, distinct from first/last Adam sequence.
 - Two tables (1CO.10:21) name incompatible partaking, not a vessel holding through the close.
@@ -371,4 +421,4 @@ Lens version is pinned; no mid-run LENS.md edits. Strains recorded for finder at
 
 ## Time
 
-Authored 2026-08-21 across a continued production session (prior batches committed to 100 units, then remainder to 200). Quality over speed; cold drafts where available; projections and threadClaims authored (not inferred from operators). Independent re-read of notes and every thread claim against the inclusion rule before export.
+Authored 2026-08-21 across a continued production session (prior batches committed to 100 units, then remainder to 200). Finder pass applied 2026-08-21 (Confirmed operator/claim/witness fixes, Contested→settled thread drops as near-misses, note rule across all 245 records including wave 0). Quality over speed; projections and threadClaims authored (not inferred from operators).

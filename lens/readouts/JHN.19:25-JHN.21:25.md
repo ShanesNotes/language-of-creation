@@ -171,7 +171,7 @@ confidenceLedger:
   - id: c4
     claim: "Joseph of Arimathea and Nicodemus take the body, bind it in strips of linen with spices as the Jewish burial custom, and lay Jesus in a new nearby garden tomb because of Preparation Day."
     rating: attested
-    evidence: [{grade: OSB, ref: 'JHN.19:40'}, {grade: OSB, ref: 'JHN.19:42'}]
+    evidence: [{grade: OSB, ref: 'JHN.19:38'}, {grade: OSB, ref: 'JHN.19:39'}, {grade: OSB, ref: 'JHN.19:40'}, {grade: OSB, ref: 'JHN.19:41'}, {grade: OSB, ref: 'JHN.19:42'}]
     inference: null
   - id: c5
     claim: "Mary Magdalene sees that the stone has been taken away; the other disciple goes into the tomb, sees, and believes, though as yet they did not know the Scripture that He must rise again from the dead."
@@ -201,12 +201,12 @@ confidenceLedger:
   - id: c10
     claim: "After a night with no catch they cast on the right side and cannot draw the net for the multitude of fish; Simon Peter drags it to land full of large fish, one hundred fifty-three, and the net is not broken; this is the third time Jesus showed Himself after He was raised from the dead."
     rating: attested
-    evidence: [{grade: OSB, ref: 'JHN.21:6'}, {grade: OSB, ref: 'JHN.21:11'}, {grade: OSB, ref: 'JHN.21:14'}]
+    evidence: [{grade: OSB, ref: 'JHN.21:4'}, {grade: OSB, ref: 'JHN.21:6'}, {grade: OSB, ref: 'JHN.21:11'}, {grade: OSB, ref: 'JHN.21:14'}]
     inference: null
   - id: c11
     claim: "Jesus thrice asks Simon, son of Jonah, Do you love Me, and thrice tells him to feed or tend His lambs or sheep; He signifies by what death Peter would glorify God and says Follow Me."
     rating: attested
-    evidence: [{grade: OSB, ref: 'JHN.21:15'}, {grade: OSB, ref: 'JHN.21:17'}, {grade: OSB, ref: 'JHN.21:19'}]
+    evidence: [{grade: OSB, ref: 'JHN.21:15'}, {grade: OSB, ref: 'JHN.21:16'}, {grade: OSB, ref: 'JHN.21:17'}, {grade: OSB, ref: 'JHN.21:19'}]
     inference: null
   - id: c12
     claim: "Jesus tells Peter, If I will that he remain till I come, what is that to you? You follow Me; a saying that this disciple would not die goes out, which the narrator says Jesus did not say; this disciple testifies and wrote these things, and the world itself could not contain the books of the other things Jesus did."
@@ -328,13 +328,13 @@ projection:
 | Jesus says to His mother, Woman, behold your son, and to the disciple, Behold your mother; from that hour that disciple took her to his own home. | attested | JHN.19:26, JHN.19:27 | Direct |
 | Knowing that all things were now accomplished, Jesus says I thirst, receives sour wine, says It is finished, bows His head, and gives up His spirit. | attested | JHN.19:28, JHN.19:30 | Direct |
 | Soldiers do not break Jesus's legs because He is already dead; one pierces His side with a spear, and immediately blood and water come out. | attested | JHN.19:33, JHN.19:34 | Direct |
-| Joseph of Arimathea and Nicodemus take the body, bind it in strips of linen with spices as the Jewish burial custom, and lay Jesus in a new nearby garden tomb because of Preparation Day. | attested | JHN.19:40, JHN.19:42 | Direct |
+| Joseph of Arimathea and Nicodemus take the body, bind it in strips of linen with spices as the Jewish burial custom, and lay Jesus in a new nearby garden tomb because of Preparation Day. | attested | JHN.19:38, JHN.19:39, JHN.19:40, JHN.19:41, JHN.19:42 | Direct |
 | Mary Magdalene sees that the stone has been taken away; the other disciple goes into the tomb, sees, and believes, though as yet they did not know the Scripture that He must rise again from the dead. | attested | JHN.20:1, JHN.20:8, JHN.20:9 | Direct |
 | Mary supposes Jesus to be the gardener until He says Mary; He tells her, Do not cling to Me, for I have not yet ascended, and sends her to the brethren with the ascending word. | attested | JHN.20:15, JHN.20:16, JHN.20:17 | Direct |
 | On the evening of that first day, doors shut for fear of the Jews, Jesus stands in the midst, shows His hands and side, breathes on the disciples, says Receive the Holy Spirit, and speaks of forgiving or retaining sins. | attested | JHN.20:19, JHN.20:20, JHN.20:22, JHN.20:23 | Direct |
 | Thomas says he will not believe unless he sees the print of the nails and puts his hand into the side; after eight days Jesus invites that reach, and Thomas answers, My Lord and my God. | attested | JHN.20:26, JHN.20:27, JHN.20:28 | Direct |
 | These are written that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in His name. | attested | JHN.20:31 | Direct |
-| After a night with no catch they cast on the right side and cannot draw the net for the multitude of fish; Simon Peter drags it to land full of large fish, one hundred fifty-three, and the net is not broken; this is the third time Jesus showed Himself after He was raised from the dead. | attested | JHN.21:6, JHN.21:11, JHN.21:14 | Direct |
-| Jesus thrice asks Simon, son of Jonah, Do you love Me, and thrice tells him to feed or tend His lambs or sheep; He signifies by what death Peter would glorify God and says Follow Me. | attested | JHN.21:15, JHN.21:17, JHN.21:19 | Direct |
+| After a night with no catch they cast on the right side and cannot draw the net for the multitude of fish; Simon Peter drags it to land full of large fish, one hundred fifty-three, and the net is not broken; this is the third time Jesus showed Himself after He was raised from the dead. | attested | JHN.21:4, JHN.21:6, JHN.21:11, JHN.21:14 | Direct |
+| Jesus thrice asks Simon, son of Jonah, Do you love Me, and thrice tells him to feed or tend His lambs or sheep; He signifies by what death Peter would glorify God and says Follow Me. | attested | JHN.21:15, JHN.21:16, JHN.21:17, JHN.21:19 | Direct |
 | Jesus tells Peter, If I will that he remain till I come, what is that to you? You follow Me; a saying that this disciple would not die goes out, which the narrator says Jesus did not say; this disciple testifies and wrote these things, and the world itself could not contain the books of the other things Jesus did. | attested | JHN.21:22, JHN.21:23, JHN.21:24, JHN.21:25 | Direct |
 | Treating Mary's gardener as an assigned garden-office fails because the narrative marks it as her supposition and replaces it by naming her. | speculative | JHN.20:15, JHN.20:16 | 20:15 says she supposed Him to be the gardener; 20:16 turns her by the name Mary to Rabboni, and no in-span line gives Him garden work, so the office reading overreaches a corrected mistake. |

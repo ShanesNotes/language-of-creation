@@ -126,9 +126,8 @@ projection:
   status: approved
   note: "In the year King Uzziah died, the speaker saw the Lord sitting on a throne, high and lifted up, and the house was full of His glory (Isaiah 6:1). Around Him stood seraphim with six wings who covered face and feet and flew, and one cried to another, “Holy, holy, holy is the Lord of hosts; the whole earth is full of His glory.” (Isaiah 6:2–3). The lintel was lifted up by the voice of those who cried out, and the house was filled with smoke (Isaiah 6:4). The Lord asked, “Whom shall I send, and who will go to this people?” and the speaker said, “Behold, here am I, send me.” (Isaiah 6:8)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10]
-  threadIds: [test]
-  threadClaims:
-    test: [c6]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Isaiah 6:1–12 — Symbolic Lens

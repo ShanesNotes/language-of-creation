@@ -12,7 +12,7 @@ historicalArc:
   ending: "They cast Stephen out of the city and stone him while he asks the Lord Jesus to receive his spirit and not charge them with this sin; he falls asleep. Saul is named only as the young man at whose feet the witnesses lay their clothes. The span does not record a formal council sentence, a burial, or any later fate for Saul or the killers"
 moves:
   - id: M1
-    description: "Unable to resist Stephen's wisdom and Spirit, synagogue men secretly induce blasphemy charges, set up false witnesses, seize him, and bring him to the council"
+    description: "Unable to resist Stephen's wisdom and Spirit, synagogue men secretly induce blasphemy charges, stir up the people, seize him and bring him to the council, then set up false witnesses"
     operator: transgress
     roles:
       formBearer: "Stephen as speaker among the people, and the holy place and law named in the charge"
@@ -249,10 +249,10 @@ confidenceLedger:
     evidence: [{grade: OSB, ref: 'ACT.6:14'}, {grade: OSB, ref: 'ACT.7:48'}, {grade: OSB, ref: 'ACT.7:49'}]
     inference: "The speech denies handmade dwelling and quotes heaven as throne and earth as footstool; it does not say this Jesus will destroy this place, which is why the identification fails in-span."
   - id: c21
-    claim: "False witnesses copy Stephen's speech as blasphemy against Moses, God, the holy place, and the law, present that copy as his words, and use it to seize him."
+    claim: "Secretly induced men said they had heard Stephen speak blasphemous words against Moses and God; they stirred up the people, elders, and scribes, seized him, and brought him to the council; false witnesses then said they heard him speak against this holy place and the law, presenting that charge as his words and using it against him."
     rating: derived
-    evidence: [{grade: OSB, ref: 'ACT.6:11'}, {grade: OSB, ref: 'ACT.6:13'}, {grade: OSB, ref: 'ACT.6:14'}]
-    inference: "6:11 they secretly induce men to say they heard him; 6:13–14 set up false witnesses who repeat the charge as his own speech."
+    evidence: [{grade: OSB, ref: 'ACT.6:11'}, {grade: OSB, ref: 'ACT.6:12'}, {grade: OSB, ref: 'ACT.6:13'}, {grade: OSB, ref: 'ACT.6:14'}]
+    inference: "6:11 names the induced charge; 6:12 names stirring, seizing, and bringing to the council; 6:13–14 set up false witnesses who present the charge as his speech."
 textDefects:
   - ref: ACT.7:32
     kind: mash
@@ -265,7 +265,7 @@ textDefects:
     note: "Egypt.' ' leaves an extra close-quote after the embedded speech"
 projection:
   status: approved
-  note: "Stephen, full of faith and power, did great wonders and signs among the people (Acts 6:8). Men from the Synagogue of the Freedmen disputed with Stephen and were not able to resist the wisdom and the Spirit by which he spoke (Acts 6:9–10). They secretly induced men and set up false witnesses who charged blasphemous words against Moses and God, this holy place, and the law, and said Jesus of Nazareth will destroy this place and change the customs Moses delivered (Acts 6:11–14). All who sat in the council, looking steadfastly at him, saw his face as the face of an angel (Acts 6:15)."
+  note: "Secretly induced men said they had heard Stephen speak blasphemous words against Moses and God; they stirred up the people, elders, and scribes, seized him, and brought him to the council; false witnesses then said they heard him speak against this holy place and the law, presenting that charge as his words and using it against him. Stephen, full of faith and power, did great wonders and signs among the people (Acts 6:8). Men from the Synagogue of the Freedmen disputed with Stephen and were not able to resist the wisdom and the Spirit by which he spoke (Acts 6:9–10)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16, c21]
   threadIds: [reflect-parody]
   threadClaims:
@@ -326,7 +326,7 @@ projection:
 
 | move | operator | discriminator verdict | witness |
 |---|---|---|---|
-| Unable to resist Stephen's wisdom and Spirit, synagogue men secretly induce blasphemy charges, set up false witnesses, seize him, and bring him to the council | transgress; law = the charge names blasphemous words against Moses and God, this holy place, and the law | telos: to seize Stephen for the council after open dispute fails, by induced speech against Moses, God, the holy place, and the law; boundedness: the council as the place they bring him; the secret induction sits outside the public dispute they lost; trajectory: ray; reference: undecided whether the induced words parody a real saying, because this span does not quote Stephen's prior speech; the narrator does name the witnesses false | ACT.6:8-ACT.6:14 |
+| Unable to resist Stephen's wisdom and Spirit, synagogue men secretly induce blasphemy charges, stir up the people, seize him and bring him to the council, then set up false witnesses | transgress; law = the charge names blasphemous words against Moses and God, this holy place, and the law | telos: to seize Stephen for the council after open dispute fails, by induced speech against Moses, God, the holy place, and the law; boundedness: the council as the place they bring him; the secret induction sits outside the public dispute they lost; trajectory: ray; reference: undecided whether the induced words parody a real saying, because this span does not quote Stephen's prior speech; the narrator does name the witnesses false | ACT.6:8-ACT.6:14 |
 | Stephen recites God's call of Abraham, the land promised without present inheritance, bondage and a coming-out to serve God in this place, and the covenant of circumcision | bound / contain; law = the command to go to the land God will show, the promise of possession, and the covenant of circumcision | telos: God locates Abraham's line toward a land and toward service in this place under promise and circumcision, while giving Abraham no present inheritance; boundedness: the covenant of circumcision; the land God will show; four hundred years named for the foreign sojourn; trajectory: loop; reference: participation — promise and covenant hold the line without treating present non-possession as cancellation of the promise | ACT.7:2-ACT.7:8 |
 | The patriarchs sell Joseph into Egypt; God delivers him and makes him governor; the fathers go down in famine and are carried back to Shechem | descend / return; law = none named beyond God being with Joseph through his troubles | telos: God delivers Joseph out of troubles and preserves the fathers through famine, with burial in the tomb Abraham bought; boundedness: Egypt as the place of sale, famine, and death; the Shechem tomb as the place the bodies are carried back; trajectory: loop; reference: participation — Joseph is made known to his brothers the second time; God with him does not erase him into Egypt | ACT.7:9-ACT.7:16 |
 | Moses visits his brethren, avenges an oppressed man, is not understood as deliverer, is pushed away as ruler and judge, and flees to Midian | test; law = the supposed deliverance by Moses' hand, which the brethren do not understand | telos: Moses means to avenge the oppressed and reconcile brethren as deliverance by his hand; they refuse that office; boundedness: forty years of age; Midian as the place of flight; trajectory: ray; reference: undecided | ACT.7:23-ACT.7:29 |
@@ -382,4 +382,4 @@ projection:
 | They cried out with a loud voice, stopped their ears, ran at him with one accord, cast him out of the city, and stoned him. | attested | ACT.7:57, ACT.7:58 | Direct |
 | Stephen called, 'Lord Jesus, receive my spirit,' then 'Lord, do not charge them with this sin,' and when he had said this he fell asleep. | attested | ACT.7:59, ACT.7:60 | Direct |
 | Stephen's sentences about temples made with hands complete the false-witness claim that Jesus of Nazareth will destroy this place. | speculative | ACT.6:14, ACT.7:48, ACT.7:49 | The speech denies handmade dwelling and quotes heaven as throne and earth as footstool; it does not say this Jesus will destroy this place, which is why the identification fails in-span. |
-| False witnesses copy Stephen's speech as blasphemy against Moses, God, the holy place, and the law, present that copy as his words, and use it to seize him. | derived | ACT.6:11, ACT.6:13, ACT.6:14 | 6:11 they secretly induce men to say they heard him; 6:13–14 set up false witnesses who repeat the charge as his own speech. |
+| Secretly induced men said they had heard Stephen speak blasphemous words against Moses and God; they stirred up the people, elders, and scribes, seized him, and brought him to the council; false witnesses then said they heard him speak against this holy place and the law, presenting that charge as his words and using it against him. | derived | ACT.6:11, ACT.6:12, ACT.6:13, ACT.6:14 | 6:11 names the induced charge; 6:12 names stirring, seizing, and bringing to the council; 6:13–14 set up false witnesses who present the charge as his speech. |

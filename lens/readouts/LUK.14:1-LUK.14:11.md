@@ -138,7 +138,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "He went into the house of one of the rulers of the Pharisees to eat bread on the Sabbath, and they watched Him closely (Luke 14:1). A certain man who had dropsy was before Him (Luke 14:2). Jesus asked the lawyers and Pharisees, \"Is it lawful to heal on the Sabbath?\" (Luke 14:3). They kept silent; He took him and healed him, and let him go (Luke 14:4). He asked which of them, having a donkey or an ox that has fallen into a pit, will not immediately pull him out on the Sabbath day (Luke 14:5). They could not answer Him regarding these things (Luke 14:6)."
+  note: "Whoever exalts himself will be humbled, and he who humbles himself will be exalted. He went into the house of one of the rulers of the Pharisees to eat bread on the Sabbath, and they watched Him closely (Luke 14:1). A certain man who had dropsy was before Him (Luke 14:2). Jesus asked the lawyers and Pharisees, \"Is it lawful to heal on the Sabbath?\" (Luke 14:3). They kept silent; He took him and healed him, and let him go (Luke 14:4). He asked which of them, having a donkey or an ox that has fallen into a pit, will not immediately pull him out on the Sabbath day (Luke 14:5)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10]
   threadIds: [invert]
   threadClaims:

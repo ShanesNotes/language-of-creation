@@ -104,7 +104,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "Jesus says that one who loves father or mother more than Him, or son or daughter more than Him, is not worthy of Him, and that one who does not take his cross and follow after Him is not worthy of Him (Matthew 10:37–38). He says that one who finds his life will lose it, and one who loses his life for His sake will find it (Matthew 10:39). He says that one who receives the addressees receives Him, and one who receives Him receives the one who sent Him (Matthew 10:40)."
+  note: "He says that one who finds his life will lose it, and one who loses his life for His sake will find it. Jesus says that one who loves father or mother more than Him, or son or daughter more than Him, is not worthy of Him, and that one who does not take his cross and follow after Him is not worthy of Him (Matthew 10:37–38). He says that one who receives the addressees receives Him, and one who receives Him receives the one who sent Him (Matthew 10:40)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [invert]
   threadClaims:
