@@ -1371,7 +1371,6 @@ projectionOperators:
   - descend-return
   ROM.7:14-ROM.8:2:
   - test
-  - invert
   - bound-contain
   ROM.8:28-ROM.8:39:
   - bound-contain
@@ -1412,7 +1411,6 @@ threads:
   - GEN.1:1-GEN.1:13
   - HEB.9:1-HEB.9:7
   - EXO.14:15-EXO.14:29
-  - EXO.40:1-EXO.40:35
   nearMisses:
   - ROM.7:14-ROM.8:2
   - LUK.9:28-LUK.9:36

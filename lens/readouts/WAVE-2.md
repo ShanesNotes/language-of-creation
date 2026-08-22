@@ -281,5 +281,5 @@ Continuation session 2026-08-22 (104 remaining after 96 already committed). Wall
 
 - LOC_WT BASE `e724039cb3d26100bd000e381b42b6a33635a3b4` branch `orch/wave-2`
 - LECT_WT BASE `378c4de373788275316586c6dd729ae6c912df24` branch `orch/symbolic-wave-2`
-- Export: 200 new L1 records plus waves 0–1 (target L1 ≥ 445).
+- Export: 199 new L1 records plus waves 0–1. Unique L1 = 444 (wave-2 `ids.json` includes wave-0 prototype `EXO.24:12-EXO.24:18`, skipped; 45+200+199). Guard: 444 pericopes.
 
