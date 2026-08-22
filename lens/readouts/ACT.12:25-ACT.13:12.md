@@ -120,20 +120,14 @@ confidenceLedger:
     rating: attested
     evidence: [{grade: OSB, ref: 'ACT.13:12'}]
     inference: null
-  - id: c12
-    claim: "The one who sought to turn the proconsul away is himself left seeking a leader by the hand."
-    rating: derived
-    evidence: [{grade: OSB, ref: 'ACT.13:8'}, {grade: OSB, ref: 'ACT.13:12'}]
-    inference: "Elymas's stated aim is to turn the proconsul from the faith, and after the mist falls he goes around seeking someone to lead him, so the leading relation reverses without the text naming that reversal."
 textDefects:
   []
 projection:
   status: approved
-  note: "The one who sought to turn the proconsul away is himself left seeking a leader by the hand. Barnabas and Saul returned from Jerusalem when they had fulfilled their ministry, and they took with them John whose surname was Mark (Acts 12:25). As they ministered to the Lord and fasted, the Holy Spirit said, 'Now separate to Me Barnabas and Saul for the work to which I have called them.' (Acts 13:2). Having fasted and prayed and laid hands on them, they sent them away (Acts 13:3). Being sent out by the Holy Spirit, they went down to Seleucia and sailed to Cyprus (Acts 13:4)."
-  claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c12]
+  note: "Barnabas and Saul returned from Jerusalem when they had fulfilled their ministry, and they took with them John whose surname was Mark (Acts 12:25). As they ministered to the Lord and fasted, the Holy Spirit said, 'Now separate to Me Barnabas and Saul for the work to which I have called them.' (Acts 13:2). Having fasted and prayed and laid hands on them, they sent them away (Acts 13:3). Being sent out by the Holy Spirit, they went down to Seleucia and sailed to Cyprus (Acts 13:4). Elymas the sorcerer withstood them, seeking to turn the proconsul away from the faith (Acts 13:8)."
+  claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Acts 12:25–13:12 — Symbolic Lens
@@ -203,4 +197,3 @@ projection:
 | Paul said the hand of the Lord is upon Elymas, and he shall be blind, not seeing the sun for time. | attested | ACT.13:11 | Direct |
 | Immediately a dark mist fell on Elymas, and he went around seeking someone to lead him by the hand. | attested | ACT.13:12 | Direct |
 | The proconsul believed when he saw what had been done, being astonished at the teaching of the Lord. | attested | ACT.13:12 | Direct |
-| The one who sought to turn the proconsul away is himself left seeking a leader by the hand. | derived | ACT.13:8, ACT.13:12 | Elymas's stated aim is to turn the proconsul from the faith, and after the mist falls he goes around seeking someone to lead him, so the leading relation reverses without the text naming that reversal. |
