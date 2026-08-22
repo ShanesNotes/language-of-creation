@@ -162,9 +162,8 @@ projection:
   status: approved
   note: "They were called because Christ suffered, leaving an example: He did not revile in return, and bore sins in His body on the tree (1 Peter 2:21–24). They were like sheep going astray, but have now returned to the Shepherd and Overseer of their souls (1 Peter 2:25). Wives may win husbands who do not obey the word, without word, by chaste conduct (1 Peter 3:1–2). Husbands are to honor the wife as a weaker vessel and as co-heirs (1 Peter 3:7). All are not to return evil for evil, but on the contrary blessing (1 Peter 3:9)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c10]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # 1 Peter 2:21–3:9 — Symbolic Lens

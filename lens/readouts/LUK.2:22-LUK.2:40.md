@@ -168,9 +168,8 @@ projection:
   status: approved
   note: "When the days of her purification according to the law of Moses were completed, they brought Him to Jerusalem to present Him to the Lord (Luke 2:22). As written in the law of the Lord, every male who opens the womb shall be called holy to the LORD, and they offer a sacrifice of a pair of turtledoves or two young pigeons (Luke 2:23–24). Simeon in Jerusalem was just and devout, waiting for the Consolation of Israel, and the Holy Spirit was upon him (Luke 2:25). A sword will pierce through Mary's own soul also, that the thoughts of many hearts may be revealed (Luke 2:35)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11]
-  threadIds: [invert]
-  threadClaims:
-    invert: [c7]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Luke 2:22–40 — Symbolic Lens

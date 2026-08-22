@@ -90,7 +90,7 @@ textDefects:
   []
 projection:
   status: approved
-  note: "A landowner hired laborers from dawn through the eleventh hour for his vineyard (Matthew 20:1–7). At evening he paid beginning with the last; the eleventh-hour workers received a denarius, and the first, who supposed they would receive more, received the same and complained (Matthew 20:8–12). He said he did them no wrong; the last will be first, and the first last (Matthew 20:13–16)."
+  note: "A landowner hired laborers from dawn through the eleventh hour for his vineyard (Matthew 20:1–6). At evening he paid beginning with the last; the eleventh-hour workers received a denarius, and the first, who supposed they would receive more, received the same and complained (Matthew 20:8–12). He said he did them no wrong; the last will be first, and the first last (Matthew 20:13–16)."
   claimIds: [c1, c2, c3, c4, c5, c6]
   threadIds: [invert]
   threadClaims:

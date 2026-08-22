@@ -149,9 +149,8 @@ projection:
   status: approved
   note: "The thirsty desert is told to be glad, rejoice exceedingly, and blossom as a lily (Isaiah 35:1). The desert places of the Jordan shall blossom abundantly and receive the glory of Lebanon and the honor of Carmel, and My people shall see the glory of the Lord and the majesty of our God (Isaiah 35:2). Relaxed hands and feeble knees are told to be strong; the fainthearted are told to be comforted, be strong, and not fear; our God renders judgment and will render it, and He will come and save us (Isaiah 35:3–4)."
   claimIds: [c1, c2, c3, c4, c5, c6, c7, c8, c11]
-  threadIds: [descend-return]
-  threadClaims:
-    descend-return: [c11]
+  threadIds: []
+  threadClaims: {}
 ---
 
 # Isaiah 35:1–10 — Symbolic Lens
