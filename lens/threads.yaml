@@ -132,6 +132,9 @@ projectionOperators:
   1CO.9:13-1CO.9:18:
   - bound-contain
   - invert
+  1CO.9:19-1CO.9:27:
+  - invert
+  - bound-contain
   1CO.9:2-1CO.9:12:
   - test
   - bound-contain
@@ -149,6 +152,10 @@ projectionOperators:
   1JN.2:7-1JN.2:17:
   - bound-contain
   - test
+  1JN.3:10-1JN.3:20:
+  - test
+  - transgress
+  - descend-return
   1JN.3:21-1JN.4:6:
   - test
   - reflect-parody
@@ -157,6 +164,9 @@ projectionOperators:
   1JN.4:11-1JN.4:16:
   - bound-contain
   1JN.4:12-1JN.4:19:
+  - bound-contain
+  1JN.4:20-1JN.5:21:
+  - test
   - bound-contain
   1JN.4:20-1JN.5:5:
   - reflect-parody
@@ -228,6 +238,18 @@ projectionOperators:
   1TH.1:6-1TH.1:10:
   - bound-contain
   - descend-return
+  1TH.2:1-1TH.2:8:
+  - test
+  - bound-contain
+  1TH.2:14-1TH.2:19:
+  - transgress
+  - bound-contain
+  1TH.2:20-1TH.3:8:
+  - bound-contain
+  - test
+  1TH.2:9-1TH.2:14:
+  - bound-contain
+  - descend-return
   1TH.3:9-1TH.3:13:
   - bound-contain
   1TH.4:1-1TH.4:12:
@@ -241,14 +263,22 @@ projectionOperators:
   1TH.5:14-1TH.5:23:
   - bound-contain
   - test
+  1TH.5:9-1TH.5:28:
+  - bound-contain
   1TI.1:1-1TI.1:7:
   - bound-contain
   - transgress
   1TI.1:15-1TI.1:17:
   - descend-return
+  1TI.1:18-1TI.2:15:
+  - bound-contain
+  - transgress
+  - test
   1TI.1:8-1TI.1:14:
   - bound-contain
   - descend-return
+  1TI.2:1-1TI.2:7:
+  - bound-contain
   1TI.3:1-1TI.3:13:
   - bound-contain
   - test
@@ -272,8 +302,128 @@ projectionOperators:
   - descend-return
   1TI.6:11-1TI.6:16:
   - bound-contain
+  1TI.6:17-1TI.6:21:
+  - bound-contain
+  - transgress
+  2CO.10:7-2CO.10:18:
+  - test
+  - bound-contain
+  2CO.11:1-2CO.11:6:
+  - bound-contain
+  - transgress
+  - reflect-parody
+  2CO.11:21-2CO.12:9:
+  - invert
+  - bound-contain
+  - descend-return
+  2CO.11:31-2CO.12:9:
+  - transgress
+  - bound-contain
+  - invert
+  2CO.11:5-2CO.11:21:
+  - invert
+  - bound-contain
+  - reflect-parody
+  2CO.12:10-2CO.12:19:
+  - invert
+  - test
+  - bound-contain
+  2CO.12:20-2CO.13:2:
+  - transgress
+  - bound-contain
+  2CO.13:3-2CO.13:14:
+  - test
+  - descend-return
+  - invert
+  - bound-contain
+  2CO.1:1-2CO.1:7:
+  - descend-return
+  - bound-contain
+  2CO.1:12-2CO.1:20:
+  - bound-contain
+  - test
+  2CO.1:21-2CO.2:4:
+  - bound-contain
+  2CO.1:8-2CO.1:11:
+  - test
+  - descend-return
+  - bound-contain
+  2CO.2:14-2CO.3:3:
+  - test
+  - bound-contain
+  2CO.2:3-2CO.2:15:
+  - bound-contain
+  - test
+  2CO.3:12-2CO.3:18:
+  - bound-contain
+  - invert
+  2CO.3:4-2CO.3:11:
+  - bound-contain
+  2CO.4:1-2CO.4:6:
+  - bound-contain
+  2CO.4:13-2CO.4:18:
+  - bound-contain
   2CO.4:6-2CO.4:15:
   - bound-contain
+  - test
+  - descend-return
+  2CO.5:1-2CO.5:10:
+  - bound-contain
+  - test
+  2CO.5:10-2CO.5:15:
+  - bound-contain
+  - descend-return
+  2CO.5:15-2CO.5:21:
+  - descend-return
+  - invert
+  - bound-contain
+  2CO.6:1-2CO.6:10:
+  - bound-contain
+  - descend-return
+  2CO.6:11-2CO.6:16:
+  - bound-contain
+  2CO.6:16-2CO.7:1:
+  - bound-contain
+  2CO.7:1-2CO.7:10:
+  - descend-return
+  - test
+  2CO.7:10-2CO.7:16:
+  - bound-contain
+  - test
+  - descend-return
+  2CO.8:1-2CO.8:5:
+  - test
+  - bound-contain
+  2CO.8:16-2CO.9:5:
+  - bound-contain
+  - test
+  2CO.8:7-2CO.8:15:
+  - test
+  - invert
+  - bound-contain
+  2CO.9:12-2CO.10:7:
+  - bound-contain
+  - test
+  2CO.9:6-2CO.9:11:
+  - bound-contain
+  2JN.1:1-2JN.1:13:
+  - bound-contain
+  - transgress
+  2KI.2:1-2KI.2:14:
+  - test
+  - bound-contain
+  2KI.2:19-2KI.2:22:
+  - bound-contain
+  2KI.2:6-2KI.2:14:
+  - bound-contain
+  - test
+  2KI.4:8-2KI.4:37:
+  - bound-contain
+  - test
+  - descend-return
+  2KI.5:9-2KI.5:14:
+  - bound-contain
+  - transgress
   - test
   - descend-return
   2TI.2:1-2TI.2:10:
@@ -286,6 +436,9 @@ projectionOperators:
   2TI.3:16-2TI.4:4:
   - bound-contain
   - transgress
+  2TI.4:5-2TI.4:8:
+  - bound-contain
+  - descend-return
   2TI.4:9-2TI.4:22:
   - transgress
   - descend-return
