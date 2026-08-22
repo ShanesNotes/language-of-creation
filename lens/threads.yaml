@@ -426,11 +426,50 @@ projectionOperators:
   - transgress
   - test
   - descend-return
+  2PE.1:1-2PE.1:10:
+  - bound-contain
+  2PE.1:10-2PE.1:19:
+  - bound-contain
+  2PE.1:20-2PE.2:9:
+  - bound-contain
+  - transgress
+  - descend-return
+  2PE.2:9-2PE.2:22:
+  - bound-contain
+  - transgress
+  - invert
+  2PE.3:1-2PE.3:18:
+  - transgress
+  - descend-return
+  - bound-contain
+  2TH.1:1-2TH.1:10:
+  - test
+  - invert
+  2TH.1:10-2TH.2:2:
+  - bound-contain
+  2TH.2:1-2TH.2:12:
+  - bound-contain
+  - reflect-parody
+  - invert
+  2TH.2:13-2TH.3:5:
+  - bound-contain
+  2TH.3:6-2TH.3:18:
+  - bound-contain
+  - transgress
   2TI.2:1-2TI.2:10:
   - bound-contain
   - descend-return
   - invert
+  2TI.2:11-2TI.2:19:
+  - descend-return
+  - bound-contain
+  - transgress
   2TI.2:20-2TI.2:26:
+  - bound-contain
+  - descend-return
+  2TI.3:1-2TI.3:9:
+  - transgress
+  2TI.3:10-2TI.3:15:
   - bound-contain
   - descend-return
   2TI.3:16-2TI.4:4:
@@ -442,19 +481,135 @@ projectionOperators:
   2TI.4:9-2TI.4:22:
   - transgress
   - descend-return
+  3JN.1:1-3JN.1:14:
+  - bound-contain
+  - transgress
+  ACT.10:1-ACT.10:16:
+  - bound-contain
+  - descend-return
+  - test
+  - invert
+  ACT.10:21-ACT.10:33:
+  - bound-contain
+  - invert
+  ACT.10:34-ACT.10:43:
+  - bound-contain
+  - descend-return
+  ACT.10:44-ACT.11:10:
+  - invert
+  - bound-contain
+  - transgress
+  - test
   ACT.11:19-ACT.11:30:
   - bound-contain
   ACT.12:1-ACT.12:11:
   - bound-contain
   - descend-return
+  ACT.12:12-ACT.12:17:
+  - invert
+  - test
+  - bound-contain
+  ACT.12:25-ACT.13:12:
+  - bound-contain
+  - transgress
+  - invert
+  ACT.13:13-ACT.13:24:
+  - bound-contain
+  - descend-return
+  - invert
   ACT.13:25-ACT.13:33:
   - test
   - transgress
   - descend-return
   - bound-contain
+  ACT.14:20-ACT.14:27:
+  - bound-contain
+  ACT.14:6-ACT.14:18:
+  - invert
+  - reflect-parody
+  ACT.15:35-ACT.15:41:
+  - test
+  - bound-contain
+  ACT.15:5-ACT.15:34:
+  - test
+  - bound-contain
+  ACT.16:16-ACT.16:34:
+  - bound-contain
+  - test
+  - invert
+  - descend-return
+  ACT.17:1-ACT.17:15:
+  - bound-contain
+  - transgress
+  - test
+  ACT.17:19-ACT.17:28:
+  - test
+  - invert
+  - bound-contain
+  ACT.18:22-ACT.18:28:
+  - bound-contain
   ACT.19:1-ACT.19:8:
   - test
   - bound-contain
+  ACT.1:1-ACT.1:12:
+  - bound-contain
+  ACT.1:1-ACT.1:8:
+  - bound-contain
+  - descend-return
+  ACT.1:12-ACT.1:26:
+  - bound-contain
+  - transgress
+  - descend-return
+  ACT.20:16-ACT.20:36:
+  - bound-contain
+  ACT.20:7-ACT.20:12:
+  - bound-contain
+  - descend-return
+  ACT.21:26-ACT.21:32:
+  - bound-contain
+  - invert
+  ACT.21:8-ACT.21:14:
+  - bound-contain
+  - test
+  ACT.23:1-ACT.23:11:
+  - transgress
+  - bound-contain
+  - test
+  ACT.25:13-ACT.25:19:
+  - bound-contain
+  - invert
+  ACT.26:1-ACT.26:20:
+  - test
+  - transgress
+  - invert
+  - descend-return
+  - bound-contain
+  ACT.2:1-ACT.2:11:
+  - bound-contain
+  - invert
+  ACT.2:14-ACT.2:21:
+  - bound-contain
+  - descend-return
+  - invert
+  ACT.2:22-ACT.2:36:
+  - transgress
+  - descend-return
+  - test
+  - invert
+  ACT.2:38-ACT.2:43:
+  - bound-contain
+  ACT.3:11-ACT.3:16:
+  - test
+  - transgress
+  - descend-return
+  - bound-contain
+  ACT.3:19-ACT.3:26:
+  - descend-return
+  - bound-contain
+  ACT.4:1-ACT.4:10:
+  - bound-contain
+  - test
+  - invert
   ACT.6:8-ACT.7:60:
   - transgress
   - bound-contain
@@ -462,34 +617,110 @@ projectionOperators:
   - test
   - invert
   - reflect-parody
+  AMO.8:9-AMO.8:12:
+  - invert
   BAR.3:35-BAR.4:4:
   - bound-contain
   - descend-return
+  COL.1:1-COL.1:11:
+  - bound-contain
   COL.1:12-COL.1:18:
+  - bound-contain
+  COL.1:18-COL.1:23:
+  - descend-return
+  - bound-contain
+  COL.1:24-COL.1:29:
   - bound-contain
   COL.1:3-COL.1:6:
   - bound-contain
+  COL.2:1-COL.2:7:
+  - bound-contain
+  COL.2:13-COL.2:20:
+  - descend-return
+  - invert
+  - bound-contain
+  - test
+  COL.2:20-COL.3:3:
+  - test
+  - bound-contain
+  COL.2:8-COL.2:12:
+  - bound-contain
+  - descend-return
   COL.3:12-COL.3:16:
+  - bound-contain
+  COL.3:17-COL.4:1:
   - bound-contain
   COL.3:4-COL.3:11:
   - bound-contain
+  COL.4:10-COL.4:18:
+  - bound-contain
+  COL.4:2-COL.4:9:
+  - bound-contain
+  COL.4:5-COL.4:18:
+  - bound-contain
+  DAN.2:31-DAN.2:45:
+  - invert
+  - transgress
+  - bound-contain
+  DAN.3:1-DAN.3:23:
+  - test
+  - bound-contain
+  - descend-return
   DEU.10:14-DEU.10:21:
   - test
   - invert
   DEU.1:8-DEU.1:17:
   - test
   - invert
+  EPH.1:1-EPH.1:9:
+  - bound-contain
   EPH.1:16-EPH.1:23:
   - bound-contain
   - invert
+  EPH.1:22-EPH.2:3:
+  - bound-contain
+  - descend-return
+  - transgress
+  EPH.1:7-EPH.1:17:
+  - bound-contain
   EPH.2:11-EPH.2:13:
   - bound-contain
+  EPH.2:14-EPH.2:22:
+  - bound-contain
+  EPH.2:19-EPH.3:7:
+  - bound-contain
+  EPH.2:4-EPH.2:10:
+  - invert
+  - bound-contain
+  EPH.3:8-EPH.3:21:
+  - bound-contain
+  - test
+  EPH.4:14-EPH.4:19:
+  - transgress
+  - bound-contain
+  EPH.4:17-EPH.4:25:
+  - bound-contain
+  EPH.4:25-EPH.4:32:
+  - bound-contain
+  EPH.4:7-EPH.4:13:
+  - bound-contain
+  - descend-return
   EPH.5:1-EPH.5:8:
+  - bound-contain
+  EPH.5:20-EPH.5:26:
+  - bound-contain
+  EPH.5:25-EPH.5:33:
+  - bound-contain
+  EPH.5:33-EPH.6:9:
   - bound-contain
   EPH.5:8-EPH.5:19:
   - bound-contain
   - invert
   EPH.6:10-EPH.6:17:
+  - bound-contain
+  EPH.6:18-EPH.6:24:
+  - bound-contain
+  EXO.12:1-EXO.12:11:
   - bound-contain
   EXO.15:22-EXO.16:1:
   - descend-return
