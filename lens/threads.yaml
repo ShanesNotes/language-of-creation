@@ -584,6 +584,15 @@ projectionOperators:
   - invert
   - descend-return
   - bound-contain
+  ACT.27:1-ACT.27:44:
+  - bound-contain
+  - descend-return
+  - test
+  ACT.28:1-ACT.28:31:
+  - test
+  - invert
+  - descend-return
+  - bound-contain
   ACT.2:1-ACT.2:11:
   - bound-contain
   - invert
@@ -598,6 +607,9 @@ projectionOperators:
   - invert
   ACT.2:38-ACT.2:43:
   - bound-contain
+  ACT.3:1-ACT.3:8:
+  - invert
+  - descend-return
   ACT.3:11-ACT.3:16:
   - test
   - transgress
@@ -610,6 +622,16 @@ projectionOperators:
   - bound-contain
   - test
   - invert
+  ACT.4:13-ACT.4:22:
+  - test
+  - bound-contain
+  - transgress
+  ACT.5:12-ACT.5:20:
+  - bound-contain
+  - descend-return
+  ACT.6:1-ACT.6:7:
+  - test
+  - bound-contain
   ACT.6:8-ACT.7:60:
   - transgress
   - bound-contain
@@ -722,15 +744,30 @@ projectionOperators:
   - bound-contain
   EXO.12:1-EXO.12:11:
   - bound-contain
+  EXO.14:15-EXO.14:29:
+  - bound-contain
+  - invert
+  - descend-return
   EXO.15:22-EXO.16:1:
   - descend-return
   - invert
+  - test
+  EXO.19:10-EXO.19:19:
+  - bound-contain
+  - descend-return
+  EXO.1:1-EXO.1:20:
+  - bound-contain
+  - invert
+  - descend-return
   - test
   EXO.24:12-EXO.24:18:
   - bound-contain
   EXO.2:5-EXO.2:10:
   - descend-return
   - bound-contain
+  EXO.3:1-EXO.3:8:
+  - bound-contain
+  - descend-return
   EZK.43:27-EZK.44:4:
   - test
   - bound-contain
