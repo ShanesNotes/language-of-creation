@@ -329,6 +329,7 @@ def synthesis_record(record: dict[str, Any], source: Path, additional_witnesses:
         "pericopeBasis": dict(sorted(basis.items())),
         "note": record["projection"].get("note") if claims else None,
         "claims": claims,
+        "operators": sorted(set(record["projection"].get("operators", []))),
         "threadIds": sorted(record["projection"].get("threadIds", [])),
         "threadClaims": thread_claims,
     }
