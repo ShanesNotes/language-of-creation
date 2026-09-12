@@ -70,5 +70,9 @@ __pycache__/
 
 # session-ephemeral artifacts
 .scratch/orchestrate/
+.scratch/dream-*/
+
+# Local raw source dumps (not versioned substrate)
+.local/
 # interview auto-caption transcripts (local research use; not for publication)
 sources/pageau/transcripts/
