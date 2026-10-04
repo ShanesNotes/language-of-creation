@@ -902,7 +902,7 @@
 ## [2026-07-11] housekeeping | mechanical truth pass
 - Transcripts persisted: session scratchpad → sources/pageau/transcripts/ (24 files, gitignored; earlier log entries referencing "session scratchpad" are superseded by this location).
 - Ignore gaps closed (.scratch/orchestrate/, sources/pageau/transcripts/); all /tmp ephemeral path citations in committed files repointed.
-- Docs: README start-here + current-state updated for lens/; AGENTS.md loc-lens bullet; CONTEXT.md maturation ladder cross-linked to SCHEMA promotion doctrine; SCHEMA persistence-policy wording clarified; issue-tracker orchestrate-lane note.
+- Docs: README start-here + current-state updated for lens/; AGENTS.md loc-lens bullet; GLOSSARY.md maturation ladder cross-linked to SCHEMA promotion doctrine; SCHEMA persistence-policy wording clarified; issue-tracker orchestrate-lane note.
 - Vault: Language-of-Creation master note status refreshed.
 - Verified: check_lens.sh, check_examples.sh, unittest suite all green post-edits.
 

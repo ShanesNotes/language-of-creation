@@ -15,7 +15,7 @@ When an agent (Codex, Claude, Grok, or other) is invoked for "study Pageau chapt
 
 1. Read shared orientation **only**:
    - AGENTS.md
-   - CONTEXT.md
+   - GLOSSARY.md
    - docs/pageau-study-protocol.provisional.yaml
    - .codex/skills/loc-chapter-study-session/SKILL.md
    - .codex/skills/loc-agent-study-journal/SKILL.md

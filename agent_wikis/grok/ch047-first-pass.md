@@ -92,7 +92,7 @@ Overall movement: from general time/space discussion in "this section" to this c
 **Session close (per contract):**
 
 - Journal path written: `agent_wikis/grok/ch047-first-pass.md`
-- Confirmation: No peer same-chapter journals (`agent_wikis/codex/ch047-first-pass.md`, `agent_wikis/claude/ch047-first-pass.md`, or any other) were read, listed, or ingested before writing this file. Independence rule observed per AGENTS.md, CONTEXT.md, protocol, .codex/skills/loc-*, and .grok/skills/ harness.
+- Confirmation: No peer same-chapter journals (`agent_wikis/codex/ch047-first-pass.md`, `agent_wikis/claude/ch047-first-pass.md`, or any other) were read, listed, or ingested before writing this file. Independence rule observed per AGENTS.md, GLOSSARY.md, protocol, .codex/skills/loc-*, and .grok/skills/ harness.
 - Highest-value live intuition (marked above): The "stranger/other" as the experiential flipside of revealed identity collapse, plus the ritual geography literalizing time/space axes at the land's center with extreme self-swallowing images (cannibalism, "no one will buy you") as precise markers of time's dominion when space fails.
 - Questions for user dialogue and council prompts included above.
 - What to watch in the next chapter: recurrence of dual-pillar/center geography, identity-vs-stranger language, land-rest inversion, and ritual stabilizers against time's cycle.

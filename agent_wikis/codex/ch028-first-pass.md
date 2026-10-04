@@ -23,7 +23,7 @@ created: 2026-05-27
 - Pageau packet: `corpus/pageau/chapters/ch028/manifest.json`; `reader.md`; images `page-088.png`, `page-089.png`, `page-090.png`.
 - Chapter title: `Example: The Cherubim of Ezekiel II`.
 - Prior gate read: `wiki/sources/council-synthesis-ch027.md`.
-- Shared orientation read: `CONTEXT.md`, `docs/pageau-study-protocol.provisional.yaml`, `wiki/SCHEMA.md`, `wiki/index.md`, recent `wiki/log.md`.
+- Shared orientation read: `GLOSSARY.md`, `docs/pageau-study-protocol.provisional.yaml`, `wiki/SCHEMA.md`, `wiki/index.md`, recent `wiki/log.md`.
 - Relevant study pages consulted: `council-synthesis-ch027`, `feeding-the-spiritual`, `temple-as-body-hosting-breath`, `lowering-meaning-raising-matter`, `lion-bull-opposition`, `light-darkness-process-of-knowledge`, `humanity-as-mediator`, and ch9 synthesis excerpts.
 
 ## What the chapter seemed to be doing

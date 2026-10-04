@@ -179,7 +179,7 @@ class GitFakeRunner(FakeRunner):
 
 def write_base(root: Path) -> None:
     (root / "AGENTS.md").write_text("# test agent contract\n", encoding="utf-8")
-    (root / "CONTEXT.md").write_text("# test context\n", encoding="utf-8")
+    (root / "GLOSSARY.md").write_text("# test context\n", encoding="utf-8")
 
 
 def write_valid_synthesis(root: Path, chapter: int) -> None:

@@ -21,4 +21,4 @@ None unless noted by sequence in PRD.
 ## Comments
 
 - 2026-07-04 housekeeping: obsolete historical seed ticket. Repo structure,
-  `AGENTS.md`, `CONTEXT.md`, docs, and local tracker conventions already exist.
+  `AGENTS.md`, `GLOSSARY.md`, docs, and local tracker conventions already exist.

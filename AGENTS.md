@@ -67,7 +67,7 @@ Use the default five-label local vocabulary: `needs-triage`, `needs-info`, `read
 
 ### Domain docs
 
-Single-context repo: read `CONTEXT.md` and relevant `docs/adr/` records before architecture, diagnosis, TDD, PRD, issue, or zoom-out work. See `docs/agents/domain.md`.
+Single-context repo: read `GLOSSARY.md` and relevant `docs/adr/` records before architecture, diagnosis, TDD, PRD, issue, or zoom-out work. See `docs/agents/domain.md`.
 
 ### Cold-start map
 

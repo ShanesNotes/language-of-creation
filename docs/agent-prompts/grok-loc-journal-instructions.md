@@ -22,7 +22,7 @@ Follow the isolation pattern exactly.
 ### Required surfaces (read in this order before any chapter encounter)
 
 1. `AGENTS.md`.
-2. `CONTEXT.md`.
+2. `GLOSSARY.md`.
 3. `docs/pageau-study-protocol.provisional.yaml`.
 4. `.codex/skills/loc-chapter-study-session/SKILL.md`.
 5. `.codex/skills/loc-agent-study-journal/SKILL.md`.

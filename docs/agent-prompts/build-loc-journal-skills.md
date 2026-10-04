@@ -38,7 +38,7 @@ Output:
 In /home/ark/language-of-creation, create/verify Claude-specific LOC study skills for this project only.
 
 Required LOC behavior:
-- Read shared orientation from `AGENTS.md`, `CONTEXT.md`, `docs/pageau-study-protocol.provisional.yaml`, `.codex/skills/loc-chapter-study-session/SKILL.md`, `.codex/skills/loc-agent-study-journal/SKILL.md`, `.codex/skills/loc-study-wiki/SKILL.md`, and `wiki/SCHEMA.md` when present.
+- Read shared orientation from `AGENTS.md`, `GLOSSARY.md`, `docs/pageau-study-protocol.provisional.yaml`, `.codex/skills/loc-chapter-study-session/SKILL.md`, `.codex/skills/loc-agent-study-journal/SKILL.md`, `.codex/skills/loc-study-wiki/SKILL.md`, and `wiki/SCHEMA.md` when present.
 - Treat `wiki/` as the Karpathy-style study wiki for synthesis and recurrence.
 - Treat `omx_wiki/` as project-development memory only.
 - Write Claude first-pass chapter journals under `agent_wikis/claude/chNNN-first-pass.md`.
@@ -73,7 +73,7 @@ LOC uses:
 - `captures/pageau/loose/` for optional scribe-owned structured distillation after council synthesis.
 
 Required behavior:
-- Read shared orientation from `AGENTS.md`, `CONTEXT.md`, `docs/pageau-study-protocol.provisional.yaml`, `wiki/SCHEMA.md` when present, and project-local skill docs if accessible.
+- Read shared orientation from `AGENTS.md`, `GLOSSARY.md`, `docs/pageau-study-protocol.provisional.yaml`, `wiki/SCHEMA.md` when present, and project-local skill docs if accessible.
 - Write first-pass Grok journals to `agent_wikis/grok/chNNN-first-pass.md`.
 - Do not read `agent_wikis/codex/chNNN-first-pass.md` or `agent_wikis/claude/chNNN-first-pass.md` for the same chapter before writing Grok's first-pass journal.
 - Do not write `captures/pageau/loose/chNNN.json` during first-pass study; the council scribe owns that single file after synthesis.

@@ -82,6 +82,6 @@ created: 2026-06-02
 
 ---
 
-**Independence attestation (internal):** No peer same-chapter journals (`agent_wikis/codex/ch078-first-pass.md` or `agent_wikis/claude/ch078-first-pass.md`) were read or listed before this journal was written. Only shared orientation surfaces (AGENTS.md, CONTEXT.md, protocol, skills, wiki/SCHEMA + index + recent log, omx_wiki workflow pages, own prior journals for style consistency, and allowed wiki/sources/ council pages for ch077/ch018/ch068) plus the local chapter manifest, reader.md, page images, and targeted Scripture OSB text were used. No `captures/pageau/loose/ch078.json` and no `wiki/concepts/` pages were created or edited during this first-pass session.
+**Independence attestation (internal):** No peer same-chapter journals (`agent_wikis/codex/ch078-first-pass.md` or `agent_wikis/claude/ch078-first-pass.md`) were read or listed before this journal was written. Only shared orientation surfaces (AGENTS.md, GLOSSARY.md, protocol, skills, wiki/SCHEMA + index + recent log, omx_wiki workflow pages, own prior journals for style consistency, and allowed wiki/sources/ council pages for ch077/ch018/ch068) plus the local chapter manifest, reader.md, page images, and targeted Scripture OSB text were used. No `captures/pageau/loose/ch078.json` and no `wiki/concepts/` pages were created or edited during this first-pass session.
 
 **Validation note:** `python3 tools/validate_phase1.py` was run and passed (85 Pageau packages, 0 errors) before source encounter.

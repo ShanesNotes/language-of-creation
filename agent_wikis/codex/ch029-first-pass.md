@@ -23,7 +23,7 @@ created: 2026-05-27
 - Pageau packet: `corpus/pageau/chapters/ch029/manifest.json`; `reader.md`; images `page-091.png`, `page-092.png`, `page-093.png`.
 - Chapter title: `Noah's Descendants As Microcosm`.
 - Prior gate read: `wiki/sources/council-synthesis-ch028.md`.
-- Shared orientation read: `CONTEXT.md`, `docs/pageau-study-protocol.provisional.yaml`, `wiki/SCHEMA.md`, `wiki/index.md`, recent `wiki/log.md`.
+- Shared orientation read: `GLOSSARY.md`, `docs/pageau-study-protocol.provisional.yaml`, `wiki/SCHEMA.md`, `wiki/index.md`, recent `wiki/log.md`.
 - Relevant study pages consulted: `council-synthesis-ch028`, `cherubim-as-knowledge-throne`, `lion-bull-opposition`, `opposites-support-knowledge`, `genealogy-as-embedded-microcosm`, `four-scales-of-humanity`, `authority-power-exchange`, `spiritual-material-dimensions`.
 
 ## What the chapter seemed to be doing

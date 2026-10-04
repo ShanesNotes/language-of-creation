@@ -109,7 +109,7 @@ Footnotes tie the geography to Chapter 29 (Ham south, Shem/Japheth middle/north)
 
 **Grok first-pass journal written to `agent_wikis/grok/ch081-first-pass.md`.**
 
-**Independence confirmation:** No peer same-chapter journals (`agent_wikis/codex/ch081-first-pass.md`, `agent_wikis/claude/ch081-first-pass.md`) were read or listed before this journal was written. Only shared orientation (AGENTS.md, CONTEXT.md, protocol, .codex and .grok skills, wiki/SCHEMA/index/log, omx_wiki workflow pages, agent_wikis READMEs), the current chapter manifest + reader.md + direct page image inspection, local Scripture substrate on curiosity triggers, and prior council synthesis / concept pages from wiki/ for orientation were used.
+**Independence confirmation:** No peer same-chapter journals (`agent_wikis/codex/ch081-first-pass.md`, `agent_wikis/claude/ch081-first-pass.md`) were read or listed before this journal was written. Only shared orientation (AGENTS.md, GLOSSARY.md, protocol, .codex and .grok skills, wiki/SCHEMA/index/log, omx_wiki workflow pages, agent_wikis READMEs), the current chapter manifest + reader.md + direct page image inspection, local Scripture substrate on curiosity triggers, and prior council synthesis / concept pages from wiki/ for orientation were used.
 
 **No loose capture or first-pass concept writes:** `captures/pageau/loose/ch081.json` was not written. No pages were created or edited under `wiki/concepts/`.
 

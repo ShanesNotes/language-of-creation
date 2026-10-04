@@ -23,7 +23,7 @@ class Invocation:
 def find_repo_root(start: Path) -> Path:
     current = start.resolve()
     for path in (current, *current.parents):
-        if (path / "AGENTS.md").exists() and (path / "CONTEXT.md").exists():
+        if (path / "AGENTS.md").exists() and (path / "GLOSSARY.md").exists():
             return path
     raise SystemExit(f"could not find repository root from {start}")
 
@@ -129,7 +129,7 @@ journal_output: {journal_path}
 Read shared orientation before chapter encounter:
 
 1. `AGENTS.md`
-2. `CONTEXT.md`
+2. `GLOSSARY.md`
 3. `docs/pageau-study-protocol.provisional.yaml`
 4. `.codex/skills/loc-chapter-study-session/SKILL.md`
 5. `.codex/skills/loc-agent-study-journal/SKILL.md`

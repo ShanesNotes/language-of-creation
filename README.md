@@ -9,7 +9,7 @@ Clean-room, agent-native Orthodox symbolic intelligence laboratory. Phase 1 stud
 | Surface | Purpose |
 |---------|---------|
 | [AGENTS.md](AGENTS.md) | Agent contract, study workflow, hard boundaries |
-| [CONTEXT.md](CONTEXT.md) | Domain terms, accepted decisions, command map |
+| [GLOSSARY.md](GLOSSARY.md) | Domain terms, accepted decisions, command map |
 | [docs/agents/cold-start.md](docs/agents/cold-start.md) | Cold-agent task map, checks, and mutating command warnings |
 | [docs/agent_contract.yaml](docs/agent_contract.yaml) | Machine-readable Phase 1 contract |
 | [omx_wiki/project-index.md](omx_wiki/project-index.md) | Project-development wiki navigation |

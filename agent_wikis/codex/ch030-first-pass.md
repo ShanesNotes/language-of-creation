@@ -23,7 +23,7 @@ created: 2026-05-27
 - Pageau packet: `corpus/pageau/chapters/ch030/manifest.json`; `reader.md`; images `page-094.png` through `page-098.png`.
 - Chapter title: `Example: Jacob's Ladder`.
 - Prior gate read: `wiki/sources/council-synthesis-ch029.md`.
-- Shared orientation read: `CONTEXT.md`, `docs/pageau-study-protocol.provisional.yaml`, `wiki/SCHEMA.md`, `wiki/index.md`, recent `wiki/log.md`.
+- Shared orientation read: `GLOSSARY.md`, `docs/pageau-study-protocol.provisional.yaml`, `wiki/SCHEMA.md`, `wiki/index.md`, recent `wiki/log.md`.
 - Relevant study pages consulted: `council-synthesis-ch029`, `spatial-syntax-horizontal-geography`, `genealogy-as-embedded-microcosm`, and `authority-power-exchange`.
 
 ## What the chapter seemed to be doing

@@ -5,7 +5,7 @@ Use this when you need to make a small verified change without vault context.
 ## First Read
 
 1. `AGENTS.md` for hard boundaries and current study workflow.
-2. `CONTEXT.md` for domain terms, accepted decisions, and command map.
+2. `GLOSSARY.md` for domain terms, accepted decisions, and command map.
 3. Relevant ADRs under `docs/adr/` before changing custody, extraction,
    capture, source-prep, schemas, or workflow rules.
 4. `docs/agents/issue-tracker.md` and `docs/agents/triage-labels.md` before
@@ -24,7 +24,7 @@ prove they were created by a command you just ran.
 | Change loose capture mechanics | `loc_core/capture.py`, `tools/capture.py`, `schemas/` | `tests/test_capture.py` | `python3 tools/capture.py check-gate`; targeted capture validation |
 | Change Orthodox source-prep indexes | `tools/build_orthodox_source_index.py`, `tools/validate_orthodox_sources.py`, `sources/orthodox/`, `corpus/orthodox/` | source validators and JSON/JSONL parse checks | Orthodox source checks below; index rebuild only when writes are intended |
 | Change council orchestration | `loc_core/council_orchestrator.py`, `tools/run_council_loop.py`, `tools/run_council_agent_headless.py` | `tests/test_council_orchestrator.py`, `tests/test_council_agent_headless.py` | test command below |
-| Answer what could break | `AGENTS.md`, `CONTEXT.md`, relevant ADR, matching tests | test names usually describe protected behavior | run the smallest matching test, then baseline validators |
+| Answer what could break | `AGENTS.md`, `GLOSSARY.md`, relevant ADR, matching tests | test names usually describe protected behavior | run the smallest matching test, then baseline validators |
 
 ## Read-Only Baseline
 

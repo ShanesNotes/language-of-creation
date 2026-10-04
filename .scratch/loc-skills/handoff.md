@@ -7,7 +7,7 @@ Target runtime: Codex (primary), Claude Code (via AGENTS.md)
 
 Archive note: this handoff is retained for provenance only. Do not execute it
 as active work. Current repo-local study skills, command references, and
-capture workflow are governed by `AGENTS.md`, `CONTEXT.md`, and
+capture workflow are governed by `AGENTS.md`, `GLOSSARY.md`, and
 `docs/agents/cold-start.md`.
 
 ## 2026-05-24 update
@@ -53,7 +53,7 @@ loc_core/capture.py            # Gated capture mechanics
 
 - ADR-0001: hard clean-room boundary (no old symbolic schemas)
 - ADR-0002: Phase 1 core seams and gated capture
-- `CONTEXT.md`: domain glossary (clean_room, source_private, neutral_extraction, loose_capture, schema_crystallization)
+- `GLOSSARY.md`: domain glossary (clean_room, source_private, neutral_extraction, loose_capture, schema_crystallization)
 - `docs/agent_contract.yaml`: Phase 1 policy
 - `pyproject.toml`: `dependencies = []` (no new deps allowed)
 
@@ -149,7 +149,7 @@ Body (under 150 lines):
    - `git diff --cached` or `git diff HEAD~1..HEAD` to see changes
    - `python3 tools/validate_phase1.py` for automated invariants
    - Manual review for architectural concerns (thin tools, no interpretation leaking in)
-3. When to escalate: if changes touch `CONTEXT.md` terms, `docs/adr/`, or `schemas/`, the reviewer should confirm alignment with ADR-0001 and the agent contract
+3. When to escalate: if changes touch `GLOSSARY.md` terms, `docs/adr/`, or `schemas/`, the reviewer should confirm alignment with ADR-0001 and the agent contract
 
 ### references/
 
@@ -230,7 +230,7 @@ After all skills are created:
 - No new dependencies. No pytest. No PyYAML.
 - Clean-room boundary applies to skill content too — do not reference old symbolic schemas even as examples of what not to do (the forbidden lists in loc_core/ handle that programmatically).
 - ARCHIVAL/OBSOLETE: the draft `loc-schema-crystallization` deferral used a
-  fixed Chapter 1-4 checkpoint. Current policy is ADR-0003 and `CONTEXT.md`:
+  fixed Chapter 1-4 checkpoint. Current policy is ADR-0003 and `GLOSSARY.md`:
   no fixed chapter-count moratorium.
 
 ## Skill quality checks

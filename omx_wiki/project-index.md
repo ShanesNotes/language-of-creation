@@ -14,4 +14,4 @@ schemaVersion: 1
 
 Canonical wiki navigation: [[clean-room-mission]] defines purpose; [[phase-1-decisions]] records accepted decisions; [[extraction-status-2026-05-23]] records corpus extraction evidence; [[skill-stack]] records configured skills; [[study-workflow-index]] records Pageau study posture and council workflow; [[current-focus-pageau-encounter]] records the live focus (post–first-pass maturation as of 2026-06-11).
 
-Cold-start entry for humans and agents: repository root `README.md`, then `AGENTS.md` and `CONTEXT.md`.
+Cold-start entry for humans and agents: repository root `README.md`, then `AGENTS.md` and `GLOSSARY.md`.

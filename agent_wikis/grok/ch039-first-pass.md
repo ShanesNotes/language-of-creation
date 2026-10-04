@@ -77,4 +77,4 @@ The chapter explicitly cross-references prior treatment of the same dream in cha
 
 ---
 
-Grok first-pass journal written to `agent_wikis/grok/ch039-first-pass.md`. No other-agent journals (codex or claude ch039) were read or listed at any point prior to writing. No `captures/pageau/loose/ch039.json` or `wiki/concepts/` pages created. Independence rule observed per AGENTS.md, CONTEXT.md, protocol, skills, and grok harness instructions.
+Grok first-pass journal written to `agent_wikis/grok/ch039-first-pass.md`. No other-agent journals (codex or claude ch039) were read or listed at any point prior to writing. No `captures/pageau/loose/ch039.json` or `wiki/concepts/` pages created. Independence rule observed per AGENTS.md, GLOSSARY.md, protocol, skills, and grok harness instructions.

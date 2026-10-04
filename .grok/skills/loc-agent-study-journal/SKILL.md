@@ -12,7 +12,7 @@ Use this skill for Grok's independent first-pass encounter with Pageau chapter `
 Read shared orientation first:
 
 - `AGENTS.md`
-- `CONTEXT.md`
+- `GLOSSARY.md`
 - `docs/pageau-study-protocol.provisional.yaml`
 - `.codex/skills/loc-chapter-study-session/SKILL.md`
 - `.codex/skills/loc-agent-study-journal/SKILL.md`

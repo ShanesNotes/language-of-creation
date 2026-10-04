@@ -21,7 +21,7 @@ REQUIRED_FRONTMATTER = {
 def find_repo_root(start: Path) -> Path:
     current = start.resolve()
     for path in (current, *current.parents):
-        if (path / "AGENTS.md").exists() and (path / "CONTEXT.md").exists():
+        if (path / "AGENTS.md").exists() and (path / "GLOSSARY.md").exists():
             return path
     raise SystemExit("could not find repository root from script path")
 

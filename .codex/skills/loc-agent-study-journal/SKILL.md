@@ -22,7 +22,7 @@ Before writing `agent_wikis/{agent_id}/chNNN-first-pass.md`:
 
 1. Read shared orientation:
    - `AGENTS.md`
-   - `CONTEXT.md`
+   - `GLOSSARY.md`
    - `docs/pageau-study-protocol.provisional.yaml`
    - `.codex/skills/loc-chapter-study-session/SKILL.md`
    - `wiki/SCHEMA.md`, `wiki/index.md`, and recent `wiki/log.md` when they exist

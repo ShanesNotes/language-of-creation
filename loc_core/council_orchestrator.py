@@ -244,7 +244,7 @@ def parse_agents(raw: str | Iterable[str]) -> tuple[str, ...]:
 def find_repo_root(start: Path | None = None) -> Path:
     current = (start or Path.cwd()).resolve()
     for path in (current, *current.parents):
-        if (path / "AGENTS.md").exists() and (path / "CONTEXT.md").exists():
+        if (path / "AGENTS.md").exists() and (path / "GLOSSARY.md").exists():
             return path
     raise OrchestratorError(f"could not find repository root from {current}")
 

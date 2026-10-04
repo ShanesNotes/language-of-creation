@@ -26,7 +26,7 @@ Use this skill to begin or continue a **chapter-by-chapter, dialogic encounter**
    - Set `agent_id` from the current agent/runtime when obvious, or use `codex`, `claude`, `grok`, or another user-provided label.
 
 2. **Load orientation, not old symbolic schema.**
-   - Read `CONTEXT.md`.
+   - Read `GLOSSARY.md`.
    - Read `docs/pageau-study-protocol.provisional.yaml`.
    - Query/read `wiki/` study pages for current study synthesis and unresolved questions when they exist; use `omx_wiki/` only for project workflow/development records.
    - Do not import old symbolic maps, verse indexes, embeddings, graphs, or old chapter analyses.

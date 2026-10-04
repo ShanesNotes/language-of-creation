@@ -90,6 +90,6 @@ Diagrams carry significant weight (see below).
 **Notes for this session (not part of journal body):**  
 - No `captures/pageau/loose/ch042.json` written (independence rule).  
 - No `wiki/concepts/` pages created or edited during first pass.  
-- Independence rule observed: only shared orientation (AGENTS.md, CONTEXT.md, protocol yaml, .codex skills, wiki/SCHEMA+index+log, agent_wikis/grok/README.md + parent, omx_wiki isolation/workflow pages, .grok harness skills, chapter manifest/reader + page images, local Scripture for triggered branch) read before writing. No peer same-chapter journals (codex/ch042-first-pass.md, claude/ch042-first-pass.md, or any other agent's ch042) were listed or read. Own prior-chapter journals were not read in this session.  
+- Independence rule observed: only shared orientation (AGENTS.md, GLOSSARY.md, protocol yaml, .codex skills, wiki/SCHEMA+index+log, agent_wikis/grok/README.md + parent, omx_wiki isolation/workflow pages, .grok harness skills, chapter manifest/reader + page images, local Scripture for triggered branch) read before writing. No peer same-chapter journals (codex/ch042-first-pass.md, claude/ch042-first-pass.md, or any other agent's ch042) were listed or read. Own prior-chapter journals were not read in this session.  
 - Phase 1 validation passed (85 packages) prior to encounter.  
 - Journal uses exact template frontmatter and section shape.

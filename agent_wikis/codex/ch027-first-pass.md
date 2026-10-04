@@ -23,7 +23,7 @@ created: 2026-05-27
 - Pageau packet: `corpus/pageau/chapters/ch027/manifest.json`; `reader.md`; page images `page-085.png`, `page-086.png`, `page-087.png`.
 - Chapter title: `Example: Building the Temple II`.
 - Prior gate read: `wiki/sources/council-synthesis-ch026.md`.
-- Shared orientation read: `CONTEXT.md`, `docs/pageau-study-protocol.provisional.yaml`, `wiki/SCHEMA.md`, `wiki/index.md`, recent `wiki/log.md`.
+- Shared orientation read: `GLOSSARY.md`, `docs/pageau-study-protocol.provisional.yaml`, `wiki/SCHEMA.md`, `wiki/index.md`, recent `wiki/log.md`.
 - Relevant existing trackers consulted: `temple-as-body-hosting-breath`, `lowering-meaning-raising-matter`, `law-as-materialized-identity`, `authority-power-exchange`, `creation-as-language`, `microcosm-re-presentation`.
 
 ## What the chapter seemed to be doing
